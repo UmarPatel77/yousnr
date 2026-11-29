@@ -1,0 +1,79 @@
+{
+ "made": "2026-11-29T05:30:20+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Symptoms of Infection",
+   "t": 11.3,
+   "line": 1
+  },
+  {
+   "text": "Chris Van Vleet",
+   "t": 36.8,
+   "line": 5
+  },
+  {
+   "text": "Faith, the unholy trinity",
+   "t": 191.2,
+   "line": 23
+  },
+  {
+   "text": "It feels like a like a training program",
+   "t": 800.8,
+   "line": 99
+  },
+  {
+   "text": "spend every dollar on gotacha game pulls",
+   "t": 979.0,
+   "line": 122
+  },
+  {
+   "text": "Orb is like the company",
+   "t": 1197.5,
+   "line": 149
+  },
+  {
+   "text": "We are studying diseases from the planet Mars",
+   "t": 1619.0,
+   "line": 205
+  },
+  {
+   "text": "He knows something",
+   "t": 1975.2,
+   "line": 254
+  },
+  {
+   "text": "they're trying to silence him",
+   "t": 1985.4,
+   "line": 256
+  },
+  {
+   "text": "I'm not a doctor, okay?",
+   "t": 2400.4,
+   "line": 309
+  },
+  {
+   "text": "Dr. Gaming 64",
+   "t": 2693.3,
+   "line": 348
+  },
+  {
+   "text": "Save Lucy",
+   "t": 2782.2,
+   "line": 361
+  },
+  {
+   "text": "I don't want to say it's an ARG",
+   "t": 2940.3,
+   "line": 382
+  },
+  {
+   "text": "Why did we take Lucy's baby?",
+   "t": 2966.0,
+   "line": 387
+  }
+ ],
+ "cost": 0.03013,
+ "dropped": 0
+}
