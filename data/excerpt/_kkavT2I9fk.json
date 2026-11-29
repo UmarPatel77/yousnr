@@ -1,0 +1,74 @@
+{
+ "made": "2026-11-29T05:35:05+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "this Venn diagram",
+   "t": 89.1,
+   "line": 11
+  },
+  {
+   "text": "I call black boxes",
+   "t": 113.3,
+   "line": 14
+  },
+  {
+   "text": "just make everyone else stupid",
+   "t": 299.5,
+   "line": 37
+  },
+  {
+   "text": "encyclopedia brownass deductions",
+   "t": 320.6,
+   "line": 40
+  },
+  {
+   "text": "it feels like a typewriter and not a computer",
+   "t": 819.6,
+   "line": 103
+  },
+  {
+   "text": "I call the Gordian knot",
+   "t": 995.9,
+   "line": 125
+  },
+  {
+   "text": "lateral thinking puzzle",
+   "t": 1043.5,
+   "line": 131
+  },
+  {
+   "text": "an enormous war crime",
+   "t": 1313.6,
+   "line": 166
+  },
+  {
+   "text": "designed to make its audience feel smart",
+   "t": 1393.9,
+   "line": 176
+  },
+  {
+   "text": "crimesolving uber mench",
+   "t": 1618.8,
+   "line": 205
+  },
+  {
+   "text": "a rat in a Skinner box",
+   "t": 1651.9,
+   "line": 209
+  },
+  {
+   "text": "pretentiousness is the other side of cringe",
+   "t": 1694.8,
+   "line": 215
+  },
+  {
+   "text": "recognize the sensation of feeling confused and stupid",
+   "t": 1782.6,
+   "line": 227
+  }
+ ],
+ "cost": 0.0289,
+ "dropped": 0
+}
