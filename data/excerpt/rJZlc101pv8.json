@@ -1,0 +1,74 @@
+{
+ "made": "2026-11-30T05:51:29+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "transformer cet endroit en atelier de Tony Stark",
+   "t": 13.5,
+   "line": 2
+  },
+  {
+   "text": "feuille de pierre de chez Bistone",
+   "t": 56.1,
+   "line": 7
+  },
+  {
+   "text": "je détourne complètement ces produits",
+   "t": 202.3,
+   "line": 23
+  },
+  {
+   "text": "ce modèle là soutenait 250 kg",
+   "t": 215.7,
+   "line": 25
+  },
+  {
+   "text": "un deuxième étage que l'on pourrait",
+   "t": 226.2,
+   "line": 26
+  },
+  {
+   "text": "je sers vraiment plus à rien",
+   "t": 333.1,
+   "line": 40
+  },
+  {
+   "text": "on est en phase d'un mystère",
+   "t": 460.4,
+   "line": 58
+  },
+  {
+   "text": "j'ai un problème avec l'optimisation",
+   "t": 925.0,
+   "line": 119
+  },
+  {
+   "text": "mon ordinateur DIIA",
+   "t": 1235.8,
+   "line": 158
+  },
+  {
+   "text": "j'ai réussi à créer exactement ce que je voulais",
+   "t": 1341.3,
+   "line": 173
+  },
+  {
+   "text": "on est sur",
+   "t": 1504.5,
+   "line": 195
+  },
+  {
+   "text": "de l'exécution pure",
+   "t": 1505.0,
+   "line": 196
+  },
+  {
+   "text": "On n'est pas prêt",
+   "t": 1533.8,
+   "line": 199
+  }
+ ],
+ "cost": 0.03253,
+ "dropped": 1
+}
