@@ -28,6 +28,7 @@ except Exception:                              # pragma: no cover
     acc = None
 import excerpt                                 # "In their words" (excerpt.py next to this file)
 import frames                                  # video frames for each line (frames.py)
+import card                                    # share cards: link previews show the excerpt (card.py)
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -1533,6 +1534,9 @@ def render_page(d):
     cut = excerpt.plain(vid)
     if cut:                                    # link previews show the video in its own words
         desc = "“" + ((cut[:197] + "…") if len(cut) > 200 else cut) + "”"
+    ck = card.current(DOCS, vid)               # ... and, as the picture, the excerpt typeset (card.py)
+    og = ((f"{SITE}/{vid}/card.png?v={ck}", 1200, 630, f"In their words: {cut}") if ck else
+          (f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg", 480, 360, title))
     pub = d.get("published") or ""
     if re.fullmatch(r"\d{8}", pub):
         dt = datetime.date(int(pub[:4]), int(pub[4:6]), int(pub[6:]))
@@ -1547,6 +1551,10 @@ def render_page(d):
                .replace("{{DESC}}", e(desc))
                .replace("{{ID}}", vid)
                .replace("{{CANON}}", f"{SITE}/{vid}/")
+               .replace("{{OGIMG}}", e(og[0]))
+               .replace("{{OGW}}", str(og[1]))
+               .replace("{{OGH}}", str(og[2]))
+               .replace("{{OGALT}}", e(og[3]))
                .replace("{{CHANNEL}}", e(d.get("channel") or ""))
                .replace("{{PUBLISHED}}", e(pub))
                .replace("{{TRACK}}", e(track))
@@ -1663,6 +1671,11 @@ def _load_index():
 def write_page(d):
     out = DOCS / d["id"]
     out.mkdir(parents=True, exist_ok=True)
+    try:                                       # the share card first, so the page can point to it
+        card.ensure(DOCS, d["id"], d.get("title") or d["id"], d.get("channel") or "",
+                    (excerpt.result(d["id"]) or {}).get("fragments") or [])
+    except Exception as ex:
+        print(f"  share card for {d['id']}: {ex}")
     (out / "index.html").write_text(render_page(d), encoding="utf-8")
 
 
