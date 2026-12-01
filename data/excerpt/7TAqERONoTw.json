@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-01T19:56:28+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I reckon postman's one of those jobs",
+   "t": 46.3,
+   "line": 6
+  },
+  {
+   "text": "I bring my own from Primark",
+   "t": 89.7,
+   "line": 12
+  },
+  {
+   "text": "I just had lifestyle creep",
+   "t": 219.0,
+   "line": 32
+  },
+  {
+   "text": "the gateway drug is the property videos",
+   "t": 994.3,
+   "line": 146
+  },
+  {
+   "text": "I love that app because it stops you tinkering",
+   "t": 1236.9,
+   "line": 183
+  },
+  {
+   "text": "be the richest man in the",
+   "t": 1338.5,
+   "line": 198
+  },
+  {
+   "text": "my overtime is my money engine",
+   "t": 2121.8,
+   "line": 314
+  },
+  {
+   "text": "It's horrible making contributions into a falling market",
+   "t": 2256.0,
+   "line": 333
+  },
+  {
+   "text": "everyone you hate will be dead soon",
+   "t": 2363.5,
+   "line": 348
+  },
+  {
+   "text": "No one's going to be sending any post anymore",
+   "t": 2383.1,
+   "line": 352
+  }
+ ],
+ "cost": 0.04141,
+ "dropped": 3
+}
