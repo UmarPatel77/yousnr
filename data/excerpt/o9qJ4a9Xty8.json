@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-02T21:41:47+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "The Fault in Our Stars",
+   "t": 3.4,
+   "line": 0
+  },
+  {
+   "text": "you only need enough money for",
+   "t": 19.3,
+   "line": 2
+  },
+  {
+   "text": "I happen to win a lottery",
+   "t": 43.1,
+   "line": 5
+  },
+  {
+   "text": "those problems kind of became excuses",
+   "t": 84.1,
+   "line": 11
+  },
+  {
+   "text": "It grows, it just doesn't grow in my account",
+   "t": 118.8,
+   "line": 15
+  },
+  {
+   "text": "Everyone wants to feel normal",
+   "t": 137.6,
+   "line": 18
+  },
+  {
+   "text": "rich in the world's richest community",
+   "t": 174.0,
+   "line": 23
+  },
+  {
+   "text": "proximal to suffering",
+   "t": 219.1,
+   "line": 29
+  },
+  {
+   "text": "we hike on different trails",
+   "t": 238.4,
+   "line": 31
+  },
+  {
+   "text": "on average, the poor are more generous",
+   "t": 245.0,
+   "line": 32
+  },
+  {
+   "text": "newly minted millionaires",
+   "t": 272.6,
+   "line": 36
+  },
+  {
+   "text": "Direct giving to those in poverty",
+   "t": 320.6,
+   "line": 42
+  }
+ ],
+ "cost": 0.01038,
+ "dropped": 2
+}
