@@ -3429,6 +3429,7 @@ def main():
     fr.add_argument("--show", action="store_true", help="list the pictures already picked, without fetching anything")
     ex = sub.add_parser("excerpt", help="make (or remake) the 'In their words' fragments for videos now")
     ex.add_argument("videos", nargs="+")
+    ex.add_argument("--force", action="store_true", help="replace a hand-picked excerpt too")
     fg = sub.add_parser("forget", help="clear a remembered 'no captions'/'unavailable' result so it's tried again now")
     fg.add_argument("videos", nargs="+")
     au = sub.add_parser("autostart", help="on: turn on by itself whenever you sign in to Windows; off: don't")
@@ -3653,6 +3654,9 @@ def main():
         made = 0
         for v in args.videos:
             vid = video_id(v)
+            if (excerpt.result(vid) or {}).get("pinned") and not args.force:
+                print(f"  {vid}: its excerpt was picked by hand; add --force to replace it")
+                continue
             try:
                 if (excerpt.make(vid) or {}).get("fragments"):
                     made += 1

@@ -21,7 +21,7 @@ KEY = "yousnr-card"
 INK, MUTE, LINE, BG = (15, 15, 15), (96, 96, 96), (229, 229, 229), (255, 255, 255)
 LEFT, RIGHT, TOP = 96, 1104, 92               # the quote's box; the bar sits left of it like the page's
 QUOTE_BOTTOM = 468                            # the title and channel go below
-SIZES = range(60, 33, -2)                     # quote sizes to try, biggest first
+SIZES = range(60, 29, -2)                     # quote sizes to try, biggest first (30px still reads on a phone)
 
 
 def _font(name, size):

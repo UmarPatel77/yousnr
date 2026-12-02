@@ -28,8 +28,10 @@ PRICES = {                                       # USD per million tokens (input
     "claude-opus-5-5": (4.0, 20.0),
     "claude-haiku-5-5": (0.10, 0.50),
 }
-MAX_FRAGMENTS, MAX_WORDS, MAX_FRAGMENT_WORDS = 14, 70, 12
+MAX_FRAGMENTS, MAX_WORDS, MAX_FRAGMENT_WORDS = 16, 90, 12
 VERSION = 3                                      # bump when the instructions change: older ones get remade
+# (Dec 2026: the instructions gained "the smart version of the speaker"; not bumped, so the excerpts already
+# made stay. Bump it to remake them all, about a cent each. Hand-picked ones ("pinned") are never remade.)
 FRESH = 10 * 60                                  # wait this long after a video changes (its word check runs first)
 RETRY_FAILED = 3 * 86400
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
@@ -44,6 +46,12 @@ Every fragment should lead somewhere if someone typed those exact words into a s
 
 Lift each term where the speaker shows their angle on it: what they use it for, what they think of it, why it matters to them, the case they make, the verdict. Their use case, not the textbook definition or how to implement it.
 
+Write it for a smart reader, about the smart version of the speaker. The wit comes first and stays: the flippant cut, the wry aside, the self-deprecation, the understatement, and the cut that stops just short of the punchline so the reader finishes it ("you only need enough money for"). Next to the wit, the evidence that carries the argument:
+- The named thing it all turns on (the book, the company, the game, the case) is usually the most important fragment. Keep it.
+- When they set figures side by side (this much here, that much there; this group gives this, that group gives that), keep the figures, both sides.
+- When a point is proved by a story or a person, keep the person and the telling detail (who, what they did, how much). A concept's bare name on its own ("proximal to suffering") says nothing.
+Add the evidence next to the wit; never trade the wit away to make room for it.
+
 Keep:
 - the memorable phrasing, the turn of phrase, the line that lands
 - jokes, bits, quirks, verbal tics, odd word choices, even mistakes, when they're part of how the point got made
@@ -57,7 +65,7 @@ Skip intros and outros, "like and subscribe", sponsor reads, housekeeping, and f
 Rules:
 - Copy every fragment word for word from the transcript: the same words, in the same order, next to each other, nothing added, nothing fixed. A fragment may run from the end of one line into the next.
 - Give the line number where each fragment starts.
-- 1 to 14 fragments, in the order they occur, no more than 70 words in total. Fewer is better when fewer says it.
+- 1 to 16 fragments, in the order they occur, no more than 90 words in total. Fewer is better when fewer says it.
 - It doesn't have to be coherent or explain anything. Read in order with "\u2026" between them, it should feel conclusive, like the video's own last word on itself.
 - Keep the transcript's language. Don't translate."""
 
@@ -190,8 +198,9 @@ def _time_of(lines, pos):
     return start + (end - start) * before / max(1, len(t) + 1)
 
 
-def build(lines, picks):
-    """Turn the model's picks into verified fragments: verbatim only, no overlaps, in order, capped."""
+def build(lines, picks, caps=True):
+    """Turn the model's picks into verified fragments: verbatim only, no overlaps, in order, capped (caps=False:
+    no limit on the count or the total, for hand-picked ones; each fragment still stays under 12 words)."""
     found = []
     for p in picks:
         try:
@@ -208,7 +217,7 @@ def build(lines, picks):
             continue
         text = _text_between(lines, a, b)
         n = len(text.split())
-        if not n or n > MAX_FRAGMENT_WORDS or words + n > MAX_WORDS or len(out) >= MAX_FRAGMENTS:
+        if not n or n > MAX_FRAGMENT_WORDS or caps and (words + n > MAX_WORDS or len(out) >= MAX_FRAGMENTS):
             continue
         out.append({"text": text, "t": round(_time_of(lines, a), 1), "line": lines[a[0]][0]})
         last_end, words = b, words + n
@@ -308,6 +317,20 @@ def html(vid, esc):
             f'<blockquote>{body}</blockquote></figure>')
 
 
+def pin(vid, picks, by="hand"):
+    """Save a hand-picked excerpt: picks [{"line": n, "quote": "..."}] (line numbers as Claude sees them, from 1).
+    Same checks as Claude's picks (word for word, in order, no overlaps), but no limit on how many: it's your call.
+    The server never remakes it."""
+    d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
+    frags = build(lines_of(d), picks, caps=False)
+    if len(frags) != len(picks):
+        raise ValueError(f"{len(picks) - len(frags)} of the {len(picks)} fragments didn't match the transcript "
+                         "word for word, overlapped, or ran over 12 words")
+    out = {"made": _now(), "v": VERSION, "model": by, "pinned": True, "fragments": frags}
+    _write(EX_DIR / f"{vid}.json", json.dumps(out, ensure_ascii=False, indent=1))
+    return out
+
+
 def plain(vid):
     frags = ((result(vid) or {}).get("fragments")) or []
     return " … ".join(f["text"] for f in frags)
@@ -353,6 +376,8 @@ class Excerpter:
             if age < FRESH:                      # just added or changed: its word check comes first
                 continue
             r = result(vid)
+            if r and r.get("pinned"):
+                continue                                   # hand-picked: never remade
             if r and not r.get("failed") and r.get("v", 1) < VERSION:
                 redo.append((views.get(vid, 0), f.stat().st_mtime, vid))      # made under older instructions
                 continue
@@ -372,7 +397,7 @@ class Excerpter:
             while self.urgent:
                 vid = self.urgent.pop(0)
                 r = result(vid)
-                if (DATA / f"{vid}.json").exists() and not (r and r.get("fragments") and r.get("v", 1) >= VERSION):
+                if (DATA / f"{vid}.json").exists() and not (r and (r.get("pinned") or r.get("fragments") and r.get("v", 1) >= VERSION)):
                     return vid, True
         if time.time() - self.last_background < 3600 / st["per_hour"]:
             return None, False

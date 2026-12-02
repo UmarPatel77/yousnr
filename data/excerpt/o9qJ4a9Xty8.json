@@ -1,7 +1,8 @@
 {
- "made": "2026-12-02T21:41:47+00:00",
+ "made": "2026-12-02T21:57:07+00:00",
  "v": 3,
- "model": "claude-sonnet-5-5",
+ "model": "hand-picked in chat (Claude), Dec 2 2026",
+ "pinned": true,
  "fragments": [
   {
    "text": "The Fault in Our Stars",
@@ -34,14 +35,19 @@
    "line": 18
   },
   {
+   "text": "around $8,300",
+   "t": 162.4,
+   "line": 22
+  },
+  {
+   "text": "around $850,000",
+   "t": 169.7,
+   "line": 22
+  },
+  {
    "text": "rich in the world's richest community",
    "t": 174.0,
    "line": 23
-  },
-  {
-   "text": "proximal to suffering",
-   "t": 219.1,
-   "line": 29
   },
   {
    "text": "we hike on different trails",
@@ -54,16 +60,44 @@
    "line": 32
   },
   {
+   "text": "over $100,000 a year",
+   "t": 250.6,
+   "line": 33
+  },
+  {
+   "text": "less than $20,000 a year",
+   "t": 258.1,
+   "line": 34
+  },
+  {
    "text": "newly minted millionaires",
    "t": 272.6,
    "line": 36
   },
   {
+   "text": "MSF provide health care in war zones",
+   "t": 315.9,
+   "line": 41
+  },
+  {
    "text": "Direct giving to those in poverty",
    "t": 320.6,
    "line": 42
+  },
+  {
+   "text": "community health worker named Ruth",
+   "t": 337.1,
+   "line": 44
+  },
+  {
+   "text": "her HIV medication",
+   "t": 348.2,
+   "line": 45
+  },
+  {
+   "text": "$2 US, 20% of her frankly insufficient daily income",
+   "t": 366.0,
+   "line": 48
   }
- ],
- "cost": 0.01038,
- "dropped": 2
+ ]
 }
