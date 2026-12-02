@@ -1,0 +1,593 @@
+{
+ "id": "-Nj_zjEgGhU",
+ "title": "how i *somehow* finessed a quant internship | non-target school, no math competitions",
+ "channel": "meowkat",
+ "published": "20260904",
+ "description": "so i've gotten way too many (aka 5) linkedin dms asking me about my experience recruiting for quant internships. thus naturally, i decide to make a video talking about it so i don't have to keep saying the same things over and over. \n\nvery very helpful website for interview prep: https://quantquestions.io/\n\ntimestamps: \nintro: 0:00\nwhat is quant?: 0:39\nmy timeline: 1:17\nmy background/resume: 2:18\nhow i prepped for interviews: 4:49\ngeneral advice: 6:54\n\nmusic:\n♪ stream cafe - boy meets girl link: youtu.be/TQvXEza4fPc \nwebsite: https://streamcafemusic.com/ \n\nAll logos in the thumbnail belong to their respective companies. I am not affiliated with any of the companies and do not claim to be affiliated with any of them.",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: intro"
+  },
+  {
+   "start": 42,
+   "title": "Chapter 2: what is quant?"
+  },
+  {
+   "start": 77,
+   "title": "Chapter 3: my timeline"
+  },
+  {
+   "start": 142,
+   "title": "Chapter 4: my background/resume"
+  },
+  {
+   "start": 294,
+   "title": "Chapter 5: how i prepped for interviews"
+  },
+  {
+   "start": 418,
+   "title": "Chapter 6: general advice"
+  }
+ ],
+ "duration": 679,
+ "category": "People & Blogs",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/-Nj_zjEgGhU/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj65c3UBg==|48#27#100#10#10#0#default#rs$AOn4CLC19afeYDTg3GVPpo-W_43x5_zmng|80#45#137#10#10#5000#M$M#rs$AOn4CLDNHcAYNP_heijCrV8AWHXsItGfqg|160#90#137#5#5#5000#M$M#rs$AOn4CLBR_xfuboG60BrTBDNcmQAG13JF4g|320#180#137#3#3#5000#M$M#rs$AOn4CLDg7dlkG-hirj5pTwePzaB0jsaJJw",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 6.0,
+   "text": "The context behind this video is that I've gotten way too many DMs on LinkedIn asking me to talk [music] about how I",
+   "label": "0:00"
+  },
+  {
+   "start": 6.0,
+   "dur": 9.0,
+   "text": "landed my quant internship. So, I'm just going to film a video talking about it once so I never have to talk about it again.",
+   "label": "0:06"
+  },
+  {
+   "start": 15.0,
+   "dur": 2.0,
+   "text": "I'm going to link some timestamps",
+   "label": "0:15"
+  },
+  {
+   "start": 17.0,
+   "dur": 0.0,
+   "text": "[music]",
+   "label": "0:17"
+  },
+  {
+   "start": 17.0,
+   "dur": 9.0,
+   "text": "in the description in case you want to like skip around this video and there's like certain things [music] you want to hear or not hear. Kind of just a disclaimer before I really talk about",
+   "label": "0:17"
+  },
+  {
+   "start": 26.0,
+   "dur": 9.0,
+   "text": "things. I actually have no idea how I landed this internship. This is all just completely based on [music] my experience and my best guess. So, just take everything with a grain of salt.",
+   "label": "0:26"
+  },
+  {
+   "start": 35.0,
+   "dur": 7.0,
+   "text": "So, first I'm going to kind of just preface this video by talking about what quant trading even is in the first [music] place. Essentially, you're using",
+   "label": "0:35"
+  },
+  {
+   "start": 42.0,
+   "dur": 10.0,
+   "text": "a bunch of math, stats, coding to come up with strategies to trade in financial markets. So, [music] yes, it is a career in finance.",
+   "label": "0:42"
+  },
+  {
+   "start": 52.0,
+   "dur": 11.0,
+   "text": "Unfortunately, unlike many of the traditional careers in finance, [music] it hires a lot of people with technical backgrounds. So like specifically people from math, [music] CS or stats majors.",
+   "label": "0:52"
+  },
+  {
+   "start": 63.0,
+   "dur": 9.0,
+   "text": "It recruits really heavily from top schools like MIT, Stanford, Harvard, yada yada yada. And it's known for paying a lot of money, which is why many",
+   "label": "1:03"
+  },
+  {
+   "start": 72.0,
+   "dur": 5.0,
+   "text": "people who study math, [music] stats, CS in college want to try and go into it.",
+   "label": "1:12"
+  },
+  {
+   "start": 77.0,
+   "dur": 7.0,
+   "text": "For my timeline, I applied for summer 2026 [music] quant trading rules, which is the summer after my junior year. At",
+   "label": "1:17"
+  },
+  {
+   "start": 84.0,
+   "dur": 9.0,
+   "text": "the time of application, I was a math major and a data science engineering minor at UCLA, graduating in spring of [music] 2027. So, I started thinking",
+   "label": "1:24"
+  },
+  {
+   "start": 93.0,
+   "dur": 8.0,
+   "text": "about quant in the second half of my sophomore year, but I didn't really [music] take it super seriously until like April or May, which is from what",
+   "label": "1:33"
+  },
+  {
+   "start": 101.0,
+   "dur": 9.0,
+   "text": "I've heard pretty late compared to a lot of people who are interested in doing this industry. And then I started applying to most roles in late July,",
+   "label": "1:41"
+  },
+  {
+   "start": 110.0,
+   "dur": 7.0,
+   "text": "early August of 2025, [music] which is the summer right before my junior year of college. And then most of my interviews were happening [music] in",
+   "label": "1:50"
+  },
+  {
+   "start": 117.0,
+   "dur": 9.0,
+   "text": "September, early October. And then the first company that I ended up doing an on-site for was in [music] midocctober and that was the offer I ended up",
+   "label": "1:57"
+  },
+  {
+   "start": 126.0,
+   "dur": 7.0,
+   "text": "accepting. So my process was actually pretty short I think compared to most [music] people. I'm not going to say where I ended up but you can probably",
+   "label": "2:06"
+  },
+  {
+   "start": 133.0,
+   "dur": 9.0,
+   "text": "stalk me and [music] find out because I am really scared of potentially being sued. So now I'm going to kind of talk about my background and like what was on",
+   "label": "2:13"
+  },
+  {
+   "start": 142.0,
+   "dur": 8.0,
+   "text": "my resume. Like I mentioned I'm a pure math major at UCLA. So, a lot of my coursework definitely leaned more theoretical or proof- based rather than",
+   "label": "2:22"
+  },
+  {
+   "start": 150.0,
+   "dur": 6.0,
+   "text": "like [music] CS coding heavy. And at the time of applying, I did have a 4.0 GPA.",
+   "label": "2:30"
+  },
+  {
+   "start": 156.0,
+   "dur": 6.0,
+   "text": "So, for some activities that I just had on my resume, I did an REU this summer between my freshman and sophomore year",
+   "label": "2:36"
+  },
+  {
+   "start": 162.0,
+   "dur": 10.0,
+   "text": "of college. And by the time that I was applying for roles, we had a paper written that was in the process of being submitted to journals. I was also a",
+   "label": "2:42"
+  },
+  {
+   "start": 172.0,
+   "dur": 8.0,
+   "text": "learning assistant for math 115A at UCLA, which is proof-based linear algebra. I did an online trading competition with friends in April of",
+   "label": "2:52"
+  },
+  {
+   "start": 180.0,
+   "dur": 8.0,
+   "text": "sophomore year. We didn't [music] do great, but we did stick it through and we did place in like the top 10%ish. I",
+   "label": "3:00"
+  },
+  {
+   "start": 188.0,
+   "dur": 8.0,
+   "text": "didn't have any internships [music] or research for the summer between my sophomore and junior year. So during that time, I worked on a secret Hitler",
+   "label": "3:08"
+  },
+  {
+   "start": 196.0,
+   "dur": 8.0,
+   "text": "project with one of my [music] friends where I kind of just analyzed a bunch of different strategies for the game. Also, just like some fun things I do, I skate",
+   "label": "3:16"
+  },
+  {
+   "start": 204.0,
+   "dur": 8.0,
+   "text": "and I also play a lot of card and board games. I personally don't play poker because I have a personal vendetta against that game and I absolutely hate",
+   "label": "3:24"
+  },
+  {
+   "start": 212.0,
+   "dur": 7.0,
+   "text": "it. [music] But I do play a lot of Chinese card games like Tractor or Beat the Landlord and I also play Secret Hitler a lot. In",
+   "label": "3:32"
+  },
+  {
+   "start": 219.0,
+   "dur": 9.0,
+   "text": "[music] terms of things I did that I think made me stand out. One, I think being part of a math RAU was pretty prestigious, especially since it was NSF",
+   "label": "3:39"
+  },
+  {
+   "start": 228.0,
+   "dur": 8.0,
+   "text": "funded and by the time [music] I was applying, I did have like a paper written. And two, I think the secret hiller project I did was pretty cool.",
+   "label": "3:48"
+  },
+  {
+   "start": 236.0,
+   "dur": 7.0,
+   "text": "And I think the reason why this helped me a lot is because trading is very much about like finding [music] different strategies. And the fact that I did a",
+   "label": "3:56"
+  },
+  {
+   "start": 243.0,
+   "dur": 9.0,
+   "text": "project on a game trying to find strategies might [music] have shown something. And third, I think the fact that I had a 4.0 said something about my",
+   "label": "4:03"
+  },
+  {
+   "start": 252.0,
+   "dur": 5.0,
+   "text": "ability to learn things and pick things up quickly.",
+   "label": "4:12"
+  },
+  {
+   "start": 257.0,
+   "dur": 7.0,
+   "text": "Something to note, however, is that I didn't do any type of like academic competitions [music] throughout high school nor college. Like I didn't have",
+   "label": "4:17"
+  },
+  {
+   "start": 264.0,
+   "dur": 9.0,
+   "text": "any AMC 10 or 12 experience, [music] no inerson trading competitions, no procure tournaments, no like ICPC, no US code,",
+   "label": "4:24"
+  },
+  {
+   "start": 273.0,
+   "dur": 4.0,
+   "text": "like [music] none of that. Okay, so that's everything notable on my resume.",
+   "label": "4:33"
+  },
+  {
+   "start": 277.0,
+   "dur": 8.0,
+   "text": "Listening that Olaf just kind of made me feel like I was one of those cool college YouTubers in [music] senior year of high school who were just like talking about like how I got into this",
+   "label": "4:37"
+  },
+  {
+   "start": 285.0,
+   "dur": 9.0,
+   "text": "fancy school, if you know what I'm talking about. [laughter] Okay, so next I'm going to talk about how I prepare for the interviews, [music] which I personally think is what",
+   "label": "4:45"
+  },
+  {
+   "start": 294.0,
+   "dur": 7.0,
+   "text": "ultimately got me in. I think there are two classes at UCLA that are specifically pretty helpful for learning the content needed in interviews.",
+   "label": "4:54"
+  },
+  {
+   "start": 301.0,
+   "dur": 1.0,
+   "text": "[music]",
+   "label": "5:01"
+  },
+  {
+   "start": 302.0,
+   "dur": 7.0,
+   "text": "Hopefully your college has something similar to them. So first is math 17e probability which [music] is just",
+   "label": "5:02"
+  },
+  {
+   "start": 309.0,
+   "dur": 8.0,
+   "text": "directly what they test. It's a lot of like probability expected value problems and it's just good to have that foundational knowledge. Another class",
+   "label": "5:09"
+  },
+  {
+   "start": 317.0,
+   "dur": 8.0,
+   "text": "that I thought was really helpful is 184 [music] which is combinotaurics. This class didn't really have content that was directly related to what was on the",
+   "label": "5:17"
+  },
+  {
+   "start": 325.0,
+   "dur": 7.0,
+   "text": "interviews but I feel like it was really good for training your brain for how you [music] think about the problems. I also",
+   "label": "5:25"
+  },
+  {
+   "start": 332.0,
+   "dur": 8.0,
+   "text": "think another class that was pretty helpful at UCLA is 180, which is graph theory. And I actually didn't take this class until after I had received an",
+   "label": "5:32"
+  },
+  {
+   "start": 340.0,
+   "dur": 9.0,
+   "text": "offer. But just like cominatorics, [music] it's also one of those classes that's really helpful for training your brain how to think. In terms of like",
+   "label": "5:40"
+  },
+  {
+   "start": 349.0,
+   "dur": 6.0,
+   "text": "additional prep beyond classes that I did in January of my sophomore year, I got a [music] subscription to a platform",
+   "label": "5:49"
+  },
+  {
+   "start": 355.0,
+   "dur": 9.0,
+   "text": "called quantions.io. I'll link it in the description. [music] It was really helpful. I just did a bunch of questions on it for my technical interview prep.",
+   "label": "5:55"
+  },
+  {
+   "start": 364.0,
+   "dur": 9.0,
+   "text": "So, January through [music] June of sophomore year, I didn't really do a lot of serious prep. I kind of just on and off got together with friends and like",
+   "label": "6:04"
+  },
+  {
+   "start": 373.0,
+   "dur": 7.0,
+   "text": "we would do a couple of problems and like explain it to each other. [music] But then over the summer is when I actually started to prepare for the",
+   "label": "6:13"
+  },
+  {
+   "start": 380.0,
+   "dur": 9.0,
+   "text": "interviews. So, I would spend around an hour each day [music] just doing problems on that website and then explaining my solutions out loud. I do",
+   "label": "6:20"
+  },
+  {
+   "start": 389.0,
+   "dur": 7.0,
+   "text": "think that this process of just doing problems on this website and then understanding what I got wrong and also like talking through my solutions is",
+   "label": "6:29"
+  },
+  {
+   "start": 396.0,
+   "dur": 7.0,
+   "text": "ultimately what prepared me the best for the interviews since that's essentially what the whole interview was just",
+   "label": "6:36"
+  },
+  {
+   "start": 403.0,
+   "dur": 7.0,
+   "text": "[music] like. And then yeah, after I did the prep over the summer, I just kind of went into the interviews and I yoloed it",
+   "label": "6:43"
+  },
+  {
+   "start": 410.0,
+   "dur": 8.0,
+   "text": "and it worked out. Okay, cool. Now I'm just going to talk about some general advice that I have. First, I think",
+   "label": "6:50"
+  },
+  {
+   "start": 418.0,
+   "dur": 8.0,
+   "text": "having confidence [music] when you're explaining what you're thinking is really good. Psychologically, it just makes whatever you're saying sound more",
+   "label": "6:58"
+  },
+  {
+   "start": 426.0,
+   "dur": 8.0,
+   "text": "legit, and that's always good. Two, don't be afraid to admit when [music] you don't know something. In my experience, a lot of interviews have a",
+   "label": "7:06"
+  },
+  {
+   "start": 434.0,
+   "dur": 7.0,
+   "text": "tendency to feel more like conversations rather than [music] exams. So, saying what you know and what you don't know lets the interviewer know where to help",
+   "label": "7:14"
+  },
+  {
+   "start": 441.0,
+   "dur": 11.0,
+   "text": "you out. So, like something I would literally say is I think about the problem for like a minute. I'll be like, \"Okay, this is what I currently think is the right approach. This is what I know.",
+   "label": "7:21"
+  },
+  {
+   "start": 452.0,
+   "dur": 8.0,
+   "text": "This is what I don't know. [music] What are your thoughts?\" My third tip is to have a good start to your interview. So, what I mean by this is to [music] have",
+   "label": "7:32"
+  },
+  {
+   "start": 460.0,
+   "dur": 7.0,
+   "text": "answers prepped to these two questions specifically. One, prepare an answer to how are you that is not just good. So,",
+   "label": "7:40"
+  },
+  {
+   "start": 467.0,
+   "dur": 8.0,
+   "text": "for example, something like, \"Oh, I had a good day today. I went to class and learned about vectors [music] or something like that.\" The reason why I",
+   "label": "7:47"
+  },
+  {
+   "start": 475.0,
+   "dur": 9.0,
+   "text": "think this helps is because it helps to open up the conversation a little bit more and it helps you feel a little bit more friendly, which is always good since the interviewers are looking for",
+   "label": "7:55"
+  },
+  {
+   "start": 484.0,
+   "dur": 9.0,
+   "text": "someone that they can vibe with. And [music] the second thing I'd say to have an answer prepared for is tell me about yourself. It highlights things in your",
+   "label": "8:04"
+  },
+  {
+   "start": 493.0,
+   "dur": 8.0,
+   "text": "resume that you're proud of and [music] it gives the interviewer like points that they might want to potentially build off of. Tying back to my first point of having confidence, just having",
+   "label": "8:13"
+  },
+  {
+   "start": 501.0,
+   "dur": 8.0,
+   "text": "[music] these two things prepped helps your interview get off to a good start, which makes you have more confidence in yourself in general, which very much",
+   "label": "8:21"
+  },
+  {
+   "start": 509.0,
+   "dur": 7.0,
+   "text": "does help you perform a little bit better. My fourth tip is to participate in some sort of activity that forces you",
+   "label": "8:29"
+  },
+  {
+   "start": 516.0,
+   "dur": 9.0,
+   "text": "to perform [music] in a sense. So, anything that's in like the performing arts or any type of teaching or tutoring role would be like good examples of",
+   "label": "8:36"
+  },
+  {
+   "start": 525.0,
+   "dur": 9.0,
+   "text": "this. [music] For me, this comes in the form of skating. I also grew up playing two different instruments. [music] I also was a learning assistant for one of",
+   "label": "8:45"
+  },
+  {
+   "start": 534.0,
+   "dur": 8.0,
+   "text": "the courses at UCLA. The reason why I think these activities are helpful is because I think it really helps you navigate [music] pressure, which is",
+   "label": "8:54"
+  },
+  {
+   "start": 542.0,
+   "dur": 9.0,
+   "text": "definitely something that you're doing during an interview. My fifth tip is to practice with friends. And the reason why I think this is really helpful is",
+   "label": "9:02"
+  },
+  {
+   "start": 551.0,
+   "dur": 7.0,
+   "text": "because one, it's a lot more fun [music] to be suffering with your friends, and two, it provides you an opportunity",
+   "label": "9:11"
+  },
+  {
+   "start": 558.0,
+   "dur": 1.0,
+   "text": "[music]",
+   "label": "9:18"
+  },
+  {
+   "start": 559.0,
+   "dur": 8.0,
+   "text": "to explain your solutions out loud, which is something that you're going to be doing during the interview. My next tip, [music] I forgot what number I'm",
+   "label": "9:19"
+  },
+  {
+   "start": 567.0,
+   "dur": 8.0,
+   "text": "on, is to play strategy games. A lot of people really like poker. I personally don't. I have a vendetta against poker like I mentioned before, but [music] I",
+   "label": "9:27"
+  },
+  {
+   "start": 575.0,
+   "dur": 8.0,
+   "text": "think strategy games nonetheless are just really helpful for training your brain how to think on the spot. My next tip [music] is to have questions for",
+   "label": "9:35"
+  },
+  {
+   "start": 583.0,
+   "dur": 9.0,
+   "text": "them at the end. It's good to seem interested and [music] seem like a personable human because you're being hired, not just based on",
+   "label": "9:43"
+  },
+  {
+   "start": 592.0,
+   "dur": 8.0,
+   "text": "your technical abilities. And my final tip is to just have a good support [music] system while you're recruiting because the whole interview process is",
+   "label": "9:52"
+  },
+  {
+   "start": 600.0,
+   "dur": 8.0,
+   "text": "really rough. is really stressful and so just making sure you have like [music] fun hangouts planned or like things to look forward to or like friends to meet",
+   "label": "10:00"
+  },
+  {
+   "start": 608.0,
+   "dur": 4.0,
+   "text": "up with and it really helps you get through the process a little bit better.",
+   "label": "10:08"
+  },
+  {
+   "start": 612.0,
+   "dur": 9.0,
+   "text": "Your entire life shouldn't be recruiting for [music] this internship. Like it's not the end of the world if you don't get it. You're only in college once and",
+   "label": "10:12"
+  },
+  {
+   "start": 621.0,
+   "dur": 9.0,
+   "text": "recruiting for [music] like internships shouldn't be the only thing occupying your time. Hopefully I covered everything. It's definitely not the end of the world if you don't get an offer.",
+   "label": "10:21"
+  },
+  {
+   "start": 630.0,
+   "dur": 6.0,
+   "text": "There's definitely a lot of luck involved in the process and it's not an indication of who you are as a person.",
+   "label": "10:30"
+  },
+  {
+   "start": 636.0,
+   "dur": 1.0,
+   "text": "[music]",
+   "label": "10:36"
+  },
+  {
+   "start": 637.0,
+   "dur": 8.0,
+   "text": "And also, just speaking as someone who had an internship in Quant this summer, [music] I absolutely hated it. So, like",
+   "label": "10:37"
+  },
+  {
+   "start": 645.0,
+   "dur": 9.0,
+   "text": "it's not as magical or as good as you think it might be. [music] Hopefully, like hearing about my experience and seeing my background",
+   "label": "10:45"
+  },
+  {
+   "start": 654.0,
+   "dur": 0.0,
+   "text": "[music]",
+   "label": "10:54"
+  },
+  {
+   "start": 654.0,
+   "dur": 8.0,
+   "text": "kind of shows that you don't need to be from a super prestigious school or have a bunch of super prestigious competitions under your belt in order to",
+   "label": "10:54"
+  },
+  {
+   "start": 662.0,
+   "dur": 7.0,
+   "text": "land [music] one of these roles. And there's a lot more to the process than just crazy achievements. Goodbye. Good",
+   "label": "11:02"
+  },
+  {
+   "start": 669.0,
+   "dur": null,
+   "text": "luck. [music] Please don't ask me about this again because I really don't want to talk about it.",
+   "label": "11:09"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-02T16:08:35+00:00"
+}
