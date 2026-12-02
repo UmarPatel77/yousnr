@@ -3047,6 +3047,7 @@ def meters():
     def tile(name, left, total, text, note):
         tiles.append({"name": name, "text": text, "note": note, "low": bool(total) and left / total < 0.15})
 
+    shared = False                             # the word-check budget, shown once for the services without their own
     for svc, name in (("elevenlabs", "ElevenLabs"), ("assemblyai", "AssemblyAI")):
         if not (os.environ.get(f"{svc.upper()}_API_KEY") or "").strip():
             continue
@@ -3061,9 +3062,11 @@ def meters():
             left, amount, since = acct
             tile(name, left, amount, f"{money(left)}/{whole(amount)}",
                  f"{name} account: about {money(left)} of {whole(amount)} left (YouSNR's own tally since {since})")
-        else:
-            tile(name, word_left, word_cap, f"{money(word_left)}/{whole(word_cap)}",
-                 f"Word checks (ElevenLabs and AssemblyAI together): {money(word_left)} of this month's {whole(word_cap)} left")
+        elif not shared:
+            shared = True
+            tile("Word checks", word_left, word_cap, f"{money(word_left)}/{whole(word_cap)}",
+                 f"Word checks (re-listening to unclear words with ElevenLabs and AssemblyAI): "
+                 f"{money(word_left)} of this month's {whole(word_cap)} left")
     pst = pangram_settings()
     if pst["key"]:
         per = -(-pst["words"] // 100) * pst["price"]
