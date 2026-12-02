@@ -1,0 +1,737 @@
+{
+ "id": "oegSHvz6a8w",
+ "title": "finally spilling the tea on my awful quant internship experience.",
+ "channel": "meowkat",
+ "published": "20261127",
+ "description": "hey guys. in this video i talk about my quant trading internship experience and why ive decided to get the hell out of this industry. i am ultimately really grateful for being able to have this experience, it just wasn't for me. this video is not meant to target any person or any company, it's just me reflecting on my experience and sharing thoughts such that other people who are also thinking about this industry can have a more well formed idea of whether or not this industry is something they might want to go into. um... please don't sue me. \n\nalso this is the last quant video i will ever make, as im moving on with my life and closing this chapter. \n\ntimestamps: \nreally long intro and disclaimer: 0:00\nwhat is quant + what did my internship entail: 1:20\nwhy did i apply in the first place: 2:34\nthe good parts: 3:32\nmany stories + why im not going back full time: 4:47\nwhat im doing with my life instead: 13:30",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: really long intro and disclaimer"
+  },
+  {
+   "start": 84,
+   "title": "Chapter 2: what is quant + what did my internship entail"
+  },
+  {
+   "start": 157,
+   "title": "Chapter 3: why did i apply in the first place"
+  },
+  {
+   "start": 215,
+   "title": "Chapter 4: the good parts"
+  },
+  {
+   "start": 292,
+   "title": "Chapter 5: many stories + why im not going back full time"
+  },
+  {
+   "start": 816,
+   "title": "Chapter 6: what im doing with my life instead"
+  }
+ ],
+ "duration": 923,
+ "category": "People & Blogs",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/oegSHvz6a8w/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjqm6nYBg==|48#27#100#10#10#0#default#rs$AOn4CLCsE2vdRhaUiTFK8pUO1zH7Ti0PgQ|80#45#94#10#10#10000#M$M#rs$AOn4CLDoRkMRnli8nqo-IMihLzJfpMc0Hw|160#90#94#5#5#10000#M$M#rs$AOn4CLCdvmFqJMdE0PYJVOyd3Q22bPT_eg|320#180#94#3#3#10000#M$M#rs$AOn4CLADveWEt0uIhwMJVx7bAHE12-L7BQ",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 8.0,
+   "text": "Hey all. So, as you may or may not know, I interned in New York City this summer",
+   "label": "0:00"
+  },
+  {
+   "start": 8.0,
+   "dur": 7.0,
+   "text": "in an industry known as quantitative finance. And long story short, I",
+   "label": "0:08"
+  },
+  {
+   "start": 15.0,
+   "dur": 8.0,
+   "text": "absolutely hated it. So, today I'm going to talk about it. I'll link some timestamps in the description if there's",
+   "label": "0:15"
+  },
+  {
+   "start": 23.0,
+   "dur": 9.0,
+   "text": "like a certain aspect that you want to hear about or you can just sit through this whole thing and hear me complain about how much I hated my summer. I was",
+   "label": "0:23"
+  },
+  {
+   "start": 32.0,
+   "dur": 9.0,
+   "text": "actually really debating whether or not to make this video because I really didn't want to come across as ungrateful since this experience is something not a",
+   "label": "0:32"
+  },
+  {
+   "start": 41.0,
+   "dur": 8.0,
+   "text": "lot of people get to experience. And the fact that I literally made $80,000 in a summer is something to not be taken",
+   "label": "0:41"
+  },
+  {
+   "start": 49.0,
+   "dur": 9.0,
+   "text": "lightly. and it's opportunity that not a lot of people get to have, but I know a lot of people are trying to decide whether or not they want to try and go",
+   "label": "0:49"
+  },
+  {
+   "start": 58.0,
+   "dur": 8.0,
+   "text": "into this industry. And so, I'm hoping that by providing my perspective, I can hopefully give you things to think about if you're debating whether or not to go into this industry. That being said,",
+   "label": "0:58"
+  },
+  {
+   "start": 66.0,
+   "dur": 9.0,
+   "text": "this video is fully my perspective about my experience at one specific company, and you may or may not agree with what I",
+   "label": "1:06"
+  },
+  {
+   "start": 75.0,
+   "dur": 9.0,
+   "text": "say, and that's okay. disclaimers out of the way. I just wanted to start by talking about what quant finance is and what my internship entailed. So,",
+   "label": "1:15"
+  },
+  {
+   "start": 84.0,
+   "dur": 7.0,
+   "text": "basically, you use math, stats, and coding to come up with a bunch of strategies to trade in financial",
+   "label": "1:24"
+  },
+  {
+   "start": 91.0,
+   "dur": 9.0,
+   "text": "markets. And it hires a lot of math and like CS grads from really selective schools like MIT and Harvard. and it's",
+   "label": "1:31"
+  },
+  {
+   "start": 100.0,
+   "dur": 7.0,
+   "text": "known for paying a lot of money which is why many people in math stats CS are",
+   "label": "1:40"
+  },
+  {
+   "start": 107.0,
+   "dur": 8.0,
+   "text": "trying to go into it right now. As for what my internship entailed, there were two main parts to it. The first part was",
+   "label": "1:47"
+  },
+  {
+   "start": 115.0,
+   "dur": 7.0,
+   "text": "a project. So, we were assigned two different projects that would help our teams trade. Both of mine ended up being",
+   "label": "1:55"
+  },
+  {
+   "start": 122.0,
+   "dur": 11.0,
+   "text": "data analysis, data sciency type projects. I don't know how much I can really say about it without potentially revealing company secrets. And I really am trying not to be sued in this video.",
+   "label": "2:02"
+  },
+  {
+   "start": 133.0,
+   "dur": 8.0,
+   "text": "So, and then the second part of my internship was education and mock trading sessions. So, basically what",
+   "label": "2:13"
+  },
+  {
+   "start": 141.0,
+   "dur": 9.0,
+   "text": "this was is there were lectures that we had to attend and then mock trading sessions in which we kind of simulated what it was like to trade on the market",
+   "label": "2:21"
+  },
+  {
+   "start": 150.0,
+   "dur": 7.0,
+   "text": "since we weren't allowed to trade for real as interns. So, why did I even apply to this role in the first place?",
+   "label": "2:30"
+  },
+  {
+   "start": 157.0,
+   "dur": 9.0,
+   "text": "The first reason is just like basically every single other person who's ever applied to this career, which is money and prestige. It's a very hyped up",
+   "label": "2:37"
+  },
+  {
+   "start": 166.0,
+   "dur": 9.0,
+   "text": "career around the math stats CS crowd right now. I definitely also just bought into that hype and thought that this career would also be for me. too. A lot",
+   "label": "2:46"
+  },
+  {
+   "start": 175.0,
+   "dur": 8.0,
+   "text": "of companies will come put on events for college students for recruiting purposes and I attended some of these events and I really like them. So, I thought I",
+   "label": "2:55"
+  },
+  {
+   "start": 183.0,
+   "dur": 8.0,
+   "text": "might also really like the work. And finally, number three, I just really like the interview problems. They're all just like probability and game theory",
+   "label": "3:03"
+  },
+  {
+   "start": 191.0,
+   "dur": 8.0,
+   "text": "puzzles and it's just really fun to think about. Those were like the reasons why I applied for quant internships in the first place. If you want to hear",
+   "label": "3:11"
+  },
+  {
+   "start": 199.0,
+   "dur": 8.0,
+   "text": "more about how I prepared and my process for getting an internship, I will have a video linked in the cards somewhere.",
+   "label": "3:19"
+  },
+  {
+   "start": 207.0,
+   "dur": 8.0,
+   "text": "Before I talk about why I'm ultimately not returning to Quant, I want to talk about what the good parts of my internship were. First good part, New",
+   "label": "3:27"
+  },
+  {
+   "start": 215.0,
+   "dur": 9.0,
+   "text": "York City is really cool. I really do like the subway system and it's really cool to live in a walkable place and it's something that not a lot of places",
+   "label": "3:35"
+  },
+  {
+   "start": 224.0,
+   "dur": 4.0,
+   "text": "in the US have. And then also I just really like flushing as a neighborhood.",
+   "label": "3:44"
+  },
+  {
+   "start": 228.0,
+   "dur": 8.0,
+   "text": "Manhattan can go like die in a hole. But flushing I like flushing. Another good part money. It's a lot. I literally got",
+   "label": "3:48"
+  },
+  {
+   "start": 236.0,
+   "dur": 8.0,
+   "text": "paid $80,000 for 11 weeks which is more than what first year teachers would make in California. And first year teachers",
+   "label": "3:56"
+  },
+  {
+   "start": 244.0,
+   "dur": 8.0,
+   "text": "in California have like a full master's degree and certification and like had to pass a whole bunch of exams and stuff and they have to deal with teenagers all",
+   "label": "4:04"
+  },
+  {
+   "start": 252.0,
+   "dur": 7.0,
+   "text": "day. So, like making $80,000 in 11 weeks really is a privilege that isn't given to people that often. Three, they had",
+   "label": "4:12"
+  },
+  {
+   "start": 259.0,
+   "dur": 9.0,
+   "text": "some pretty cool events. They took us to a Broadway show. We had Simone Biles as like a guest speaker. And then there was also a bunch of dinners that they took",
+   "label": "4:19"
+  },
+  {
+   "start": 268.0,
+   "dur": 4.0,
+   "text": "us to. So, those were just really cool events that we got to participate in.",
+   "label": "4:28"
+  },
+  {
+   "start": 272.0,
+   "dur": 5.0,
+   "text": "And four, I got this tote bag. This is like one of the coolest bags that I own.",
+   "label": "4:32"
+  },
+  {
+   "start": 277.0,
+   "dur": 7.0,
+   "text": "So, yeah. So, basically, the summary of the good parts is that I liked everything that wasn't the day-to-day",
+   "label": "4:37"
+  },
+  {
+   "start": 284.0,
+   "dur": 8.0,
+   "text": "job. Okay, now I'm going to actually talk about why I'm ultimately not returning to Quant full-time. Before I",
+   "label": "4:44"
+  },
+  {
+   "start": 292.0,
+   "dur": 8.0,
+   "text": "talk about this part, I do want to say that I'm extremely grateful for the opportunity to have had this internship.",
+   "label": "4:52"
+  },
+  {
+   "start": 300.0,
+   "dur": 9.0,
+   "text": "I know a lot of people would have loved to have been in the position I was in and being able to make this much money in a summer is not something to be taken",
+   "label": "5:00"
+  },
+  {
+   "start": 309.0,
+   "dur": 8.0,
+   "text": "lightly. Okay, preface aside, why did I hate this job? Um, the first reason, it",
+   "label": "5:09"
+  },
+  {
+   "start": 317.0,
+   "dur": 8.0,
+   "text": "felt like any unmeaningful corporate job, which is just not my vibe. This might actually be a pro for some people,",
+   "label": "5:17"
+  },
+  {
+   "start": 325.0,
+   "dur": 8.0,
+   "text": "but I've known for a really long time that I would not enjoy corporate America. I am the type of person that needs to do something meaningful and",
+   "label": "5:25"
+  },
+  {
+   "start": 333.0,
+   "dur": 8.0,
+   "text": "impactful with my work, and this was just not it. This should have actually been a fact that was really obvious to me since finance is so corporate in",
+   "label": "5:33"
+  },
+  {
+   "start": 341.0,
+   "dur": 8.0,
+   "text": "nature. But something about how they advertise it just makes it seem like it would be a job that would be much less",
+   "label": "5:41"
+  },
+  {
+   "start": 349.0,
+   "dur": 8.0,
+   "text": "corporate and much more meaningful. I remember that the first time I shadowed someone and they were describing what they were doing. Like to me it just",
+   "label": "5:49"
+  },
+  {
+   "start": 357.0,
+   "dur": 9.0,
+   "text": "seemed like they had just four screens in front of them and they were just clicking buttons. Like I'm sure that they were thinking about things in their brain and like making money by clicking,",
+   "label": "5:57"
+  },
+  {
+   "start": 366.0,
+   "dur": 8.0,
+   "text": "but the work just somehow felt so fake to me. I don't know how to really describe it. I think it's just something about sitting behind a computer all day",
+   "label": "6:06"
+  },
+  {
+   "start": 374.0,
+   "dur": 9.0,
+   "text": "and just like clicking buttons that doesn't make it feel real at all. I actually called one of my old high school teachers this summer because I'm also considering a career in education.",
+   "label": "6:14"
+  },
+  {
+   "start": 383.0,
+   "dur": 9.0,
+   "text": "And the way he was describing his job to me just felt so meaningful because he was impacting kids' lives every single",
+   "label": "6:23"
+  },
+  {
+   "start": 392.0,
+   "dur": 8.0,
+   "text": "day. And it kind of just dawned on me how absurd it was what I was doing in quant finance was. I could literally be",
+   "label": "6:32"
+  },
+  {
+   "start": 400.0,
+   "dur": 10.0,
+   "text": "out there genuinely making an impact on my community, but I was just in some high-rise skyscraper moving money around to make some rich guy even richer.",
+   "label": "6:40"
+  },
+  {
+   "start": 410.0,
+   "dur": 9.0,
+   "text": "Something about that dichotomy just like made me realize how ridiculous my job was. Yeah. So, basically this summer I",
+   "label": "6:50"
+  },
+  {
+   "start": 419.0,
+   "dur": 8.0,
+   "text": "just realized that I need my job to be meaningful and impactful and the quant finance industry was just not it. My",
+   "label": "6:59"
+  },
+  {
+   "start": 427.0,
+   "dur": 7.0,
+   "text": "second reason is kind of related to the first and it's just that finance is really uninteresting to me. Maybe",
+   "label": "7:07"
+  },
+  {
+   "start": 434.0,
+   "dur": 8.0,
+   "text": "because I don't understand it, but I just don't understand how like options pricing or hedging risk or providing",
+   "label": "7:14"
+  },
+  {
+   "start": 442.0,
+   "dur": 10.0,
+   "text": "liquidity or any of those like finance concepts are interesting at all. Like I literally do not care. If someone",
+   "label": "7:22"
+  },
+  {
+   "start": 452.0,
+   "dur": 9.0,
+   "text": "mentions to me Delta or like gamma or like providing liquidity one more time,",
+   "label": "7:32"
+  },
+  {
+   "start": 461.0,
+   "dur": 5.0,
+   "text": "I will literally jump off a bridge. It is not pretty and I do not like it.",
+   "label": "7:41"
+  },
+  {
+   "start": 466.0,
+   "dur": 8.0,
+   "text": "Okay, my third reason is a really workaholic and competitive culture. This is definitely my biggest issue, but it's",
+   "label": "7:46"
+  },
+  {
+   "start": 474.0,
+   "dur": 8.0,
+   "text": "also definitely a firm specific grievance, but also from what I know, it seems to be pretty common across the",
+   "label": "7:54"
+  },
+  {
+   "start": 482.0,
+   "dur": 8.0,
+   "text": "industry as a whole to have a pretty like workaholic competitive culture. So, at my firm specifically, it was really common for people to stay until 8 or",
+   "label": "8:02"
+  },
+  {
+   "start": 490.0,
+   "dur": 9.0,
+   "text": "9:00 p.m. And I found out like halfway through my internship that a lot of people were coming in on weekends, too, which to me is insane. And like there's",
+   "label": "8:10"
+  },
+  {
+   "start": 499.0,
+   "dur": 8.0,
+   "text": "no work life balance for something that's literally so meaningless in society. I would understand if you were",
+   "label": "8:19"
+  },
+  {
+   "start": 507.0,
+   "dur": 8.0,
+   "text": "working overtime for something like a teaching career because then you're actually helping out your community and you're passionate about helping out your",
+   "label": "8:27"
+  },
+  {
+   "start": 515.0,
+   "dur": 8.0,
+   "text": "community whereas I just could not see how you'd be passionate about providing liquidity.",
+   "label": "8:35"
+  },
+  {
+   "start": 523.0,
+   "dur": 6.0,
+   "text": "So yeah, I just found it low-key insane that there was no work life balance whatsoever for such a meaningless role.",
+   "label": "8:43"
+  },
+  {
+   "start": 529.0,
+   "dur": 7.0,
+   "text": "And then for like the competitive aspect, at least at my firm, you constantly knew where you stood relative",
+   "label": "8:49"
+  },
+  {
+   "start": 536.0,
+   "dur": 5.0,
+   "text": "to your peers, which just made it really competitive and stressful all the time.",
+   "label": "8:56"
+  },
+  {
+   "start": 541.0,
+   "dur": 7.0,
+   "text": "Like every single time we had a mock trading game, there would be a spreadsheet telling us how much money you made relative to everyone else, and",
+   "label": "9:01"
+  },
+  {
+   "start": 548.0,
+   "dur": 8.0,
+   "text": "you were just constantly ranked on everything. My thought was like, \"Oh, maybe this is just like how they determine who to give return offers to.\"",
+   "label": "9:08"
+  },
+  {
+   "start": 556.0,
+   "dur": 8.0,
+   "text": "But I literally heard from a full-timer that this isn't just an internship thing because full-timers get ranked up by how much money they make, too. And I think",
+   "label": "9:16"
+  },
+  {
+   "start": 564.0,
+   "dur": 8.0,
+   "text": "it might decide like how much bonuses they get. So, yeah, it's just not great for mental health. And it was definitely something that was really stressful to",
+   "label": "9:24"
+  },
+  {
+   "start": 572.0,
+   "dur": 7.0,
+   "text": "me. It felt so ridiculous that I was stressing out over my ranking in a freaking mock trading game. like that",
+   "label": "9:32"
+  },
+  {
+   "start": 579.0,
+   "dur": 9.0,
+   "text": "has no impact on the world whatsoever compared to like you know a teacher impacting like lives of students. Also, these mock trading games I felt were",
+   "label": "9:39"
+  },
+  {
+   "start": 588.0,
+   "dur": 8.0,
+   "text": "just run really poorly. Like I've never felt so judged for not knowing the answer to something. The entire mock",
+   "label": "9:48"
+  },
+  {
+   "start": 596.0,
+   "dur": 7.0,
+   "text": "trading sessions kind of just felt like us being grilled by our instructors and it felt like they kind of expected us to know the answer to everything coming in",
+   "label": "9:56"
+  },
+  {
+   "start": 603.0,
+   "dur": 9.0,
+   "text": "and that it was bad to ask questions which to me just felt like then why am I even here in the first place isn't a huge part of the internship to like",
+   "label": "10:03"
+  },
+  {
+   "start": 612.0,
+   "dur": 8.0,
+   "text": "learn new concepts and to learn about the industry. It felt like to me that they expected us to know everything",
+   "label": "10:12"
+  },
+  {
+   "start": 620.0,
+   "dur": 8.0,
+   "text": "coming in and it kind of just felt like a 10e long interview. story time about this whole competitive workaholic rant.",
+   "label": "10:20"
+  },
+  {
+   "start": 628.0,
+   "dur": 8.0,
+   "text": "HR every couple of weeks would send out a survey for the interns to fill out just checking in on how we were doing, how we were finding the internship. So",
+   "label": "10:28"
+  },
+  {
+   "start": 636.0,
+   "dur": 7.0,
+   "text": "on one of these forms, I said that I was feeling really stressed and I felt like I was struggling a lot and HR literally",
+   "label": "10:36"
+  },
+  {
+   "start": 643.0,
+   "dur": 7.0,
+   "text": "calls me and HR said, \"Yeah, we know this place is really competitive and stressful. What we can do is we can end",
+   "label": "10:43"
+  },
+  {
+   "start": 650.0,
+   "dur": 7.0,
+   "text": "your internship early.\" My like gut reaction to that was like, \"What the actual fuck?\" Because the fact that like",
+   "label": "10:50"
+  },
+  {
+   "start": 657.0,
+   "dur": 8.0,
+   "text": "you admit the place is a pressure cooker and you're kind of proud of the fact that the place is a pressure cooker is",
+   "label": "10:57"
+  },
+  {
+   "start": 665.0,
+   "dur": 8.0,
+   "text": "something about the environment that doesn't sit right with me. And it's like not somewhere where you want to be working long term. And also just the",
+   "label": "11:05"
+  },
+  {
+   "start": 673.0,
+   "dur": 8.0,
+   "text": "fact that their first instinct was to kick me out, it really does say a lot about what the firm values. Yeah. So, basically, I spent a lot of college",
+   "label": "11:13"
+  },
+  {
+   "start": 681.0,
+   "dur": 9.0,
+   "text": "trying to escape the competitive environment of Bay Area high schools, and it felt like this summer undid a lot",
+   "label": "11:21"
+  },
+  {
+   "start": 690.0,
+   "dur": 8.0,
+   "text": "of the progress that I had made throughout college. Next reason, which is also sort of related to the last one, I just didn't really click with the",
+   "label": "11:30"
+  },
+  {
+   "start": 698.0,
+   "dur": 9.0,
+   "text": "people at my company or in this industry at all. I feel like a lot of the people who go into quantitative finance are of the really competitive type, which you",
+   "label": "11:38"
+  },
+  {
+   "start": 707.0,
+   "dur": 4.0,
+   "text": "know makes sense since it's a culture that encourages a lot of competition.",
+   "label": "11:47"
+  },
+  {
+   "start": 711.0,
+   "dur": 8.0,
+   "text": "There's nothing wrong with them as humans. It's just not really the type of person that I enjoy working with or hanging around with. I also think like",
+   "label": "11:51"
+  },
+  {
+   "start": 719.0,
+   "dur": 7.0,
+   "text": "finance people just have a very specific vibe to them that I can't quite pinpoint. My mentor at UCLA said it's",
+   "label": "11:59"
+  },
+  {
+   "start": 726.0,
+   "dur": 9.0,
+   "text": "sort of a vibe of caring only about money. I'm not sure if that fully encapsulates it, but it kind of is the vibe that I'm getting. And that just",
+   "label": "12:06"
+  },
+  {
+   "start": 735.0,
+   "dur": 8.0,
+   "text": "isn't something that I care about long term. Yeah. Basically, I just kind of felt like my values as a human didn't really align with the people who were",
+   "label": "12:15"
+  },
+  {
+   "start": 743.0,
+   "dur": 8.0,
+   "text": "working there, and they weren't really people that I wanted to surround myself with, and I couldn't really see myself in their shoes in a couple of years.",
+   "label": "12:23"
+  },
+  {
+   "start": 751.0,
+   "dur": 8.0,
+   "text": "Okay. And then my final reason, I just don't really care about making that much money, which I [snorts] know is a really",
+   "label": "12:31"
+  },
+  {
+   "start": 759.0,
+   "dur": 7.0,
+   "text": "privileged position to be in and I recognize that at the end of the day, I'm not really willing to sacrifice my",
+   "label": "12:39"
+  },
+  {
+   "start": 766.0,
+   "dur": 8.0,
+   "text": "life and my soul to make a bunch of money. So essentially the summary of all those points is that I felt like the",
+   "label": "12:46"
+  },
+  {
+   "start": 774.0,
+   "dur": 7.0,
+   "text": "money, although it is a lot and it is life-changing, just wasn't worth all the stress I'd have to face on the daily.",
+   "label": "12:54"
+  },
+  {
+   "start": 781.0,
+   "dur": 9.0,
+   "text": "And I felt like I could just do something a lot more meaningful with my time. As one of my friends put it, quant is a really simple exchange. It's money",
+   "label": "13:01"
+  },
+  {
+   "start": 790.0,
+   "dur": 8.0,
+   "text": "for your soul. And that personally just wasn't an exchange that I was willing to make. This is an experience that I am",
+   "label": "13:10"
+  },
+  {
+   "start": 798.0,
+   "dur": 11.0,
+   "text": "extremely grateful for. at the end of the day and I did learn a lot about myself and the industry. Ultimately, at the end of the day, it's just not an industry or a career that is for me.",
+   "label": "13:18"
+  },
+  {
+   "start": 809.0,
+   "dur": 7.0,
+   "text": "Okay, cool. So, what am I going to be doing instead? I think the current plan at least is to go into education. It was",
+   "label": "13:29"
+  },
+  {
+   "start": 816.0,
+   "dur": 9.0,
+   "text": "also a career path that I've been considering for a long time. This summer, I also spent a week shadowing teachers through a program at UCLA. I",
+   "label": "13:36"
+  },
+  {
+   "start": 825.0,
+   "dur": 9.0,
+   "text": "really like the people that go into education. These were both people that I was shadowing with and also the mentor teachers that we were shadowing. I just",
+   "label": "13:45"
+  },
+  {
+   "start": 834.0,
+   "dur": 8.0,
+   "text": "genuinely looked up to everyone that I talked to that week so much because it felt like they were putting so much effort into getting to know their students and trying to help them and",
+   "label": "13:54"
+  },
+  {
+   "start": 842.0,
+   "dur": 7.0,
+   "text": "just trying to make an impact on the world and it felt like they genuinely cared about other people's successes",
+   "label": "14:02"
+  },
+  {
+   "start": 849.0,
+   "dur": 9.0,
+   "text": "which is just not a vibe that I was getting from my qu internship. And then each day after I shadowed the teacher",
+   "label": "14:09"
+  },
+  {
+   "start": 858.0,
+   "dur": 9.0,
+   "text": "and we left the school, I left feeling tired, but like my soul was intact. When I was interning, I left every single day",
+   "label": "14:18"
+  },
+  {
+   "start": 867.0,
+   "dur": 9.0,
+   "text": "feeling like my soul had been sucked out of my body because I just felt like the experience was so ridiculous and like so unme",
+   "label": "14:27"
+  },
+  {
+   "start": 876.0,
+   "dur": 8.0,
+   "text": "just not the case with shadowing this teacher in education. Like yes, I was really tired at the end of the day, but I also just felt so energized and alive",
+   "label": "14:36"
+  },
+  {
+   "start": 884.0,
+   "dur": 9.0,
+   "text": "and like excited to have to come back the next day and I think it's because it is a job where you're contributing so much to society. So yeah, I'm going to",
+   "label": "14:44"
+  },
+  {
+   "start": 893.0,
+   "dur": 8.0,
+   "text": "try and give teaching a shot. I'm really hoping it does go well. Thank you for watching this video and hopefully it gave you some things to think about. I",
+   "label": "14:53"
+  },
+  {
+   "start": 901.0,
+   "dur": 9.0,
+   "text": "ask that you please be civil in the comments. This was something that was really hard for me to talk about. It was a really rough summer for me and it's",
+   "label": "15:01"
+  },
+  {
+   "start": 910.0,
+   "dur": null,
+   "text": "not something that I really like to relive that much.",
+   "label": "15:10"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-02T15:35:22+00:00"
+}
