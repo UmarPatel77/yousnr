@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-02T15:35:42+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "quantitative finance",
+   "t": 10.4,
+   "line": 1
+  },
+  {
+   "text": "$80,000 in a summer",
+   "t": 45.6,
+   "line": 5
+  },
+  {
+   "text": "Manhattan can go like die in a hole",
+   "t": 228.0,
+   "line": 28
+  },
+  {
+   "text": "I got this tote bag",
+   "t": 272.6,
+   "line": 34
+  },
+  {
+   "text": "four screens in front of them",
+   "t": 358.2,
+   "line": 45
+  },
+  {
+   "text": "Delta or like gamma",
+   "t": 453.7,
+   "line": 56
+  },
+  {
+   "text": "workaholic and competitive culture",
+   "t": 468.3,
+   "line": 58
+  },
+  {
+   "text": "a spreadsheet telling us how much money you made",
+   "t": 544.2,
+   "line": 68
+  },
+  {
+   "text": "a 10-week-long interview",
+   "t": 622.6,
+   "line": 78
+  },
+  {
+   "text": "we can end your internship early.\"",
+   "t": 649.3,
+   "line": 81
+  },
+  {
+   "text": "pressure cooker",
+   "t": 658.7,
+   "line": 83
+  },
+  {
+   "text": "money for your soul",
+   "t": 789.6,
+   "line": 99
+  },
+  {
+   "text": "my soul was intact",
+   "t": 862.1,
+   "line": 108
+  }
+ ],
+ "cost": 0.01483,
+ "dropped": 0
+}

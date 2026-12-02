@@ -733,5 +733,275 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-02T15:35:22+00:00"
+ "added": "2026-12-02T15:35:22+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-02T10:35:22",
+  "lines": {
+   "15": [
+    [
+     "data analysis, data",
+     null
+    ],
+    [
+     "science-y",
+     "sciency"
+    ],
+    [
+     "type projects. I don't know how much I can really say about it without potentially revealing company secrets. And I really am trying not to be sued in this video.",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "career around the math stats CS crowd right now. I definitely also just bought into that hype and thought that this career would also be for me.",
+     null
+    ],
+    [
+     "2.",
+     "too."
+    ],
+    [
+     "A lot",
+     null
+    ]
+   ],
+   "59": [
+    [
+     "also definitely a",
+     null
+    ],
+    [
+     "firm-specific",
+     "firm specific"
+    ],
+    [
+     "grievance, but also from what I know, it seems to be pretty common across the",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "no",
+     null
+    ],
+    [
+     "work-life",
+     "work life"
+    ],
+    [
+     "balance for something that's literally so meaningless in society. I would understand if you were",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "So yeah, I just found it low-key insane that there was no",
+     null
+    ],
+    [
+     "work-life",
+     "work life"
+    ],
+    [
+     "balance whatsoever for such a meaningless role.",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "But I literally heard from a full-timer that this isn't just an internship thing because full-timers get ranked",
+     null
+    ],
+    [
+     "",
+     "up"
+    ],
+    [
+     "by how much money they make, too. And I think",
+     null
+    ]
+   ],
+   "78": [
+    [
+     "coming in and it kind of just felt like a",
+     null
+    ],
+    [
+     "10-week-long",
+     "10e long"
+    ],
+    [
+     "interview. story time about this whole competitive workaholic rant.",
+     null
+    ]
+   ],
+   "107": [
+    [
+     "which is just not a vibe that I was getting from my",
+     null
+    ],
+    [
+     "quant",
+     "qu"
+    ],
+    [
+     "internship. And then each day after I shadowed the teacher",
+     null
+    ]
+   ]
+  },
+  "fixes": 8,
+  "checked_seconds": 224.4,
+  "usd": 0.0162,
+  "version": 3,
+  "flagged": [
+   [
+    "0:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:58",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:31",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:40",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:02",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:37",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:46",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:19",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:54",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:02",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:54",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:27",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
