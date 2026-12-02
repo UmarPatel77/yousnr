@@ -589,5 +589,245 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-02T16:08:35+00:00"
+ "added": "2026-12-02T16:08:35+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-02T11:08:35",
+  "lines": {
+   "16": [
+    [
+     "September, early October. And then the first company that I ended up doing an on-site for was in [music]",
+     null
+    ],
+    [
+     "mid-October",
+     "midocctober"
+    ],
+    [
+     "and that was the offer I ended up",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "accepting. So my process was actually pretty short I think compared to most [music] people. I'm not going to say where I ended up",
+     null
+    ],
+    [
+     "though",
+     "but"
+    ],
+    [
+     "you can probably",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "any AMC 10 or 12 experience, [music] no",
+     null
+    ],
+    [
+     "in-person",
+     "inerson"
+    ],
+    [
+     "trading competitions, no procure tournaments, no like ICPC, no",
+     null
+    ],
+    [
+     "USACO,",
+     "US code,"
+    ]
+   ],
+   "37": [
+    [
+     "Listing",
+     "Listening"
+    ],
+    [
+     "that",
+     null
+    ],
+    [
+     "All off",
+     "Olaf"
+    ],
+    [
+     "just kind of made me feel like I was one of those cool college YouTubers in [music] senior year of high school who were just",
+     null
+    ],
+    [
+     "",
+     "like"
+    ],
+    [
+     "talking about like how I got into this",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "really rough.",
+     null
+    ],
+    [
+     "It's",
+     "is"
+    ],
+    [
+     "really stressful and so just making sure you have like [music] fun hangouts planned or like things to look forward to or like friends to meet",
+     null
+    ]
+   ]
+  },
+  "fixes": 8,
+  "checked_seconds": 202.0,
+  "usd": 0.0294,
+  "version": 3,
+  "flagged": [
+   [
+    "0:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:12",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:57",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:30",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:39",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:24",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:37",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }

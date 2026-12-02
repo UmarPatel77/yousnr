@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-02T16:08:56+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "so I never have to talk about it again",
+   "t": 12.1,
+   "line": 1
+  },
+  {
+   "text": "I actually have no idea how I landed this internship",
+   "t": 26.4,
+   "line": 5
+  },
+  {
+   "text": "worked on a secret Hitler",
+   "t": 194.5,
+   "line": 25
+  },
+  {
+   "text": "I have a personal vendetta against that game",
+   "t": 208.5,
+   "line": 27
+  },
+  {
+   "text": "no procure tournaments, no like ICPC, no USACO",
+   "t": 269.1,
+   "line": 35
+  },
+  {
+   "text": "combinotaurics",
+   "t": 319.7,
+   "line": 43
+  },
+  {
+   "text": "quantions.io",
+   "t": 355.4,
+   "line": 48
+  },
+  {
+   "text": "I yoloed it",
+   "t": 409.3,
+   "line": 54
+  },
+  {
+   "text": "don't be afraid to admit when you don't know something",
+   "t": 428.1,
+   "line": 57
+  },
+  {
+   "text": "how are you that is not just good",
+   "t": 464.7,
+   "line": 61
+  },
+  {
+   "text": "I absolutely hated it",
+   "t": 642.7,
+   "line": 85
+  }
+ ],
+ "cost": 0.01304,
+ "dropped": 2
+}
