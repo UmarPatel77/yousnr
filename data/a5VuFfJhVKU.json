@@ -810,5 +810,327 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-02T19:27:49+00:00"
+ "added": "2026-12-02T19:27:49+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-02T14:27:50",
+  "lines": {
+   "7": [
+    [
+     "Assuming LLMs have a good enough model of Skyler's thinking, and after some",
+     null
+    ],
+    [
+     "scene setting,",
+     "scene-setting,"
+    ],
+    [
+     "she indeed says \"I believe you\" after that total nonsense.",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "To understand how they work, let's do a quick recap on how",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "language model is trained.",
+     null
+    ]
+   ],
+   "23": [
+    [
+     "PEZ, which stands for \"Prompts made",
+     null
+    ],
+    [
+     "Easy\",",
+     "EaZy\","
+    ],
+    [
+     "uses the same machinery. But this time, the gradients don't update the weights.",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "But here's",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "problem. The changed embeddings no longer correspond to the text tokens.",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "At this point, all the embeddings are compared to all the entries in the embedding matrix and",
+     null
+    ],
+    [
+     "snap",
+     "snapped"
+    ],
+    [
+     "to the most similar token, using cosine similarity.",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "It lets you get to a pretty good input candidate fast, but since the soft tokens always need to snap to real tokens that might not be very close to them, PEZ sometimes fails to get",
+     null
+    ],
+    [
+     "",
+     "to"
+    ],
+    [
+     "a strong enough attack input.",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "That's what happened when I tried to elicit an iconic line from the show using the same",
+     null
+    ],
+    [
+     "scene setting",
+     "scene-setting"
+    ],
+    [
+     "prompt. I f***ed Ted.",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "I",
+     null
+    ],
+    [
+     "combine",
+     "combined"
+    ],
+    [
+     "the two to get an approximate solution first with PEZ, then push it over the log probability target with GCG.",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "Fast,",
+     null
+    ],
+    [
+     "Jeff-style",
+     "Jev-style"
+    ],
+    [
+     "models gain popularity for exactly the kind of decisions discussed here.",
+     null
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 292.2,
+  "usd": 0.0211,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:36",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:02",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:18",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:28",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:11",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "5:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:03",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:18",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:10",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:23",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "8:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:52",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "11:53",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:57",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "13:39",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:44",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:08",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:00",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "15:37",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "15:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }

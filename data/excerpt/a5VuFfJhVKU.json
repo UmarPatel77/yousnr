@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-02T19:28:13+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "some combination of words",
+   "t": 26.0,
+   "line": 3
+  },
+  {
+   "text": "PEZ and GCG",
+   "t": 136.8,
+   "line": 13
+  },
+  {
+   "text": "\"Prompts made Easy\"",
+   "t": 209.6,
+   "line": 23
+  },
+  {
+   "text": "soft tokens",
+   "t": 291.7,
+   "line": 34
+  },
+  {
+   "text": "Greedy Coordinate Gradient",
+   "t": 422.8,
+   "line": 52
+  },
+  {
+   "text": "did not distinguish between data and instructions",
+   "t": 534.7,
+   "line": 66
+  },
+  {
+   "text": "Extraordinary claims require extraordinary attack suffix length",
+   "t": 667.0,
+   "line": 84
+  },
+  {
+   "text": "the job description itself stops mattering",
+   "t": 692.6,
+   "line": 87
+  },
+  {
+   "text": "Tokenization is injective but not surjective",
+   "t": 755.0,
+   "line": 96
+  },
+  {
+   "text": "AutoDAN or COLD",
+   "t": 903.5,
+   "line": 117
+  },
+  {
+   "text": "anti-anthropomorphization",
+   "t": 950.2,
+   "line": 123
+  },
+  {
+   "text": "spits out the target output without skipping a beat",
+   "t": 955.0,
+   "line": 124
+  }
+ ],
+ "cost": 0.01478,
+ "dropped": 0
+}
