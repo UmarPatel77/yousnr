@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-02T21:41:02+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I had a best friend for 15 years",
+   "t": 7.3,
+   "line": 0
+  },
+  {
+   "text": "Like one example was about dropshipping",
+   "t": 128.1,
+   "line": 16
+  },
+  {
+   "text": "a conversation with a third person that wasn't even there",
+   "t": 341.2,
+   "line": 43
+  },
+  {
+   "text": "Life sucks. Everything sucks. Let's try and get some money instead.\"",
+   "t": 366.0,
+   "line": 47
+  },
+  {
+   "text": "giant metal rods",
+   "t": 676.3,
+   "line": 88
+  },
+  {
+   "text": "sound incredibly confident while working with incredibly incomplete information",
+   "t": 809.0,
+   "line": 105
+  },
+  {
+   "text": "\"Am I the asshole on Reddit?\"",
+   "t": 833.7,
+   "line": 108
+  },
+  {
+   "text": "conversational AI is poison",
+   "t": 858.8,
+   "line": 112
+  }
+ ],
+ "cost": 0.01671,
+ "dropped": 1
+}

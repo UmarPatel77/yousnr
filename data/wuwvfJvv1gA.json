@@ -763,5 +763,379 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-02T21:40:37+00:00"
+ "added": "2026-12-02T21:40:37+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-02T16:40:37",
+  "lines": {
+   "32": [
+    [
+     "that. I",
+     null
+    ],
+    [
+     "hope",
+     "hoped"
+    ],
+    [
+     "that it would have been like a fresh start that he needed that she would, you know, be like his emotional support and everything and that things would get better for him.",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "have a",
+     null
+    ],
+    [
+     "roadmap",
+     "road map"
+    ],
+    [
+     "to like a successful fork and knife business that's going to make me a millionaire. and he took that conversation to AI and uh you know",
+     null
+    ]
+   ],
+   "42": [
+    [
+     "stuff.",
+     null
+    ],
+    [
+     "I'd",
+     "Now, I've"
+    ],
+    [
+     "known this person for 15 years. Like, we grew up together. And now, whenever I disagreed with him, he would consult a chatbot and send me its",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "his mouth and that I was the only one that he could talk to about these things and that he didn't know what he would do without me.",
+     null
+    ],
+    [
+     "Now",
+     "And"
+    ],
+    [
+     "if you've ever been in this situation where someone like",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "that, you know, I was I was at my computer",
+     null
+    ],
+    [
+     "till",
+     "to"
+    ],
+    [
+     "I could text him back because I don't have a phone. Um, so I was like worried all the time when I was",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "a screenshot from an AI conversation where the AI",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "was saying that it was pretty clear that I was abandoning him and that I am happy and that he isn't",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "I remember telling him to like stop talking to",
+     null
+    ],
+    [
+     "",
+     "you"
+    ],
+    [
+     "AI for like 2 seconds and listen to what I was saying. I don't remember exactly what I told him at that time, but I said something along the",
+     null
+    ]
+   ],
+   "81": [
+    [
+     "play Rocket League here and there together.",
+     null
+    ],
+    [
+     "We",
+     "We'd"
+    ],
+    [
+     "talk about life and like reminisce on the past a little bit. And",
+     null
+    ],
+    [
+     "It",
+     "I"
+    ],
+    [
+     "felt like, you know, I had my friend back for the most part. But after a week",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "found giant metal rods that they used to bang and the resonant frequencies would communicate with aliens like weird",
+     null
+    ],
+    [
+     "shit And he was also dead",
+     "[ __ ]"
+    ]
+   ],
+   "108": [
+    [
+     "has nothing it needs to actually offer anything of value in an interpersonal dispute. It's like these people asking, \"Am I the",
+     null
+    ],
+    [
+     "asshole",
+     "[ __ ]"
+    ],
+    [
+     "on Reddit?\" You know,",
+     null
+    ]
+   ],
+   "112": [
+    [
+     "like some kind of like authoritative verdict. I genuinely think conversational AI is poison, and it's only",
+     null
+    ],
+    [
+     "use is",
+     "uses"
+    ],
+    [
+     "to take advantage of",
+     null
+    ]
+   ],
+   "113": [
+    [
+     "vulnerable people. And I think we'll see many lawsuits in the future around exactly that. If you use AI to like answer to your",
+     null
+    ],
+    [
+     "texts",
+     "text"
+    ],
+    [
+     "or your emails or",
+     null
+    ]
+   ],
+   "115": [
+    [
+     "enough in the conversation to give your own opinions. Look, I don't know if",
+     null
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "you know my friendship with him could have been saved if AI had never entered",
+     null
+    ]
+   ]
+  },
+  "fixes": 14,
+  "checked_seconds": 261.6,
+  "usd": 0.0189,
+  "version": 3,
+  "flagged": [
+   [
+    "1:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:03",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "5:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:28",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "6:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:59",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:37",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "9:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:16",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "12:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "13:47",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:23",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:31",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }
