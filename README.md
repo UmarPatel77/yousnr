@@ -235,7 +235,16 @@ Each improvement to the checking rules gets a version (v1 first check, v2 restor
 `python yousnr.py upgrade --dry-run` shows how many videos need what, and the estimated cost. `python yousnr.py upgrade [--limit N]` runs them now.
 
 ### No music videos
-Videos YouTube flags as music (official music videos and songs), videos in the "Music" category, and auto-generated "- Topic" artist channels are skipped before anything is fetched. Visitors see "Music videos aren't on YouSNR", and the server remembers that for 30 days. `add --allow-music` overrides it for one video.
+YouSNR is for talking, so songs are skipped. Visitors see "Music videos aren't on YouSNR", the server remembers it for 30 days, and `add --allow-music` overrides it for one video.
+- **Skipped straight away:** official music videos, songs ("Art Tracks") and auto-generated "- Topic" artist channels. YouTube's flag is certain for these.
+- **Decided by the transcript:** videos in the "Music" category, other videos YouTube Music knows, and videos that credit a song. These are also where session breakdowns, interviews, lessons and reactions on music channels live, so their transcript is fetched and read (`song_like`). It counts as a song when it has:
+  - hardly any words (an instrumental);
+  - mostly sung lines (♪);
+  - a chorus: runs of five words that come back 40+ words later make up 15% of it, or 6% for a video under 8 minutes whose title doesn't say it's talk (talk on the site stays under 4%; captions that write each line twice don't count);
+  - a song's title ("Official Audio", "Lyrics", "ft.", "Remix" …) on a video under 12 minutes, unless the title says it's talk ("Breakdown", "Session", "Interview", "Tutorial" …).
+- **Podcasts YouTube Music flags** are talk, and kept.
+
+Videos skipped under older music rules (`MUSIC_RULES`) get looked at again the next time someone asks for them.
 
 ### Where the text comes from
 

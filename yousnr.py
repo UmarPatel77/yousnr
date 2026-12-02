@@ -431,18 +431,84 @@ class MusicVideo(Exception):
     pass
 
 
-def is_music(meta):
-    """YouTube's own music flag (official music videos, songs/'Art Tracks'), or the uploader's 'Music' category."""
-    return bool(meta.get("music_type")) or (meta.get("category") or "").lower() == "music" \
-        or (meta.get("channel") or "").endswith(" - Topic")
+# ---- Music: YouSNR is for talking ------------------------------------------------------------------------
+# YouTube's labels only hint. Two settle it: an official music video or a song's "Art Track" (and the "- Topic"
+# channels those live on). The others (the uploader's Music category, a video YouTube Music knows, a video that
+# credits a song) also cover session breakdowns, interviews, lessons and reactions on music channels, so for
+# those the transcript decides: a song's is [Music] tags, sung lines and a chorus that repeats word for word.
+MUSIC_RULES = 2              # bump when these change: videos skipped under older rules are looked at again
+SURE_MUSIC = {"MUSIC_VIDEO_TYPE_ATV", "MUSIC_VIDEO_TYPE_OMV"}
+TALK_TITLE = re.compile(
+    r"\b(break(s|ing)?[ -]?down|tutorial|interview|podcast|explain(s|ed|ing)?|how (i|to|we|he|she|they)|making of|"
+    r"behind the|session|lessons?|masterclass|master class|reacts?|reaction|review|analysis|talks?|q ?& ?a|vlog|"
+    r"documentary|commentary|deep dive|walk-?through|studio tour|in the studio|producer|production|mixing|mastering|"
+    r"sound design|tips|teardown|story of|recreat(e|ing)|remake|from scratch|workflow|discuss(es|ing|ion)?)\b", re.I)
+SONG_TITLE = re.compile(
+    r"official (music )?(video|audio)|lyrics?\b|visuali[sz]er|[(\[](audio|lyric|lyrics)[)\]]|music video|"
+    r"\bft\.|\bfeat\.|\bprod\. ?by\b|\bremix\b|\bcover\b|\blive (at|from|in)\b|\bacoustic\b", re.I)
+_SOUND_LINE = re.compile(r"^\W*[\[(][^\])]{0,40}[\])]\W*$")   # a line that's only [Music], (applause) ...
 
 
-def music_why(meta):
-    if meta.get("music_type"):
-        return f"YouTube flags it as {meta['music_type']}"
+def music_hint(meta):
+    """What YouTube's data says about music: (why, sure). sure: skip without looking. (None, False): nothing."""
+    mt = meta.get("music_type") or ""
+    if mt in SURE_MUSIC:
+        return f"YouTube flags it as {mt}", True
+    if (meta.get("channel") or "").endswith(" - Topic"):
+        return "a '- Topic' music channel", True
+    if mt and "PODCAST" not in mt:                     # podcasts on YouTube Music are flagged too: those are talk
+        return f"YouTube flags it as {mt}", False
     if (meta.get("category") or "").lower() == "music":
-        return "category: Music"
-    return "a '- Topic' music channel"
+        return "category: Music", False
+    return None, False
+
+
+def song_like(meta, segs):
+    """Does this transcript read like a song rather than someone talking? Why, or None for talk."""
+    lines = [(s.get("text") or "").strip() for s in segs or []]
+    lines = [x for x in lines if x]
+    said = [x for x in lines if not _SOUND_LINE.match(x)]
+    words = re.findall(r"[^\W_]+(?:'[^\W_]+)?", " ".join(said).replace("♪", " ").lower())
+    dur = float(meta.get("duration") or 0) or ((segs[-1].get("start") or 0) + (segs[-1].get("dur") or 0) if segs else 0)
+    minutes = max(dur / 60, 0.5)
+    if len(words) / minutes < 25:
+        return f"hardly any words ({len(words)} in {minutes:.0f} min)"
+    if sum("♪" in x for x in lines) >= 0.25 * len(lines):
+        return "sung lines (♪)"
+    # A chorus comes back after a verse: count runs of 5 words heard before, 40+ words earlier. (Captions that
+    # write each line twice, and chants, repeat straight away, so they don't count.)
+    last, back = {}, 0
+    for i in range(len(words) - 4):
+        g = " ".join(words[i:i + 5])
+        if g in last and i - last[g] >= 40:
+            back += 1
+        last[g] = i
+    repeat = back / max(1, len(words) - 4)
+    if repeat >= 0.15:                                 # talk: under 4% (the site's 61 videos, Dec 2026)
+        return f"a chorus: {repeat:.0%} of it repeats"
+    title = meta.get("title") or ""
+    if TALK_TITLE.search(title):
+        return None
+    if SONG_TITLE.search(title) and minutes <= 12:
+        return "a song's title"
+    if repeat >= 0.06 and minutes <= 8:
+        return f"short, and {repeat:.0%} of it repeats"
+    return None
+
+
+def music_check(meta, segs=None):
+    """Raise MusicVideo for a song. Without segs, only the sure signs count (it's checked again with them)."""
+    why, sure = music_hint(meta)
+    if not why:
+        return
+    if sure:
+        raise MusicVideo(f"music video, skipped ({why})")
+    if segs is None:
+        return
+    song = song_like(meta, segs)
+    if song:
+        raise MusicVideo(f"music video, skipped ({why}; {song})")
+    print(f"  {why}, but it's someone talking, so it's kept")
 
 
 def get_transcript(vid, lang="en", browser=True, show=False, player=False, allow_music=False):
@@ -462,8 +528,8 @@ def get_transcript(vid, lang="en", browser=True, show=False, player=False, allow
 
 
 def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
-    if not allow_music and is_music(meta):
-        raise MusicVideo(f"music video, skipped ({music_why(meta)})")
+    if not allow_music:
+        music_check(meta)                      # official music videos and songs: no need to look further
     chapters, segs, track = [], None, None
     if browser:
         for attempt in ((False,) if show else (True, False)):
@@ -526,8 +592,8 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
         for k, v in seen.items():
             if v and not meta.get(k):
                 meta[k] = v
-        if not allow_music and is_music(meta):
-            raise MusicVideo(f"music video, skipped ({music_why(meta)})")
+    if not allow_music:
+        music_check(meta, segs)                # a Music-category video: the transcript decides
     d = meta
     d["description"] = (d.get("description") or "")[:5000]
     if chapters:
@@ -1950,6 +2016,8 @@ class Fetcher:
                 limit = miss.get("retry") or {"music": 30 * 86400, "no_captions": NO_CAPTIONS_RETRY,
                                               "not_loaded": NOT_LOADED_RETRY}.get(
                     miss.get("reason"), MISSING_RETRY)
+                if miss.get("reason") == "music" and miss.get("rules", 1) < MUSIC_RULES:
+                    limit = 0                            # skipped under older music rules: look again
                 if time.time() - miss.get("at", 0) < limit:
                     return 404, "application/json", json.dumps({"error": miss["reason"]}), time.time() - t0
             if time.time() < self.cooldown_until:
@@ -2012,6 +2080,8 @@ class Fetcher:
                     print(f"  {vid}: {reason} ({name}: {msg.splitlines()[0][:150] if msg else ''}); "
                           f"will check again in {retry // 60} min")
                     self.missing[vid] = {"reason": reason, "at": time.time(), "retry": retry}
+                    if reason == "music":
+                        self.missing[vid]["rules"] = MUSIC_RULES
                     write_atomic(MISSING, json.dumps(self.missing))
                     try:
                         self.missing_mtime = MISSING.stat().st_mtime
