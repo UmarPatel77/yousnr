@@ -131,5 +131,31 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-02T17:30:34+00:00"
+ "added": "2026-12-02T17:30:34+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-02T12:30:34",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 16.4,
+  "usd": 0.0012,
+  "version": 3,
+  "flagged": [
+   [
+    "0:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:48",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

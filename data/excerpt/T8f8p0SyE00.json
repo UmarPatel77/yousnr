@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-02T17:30:46+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "\"Still Life\" by Kane Parsons",
+   "t": 15.3,
+   "line": 1
+  },
+  {
+   "text": "I forgot to save!!!",
+   "t": 37.1,
+   "line": 4
+  },
+  {
+   "text": "the worst best thing to ever happen to me",
+   "t": 46.5,
+   "line": 5
+  },
+  {
+   "text": "ballooned into a full orchestral piece",
+   "t": 52.0,
+   "line": 6
+  },
+  {
+   "text": "It was about yearning",
+   "t": 64.0,
+   "line": 8
+  },
+  {
+   "text": "'fork found in kitchen' ahh statement",
+   "t": 116.2,
+   "line": 15
+  },
+  {
+   "text": "You literally just have to be you",
+   "t": 124.9,
+   "line": 16
+  },
+  {
+   "text": "otherwise I'm baked.)",
+   "t": 138.7,
+   "line": 18
+  }
+ ],
+ "cost": 0.00646,
+ "dropped": 1
+}
