@@ -203,7 +203,15 @@ What works through WARP (Oct 2026): the transcript panel in the browser, and yt-
 
 On the server, `yousnr` is a shortcut for `python yousnr.py` (with the right Python). `yousnr status | stop | start | check-youtube` work as on Windows; the log is `~/yousnr/yousnr.log`.
 
-**Updates:** apply the zip on the laptop and push as usual, then run `bash ~/yousnr/deploy/update.sh` on the server (from PowerShell: `ssh yousnr "bash ~/yousnr/deploy/update.sh"`). It also updates Playwright and its Chromium, yt-dlp and the other packages to their newest versions, so run it now and then even without a code change. If a step fails, it turns YouSNR back on anyway.
+**Updates deploy themselves.** Merge a change into `main` on GitHub, from a pull request or a push, and about 2 minutes later the server updates itself.
+- **How:** a timer (`yousnr-autodeploy.timer`) runs `deploy/autodeploy.sh` every 2 minutes. When `main` has new code, not just the transcripts and pages the server pushes itself, it runs `deploy/update.sh`.
+- **What `update.sh` does:** turns YouSNR off (it finishes what it's doing), pulls, updates Playwright and its Chromium, yt-dlp and the other packages, rebuilds and publishes the pages, and turns YouSNR back on, even if a step fails.
+- **If an update fails,** that version isn't retried; the next one is.
+- **Pause:** `touch ~/yousnr/.hold`. Resume: `rm ~/yousnr/.hold`.
+- **See what it did:** `journalctl -u yousnr-autodeploy -n 50`. `yousnr status` shows whether it's on.
+- **By hand:** `ssh yousnr "bash ~/yousnr/deploy/update.sh"` does the same thing, and only one update runs at a time. Running it now and then picks up new Playwright and yt-dlp versions even without a code change.
+- **The timer** is set up by `deploy/autodeploy-install.sh`, which `update.sh` runs every time.
+- **Anyone who can merge into `main` can change what the server runs,** so keep two-factor login on the GitHub account.
 
 **Browser sandbox.** Chromium's sandbox keeps a web page that exploits a browser bug shut away from the server's files and keys (API keys, deploy key, tunnel token). Playwright turns it off unless asked; YouSNR asks. On Ubuntu 23.10+ Playwright's own Chromium also needs an AppArmor rule before it can sandbox itself: `bash ~/yousnr/deploy/browser-sandbox.sh` adds it and tests it (setup and updates run it for you). `yousnr status` shows `browser sandbox: on` or `OFF` and why; the log shows `opened chromium, sandboxed`. `YOUSNR_BROWSER_SANDBOX` in `~/.config/yousnr.env`: `on` (default: if the sandbox can't start, run without it and warn), `required` (never run without it), `off`. Playwright's Chromium is a pre-release build that can be weeks behind Chrome's security fixes, which is one more reason to keep the sandbox on. The browser only ever opens youtube.com watch pages for 11-character video IDs.
 

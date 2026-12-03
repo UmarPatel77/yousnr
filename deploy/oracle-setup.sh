@@ -167,6 +167,8 @@ TimeoutStopSec=200
 WantedBy=multi-user.target
 EOF
 sudo systemctl daemon-reload
+# Auto-deploy: merging into main on GitHub updates the server by itself (deploy/autodeploy.sh)
+bash "$APP/deploy/autodeploy-install.sh" || warn "couldn't set up auto-deploy; deploy/update.sh tries again"
 # A handy alias: `yousnr status` instead of the full path
 grep -q "alias yousnr=" "$HOME/.bashrc" || echo "alias yousnr='cd $APP && $PY $APP/yousnr.py'" >> "$HOME/.bashrc"
 
