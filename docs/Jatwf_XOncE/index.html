@@ -31,12 +31,25 @@ a{color:inherit;text-decoration:none}
 .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
 .brand{font-size:20px;letter-spacing:-.3px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
 .tag{color:var(--mute);font-size:12px}
-.meterbox{margin:0 auto;display:flex;flex-direction:column;align-items:flex-start;gap:3px}
-.meters{display:grid;grid-template-columns:auto auto;gap:1px 14px;font-size:11px;line-height:15px;color:var(--mute)}
+.meterbox{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
+.meters{display:grid;grid-template-columns:auto auto;gap:5px 18px;font-size:11px;line-height:15px;color:var(--mute)}
+.meters.three{grid-template-columns:auto auto auto}.meters[hidden]{display:none}
+.meters .meter{display:block;white-space:nowrap;background:none;color:inherit;border:0;border-radius:4px;padding:0;margin:0;font:inherit;text-align:left;cursor:pointer}
+.meters .meter b{color:var(--fg);font-weight:600}.meters .meter.low b{color:#e5484d}
+.meters .meter .sub{display:block;white-space:normal;font-size:10.5px;line-height:14px}
+.meters .meter:hover .name,.meters .meter:focus-visible .name{text-decoration:underline dotted;text-underline-offset:2px}
+.meters .meter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .support{font-size:11px;line-height:15px;color:var(--mute)}.support a{color:var(--accent);text-decoration:none}
 .support a:hover{text-decoration:underline}.support.low .lead{color:#e5484d}
-.meters.three{grid-template-columns:auto auto auto}.meters[hidden]{display:none}.meter{white-space:nowrap;cursor:help}.meter b{color:var(--fg);font-weight:600}
-.meter.low b{color:#e5484d}
+.support .mitog{background:none;border:0;border-radius:0;padding:0;margin:0;font:inherit;color:var(--accent);cursor:pointer}
+.support .mitog:hover{text-decoration:underline}
+.meterinfo{max-width:540px;margin:4px 0 2px;padding:2px 0 2px 10px;border-left:2px solid var(--line);font-size:11.5px;line-height:16px;color:var(--mute)}
+.meterinfo[hidden]{display:none}
+.meterinfo h4{margin:7px 0 1px;font:600 11.5px/16px Roboto,Arial,sans-serif;color:var(--fg)}
+.meterinfo h4:first-child{margin-top:0}.meterinfo h4 a{font-weight:400;color:var(--accent);margin-left:6px}
+.meterinfo .mi-note{margin-top:7px;font-size:10.5px}
+@media (max-width:520px){.meterbox{width:100%}.meters,.meters.three{width:100%;grid-template-columns:1fr 1fr}.meterinfo{max-width:none}}
+.top .meterbox{margin:0 auto}
 .vid{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
 .vid img{width:168px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--chip)}
 .vid h1{font-size:18px;line-height:26px;margin:0 0 4px;font-weight:700}
@@ -113,12 +126,12 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 .pg a.go{display:inline-block;text-decoration:none}
 .pgself{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}
 .pg .go{border:0;background:var(--chip-on);color:var(--chip-on-fg);font:500 13px Roboto,Arial,sans-serif;padding:7px 14px;border-radius:18px;cursor:pointer;margin-top:4px}
-@media (max-width:520px){.top{flex-wrap:wrap}.meterbox{order:3;width:100%;margin:6px 0 0}.meters,.meters.three{width:100%;grid-template-columns:1fr 1fr}.vid{flex-direction:column}.vid img{width:100%}.tools{margin-left:0;width:100%}}
+@media (max-width:520px){.top{flex-wrap:wrap}.top .meterbox{order:3;width:100%;margin:6px 0 0}.vid{flex-direction:column}.vid img{width:100%}.tools{margin-left:0;width:100%}}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span></div></div><span class="tag">All signal, no noise</span></div>
+  <div class="top"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div><span class="tag">All signal, no noise</span></div>
 
   <div class="vid">
     <img src="https://i.ytimg.com/vi/Jatwf_XOncE/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
@@ -449,20 +462,49 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     pgb.setAttribute('aria-pressed',on);pg.classList.toggle('hidden',!on);
     if(on&&!pg.innerHTML)(pgd?pgCard(pgd):pgOffer());
   };
-  // Header: what's left for each paid service, live from the server (hidden if it's offline)
-  (function(){
-    var m=document.getElementById('meters');if(!m)return;
-    fetch(api+'/api/meters').then(function(r){return r.ok?r.json():null}).then(function(j){
-      if(!j||!j.tiles||!j.tiles.length)return;
-      m.innerHTML=j.tiles.map(function(t){
-        return '<div class="meter'+(t.low?' low':'')+'" title="'+esc(t.note||'')+'">'+esc(t.name)+' <b>'+esc(t.text)+'</b></div>';
-      }).join('');
-      m.hidden=false;m.classList.toggle('three',j.tiles.length===3);   // three tiles: one row, not 2+1
-      if(j.tiles.some(function(t){return t.low})){       // something's nearly out: say so
-        var s=document.getElementById('support');s.classList.add('low');s.querySelector('.lead').textContent='♥ Running low. Help keep these topped up:';
-      }
-    }).catch(function(){});
-  })();
+// What's left for each paid service, live from the server (all hidden if it's offline). Each tile: what's left
+// in dollars, then in the service's own unit and when it refills. A tile, or "What these mean", opens the details:
+// how each service charges, this month's use, and how YouSNR's caps and the accounts refill. They sit in the
+// page header, so they scroll away with it, and close once they're out of sight. Refreshed every minute.
+(function(){
+  var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
+  var m=document.getElementById('meters'),info=document.getElementById('meterinfo'),tog=document.getElementById('mitog');
+  if(!m||!info)return;
+  var btn=tog&&tog.querySelector('button'),box=m.parentNode;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function setOpen(on){
+    info.hidden=!on;
+    if(btn){btn.setAttribute('aria-expanded',on);btn.textContent=on?'Hide details ▴':'What these mean ▾'}
+    m.querySelectorAll('.meter').forEach(function(b){b.setAttribute('aria-expanded',on)});
+  }
+  function draw(j){
+    var open=!info.hidden;
+    m.innerHTML=j.tiles.map(function(t){
+      return '<button type="button" class="meter'+(t.low?' low':'')+'" title="'+esc(t.note||'')+'" aria-controls="meterinfo" aria-expanded="'+open+'">'+
+        '<span class="name">'+esc(t.name)+'</span> <b>'+esc(t.text)+'</b>'+(t.sub?'<span class="sub">'+esc(t.sub)+'</span>':'')+'</button>';
+    }).join('');
+    m.hidden=false;m.classList.toggle('three',j.tiles.length===3);   // three tiles: one row, not 2+1
+    var d=j.details||[];
+    info.innerHTML=d.map(function(s){
+      return '<h4>'+esc(s.name)+(s.link?'<a href="'+esc(s.link)+'" target="_blank" rel="noopener">price list ↗</a>':'')+'</h4>'+
+        s.lines.map(function(l){return '<div>'+esc(l)+'</div>'}).join('');
+    }).join('')+(j.footnote?'<div class="mi-note">'+esc(j.footnote)+'</div>':'');
+    if(tog)tog.hidden=!d.length;
+    var low=j.tiles.some(function(t){return t.low}),s=document.getElementById('support');
+    if(s){s.classList.toggle('low',low);s.querySelector('.lead').textContent=low?'♥ Running low. Help keep these topped up:':'♥ Keep these topped up:'}
+  }
+  function load(){
+    fetch(api+'/api/meters').then(function(r){return r.ok?r.json():null})
+      .then(function(j){if(j&&j.tiles&&j.tiles.length)draw(j)}).catch(function(){});
+  }
+  m.addEventListener('click',function(e){if(e.target.closest('.meter'))setOpen(info.hidden)});
+  if(btn)btn.addEventListener('click',function(){setOpen(info.hidden)});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){   // scrolled out of sight: close
+    if(!es[0].isIntersecting&&!info.hidden)setOpen(false);
+  }).observe(box);
+  load();
+  setInterval(function(){if(document.visibilityState==='visible')load()},60000);
+})();
   // Video frames: click a line or paragraph to see what the video looked like then (YouTube's own preview
   // frames, a few seconds apart); the big one is the frame that stands out most in that stretch, like a slide
   // that's only up for a second. Double-click a line to watch it on YouTube.
