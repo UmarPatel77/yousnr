@@ -276,8 +276,11 @@ def make(vid, quiet=False):
         raise RuntimeError("no ANTHROPIC_API_KEY")
     d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
     lines = lines_of(d)
-    if sum(len(t.split()) for *_, t in lines) < 8:
-        raise RuntimeError("too short")
+    words = sum(len(t.split()) for *_, t in lines)
+    if words < 8:                                # nothing to excerpt; remember it, or it's tried every few minutes
+        why = f"too short ({words} word{'s' * (words != 1)})"
+        _write(EX_DIR / f"{vid}.json", json.dumps({"made": _now(), "v": VERSION, "fragments": [], "failed": why}))
+        raise RuntimeError(why)
     if spent() + estimate(lines, st) > st["budget"] + 1e-9:
         raise BudgetUsed(f"this month's ${st['budget']:.2f} is used up")
     try:
