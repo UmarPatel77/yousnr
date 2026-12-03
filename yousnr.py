@@ -1634,6 +1634,8 @@ def render_page(d):
                .replace("{{PGSEL}}", pangram_pick_json(d) if (pangram_settings()["key"] or pg) else "null")
                .replace("{{CUT}}", excerpt.html(vid, e))
                .replace("{{DONATE}}", donate_links())
+               .replace("{{METERS_CSS}}", meters_part("css"))
+               .replace("{{METERS_JS}}", meters_part("js"))
                .replace("{{FRAMES}}", frames.page_json(vid))
                .replace("{{ADDED}}", e(d.get("added") or ""))
                .replace("{{PANGRAM}}", json.dumps(pg, ensure_ascii=False).replace("</", "<\\/"))
@@ -1750,7 +1752,8 @@ def write_indexes(index=None):
     index = _load_index() if index is None else index
     items = sorted(({"id": k, **v} for k, v in index.items()), key=lambda d: d.get("added") or "", reverse=True)
     DOCS.mkdir(exist_ok=True)
-    home = (TEMPLATES / "home.html").read_text(encoding="utf-8").replace("{{DONATE}}", donate_links())   # no public list of past videos
+    home = (TEMPLATES / "home.html").read_text(encoding="utf-8").replace("{{DONATE}}", donate_links()) \
+        .replace("{{METERS_CSS}}", meters_part("css")).replace("{{METERS_JS}}", meters_part("js"))   # no public list of past videos
     (DOCS / "index.html").write_text(home, encoding="utf-8")
     (DOCS / "404.html").write_text((TEMPLATES / "404.html").read_text(encoding="utf-8"), encoding="utf-8")
     (DOCS / "CNAME").write_text("yousnr.com\n", encoding="utf-8")
@@ -2964,6 +2967,11 @@ DONATE = [("Buy Me a Coffee", "https://buymeacoffee.com/umarhq"),
           ("GitHub Sponsors", "https://github.com/sponsors/UmarPatel77")]
 
 
+def meters_part(kind):
+    """The header's paid-service tiles, shared by every page: templates/meters.css or meters.js."""
+    return (TEMPLATES / f"meters.{kind}").read_text(encoding="utf-8").strip()
+
+
 def donate_links():
     return " \u00b7 ".join(f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(n)}</a>' for n, u in DONATE)
 
@@ -3027,9 +3035,16 @@ def _account_left(service, spent_now):
     return max(0.0, amount - (spent_now - float(cur.get("spent_then", 0)))), amount, cur.get("set", "")[:10]
 
 
+PRICE_PAGES = {"elevenlabs": "https://elevenlabs.io/pricing/api", "assemblyai": "https://www.assemblyai.com/pricing",
+               "pangram": "https://www.pangram.com/pricing?category=developers"}
+
+
 def meters():
-    """The tiles in the page header: what's left for each paid service. Not Claude: YouSNR can only estimate its
-    spending there from token counts, which drift from the real bill (`yousnr balances` still shows the estimate)."""
+    """What's left for each paid service, for the page header. tiles: one line each (what's left, in dollars)
+    plus a second in the service's own unit and when it refills. details (behind "What these mean"): how each
+    service charges, what YouSNR used this month, and how YouSNR's caps and the accounts themselves refill.
+    Not Claude: YouSNR can only estimate its spending there from token counts, which drift from the real bill
+    (`yousnr balances` still shows the estimate)."""
     def money(x):
         return f"${x:,.2f}" if x < 100 else f"${x:,.0f}"
 
@@ -3039,45 +3054,92 @@ def meters():
     def short(n):
         return f"{n / 1000:.1f}k".replace(".0k", "k") if n >= 1000 else str(n)
 
+    def hours(h):
+        if h < 1:
+            return f"{max(0, round(h * 60))} min"
+        return f"{h:.1f} h" if h < 10 else f"{h:,.0f} h"
+
+    def day(d):
+        return f"{d:%b} {d.day}"
+
+    today = datetime.date.today()
+    first = datetime.date(today.year + (today.month == 12), today.month % 12 + 1, 1)   # YouSNR's caps reset then
     spent = _lifetime_spent()
-    tiles = []
-    word_cap = acc.settings()["budget"] if acc is not None else 0
-    word_left = max(0.0, word_cap - (acc.spent_this_month() if acc is not None else 0))
+    tiles, details, extra = [], [], []
 
-    def tile(name, left, total, text, note):
-        tiles.append({"name": name, "text": text, "note": note, "low": bool(total) and left / total < 0.15})
+    def tile(name, left, total, text, sub, note, into=tiles):
+        into.append({"name": name, "text": text, "sub": sub, "note": note,
+                     "low": bool(total) and left / total < 0.15})
 
-    shared = False                             # the word-check budget, shown once for the services without their own
-    for svc, name in (("elevenlabs", "ElevenLabs"), ("assemblyai", "AssemblyAI")):
-        if not (os.environ.get(f"{svc.upper()}_API_KEY") or "").strip():
-            continue
-        el = _elevenlabs_account() if svc == "elevenlabs" else None
-        acct = _account_left(svc, spent[svc])
-        if el:
-            left, limit, reset = el
-            when = (", resets " + time.strftime("%b %d", time.localtime(int(reset)))) if reset else ""
-            tile(name, left, limit, f"{short(left)}/{short(limit)} cr",
-                 f"{name} account: {left:,} of {limit:,} credits left{when}")
-        elif acct:
-            left, amount, since = acct
-            tile(name, left, amount, f"{money(left)}/{whole(amount)}",
-                 f"{name} account: about {money(left)} of {whole(amount)} left (YouSNR's own tally since {since})")
-        elif not shared:
-            shared = True
-            tile("Word checks", word_left, word_cap, f"{money(word_left)}/{whole(word_cap)}",
-                 f"Word checks (re-listening to unclear words with ElevenLabs and AssemblyAI): "
-                 f"{money(word_left)} of this month's {whole(word_cap)} left")
+    engines = [e for e in ("elevenlabs", "assemblyai") if (os.environ.get(f"{e.upper()}_API_KEY") or "").strip()]
+    if engines and acc is not None:
+        cap = acc.settings()["budget"]
+        month = acc.this_month()
+        left = max(0.0, cap - float(month.get("usd", 0)))
+        rate = sum(acc.PRICE_PER_HOUR[e] for e in engines)     # every unclear stretch goes to each of them
+        tile("Word checks", left, cap, f"{money(left)}/{whole(cap)}", f"≈ {hours(left / rate)} of audio · resets {day(first)}",
+             f"Word checks: {money(left)} of this month's {whole(cap)} left, about {hours(left / rate)} of audio "
+             f"at ${rate:.2f} an hour; resets on the 1st")
+        both = len(engines) > 1
+        details.append({"name": "Word checks", "lines": [
+            f"YouSNR spends at most {whole(cap)} a month re-listening to words YouTube may have misheard: "
+            f"{money(left)} left",
+            (f"Each unclear stretch goes to both services below, so an hour of it costs ${rate:.2f}: " if both else
+             f"An hour of unclear audio costs ${rate:.2f}: ") + f"about {hours(left / rate)} left",
+            f"Resets on the 1st ({day(first)})"]})
+        for e in engines:
+            name, per = {"elevenlabs": "ElevenLabs", "assemblyai": "AssemblyAI"}[e], acc.PRICE_PER_HOUR[e]
+            secs = float((month.get("seconds") or {}).get(e, 0))
+            lines = [f"${per:.2f} per hour of audio: " + " + ".join(f"${p:.2f} {what}" for what, p in acc.PRICES[e])
+                     + (", billed to the second" if e == "assemblyai" else ""),
+                     f"This month: {hours(secs / 3600)} of audio, {money(secs / 3600 * per)}"]
+            if e == "elevenlabs":
+                el = _elevenlabs_account()
+                if el:
+                    a_left, a_limit, reset = el
+                    renews = f", renews {day(datetime.date.fromtimestamp(int(reset)))}" if reset else ""
+                    lines.append(f"Account: {short(a_left)} of {short(a_limit)} credits left{renews}; "
+                                 "unused credits roll over, up to twice the plan")
+                    tile(name, a_left, a_limit, f"{short(a_left)}/{short(a_limit)} cr", renews.lstrip(", ") or "credits",
+                         f"ElevenLabs account: {a_left:,} of {a_limit:,} credits left{renews}", into=extra)
+                else:
+                    lines.append("Account: plan credits renew each month on the plan's billing date; "
+                                 "unused ones roll over, up to twice the plan")
+            else:
+                a = _account_left(e, spent[e])
+                if a:
+                    a_left, amount, since = a
+                    lines.append(f"Account: about {money(a_left)} left (≈ {hours(a_left / per)}); prepaid, "
+                                 "never expires, refills only when topped up")
+                    tile(name, a_left, amount, f"{money(a_left)} left", f"≈ {hours(a_left / per)} · prepaid",
+                         f"AssemblyAI account: about {money(a_left)} left (YouSNR's own tally since {since})", into=extra)
+                else:
+                    lines.append("Account: prepaid; it never expires and refills only when topped up")
+            details.append({"name": name, "lines": lines, "link": PRICE_PAGES[e]})
     pst = pangram_settings()
     if pst["key"]:
         per = -(-pst["words"] // 100) * pst["price"]
-        acct = _account_left("pangram", spent["pangram"])
-        cap_left = max(0.0, pst["budget"] - pangram_spent())
-        left, total = (acct[0], acct[1]) if acct else (cap_left, pst["budget"])
-        checks = int(min(left, cap_left) // per) if per else 0
-        what = (f"Pangram account: about {money(left)} of {whole(total)} left (YouSNR's own tally since {acct[2]})"
-                if acct else f"Pangram checks: {money(left)} of this month's {whole(total)} left")
-        tile("Pangram", left, total, f"{money(left)}/{whole(total)}", f"{what}; about {checks} more checks this month")
-    return {"tiles": tiles[:4]}
+        used = pangram_spent()
+        cap_left = max(0.0, pst["budget"] - used)
+        a = _account_left("pangram", spent["pangram"])
+        usable = min(cap_left, a[0]) if a else cap_left
+        checks = int(usable / per + 1e-9) if per else 0     # (4.80 / 0.20 is 23.999... in floating point)
+        done = round(used / per) if per else 0
+        low_total, low_left = (a[1], a[0]) if a and a[0] / max(a[1], 1e-9) < cap_left / max(pst["budget"], 1e-9) \
+            else (pst["budget"], cap_left)
+        tile("Pangram", low_left, low_total, f"{money(cap_left)}/{whole(pst['budget'])}",
+             f"{checks} check{'s' * (checks != 1)} · resets {day(first)}",
+             f"Pangram checks: {money(cap_left)} of this month's {whole(pst['budget'])} left, about {checks} more "
+             f"at {money(per)} each; resets on the 1st")
+        lines = [f"${pst['price']:.2f} per 100 words; a check sends about {pst['words']} words: {money(per)}",
+                 f"This month: {done} check{'s' * (done != 1)}, {money(used)}",
+                 f"YouSNR's cap: {whole(pst['budget'])} a month, {money(cap_left)} left: {checks} more "
+                 f"check{'s' * (checks != 1)}; resets on the 1st ({day(first)})"]
+        lines.append(f"Account: about {money(a[0])} left; prepaid credits, refilled by buying more (or auto-refill)"
+                     if a else "Account: prepaid credits, refilled by buying more (or auto-refill)")
+        details.append({"name": "Pangram", "lines": lines, "link": PRICE_PAGES["pangram"]})
+    return {"tiles": (tiles + extra)[:4], "details": details,
+            "footnote": "Live from YouSNR's server. Rates are each service's list price."}
 
 
 def _ytdlp_info(vid):

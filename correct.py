@@ -31,8 +31,11 @@ CACHE = ROOT / "cache"
 USAGE = DATA / "_usage.json"
 
 ENGINES = ("elevenlabs", "assemblyai")
-PRICE_PER_HOUR = {"elevenlabs": 0.22 * 1.2,       # Scribe v2 + 20% key-terms surcharge
-                  "assemblyai": 0.21 + 0.05}      # Universal-3.5 Pro + key-terms add-on
+# What each engine charges per hour of audio, in parts, as its price page lists them (checked Dec 2026; the
+# page header shows these too). YouSNR sends key terms (the rare words it's unsure of) to both.
+PRICES = {"elevenlabs": (("Scribe v2", 0.20), ("key terms", 0.05)),           # elevenlabs.io/pricing/api
+          "assemblyai": (("Universal-3.5 Pro", 0.21), ("key terms", 0.05))}   # assemblyai.com/pricing (STT-3.7,
+PRICE_PER_HOUR = {e: round(sum(p for _, p in parts), 4) for e, parts in PRICES.items()}   # its successor: same)
 WEIGHT = {"youtube": 1.0, "captions": 0.7, "assemblyai": 1.0, "elevenlabs": 1.1}
 PAD = 0.6                  # seconds of extra audio around each flagged stretch
 GAP = 1.0                  # seconds of silence between clips in the joined file
@@ -80,6 +83,11 @@ def _load_usage():
 
 def spent_this_month():
     return _load_usage().get(_month(), {}).get("usd", 0.0)
+
+
+def this_month():
+    """This month's word checks: {"usd": spent, "seconds": {engine: seconds of audio}, "videos": n}."""
+    return _load_usage().get(_month(), {})
 
 
 def cost(engine, seconds):
