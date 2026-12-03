@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
-# Run on the server after you push an update from your laptop:
-#   bash ~/yousnr/deploy/update.sh
+# Updates the server to the newest code on GitHub. Auto-deploy (deploy/autodeploy.sh) runs this by itself about
+# 2 minutes after something new is merged into main; you can also run it by hand:
+#   ssh yousnr "bash ~/yousnr/deploy/update.sh"
 # Turns YouSNR off (it finishes what it's doing), gets the new code, updates Playwright and its
 # Chromium, yt-dlp and the other packages to their newest versions, keeps the browser sandbox set up,
 # rebuilds and publishes the pages, and turns YouSNR back on (also if a step fails).
@@ -10,8 +11,13 @@ PY="$HOME/yousnr-venv/bin/python"
 cd "$APP"
 
 if [ "${1:-}" = "--after-pull" ]; then
-  was_on="${2:-}"
+  was_on="${2:-}"                                     # (still holding the lock taken below, across the exec)
 else
+  exec 9>/tmp/yousnr-update.lock                      # one update at a time: by hand or by auto-deploy
+  if ! flock -n 9; then
+    echo "An update is already running; this one isn't needed."
+    exit 0
+  fi
   was_on="$(systemctl is-active yousnr 2>/dev/null || true)"
 fi
 turn_back_on() {
@@ -52,6 +58,8 @@ b = next(x for x in json.loads(f.read_text())["browsers"] if x["name"] == "chrom
 print(f"   Playwright's Chromium: {b['browserVersion']}")
 EOF
 bash "$APP/deploy/browser-sandbox.sh" --no-restart || true
+echo "== auto-deploy"
+bash "$APP/deploy/autodeploy-install.sh" || echo "   !! couldn't set up auto-deploy (see above)"
 
 echo "== rebuilding pages"
 "$PY" yousnr.py build

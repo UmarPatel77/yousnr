@@ -3281,6 +3281,13 @@ def show_status(port=8787, lines=15):
     elif as_service():
         en = subprocess.run(["systemctl", "is-enabled", "yousnr"], capture_output=True, text=True).stdout.strip()
         print(f"  starts when the server starts: {'yes' if en == 'enabled' else 'no'}")
+        timer = subprocess.run(["systemctl", "is-active", "yousnr-autodeploy.timer"],
+                               capture_output=True, text=True).stdout.strip()
+        failed = ROOT / ".deploy-failed"
+        print("  auto-deploy from GitHub: " + ("paused (rm .hold to resume)" if (ROOT / ".hold").exists() else
+              "on (checks every 2 min)" if timer == "active" else "off (run deploy/update.sh once to turn it on)")
+              + (f"; the last update failed ({failed.read_text().strip()[:7]}), see: journalctl -u yousnr-autodeploy"
+                 if failed.exists() else ""))
     if yt_proxy():
         print(f"  YouTube traffic goes through {yt_proxy()}  (check-youtube tests it)")
     try:
