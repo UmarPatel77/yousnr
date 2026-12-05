@@ -1,0 +1,29 @@
+{
+ "made": "2026-12-05T11:09:13+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Wjazd królowej Jadwigi do Krakowa w 1384 r",
+   "t": 53.2,
+   "line": 7
+  },
+  {
+   "text": "Święto dorożkarzy",
+   "t": 90.1,
+   "line": 13
+  },
+  {
+   "text": "Nasuwanie mostu Powstańców Śląskich na podpory",
+   "t": 118.8,
+   "line": 18
+  },
+  {
+   "text": "Stary Kleparz-obwarzanki",
+   "t": 160.4,
+   "line": 25
+  }
+ ],
+ "cost": 0.00912,
+ "dropped": 4
+}

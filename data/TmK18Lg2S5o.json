@@ -197,5 +197,62 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-05T11:08:59+00:00"
+ "added": "2026-12-05T11:08:59+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-05T06:08:59",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 49.6,
+  "usd": 0.0036,
+  "version": 3,
+  "flagged": [
+   [
+    "1:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:51",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:03",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
