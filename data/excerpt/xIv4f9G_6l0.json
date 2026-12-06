@@ -1,0 +1,54 @@
+{
+ "made": "2026-12-06T12:49:20+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "fils de vigneron a eu très tôt le goût du large",
+   "t": 15.7,
+   "line": 2
+  },
+  {
+   "text": "un ketch de 12 mètres",
+   "t": 109.0,
+   "line": 13
+  },
+  {
+   "text": "dans la tempête à moi je ne fais rien",
+   "t": 148.1,
+   "line": 18
+  },
+  {
+   "text": "mets dans mon carré la bouteille de rhum",
+   "t": 154.0,
+   "line": 19
+  },
+  {
+   "text": "à peine devancé par alain gerbault",
+   "t": 165.1,
+   "line": 20
+  },
+  {
+   "text": "il rencontre soeur winston churchill en 1957",
+   "t": 185.6,
+   "line": 24
+  },
+  {
+   "text": "bernard moitessier",
+   "t": 215.8,
+   "line": 26
+  },
+  {
+   "text": "on n'a retrouvé que sa pipe et",
+   "t": 232.2,
+   "line": 28
+  },
+  {
+   "text": "son passeport",
+   "t": 234.0,
+   "line": 29
+  }
+ ],
+ "cost": 0.00883,
+ "dropped": 1
+}
