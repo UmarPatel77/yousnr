@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-06T12:51:46+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "c'est l'enfant du pays il s'appelle jean goût",
+   "t": 11.3,
+   "line": 1
+  },
+  {
+   "text": "record de vitesse parce que mon bateau est très lent",
+   "t": 33.6,
+   "line": 4
+  },
+  {
+   "text": "je n'avais aucun métier je n'ai jamais rien fait de ma vie",
+   "t": 115.5,
+   "line": 15
+  },
+  {
+   "text": "comme plongeur dans une entretien",
+   "t": 121.0,
+   "line": 16
+  },
+  {
+   "text": "j'ai fait naufrage en",
+   "t": 159.2,
+   "line": 20
+  },
+  {
+   "text": "ramasser les poissons volants",
+   "t": 214.3,
+   "line": 28
+  },
+  {
+   "text": "ça c'est mon premier au petit déjeuner",
+   "t": 217.7,
+   "line": 29
+  },
+  {
+   "text": "la solitude ou moins n'existe pas d'abord je parle tout seul",
+   "t": 240.0,
+   "line": 33
+  },
+  {
+   "text": "je n'ai jamais pu reproduire la mère",
+   "t": 344.5,
+   "line": 46
+  },
+  {
+   "text": "j'avais les bouteilles de cognac de vigne",
+   "t": 391.5,
+   "line": 52
+  },
+  {
+   "text": "c'est toi mon vrai papa",
+   "t": 464.0,
+   "line": 63
+  },
+  {
+   "text": "assez fou pour faire un troisième tournoi",
+   "t": 589.3,
+   "line": 80
+  }
+ ],
+ "cost": 0.01363,
+ "dropped": 0
+}
