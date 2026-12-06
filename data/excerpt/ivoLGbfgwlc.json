@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-06T02:36:22+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "On Proofs in Progress by William Thirsten",
+   "t": 12.7,
+   "line": 1
+  },
+  {
+   "text": "setting up a police state within mathematics",
+   "t": 523.7,
+   "line": 68
+  },
+  {
+   "text": "rejected as incompetent traditional mathematicians",
+   "t": 626.5,
+   "line": 81
+  },
+  {
+   "text": "called Outside in",
+   "t": 999.4,
+   "line": 129
+  },
+  {
+   "text": "the death of proof",
+   "t": 1598.3,
+   "line": 210
+  },
+  {
+   "text": "a new toaster that comes with a 16-page manual",
+   "t": 2518.8,
+   "line": 327
+  },
+  {
+   "text": "to avoid embarrassment",
+   "t": 2766.6,
+   "line": 360
+  },
+  {
+   "text": "they go on for a 100 pages",
+   "t": 2955.0,
+   "line": 385
+  },
+  {
+   "text": "Pandora's box has been opened",
+   "t": 3474.9,
+   "line": 452
+  },
+  {
+   "text": "strong communal communal emphasis on theorem credits",
+   "t": 3842.4,
+   "line": 499
+  },
+  {
+   "text": "preposterous to claim that mathematics as we practice it",
+   "t": 4063.2,
+   "line": 528
+  },
+  {
+   "text": "Mathematical politics",
+   "t": 4632.0,
+   "line": 602
+  }
+ ],
+ "cost": 0.05663,
+ "dropped": 1
+}
