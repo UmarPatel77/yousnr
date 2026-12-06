@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-06T05:41:34+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "that's the great thing about splats is you get the reflections",
+   "t": 589.4,
+   "line": 47
+  },
+  {
+   "text": "these leaves would just turn to",
+   "t": 908.8,
+   "line": 86
+  },
+  {
+   "text": "think of your camera as a flashlight",
+   "t": 1314.0,
+   "line": 139
+  },
+  {
+   "text": "at least 20 images per quarter",
+   "t": 1534.4,
+   "line": 168
+  },
+  {
+   "text": "April tags",
+   "t": 2186.5,
+   "line": 251
+  },
+  {
+   "text": "spherical harmonics um are like your view dependent option",
+   "t": 3009.8,
+   "line": 358
+  },
+  {
+   "text": "why is the sky right above my head?",
+   "t": 3060.7,
+   "line": 364
+  },
+  {
+   "text": "please, please, please always check that box, store training context",
+   "t": 3145.9,
+   "line": 376
+  },
+  {
+   "text": "you could train this thing for a month",
+   "t": 3411.9,
+   "line": 410
+  },
+  {
+   "text": "what's better than a green screen?",
+   "t": 3480.5,
+   "line": 418
+  },
+  {
+   "text": "This is the stereo pair method",
+   "t": 4430.3,
+   "line": 540
+  },
+  {
+   "text": "This is like the strafing run technique",
+   "t": 4813.2,
+   "line": 590
+  }
+ ],
+ "cost": 0.07633,
+ "dropped": 4
+}
