@@ -1,0 +1,130 @@
+{
+ "id": "BZV0pGuYnSo",
+ "title": "Près de Béziers, le port de Valras-Plage est en travaux pour s’adapter à l’évolution de la plaisance",
+ "channel": "France TV - ICI Occitanie",
+ "published": "20201028",
+ "description": "Près de Béziers, dans l’Hérault, si le port de Valras-Plage paraît bien vide, c’est parce qu’il est en travaux. En effet, les deux ports de Béziers Méditerranée seront rénovés : un investissement de plus de 7 millions d’euros devrait permettre à la ville d’attirer de nouveaux clients et plaisanciers, en accueillant des bateaux plus imposants. \n\nReportage de Thierry Will, Nicolas Chatail et Pascal Zanibelli.\n\nIntervenant : Serge Hoibian, le directeur adjoint de l’Office de Tourisme de Béziers Méditerranée.\n\nRetrouvez-nous sur :\n\nNotre site web\nhttp://france3-regions.francetvinfo.fr/occitanie/\n\nNotre page Facebook\nhttps://www.facebook.com/France3Occitanie/\n\nNos comptes Twitter\nhttps://twitter.com/France3MidiPy\nhttps://twitter.com/F3Languedoc\n\nNotre Instagram\nhttp://instagram.com/france3occitanie",
+ "chapters": [],
+ "duration": 91,
+ "category": "News & Politics",
+ "storyboard_spec": "https://i.ytimg.com/sb/BZV0pGuYnSo/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgion-X8BQ==|48#27#100#10#10#0#default#rs$AOn4CLA7mQ4xHZydKlNQXtSiKV0Tvjnmjw|80#45#93#10#10#1000#M$M#rs$AOn4CLC1s6o70ItWG5hmtBjIKYviIObv0Q|160#90#93#5#5#1000#M$M#rs$AOn4CLDyxyaPfyDcAhounxlKPJmpp245dA",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 7.0,
+   "text": "pas un bateau mais un vide surprenant pour accueillir les visiteurs à valras là où il y encore quelques jours flotter",
+   "label": "0:00"
+  },
+  {
+   "start": 7.0,
+   "dur": 8.0,
+   "text": "plus d'une centaine de navires barbe désormais des canards une place libérée pour entreprendre de gros travaux de rénovation du port",
+   "label": "0:07"
+  },
+  {
+   "start": 15.0,
+   "dur": 8.0,
+   "text": "créée dans les années 70 il avait besoin de s'adapter à l'évolution de la plaisance et bâtir sont de plus en plus gros la de moins en moins de petits",
+   "label": "0:15"
+  },
+  {
+   "start": 23.0,
+   "dur": 8.0,
+   "text": "bateaux donc il fallait qu'on fasse un vrai travail de dragage de rénovation des pontons de radiation des réseaux il fallait aussi travailler sur tout ce qui était les bornes",
+   "label": "0:23"
+  },
+  {
+   "start": 31.0,
+   "dur": 7.0,
+   "text": "maintenant la débande intelligent qui permet de moins consommer on a aussi refait un groupe sanitaire qui autonome en énergie puisque l'un des panneaux solaires donc la première chose c'était",
+   "label": "0:31"
+  },
+  {
+   "start": 38.0,
+   "dur": 9.0,
+   "text": "déjà de favoriser le confort de nos plaisanciers améliorer le confort accueillir de plus gros bateaux mais aussi attirer de nouveaux utilisateurs",
+   "label": "0:38"
+  },
+  {
+   "start": 47.0,
+   "dur": 8.0,
+   "text": "en effet certains bateaux ne sortent quasiment pas comme nous avons pu le constater sur ceux qui ont été provisoirement mis à quai au port de",
+   "label": "0:47"
+  },
+  {
+   "start": 55.0,
+   "dur": 7.0,
+   "text": "sérignan les ports en occitanie sont quasiment tous pleins le problème c'est que ce sont souvent en fait des clients qui sortent peu ont dit trois quatre",
+   "label": "0:55"
+  },
+  {
+   "start": 62.0,
+   "dur": 9.0,
+   "text": "fois par année donc sacré peu d'économies notre objectif c'est de développer des systèmes par exemple de location qui permettrait en fait de faire mieux retourner les bateaux à",
+   "label": "1:02"
+  },
+  {
+   "start": 71.0,
+   "dur": 8.0,
+   "text": "l'année depuis c'est d'utiliser et de créer plus d'économies les travaux du port de valras-plage devrait être terminé en juin 2021 pour le début de la",
+   "label": "1:11"
+  },
+  {
+   "start": 79.0,
+   "dur": 8.0,
+   "text": "saison touristique ensuite débuteront ce du port de sérignan au total 7,5 millions d'euros pour se mettre au goût du jour et",
+   "label": "1:19"
+  },
+  {
+   "start": 87.0,
+   "dur": 2.0,
+   "text": "renouveler le plaisir de naviguer",
+   "label": "1:27"
+  },
+  {
+   "start": 89.0,
+   "dur": null,
+   "text": "[Musique]",
+   "label": "1:29"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-06T12:50:05+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-06T07:50:05",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 26.4,
+  "usd": 0.0019,
+  "version": 3,
+  "flagged": [
+   [
+    "0:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:55",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

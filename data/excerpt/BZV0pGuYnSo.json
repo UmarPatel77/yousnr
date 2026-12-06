@@ -1,0 +1,44 @@
+{
+ "made": "2026-12-06T12:50:25+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "pas un bateau mais un vide surprenant",
+   "t": 0.0,
+   "line": 0
+  },
+  {
+   "text": "de plus en plus gros la de moins en moins de petits",
+   "t": 20.2,
+   "line": 2
+  },
+  {
+   "text": "la débande intelligent qui permet de moins consommer",
+   "t": 31.4,
+   "line": 4
+  },
+  {
+   "text": "les ports en occitanie sont quasiment tous pleins",
+   "t": 55.4,
+   "line": 7
+  },
+  {
+   "text": "des clients qui sortent peu",
+   "t": 59.8,
+   "line": 7
+  },
+  {
+   "text": "des systèmes par exemple de location",
+   "t": 65.9,
+   "line": 8
+  },
+  {
+   "text": "7,5 millions d'euros pour se mettre au goût du jour",
+   "t": 83.5,
+   "line": 10
+  }
+ ],
+ "cost": 0.0068,
+ "dropped": 0
+}
