@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-06T12:47:55+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "le mimosa s'échoue à 500 mètres du rivage",
+   "t": 8.0,
+   "line": 1
+  },
+  {
+   "text": "devient un dangereux recife",
+   "t": 19.7,
+   "line": 2
+  },
+  {
+   "text": "plongeurs démineurs de toulon",
+   "t": 25.8,
+   "line": 3
+  },
+  {
+   "text": "elle pèse une tonne et demie",
+   "t": 49.3,
+   "line": 6
+  },
+  {
+   "text": "sauvé les 27 membres d'équipage",
+   "t": 64.0,
+   "line": 8
+  },
+  {
+   "text": "bouée cardinale",
+   "t": 84.3,
+   "line": 10
+  },
+  {
+   "text": "devenue une nursery à poissons",
+   "t": 106.5,
+   "line": 13
+  },
+  {
+   "text": "pourrait devenir un piège mortel",
+   "t": 113.5,
+   "line": 14
+  }
+ ],
+ "cost": 0.00718,
+ "dropped": 0
+}

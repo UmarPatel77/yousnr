@@ -106,5 +106,37 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-06T12:47:35+00:00"
+ "added": "2026-12-06T12:47:35+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-06T07:47:35",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 32.6,
+  "usd": 0.0024,
+  "version": 3,
+  "flagged": [
+   [
+    "0:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
