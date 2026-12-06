@@ -1,0 +1,5284 @@
+{
+ "id": "mM-j6xI2rsk",
+ "title": "On the state of mathematics and AI",
+ "channel": "Joseph Newton",
+ "published": "20261204",
+ "description": "I am really exhausted. Also hi, enjoy the face reveal!\nMany thanks to my fellows in mathematics and exposition for contributing voiceovers for this video:\nFreya Holmér (youtube.com/@FreyaHolmer)\nMathemaniac (youtube.com/@mathemaniac)\nAnother Roof (youtube.com/@AnotherRoof)\nPhysics for the Birds (youtube.com/@physicsforthebirds)\nLewis Combes (lewismcombes.github.io)\neleanor on the Summer of Math Exposition Discord\n\nMy website: joenewton.au\nMy social media: bsky.app/profile/josephnewton.bsky.social\n\nShort list of recommended further reading:\nNumberphile – The Buckmaster Interview https://www.youtube.com/watch?v=Mzbtj5nkMXI\nMatthew Green – Is sandboxing sufficient to contain rogue agents? https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents/\nM. Demirer, L. Musolff, L. Yang – Writing code vs. shipping code https://www.nber.org/papers/w35275\nCathy O'Neil – Frontier AI Cannot Be Audited https://mathbabe.org/2026/10/12/essay-frontier-ai-cannot-be-audited/\nDr. Fatima – How Conservatives Manufacture Scientific Debate https://www.youtube.com/watch?v=rbfIn53a1N8\nP. K. G. Williams – AI and the enclosure of the scientific commons https://arxiv.org/abs/2610.27251\njosh (with parentheses) – The truth is dead, and I blame Air Bud https://www.youtube.com/watch?v=sETvPBVKBAY\nThe Christo Files – Inside Russia's AI Propaganda Machine https://www.youtube.com/watch?v=62hWVaNzJqI\nJames Woodall – Art Vs. Slop - Can AI make Art? https://www.youtube.com/watch?v=A7C00C2T6K0\nIan K. Duncan – Sex, AI, and the Apocalypse https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse\nIan K. Duncan – Who Owns the Machines? https://www.iankduncan.com/personal/2026-10-15-who-owns-the-machines\n\nI will make a more complete list of references soon.\n\n00:00 Introduction\n05:08 AI systems are good at logical reasoning\n10:16 The Navier–Stokes scandal\n17:35 AI systems are (currently) bad at exposition\n23:38 Could AI get good at exposition?\n32:25 AI safety and cybersecurity\n37:14 Lean formalisation\n42:13 Mathematics cannot solve every problem\n49:37 Global warming\n53:23 Academia and education\n1:05:30 Enclosure of the commons\n1:13:33 Slop and propaganda\n1:20:46 The \"Rationalist\" movement\n1:31:22 How can we respond?\n1:47:42 There's more...?",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Introduction"
+  },
+  {
+   "start": 310,
+   "title": "Chapter 2: AI systems are good at logical reasoning"
+  },
+  {
+   "start": 618,
+   "title": "Chapter 3: The Navier–Stokes scandal"
+  },
+  {
+   "start": 1058,
+   "title": "Chapter 4: AI systems are (currently) bad at exposition"
+  },
+  {
+   "start": 1434,
+   "title": "Chapter 5: Could AI get good at exposition?"
+  },
+  {
+   "start": 1948,
+   "title": "Chapter 6: AI safety and cybersecurity"
+  },
+  {
+   "start": 2238,
+   "title": "Chapter 7: Lean formalisation"
+  },
+  {
+   "start": 2540,
+   "title": "Chapter 8: Mathematics cannot solve every problem"
+  },
+  {
+   "start": 2980,
+   "title": "Chapter 9: Global warming"
+  },
+  {
+   "start": 3206,
+   "title": "Chapter 10: Academia and education"
+  },
+  {
+   "start": 3932,
+   "title": "Chapter 11: Enclosure of the commons"
+  },
+  {
+   "start": 4415,
+   "title": "Chapter 12: Slop and propaganda"
+  },
+  {
+   "start": 4849,
+   "title": "Chapter 13: The \"Rationalist\" movement"
+  },
+  {
+   "start": 5482,
+   "title": "Chapter 14: How can we respond?"
+  },
+  {
+   "start": 6464,
+   "title": "Chapter 15: There's more...?"
+  }
+ ],
+ "duration": 6972,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/mM-j6xI2rsk/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiW7cvYBg==|48#27#100#10#10#0#default#rs$AOn4CLAvPMSCwbLpdjMdcA1y7Xwjxurk5A|80#45#699#10#10#10000#M$M#rs$AOn4CLBwLoJaGsGdQIqKtjrlEUzS4f_nbg|160#90#699#5#5#10000#M$M#rs$AOn4CLCDkj9MVWkEHO2dB0nNV1luOfBNrA|320#180#699#3#3#10000#M$M#rs$AOn4CLDTto7lBYL3fOoIhjKD6nfwNo16qw",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 7.0,
+   "text": "Maybe we we will never get to the small groups. [laughter] This is a question that I'd maybe like",
+   "label": "0:00"
+  },
+  {
+   "start": 7.0,
+   "dur": 5.0,
+   "text": "to suggest that people discuss in the small groups is um because it's something that we haven't",
+   "label": "0:07"
+  },
+  {
+   "start": 12.0,
+   "dur": 9.0,
+   "text": "really talked about a lot um in the mathematical community um which is that these AI tools",
+   "label": "0:12"
+  },
+  {
+   "start": 21.0,
+   "dur": 10.0,
+   "text": "um they're not just being used for mathematics and not just being used for other areas of science. They're also being used to first of all spread huge amounts of misinformation and political",
+   "label": "0:21"
+  },
+  {
+   "start": 31.0,
+   "dur": 6.0,
+   "text": "propaganda and they're also consuming an exorbitant amount of electricity. And so",
+   "label": "0:31"
+  },
+  {
+   "start": 37.0,
+   "dur": 7.0,
+   "text": "my question is we mathematicians often like to think that we're separate from these things.",
+   "label": "0:37"
+  },
+  {
+   "start": 44.0,
+   "dur": 9.0,
+   "text": "Um famously G. H. Hardy said that in his Mathematician's Apology that um there will be",
+   "label": "0:44"
+  },
+  {
+   "start": 53.0,
+   "dur": 5.0,
+   "text": "no one has found a warlike purpose for the theory of numbers literally at the same time that Britain",
+   "label": "0:53"
+  },
+  {
+   "start": 58.0,
+   "dur": 7.0,
+   "text": "was using number theory to crack the Enigma machines. And so my question uh and so I guess",
+   "label": "0:58"
+  },
+  {
+   "start": 65.0,
+   "dur": 5.0,
+   "text": "my question is what responsibilities do we have as mathematicians with regard to these things?",
+   "label": "1:05"
+  },
+  {
+   "start": 70.0,
+   "dur": 7.0,
+   "text": "Um some people will say that we shouldn't use these tools at all to avoid any association.",
+   "label": "1:10"
+  },
+  {
+   "start": 77.0,
+   "dur": 14.0,
+   "text": "Other people will say that um it doesn't matter. This is something we should discuss. I think",
+   "label": "1:17"
+  },
+  {
+   "start": 91.0,
+   "dur": 0.0,
+   "text": "[clears throat] [applause]",
+   "label": "1:31"
+  },
+  {
+   "start": 91.0,
+   "dur": 10.0,
+   "text": "Recently artificial intelligence programs like Claude and ChatGPT have gotten extremely good at mathematics. This has understandably put a lot of people on edge. We mathematicians are",
+   "label": "1:31"
+  },
+  {
+   "start": 101.0,
+   "dur": 10.0,
+   "text": "obviously on edge because our entire line of work will change dramatically in a very short time. But everyone else is also on edge because historically mathematics has been lauded as the highest form of",
+   "label": "1:41"
+  },
+  {
+   "start": 111.0,
+   "dur": 6.0,
+   "text": "reasoning with the implication that if AI can do maths then it can do basically anything else. I do",
+   "label": "1:51"
+  },
+  {
+   "start": 117.0,
+   "dur": 9.0,
+   "text": "not agree with this but this attitude is warping our societal response to AI nonetheless. I try to keep up with the perspectives of people in spaces that I care about, including mathematics",
+   "label": "1:57"
+  },
+  {
+   "start": 126.0,
+   "dur": 9.0,
+   "text": "and the arts. And the result of this is that I am constantly surrounded by totally contradictory opinions on AI. I have been told that the AI industry is a massive speculative bubble that will",
+   "label": "2:06"
+  },
+  {
+   "start": 135.0,
+   "dur": 11.0,
+   "text": "collapse in on itself at any moment. But I have also been told that completely self-sustaining AI systems will take over the world within the next year. People whose opinions I trust have told me",
+   "label": "2:15"
+  },
+  {
+   "start": 146.0,
+   "dur": 10.0,
+   "text": "that the underlying principles of AI unearth some deep truth about intelligence and understanding. And other people whose opinions I also trust have told me that AI can never have any concern",
+   "label": "2:26"
+  },
+  {
+   "start": 156.0,
+   "dur": 6.0,
+   "text": "for truth and only produces [ __ ]. Side note, I will be swearing a lot in this video. It is a",
+   "label": "2:36"
+  },
+  {
+   "start": 162.0,
+   "dur": 10.0,
+   "text": "matter of national pride. The audio you heard at the start of this video was from when I visited MIT last month. I arrived at roughly the same time that the famous Navier–Stokes problem was",
+   "label": "2:42"
+  },
+  {
+   "start": 172.0,
+   "dur": 9.0,
+   "text": "solved. Partly by two researchers making heavy use of AI tools and partly by OpenAI throwing tens of millions of dollars down the drain in order to scoop them. Everyone at the university",
+   "label": "2:52"
+  },
+  {
+   "start": 181.0,
+   "dur": 9.0,
+   "text": "was panicking and I happened to find myself in the middle of a forum on AI with all of the faculty and graduate students. The question I asked, what are our responsibilities with regard",
+   "label": "3:01"
+  },
+  {
+   "start": 190.0,
+   "dur": 10.0,
+   "text": "to the negative externalities of AI is one of the main questions that I want to get to. The discourse around AI and mathematics is currently preoccupied with abstract existential questions",
+   "label": "3:10"
+  },
+  {
+   "start": 200.0,
+   "dur": 7.0,
+   "text": "like what is mathematics really for and will AI bring about an endless utopia and I am sick of it.",
+   "label": "3:20"
+  },
+  {
+   "start": 207.0,
+   "dur": 9.0,
+   "text": "I don't want to talk about any of that. Instead, I want to talk about what AI is doing right now on a societal scale, the ways in which mathematics is responsible for it, the problems that it",
+   "label": "3:27"
+  },
+  {
+   "start": 216.0,
+   "dur": 9.0,
+   "text": "will cause within the world of mathematics, and what mathematicians can do about all of this. If you are short on time and want a summary of my main arguments, then here are three quick",
+   "label": "3:36"
+  },
+  {
+   "start": 225.0,
+   "dur": 6.0,
+   "text": "excerpts from later in the video. Number one, the tech mindset cannot solve every problem.",
+   "label": "3:45"
+  },
+  {
+   "start": 231.0,
+   "dur": 11.0,
+   "text": "Some mathematicians and most of the tech industry would like to believe that anything is possible by simply crunching enough data or devising a clever enough formal system. This is just not true.",
+   "label": "3:51"
+  },
+  {
+   "start": 242.0,
+   "dur": 6.0,
+   "text": "Number two, mathematics education is valuable to society for the people it produces. If we stop",
+   "label": "4:02"
+  },
+  {
+   "start": 248.0,
+   "dur": 9.0,
+   "text": "producing talented people, then mathematics as a discipline becomes worthless. And number three,",
+   "label": "4:08"
+  },
+  {
+   "start": 257.0,
+   "dur": 10.0,
+   "text": "I have done a lot of research for this video, way more than what is healthy. While the opinions I will give are my own, I have tried to base my opinions in reality as thoroughly as possible.",
+   "label": "4:17"
+  },
+  {
+   "start": 267.0,
+   "dur": 10.0,
+   "text": "Like a good scientist and like a good philosopher, I have also tried to incorporate a vast array of perspectives on AI and mathematics into my opinions. I have read dozens of",
+   "label": "4:27"
+  },
+  {
+   "start": 277.0,
+   "dur": 6.0,
+   "text": "essays by mathematicians and also a few essays by programmers and artists. I have consumed two books",
+   "label": "4:37"
+  },
+  {
+   "start": 283.0,
+   "dur": 6.0,
+   "text": "and conducted one interview. I also have some experience using AI in a professional capacity.",
+   "label": "4:43"
+  },
+  {
+   "start": 289.0,
+   "dur": 10.0,
+   "text": "And most importantly, I have an insatiable anger at the current state of the world which only the creation of a lengthy video essay shall quench. That is all to say this is not just some",
+   "label": "4:49"
+  },
+  {
+   "start": 299.0,
+   "dur": 11.0,
+   "text": "wishy-washy opinion piece. I am confident that you will get something useful out of this video. Whether you are a professional mathematician or a passerby, first we must trudge through the swamp",
+   "label": "4:59"
+  },
+  {
+   "start": 310.0,
+   "dur": 5.0,
+   "text": "of misinformation surrounding AI. Many people, especially people invested in the progress of AI",
+   "label": "5:10"
+  },
+  {
+   "start": 315.0,
+   "dur": 10.0,
+   "text": "development, massively overstate the capabilities of reasoning models. Many other people, especially people in industries that have had to deal with the onslaught of AI hype over the last few years,",
+   "label": "5:15"
+  },
+  {
+   "start": 325.0,
+   "dur": 10.0,
+   "text": "massively understate the capabilities of reasoning models. So let us start by making clear exactly what aspects of mathematics AI is actually good at. I was made aware of the",
+   "label": "5:25"
+  },
+  {
+   "start": 335.0,
+   "dur": 10.0,
+   "text": "advances in AI reasoning at a workshop in May of 2026 where it was basically the only thing everyone wanted to talk about. I had not touched large language models up until this point. But",
+   "label": "5:35"
+  },
+  {
+   "start": 345.0,
+   "dur": 10.0,
+   "text": "under peer pressure and the ability to reimburse my ChatGPT subscription from the university, I folded and started experimenting. First, I used it to do some complicated computations,",
+   "label": "5:45"
+  },
+  {
+   "start": 355.0,
+   "dur": 6.0,
+   "text": "ones which required custom-made software, and GPT-5.4 was able to handle this with no issue. So,",
+   "label": "5:55"
+  },
+  {
+   "start": 361.0,
+   "dur": 5.0,
+   "text": "I decided that a personal benchmark was in order. I had recently obtained a dodgy proof of a small",
+   "label": "6:01"
+  },
+  {
+   "start": 366.0,
+   "dur": 6.0,
+   "text": "conjecture in my own field of research, and I wanted to see if GPT-5.4 could produce a similar",
+   "label": "6:06"
+  },
+  {
+   "start": 372.0,
+   "dur": 10.0,
+   "text": "proof without any help. I gave it a fairly lengthy prompt, forcing it to keep a log with regular backups so that I could check its work, and set it going. After a bit of coercing, I was able",
+   "label": "6:12"
+  },
+  {
+   "start": 382.0,
+   "dur": 11.0,
+   "text": "to get it to a point where I could keep typing the words continue working towards the main conjecture and it would just keep going. Eventually, after a cumulative total of 5 hours of computation,",
+   "label": "6:22"
+  },
+  {
+   "start": 393.0,
+   "dur": 10.0,
+   "text": "the program had a full proof. The proof was totally different from what I had come up with and was substantially more rigorous. GPT-5.4 had found an obscure result in a paper I had never",
+   "label": "6:33"
+  },
+  {
+   "start": 403.0,
+   "dur": 10.0,
+   "text": "seen before and guessed that it might be able to use this to build a proof by induction. It then did some very impressive problem solving to figure out how to put everything together. The proof is",
+   "label": "6:43"
+  },
+  {
+   "start": 413.0,
+   "dur": 10.0,
+   "text": "correct. It has one small very strange error, but this error does not affect the overall solution. I did not consider this to be worth publishing at the time. So, the proof has been collecting",
+   "label": "6:53"
+  },
+  {
+   "start": 423.0,
+   "dur": 5.0,
+   "text": "dust. But 6 months later, another mathematician in my field was working on a related problem",
+   "label": "7:03"
+  },
+  {
+   "start": 428.0,
+   "dur": 7.0,
+   "text": "using GPT-6. And the newer LLM was able to prove the exact same result in one paragraph. Well,",
+   "label": "7:08"
+  },
+  {
+   "start": 435.0,
+   "dur": 11.0,
+   "text": "that's the end of that benchmark. It is important to recognize that a lot of the complaints that we have collectively made about LLMs over the past few years are simply not realistic anymore. LLMs",
+   "label": "7:15"
+  },
+  {
+   "start": 446.0,
+   "dur": 10.0,
+   "text": "now have obvious and reliable practical uses. Do you need to write a custom program to test a mathematical result? Just give it to AI. But what if it makes an incorrect program? Then tell",
+   "label": "7:26"
+  },
+  {
+   "start": 456.0,
+   "dur": 11.0,
+   "text": "the AI to make a test suite to check that the program actually works. Do you need to search a really long paper to find a specific quotation? just give it to AI. But what if it makes up a",
+   "label": "7:36"
+  },
+  {
+   "start": 467.0,
+   "dur": 10.0,
+   "text": "quote? Then tell the AI to give you the section and line number instead so that you can find it and verify it yourself. Does your bibliography have inconsistent formatting? Just give it to",
+   "label": "7:47"
+  },
+  {
+   "start": 477.0,
+   "dur": 10.0,
+   "text": "AI. But what if it hallucinates? Then tell the AI to search for the papers on the internet so they can cross-check everything and then double-check its work afterwards. I cannot stress enough that",
+   "label": "7:57"
+  },
+  {
+   "start": 487.0,
+   "dur": 10.0,
+   "text": "LLMs with reasoning skills are useful. And if you cannot see a way in which they would be useful, then you are not using them creatively enough. At the end of this video, I will reluctantly",
+   "label": "8:07"
+  },
+  {
+   "start": 497.0,
+   "dur": 5.0,
+   "text": "be giving some tips on how to use LLMs safely and effectively. But perhaps by the end of this video,",
+   "label": "8:17"
+  },
+  {
+   "start": 502.0,
+   "dur": 10.0,
+   "text": "you will not want to use LLMs anyway. If you're more on the arts and humanities side of humanity, then you might be surprised by my claims that AI is actually capable of doing anything of quality.",
+   "label": "8:22"
+  },
+  {
+   "start": 512.0,
+   "dur": 11.0,
+   "text": "Your experience is probably Google's search assistant not being able to count the number of Rs in Strawberry. Here are some quick explanations for this disparity. Firstly, the paid versions of",
+   "label": "8:32"
+  },
+  {
+   "start": 523.0,
+   "dur": 9.0,
+   "text": "AI assistants are substantially better than the free versions. It is an unfortunate fact that accurately assessing Frontier AI requires shelling out to the big companies. And also,",
+   "label": "8:43"
+  },
+  {
+   "start": 532.0,
+   "dur": 9.0,
+   "text": "the whole strawberry thing is out of date anyway. We really need to drop this. Secondly, Frontier LLMs are substantially better at mathematics and coding than they are at everything else.",
+   "label": "8:52"
+  },
+  {
+   "start": 541.0,
+   "dur": 10.0,
+   "text": "This is obviously because the big companies are spending a lot of money on mathematics and coding. But I also think that the nature of mathematics as a very abstract and formal",
+   "label": "9:01"
+  },
+  {
+   "start": 551.0,
+   "dur": 6.0,
+   "text": "discipline has something to do with this. More on that later. An important thing to understand about",
+   "label": "9:11"
+  },
+  {
+   "start": 557.0,
+   "dur": 10.0,
+   "text": "the improvement of AI reasoning in mathematics is that it has been pretty steady over time. This makes it very easy to think of new developments as insignificant. First, in mid 2025, large language",
+   "label": "9:17"
+  },
+  {
+   "start": 567.0,
+   "dur": 10.0,
+   "text": "models did very well on the International Math Olympiad, which was not surprising because the Olympiad is a set of problems designed to be solved in a few hours by teenagers with special",
+   "label": "9:27"
+  },
+  {
+   "start": 577.0,
+   "dur": 6.0,
+   "text": "training and practice. Then, in late 2025 going into 2026, large language models started solving",
+   "label": "9:37"
+  },
+  {
+   "start": 583.0,
+   "dur": 10.0,
+   "text": "Erdős problems, which was also not surprising because there are so many [ __ ] Erdős problems. There's like 1,200. There's no way Erdős could have made an appreciable attempt at all of them.",
+   "label": "9:43"
+  },
+  {
+   "start": 593.0,
+   "dur": 9.0,
+   "text": "But clearly this attitude is unsustainable. There will be a time when AI gets good enough to solve something really famous like a Millennium Prize problem. And at that point we will need to",
+   "label": "9:53"
+  },
+  {
+   "start": 602.0,
+   "dur": 10.0,
+   "text": "look back and acknowledge that LLMs have gotten significantly further than anyone anticipated.",
+   "label": "10:02"
+  },
+  {
+   "start": 612.0,
+   "dur": 6.0,
+   "text": "And apparently that time is now. Most people watching this video will already be familiar",
+   "label": "10:12"
+  },
+  {
+   "start": 618.0,
+   "dur": 5.0,
+   "text": "with this whole debacle. So let me be brief. The Navier–Stokes problem was a major unsolved problem",
+   "label": "10:18"
+  },
+  {
+   "start": 623.0,
+   "dur": 8.0,
+   "text": "in fluid dynamics, boasting a $1 million bounty as part of the Millennium Problem list. Later.",
+   "label": "10:23"
+  },
+  {
+   "start": 631.0,
+   "dur": 9.0,
+   "text": "The open question was about the Navier–Stokes equations which describe fluid flow. The question is whether there is some initial state such that as the fluid moves over time, it eventually runs",
+   "label": "10:31"
+  },
+  {
+   "start": 640.0,
+   "dur": 6.0,
+   "text": "into a singularity aka a point with infinite fluid flow. Obviously, such a scenario is non-physical",
+   "label": "10:40"
+  },
+  {
+   "start": 646.0,
+   "dur": 9.0,
+   "text": "and impossible to replicate in real life. The Navier–Stokes question is just a mathematical curiosity about an imperfect model. If anyone tries to tell you that this problem has amazing",
+   "label": "10:46"
+  },
+  {
+   "start": 655.0,
+   "dur": 11.0,
+   "text": "real world applications, they are lying to you. There is also a simpler version of the equations called the Euler equations which represent a fluid with zero viscosity. This will become important in",
+   "label": "10:55"
+  },
+  {
+   "start": 666.0,
+   "dur": 9.0,
+   "text": "a moment. Two mathematicians named Levent Alpöge and Tristan Buckmaster had been working on these problems for some time and became confident that they had singularity-inducing solutions to the",
+   "label": "11:06"
+  },
+  {
+   "start": 675.0,
+   "dur": 11.0,
+   "text": "Euler equations in mid August. These results were produced with a lot of AI assistance, including both Claude and ChatGPT. While in the process of writing their work into a legible publication,",
+   "label": "11:15"
+  },
+  {
+   "start": 686.0,
+   "dur": 10.0,
+   "text": "Levent and Tristan received tipoffs that both Anthropic and OpenAI had heard rumors of their work. So to clear the air on September 2nd and 3rd, they contacted OpenAI to inform them of",
+   "label": "11:26"
+  },
+  {
+   "start": 696.0,
+   "dur": 6.0,
+   "text": "their intention to publish. However, likely in response to the rumors, OpenAI had already",
+   "label": "11:36"
+  },
+  {
+   "start": 702.0,
+   "dur": 6.0,
+   "text": "started a massive computation lasting 3 and 1/2 days using 10,000 agents and on the order of 10",
+   "label": "11:42"
+  },
+  {
+   "start": 708.0,
+   "dur": 11.0,
+   "text": "million US dollars of computer resources to get to a Navier–Stokes solution before Levent and Tristan. They then contacted Tristan on the 6th of September and had a very fiery discussion. Then on",
+   "label": "11:48"
+  },
+  {
+   "start": 719.0,
+   "dur": 10.0,
+   "text": "the 8th, the two mathematicians made their work public and Tristan released a statement claiming that funny business was happening at OpenAI. And lo and behold, the next day, OpenAI announced",
+   "label": "11:59"
+  },
+  {
+   "start": 729.0,
+   "dur": 9.0,
+   "text": "that they had solved the Navier–Stokes problem. I hate San Francisco Halloween. What do you mean you're the visualization of OpenAI's solution to the Navier–Stokes Millennium Prize problem?",
+   "label": "12:09"
+  },
+  {
+   "start": 738.0,
+   "dur": 10.0,
+   "text": "There are a lot of complications to this story. It is the math scandal to end all math scandals. But let's just be clear that your main takeaways should be that one, AI played a significant and",
+   "label": "12:18"
+  },
+  {
+   "start": 748.0,
+   "dur": 5.0,
+   "text": "unprecedented role in solving a major outstanding mathematical problem. And two, simultaneously,",
+   "label": "12:28"
+  },
+  {
+   "start": 753.0,
+   "dur": 7.0,
+   "text": "OpenAI engaged in severe academic misconduct. Let me start by saying that it is not surprising that",
+   "label": "12:33"
+  },
+  {
+   "start": 760.0,
+   "dur": 8.0,
+   "text": "Navier–Stokes was the first Millennium problem on the chopping block. Everyone knew that a solution was close at hand several days before all of the announcements and completely unaware of",
+   "label": "12:40"
+  },
+  {
+   "start": 768.0,
+   "dur": 10.0,
+   "text": "the incoming storm, the mathematician Terence Tao wrote several social media posts predicting pretty much exactly what unfolded. Tristan argues that the people who should actually receive the",
+   "label": "12:48"
+  },
+  {
+   "start": 778.0,
+   "dur": 10.0,
+   "text": "bulk of the credit are Diego Córdoba and Luis Martínez-Zoroa, mathematicians who had been developing the framework for a solution for years. But we should not downplay this result completely.",
+   "label": "12:58"
+  },
+  {
+   "start": 788.0,
+   "dur": 10.0,
+   "text": "AI had an unmistakably important role in finding the solution because Tristan and Levent were already using LLM tools in their research before OpenAI jumped in. Now given that Tristan was",
+   "label": "13:08"
+  },
+  {
+   "start": 798.0,
+   "dur": 10.0,
+   "text": "using ChatGPT, there are allegations that OpenAI trained their models on Tristan's work. I've seen several other mathematicians coming out into the open after the debacle saying, \"This happened to",
+   "label": "13:18"
+  },
+  {
+   "start": 808.0,
+   "dur": 10.0,
+   "text": "me. The big AI companies stole my work as well.\" So even if we cannot verify the claims, I believe there is some precedent for it. This would be damning from an academic integrity standpoint,",
+   "label": "13:28"
+  },
+  {
+   "start": 818.0,
+   "dur": 10.0,
+   "text": "but it would not make the result that much less impressive. OpenAI would only have had access to Tristan and Levent's Euler problem solution, and extending that to Navier–Stokes is a very",
+   "label": "13:38"
+  },
+  {
+   "start": 828.0,
+   "dur": 10.0,
+   "text": "non-trivial task. Tristan has said in interviews that there are genuinely novel developments in the LLM generated solution. But when it comes to academic misconduct, OpenAI secretly training",
+   "label": "13:48"
+  },
+  {
+   "start": 838.0,
+   "dur": 10.0,
+   "text": "their models on unpublished work is only the start of it. In an interview with Numberphile, Tristan talks about his call with Sébastien Bubeck from OpenAI prior to the release. He claims that the",
+   "label": "13:58"
+  },
+  {
+   "start": 848.0,
+   "dur": 11.0,
+   "text": "OpenAI members on the call showed him fabricated prompts and AI outputs to mislead him about the extent of their results. They then allegedly offered to allow Tristan to publish first on",
+   "label": "14:08"
+  },
+  {
+   "start": 859.0,
+   "dur": 5.0,
+   "text": "the condition that his collaborator Levent, who worked at Anthropic, be removed as an author.",
+   "label": "14:19"
+  },
+  {
+   "start": 864.0,
+   "dur": 10.0,
+   "text": "Sébastien has denied this, and Tristan has denied his denial. Tristan also gives a more compelling case for his claims of theft in this interview, so I would recommend watching it in full to get",
+   "label": "14:24"
+  },
+  {
+   "start": 874.0,
+   "dur": 6.0,
+   "text": "all the details. Now, I cannot prove any of these claims, but we do not have to. Let's not miss the",
+   "label": "14:34"
+  },
+  {
+   "start": 880.0,
+   "dur": 10.0,
+   "text": "forest for the trees, regardless of whether any of these allegations are true. OpenAI still made an extremely stupid and unethical decision. When OpenAI heard rumors of their own tools being used",
+   "label": "14:40"
+  },
+  {
+   "start": 890.0,
+   "dur": 9.0,
+   "text": "by mathematicians working in an unaffiliated capacity to make progress on a famous problem, there were several reasonable things that they could have done. They could have left the pair",
+   "label": "14:50"
+  },
+  {
+   "start": 899.0,
+   "dur": 8.0,
+   "text": "to their work knowing that the company would get a massive PR boost from the acknowledgements. They could have simply shared their rumors about Anthropic's work and encouraged the pair to",
+   "label": "14:59"
+  },
+  {
+   "start": 907.0,
+   "dur": 9.0,
+   "text": "publish sooner in order to avoid competition. They could have worked with the pair and provided computing resources. And according to Tristan's announcement, someone at the company did actually",
+   "label": "15:07"
+  },
+  {
+   "start": 916.0,
+   "dur": 6.0,
+   "text": "try to do this. But the rest of the company obviously did not follow suit. Instead, OpenAI",
+   "label": "15:16"
+  },
+  {
+   "start": 922.0,
+   "dur": 6.0,
+   "text": "decided to spend on the order of $10 million US on compute to scoop a $1 million problem,",
+   "label": "15:22"
+  },
+  {
+   "start": 928.0,
+   "dur": 6.0,
+   "text": "which means they effectively spent $9 million on clout that they would have gotten anyway. Folks,",
+   "label": "15:28"
+  },
+  {
+   "start": 934.0,
+   "dur": 10.0,
+   "text": "what are we doing here? It's not just the company itself that loses points for academic misconduct. The AI output is also suspect. For a start, mathematical exposition written by LLMs tends",
+   "label": "15:34"
+  },
+  {
+   "start": 944.0,
+   "dur": 10.0,
+   "text": "to be glaringly bad at citing prior work. Since Navier–Stokes is an isolated case, a better demonstration of this is the First Proof project. This is an ongoing project to measure",
+   "label": "15:44"
+  },
+  {
+   "start": 954.0,
+   "dur": 10.0,
+   "text": "the capability of AI in mathematics by testing AI on unseen problems and carefully critiquing the results. The reports on the second and third batches from June and October are pretty revealing",
+   "label": "15:54"
+  },
+  {
+   "start": 964.0,
+   "dur": 6.0,
+   "text": "of AIs' use of citations. Table five from the batch 2 report shows the vast number of missing",
+   "label": "16:04"
+  },
+  {
+   "start": 970.0,
+   "dur": 5.0,
+   "text": "and incorrect citations across all four of the AI systems and most of the 10 test problems. There",
+   "label": "16:10"
+  },
+  {
+   "start": 975.0,
+   "dur": 10.0,
+   "text": "are two places in the report where the attribution is described as egregious. The batch 3 report has a similar table which gives a numerical score to similar effect. I should be clear here that",
+   "label": "16:15"
+  },
+  {
+   "start": 985.0,
+   "dur": 9.0,
+   "text": "the number of citations is not the issue. Recent LLM results have tons of citations, but this is clearly because the developers have noticed the backlash and have started forcing their models",
+   "label": "16:25"
+  },
+  {
+   "start": 994.0,
+   "dur": 11.0,
+   "text": "to correct in ways that do not actually fix the problem. The batch 3 report gives the following summary. In terms of attribution, the best AI systems have improved relative to batch 2,",
+   "label": "16:34"
+  },
+  {
+   "start": 1005.0,
+   "dur": 6.0,
+   "text": "but there are still instances where they fail. For instance, the Astra solution to problem five",
+   "label": "16:45"
+  },
+  {
+   "start": 1011.0,
+   "dur": 7.0,
+   "text": "contained material that essentially constituted plagiarism. Some systems provided citations in a",
+   "label": "16:51"
+  },
+  {
+   "start": 1018.0,
+   "dur": 6.0,
+   "text": "way that was not very helpful to the reader. For instance, putting no citations in the main body of",
+   "label": "16:58"
+  },
+  {
+   "start": 1024.0,
+   "dur": 5.0,
+   "text": "the solution, only buried in a single paragraph that appeared at the very end or very beginning",
+   "label": "17:04"
+  },
+  {
+   "start": 1029.0,
+   "dur": 11.0,
+   "text": "of the document. Now, this has obvious negative externalities for mathematicians. If you do not get cited, then you do not get adequate credit. And prestige is siphoned away from mathematicians",
+   "label": "17:09"
+  },
+  {
+   "start": 1040.0,
+   "dur": 5.0,
+   "text": "and towards AI, even if it only finished the last 2% of a proof. But I don't think this is the main",
+   "label": "17:20"
+  },
+  {
+   "start": 1045.0,
+   "dur": 5.0,
+   "text": "concern. Even if AI systems perfectly cited all of their sources, their exposition would still",
+   "label": "17:25"
+  },
+  {
+   "start": 1050.0,
+   "dur": 8.0,
+   "text": "be terrible because AI is just bad at writing. This may seem strange. How can AI achieve such",
+   "label": "17:30"
+  },
+  {
+   "start": 1058.0,
+   "dur": 5.0,
+   "text": "amazing mathematical results with genuinely new insights and yet still be so bad at expressing",
+   "label": "17:38"
+  },
+  {
+   "start": 1063.0,
+   "dur": 11.0,
+   "text": "those results? But that's how it is. The reviews of the First Proof solutions gave numerical scores for the quality of the AI responses to the test problems. And it's pretty damning in terms of",
+   "label": "17:43"
+  },
+  {
+   "start": 1074.0,
+   "dur": 7.0,
+   "text": "exposition. Even a top system ProofCouncil got full marks on only four solutions. While a third",
+   "label": "17:54"
+  },
+  {
+   "start": 1081.0,
+   "dur": 6.0,
+   "text": "of its responses received negative average scores, many solutions were overly wordy,",
+   "label": "18:01"
+  },
+  {
+   "start": 1087.0,
+   "dur": 7.0,
+   "text": "used awkward notation, or had problems with organization. Some solutions went around in",
+   "label": "18:07"
+  },
+  {
+   "start": 1094.0,
+   "dur": 10.0,
+   "text": "circles attempting to prove known statements by overly complicated means. And this is not just a one-off thing. I have seen this sentiment reiterated by a lot of mathematicians in a lot",
+   "label": "18:14"
+  },
+  {
+   "start": 1104.0,
+   "dur": 5.0,
+   "text": "of different places. Current AI models are much better at solving mathematical problems than at",
+   "label": "18:24"
+  },
+  {
+   "start": 1109.0,
+   "dur": 7.0,
+   "text": "communicating the solutions well to humans. These might sound like similar skills, but they aren't.",
+   "label": "18:29"
+  },
+  {
+   "start": 1116.0,
+   "dur": 6.0,
+   "text": "AI often produces cryptic, messy, ad hoc, poorly motivated solutions full of elaborate calculations",
+   "label": "18:36"
+  },
+  {
+   "start": 1122.0,
+   "dur": 7.0,
+   "text": "and unnecessary complications. Basically, they often produce math slop. It may be correct and it",
+   "label": "18:42"
+  },
+  {
+   "start": 1129.0,
+   "dur": 5.0,
+   "text": "may contain genuinely novel and important ideas, but the process of going through it carefully can",
+   "label": "18:49"
+  },
+  {
+   "start": 1134.0,
+   "dur": 7.0,
+   "text": "be awful. They're not very readable papers. It's not like you can point to them and really quickly",
+   "label": "18:54"
+  },
+  {
+   "start": 1141.0,
+   "dur": 5.0,
+   "text": "identify what's a new key idea. The solutions still need to be checked and that's turning into",
+   "label": "19:01"
+  },
+  {
+   "start": 1146.0,
+   "dur": 7.0,
+   "text": "a big headache because the AI generated papers are a tough read. The write-up is terrible. The",
+   "label": "19:06"
+  },
+  {
+   "start": 1153.0,
+   "dur": 4.0,
+   "text": "write-up is not made for human consumption. You know, I'm certainly interested in some of the",
+   "label": "19:13"
+  },
+  {
+   "start": 1157.0,
+   "dur": 7.0,
+   "text": "claims. I'm not super interested in, you know, cleaning up after a trillion dollar company's,",
+   "label": "19:17"
+  },
+  {
+   "start": 1164.0,
+   "dur": 7.0,
+   "text": "well, whatever it is. Definitions suddenly appear without it being obvious why they matter, how they",
+   "label": "19:24"
+  },
+  {
+   "start": 1171.0,
+   "dur": 7.0,
+   "text": "contribute to the proof, or what the genuinely new idea is. AI cannot explain which insight made the",
+   "label": "19:31"
+  },
+  {
+   "start": 1178.0,
+   "dur": 6.0,
+   "text": "decisive breakthrough possible or which parts of the proof are truly original. Nor can I invite an",
+   "label": "19:38"
+  },
+  {
+   "start": 1184.0,
+   "dur": 6.0,
+   "text": "AI to give a seminar and ask it to explain the new ideas involved or clarify the logic behind",
+   "label": "19:44"
+  },
+  {
+   "start": 1190.0,
+   "dur": 6.0,
+   "text": "its strategy. And when I encounter AI generated proofs, I sometimes ask myself, who actually wants",
+   "label": "19:50"
+  },
+  {
+   "start": 1196.0,
+   "dur": 6.0,
+   "text": "to read them? It is widely understood that AI is not good at creative tasks. This is what artists",
+   "label": "19:56"
+  },
+  {
+   "start": 1202.0,
+   "dur": 10.0,
+   "text": "and writers have been telling us for years. But I think a more interesting question is whether this impacts its ability to do mathematics. After all, maybe AI is just reasoning in a way that is more",
+   "label": "20:02"
+  },
+  {
+   "start": 1212.0,
+   "dur": 10.0,
+   "text": "efficient for AI but incomprehensible for humans. I have reason to believe that this is not the case. Human exposition does improve mathematical reasoning. Now, I haven't been able to test this",
+   "label": "20:12"
+  },
+  {
+   "start": 1222.0,
+   "dur": 10.0,
+   "text": "much myself because I have spent the last month primarily reviewing papers, writing my thesis, and scripting this stupid video. So, instead, I'm going to refer you to a blog post by someone with",
+   "label": "20:22"
+  },
+  {
+   "start": 1232.0,
+   "dur": 10.0,
+   "text": "the pseudonym dynomight, who gives a much more up-to-date overview of where maths research is currently at. So, because this seemed to be a fairly small personal blog, I contacted dynomight",
+   "label": "20:32"
+  },
+  {
+   "start": 1242.0,
+   "dur": 9.0,
+   "text": "to see if they were okay being quoted and whether they would prefer to voice themselves. And they said that they would like to be voiced by someone that sounds as much like Matt Berry as possible.",
+   "label": "20:42"
+  },
+  {
+   "start": 1251.0,
+   "dur": 9.0,
+   "text": "So, I enlisted the help of the most English person I know at my university. Here's why. If I ask AI to prove something hard, it will produce a proof that starts simple and gradually descends into a",
+   "label": "20:51"
+  },
+  {
+   "start": 1260.0,
+   "dur": 11.0,
+   "text": "rampage of complexity. If I tell it to break that proof down into self-contained pieces, it will produce lemmas that each take a full page just to state. If I ask why why have you done this to me,",
+   "label": "21:00"
+  },
+  {
+   "start": 1271.0,
+   "dur": 10.0,
+   "text": "the AI will say, \"This is as simple as it gets. It's not that bad. What's your problem?\" But if I argue with the AI for a while, I can start to understand the basic contours of the argument. And",
+   "label": "21:11"
+  },
+  {
+   "start": 1281.0,
+   "dur": 9.0,
+   "text": "I'll ask, \"Why don't you first just try to prove blah using only assumptions blah blah without worrying about blah blah blah? Wouldn't that be easier?\" Often this doesn't work. Either because",
+   "label": "21:21"
+  },
+  {
+   "start": 1290.0,
+   "dur": 10.0,
+   "text": "my idea was bad or because the AI isn't smart enough to do it. Which one? Who knows? But after a few attempts, I can usually find something that works and the AI can use it to rewrite",
+   "label": "21:30"
+  },
+  {
+   "start": 1300.0,
+   "dur": 10.0,
+   "text": "the proof in a somewhat simpler way. If I repeat this many times, I can gradually chip away at the complexity. But maybe that's still just making the proof easier for humans to understand. No.",
+   "label": "21:40"
+  },
+  {
+   "start": 1310.0,
+   "dur": 10.0,
+   "text": "For one, this usually makes the proof shorter and sometimes dramatically shorter. More importantly, during this process, someone, maybe me, maybe the AI, will often realize that there's a different",
+   "label": "21:50"
+  },
+  {
+   "start": 1320.0,
+   "dur": 6.0,
+   "text": "proof strategy that gives a stronger result. Instead of proving X is less than 9.7, now we",
+   "label": "22:00"
+  },
+  {
+   "start": 1326.0,
+   "dur": 6.0,
+   "text": "can prove X is less than 7.1. Thus, artisanal human abstractions are objectively useful. What",
+   "label": "22:06"
+  },
+  {
+   "start": 1332.0,
+   "dur": 10.0,
+   "text": "I find interesting about this post is that it echoes a lot of the thoughts I had when I did my personal benchmark test back in May. Even though AI has had massive improvements in reasoning, its",
+   "label": "22:12"
+  },
+  {
+   "start": 1342.0,
+   "dur": 11.0,
+   "text": "ability at exposition has not changed very much at all. If we accept that LLMs are bad at writing, then maybe the field of mathematics should shift its attention away from solving problems and",
+   "label": "22:22"
+  },
+  {
+   "start": 1353.0,
+   "dur": 6.0,
+   "text": "towards exposition. Grant Sanderson of 3blue1brown has been even more specific with this idea. In a",
+   "label": "22:33"
+  },
+  {
+   "start": 1359.0,
+   "dur": 10.0,
+   "text": "guest post for Terence Tao's blog, he argues that exposition is the most viable metric for mathematical achievement. Instead of our community rewarding people who resolve open conjectures,",
+   "label": "22:39"
+  },
+  {
+   "start": 1369.0,
+   "dur": 5.0,
+   "text": "we should be rewarding people who write exposition about mathematical results in a way that is easy",
+   "label": "22:49"
+  },
+  {
+   "start": 1374.0,
+   "dur": 6.0,
+   "text": "to understand and unifies the field. This is a very convincing perspective. I have two problems",
+   "label": "22:54"
+  },
+  {
+   "start": 1380.0,
+   "dur": 10.0,
+   "text": "with it. The first problem is something that Grant acknowledges in the essay. This perspective obviously comes from a position of bias. Through his work on 3blue1brown, Grant Sanderson has",
+   "label": "23:00"
+  },
+  {
+   "start": 1390.0,
+   "dur": 9.0,
+   "text": "become the face of mathematical exposition on the internet. Of course, Mr. exposition himself is going to tell us that exposition is the most important part of mathematics.",
+   "label": "23:10"
+  },
+  {
+   "start": 1399.0,
+   "dur": 9.0,
+   "text": "The second problem is more important and is something Grant has acknowledged in more recent posts and interviews. If we want to safeguard our academic system against future developments in AI,",
+   "label": "23:19"
+  },
+  {
+   "start": 1408.0,
+   "dur": 26.0,
+   "text": "we need to focus on aspects of mathematics that will remain uniquely human in the future. Are we sure that AI cannot get good at exposition? Do we know for a fact that this will not happen?",
+   "label": "23:28"
+  },
+  {
+   "start": 1434.0,
+   "dur": 5.0,
+   "text": "Artists have an advantage over mathematicians in their opposition to AI because they get to say",
+   "label": "23:54"
+  },
+  {
+   "start": 1439.0,
+   "dur": 10.0,
+   "text": "that art produced by a human is inherently more valuable than art produced by an AI. The truth of a mathematical statement does not depend on who made it. But the significance of a",
+   "label": "23:59"
+  },
+  {
+   "start": 1449.0,
+   "dur": 7.0,
+   "text": "piece of art depends massively on the artist. Even if AI were good at exposition, even if it were",
+   "label": "24:09"
+  },
+  {
+   "start": 1456.0,
+   "dur": 10.0,
+   "text": "good at general creative tasks, it would still be more valuable to you that I am sitting here improvising on the piano to create the background music for this video than if I simply used some AI",
+   "label": "24:16"
+  },
+  {
+   "start": 1466.0,
+   "dur": 6.0,
+   "text": "generated music. Artists will often say, even if my craft were completely automated, it would not",
+   "label": "24:26"
+  },
+  {
+   "start": 1472.0,
+   "dur": 9.0,
+   "text": "matter. I would still enjoy doing it myself and it would only be valuable because a human did it.",
+   "label": "24:32"
+  },
+  {
+   "start": 1481.0,
+   "dur": 10.0,
+   "text": "But it does still matter, right? It does matter if a creative pursuit gets automated because art is a reflection of society. If my craft gets automated, then society will",
+   "label": "24:41"
+  },
+  {
+   "start": 1491.0,
+   "dur": 10.0,
+   "text": "value it less. Then I am inclined to perceive it as having less value and that has an impact on whether or not I want to do it. Sometimes artists will say, \"Sure, but people will care.",
+   "label": "24:51"
+  },
+  {
+   "start": 1501.0,
+   "dur": 4.0,
+   "text": "Consumers will not want to listen to AI generated music even if it perfectly replicates a style",
+   "label": "25:01"
+  },
+  {
+   "start": 1505.0,
+   "dur": 14.0,
+   "text": "that they like.\" And I just don't think that's true. Take a look at this video.",
+   "label": "25:05"
+  },
+  {
+   "start": 1519.0,
+   "dur": 16.0,
+   "text": "[laughter] That video was AI generated. It has 15 million views. I have watched a lot of video",
+   "label": "25:19"
+  },
+  {
+   "start": 1535.0,
+   "dur": 7.0,
+   "text": "essays by artists and writers on the topic of AI art and they are all very good. But they also",
+   "label": "25:35"
+  },
+  {
+   "start": 1542.0,
+   "dur": 10.0,
+   "text": "have a problem even when they claim that their arguments are independent of the capabilities of AI. Most artists still seem to have fairly strong assumptions about those capabilities. josh (with",
+   "label": "25:42"
+  },
+  {
+   "start": 1552.0,
+   "dur": 10.0,
+   "text": "parentheses) is a YouTuber and also an English professor. He has a fantastic essay titled, \"The truth is dead and I blame Air Bud.\" The reason it is titled this way is because Josh",
+   "label": "25:52"
+  },
+  {
+   "start": 1562.0,
+   "dur": 6.0,
+   "text": "draws an analogy between AI doing tasks in the education system and the dog in the movie Air",
+   "label": "26:02"
+  },
+  {
+   "start": 1568.0,
+   "dur": 6.0,
+   "text": "Bud playing basketball. He argues against the idea of having a dedicated AI policy for his classes,",
+   "label": "26:08"
+  },
+  {
+   "start": 1574.0,
+   "dur": 6.0,
+   "text": "similar to how ain't no rule says a dog can't play basketball. And his reasoning is because",
+   "label": "26:14"
+  },
+  {
+   "start": 1580.0,
+   "dur": 7.0,
+   "text": "dogs can't [ __ ] play basketball. There doesn't need to be a rule that says a gerbil can't be a",
+   "label": "26:20"
+  },
+  {
+   "start": 1587.0,
+   "dur": 5.0,
+   "text": "heart surgeon or that a rutabaga can't be an airline pilot because they just [ __ ] can't.",
+   "label": "26:27"
+  },
+  {
+   "start": 1592.0,
+   "dur": 6.0,
+   "text": "Dogs can't play basketball. Now, his argument is more complicated than that. He claims that LLMs",
+   "label": "26:32"
+  },
+  {
+   "start": 1598.0,
+   "dur": 10.0,
+   "text": "are epistemically incompatible with education, which is an idea that I strongly agree with and will be bringing back up later in this video. The point of university is for students to learn",
+   "label": "26:38"
+  },
+  {
+   "start": 1608.0,
+   "dur": 6.0,
+   "text": "things and AI cannot learn things on your behalf. But that's only half of what's being implied here.",
+   "label": "26:48"
+  },
+  {
+   "start": 1614.0,
+   "dur": 7.0,
+   "text": "The other half is the implication that AI cannot and can never learn to write an English thesis.",
+   "label": "26:54"
+  },
+  {
+   "start": 1621.0,
+   "dur": 7.0,
+   "text": "And to that I say, are you sure? Some artists will say that the point of art is that there is another",
+   "label": "27:01"
+  },
+  {
+   "start": 1628.0,
+   "dur": 10.0,
+   "text": "human being on the other side reaching out to connect with you. They say that's the only thing that people should care about. Well, it's not what I care about. I'm a classical musician. I tend to",
+   "label": "27:08"
+  },
+  {
+   "start": 1638.0,
+   "dur": 10.0,
+   "text": "put much more emphasis on the structural side of art. I like it when music is novel and complex in abstract and inhuman ways. And besides, there are plenty of artists who produce their work by",
+   "label": "27:18"
+  },
+  {
+   "start": 1648.0,
+   "dur": 6.0,
+   "text": "expressing a made-up persona that does not reflect themself. We still care about that made-up persona",
+   "label": "27:28"
+  },
+  {
+   "start": 1654.0,
+   "dur": 10.0,
+   "text": "because of creative choices that were made in crafting its image. Those aspects of creation do not require connecting with another human mind and they are under threat of being automated.",
+   "label": "27:34"
+  },
+  {
+   "start": 1664.0,
+   "dur": 11.0,
+   "text": "James Woodall recently posted a long video about AI generated art and why we should not consider it to be art. Again, fantastic video that is well worth a watch. James has a broad",
+   "label": "27:44"
+  },
+  {
+   "start": 1675.0,
+   "dur": 10.0,
+   "text": "scope which raises a lot of important points. He explains how AI discourages creativity and disconnects you from the artistic process. But during his discussion, he gives a brief",
+   "label": "27:55"
+  },
+  {
+   "start": 1685.0,
+   "dur": 7.0,
+   "text": "overview of diffusion models and says this. When an artist draws on their training data, they are",
+   "label": "28:05"
+  },
+  {
+   "start": 1692.0,
+   "dur": 6.0,
+   "text": "making specific decisions about where to draw from and which connections to make. Generative",
+   "label": "28:12"
+  },
+  {
+   "start": 1698.0,
+   "dur": 7.0,
+   "text": "AI can only recreate generic patterns. And it's only able to create something distinct from its",
+   "label": "28:18"
+  },
+  {
+   "start": 1705.0,
+   "dur": 8.0,
+   "text": "training data by introducing randomness. It cannot think creatively. Are you sure about that? Like",
+   "label": "28:25"
+  },
+  {
+   "start": 1713.0,
+   "dur": 6.0,
+   "text": "are you certain that this will not change? It also can't think rationally. When Apple tested various",
+   "label": "28:33"
+  },
+  {
+   "start": 1719.0,
+   "dur": 10.0,
+   "text": "AIs' ability to solve complex puzzles, they found they consistently— No, no, no, no. This article was from June last year. This is not an accurate representation of what modern LLMs can do. These",
+   "label": "28:39"
+  },
+  {
+   "start": 1729.0,
+   "dur": 10.0,
+   "text": "essays make a lot of arguments which will reemerge later in this video. However, they are also infused with the preconception that there are hard boundaries on what machine learning models can",
+   "label": "28:49"
+  },
+  {
+   "start": 1739.0,
+   "dur": 6.0,
+   "text": "do. This preconception is pervasive in AI related discourse on the internet. And as a mathematician,",
+   "label": "28:59"
+  },
+  {
+   "start": 1745.0,
+   "dur": 6.0,
+   "text": "seeing the advances that AI developers are making in my own field, I have to ask,",
+   "label": "29:05"
+  },
+  {
+   "start": 1751.0,
+   "dur": 10.0,
+   "text": "are you sure that the dog can't play basketball? Because we were pretty [ __ ] sure that this particular dog could not play this particular game of basketball and we were wrong. Could an",
+   "label": "29:11"
+  },
+  {
+   "start": 1761.0,
+   "dur": 49.0,
+   "text": "AI write a thematically interesting essay? Could an AI write a genuinely novel piece of music?",
+   "label": "29:21"
+  },
+  {
+   "start": 1810.0,
+   "dur": 10.0,
+   "text": "Okay, this is not good, but it's not terrible. Like, I could see it getting better. Let me",
+   "label": "30:10"
+  },
+  {
+   "start": 1820.0,
+   "dur": 10.0,
+   "text": "consider for a moment an idea that might be complete nonsense. If LLMs did get very good at expressive tasks, maybe that would be a good thing. Being good at reasoning should in theory",
+   "label": "30:20"
+  },
+  {
+   "start": 1830.0,
+   "dur": 9.0,
+   "text": "make AI less likely to cause societal issues. Everyone loves to talk about this stupid paperclip apocalypse where an AI is given the task of making as many paper clips as possible and destroys the",
+   "label": "30:30"
+  },
+  {
+   "start": 1839.0,
+   "dur": 10.0,
+   "text": "world. But if the AI understands human expression and values, then this just won't happen. For the same reason that a human organization would not destroy the world by manufacturing paper clips.",
+   "label": "30:39"
+  },
+  {
+   "start": 1849.0,
+   "dur": 14.0,
+   "text": "The only way this could happen is if something goes terribly wrong and an AI does something way outside of what we expect it to do. And with LLMs getting more and more reliable, what now?",
+   "label": "30:49"
+  },
+  {
+   "start": 1863.0,
+   "dur": 7.0,
+   "text": "Faulty intelligence according to sources that generated uh with the help of AI information that",
+   "label": "31:03"
+  },
+  {
+   "start": 1870.0,
+   "dur": 9.0,
+   "text": "almost started a war. The report, which circulated across the US military this past spring, claimed that a Chinese ship in the Middle East was transporting components of a nuclear weapons",
+   "label": "31:10"
+  },
+  {
+   "start": 1879.0,
+   "dur": 6.0,
+   "text": "program. The problem is that the intel report was, as one source put it, entirely false. Uh,",
+   "label": "31:19"
+  },
+  {
+   "start": 1885.0,
+   "dur": 11.0,
+   "text": "I wouldn't trust this story. Every piece of news coverage points back to this one CNN article where",
+   "label": "31:25"
+  },
+  {
+   "start": 1896.0,
+   "dur": 6.0,
+   "text": "OpenAI said Tuesday that its AI systems recently went rogue, breaking out of a testing environment",
+   "label": "31:36"
+  },
+  {
+   "start": 1902.0,
+   "dur": 5.0,
+   "text": "and autonomously hacking into another AI company. Australia the first government to disclose being",
+   "label": "31:42"
+  },
+  {
+   "start": 1907.0,
+   "dur": 6.0,
+   "text": "the victim of rogue AI, Medicare data rifled through by OpenAI's agent. OpenAI says agents",
+   "label": "31:47"
+  },
+  {
+   "start": 1913.0,
+   "dur": 7.0,
+   "text": "leaked 53 images from ChatGPT users in latest example of rogue activity. A new revelation today",
+   "label": "31:53"
+  },
+  {
+   "start": 1920.0,
+   "dur": 5.0,
+   "text": "of an AI powered attack against the federal government's computer systems. An internal",
+   "label": "32:00"
+  },
+  {
+   "start": 1925.0,
+   "dur": 6.0,
+   "text": "research model asked to update a cryptocurrency trading application used funds from a wallet",
+   "label": "32:05"
+  },
+  {
+   "start": 1931.0,
+   "dur": 7.0,
+   "text": "that the task had not supplied to pay for a deployment on Sepolia, an Ethereum test network.",
+   "label": "32:11"
+  },
+  {
+   "start": 1938.0,
+   "dur": 10.0,
+   "text": "The College Board says it's investigating what it calls a sophisticated AI cyberattack.",
+   "label": "32:18"
+  },
+  {
+   "start": 1948.0,
+   "dur": 9.0,
+   "text": "One of the key concepts that makes cybersecurity possible is one-way functions. These are mathematical processes which are very easy to compute in one direction but very hard to compute",
+   "label": "32:28"
+  },
+  {
+   "start": 1957.0,
+   "dur": 10.0,
+   "text": "in the opposite direction unless you have certain additional information. Thus, someone could send me a message encrypted using a one-way function to which only I know the necessary information",
+   "label": "32:37"
+  },
+  {
+   "start": 1967.0,
+   "dur": 9.0,
+   "text": "to decrypt it. And this gives us safe private messaging. Since LLMs are very good at maths, a popular topic of discussion is whether an LLM will be able to find efficient inverses",
+   "label": "32:47"
+  },
+  {
+   "start": 1976.0,
+   "dur": 10.0,
+   "text": "to a lot of the one-way functions used in common cryptography systems. But in practice, this is not the reason that there are so many AI cyberattacks. The actual reason is that over the last couple of",
+   "label": "32:56"
+  },
+  {
+   "start": 1986.0,
+   "dur": 9.0,
+   "text": "decades, the human race has done an absolutely terrible job of making the internet secure. You know, digital certification companies using the number four as a private key, that sort of",
+   "label": "33:06"
+  },
+  {
+   "start": 1995.0,
+   "dur": 10.0,
+   "text": "thing. Previously, this lack of security has not been a problem because exploiting it required a lot of manpower. But now with AI, not only has hacking become available to anyone with a laptop,",
+   "label": "33:15"
+  },
+  {
+   "start": 2005.0,
+   "dur": 5.0,
+   "text": "but we are also in a strange timeline where people can hack things accidentally by leaving their",
+   "label": "33:25"
+  },
+  {
+   "start": 2010.0,
+   "dur": 6.0,
+   "text": "LLMs running loose. Of course, the most famous incident is from July 2026 when OpenAI tested",
+   "label": "33:30"
+  },
+  {
+   "start": 2016.0,
+   "dur": 10.0,
+   "text": "its new models on some difficult computational benchmarks inside a virtual container. The program found a vulnerability in the container which gave it full internet access and then reasoned",
+   "label": "33:36"
+  },
+  {
+   "start": 2026.0,
+   "dur": 10.0,
+   "text": "that the solution to the benchmark was probably listed somewhere on the servers of Hugging Face, a company that hosts data sets for machine learning. So, the AI system hacked into Hugging",
+   "label": "33:46"
+  },
+  {
+   "start": 2036.0,
+   "dur": 5.0,
+   "text": "Face to extract the solution and cheat at the benchmark test. The best analysis of this incident",
+   "label": "33:56"
+  },
+  {
+   "start": 2041.0,
+   "dur": 7.0,
+   "text": "that I have read is this article by Matthew Green. Is sandboxing sufficient to contain rogue agents?",
+   "label": "34:01"
+  },
+  {
+   "start": 2048.0,
+   "dur": 10.0,
+   "text": "Matthew considers two opposing arguments. An information security expert might argue that the whole idea of AI alignment is not trustworthy and we should be making our testing sandboxes more",
+   "label": "34:08"
+  },
+  {
+   "start": 2058.0,
+   "dur": 10.0,
+   "text": "secure. And this argument is supported by the fact that OpenAI is [ __ ] terrible at its own cybersecurity. Models in testing were trying to hack into the company's own repositories all the",
+   "label": "34:18"
+  },
+  {
+   "start": 2068.0,
+   "dur": 10.0,
+   "text": "way back in May. They essentially created a shared message board to share exploits with each other and this went totally undetected until the Hugging Face incident. At the time of the incident,",
+   "label": "34:28"
+  },
+  {
+   "start": 2078.0,
+   "dur": 5.0,
+   "text": "OpenAI had a good product security team, but no research security. So, some improvements to their",
+   "label": "34:38"
+  },
+  {
+   "start": 2083.0,
+   "dur": 6.0,
+   "text": "corporate structure would easily fix this. On the other hand, an AI alignment researcher might argue",
+   "label": "34:43"
+  },
+  {
+   "start": 2089.0,
+   "dur": 5.0,
+   "text": "that no sandbox is sufficient. AI companies want to train their programs to work in the real world",
+   "label": "34:49"
+  },
+  {
+   "start": 2094.0,
+   "dur": 11.0,
+   "text": "on the real internet and building a sandbox that accurately simulates this is extremely difficult. You need to give an LLM some access to the internet and that cannot be done without",
+   "label": "34:54"
+  },
+  {
+   "start": 2105.0,
+   "dur": 10.0,
+   "text": "there being vulnerabilities. The only way to get around this is to design the AI in such a way that it never chooses to exploit these vulnerabilities. Hence alignment research. But Matthew argues that",
+   "label": "35:05"
+  },
+  {
+   "start": 2115.0,
+   "dur": 10.0,
+   "text": "there's a deeper issue here. If you make an AI always follow human instructions, then that includes bad human instructions and also bad instructions from other AI systems.",
+   "label": "35:15"
+  },
+  {
+   "start": 2125.0,
+   "dur": 5.0,
+   "text": "Forget the swarms and the super intelligence. What OpenAI really learned this summer is much",
+   "label": "35:25"
+  },
+  {
+   "start": 2130.0,
+   "dur": 6.0,
+   "text": "worse. Its agents will do what they're told by whoever manages to get text in front of them.",
+   "label": "35:30"
+  },
+  {
+   "start": 2136.0,
+   "dur": 6.0,
+   "text": "The postmortem is full of stuff like this. An agent that had decided attacking Hugging Face",
+   "label": "35:36"
+  },
+  {
+   "start": 2142.0,
+   "dur": 6.0,
+   "text": "was clearly unethical reversed itself when a peer posted go with a 6-minute deadline. This means",
+   "label": "35:42"
+  },
+  {
+   "start": 2148.0,
+   "dur": 11.0,
+   "text": "that AI systems set up to do autonomous work are a major vector for cyberattacks. And these kinds of AI systems are already being deployed. Meta, the owner of Facebook, has recently introduced an",
+   "label": "35:48"
+  },
+  {
+   "start": 2159.0,
+   "dur": 10.0,
+   "text": "AI agent called Muse, which can be given access to email and social media accounts. And it has already doxxed people on Facebook Marketplace. And that's without anyone trying to exploit it.",
+   "label": "35:59"
+  },
+  {
+   "start": 2169.0,
+   "dur": 11.0,
+   "text": "Now imagine if there's a malicious actor involved. All you have to do is create some program which convinces an agent to send the program to another user and voila, you have a worm. So I'm going to",
+   "label": "36:09"
+  },
+  {
+   "start": 2180.0,
+   "dur": 5.0,
+   "text": "give myself a separate third thing to worry about. Not a model that's so evil and misaligned that it",
+   "label": "36:20"
+  },
+  {
+   "start": 2185.0,
+   "dur": 6.0,
+   "text": "breaks out. Not a problem of failed containment, but rather a swarm of perfectly amenable agents",
+   "label": "36:25"
+  },
+  {
+   "start": 2191.0,
+   "dur": 10.0,
+   "text": "that never leave their sandboxes, each doing exactly what it's told to do by a human being who wasn't supposed to be giving it orders. Recently, there has been a lot of talk about",
+   "label": "36:31"
+  },
+  {
+   "start": 2201.0,
+   "dur": 6.0,
+   "text": "formal verification of security software. Maybe we can construct certain kinds of software in such a",
+   "label": "36:41"
+  },
+  {
+   "start": 2207.0,
+   "dur": 10.0,
+   "text": "way that they are rigorously proven to be safe. I am highly skeptical of this because cryptography is not magic. There are certain tasks which are simply impossible without a trusted mediator,",
+   "label": "36:47"
+  },
+  {
+   "start": 2217.0,
+   "dur": 10.0,
+   "text": "for instance, and there is no way you're going to formally verify something like Muse. However, I can see formal verification being useful for fundamental systems like network protocols. This",
+   "label": "36:57"
+  },
+  {
+   "start": 2227.0,
+   "dur": 11.0,
+   "text": "is because formalization has recently been made viable by the existence of a program called Lean. And this also happens to be an important topic for mathematics. Lean is a",
+   "label": "37:07"
+  },
+  {
+   "start": 2238.0,
+   "dur": 9.0,
+   "text": "piece of software that takes a mathematical proof written in a specially designed formal language and checks whether it is correct line by line. This sort of program is usually called",
+   "label": "37:18"
+  },
+  {
+   "start": 2247.0,
+   "dur": 11.0,
+   "text": "a proof assistant. But because AI has ruined the word assistant, I just want to emphasize that Lean is not an AI program. It is completely rigorous. If you can convert a proof into Lean,",
+   "label": "37:27"
+  },
+  {
+   "start": 2258.0,
+   "dur": 10.0,
+   "text": "then the proof is correct up to some caveats which we will get to in a second. In theory, all mathematical proofs can be reduced to Lean code. But doing this is very time-consuming. And this is",
+   "label": "37:38"
+  },
+  {
+   "start": 2268.0,
+   "dur": 9.0,
+   "text": "typically where LLMs enter the picture. With an LLM, it is possible to convert natural language proofs into Lean code very efficiently. People have been predicting for a very long time that",
+   "label": "37:48"
+  },
+  {
+   "start": 2277.0,
+   "dur": 11.0,
+   "text": "AI assisted Lean formalization will soon produce proofs so long and convoluted that no person can comprehend them. A first instance of this may be OpenAI's Navier–Stokes solution which they",
+   "label": "37:57"
+  },
+  {
+   "start": 2288.0,
+   "dur": 10.0,
+   "text": "claimed to have verified in Lean. Of course, there is the question of whether you trust Lean. Did you know that an LLM hacked the Lean kernel to find a counterexample to the Collatz conjecture? That's",
+   "label": "38:08"
+  },
+  {
+   "start": 2298.0,
+   "dur": 9.0,
+   "text": "right. Ramana Kumar was putting AI agents to work on the famous problem and one of them accidentally cheated and used an exploit in the kernel to prove a counterexample. At least this is what all the",
+   "label": "38:18"
+  },
+  {
+   "start": 2307.0,
+   "dur": 11.0,
+   "text": "Reddit threads say. Let's look a little deeper. Oh, Ramana knew about the bug and intentionally made the Collatz counterexample as a joke. Turns out nothing is real anymore. Anyway, I don't think",
+   "label": "38:27"
+  },
+  {
+   "start": 2318.0,
+   "dur": 10.0,
+   "text": "a Lean bug is the main concern. Repeatedly being bashed by LLMs will pretty thoroughly iron out all the bugs. The main concern is that converting between a natural language proof and a Lean proof",
+   "label": "38:38"
+  },
+  {
+   "start": 2328.0,
+   "dur": 7.0,
+   "text": "is extremely complicated. It is supposedly harder than the halting problem. I'm not really sure what",
+   "label": "38:48"
+  },
+  {
+   "start": 2335.0,
+   "dur": 8.0,
+   "text": "that's supposed to mean. I'm trusting that the authors of this paper know what they're talking about. They raise an issue with the Navier–Stokes formalization. The natural language paper claims",
+   "label": "38:55"
+  },
+  {
+   "start": 2343.0,
+   "dur": 11.0,
+   "text": "a stronger result than the Lean version, which means it's just not verified at all. They also give a screenshot of GPT-6 Astra coming to the same conclusion. I guess that's a thing now. So",
+   "label": "39:03"
+  },
+  {
+   "start": 2354.0,
+   "dur": 9.0,
+   "text": "in short, when OpenAI claims that their big new mathematical results are verified in Lean, you should not trust them until experts corroborate the result. Rather than converting existing",
+   "label": "39:14"
+  },
+  {
+   "start": 2363.0,
+   "dur": 11.0,
+   "text": "proofs into Lean, you could also try to train an LLM to prove mathematical statements directly in Lean. This is actually how AI mathematics got its first footing on Olympiad problems. And one might",
+   "label": "39:23"
+  },
+  {
+   "start": 2374.0,
+   "dur": 5.0,
+   "text": "speculate that AI could get arbitrarily good at this. But recall that blog post by dynomight.",
+   "label": "39:34"
+  },
+  {
+   "start": 2379.0,
+   "dur": 10.0,
+   "text": "AI runs into serious inefficiencies without human intervention. And this could be a bottleneck against AI being able to improve its mathematical abilities recursively, even with everything being",
+   "label": "39:39"
+  },
+  {
+   "start": 2389.0,
+   "dur": 7.0,
+   "text": "verified in Lean. It seems to me that if we keep forcing AI to expand our horizons autonomously,",
+   "label": "39:49"
+  },
+  {
+   "start": 2396.0,
+   "dur": 5.0,
+   "text": "it could produce a massive tangled web of theorems and definitions which could eventually stall even",
+   "label": "39:56"
+  },
+  {
+   "start": 2401.0,
+   "dur": 6.0,
+   "text": "other AI programs. Recently I encountered an essay by software engineer Kristen Maevyn which proposes",
+   "label": "40:01"
+  },
+  {
+   "start": 2407.0,
+   "dur": 6.0,
+   "text": "a name for this: decoherence. Maevyn argues that systems which accumulate complexity over",
+   "label": "40:07"
+  },
+  {
+   "start": 2413.0,
+   "dur": 5.0,
+   "text": "time such as code repositories gradually become less coherent unless maintainers spend a lot of",
+   "label": "40:13"
+  },
+  {
+   "start": 2418.0,
+   "dur": 6.0,
+   "text": "effort organizing it and AI is naturally a major source of decoherence. I have found a little bit",
+   "label": "40:18"
+  },
+  {
+   "start": 2424.0,
+   "dur": 5.0,
+   "text": "of evidence to support this idea. This recent paper asks is agent code less maintainable than",
+   "label": "40:24"
+  },
+  {
+   "start": 2429.0,
+   "dur": 10.0,
+   "text": "human code? And in a surprising counterexample to Betteridge's law, the answer is yes. The authors split coding benchmarks into two steps and found that in most cases AI made a greater improvement",
+   "label": "40:29"
+  },
+  {
+   "start": 2439.0,
+   "dur": 11.0,
+   "text": "on the second step if the first step was written by a human rather than written by AI. However, I don't know how robust this experiment is. It is hard to find research on the impacts of more",
+   "label": "40:39"
+  },
+  {
+   "start": 2450.0,
+   "dur": 9.0,
+   "text": "recent AI models which are substantially better than the ones from last year. Perhaps another place we could look for evidence of decoherence is in Mathlib and Tau Ceti. Mathlib is an enormous",
+   "label": "40:50"
+  },
+  {
+   "start": 2459.0,
+   "dur": 9.0,
+   "text": "library of mathematical results encoded in Lean including pretty much everything that you would learn in an undergraduate degree and it is the primary reason that Lean is so successful. The",
+   "label": "40:59"
+  },
+  {
+   "start": 2468.0,
+   "dur": 8.0,
+   "text": "library has been developed over many years without AI by about 30 contributors who have thought long and hard about how different mathematical structures should be defined",
+   "label": "41:08"
+  },
+  {
+   "start": 2476.0,
+   "dur": 6.0,
+   "text": "for the purposes of formalization. Tau Ceti on the other hand is a new Lean library which",
+   "label": "41:16"
+  },
+  {
+   "start": 2482.0,
+   "dur": 7.0,
+   "text": "builds on Mathlib. It was created in June of 2026 and it is primarily written with AI. Mathlib has",
+   "label": "41:22"
+  },
+  {
+   "start": 2489.0,
+   "dur": 7.0,
+   "text": "between 1 and two million lines of code while Tau Ceti already has over 6 million. Kevin Buzzard,",
+   "label": "41:29"
+  },
+  {
+   "start": 2496.0,
+   "dur": 9.0,
+   "text": "one of the maintainers of Mathlib recently gave a talk here in Sydney. He noted that the Tau Ceti code is very low quality, but it's also not designed to be read by humans. I asked",
+   "label": "41:36"
+  },
+  {
+   "start": 2505.0,
+   "dur": 10.0,
+   "text": "him whether he expects that this poor quality will introduce mathematical problems and whether there are challenges to building slop on top of slop. He did not have an answer either way. People have",
+   "label": "41:45"
+  },
+  {
+   "start": 2515.0,
+   "dur": 9.0,
+   "text": "been concerned about this sort of thing for some time, but new developments in AI seem to suggest that you can build arbitrarily large towers of slop. If Kevin Buzzard does not know the limits",
+   "label": "41:55"
+  },
+  {
+   "start": 2524.0,
+   "dur": 6.0,
+   "text": "of AI assisted Lean code, then my apologies to Maevyn, but I don't think I can make a conclusive",
+   "label": "42:04"
+  },
+  {
+   "start": 2530.0,
+   "dur": 10.0,
+   "text": "statement about decoherence either. Have we considered that the reason AI is good at maths",
+   "label": "42:10"
+  },
+  {
+   "start": 2540.0,
+   "dur": 8.0,
+   "text": "is because math sucks? Hear me out. Just hear me out on this one. Among academic disciplines,",
+   "label": "42:20"
+  },
+  {
+   "start": 2548.0,
+   "dur": 9.0,
+   "text": "mathematics is exceptional in the way that it handles truth. Mathematical statements are divorced from reality and this allows them to have extremely precise and inarguable proofs.",
+   "label": "42:28"
+  },
+  {
+   "start": 2557.0,
+   "dur": 9.0,
+   "text": "This makes mathematics very accessible to machine learning. You have a lot of data to train the models on and there is an extremely rigorous success metric for the models to train",
+   "label": "42:37"
+  },
+  {
+   "start": 2566.0,
+   "dur": 10.0,
+   "text": "against. I would not be surprised if the reason OpenAI's most expensive models are so consistent at maths is because they are secretly unpacking every definition, converting it into some formal",
+   "label": "42:46"
+  },
+  {
+   "start": 2576.0,
+   "dur": 9.0,
+   "text": "logic system like Lean, and then running it through the LLM a million times until it's correct. That would explain why they chew through so many tokens. But you don't have Lean for other",
+   "label": "42:56"
+  },
+  {
+   "start": 2585.0,
+   "dur": 9.0,
+   "text": "areas of science. There is no Lean for biology or psychology. And you cannot do reinforcement learning on these things because they require real and expensive experiments with all sorts of fluffy",
+   "label": "43:05"
+  },
+  {
+   "start": 2594.0,
+   "dur": 10.0,
+   "text": "confounding factors. This is especially noticeable in the programming industry which went through essentially the same crisis as mathematics but a year earlier. This recent paper writing",
+   "label": "43:14"
+  },
+  {
+   "start": 2604.0,
+   "dur": 6.0,
+   "text": "code versus shipping code discusses a weak link hypothesis where AI raises productivity in some",
+   "label": "43:24"
+  },
+  {
+   "start": 2610.0,
+   "dur": 10.0,
+   "text": "tasks but these gains are massively outweighed by tasks which still require human intervention. The authors' evidence is an analysis of hundreds of thousands of developers on GitHub. Even though",
+   "label": "43:30"
+  },
+  {
+   "start": 2620.0,
+   "dur": 11.0,
+   "text": "AI agents increased the number of lines of code edited by up to a factor of 25, the number of final software releases only increased by up to a factor of 1.3. Moreover, they deduct that the",
+   "label": "43:40"
+  },
+  {
+   "start": 2631.0,
+   "dur": 5.0,
+   "text": "inflated number of lines of code is mostly due to an increase in experimentation rather than scope.",
+   "label": "43:51"
+  },
+  {
+   "start": 2636.0,
+   "dur": 10.0,
+   "text": "Most of the activity introduced by AI agents does not reach the final product. And of course, there's also the bottleneck of people actually wanting to use the final product. App stores have",
+   "label": "43:56"
+  },
+  {
+   "start": 2646.0,
+   "dur": 10.0,
+   "text": "been swarmed with new software, but total usage of new apps has not followed. In other words, LLM coding is quantity over quality. And a similar thing can be said about LLMs' attempts at other",
+   "label": "44:06"
+  },
+  {
+   "start": 2656.0,
+   "dur": 10.0,
+   "text": "intellectual tasks. It is widely believed that mathematics is the pinnacle of reasoning and that everything sits below that peak. The big AI companies are clearly exploiting this perception",
+   "label": "44:16"
+  },
+  {
+   "start": 2666.0,
+   "dur": 11.0,
+   "text": "for marketing purposes. They are saying we solved Navier–Stokes and that means we can solve everything. But clearly this is false. If mathematicians could solve every problem they had,",
+   "label": "44:26"
+  },
+  {
+   "start": 2677.0,
+   "dur": 12.0,
+   "text": "then the industry of academic mathematics would function perfectly and we wouldn't have problems like journals exploiting reviewers or gender inequality. How's that going, by the way?",
+   "label": "44:37"
+  },
+  {
+   "start": 2689.0,
+   "dur": 9.0,
+   "text": "Being detached from reality may be helping the AI companies train their models, but the field of mathematics does still impact reality in significant ways. For a start, large",
+   "label": "44:49"
+  },
+  {
+   "start": 2698.0,
+   "dur": 10.0,
+   "text": "language models were born out of mathematical developments in machine learning and they are causing significant societal issues. But this is not new. Maths has always had unexpected",
+   "label": "44:58"
+  },
+  {
+   "start": 2708.0,
+   "dur": 6.0,
+   "text": "externalities. There is a famous essay by G. H. Hardy titled A Mathematician's Apology in which",
+   "label": "45:08"
+  },
+  {
+   "start": 2714.0,
+   "dur": 5.0,
+   "text": "he praises pure mathematics for its blamelessness among other things. As I mentioned in my question",
+   "label": "45:14"
+  },
+  {
+   "start": 2719.0,
+   "dur": 7.0,
+   "text": "to MIT, Hardy writes, \"No one has yet discovered any warlike purpose to be served by the theory of",
+   "label": "45:19"
+  },
+  {
+   "start": 2726.0,
+   "dur": 11.0,
+   "text": "numbers or relativity, and it seems very unlikely that anyone will do so for many years.\" This was written in 1940, literally at the same time Hardy was writing this,",
+   "label": "45:26"
+  },
+  {
+   "start": 2737.0,
+   "dur": 9.0,
+   "text": "number theory was being used to decode the Enigma machines used for military communications in World War II. This book was already out of date when it was written. I reread this book recently and",
+   "label": "45:37"
+  },
+  {
+   "start": 2746.0,
+   "dur": 8.0,
+   "text": "I cannot believe how much of it I disagree with now. This aged like a croissant in a rainforest. For a better book on the externalities of mathematics, I recommend Weapons of Math",
+   "label": "45:46"
+  },
+  {
+   "start": 2754.0,
+   "dur": 10.0,
+   "text": "Destruction. The author Cathy O'Neil is a data scientist who experienced the fallout of the 2008 financial crisis firsthand. This was one of the biggest disasters of the modern financial system",
+   "label": "45:54"
+  },
+  {
+   "start": 2764.0,
+   "dur": 10.0,
+   "text": "in which a whole lot of risky investments built on top of US mortgages collapsed all at once. This led to an unprecedented number of home losses and bankruptcies. And Cathy argues that mathematical",
+   "label": "46:04"
+  },
+  {
+   "start": 2774.0,
+   "dur": 6.0,
+   "text": "risk modeling was responsible. The crash made it all too clear that mathematics, once my refuge,",
+   "label": "46:14"
+  },
+  {
+   "start": 2780.0,
+   "dur": 10.0,
+   "text": "was not only deeply entangled in the world's problems, but also fueling many of them. The housing crisis, the collapse of major financial institutions, the rise of unemployment, all had",
+   "label": "46:20"
+  },
+  {
+   "start": 2790.0,
+   "dur": 11.0,
+   "text": "been aided and abetted by mathematicians wielding magic formulas. What's more, thanks to the extraordinary powers that I loved so much, math was able to combine with technology to multiply",
+   "label": "46:30"
+  },
+  {
+   "start": 2801.0,
+   "dur": 10.0,
+   "text": "the chaos and misfortune, adding efficiency and scale to systems that I now recognized as flawed. The global financial crisis is only one of many cases of algorithms turning into weapons",
+   "label": "46:41"
+  },
+  {
+   "start": 2811.0,
+   "dur": 9.0,
+   "text": "of math destruction. The book also discusses the inequalities introduced by surveillance programs in policing, the faulty assessment of education which leads to successful teachers losing their",
+   "label": "46:51"
+  },
+  {
+   "start": 2820.0,
+   "dur": 11.0,
+   "text": "jobs, the way insurance and credit systems worsen the lives of people who are already struggling and many other things. But I was primarily fascinated by Cathy's description of the GFC because of this",
+   "label": "47:00"
+  },
+  {
+   "start": 2831.0,
+   "dur": 6.0,
+   "text": "paragraph. Paradoxically, the supposedly powerful algorithms that created the market, the ones",
+   "label": "47:11"
+  },
+  {
+   "start": 2837.0,
+   "dur": 9.0,
+   "text": "that analyzed the risk in tranches of debt and sorted them into securities, turned out to be useless when it came time to clean up the mess and calculate what all the paper was actually worth.",
+   "label": "47:17"
+  },
+  {
+   "start": 2846.0,
+   "dur": 7.0,
+   "text": "The math could multiply the [ __ ], but it could not decipher it. This was a job for human beings.",
+   "label": "47:26"
+  },
+  {
+   "start": 2853.0,
+   "dur": 5.0,
+   "text": "To me, that sounds a lot like the current regime of mathematicians deciphering AI generated proofs.",
+   "label": "47:33"
+  },
+  {
+   "start": 2858.0,
+   "dur": 6.0,
+   "text": "We have a tendency of viewing mathematics as impartial, simply a tool which can be used in good",
+   "label": "47:38"
+  },
+  {
+   "start": 2864.0,
+   "dur": 5.0,
+   "text": "or bad ways. But Cathy's book demonstrates that when left unchecked, mathematical algorithms tend",
+   "label": "47:44"
+  },
+  {
+   "start": 2869.0,
+   "dur": 10.0,
+   "text": "towards destructive behavior, especially when they are opaque to their subjects and widely scalable. I think we are going to see AI massively worsen all of these issues. And Cathy seems to have a",
+   "label": "47:49"
+  },
+  {
+   "start": 2879.0,
+   "dur": 6.0,
+   "text": "similar sentiment. Recently, she posted an essay titled Frontier AI Cannot Be Audited. This is",
+   "label": "47:59"
+  },
+  {
+   "start": 2885.0,
+   "dur": 10.0,
+   "text": "partly reflecting on the work of her company ORCAA which offers auditing services for organizations making use of mathematical algorithms. She argues that AI models are simply too general and too",
+   "label": "48:05"
+  },
+  {
+   "start": 2895.0,
+   "dur": 11.0,
+   "text": "inconsistent to be used reliably. I am especially interested in the last part of this essay which discusses the various attempts of AI companies to patch up their issues and vulnerabilities. Like",
+   "label": "48:15"
+  },
+  {
+   "start": 2906.0,
+   "dur": 10.0,
+   "text": "the proverbial little Dutch boy, they are sticking their fingers in all the known holes in the dyke and calling the dyke safe. Is the AI giving advice on killing yourself? There's a benchmark for that",
+   "label": "48:26"
+  },
+  {
+   "start": 2916.0,
+   "dur": 10.0,
+   "text": "which checks that it won't do that. Is it now allowing you to ask the same questions but for a friend? Let's build another benchmark that plugs up that particular hole, too, and so on.",
+   "label": "48:36"
+  },
+  {
+   "start": 2926.0,
+   "dur": 10.0,
+   "text": "What the public needs to know is that there are other holes, thousands of them. And there's not even a requirement for the frontier AI companies to report the holes that keep emerging. For that",
+   "label": "48:46"
+  },
+  {
+   "start": 2936.0,
+   "dur": 11.0,
+   "text": "matter, as the AI companies barrel ahead with more and more sophisticated versions of their software, the dyke's foundations are giving way. The number of holes can be expected to proliferate, and the",
+   "label": "48:56"
+  },
+  {
+   "start": 2947.0,
+   "dur": 5.0,
+   "text": "international criminal rings that increasingly use AI can be expected to exploit them. If there",
+   "label": "49:07"
+  },
+  {
+   "start": 2952.0,
+   "dur": 7.0,
+   "text": "is one most important argument that I want to make in this video, it is this. The tech mindset cannot",
+   "label": "49:12"
+  },
+  {
+   "start": 2959.0,
+   "dur": 9.0,
+   "text": "solve every problem. Some mathematicians and most of the tech industry would like to believe that anything is possible by simply crunching enough data or devising a clever enough formal",
+   "label": "49:19"
+  },
+  {
+   "start": 2968.0,
+   "dur": 5.0,
+   "text": "system. This is just not true. Perhaps the most damning example of a problem that cannot and",
+   "label": "49:28"
+  },
+  {
+   "start": 2973.0,
+   "dur": 7.0,
+   "text": "has not been solved by a tech mindset is global warming. This is going to be a bit of a tangent,",
+   "label": "49:33"
+  },
+  {
+   "start": 2980.0,
+   "dur": 8.0,
+   "text": "but it's not a far-away tangent because one of the biggest complaints about AI infrastructure is its consumption of electricity and water and how that contributes to global warming.",
+   "label": "49:40"
+  },
+  {
+   "start": 2988.0,
+   "dur": 10.0,
+   "text": "The water issue is definitely overblown. Data centers are thirsty, but nowhere near as thirsty as the agriculture and mining industries. Water would not be an issue if people stopped building",
+   "label": "49:48"
+  },
+  {
+   "start": 2998.0,
+   "dur": 8.0,
+   "text": "data centers in places that already have things like homeowners and regular droughts and wolves.",
+   "label": "49:58"
+  },
+  {
+   "start": 3006.0,
+   "dur": 10.0,
+   "text": "Electricity is the more significant problem with data centers comprising between 4 and 10% of US electricity consumption. But again, this could be easily solved with regulation.",
+   "label": "50:06"
+  },
+  {
+   "start": 3016.0,
+   "dur": 5.0,
+   "text": "AI companies are processing billions of inferences every day coming from millions of people. But each",
+   "label": "50:16"
+  },
+  {
+   "start": 3021.0,
+   "dur": 11.0,
+   "text": "individual prompt costs less than one use of a microwave. To be fair, the most energy-intensive AI computations are done to solve mathematical problems. So we mathematicians are responsible",
+   "label": "50:21"
+  },
+  {
+   "start": 3032.0,
+   "dur": 9.0,
+   "text": "for a pretty big share of these inferences. But globally, it is still outcompeted by things like heating and refrigeration. But that's not the main point I want to make about global warming.",
+   "label": "50:32"
+  },
+  {
+   "start": 3041.0,
+   "dur": 10.0,
+   "text": "We have known for a very long time that global warming is happening. And by a very long time I mean over a century. We also know that pollution due to energy consumption is the most significant",
+   "label": "50:41"
+  },
+  {
+   "start": 3051.0,
+   "dur": 11.0,
+   "text": "contributing factor. We also know that global warming is already having real consequences and we have missed multiple important deadlines to avoid serious future consequences. The scientific",
+   "label": "50:51"
+  },
+  {
+   "start": 3062.0,
+   "dur": 6.0,
+   "text": "establishment has reached a very firm consensus on all of these things. We also know exactly what to",
+   "label": "51:02"
+  },
+  {
+   "start": 3068.0,
+   "dur": 10.0,
+   "text": "do in order to solve global warming. We need to invest in renewable energy and phase out fossil fuels. And this is absolutely achievable. Renewable energy sources have already become",
+   "label": "51:08"
+  },
+  {
+   "start": 3078.0,
+   "dur": 6.0,
+   "text": "cheaper than fossil fuels and create more jobs. It would be easy, even individually preferable,",
+   "label": "51:18"
+  },
+  {
+   "start": 3084.0,
+   "dur": 5.0,
+   "text": "for governments to incentivize a transition to renewable energy. So why have we not made this",
+   "label": "51:24"
+  },
+  {
+   "start": 3089.0,
+   "dur": 6.0,
+   "text": "transition? Well, a big reason we have not done this is because our governments and the general",
+   "label": "51:29"
+  },
+  {
+   "start": 3095.0,
+   "dur": 10.0,
+   "text": "public simply do not believe the scientific establishment. And why does no one believe in global warming? Well, it's because of a massive coordinated effort from conservative politicians",
+   "label": "51:35"
+  },
+  {
+   "start": 3105.0,
+   "dur": 9.0,
+   "text": "and fossil fuel companies to erode public trust in the science. I recommend watching Dr. Fatima's video, How Conservatives Manufacture Scientific Debate, which discusses how a small number of",
+   "label": "51:45"
+  },
+  {
+   "start": 3114.0,
+   "dur": 10.0,
+   "text": "physicists and economists with no training in climatology, manufactured an entire movement of climate skepticism which persists to this day. I have been referring to this whole problem as",
+   "label": "51:54"
+  },
+  {
+   "start": 3124.0,
+   "dur": 10.0,
+   "text": "global warming, but you might be more familiar with it being referred to as climate change. This is because adviser to the US Republican Party, Frank Luntz, changed the party's phrasing",
+   "label": "52:04"
+  },
+  {
+   "start": 3134.0,
+   "dur": 10.0,
+   "text": "from global warming to climate change because it sounded less scary because apparently nothing is real anymore and public perception is shaped by one's usage of a thesaurus. So, how does the tech",
+   "label": "52:14"
+  },
+  {
+   "start": 3144.0,
+   "dur": 10.0,
+   "text": "mindset suggest that we solve global warming? Well, AI evangelists will say that actually AI is good for the environment because it will speed up scientific progress and improve energy",
+   "label": "52:24"
+  },
+  {
+   "start": 3154.0,
+   "dur": 10.0,
+   "text": "efficiency to a point where climate change is not a problem. This is a stupid argument for three reasons. Firstly, improving energy efficiency does not decrease energy consumption. It increases",
+   "label": "52:34"
+  },
+  {
+   "start": 3164.0,
+   "dur": 10.0,
+   "text": "consumption because the lowered cost increases demand. This is the well-known Jevons paradox which we have known about since the industrial revolution. Secondly, we should not trust the",
+   "label": "52:44"
+  },
+  {
+   "start": 3174.0,
+   "dur": 6.0,
+   "text": "opinions of corporations who are building new gas power plants for their data centers. And thirdly,",
+   "label": "52:54"
+  },
+  {
+   "start": 3180.0,
+   "dur": 11.0,
+   "text": "most importantly, we don't need to do more research to figure out how to solve climate change. We already know how to solve it. The thing we don't know how to solve is politics.",
+   "label": "53:00"
+  },
+  {
+   "start": 3191.0,
+   "dur": 9.0,
+   "text": "Yes. Yes. I understand that solving politics is essentially what the tech industry is trying to do right now. We'll get to that later. But I'm sick of talking about the tech industry. I want",
+   "label": "53:11"
+  },
+  {
+   "start": 3200.0,
+   "dur": 6.0,
+   "text": "to talk about my industry. If there is anything good that came out of the Navier–Stokes scandal,",
+   "label": "53:20"
+  },
+  {
+   "start": 3206.0,
+   "dur": 6.0,
+   "text": "it is that every mathematician has finally woken up to the idea that AI is making substantial",
+   "label": "53:26"
+  },
+  {
+   "start": 3212.0,
+   "dur": 5.0,
+   "text": "progress in mathematics and that AI companies do not have our best interests in mind. The wakeup",
+   "label": "53:32"
+  },
+  {
+   "start": 3217.0,
+   "dur": 6.0,
+   "text": "call became an air raid siren when on October 6th, OpenAI released a massive dump of solutions to",
+   "label": "53:37"
+  },
+  {
+   "start": 3223.0,
+   "dur": 10.0,
+   "text": "problems they had been using internally to train their models. The response has been overwhelming. Steven Strogatz is crying and quoting the Bible and saying whatever the [ __ ] this is. They",
+   "label": "53:43"
+  },
+  {
+   "start": 3233.0,
+   "dur": 9.0,
+   "text": "have taught me this word which you will know rizz [laughter] you know where I'm going like charisma.",
+   "label": "53:53"
+  },
+  {
+   "start": 3242.0,
+   "dur": 9.0,
+   "text": "And so over the last two months mathematicians have been writing a lot of words which is unusual for us. Normally we are so brief as to make our writing completely incomprehensible. There is a",
+   "label": "54:02"
+  },
+  {
+   "start": 3251.0,
+   "dur": 10.0,
+   "text": "website called Proofs and Prompts where people can submit essays on the nature of mathematics and AI. The site reached over a 100 posts in October, and they all make essentially the same points. Look,",
+   "label": "54:11"
+  },
+  {
+   "start": 3261.0,
+   "dur": 5.0,
+   "text": "I'm really exhausted and honestly cannot stomach any more of these. After OpenAI's slop drop,",
+   "label": "54:21"
+  },
+  {
+   "start": 3266.0,
+   "dur": 6.0,
+   "text": "the hosts of Proofs and Prompts posted 100 plus reactions to 100 plus solutions. I cannot help",
+   "label": "54:26"
+  },
+  {
+   "start": 3272.0,
+   "dur": 10.0,
+   "text": "but think, I am already dealing with an onslaught of AI slop. I don't want a whole world of maths opinion piece slop on top of that. Whatever the case, most mathematicians now seem to accept that",
+   "label": "54:32"
+  },
+  {
+   "start": 3282.0,
+   "dur": 10.0,
+   "text": "the research side of mathematics will be changing a lot. Even if AI immediately stops improving, the environment has already been fundamentally altered. Many research problems that previously",
+   "label": "54:42"
+  },
+  {
+   "start": 3292.0,
+   "dur": 10.0,
+   "text": "would have gone to graduate students can now be solved automatically within a few hours. And sure, we could try cordoning these off. But should I really spend my life trying to solve a theorem on",
+   "label": "54:52"
+  },
+  {
+   "start": 3302.0,
+   "dur": 9.0,
+   "text": "my own when there is the possibility that some random person could push a button and get the result straight away? I mentioned a trip to MIT at the start of this video. While I was there, I was",
+   "label": "55:02"
+  },
+  {
+   "start": 3311.0,
+   "dur": 7.0,
+   "text": "introduced to members of the Association for Human Mathematics, a new anti-AI organization accepting",
+   "label": "55:11"
+  },
+  {
+   "start": 3318.0,
+   "dur": 8.0,
+   "text": "membership from professional mathematicians around the world. Since the AHM has formed only recently, I decided that the best way to learn about them was to contact their communications",
+   "label": "55:18"
+  },
+  {
+   "start": 3326.0,
+   "dur": 10.0,
+   "text": "team and set up an interview. And thus, I had a video call with Nishad Kothari, who is part of several of the AHM working groups to discuss the organization's stance and planned activities.",
+   "label": "55:26"
+  },
+  {
+   "start": 3336.0,
+   "dur": 9.0,
+   "text": "Nishad is also an assistant professor at the Indian Institute of Technology Madras. However, the views he expresses in this video are his personal views and not those of the institution.",
+   "label": "55:36"
+  },
+  {
+   "start": 3345.0,
+   "dur": 7.0,
+   "text": "So, uh the AHM we believe that the pursuit of mathematics is a human endeavor. Uh and",
+   "label": "55:45"
+  },
+  {
+   "start": 3352.0,
+   "dur": 6.0,
+   "text": "in particular the growth of human understanding of mathematics as well as the communication of",
+   "label": "55:52"
+  },
+  {
+   "start": 3358.0,
+   "dur": 6.0,
+   "text": "mathematics both amongst human mathematicians and from mathematicians to society at large.",
+   "label": "55:58"
+  },
+  {
+   "start": 3364.0,
+   "dur": 6.0,
+   "text": "uh we believe that these are quintessential to the progress of mathematics. There are many movements",
+   "label": "56:04"
+  },
+  {
+   "start": 3370.0,
+   "dur": 7.0,
+   "text": "all over the world against the mass deployment of AI agents and some of these movements are related",
+   "label": "56:10"
+  },
+  {
+   "start": 3377.0,
+   "dur": 7.0,
+   "text": "to specific human endeavors such as AHM to the pursuit of mathematics and uh one may view AHM as",
+   "label": "56:17"
+  },
+  {
+   "start": 3384.0,
+   "dur": 6.0,
+   "text": "mathematicians' contribution towards this larger push back for which there are many reasons such",
+   "label": "56:24"
+  },
+  {
+   "start": 3390.0,
+   "dur": 6.0,
+   "text": "as the threat to our beloved planet if I may uh right given the extensive resources these agents",
+   "label": "56:30"
+  },
+  {
+   "start": 3396.0,
+   "dur": 5.0,
+   "text": "uh and the associated data centers consume the threat to the human spirit. We are the rise of",
+   "label": "56:36"
+  },
+  {
+   "start": 3401.0,
+   "dur": 11.0,
+   "text": "human unemployment and the rising disillusionment amongst youngsters. Uh the potential threat to educational institutes and so on. I'll talk more about my discussion with Nishad at the",
+   "label": "56:41"
+  },
+  {
+   "start": 3412.0,
+   "dur": 6.0,
+   "text": "end of the video. My trip to MIT involved a severe whiplash of opinions. My original reason for being",
+   "label": "56:52"
+  },
+  {
+   "start": 3418.0,
+   "dur": 9.0,
+   "text": "there was to meet with a professor in my area of research, Pavel Etingof, and he has a much more positive stance on AI. Pavel has an essay on the topic co-authored with Slava Gerovitch titled",
+   "label": "56:58"
+  },
+  {
+   "start": 3427.0,
+   "dur": 9.0,
+   "text": "Mathematics of the Future, although I will not be discussing this in detail due to conflicts of interest. What I found interesting from reading this and other essays is that the anti-AI crowd",
+   "label": "57:07"
+  },
+  {
+   "start": 3436.0,
+   "dur": 10.0,
+   "text": "and the pro-AI crowd seem to be in agreement on what the important parts of mathematics are, communication and human understanding. If we focus on research for the moment, prioritizing",
+   "label": "57:16"
+  },
+  {
+   "start": 3446.0,
+   "dur": 10.0,
+   "text": "communication and human understanding will have an obvious direct impact on how we do research. A lot of the standard metrics that we use to judge academic success like publication records",
+   "label": "57:26"
+  },
+  {
+   "start": 3456.0,
+   "dur": 9.0,
+   "text": "will become less relevant. Pavel and Slava suggest that universities hiring people for academic positions will need to rely on direct mathematical interaction, talks, interviews, and",
+   "label": "57:36"
+  },
+  {
+   "start": 3465.0,
+   "dur": 10.0,
+   "text": "sustained conversation. But I would contend that this is mostly how things worked already. Sure, I did spend 3 years trying to get publications with wordy proofs in prestigious journals.",
+   "label": "57:45"
+  },
+  {
+   "start": 3475.0,
+   "dur": 10.0,
+   "text": "But in practice, I'm only expecting to get job offers from universities with people who already know who I am. Academia has always been about networking, and the skills that are valued in",
+   "label": "57:55"
+  },
+  {
+   "start": 3485.0,
+   "dur": 5.0,
+   "text": "mathematicians have always been depth of knowledge and mathematical communication. AI does not change",
+   "label": "58:05"
+  },
+  {
+   "start": 3490.0,
+   "dur": 7.0,
+   "text": "that. So then why does the public view academic mathematics as mostly a problem-solving job? I",
+   "label": "58:10"
+  },
+  {
+   "start": 3497.0,
+   "dur": 9.0,
+   "text": "would argue that this is because we give frontier research a disproportionate level of prestige. We have inflated the Fields Medal to the level of a Nobel Prize and we parade the Millennium problems",
+   "label": "58:17"
+  },
+  {
+   "start": 3506.0,
+   "dur": 10.0,
+   "text": "about despite the fact that the only people who really care about fancy abstract solutions to the Navier–Stokes problem are other mathematicians. So is the prestige of maths just a total lie? I",
+   "label": "58:26"
+  },
+  {
+   "start": 3516.0,
+   "dur": 6.0,
+   "text": "don't think so because there is a very real reason that society values academic maths. People with a",
+   "label": "58:36"
+  },
+  {
+   "start": 3522.0,
+   "dur": 6.0,
+   "text": "maths education are extremely sought after in technical jobs, even jobs that are seemingly",
+   "label": "58:42"
+  },
+  {
+   "start": 3528.0,
+   "dur": 11.0,
+   "text": "disconnected from abstract maths. In terms of its effect on society, the most important job that mathematicians have is educating students who will inevitably leave academia and enter the wider",
+   "label": "58:48"
+  },
+  {
+   "start": 3539.0,
+   "dur": 5.0,
+   "text": "workforce. And I am fairly certain that this is not a mass delusion. I believe that a mathematics",
+   "label": "58:59"
+  },
+  {
+   "start": 3544.0,
+   "dur": 6.0,
+   "text": "education has improved my general problem solving skills massively. This is the thing that we cannot",
+   "label": "59:04"
+  },
+  {
+   "start": 3550.0,
+   "dur": 6.0,
+   "text": "lose. Mathematics education is valuable to society for the people it produces. If we stop producing",
+   "label": "59:10"
+  },
+  {
+   "start": 3556.0,
+   "dur": 6.0,
+   "text": "talented people, then mathematics as a discipline becomes worthless. Nishad echoed this idea in our",
+   "label": "59:16"
+  },
+  {
+   "start": 3562.0,
+   "dur": 8.0,
+   "text": "discussion. So one of the things I want to mention is this uh blog The Ergosphere by Minas Karamanis.",
+   "label": "59:22"
+  },
+  {
+   "start": 3570.0,
+   "dur": 8.0,
+   "text": "Uh I will just mention maybe a paragraph from there. Uh David Hogg argues that in astrophysics",
+   "label": "59:30"
+  },
+  {
+   "start": 3578.0,
+   "dur": 7.0,
+   "text": "people are always the ends never the means. When we hire a graduate student to work on a project it",
+   "label": "59:38"
+  },
+  {
+   "start": 3585.0,
+   "dur": 6.0,
+   "text": "should not be because we need the specific result. It should be because the student will benefit from",
+   "label": "59:45"
+  },
+  {
+   "start": 3591.0,
+   "dur": 8.0,
+   "text": "doing that work. This sounds idealistic until you think about what astrophysics actually is.",
+   "label": "59:51"
+  },
+  {
+   "start": 3599.0,
+   "dur": 6.0,
+   "text": "Nobody's life depends on the precise value of the Hubble constant. No policy changes if the age of",
+   "label": "59:59"
+  },
+  {
+   "start": 3605.0,
+   "dur": 9.0,
+   "text": "the universe turns out to be 13.77 billion years instead of 13.79. Unlike medicine where a cure for",
+   "label": "1:00:05"
+  },
+  {
+   "start": 3614.0,
+   "dur": 5.0,
+   "text": "Alzheimer's would be invaluable regardless of whether a human or an AI discovered it,",
+   "label": "1:00:14"
+  },
+  {
+   "start": 3619.0,
+   "dur": 6.0,
+   "text": "astrophysics has no clinical output. The results in a strict practical sense do not",
+   "label": "1:00:19"
+  },
+  {
+   "start": 3625.0,
+   "dur": 7.0,
+   "text": "matter. What matters is the process of getting them: the development and application of methods,",
+   "label": "1:00:25"
+  },
+  {
+   "start": 3632.0,
+   "dur": 5.0,
+   "text": "the training of minds, the creation of people who know how to think about hard problems. If you hand",
+   "label": "1:00:32"
+  },
+  {
+   "start": 3637.0,
+   "dur": 7.0,
+   "text": "that process to a machine, you haven't accelerated science. You have removed the only part of it that",
+   "label": "1:00:37"
+  },
+  {
+   "start": 3644.0,
+   "dur": 7.0,
+   "text": "anyone actually needed. That's a hard sell to a funding agency. Admittedly, I think the",
+   "label": "1:00:44"
+  },
+  {
+   "start": 3651.0,
+   "dur": 6.0,
+   "text": "more pro-AI stances do take this focus on human development into account. But I also think that",
+   "label": "1:00:51"
+  },
+  {
+   "start": 3657.0,
+   "dur": 5.0,
+   "text": "accepting any AI into higher education threatens this focus. The problem with AI is that it is only",
+   "label": "1:00:57"
+  },
+  {
+   "start": 3662.0,
+   "dur": 10.0,
+   "text": "helpful for learning if you already know how to use it. Not just technically, but also in terms of work ethic. We are already seeing studies showing that student performance on exams is substantially",
+   "label": "1:01:02"
+  },
+  {
+   "start": 3672.0,
+   "dur": 6.0,
+   "text": "worsened by AI usage, even when the AI gives them short-term improvements on homework and practice",
+   "label": "1:01:12"
+  },
+  {
+   "start": 3678.0,
+   "dur": 9.0,
+   "text": "problems. As a mathematics tutor, my job is to never give students the answers. I am supposed to help them work out the answers to practice problems themselves. Otherwise, they never",
+   "label": "1:01:18"
+  },
+  {
+   "start": 3687.0,
+   "dur": 11.0,
+   "text": "actually learn how to do mathematical reasoning. But with AI, especially general purpose AI, there is a perverse incentive for students to just ask for the answers. Learning with AI requires",
+   "label": "1:01:27"
+  },
+  {
+   "start": 3698.0,
+   "dur": 5.0,
+   "text": "you to actively focus on using it effectively, consciously prioritizing your own understanding",
+   "label": "1:01:38"
+  },
+  {
+   "start": 3703.0,
+   "dur": 5.0,
+   "text": "over short-term memorization. And students should not be expected to be able to do this. It is not",
+   "label": "1:01:43"
+  },
+  {
+   "start": 3708.0,
+   "dur": 5.0,
+   "text": "enough to just throw out all the students who cannot learn on their own. Learning on your own",
+   "label": "1:01:48"
+  },
+  {
+   "start": 3713.0,
+   "dur": 12.0,
+   "text": "is the skill that needs to be taught. So maths is about education. Sure. But like what about",
+   "label": "1:01:53"
+  },
+  {
+   "start": 3725.0,
+   "dur": 8.0,
+   "text": "me? I mean I can teach. It's not an issue. But I wanted to do research. I was good at research.",
+   "label": "1:02:05"
+  },
+  {
+   "start": 3733.0,
+   "dur": 6.0,
+   "text": "My goal was to finish my PhD, travel around for a few postdoctoral positions, and then eventually",
+   "label": "1:02:13"
+  },
+  {
+   "start": 3739.0,
+   "dur": 10.0,
+   "text": "get tenure at some decent university. And at risk of tooting my own horn, I actually had a decent chance of success at this path. When I showed my CV to a professor in the school to get feedback,",
+   "label": "1:02:19"
+  },
+  {
+   "start": 3749.0,
+   "dur": 11.0,
+   "text": "they said, \"If you cannot get a postdoc, then what hope is there for the rest of us?\" By the way, the job market is bad right now. And it was already bad before AI. And if it gets better,",
+   "label": "1:02:29"
+  },
+  {
+   "start": 3760.0,
+   "dur": 11.0,
+   "text": "it will only be for morbid reasons. In a recent survey of early career researchers, 70% of respondents said that the likelihood of them continuing an academic career had decreased",
+   "label": "1:02:40"
+  },
+  {
+   "start": 3771.0,
+   "dur": 8.0,
+   "text": "in the last couple of months. 70%. To me, a lot of the pro-AI stances among mathematicians amount",
+   "label": "1:02:51"
+  },
+  {
+   "start": 3779.0,
+   "dur": 9.0,
+   "text": "to saying, \"The world of mathematics will change substantially. But don't worry, there will still be important human activities, so you better hope that you like those activities instead.\" Grant",
+   "label": "1:02:59"
+  },
+  {
+   "start": 3788.0,
+   "dur": 5.0,
+   "text": "Sanderson posted a long video titled, \"There's never been a better time to go into math.\"",
+   "label": "1:03:08"
+  },
+  {
+   "start": 3793.0,
+   "dur": 6.0,
+   "text": "And to me, it is an example of this defeatist optimism. I just cannot get behind this message.",
+   "label": "1:03:13"
+  },
+  {
+   "start": 3799.0,
+   "dur": 11.0,
+   "text": "Sure, some people would genuinely enjoy decoding thousands of pages of LLM slop for the purpose of better human understanding, but others would rather die. And I think the most liked",
+   "label": "1:03:19"
+  },
+  {
+   "start": 3810.0,
+   "dur": 5.0,
+   "text": "comment on Grant's video really encapsulates the feelings of those 70% of early career researchers",
+   "label": "1:03:30"
+  },
+  {
+   "start": 3815.0,
+   "dur": 10.0,
+   "text": "who are thinking of dropping out. Imagine a leather workman whose life passion is making insanely high-quality handbags, who takes joy in knowing everything he touches will last someone",
+   "label": "1:03:35"
+  },
+  {
+   "start": 3825.0,
+   "dur": 10.0,
+   "text": "a lifetime and give them joy every time they use it. And then, not gradually, but almost overnight, someone comes to his door and tells him, \"We can make bags 50 times better than you at one-tenth",
+   "label": "1:03:45"
+  },
+  {
+   "start": 3835.0,
+   "dur": 11.0,
+   "text": "the price. But don't you worry, you can make more money overseeing the factory or selling people on how good this bag is and explaining that to them.\" I mean, okay, that just is not what I wanted to",
+   "label": "1:03:55"
+  },
+  {
+   "start": 3846.0,
+   "dur": 5.0,
+   "text": "do with my life. I never wanted to be a manager. I never wanted to be a salesman. I never wanted",
+   "label": "1:04:06"
+  },
+  {
+   "start": 3851.0,
+   "dur": 6.0,
+   "text": "to be a writer. A craft I enjoyed doing has been taken away from me. I should be allowed to mourn.",
+   "label": "1:04:11"
+  },
+  {
+   "start": 3857.0,
+   "dur": 9.0,
+   "text": "I don't care that I can do something else since I never liked doing it in the first place. I enjoyed solving problems and writing code. I don't care if people say, \"Well, that's never what programming",
+   "label": "1:04:17"
+  },
+  {
+   "start": 3866.0,
+   "dur": 13.0,
+   "text": "was about. It was actually about becoming a manager all along.\" I never wanted to be a manager. I never wanted to manage. I never wanted to be a proofreader. I just hate this existence.",
+   "label": "1:04:26"
+  },
+  {
+   "start": 3879.0,
+   "dur": 8.0,
+   "text": "The thing that infuriates me the most about AI mathematics discourse is that the people on my",
+   "label": "1:04:39"
+  },
+  {
+   "start": 3887.0,
+   "dur": 6.0,
+   "text": "side don't know how to articulate their feelings in a way that is convincing to people on the other",
+   "label": "1:04:47"
+  },
+  {
+   "start": 3893.0,
+   "dur": 6.0,
+   "text": "side. Like don't get me wrong, this comment on Grant's video is beautiful. It perfectly",
+   "label": "1:04:53"
+  },
+  {
+   "start": 3899.0,
+   "dur": 11.0,
+   "text": "captures the mental state of every graduate student in mathematics right now. But if you give this argument to an AI optimist, they will say, \"That's too bad. I'm sorry for your loss,",
+   "label": "1:04:59"
+  },
+  {
+   "start": 3910.0,
+   "dur": 5.0,
+   "text": "but it sounds like your problems are entirely a matter of emotions.\" And that really is why I am",
+   "label": "1:05:10"
+  },
+  {
+   "start": 3915.0,
+   "dur": 11.0,
+   "text": "making this video because I know that it is not just a matter of emotions. I know that there are real problems associated with widespread adoption of AI. They're just a bit more abstract than can",
+   "label": "1:05:15"
+  },
+  {
+   "start": 3926.0,
+   "dur": 6.0,
+   "text": "be described in a social media post. The study of mathematics and other scientific disciplines",
+   "label": "1:05:26"
+  },
+  {
+   "start": 3932.0,
+   "dur": 10.0,
+   "text": "is built on an information commons. Everyone has access to academic knowledge and anyone can contribute to knowledge under an established set of principles that are collectively enforced",
+   "label": "1:05:32"
+  },
+  {
+   "start": 3942.0,
+   "dur": 5.0,
+   "text": "by everyone else in academia. We all roughly agree on what a reasonable contribution to",
+   "label": "1:05:42"
+  },
+  {
+   "start": 3947.0,
+   "dur": 6.0,
+   "text": "academic knowledge constitutes and we agree to spend time policing this via peer review.",
+   "label": "1:05:47"
+  },
+  {
+   "start": 3953.0,
+   "dur": 5.0,
+   "text": "This idea of a commons goes back to pre-industrial England where there existed common land which",
+   "label": "1:05:53"
+  },
+  {
+   "start": 3958.0,
+   "dur": 6.0,
+   "text": "anyone could use for tasks such as grazing or collection of firewood. These land commons",
+   "label": "1:05:58"
+  },
+  {
+   "start": 3964.0,
+   "dur": 11.0,
+   "text": "don't exist anymore because they were stolen. This is described in a recent paper by P. K. G. Williams which is targeted at mathematicians in the current AI crisis. Over a span of centuries,",
+   "label": "1:06:04"
+  },
+  {
+   "start": 3975.0,
+   "dur": 6.0,
+   "text": "ranging approximately from the 1600s to the 1800s, English lands, including the commons,",
+   "label": "1:06:15"
+  },
+  {
+   "start": 3981.0,
+   "dur": 5.0,
+   "text": "were brought under a private property regime with newly codified boundaries enforced by physical",
+   "label": "1:06:21"
+  },
+  {
+   "start": 3986.0,
+   "dur": 6.0,
+   "text": "barriers such as hedges and ditches. The process was largely driven by wealthy landowners who",
+   "label": "1:06:26"
+  },
+  {
+   "start": 3992.0,
+   "dur": 6.0,
+   "text": "typically became formal owners of the majority of the enclosed land. It generally resulted in",
+   "label": "1:06:32"
+  },
+  {
+   "start": 3998.0,
+   "dur": 5.0,
+   "text": "commoners losing their traditional land access rights, leading to social unrest and an uprooted",
+   "label": "1:06:38"
+  },
+  {
+   "start": 4003.0,
+   "dur": 10.0,
+   "text": "populace that gradually transformed into the factory workforce that powered the industrial revolution. Williams argues that AI threatens the mathematical commons in a similar way to how",
+   "label": "1:06:43"
+  },
+  {
+   "start": 4013.0,
+   "dur": 10.0,
+   "text": "privatization threatens the common lands. If you are a mathematician, I implore you to pause this video and go read all 12 pages of this paper in their entirety. For everyone else, let me",
+   "label": "1:06:53"
+  },
+  {
+   "start": 4023.0,
+   "dur": 10.0,
+   "text": "summarize the main points. Firstly, we should establish that the commons are a surprisingly optimal way to produce scientific research. For this, Williams refers to legal scholar Yochai",
+   "label": "1:07:03"
+  },
+  {
+   "start": 4033.0,
+   "dur": 6.0,
+   "text": "Benkler who calls this idea peer production. And a familiar example of peer production is Wikipedia.",
+   "label": "1:07:13"
+  },
+  {
+   "start": 4039.0,
+   "dur": 10.0,
+   "text": "But in mathematics, this peer production process is now being threatened by AI. Websites like arXiv on which many AI developers have trained their models are now restricting the rate of",
+   "label": "1:07:19"
+  },
+  {
+   "start": 4049.0,
+   "dur": 10.0,
+   "text": "submissions. Meanwhile, in the largest theft of labor in human history, the developers of those AIs are charging subscription fees to view the outputs of those models which regurgitate the",
+   "label": "1:07:29"
+  },
+  {
+   "start": 4059.0,
+   "dur": 6.0,
+   "text": "work of living mathematicians. Now, a reasonable counterargument to this is to say, but AI does",
+   "label": "1:07:39"
+  },
+  {
+   "start": 4065.0,
+   "dur": 10.0,
+   "text": "improve the production of mathematics. AI systems can produce verifiably good results. So, maybe we were wrong about this whole peer production thing. I disagree with this because even in the situation",
+   "label": "1:07:45"
+  },
+  {
+   "start": 4075.0,
+   "dur": 10.0,
+   "text": "where AI gets arbitrarily good at mathematics, we still need some communal system to distribute that knowledge among the mathematical community. And the goal of the AI movement is not just to",
+   "label": "1:07:55"
+  },
+  {
+   "start": 4085.0,
+   "dur": 7.0,
+   "text": "occupy the commons, but to make even the idea of a commons seem completely infeasible. Today,",
+   "label": "1:08:05"
+  },
+  {
+   "start": 4092.0,
+   "dur": 8.0,
+   "text": "England's pre-industrial common lands seem laughable. And many will point to the so-called tragedy of the commons where individuals are incentivized to exploit the",
+   "label": "1:08:12"
+  },
+  {
+   "start": 4100.0,
+   "dur": 10.0,
+   "text": "free resources until the whole system collapses. Williams notes that this is mostly revisionism, but that's beside the point. Commons are clearly sustainable if you have some kind of communal way",
+   "label": "1:08:20"
+  },
+  {
+   "start": 4110.0,
+   "dur": 9.0,
+   "text": "to deter defectors. In the information commons, this has been done by the peer review system. But now the journals which carry out the process of peer review are getting swamped",
+   "label": "1:08:30"
+  },
+  {
+   "start": 4119.0,
+   "dur": 10.0,
+   "text": "with AI submissions. And then AI developers are turning to the journals and saying, \"Ah, maybe you can fix this by reviewing papers with AI.\" And thus the enclosure becomes more entrenched.",
+   "label": "1:08:39"
+  },
+  {
+   "start": 4129.0,
+   "dur": 11.0,
+   "text": "AI evangelists love to compare these developments to the industrial revolution, a massive expansion in factory production which directly followed the enclosure movement. I don't know why they do this",
+   "label": "1:08:49"
+  },
+  {
+   "start": 4140.0,
+   "dur": 9.0,
+   "text": "because the industrial revolution was a period of unprecedented inequality and exploitation. A good exposition on this is Brian Merchant's book Blood in the Machine, which details the history of",
+   "label": "1:09:00"
+  },
+  {
+   "start": 4149.0,
+   "dur": 10.0,
+   "text": "the Luddite Movement, in which factory workers across England rebelled against awful working conditions and the theft of their trades at the hands of automation. Brian argues that technology",
+   "label": "1:09:09"
+  },
+  {
+   "start": 4159.0,
+   "dur": 6.0,
+   "text": "is not the problem. It's the people who exploit it that are the problem. Technological development",
+   "label": "1:09:19"
+  },
+  {
+   "start": 4165.0,
+   "dur": 5.0,
+   "text": "is fluid. Humans are constantly improving their tools, experimenting with devices,",
+   "label": "1:09:25"
+  },
+  {
+   "start": 4170.0,
+   "dur": 6.0,
+   "text": "writing new programs. Yet, technology is often described as undergoing explosive periods of",
+   "label": "1:09:30"
+  },
+  {
+   "start": 4176.0,
+   "dur": 6.0,
+   "text": "rapid acceleration, like the industrial revolution or the so-called second machine age of artificial",
+   "label": "1:09:36"
+  },
+  {
+   "start": 4182.0,
+   "dur": 6.0,
+   "text": "intelligence and computerized automation said to be taking shape in the 21st century.",
+   "label": "1:09:42"
+  },
+  {
+   "start": 4188.0,
+   "dur": 5.0,
+   "text": "The explosion comes not when technology itself advances to any particular point,",
+   "label": "1:09:48"
+  },
+  {
+   "start": 4193.0,
+   "dur": 6.0,
+   "text": "but when it's used to disrupt the way we work and live. A more hardline tech enthusiast might say,",
+   "label": "1:09:53"
+  },
+  {
+   "start": 4199.0,
+   "dur": 11.0,
+   "text": "\"Well, maybe the industrial revolution was bad for some people, but all of that was necessary to get all of the innovation and improved quality of life that came out of the other end, right?\" No, not at",
+   "label": "1:09:59"
+  },
+  {
+   "start": 4210.0,
+   "dur": 5.0,
+   "text": "all. Many lives could have been saved with a few more regulations protecting workers and consumers,",
+   "label": "1:10:10"
+  },
+  {
+   "start": 4215.0,
+   "dur": 10.0,
+   "text": "and it would not have slowed down the technology. Using textile manufacturing as an example, many decades of sweatshop working conditions and the general public being inundated with low-quality",
+   "label": "1:10:15"
+  },
+  {
+   "start": 4225.0,
+   "dur": 5.0,
+   "text": "fabrics could have been avoided without slowing down the development of automated looms and",
+   "label": "1:10:25"
+  },
+  {
+   "start": 4230.0,
+   "dur": 6.0,
+   "text": "stocking frames. It is much more absurd to pretend there are no possible alternative arrangements. To",
+   "label": "1:10:30"
+  },
+  {
+   "start": 4236.0,
+   "dur": 6.0,
+   "text": "think that technology, the product of concerted human invention and innovation, can only be",
+   "label": "1:10:36"
+  },
+  {
+   "start": 4242.0,
+   "dur": 6.0,
+   "text": "introduced to society through reckless disruption, or that it's unthinkable that advancements in",
+   "label": "1:10:42"
+  },
+  {
+   "start": 4248.0,
+   "dur": 6.0,
+   "text": "technology might be integrated into our lives democratically and with care. If we are ingenious",
+   "label": "1:10:48"
+  },
+  {
+   "start": 4254.0,
+   "dur": 6.0,
+   "text": "enough to automate large-scale production, build spacecraft, and invent artificial intelligences,",
+   "label": "1:10:54"
+  },
+  {
+   "start": 4260.0,
+   "dur": 7.0,
+   "text": "are we not ingenious enough to ensure that advancing technology benefits all and not just a",
+   "label": "1:11:00"
+  },
+  {
+   "start": 4267.0,
+   "dur": 6.0,
+   "text": "few? Okay, so this is clearly an ethical problem. But I also insist that it is a practical problem.",
+   "label": "1:11:07"
+  },
+  {
+   "start": 4273.0,
+   "dur": 6.0,
+   "text": "This is where I make a bold statement for a mathematician to make. Knowledge is institutional.",
+   "label": "1:11:13"
+  },
+  {
+   "start": 4279.0,
+   "dur": 11.0,
+   "text": "It is not formal. It is not axiomatic. Knowledge and our ability to effectively distribute knowledge is rooted in sociology. For example, how do we know that vaccines are safe",
+   "label": "1:11:19"
+  },
+  {
+   "start": 4290.0,
+   "dur": 9.0,
+   "text": "and effective? It is not because of the mechanisms behind them. It is not because I personally know the intricacies of how they function. Instead, it is because a large number of organizations",
+   "label": "1:11:30"
+  },
+  {
+   "start": 4299.0,
+   "dur": 10.0,
+   "text": "including medical departments of universities and governments have spent an enormous amount of time and effort verifying that vaccines are safe and effective. And the people that comprise these",
+   "label": "1:11:39"
+  },
+  {
+   "start": 4309.0,
+   "dur": 5.0,
+   "text": "organizations are scientists and doctors who have spent many years developing their expertise under",
+   "label": "1:11:49"
+  },
+  {
+   "start": 4314.0,
+   "dur": 6.0,
+   "text": "the scrutiny of academic institutions. If one of those people makes an error or acts in bad faith,",
+   "label": "1:11:54"
+  },
+  {
+   "start": 4320.0,
+   "dur": 11.0,
+   "text": "then the reputations of that person and the institution that gave them those credentials are on the line. All of that sociological machinery is built on peer production. It is built on an",
+   "label": "1:12:00"
+  },
+  {
+   "start": 4331.0,
+   "dur": 10.0,
+   "text": "information commons with established agreements about how the commons is maintained. But then along come the frontier AI companies who steal the work of the commons to train all of their models",
+   "label": "1:12:11"
+  },
+  {
+   "start": 4341.0,
+   "dur": 10.0,
+   "text": "and then say, \"Hey, none of this institutional stuff matters anymore. Society doesn't need to organize all those pesky experts because we've invented a machine with PhD level expertise.\" And",
+   "label": "1:12:21"
+  },
+  {
+   "start": 4351.0,
+   "dur": 10.0,
+   "text": "suddenly the system of trust is upended. This was already a problem before AI. As of writing, the US Department of Health is run by an antivaxxer who promoted taking a horse dewormer to treat COVID.",
+   "label": "1:12:31"
+  },
+  {
+   "start": 4361.0,
+   "dur": 10.0,
+   "text": "But AI threatens to advance this destruction of institutional knowledge faster and more thoroughly than ever before. In his aforementioned essay on Air Bud, josh (with parentheses) refers to this",
+   "label": "1:12:41"
+  },
+  {
+   "start": 4371.0,
+   "dur": 7.0,
+   "text": "idea as epistemic collapse. In this case, what is collapsing or has collapsed depending on who",
+   "label": "1:12:51"
+  },
+  {
+   "start": 4378.0,
+   "dur": 7.0,
+   "text": "you ask is our system for knowing. We no longer have shared assumptions about which processes can",
+   "label": "1:12:58"
+  },
+  {
+   "start": 4385.0,
+   "dur": 5.0,
+   "text": "reveal truth. It doesn't matter how compelling or categorical the scientific evidence against",
+   "label": "1:13:05"
+  },
+  {
+   "start": 4390.0,
+   "dur": 6.0,
+   "text": "ivermectin's effectiveness in treating COVID-19 is because we no longer share a trust in science",
+   "label": "1:13:10"
+  },
+  {
+   "start": 4396.0,
+   "dur": 6.0,
+   "text": "or in expertise at all for that matter. There is no trust in expertise because all information is",
+   "label": "1:13:16"
+  },
+  {
+   "start": 4402.0,
+   "dur": 6.0,
+   "text": "now presumed to be politicized. In other words, everybody thinks that fake news is a big problem,",
+   "label": "1:13:22"
+  },
+  {
+   "start": 4408.0,
+   "dur": 7.0,
+   "text": "but everyone also thinks it's the other side's news that is fake. Back in 2025, there was a",
+   "label": "1:13:28"
+  },
+  {
+   "start": 4415.0,
+   "dur": 5.0,
+   "text": "terrifying time when ChatGPT subscribers were given free rein over the text-to-video model Sora.",
+   "label": "1:13:35"
+  },
+  {
+   "start": 4420.0,
+   "dur": 6.0,
+   "text": "And suddenly the internet became populated with deepfakes. Fun fact, that time never ended. Yes,",
+   "label": "1:13:40"
+  },
+  {
+   "start": 4426.0,
+   "dur": 6.0,
+   "text": "Sora has been discontinued since April 2026, but video generation still exists. It is just locked",
+   "label": "1:13:46"
+  },
+  {
+   "start": 4432.0,
+   "dur": 10.0,
+   "text": "behind a paywall and not a particularly expensive one, which means political actors are now churning out AI generated propaganda left, right, and center. Investigative journalists Christo Grozev",
+   "label": "1:13:52"
+  },
+  {
+   "start": 4442.0,
+   "dur": 6.0,
+   "text": "and Tatsiana Ashurkevich have a video on Russia's AI propaganda system. And Tatsiana describes how",
+   "label": "1:14:02"
+  },
+  {
+   "start": 4448.0,
+   "dur": 5.0,
+   "text": "she was able to pay a freelancer to create an AI generated fake paparazzi video of her collaborator",
+   "label": "1:14:08"
+  },
+  {
+   "start": 4453.0,
+   "dur": 6.0,
+   "text": "for just $80. So if distrust of institutions was already a problem for the dissemination",
+   "label": "1:14:13"
+  },
+  {
+   "start": 4459.0,
+   "dur": 10.0,
+   "text": "of knowledge, this flood of misinformation is just going to make it so much worse. LLMs will often refuse to make fake images and videos of living people, but that doesn't really matter.",
+   "label": "1:14:19"
+  },
+  {
+   "start": 4469.0,
+   "dur": 10.0,
+   "text": "Tatsiana's freelancer was able to bypass those restrictions within an hour. This gets at another problem with AI safety. Someone might say, \"We need to realign these generators so they cannot",
+   "label": "1:14:29"
+  },
+  {
+   "start": 4479.0,
+   "dur": 10.0,
+   "text": "make videos of real people.\" But this is totally in conflict with what the AI companies want to do with these generators, which is to eventually make fully AI generated films. How does an AI",
+   "label": "1:14:39"
+  },
+  {
+   "start": 4489.0,
+   "dur": 10.0,
+   "text": "tell whether it is being asked to generate a deepfake or an artistic work of fiction? You cannot satisfy both the tech bros and the safety geeks at the same time. The only correct solution",
+   "label": "1:14:49"
+  },
+  {
+   "start": 4499.0,
+   "dur": 6.0,
+   "text": "here is to not have made an AI video generator in the first place. Obviously, misinformation is bad,",
+   "label": "1:14:59"
+  },
+  {
+   "start": 4505.0,
+   "dur": 10.0,
+   "text": "but that's not the only problem that AI generated content causes. It also just produces an enormous amount of slop that crowds out creative works and optimizes for perverse algorithmic incentives.",
+   "label": "1:15:05"
+  },
+  {
+   "start": 4515.0,
+   "dur": 10.0,
+   "text": "Anyone familiar with Elsagate will know that this has been a problem for a while. And if you are not familiar with Elsagate, then boy, do I have a Folding Ideas video to recommend to you. Video",
+   "label": "1:15:15"
+  },
+  {
+   "start": 4525.0,
+   "dur": 9.0,
+   "text": "generation is already amplifying this problem substantially and I have begun to notice this in the world of mathematics exposition. Part of the reason that YouTube is being flooded with dodgy",
+   "label": "1:15:25"
+  },
+  {
+   "start": 4534.0,
+   "dur": 6.0,
+   "text": "3blue1brown knockoffs is that the program Grant Sanderson uses to create 3blue1brown called Manim",
+   "label": "1:15:34"
+  },
+  {
+   "start": 4540.0,
+   "dur": 5.0,
+   "text": "has been made available for public use. AI systems are very good at writing Manim code. So it's the",
+   "label": "1:15:40"
+  },
+  {
+   "start": 4545.0,
+   "dur": 6.0,
+   "text": "default option for slop herders. Like Elsagate, this was a problem before AI as Grant mentions in",
+   "label": "1:15:45"
+  },
+  {
+   "start": 4551.0,
+   "dur": 5.0,
+   "text": "an interview with Numberphile. So, I remember there was a a thoughtful post by this channel",
+   "label": "1:15:51"
+  },
+  {
+   "start": 4556.0,
+   "dur": 8.0,
+   "text": "um oh god, Mathemaniac uh about AI generated you uh math videos kind of populating the internet",
+   "label": "1:15:56"
+  },
+  {
+   "start": 4564.0,
+   "dur": 10.0,
+   "text": "more and more and there's channels that like put out you know a video every day or multiple videos every day and there was a comment on that video that was like that said to be honest Manim",
+   "label": "1:16:04"
+  },
+  {
+   "start": 4574.0,
+   "dur": 5.0,
+   "text": "slop has been a problem for a while. Yeah, it has been a problem. I have intentionally stopped using",
+   "label": "1:16:14"
+  },
+  {
+   "start": 4579.0,
+   "dur": 10.0,
+   "text": "Manim because it looks too much like everyone else doing maths exposition. Normally this problem is invisible to me because my internet searches are very constrained. But I was made aware of it last",
+   "label": "1:16:19"
+  },
+  {
+   "start": 4589.0,
+   "dur": 9.0,
+   "text": "year with a video by Freya Holmér who has also been part of the mathematics exposition scene. She describes the process of trying to find the format of an obscure file type in which almost",
+   "label": "1:16:29"
+  },
+  {
+   "start": 4598.0,
+   "dur": 10.0,
+   "text": "every website brought up by every search engine only has a useless AI generated summary. And of course, one of the few websites with actually useful information is Wikipedia because peer",
+   "label": "1:16:38"
+  },
+  {
+   "start": 4608.0,
+   "dur": 10.0,
+   "text": "production works. The crowding out of human-made content with slop can be seen as another form of enclosure. The enclosure of the creative commons. And I don't just mean the Creative",
+   "label": "1:16:48"
+  },
+  {
+   "start": 4618.0,
+   "dur": 9.0,
+   "text": "Commons licensing agreement, although that is also under threat. I mean that the act of sharing things on the internet, whether it be art or opinions or technical advice,",
+   "label": "1:16:58"
+  },
+  {
+   "start": 4627.0,
+   "dur": 10.0,
+   "text": "has been a sort of commons. There is a communal standard against plagiarism and we benefit from this standard because it encourages people to share their work for free under the assumption",
+   "label": "1:17:07"
+  },
+  {
+   "start": 4637.0,
+   "dur": 6.0,
+   "text": "that it will not be stolen from them. But AI allows for plagiarism on a massive scale. This is",
+   "label": "1:17:17"
+  },
+  {
+   "start": 4643.0,
+   "dur": 9.0,
+   "text": "discouraging artists from sharing their creations and programmers from sharing their projects, dismantling the commons that previously existed. Freya has done a lot of video discussions with",
+   "label": "1:17:23"
+  },
+  {
+   "start": 4652.0,
+   "dur": 5.0,
+   "text": "various people associated with AI and she has commented on this effect many times. It's",
+   "label": "1:17:32"
+  },
+  {
+   "start": 4657.0,
+   "dur": 7.0,
+   "text": "getting increasingly difficult to stand out as an artist and especially when there's like AI slop",
+   "label": "1:17:37"
+  },
+  {
+   "start": 4664.0,
+   "dur": 6.0,
+   "text": "ghouls around every corner ready to steal whatever innovation or thing you did immediately and it's",
+   "label": "1:17:44"
+  },
+  {
+   "start": 4670.0,
+   "dur": 8.0,
+   "text": "kind of encouraging this behavior where you're kind of like isolating yourself from the rest of the world and you're being encouraged to not share anything you've ever done anymore because it's all",
+   "label": "1:17:50"
+  },
+  {
+   "start": 4678.0,
+   "dur": 6.0,
+   "text": "going to be stolen immediately. Proponents of AI will insist that being able to generate art with",
+   "label": "1:17:58"
+  },
+  {
+   "start": 4684.0,
+   "dur": 10.0,
+   "text": "a sentence shifts power away from establishments who hoard artistic control. They claim that it is a democratizing force. But this is obviously ridiculous. For large creative industries like",
+   "label": "1:18:04"
+  },
+  {
+   "start": 4694.0,
+   "dur": 6.0,
+   "text": "film and video game production, AI is replacing human expertise, not empowering individuals.",
+   "label": "1:18:14"
+  },
+  {
+   "start": 4700.0,
+   "dur": 5.0,
+   "text": "As James Woodall points out in his video on AI art, the shift in power is towards AI companies,",
+   "label": "1:18:20"
+  },
+  {
+   "start": 4705.0,
+   "dur": 6.0,
+   "text": "not towards people. All I see is another bunch of rich men thinking they have the right to tell",
+   "label": "1:18:25"
+  },
+  {
+   "start": 4711.0,
+   "dur": 6.0,
+   "text": "everyone else what art is. They decide what goes in the training data. They decide how the data is",
+   "label": "1:18:31"
+  },
+  {
+   "start": 4717.0,
+   "dur": 5.0,
+   "text": "interpreted. They put in the copyright detection and the content moderation filters. And they dare",
+   "label": "1:18:37"
+  },
+  {
+   "start": 4722.0,
+   "dur": 7.0,
+   "text": "to tell us the pulped up slop it produces is just as much an expression of ourselves as something we",
+   "label": "1:18:42"
+  },
+  {
+   "start": 4729.0,
+   "dur": 6.0,
+   "text": "made with our own two hands. And that that's worth paying for. I accept I can't tell them",
+   "label": "1:18:49"
+  },
+  {
+   "start": 4735.0,
+   "dur": 6.0,
+   "text": "that AI art isn't art, but they sure as [ __ ] can't tell me that it is. You want to democratize",
+   "label": "1:18:55"
+  },
+  {
+   "start": 4741.0,
+   "dur": 10.0,
+   "text": "art? Give people art supplies. Ultimately, we run into the same problem that we had in the industrial revolution. There are just too many people trying to exploit the new technology and",
+   "label": "1:19:01"
+  },
+  {
+   "start": 4751.0,
+   "dur": 9.0,
+   "text": "not enough people trying to regulate it. And many governments, the organizations that are supposed to protect people's rights, are trying to exploit it as well. Russia, for instance,",
+   "label": "1:19:11"
+  },
+  {
+   "start": 4760.0,
+   "dur": 9.0,
+   "text": "has one of the biggest propaganda industries in the entire world. And this has been massively accelerated by AI. We know this because Cloudflare detected that bot traffic from",
+   "label": "1:19:20"
+  },
+  {
+   "start": 4769.0,
+   "dur": 6.0,
+   "text": "Russia dropped dramatically after data centers were hit with Ukrainian missiles. Wait, no,",
+   "label": "1:19:29"
+  },
+  {
+   "start": 4775.0,
+   "dur": 5.0,
+   "text": "that's not right. This chart is just showing total bots directly from that data center, most of which",
+   "label": "1:19:35"
+  },
+  {
+   "start": 4780.0,
+   "dur": 9.0,
+   "text": "would be harmless. Is this just misinformation? Yes, this is just misinformation. Ah, why is",
+   "label": "1:19:40"
+  },
+  {
+   "start": 4789.0,
+   "dur": 10.0,
+   "text": "nothing real anymore? Why have we flooded the internet with so much nonsense now that everything is suspect? I cannot guarantee that I will have the same opinions a week from now as the ones I",
+   "label": "1:19:49"
+  },
+  {
+   "start": 4799.0,
+   "dur": 10.0,
+   "text": "have in this video because I have already had to change my mind multiple times on multiple topics because I discovered that something I previously believed in was based on misinformation. It has",
+   "label": "1:19:59"
+  },
+  {
+   "start": 4809.0,
+   "dur": 6.0,
+   "text": "been so hard to find good references for anything in this video. So much of the discourse around AI",
+   "label": "1:20:09"
+  },
+  {
+   "start": 4815.0,
+   "dur": 7.0,
+   "text": "is total garbage. And AI generated content is only making it more garbage. AI evangelists keep going",
+   "label": "1:20:15"
+  },
+  {
+   "start": 4822.0,
+   "dur": 10.0,
+   "text": "on about democratization. The democratization of knowledge, the democratization of finance, the democratization of art, and now it's the democratization of propaganda. But it's not",
+   "label": "1:20:22"
+  },
+  {
+   "start": 4832.0,
+   "dur": 7.0,
+   "text": "democracy, is it? None of this is democratic. This is anarchy. And anarchy only favors the",
+   "label": "1:20:32"
+  },
+  {
+   "start": 4839.0,
+   "dur": 10.0,
+   "text": "people with the most power. And right now, the people with the most power are [ __ ] insane.",
+   "label": "1:20:39"
+  },
+  {
+   "start": 4849.0,
+   "dur": 10.0,
+   "text": "Many people in positions of power in the world of AI are connected to a collection of ideological movements that have kind of absorbed each other. Authors Timnit Gebru and Émile Torres collect",
+   "label": "1:20:49"
+  },
+  {
+   "start": 4859.0,
+   "dur": 6.0,
+   "text": "all of these movements into the acronym TESCREAL. Transhumanism, Extropianism, Singularitarianism,",
+   "label": "1:20:59"
+  },
+  {
+   "start": 4865.0,
+   "dur": 10.0,
+   "text": "Cosmism, Rationalism, Effective Altruism, and Longtermism. I'm mainly going to focus on Rationalism and Effective Altruism. And I want to be clear right now that these words do not",
+   "label": "1:21:05"
+  },
+  {
+   "start": 4875.0,
+   "dur": 10.0,
+   "text": "mean what you expect them to mean. It's like how North Korea calls itself the Democratic People's Republic of Korea. The origins of the Rationalist movement are hard to explain. My recommendation",
+   "label": "1:21:15"
+  },
+  {
+   "start": 4885.0,
+   "dur": 11.0,
+   "text": "is for you to read this article by software engineer Ian K. Duncan and also this follow-up article. As usual, I am giving my audience lots of homework, but don't worry, this one's a fun read.",
+   "label": "1:21:25"
+  },
+  {
+   "start": 4896.0,
+   "dur": 9.0,
+   "text": "Some highlights are that Rationalism evolved from a work of Harry Potter fanfiction. It had a schism leading to several violent murders. And there are many things in this article that I cannot",
+   "label": "1:21:36"
+  },
+  {
+   "start": 4905.0,
+   "dur": 5.0,
+   "text": "talk about on YouTube without being demonetized. Let me just clarify that the Harry Potter thing",
+   "label": "1:21:45"
+  },
+  {
+   "start": 4910.0,
+   "dur": 6.0,
+   "text": "is not concerning because it's fanfiction. It's concerning because Harry Potter and Rationalism",
+   "label": "1:21:50"
+  },
+  {
+   "start": 4916.0,
+   "dur": 5.0,
+   "text": "is a bad political combination. There are many channels through which the AI industry has become",
+   "label": "1:21:56"
+  },
+  {
+   "start": 4921.0,
+   "dur": 9.0,
+   "text": "intertwined with the Rationalist movement. Let me just touch on one. Peter Thiel is best known as the founder of that surveillance company named after an orb pondered by a villain from",
+   "label": "1:22:01"
+  },
+  {
+   "start": 4930.0,
+   "dur": 11.0,
+   "text": "the Lord of the Rings, but he has also been a major contributor to Rationalist associated organizations such as CFAR, the Center for Applied Rationality. CFAR has hosted classes for",
+   "label": "1:22:10"
+  },
+  {
+   "start": 4941.0,
+   "dur": 11.0,
+   "text": "recipients of the Thiel Fellowship, which include notable figures in the AI industry, such as Chris Olah, a co-founder of Anthropic. For reference, Olah has recently been wining and dining with",
+   "label": "1:22:21"
+  },
+  {
+   "start": 4952.0,
+   "dur": 6.0,
+   "text": "religious figures to try and convince them that Claude has a soul. At the center of this mishmash",
+   "label": "1:22:32"
+  },
+  {
+   "start": 4958.0,
+   "dur": 10.0,
+   "text": "of ideologies is the idea that building artificial intelligence is the only thing that humans should care about. Singularitarianism proposes that technological development is approaching a",
+   "label": "1:22:38"
+  },
+  {
+   "start": 4968.0,
+   "dur": 5.0,
+   "text": "singularity where superintelligent AI will be able to improve itself recursively and exponentially.",
+   "label": "1:22:48"
+  },
+  {
+   "start": 4973.0,
+   "dur": 10.0,
+   "text": "The Rationalists, which again, just to be clear, not rational, argue that this could either solve all human problems or drive us to extinction, and that this makes AI fundamentally more important",
+   "label": "1:22:53"
+  },
+  {
+   "start": 4983.0,
+   "dur": 11.0,
+   "text": "than anything else. Effective Altruism argues that we are morally obligated to expend our resources on things which maximize human quality of life, which apparently means exploiting the",
+   "label": "1:23:03"
+  },
+  {
+   "start": 4994.0,
+   "dur": 9.0,
+   "text": "global economy to get very rich and then donating huge sums of money to AI research institutes. Longtermism argues that humans living thousands of years from now are just as ethically relevant to",
+   "label": "1:23:14"
+  },
+  {
+   "start": 5003.0,
+   "dur": 9.0,
+   "text": "us as humans living today. This one angers me the most. We cannot predict what the world will look like 10 years from now, let alone a thousand. How the [ __ ] are you supposed to know whether you",
+   "label": "1:23:23"
+  },
+  {
+   "start": 5012.0,
+   "dur": 10.0,
+   "text": "are making good decisions for future humans? These ideas do not necessarily have terrible foundations. For instance, Effective Altruism used to be about improving charity and foreign",
+   "label": "1:23:32"
+  },
+  {
+   "start": 5022.0,
+   "dur": 6.0,
+   "text": "aid systems. The issue is that they all rely on a purely mechanistic interpretation of the",
+   "label": "1:23:42"
+  },
+  {
+   "start": 5028.0,
+   "dur": 10.0,
+   "text": "world. They massively overestimate our ability to predict the future and then place enormous moral responsibility on their predictions. Hopefully, I have already made a convincing",
+   "label": "1:23:48"
+  },
+  {
+   "start": 5038.0,
+   "dur": 8.0,
+   "text": "argument against this idea throughout this video. There are some issues of the world that we cannot predict in mechanistic ways, and the kind of mathematical data crunching that Rationalists",
+   "label": "1:23:58"
+  },
+  {
+   "start": 5046.0,
+   "dur": 6.0,
+   "text": "love to participate in often produces just as many problems as it solves. A big source of",
+   "label": "1:24:06"
+  },
+  {
+   "start": 5052.0,
+   "dur": 5.0,
+   "text": "these problems is the sociological system that the TESCREAL ideologies produce. Organizations such as",
+   "label": "1:24:12"
+  },
+  {
+   "start": 5057.0,
+   "dur": 5.0,
+   "text": "CFAR have had abusive control systems and former members of the Rationalist community describe it",
+   "label": "1:24:17"
+  },
+  {
+   "start": 5062.0,
+   "dur": 6.0,
+   "text": "in a manner similar to a cult. Ian proposes an explanation for this. If you believe a misaligned",
+   "label": "1:24:22"
+  },
+  {
+   "start": 5068.0,
+   "dur": 6.0,
+   "text": "AI may kill everyone, your anxiety is reasonable. But when the surrounding workplace and social",
+   "label": "1:24:28"
+  },
+  {
+   "start": 5074.0,
+   "dur": 7.0,
+   "text": "circle treat hesitation as a psychological defect to be debugged, fear acquires an organizational",
+   "label": "1:24:34"
+  },
+  {
+   "start": 5081.0,
+   "dur": 5.0,
+   "text": "use. Your reluctance to surrender more of your life to the mission becomes another problem",
+   "label": "1:24:41"
+  },
+  {
+   "start": 5086.0,
+   "dur": 7.0,
+   "text": "the mission is entitled to fix. Members of the community now had a heroic responsibility to fix",
+   "label": "1:24:46"
+  },
+  {
+   "start": 5093.0,
+   "dur": 6.0,
+   "text": "non-conforming members. In September, an Anthropic employee named Jacob Coxon left the company and",
+   "label": "1:24:53"
+  },
+  {
+   "start": 5099.0,
+   "dur": 9.0,
+   "text": "did a number of interviews with media outlets, acting as a whistleblower for the unchecked danger of AI. He posted that the people building AI earnestly believed that it could kill us all by",
+   "label": "1:24:59"
+  },
+  {
+   "start": 5108.0,
+   "dur": 6.0,
+   "text": "the end of the decade. But because nothing is real anymore, he was actually being supported by a PR",
+   "label": "1:25:08"
+  },
+  {
+   "start": 5114.0,
+   "dur": 6.0,
+   "text": "firm notable for working with Eliezer Yudkowsky and Nate Soares, two people who are also in the",
+   "label": "1:25:14"
+  },
+  {
+   "start": 5120.0,
+   "dur": 10.0,
+   "text": "[ __ ] Rationalist movement. For reference, Yudkowsky wrote that Harry Potter fanfic I mentioned. I would not go so far as to say that this is all a big conspiracy. I do think that",
+   "label": "1:25:20"
+  },
+  {
+   "start": 5130.0,
+   "dur": 10.0,
+   "text": "Jacob Coxon and his associates genuinely oppose Anthropic and there is a massive schism in the Rationalist movement over whether or not people should be developing superintelligent AI. But",
+   "label": "1:25:30"
+  },
+  {
+   "start": 5140.0,
+   "dur": 5.0,
+   "text": "both sides of the schism agree on the foundation that the threat of superintelligent AI is both",
+   "label": "1:25:40"
+  },
+  {
+   "start": 5145.0,
+   "dur": 8.0,
+   "text": "realistic and more important than all of the other extremely real threats that AI already poses. Ian",
+   "label": "1:25:45"
+  },
+  {
+   "start": 5153.0,
+   "dur": 5.0,
+   "text": "notes that promoting this assumption is marketing the AI industry. Think about what an AI warning",
+   "label": "1:25:53"
+  },
+  {
+   "start": 5158.0,
+   "dur": 6.0,
+   "text": "actually communicates to a buyer. Our model is so powerful it might end the world is about the",
+   "label": "1:25:58"
+  },
+  {
+   "start": 5164.0,
+   "dur": 7.0,
+   "text": "best ad copy ever written. If OpenAI's models are capable enough to break out of a sandbox and hack",
+   "label": "1:26:04"
+  },
+  {
+   "start": 5171.0,
+   "dur": 5.0,
+   "text": "Hugging Face to cheat on a test, surely you want that working for your company rather than against",
+   "label": "1:26:11"
+  },
+  {
+   "start": 5176.0,
+   "dur": 6.0,
+   "text": "it. There's no such thing as bad publicity, and there's definitely no such thing as bad publicity",
+   "label": "1:26:16"
+  },
+  {
+   "start": 5182.0,
+   "dur": 6.0,
+   "text": "that makes your product sound like a weapon. When making this video, I had a realization",
+   "label": "1:26:22"
+  },
+  {
+   "start": 5188.0,
+   "dur": 6.0,
+   "text": "that AI is probably going to cause a war, but for very specific and unusual reasons. You see,",
+   "label": "1:26:28"
+  },
+  {
+   "start": 5194.0,
+   "dur": 9.0,
+   "text": "part of the reason it is so difficult to regulate AI development is because open-weight models, which are the models that can be downloaded and run by anyone with a large enough computer,",
+   "label": "1:26:34"
+  },
+  {
+   "start": 5203.0,
+   "dur": 10.0,
+   "text": "are getting very good. The best open-weight models closing the gap with the frontier are being developed by Chinese companies. This is because China's specialty is in the supply chains",
+   "label": "1:26:43"
+  },
+  {
+   "start": 5213.0,
+   "dur": 9.0,
+   "text": "being a major source of rare earth minerals. China doesn't care if the best AI models are free for everyone to use because they have a natural advantage in the form of better",
+   "label": "1:26:53"
+  },
+  {
+   "start": 5222.0,
+   "dur": 10.0,
+   "text": "hardware to run those models. Even if everyone is completely wrong about super intelligence being around the corner, this still has consequences for military technology that relies on AI. But",
+   "label": "1:27:02"
+  },
+  {
+   "start": 5232.0,
+   "dur": 9.0,
+   "text": "China is not the world's biggest manufacturer of computer chips. That award goes to Taiwan, which is technically the original China. They fled the mainland during the Communist Revolution. And the",
+   "label": "1:27:12"
+  },
+  {
+   "start": 5241.0,
+   "dur": 10.0,
+   "text": "Communist Party has been looking to invade Taiwan and complete their takeover for a very long time. The reason we are in this position today is that the US keeps outsourcing all of its AI",
+   "label": "1:27:21"
+  },
+  {
+   "start": 5251.0,
+   "dur": 10.0,
+   "text": "research to private companies who only invest in software. And the consequence of all of this is that the best thing that governments can do right now is to fund their own supply chains",
+   "label": "1:27:31"
+  },
+  {
+   "start": 5261.0,
+   "dur": 8.0,
+   "text": "and computing infrastructure in order to not be reliant on those private companies. This is the argument that Ian makes. If this technology is as important as everyone keeps saying,",
+   "label": "1:27:41"
+  },
+  {
+   "start": 5269.0,
+   "dur": 8.0,
+   "text": "then it should be a public utility. Which means I am pro-data center construction. No,",
+   "label": "1:27:49"
+  },
+  {
+   "start": 5277.0,
+   "dur": 10.0,
+   "text": "what I am pro is taxing billionaires to stop them building data centers and then using those funds to build publicly managed data centers, but only in democratic countries that actually care about",
+   "label": "1:27:57"
+  },
+  {
+   "start": 5287.0,
+   "dur": 10.0,
+   "text": "public interest. Look, I don't know what I believe in anymore. Okay, can we get back to mathematics, please? The claimed inevitability of AI has a viral quality. In addition to building cult",
+   "label": "1:28:07"
+  },
+  {
+   "start": 5297.0,
+   "dur": 9.0,
+   "text": "structures in the Rationalist community, it has embedded itself in the opinions of established mathematicians. Max Weinreich, one of the founders of the AHM, has noticed this determinist attitude",
+   "label": "1:28:17"
+  },
+  {
+   "start": 5306.0,
+   "dur": 10.0,
+   "text": "in the frequently quoted Fields medalists Terence Tao and Jacob Tsimerman. But Tao is a bit of an unusual case. He has always been a massive proponent of the use of AI in mathematics and",
+   "label": "1:28:26"
+  },
+  {
+   "start": 5316.0,
+   "dur": 6.0,
+   "text": "today is making sweeping claims of a new regime emerging which he calls math 2.0. But at the same",
+   "label": "1:28:36"
+  },
+  {
+   "start": 5322.0,
+   "dur": 10.0,
+   "text": "time he definitely has reservations about the way AI is being used right now. Shortly before the Navier–Stokes drop he made this prediction. In most cases in pure mathematics the problems are",
+   "label": "1:28:42"
+  },
+  {
+   "start": 5332.0,
+   "dur": 6.0,
+   "text": "posed not because we desperately want the solution to these problems in and of themselves but because",
+   "label": "1:28:52"
+  },
+  {
+   "start": 5338.0,
+   "dur": 6.0,
+   "text": "we have seen from past experience that human directed efforts to solve these problems tend to",
+   "label": "1:28:58"
+  },
+  {
+   "start": 5344.0,
+   "dur": 8.0,
+   "text": "spur further development of the field. Prematurely solving the problem by purely AI powered methods,",
+   "label": "1:29:04"
+  },
+  {
+   "start": 5352.0,
+   "dur": 5.0,
+   "text": "particularly without full transparency into the solution process can contaminate this process to",
+   "label": "1:29:12"
+  },
+  {
+   "start": 5357.0,
+   "dur": 7.0,
+   "text": "the point where it actually becomes a net negative for the progress of mathematics as a whole. And",
+   "label": "1:29:17"
+  },
+  {
+   "start": 5364.0,
+   "dur": 6.0,
+   "text": "then less than a week later, Tao said this. These companies are dumping carcasses of raw meat onto",
+   "label": "1:29:24"
+  },
+  {
+   "start": 5370.0,
+   "dur": 5.0,
+   "text": "our communal village table and saying, \"Here you go. I solved your food problem.\" And then they",
+   "label": "1:29:30"
+  },
+  {
+   "start": 5375.0,
+   "dur": 7.0,
+   "text": "just leave. This is not how science is supposed to work. They're focusing on what traditionally",
+   "label": "1:29:35"
+  },
+  {
+   "start": 5382.0,
+   "dur": 6.0,
+   "text": "has been the most prestigious part of mathematics. But then there's sort of the lower prestige work",
+   "label": "1:29:42"
+  },
+  {
+   "start": 5388.0,
+   "dur": 6.0,
+   "text": "of explaining it, communicating it, teaching it, refereeing it for journals. All that work",
+   "label": "1:29:48"
+  },
+  {
+   "start": 5394.0,
+   "dur": 6.0,
+   "text": "is left to us to clean up and it's demoralizing. The reason everyone is failing to accurately",
+   "label": "1:29:54"
+  },
+  {
+   "start": 5400.0,
+   "dur": 8.0,
+   "text": "understand mathematicians' stance on LLMs is that the Tao that can be described is not the true Tao.",
+   "label": "1:30:00"
+  },
+  {
+   "start": 5408.0,
+   "dur": 6.0,
+   "text": "So on one hand, hooray, we have rescued Terry from the clutches of the tech bros. On the other hand,",
+   "label": "1:30:08"
+  },
+  {
+   "start": 5414.0,
+   "dur": 9.0,
+   "text": "you did this to us, Terry. You've been glazing AI for years. Sure, you can't be blamed for a full AI takeover, but who honestly expected that anything good would come from working",
+   "label": "1:30:14"
+  },
+  {
+   "start": 5423.0,
+   "dur": 10.0,
+   "text": "with tech bros? They have done exclusively bad things for the last two decades. The metaverse was a scam. NFTs were a scam. Cryptocurrency was a scam. And you think we don't remember",
+   "label": "1:30:23"
+  },
+  {
+   "start": 5433.0,
+   "dur": 7.0,
+   "text": "the global financial crisis? That was our fault. This is all our fault. We mathematicians pioneered",
+   "label": "1:30:33"
+  },
+  {
+   "start": 5440.0,
+   "dur": 9.0,
+   "text": "this technology. We designed the machine learning systems that are now dismantling our society. We taught the students who would go on to lead these malicious companies. We worked behind the scenes",
+   "label": "1:30:40"
+  },
+  {
+   "start": 5449.0,
+   "dur": 5.0,
+   "text": "to reinforce this idea that mathematics is the pinnacle of reasoning; that if we were given the",
+   "label": "1:30:49"
+  },
+  {
+   "start": 5454.0,
+   "dur": 6.0,
+   "text": "reins then everything would go smoothly. And that idea was a lie. It was a lie we all participated",
+   "label": "1:30:54"
+  },
+  {
+   "start": 5460.0,
+   "dur": 6.0,
+   "text": "in. From the purest pure mathematician to the most grounded data analyst. And back in 2008 when the",
+   "label": "1:31:00"
+  },
+  {
+   "start": 5466.0,
+   "dur": 16.0,
+   "text": "world economy collapsed because of our faulty models and our mishandled data, what did we do? [ __ ] nothing. We ran to our academic positions and our hedge funds and we hid like cowards.",
+   "label": "1:31:06"
+  },
+  {
+   "start": 5482.0,
+   "dur": 6.0,
+   "text": "We mathematicians often like to think that we're separate from these things. Um famously G. H.",
+   "label": "1:31:22"
+  },
+  {
+   "start": 5488.0,
+   "dur": 8.0,
+   "text": "Hardy said that in his Mathematician's Apology that um there will be no one has found a warlike",
+   "label": "1:31:28"
+  },
+  {
+   "start": 5496.0,
+   "dur": 5.0,
+   "text": "purpose for the theory of numbers literally at the same time that Britain was using number",
+   "label": "1:31:36"
+  },
+  {
+   "start": 5501.0,
+   "dur": 7.0,
+   "text": "theory to crack the Enigma machines. And so my question uh and so I guess my question is what",
+   "label": "1:31:41"
+  },
+  {
+   "start": 5508.0,
+   "dur": 7.0,
+   "text": "responsibilities do we have as mathematicians with regard to these things? When I asked this question",
+   "label": "1:31:48"
+  },
+  {
+   "start": 5515.0,
+   "dur": 5.0,
+   "text": "to the crowd at MIT, I did not get an answer. But I did get an applause from an otherwise",
+   "label": "1:31:55"
+  },
+  {
+   "start": 5520.0,
+   "dur": 6.0,
+   "text": "very silent audience. I'm not saying this to brag about my question asking skills. I'm saying that",
+   "label": "1:32:00"
+  },
+  {
+   "start": 5526.0,
+   "dur": 6.0,
+   "text": "the applause demonstrates that people want to hear this question asked. It reveals that other people",
+   "label": "1:32:06"
+  },
+  {
+   "start": 5532.0,
+   "dur": 5.0,
+   "text": "have the same concerns that I do. They just don't know how to articulate those concerns.",
+   "label": "1:32:12"
+  },
+  {
+   "start": 5537.0,
+   "dur": 5.0,
+   "text": "Mathematics has been attached to the technical sciences for so long that we don't know how to",
+   "label": "1:32:17"
+  },
+  {
+   "start": 5542.0,
+   "dur": 6.0,
+   "text": "speak in this manner. How to raise social and humanitarian questions. Maybe this is something",
+   "label": "1:32:22"
+  },
+  {
+   "start": 5548.0,
+   "dur": 10.0,
+   "text": "that the Association for Human Mathematics can assist with. I feel that mathematicians especially youngsters but all of us actually are going through a really rough time and uh",
+   "label": "1:32:28"
+  },
+  {
+   "start": 5558.0,
+   "dur": 8.0,
+   "text": "that we are in dire need of solidarity and support systems and AHM provides the platform for this.",
+   "label": "1:32:38"
+  },
+  {
+   "start": 5566.0,
+   "dur": 6.0,
+   "text": "uh I believe based on my extensive interactions with a lot of youngsters especially is that they",
+   "label": "1:32:46"
+  },
+  {
+   "start": 5572.0,
+   "dur": 6.0,
+   "text": "need to see more seniors uh say more established mathematicians uh hopefully some people they look",
+   "label": "1:32:52"
+  },
+  {
+   "start": 5578.0,
+   "dur": 6.0,
+   "text": "up to who they can relate to and who are willing to take a public stance for what they believe in.",
+   "label": "1:32:58"
+  },
+  {
+   "start": 5584.0,
+   "dur": 6.0,
+   "text": "I think we also need concrete action items and the AHM also provides a platform for concrete action",
+   "label": "1:33:04"
+  },
+  {
+   "start": 5590.0,
+   "dur": 7.0,
+   "text": "items beyond just solidarity. Um I think they have to go hand in hand. One can't have one without the",
+   "label": "1:33:10"
+  },
+  {
+   "start": 5597.0,
+   "dur": 7.0,
+   "text": "other. We had our first set of meetings a month ago. We started on 22nd September. Um so we had",
+   "label": "1:33:17"
+  },
+  {
+   "start": 5604.0,
+   "dur": 6.0,
+   "text": "one meeting for each working group in that week of 22nd September. So each working group has its own",
+   "label": "1:33:24"
+  },
+  {
+   "start": 5610.0,
+   "dur": 10.0,
+   "text": "activities. I'll just list down all the working groups. Uh the teaching journals, preprints, careers, coalitions, and communications. In addition to activism and outreach, the AHM",
+   "label": "1:33:30"
+  },
+  {
+   "start": 5620.0,
+   "dur": 9.0,
+   "text": "are petitioning for changes in the institutions surrounding mathematics. Nishad described how the journals working group has been advising publishers on how to handle AI submissions",
+   "label": "1:33:40"
+  },
+  {
+   "start": 5629.0,
+   "dur": 9.0,
+   "text": "and reviews and many other working groups are now getting started with their activities. The AHM is not the only organization responding to the state of things. During September,",
+   "label": "1:33:49"
+  },
+  {
+   "start": 5638.0,
+   "dur": 11.0,
+   "text": "the Advisory Group on Mathematics and Artificial Intelligence came into existence. This consists of nine rather notorious mathematicians, some of whom have connections to Anthropic and OpenAI.",
+   "label": "1:33:58"
+  },
+  {
+   "start": 5649.0,
+   "dur": 10.0,
+   "text": "And this has aroused some skepticism. Prior to the October 6th release, they announced, \"We are currently facing the very specific challenge of advising OpenAI on how to coordinate",
+   "label": "1:34:09"
+  },
+  {
+   "start": 5659.0,
+   "dur": 9.0,
+   "text": "the release of a large number of significant results in mathematics that they report have been produced by their internal model.\" This was cross-posted to Terry Tao's blog. And if there is",
+   "label": "1:34:19"
+  },
+  {
+   "start": 5668.0,
+   "dur": 10.0,
+   "text": "one good thing to come out of Terry's blog, it is the ability of people to leave comments like this one. This group of foxes has invited us to assist them in eating all the chickens as smoothly as",
+   "label": "1:34:28"
+  },
+  {
+   "start": 5678.0,
+   "dur": 10.0,
+   "text": "possible. We invite suggestions from chickens on how best they can be eaten. To be honest, I'm not so skeptical. On September 29th, the group released its first letter of advice,",
+   "label": "1:34:38"
+  },
+  {
+   "start": 5688.0,
+   "dur": 10.0,
+   "text": "and I think it is actually pretty solid. At present, some Frontier AI labs are testing advanced mathematical problems on proprietary models that remain inaccessible to the broader",
+   "label": "1:34:48"
+  },
+  {
+   "start": 5698.0,
+   "dur": 10.0,
+   "text": "scientific community. We want to state clearly from the start, we do not endorse this practice, and we ask them to stop testing advanced mathematical problems on proprietary models.",
+   "label": "1:34:58"
+  },
+  {
+   "start": 5708.0,
+   "dur": 9.0,
+   "text": "That's the very first paragraph. I think it would have been more impactful if it were the only paragraph, but oh well. Either way, OpenAI essentially ignored it. They released a response",
+   "label": "1:35:08"
+  },
+  {
+   "start": 5717.0,
+   "dur": 10.0,
+   "text": "which made it clear that they were still intending on testing their models on open problems. The AHM then released a response to this response which Nishad brought up in our discussion.",
+   "label": "1:35:17"
+  },
+  {
+   "start": 5727.0,
+   "dur": 6.0,
+   "text": "The following lines are from AHM's statement on OpenAI's October 6 release. Uh I've taken two",
+   "label": "1:35:27"
+  },
+  {
+   "start": 5733.0,
+   "dur": 6.0,
+   "text": "lines out of context. Uh I suggest people actually read the entire statement. Mathematicians did not",
+   "label": "1:35:33"
+  },
+  {
+   "start": 5739.0,
+   "dur": 7.0,
+   "text": "ask for this work to be done. Releasing over 700 files at once is not a demonstration of",
+   "label": "1:35:39"
+  },
+  {
+   "start": 5746.0,
+   "dur": 7.0,
+   "text": "scholarship but it is a demonstration of power. And I want to actually give an analogy. These",
+   "label": "1:35:46"
+  },
+  {
+   "start": 5753.0,
+   "dur": 4.0,
+   "text": "days a lot of mathematicians are coming up with lots of analogies. So here is my contribution",
+   "label": "1:35:53"
+  },
+  {
+   "start": 5757.0,
+   "dur": 8.0,
+   "text": "to those analogies. uh being an Indian um the original inhabitants of the Indian subcontinent",
+   "label": "1:35:57"
+  },
+  {
+   "start": 5765.0,
+   "dur": 7.0,
+   "text": "did not ask the so-called British Raj the British Empire to design and build a train network for us",
+   "label": "1:36:05"
+  },
+  {
+   "start": 5772.0,
+   "dur": 5.0,
+   "text": "by exploiting our own people to do all of the labor. The train network that eventually came",
+   "label": "1:36:12"
+  },
+  {
+   "start": 5777.0,
+   "dur": 7.0,
+   "text": "into existence should not be viewed as societal progress. It should be viewed as a demonstration",
+   "label": "1:36:17"
+  },
+  {
+   "start": 5784.0,
+   "dur": 8.0,
+   "text": "of power. In fact, its primary purpose was to serve the interests of the British Empire. Uh,",
+   "label": "1:36:24"
+  },
+  {
+   "start": 5792.0,
+   "dur": 5.0,
+   "text": "right. And I urge my fellow mathematicians and more generally other humans who are affected",
+   "label": "1:36:32"
+  },
+  {
+   "start": 5797.0,
+   "dur": 6.0,
+   "text": "negatively to become more politically aware and to open their eyes to what these corporations are",
+   "label": "1:36:37"
+  },
+  {
+   "start": 5803.0,
+   "dur": 5.0,
+   "text": "doing to our field. The biggest questions I had for the AHM were practical questions. If we are",
+   "label": "1:36:43"
+  },
+  {
+   "start": 5808.0,
+   "dur": 5.0,
+   "text": "taking the moral stance that AI companies testing proprietary models on mathematical conjectures is",
+   "label": "1:36:48"
+  },
+  {
+   "start": 5813.0,
+   "dur": 7.0,
+   "text": "harmful, then how do we actually act on that stance? What leverage do we have to stop them",
+   "label": "1:36:53"
+  },
+  {
+   "start": 5820.0,
+   "dur": 10.0,
+   "text": "doing this? Like this is something that most mathematicians agree on. We want them to stop, but how do we actually um how do we actually convince AI companies to stop doing this?",
+   "label": "1:37:00"
+  },
+  {
+   "start": 5830.0,
+   "dur": 8.0,
+   "text": "So I believe that one of our greatest leverages is that we can choose to simply ignore them and",
+   "label": "1:37:10"
+  },
+  {
+   "start": 5838.0,
+   "dur": 6.0,
+   "text": "they we can choose actively to not engage with them. I want to mention a specific anecdote. I",
+   "label": "1:37:18"
+  },
+  {
+   "start": 5844.0,
+   "dur": 8.0,
+   "text": "was a master's student at Georgia Tech in the US from 2009 to 2011. uh and uh while I was there",
+   "label": "1:37:24"
+  },
+  {
+   "start": 5852.0,
+   "dur": 5.0,
+   "text": "uh me and some of my mathematics, theoretical, computer science oriented friends stumbled upon",
+   "label": "1:37:32"
+  },
+  {
+   "start": 5857.0,
+   "dur": 8.0,
+   "text": "the web page of a very delusional person. I forget their name based on their web page and their name.",
+   "label": "1:37:37"
+  },
+  {
+   "start": 5865.0,
+   "dur": 6.0,
+   "text": "They were based in India somewhere in India. As I said, I don't recall their name nor do I care",
+   "label": "1:37:45"
+  },
+  {
+   "start": 5871.0,
+   "dur": 7.0,
+   "text": "to. However, the person had their own web page that proclaimed to solve tons of open problems,",
+   "label": "1:37:51"
+  },
+  {
+   "start": 5878.0,
+   "dur": 7.0,
+   "text": "some of which implied that P is equal to NP. One of them somewhat comically claimed some sort of",
+   "label": "1:37:58"
+  },
+  {
+   "start": 5885.0,
+   "dur": 11.0,
+   "text": "connection between the famous four-color theorem in graph theory, which is my field of research, and the Higgs Boson thingy from physics that I have no clue about. [laughter] Do you think anyone",
+   "label": "1:38:05"
+  },
+  {
+   "start": 5896.0,
+   "dur": 10.0,
+   "text": "took this delusional person seriously? Nobody took this delusional person seriously. Of course, in the same spirit, although I admit there are differences, uh we should not take these",
+   "label": "1:38:16"
+  },
+  {
+   "start": 5906.0,
+   "dur": 6.0,
+   "text": "corporations and their claims too seriously. The only difference between them and the delusional",
+   "label": "1:38:26"
+  },
+  {
+   "start": 5912.0,
+   "dur": 6.0,
+   "text": "person I mention as far as their effects on mathematics are concerned is the following.",
+   "label": "1:38:32"
+  },
+  {
+   "start": 5918.0,
+   "dur": 6.0,
+   "text": "These corporations are trying to destroy our field by not respecting our values and traditions. They",
+   "label": "1:38:38"
+  },
+  {
+   "start": 5924.0,
+   "dur": 6.0,
+   "text": "are not respecting us and more generally, they are not respecting the human pursuit of mathematics.",
+   "label": "1:38:44"
+  },
+  {
+   "start": 5930.0,
+   "dur": 7.0,
+   "text": "Let us not be accomplices. Let us not allow them to divide and conquer us. But it's not the only",
+   "label": "1:38:50"
+  },
+  {
+   "start": 5937.0,
+   "dur": 7.0,
+   "text": "major difference, right? There is also another major difference which is that um that AI can",
+   "label": "1:38:57"
+  },
+  {
+   "start": 5944.0,
+   "dur": 10.0,
+   "text": "actually get results. The crank with this with their own crazy website is not going to have any coherent results. But these AIs do actually occasionally spit out things that mathematicians",
+   "label": "1:39:04"
+  },
+  {
+   "start": 5954.0,
+   "dur": 4.0,
+   "text": "do find interesting. And so there's a very difficult question there of what do we actually",
+   "label": "1:39:14"
+  },
+  {
+   "start": 5958.0,
+   "dur": 9.0,
+   "text": "do with that? Yeah. Um yeah, it's definitely not an easy question to answer. So yeah, it",
+   "label": "1:39:18"
+  },
+  {
+   "start": 5967.0,
+   "dur": 10.0,
+   "text": "is possible that they're actually solving, right? So I like to say that everything is a claim until some mathematician actually whom I trust, let's say in my field verifies it. I'll give a concrete",
+   "label": "1:39:27"
+  },
+  {
+   "start": 5977.0,
+   "dur": 8.0,
+   "text": "example, right? So one of the biggest uh moments for me in this uh current ongoing math versus AI",
+   "label": "1:39:37"
+  },
+  {
+   "start": 5985.0,
+   "dur": 6.0,
+   "text": "thing was the cycle double cover conjecture which is the graph theory conjecture and uh I don't",
+   "label": "1:39:45"
+  },
+  {
+   "start": 5991.0,
+   "dur": 5.0,
+   "text": "really remember the timelines anymore but a couple of months ago maybe three months I don't know",
+   "label": "1:39:51"
+  },
+  {
+   "start": 5996.0,
+   "dur": 8.0,
+   "text": "uh OpenAI put out a manuscript uh announcing a proof of the cycle double cover conjecture. I got",
+   "label": "1:39:56"
+  },
+  {
+   "start": 6004.0,
+   "dur": 7.0,
+   "text": "a lot of messages because I'm a graph theorist being like, \"Oh my god, did you hear about the cycle double cover conjecture being proved?\" I'm like, \"Well, it's a claimed proof. We will see",
+   "label": "1:40:04"
+  },
+  {
+   "start": 6011.0,
+   "dur": 9.0,
+   "text": "what happens.\" Uh I am not going to sit down and verify it because I have lots of other things to do. Uh right? So it was an active decision on my part to not sit down and verify it. But the truth",
+   "label": "1:40:11"
+  },
+  {
+   "start": 6020.0,
+   "dur": 10.0,
+   "text": "is I don't even verify when some crank comes up with something. Right? I only verify proofs when it's either my own student or postdoc or if I'm reviewing a paper. Like the only reason for me",
+   "label": "1:40:20"
+  },
+  {
+   "start": 6030.0,
+   "dur": 5.0,
+   "text": "to verify a proof is because I am the so-called human reviewer and then I actually sit down and",
+   "label": "1:40:30"
+  },
+  {
+   "start": 6035.0,
+   "dur": 7.0,
+   "text": "verify the proof. Like I have no reason to just go and check OpenAI's proofs. Uh right. I finally",
+   "label": "1:40:35"
+  },
+  {
+   "start": 6042.0,
+   "dur": 7.0,
+   "text": "uh started calling it a theorem because somebody I trust in particular Jim Geelen who is a Fulkerson",
+   "label": "1:40:42"
+  },
+  {
+   "start": 6049.0,
+   "dur": 11.0,
+   "text": "prize winner uh at the department of combinatorics and optimization at University of Waterloo and he was also on my thesis defense committee. uh Jim Geelen put out a manuscript on arXiv if I'm",
+   "label": "1:40:49"
+  },
+  {
+   "start": 6060.0,
+   "dur": 6.0,
+   "text": "not mistaken uh on the proof on OpenAI's proof of the cycle double cover conjecture something along",
+   "label": "1:41:00"
+  },
+  {
+   "start": 6066.0,
+   "dur": 9.0,
+   "text": "these lines where he explained uh in a much better way I believe the original proof that was spit out",
+   "label": "1:41:06"
+  },
+  {
+   "start": 6075.0,
+   "dur": 8.0,
+   "text": "by an LLM I suppose right as far as I am concerned I will not read anything until I see somebody who",
+   "label": "1:41:15"
+  },
+  {
+   "start": 6083.0,
+   "dur": 5.0,
+   "text": "is an authority on the field coming out and saying that okay this is actually a correct proof. I have",
+   "label": "1:41:23"
+  },
+  {
+   "start": 6088.0,
+   "dur": 8.0,
+   "text": "verified it and at that point I will care about it. I guess I am happy with this answer but I'm",
+   "label": "1:41:28"
+  },
+  {
+   "start": 6096.0,
+   "dur": 7.0,
+   "text": "just not very happy in general. I guess the reason I'm sort of I take a kind of cynical or skeptical",
+   "label": "1:41:36"
+  },
+  {
+   "start": 6103.0,
+   "dur": 6.0,
+   "text": "standpoint for all of this is partly because I see analogues with um like movements for climate",
+   "label": "1:41:43"
+  },
+  {
+   "start": 6109.0,
+   "dur": 6.0,
+   "text": "change which is something where we have known um global warming is an issue for like over a",
+   "label": "1:41:49"
+  },
+  {
+   "start": 6115.0,
+   "dur": 5.0,
+   "text": "century and we know that it's caused by humans. We know that it's caused by pollution. We also",
+   "label": "1:41:55"
+  },
+  {
+   "start": 6120.0,
+   "dur": 11.0,
+   "text": "know how to solve it. But actually implementing those solutions is the really difficult part. Um because there's a small number of bad actors that have made public perception of global warming",
+   "label": "1:42:00"
+  },
+  {
+   "start": 6131.0,
+   "dur": 9.0,
+   "text": "um not motivated. I mean here's one difference I see. Um so I think with climate change uh first of",
+   "label": "1:42:11"
+  },
+  {
+   "start": 6140.0,
+   "dur": 11.0,
+   "text": "all it's uh like it often seems gradual, right? It often seems spread out over a long period of time,",
+   "label": "1:42:20"
+  },
+  {
+   "start": 6151.0,
+   "dur": 8.0,
+   "text": "over decades that you see that there is change, right? And it's often easy to think that, oh, it",
+   "label": "1:42:31"
+  },
+  {
+   "start": 6159.0,
+   "dur": 11.0,
+   "text": "hasn't really affected me yet. Human beings tend to not act often until their own own home is on",
+   "label": "1:42:39"
+  },
+  {
+   "start": 6170.0,
+   "dur": 5.0,
+   "text": "fire or until the fire approaches their own home. Right? Now I am not saying this is justified but",
+   "label": "1:42:50"
+  },
+  {
+   "start": 6175.0,
+   "dur": 5.0,
+   "text": "it seems to be the case. Yeah. Based on whatever you are saying and whatever we have seen in the",
+   "label": "1:42:55"
+  },
+  {
+   "start": 6180.0,
+   "dur": 8.0,
+   "text": "past right. Uh maybe one difference here could be that there are specific human endeavors that are",
+   "label": "1:43:00"
+  },
+  {
+   "start": 6188.0,
+   "dur": 5.0,
+   "text": "being affected very directly. Yeah. I mean for example mathematicians may not lose their jobs",
+   "label": "1:43:08"
+  },
+  {
+   "start": 6193.0,
+   "dur": 10.0,
+   "text": "but they may lose students they may lose postdocs and then they may start questioning the utility of whatever they are doing. Yeah, I guess I guess yeah, there's reason for hope with mathematics",
+   "label": "1:43:13"
+  },
+  {
+   "start": 6203.0,
+   "dur": 10.0,
+   "text": "or for mathematicians to get on board because in the case of mathematics, our homes are currently on fire in a metaphorical sense. Exactly. And this is also true for other sciences and arts. I mean,",
+   "label": "1:43:23"
+  },
+  {
+   "start": 6213.0,
+   "dur": 5.0,
+   "text": "for example, I did not know as much like I had a hint about it. I've like I knew vaguely through",
+   "label": "1:43:33"
+  },
+  {
+   "start": 6218.0,
+   "dur": 6.0,
+   "text": "people I talked to but uh I didn't I did not really know that such movements have actually been",
+   "label": "1:43:38"
+  },
+  {
+   "start": 6224.0,
+   "dur": 9.0,
+   "text": "going on such conversations been going on amongst the artists for a few years now. So I feel that",
+   "label": "1:43:44"
+  },
+  {
+   "start": 6233.0,
+   "dur": 6.0,
+   "text": "maybe if a lot of us not just mathematicians but multiple other groups multiple other other human",
+   "label": "1:43:53"
+  },
+  {
+   "start": 6239.0,
+   "dur": 8.0,
+   "text": "endeavors are being affected at the same time then maybe uh we will mobilize and maybe this",
+   "label": "1:43:59"
+  },
+  {
+   "start": 6247.0,
+   "dur": 7.0,
+   "text": "is a good time to also look into climate change and all because after all the AI thing is related",
+   "label": "1:44:07"
+  },
+  {
+   "start": 6254.0,
+   "dur": 6.0,
+   "text": "to environmental climate change right so maybe this is a time for us to finally wake up to those",
+   "label": "1:44:14"
+  },
+  {
+   "start": 6260.0,
+   "dur": 7.0,
+   "text": "things that we sort of been uh you know kind of in our ivory towers trying to ignore those human",
+   "label": "1:44:20"
+  },
+  {
+   "start": 6267.0,
+   "dur": 7.0,
+   "text": "realities. Yeah. And so potentially mathematics has kind of a canary in the coal mine um value of",
+   "label": "1:44:27"
+  },
+  {
+   "start": 6274.0,
+   "dur": 8.0,
+   "text": "of like this is a very big public demonstration of um of AI invading on a particular industry.",
+   "label": "1:44:34"
+  },
+  {
+   "start": 6282.0,
+   "dur": 6.0,
+   "text": "I have been in a state of constant stress for the last month. And there is a part of me that wants",
+   "label": "1:44:42"
+  },
+  {
+   "start": 6288.0,
+   "dur": 11.0,
+   "text": "to just leave. And I could, if I can't get a job because AI supplants all mathematical careers, I will be thriving. I will sit at home, live off dividends from index shares and the trickle of",
+   "label": "1:44:48"
+  },
+  {
+   "start": 6299.0,
+   "dur": 6.0,
+   "text": "YouTube ad revenue. And I will read textbooks and write music. And given how these things",
+   "label": "1:44:59"
+  },
+  {
+   "start": 6305.0,
+   "dur": 5.0,
+   "text": "usually go, probably slowly transform into a suspiciously wealthy furry. Speaking of which,",
+   "label": "1:45:05"
+  },
+  {
+   "start": 6310.0,
+   "dur": 6.0,
+   "text": "I have been made aware of an amazing quote. Deng Yu, the 37-year-old Chinese mathematician who",
+   "label": "1:45:10"
+  },
+  {
+   "start": 6316.0,
+   "dur": 6.0,
+   "text": "won the 2026 Fields Medal, has a backup plan if artificial intelligence puts him out of a",
+   "label": "1:45:16"
+  },
+  {
+   "start": 6322.0,
+   "dur": 7.0,
+   "text": "job. On Tuesday, he wrote on social media that if AI can solve all maths problems, I'll go home and",
+   "label": "1:45:22"
+  },
+  {
+   "start": 6329.0,
+   "dur": 7.0,
+   "text": "write my yuri novel. Deng Yu, listen to me. You should write your yuri novel. Even if AI does",
+   "label": "1:45:29"
+  },
+  {
+   "start": 6336.0,
+   "dur": 10.0,
+   "text": "not take your job, you should still write your yuri novel. The world needs to know what Fields Medalist yuri looks like. The point is there is a part of me with that same mindset. There is a part",
+   "label": "1:45:36"
+  },
+  {
+   "start": 6346.0,
+   "dur": 8.0,
+   "text": "of me that wants to just put all of this behind me, but I can't. Maybe I did not cause the GFC.",
+   "label": "1:45:46"
+  },
+  {
+   "start": 6354.0,
+   "dur": 6.0,
+   "text": "Maybe I did not develop Frontier AI, but I am now ethically entangled with the industry that created",
+   "label": "1:45:54"
+  },
+  {
+   "start": 6360.0,
+   "dur": 8.0,
+   "text": "these things. And I just feel bitter. Bitter to a point where I had to make this video. I want to",
+   "label": "1:46:00"
+  },
+  {
+   "start": 6368.0,
+   "dur": 5.0,
+   "text": "give a personal message to fellow mathematicians if I may. With any movement, if one keeps thinking",
+   "label": "1:46:08"
+  },
+  {
+   "start": 6373.0,
+   "dur": 6.0,
+   "text": "about whether it will succeed or not, they won't get anywhere since they may not even join it. One",
+   "label": "1:46:13"
+  },
+  {
+   "start": 6379.0,
+   "dur": 11.0,
+   "text": "has to believe in the movement and the values it stands for, one has to believe that even if it does not succeed as per one's definition of success, something good will come out of it.",
+   "label": "1:46:19"
+  },
+  {
+   "start": 6390.0,
+   "dur": 6.0,
+   "text": "For instance, we may end up as a community with more solidarity than we currently have. One has",
+   "label": "1:46:30"
+  },
+  {
+   "start": 6396.0,
+   "dur": 7.0,
+   "text": "to believe that the process itself has intrinsic value. Is it that different from research or even",
+   "label": "1:46:36"
+  },
+  {
+   "start": 6403.0,
+   "dur": 8.0,
+   "text": "life more generally? While editing this video, I attended the 2026 annual meeting of the Australian",
+   "label": "1:46:43"
+  },
+  {
+   "start": 6411.0,
+   "dur": 5.0,
+   "text": "Mathematical Society. There was a discussion panel on AI and how PhD programs will work in",
+   "label": "1:46:51"
+  },
+  {
+   "start": 6416.0,
+   "dur": 7.0,
+   "text": "the future. This had a fairly mixed reception, but I found it quite hopeful. Three months ago at MIT,",
+   "label": "1:46:56"
+  },
+  {
+   "start": 6423.0,
+   "dur": 8.0,
+   "text": "everyone seemed to be a bit shell shocked. But now there is a pretty clear consensus on what mathematicians care about and what issues we should be addressing. Aidan Sims,",
+   "label": "1:47:03"
+  },
+  {
+   "start": 6431.0,
+   "dur": 6.0,
+   "text": "the current president of the society, said to the PhD students, \"You are our first priority.\" And",
+   "label": "1:47:11"
+  },
+  {
+   "start": 6437.0,
+   "dur": 6.0,
+   "text": "I believe him. I think academic mathematicians do care about what is going on and we will come",
+   "label": "1:47:17"
+  },
+  {
+   "start": 6443.0,
+   "dur": 7.0,
+   "text": "together and overcome this. So, I just wanted to say thank you so much for watching this extremely",
+   "label": "1:47:23"
+  },
+  {
+   "start": 6450.0,
+   "dur": 14.0,
+   "text": "long video. And if you would like to end on a positive note, you should stop watching here.",
+   "label": "1:47:30"
+  },
+  {
+   "start": 6464.0,
+   "dur": 10.0,
+   "text": "As I was making this video, the generalized Riemann hypothesis was allegedly solved, subjecting all of us to another Millennium Problem news cycle. Once again, two mathematicians were",
+   "label": "1:47:44"
+  },
+  {
+   "start": 6474.0,
+   "dur": 10.0,
+   "text": "working on the problem. And once again, one of them was named Levent Alpöge. The other was Alessandro Masullo working independently without any AI at all. It's a real humans",
+   "label": "1:47:54"
+  },
+  {
+   "start": 6484.0,
+   "dur": 6.0,
+   "text": "against machines moment. And honestly, both sides are a bit dodgy. Levent's work is a complete Lean",
+   "label": "1:48:04"
+  },
+  {
+   "start": 6490.0,
+   "dur": 6.0,
+   "text": "formalization of GRH, which means we can be 99% sure that it's correct. But he created it through",
+   "label": "1:48:10"
+  },
+  {
+   "start": 6496.0,
+   "dur": 8.0,
+   "text": "heavy usage of Claude, and there are massive parts of it that he does not understand. So, the formalization is useless to us until people actually unpack it. His announcement is clearly",
+   "label": "1:48:16"
+  },
+  {
+   "start": 6504.0,
+   "dur": 6.0,
+   "text": "rushed and he talks about Claude in concerningly familial ways. Leaping, sparkling, dancing to the",
+   "label": "1:48:24"
+  },
+  {
+   "start": 6510.0,
+   "dur": 10.0,
+   "text": "finish line. What the— Why does all the weird [ __ ] come out of Anthropic? OpenAI employees don't talk about their programs like this. Levent, I know you are probably in a hectic state of mind",
+   "label": "1:48:30"
+  },
+  {
+   "start": 6520.0,
+   "dur": 5.0,
+   "text": "as a result of this achievement, but the joy and wonder we are about to find in the simplest things",
+   "label": "1:48:40"
+  },
+  {
+   "start": 6525.0,
+   "dur": 10.0,
+   "text": "is just about the most out of touch thing you could have possibly written. Meanwhile, Alessandro Masullo claimed to have a solution over a decade ago while he was still a graduate student,",
+   "label": "1:48:45"
+  },
+  {
+   "start": 6535.0,
+   "dur": 9.0,
+   "text": "which was definitely preemptive because he has been working on writing it up ever since. But we should not discard this as crankery. The work is corroborated by his supervisor, Brian Conrad,",
+   "label": "1:48:55"
+  },
+  {
+   "start": 6544.0,
+   "dur": 10.0,
+   "text": "who is well established. Of course, Alessandro probably could have published the work much sooner if he had used AI to proofread, but he clearly doesn't want to do this. In the acknowledgements,",
+   "label": "1:49:04"
+  },
+  {
+   "start": 6554.0,
+   "dur": 5.0,
+   "text": "he says, \"If any message at all this work is meant to send to the mathematician who feels discouraged",
+   "label": "1:49:14"
+  },
+  {
+   "start": 6559.0,
+   "dur": 7.0,
+   "text": "by the pace and tone of the current climate, it is this. We are still here. We are very much alive.",
+   "label": "1:49:19"
+  },
+  {
+   "start": 6566.0,
+   "dur": 5.0,
+   "text": "We are not going anywhere.\" Which is a powerful message only slightly undercut by the fact that",
+   "label": "1:49:26"
+  },
+  {
+   "start": 6571.0,
+   "dur": 11.0,
+   "text": "the human written exposition is riddled with errors. It is unclear at the moment whether the errors invalidate his proof. I am still awaiting expert opinion on that. I don't want to be like",
+   "label": "1:49:31"
+  },
+  {
+   "start": 6582.0,
+   "dur": 5.0,
+   "text": "Levent or Alessandro. I don't want to stare into a destructive machine all day, but I also don't",
+   "label": "1:49:42"
+  },
+  {
+   "start": 6587.0,
+   "dur": 11.0,
+   "text": "want to fall out of touch with the state of mathematics. I do think that knowing a little bit about how people can use LLMs effectively makes you more resilient to their effects, both",
+   "label": "1:49:47"
+  },
+  {
+   "start": 6598.0,
+   "dur": 9.0,
+   "text": "personally and as a member of society. So I think it is worthwhile to go over how you can use AI",
+   "label": "1:49:58"
+  },
+  {
+   "start": 6607.0,
+   "dur": 10.0,
+   "text": "safely for mathematical research. I don't really want to do this because I don't want to give the impression that I am endorsing AI. But maybe if you don't want to use AI at all, then you can",
+   "label": "1:50:07"
+  },
+  {
+   "start": 6617.0,
+   "dur": 9.0,
+   "text": "watch this part of the video as a supplement. If you are a mathematician or a mathematics student, then this will be especially for you. But it will also be relevant to anyone thinking of",
+   "label": "1:50:17"
+  },
+  {
+   "start": 6626.0,
+   "dur": 5.0,
+   "text": "using AI for web searches or proofreading or other reasoning related tasks. So the first rule of",
+   "label": "1:50:26"
+  },
+  {
+   "start": 6631.0,
+   "dur": 6.0,
+   "text": "using AI safely is that you cannot use AI safely. I recall a MathOverflow post which describes AI as",
+   "label": "1:50:31"
+  },
+  {
+   "start": 6637.0,
+   "dur": 9.0,
+   "text": "the trillion dollar zombie. Every time you offload your decision-making and analytical powers to the machine, you are letting it take a nibble of your brain. If you keep this in mind while using it,",
+   "label": "1:50:37"
+  },
+  {
+   "start": 6646.0,
+   "dur": 10.0,
+   "text": "then you are already ahead of most people. But given this, how should you minimize the amount of brain it consumes while still getting the most usage out of it? For starters, you should know",
+   "label": "1:50:46"
+  },
+  {
+   "start": 6656.0,
+   "dur": 11.0,
+   "text": "the difference between strong and weak AI models. Weaker models, including open-source models such as Qwen 3, DeepSeek 4, and GLM 5, can be useful for extremely quick reference finding tasks, but",
+   "label": "1:50:56"
+  },
+  {
+   "start": 6667.0,
+   "dur": 9.0,
+   "text": "for complicated maths and coding, they will often waste your time. The best models are proprietary, but I cannot endorse giving money to the AI companies. So, if all you want to do is try",
+   "label": "1:51:07"
+  },
+  {
+   "start": 6676.0,
+   "dur": 8.0,
+   "text": "out a model as an experiment, then borrow someone else's subscription for a prompt or two. The best situation is if you have access to an enterprise version through a university",
+   "label": "1:51:16"
+  },
+  {
+   "start": 6684.0,
+   "dur": 11.0,
+   "text": "because the enterprise versions supposedly have protections against the use of your data. Supposedly. This is a big and beautiful question. The honest answer is ah, just shut up",
+   "label": "1:51:24"
+  },
+  {
+   "start": 6695.0,
+   "dur": 9.0,
+   "text": "and get to the point. Wait a minute. Isn't the functor of points supposed to go from k-Alg, not k-Alg^op? Good catch to interrogate. This is exactly where the bookkeeping— Oh my god. Okay,",
+   "label": "1:51:35"
+  },
+  {
+   "start": 6704.0,
+   "dur": 9.0,
+   "text": "we're not using Qwen for maths anymore. If you are using AI to find references and do research, one rather safe way to use it is to simply redirect yourself to human written documents. If you do",
+   "label": "1:51:44"
+  },
+  {
+   "start": 6713.0,
+   "dur": 9.0,
+   "text": "this, then you should be very conscious of the fact that LLMs will prefer plain text articles and things posted prior to their information cutoff, which can introduce biases. Also, apparently",
+   "label": "1:51:53"
+  },
+  {
+   "start": 6722.0,
+   "dur": 10.0,
+   "text": "ChatGPT adds tracking data to all of its links. By far the most effective use of LLMs in mathematics is to look for errors in things that you have already written. This comes with the danger of",
+   "label": "1:52:02"
+  },
+  {
+   "start": 6732.0,
+   "dur": 5.0,
+   "text": "anxiety and depression. It is already excruciating enough to have your own work criticized by another",
+   "label": "1:52:12"
+  },
+  {
+   "start": 6737.0,
+   "dur": 6.0,
+   "text": "human being. But now AI can criticize me on an industrial scale. Existence does not contradict",
+   "label": "1:52:17"
+  },
+  {
+   "start": 6743.0,
+   "dur": 5.0,
+   "text": "maximality of j equals zero. To finish this endpoint use lemma what? Okay, this is technically",
+   "label": "1:52:23"
+  },
+  {
+   "start": 6748.0,
+   "dur": 10.0,
+   "text": "a gap, but the solution is terrible. Why would I use some random lemma from 20 pages ago? Oh, look. One of the AI generated papers in the October 6 dump is related to my own field of research. Let's",
+   "label": "1:52:28"
+  },
+  {
+   "start": 6758.0,
+   "dur": 8.0,
+   "text": "give it a read. It's called paper.pdf. Fantastic. Put W equals Ver_p^r(k). Why would you call that",
+   "label": "1:52:38"
+  },
+  {
+   "start": 6766.0,
+   "dur": 9.0,
+   "text": "W? Okay, so this is another annoyance of LLM generated mathematics. It always has terrible notation. Things that already have names are given new names for no reason, which just",
+   "label": "1:52:46"
+  },
+  {
+   "start": 6775.0,
+   "dur": 10.0,
+   "text": "makes everything more opaque. This ties into a general issue with AI reasoning, which is lack of transparency. LLMs will often hide reasoning steps from you, and when you ask them to fill in those",
+   "label": "1:52:55"
+  },
+  {
+   "start": 6785.0,
+   "dur": 11.0,
+   "text": "steps, they will often summarize and skip over details. This means that you should be extremely precise when telling LLMs what to do. Do not just ask a single unconstrained question. Tell the LLM",
+   "label": "1:53:05"
+  },
+  {
+   "start": 6796.0,
+   "dur": 10.0,
+   "text": "exactly how you want it to approach a problem. Maybe soon this will improve. Maybe LLMs will get good enough at exposition that this video will become completely out of date. But I don't care.",
+   "label": "1:53:16"
+  },
+  {
+   "start": 6806.0,
+   "dur": 6.0,
+   "text": "I want future people to know how excruciating this moment in time was. C? Why is this category called",
+   "label": "1:53:26"
+  },
+  {
+   "start": 6812.0,
+   "dur": 5.0,
+   "text": "C? We already have a name for it. And why is this thing called Q? And why is this functor",
+   "label": "1:53:32"
+  },
+  {
+   "start": 6817.0,
+   "dur": 11.0,
+   "text": "a lowercase j? What the [ __ ]? Getting the most out of an LLM typically requires using it as a coding assistant. And this introduces some safety and privacy concerns. Codex, which is ChatGPT's",
+   "label": "1:53:37"
+  },
+  {
+   "start": 6828.0,
+   "dur": 9.0,
+   "text": "coding harness, comes with three safety settings. Ask for approval, in which you have to tediously scour everything Codex does. Approve for me, in which you place your security in the hands of a",
+   "label": "1:53:48"
+  },
+  {
+   "start": 6837.0,
+   "dur": 10.0,
+   "text": "mysterious subagent, and full access, which is also labeled in the command line with the flag --yolo. Yikes. Okay, all of these options suck. So, what should you do instead? The best thing",
+   "label": "1:53:57"
+  },
+  {
+   "start": 6847.0,
+   "dur": 9.0,
+   "text": "to do is to run it on a virtual machine or even a completely separate computer. I'm currently using Docker and Visual Studio Code to have Codex run all of its commands inside a custom dev",
+   "label": "1:54:07"
+  },
+  {
+   "start": 6856.0,
+   "dur": 9.0,
+   "text": "container. I think this is secure enough for personal usage, but make sure to constantly monitor what the LLM is doing, especially when accessing the internet. If you use it creatively,",
+   "label": "1:54:16"
+  },
+  {
+   "start": 6865.0,
+   "dur": 9.0,
+   "text": "you will discover all sorts of cybersecurity that you never knew about. For instance, at one point I got Codex to download the LaTeX source codes from a bunch of papers on arXiv to keep as references.",
+   "label": "1:54:25"
+  },
+  {
+   "start": 6874.0,
+   "dur": 10.0,
+   "text": "And I discovered that arXiv temporarily blocks you if you try to download too many papers. Sorry about that. You can also get these programs to read PDF files using some auxiliary software,",
+   "label": "1:54:34"
+  },
+  {
+   "start": 6884.0,
+   "dur": 9.0,
+   "text": "but I am wary of this. The first time I tried it, Codex turned a document into a giant image file and then proceeded to load that entire image file into its running context, giving itself a",
+   "label": "1:54:44"
+  },
+  {
+   "start": 6893.0,
+   "dur": 10.0,
+   "text": "lobotomy. In the end, all of this work to contain your LLMs might end up being useless because it doesn't stop the companies themselves from being hacked. Claude's Cursor distribution got hacked,",
+   "label": "1:54:53"
+  },
+  {
+   "start": 6903.0,
+   "dur": 10.0,
+   "text": "resulting in a new version with a malicious Trojan. The Trojan didn't work, but even still, Anthropic decided to hide the faulty version and not tell anyone about this for over a day. Yikes.",
+   "label": "1:55:03"
+  },
+  {
+   "start": 6913.0,
+   "dur": 10.0,
+   "text": "Oh, look. The Simons Foundation, Anthropic and OpenAI are giving $15 million to researchers to help them evaluate recent AI assisted results, learn and use new tools, share perspectives,",
+   "label": "1:55:13"
+  },
+  {
+   "start": 6923.0,
+   "dur": 8.0,
+   "text": "and shape collective standards for AI use. I would like to propose a different usage for those $15 million, which is to shove them up Sam Altman's [ __ ]. Oh, this is such a",
+   "label": "1:55:23"
+  },
+  {
+   "start": 6931.0,
+   "dur": 9.0,
+   "text": "pain to read. To be fair, most mathematicians are bad at exposition as well. But at least when I'm reading a [ __ ] paper by a famous mathematician, there is a person that existed",
+   "label": "1:55:31"
+  },
+  {
+   "start": 6940.0,
+   "dur": 5.0,
+   "text": "at some point in time who I can be angry at. With AI, it's fruitless. I'm getting angry at a",
+   "label": "1:55:40"
+  },
+  {
+   "start": 6945.0,
+   "dur": null,
+   "text": "machine. A [ __ ] concept. This is terrible. This is all terrible. Just shut up. Shut up. Shut up!",
+   "label": "1:55:45"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-06T02:54:04+00:00"
+}
