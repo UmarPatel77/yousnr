@@ -1,0 +1,6529 @@
+{
+ "id": "b7WDKQeOX_8",
+ "title": "How I make 3D Gaussian Splats in Reality Scan and Post Shot | FULL WORKFLOW",
+ "channel": "pwnisher",
+ "published": "20261016",
+ "description": "Pre-register for my Photogrammetry and Gaussian Splatting Course to get Early Access and $50 OFF! https://bit.ly/4xkuVdT\n\nTo kick off my 3D Reconstruction Course at @ActionVFXofficial I'm livestreaming my Gaussian Splat workflow and answering all your questions on the topic. We'll get into capturing, processing, training and implementation, all in free software.\n\n*CHAPTERS*\n0:00:00 Countdown\n0:05:33 Intro\n0:11:10 3D Reconstruction Course\n0:12:57 Gaussian Splat Overview\n0:17:05 Camera Settings\n0:21:42 Capture Overview\n0:23:54 Extracting Images from Video\n0:29:00 Image Alignment in Postshot (BAD)\n0:31:12 Image Alignment in Reality Scan (GOOD)\n0:35:54 Set Scene Scale in RealityScan\n0:43:49 Align to Origin in RealityScan\n0:46:01 Export Cameras & Point Cloud from RealityScan\n0:47:37 Align and Train Settings 3DGS in Postshot\n0:52:52 3DGS Training and Q&A\n1:03:31 Cleaning up Splats in Postshot\n1:09:58 Meshing in RealityScan and Q&A\n1:13:39 StereoPair Technique Explained (CAPTURE)\n1:19:08 Grid Technique Explained (CAPTURE)\n1:20:43 Processing an Ancient Tile Wall\n1:27:36 Texturing a Mesh in Reality Scan\n1:33:29 Bishop's Palace Capture Overview\n1:39:53 Bishop's Palace Alignment Overview (RealityScan)\n1:42:57 Bishop's Palace 3DGS Training Overview (Postshot)\n1:55:13 Filtering out People in Postshot\n1:58:56 Viewing 3DGS in Unreal Engine\n2:04:34 SuperSplat 3DGS Viewer\n2:00:06 Looking at my Portugal Splats\n2:10:10 Troubleshooting\n2:16:55 Processing a Cool Trashcan and Q&A\n\n*RESOURCES*\nMy 3D Reconstruction Course: https://bit.ly/4xkuVdT\nReality Scan: https://www.realityscan.com/\nPost Shot: https://www.jawset.com/\nSuper Splat: https://superspl.at/\nUnreal Engine: https://www.unrealengine.com/download\nBlender: https://www.blender.org/download/\n\n*JOIN THE COMMUNITY:*\nDiscord: https://createwithclint.com/join\nPatreon: https://patreon.com/pwnisher\nInstaGram: https://instagram.com/_pwnisher_\nTwitter: https://twitter.com/_Pwnisher_\n\n*PRINTS & ASSETS:*\nMy VFX Assets: https://gumroad.com/clintonjones\nLimited Edition Prints: https://www.noisegrainandlight.com/store\n\n*TOOLS I LOVE:*\nKitBash3D: http://www.kitbash3d.com/pwnisher\nAction VFX: https://bit.ly/4jHo8ol\nCamera: https://amzn.to/3ihzNg8\nLens: https://amzn.to/3cBB6TJ\n360 Camera: https://amzn.to/3w1PKLn\nStudio Lights: https://www.aputure.com/\nDesktop Mic: https://amzn.to/37JmQoN\nLAV Mic: https://amzn.to/3vg9wlh\nMonitor Lamp: https://amzn.to/37JfyBI\nHow I Learned Cinema 4D: https://greyscalegorilla.com/join-plus/ref/7/?campaign=pwn\n\n*MY RIG:*\nhttps://hubs.ly/H0_cR2l0\n\n*AI NOTICE:* \nWe do not consent to this video being used to train, adjust or generate AI models, images, animations, or anything of the like.\n\n#gaussiansplatting #3d #vfx",
+ "chapters": [
+  {
+   "start": 2,
+   "title": "Chapter 1: Countdown"
+  },
+  {
+   "start": 334,
+   "title": "Chapter 2: Intro"
+  },
+  {
+   "start": 670,
+   "title": "Chapter 3: 3D Reconstruction Course"
+  },
+  {
+   "start": 778,
+   "title": "Chapter 4: Gaussian Splat Overview"
+  },
+  {
+   "start": 1031,
+   "title": "Chapter 5: Camera Settings"
+  },
+  {
+   "start": 1309,
+   "title": "Chapter 6: Capture Overview"
+  },
+  {
+   "start": 1440,
+   "title": "Chapter 7: Extracting Images from Video"
+  },
+  {
+   "start": 1742,
+   "title": "Chapter 8: Image Alignment in Postshot (BAD)"
+  },
+  {
+   "start": 1877,
+   "title": "Chapter 9: Image Alignment in Reality Scan (GOOD)"
+  },
+  {
+   "start": 2154,
+   "title": "Chapter 10: Set Scene Scale in RealityScan"
+  },
+  {
+   "start": 2636,
+   "title": "Chapter 11: Align to Origin in RealityScan"
+  },
+  {
+   "start": 2763,
+   "title": "Chapter 12: Export Cameras & Point Cloud from RealityScan"
+  },
+  {
+   "start": 2864,
+   "title": "Chapter 13: Align and Train Settings 3DGS in Postshot"
+  },
+  {
+   "start": 3181,
+   "title": "Chapter 14: 3DGS Training and Q&A"
+  },
+  {
+   "start": 3811,
+   "title": "Chapter 15: Cleaning up Splats in Postshot"
+  },
+  {
+   "start": 4199,
+   "title": "Chapter 16: Meshing in RealityScan and Q&A"
+  },
+  {
+   "start": 4419,
+   "title": "Chapter 17: StereoPair Technique Explained (CAPTURE)"
+  },
+  {
+   "start": 4748,
+   "title": "Chapter 18: Grid Technique Explained (CAPTURE)"
+  },
+  {
+   "start": 4843,
+   "title": "Chapter 19: Processing an Ancient Tile Wall"
+  },
+  {
+   "start": 5262,
+   "title": "Chapter 20: Texturing a Mesh in Reality Scan"
+  },
+  {
+   "start": 5609,
+   "title": "Chapter 21: Bishop's Palace Capture Overview"
+  },
+  {
+   "start": 5993,
+   "title": "Chapter 22: Bishop's Palace Alignment Overview (RealityScan)"
+  },
+  {
+   "start": 6184,
+   "title": "Chapter 23: Bishop's Palace 3DGS Training Overview (Postshot)"
+  },
+  {
+   "start": 6913,
+   "title": "Chapter 24: Filtering out People in Postshot"
+  },
+  {
+   "start": 7136,
+   "title": "Chapter 25: Viewing 3DGS in Unreal Engine"
+  },
+  {
+   "start": 7480,
+   "title": "Chapter 26: SuperSplat 3DGS Viewer"
+  },
+  {
+   "start": 7813,
+   "title": "Chapter 27: Troubleshooting"
+  },
+  {
+   "start": 8218,
+   "title": "Chapter 28: Processing a Cool Trashcan and Q&A"
+  }
+ ],
+ "duration": 8820,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/b7WDKQeOX_8/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiAwMfWBg==|48#27#100#10#10#0#default#rs$AOn4CLAUs3oaRkIs3ca4XxbwCCEEq-O58A|80#45#883#10#10#10000#M$M#rs$AOn4CLDA28Nma_8z4pmt0cxP0I6B6b67bA|160#90#883#5#5#10000#M$M#rs$AOn4CLA-FeCwtj6e29YGvYTriE0soLF2Dg|320#180#883#3#3#10000#M$M#rs$AOn4CLDp4R4qTgvKDkxHvYYXz7y7Wexwsg",
+ "segments": [
+  {
+   "start": 2.0,
+   "dur": 18.0,
+   "text": "[music]",
+   "label": "0:02"
+  },
+  {
+   "start": 20.0,
+   "dur": 6.0,
+   "text": "[music]",
+   "label": "0:20"
+  },
+  {
+   "start": 26.0,
+   "dur": 6.0,
+   "text": "[music]",
+   "label": "0:26"
+  },
+  {
+   "start": 32.0,
+   "dur": 39.0,
+   "text": "[music]",
+   "label": "0:32"
+  },
+  {
+   "start": 71.0,
+   "dur": 14.0,
+   "text": "[music]",
+   "label": "1:11"
+  },
+  {
+   "start": 85.0,
+   "dur": 6.0,
+   "text": "[music]",
+   "label": "1:25"
+  },
+  {
+   "start": 91.0,
+   "dur": 31.0,
+   "text": "[music]",
+   "label": "1:31"
+  },
+  {
+   "start": 122.0,
+   "dur": 7.0,
+   "text": "[music]",
+   "label": "2:02"
+  },
+  {
+   "start": 129.0,
+   "dur": 25.0,
+   "text": "[music]",
+   "label": "2:09"
+  },
+  {
+   "start": 154.0,
+   "dur": 44.0,
+   "text": "I",
+   "label": "2:34"
+  },
+  {
+   "start": 198.0,
+   "dur": 8.0,
+   "text": "[music]",
+   "label": "3:18"
+  },
+  {
+   "start": 206.0,
+   "dur": 57.0,
+   "text": "[music]",
+   "label": "3:26"
+  },
+  {
+   "start": 263.0,
+   "dur": 44.0,
+   "text": "[music]",
+   "label": "4:23"
+  },
+  {
+   "start": 307.0,
+   "dur": 27.0,
+   "text": "[music]",
+   "label": "5:07"
+  },
+  {
+   "start": 334.0,
+   "dur": 3.0,
+   "text": "Yo, what's up everybody?",
+   "label": "5:34"
+  },
+  {
+   "start": 337.0,
+   "dur": 8.0,
+   "text": "Welcome, welcome. Happy Thursday. It's rare that I do a stream on Thursday. Um, but it's special occasion. It's a",
+   "label": "5:37"
+  },
+  {
+   "start": 345.0,
+   "dur": 8.0,
+   "text": "special occasion because um my uh gajin splatting and photoggramometry workshop",
+   "label": "5:45"
+  },
+  {
+   "start": 353.0,
+   "dur": 4.0,
+   "text": "uh not workshop rather I'm I'm I'm there's a lot to catch up on guys.",
+   "label": "5:53"
+  },
+  {
+   "start": 357.0,
+   "dur": 8.0,
+   "text": "There's I've been gone for a few weeks uh after the challenge but uh no it's a course with Action VFX. Uh it launches",
+   "label": "5:57"
+  },
+  {
+   "start": 365.0,
+   "dur": 10.0,
+   "text": "uh on the 20th in 5 days and uh if you pre-ordered it then you got early access to part uh the first first couple parts",
+   "label": "6:05"
+  },
+  {
+   "start": 375.0,
+   "dur": 9.0,
+   "text": "of the course and um I put a lot of work into it. very excited about it and um I'm excited to",
+   "label": "6:15"
+  },
+  {
+   "start": 384.0,
+   "dur": 11.0,
+   "text": "show you guys my gajin splat workflow the process here and um we go into a lot more details uh in the course of course um but we'll get to that in a minute.",
+   "label": "6:24"
+  },
+  {
+   "start": 395.0,
+   "dur": 8.0,
+   "text": "It's good to see y'all. Uh it's it's been a minute, right? I think the last time we live streamed together was uh",
+   "label": "6:35"
+  },
+  {
+   "start": 403.0,
+   "dur": 9.0,
+   "text": "was in the winners stream for Gauntlet of Gods, but since then I have man I",
+   "label": "6:43"
+  },
+  {
+   "start": 412.0,
+   "dur": 8.0,
+   "text": "went to to Europe. I was in Portugal um at an event called THU. Uh it was awesome. It was fantastic.",
+   "label": "6:52"
+  },
+  {
+   "start": 420.0,
+   "dur": 7.0,
+   "text": "There's probably 800 artists there um all from different different fields. A lot of illustrators",
+   "label": "7:00"
+  },
+  {
+   "start": 427.0,
+   "dur": 8.0,
+   "text": "um were there, 3D artists, character, uh designers, uh art directors, a lot of cool people",
+   "label": "7:07"
+  },
+  {
+   "start": 435.0,
+   "dur": 8.0,
+   "text": "were there. Um and I taught a workshop on audio reactive visuals, uh a lot of touch designer, a lot of Ableton. Uh",
+   "label": "7:15"
+  },
+  {
+   "start": 443.0,
+   "dur": 6.0,
+   "text": "I'll be putting out a little tutorial a bit later, but uh we're here for God and splats, guys.",
+   "label": "7:23"
+  },
+  {
+   "start": 449.0,
+   "dur": 8.0,
+   "text": "Um, and I'm very excited because I took a lot uh of data sets. I captured a lot of data sets while I was in Portugal. We",
+   "label": "7:29"
+  },
+  {
+   "start": 457.0,
+   "dur": 7.0,
+   "text": "were in Lisbon, we were in Centra, we were in Porto. And um, you know, usually",
+   "label": "7:37"
+  },
+  {
+   "start": 464.0,
+   "dur": 7.0,
+   "text": "I capture with pictures with my DSLR here. And uh, but this time I captured",
+   "label": "7:44"
+  },
+  {
+   "start": 471.0,
+   "dur": 6.0,
+   "text": "with a little GoPro uh, Mission Camera 8K. It does 8K video.",
+   "label": "7:51"
+  },
+  {
+   "start": 477.0,
+   "dur": 7.0,
+   "text": "Um, and I use that to to capture all the stuff. And I'll get into it. We'll get into the whole process. I'll show you guys how I captured everything",
+   "label": "7:57"
+  },
+  {
+   "start": 484.0,
+   "dur": 8.0,
+   "text": "specifically uh here on this live stream. Uh, and then we're going to process stuff. We're going to do uh we're going to stitch it together in",
+   "label": "8:04"
+  },
+  {
+   "start": 492.0,
+   "dur": 9.0,
+   "text": "reality scan and we're going to train the splats in PostShot. Poshot has a uh it's a it's free.",
+   "label": "8:12"
+  },
+  {
+   "start": 501.0,
+   "dur": 5.0,
+   "text": "There's a free version of it. I think it limits your resolution uh for the images that you put into it.",
+   "label": "8:21"
+  },
+  {
+   "start": 506.0,
+   "dur": 8.0,
+   "text": "Um, but uh what else? Uh, Reality Scan is also free. That's just the whole program",
+   "label": "8:26"
+  },
+  {
+   "start": 514.0,
+   "dur": 9.0,
+   "text": "you get for free. That's through uh through Epic Games, right? And I have links to all these programs down in the description. So, if you guys want to join me, uh, and make some splats with",
+   "label": "8:34"
+  },
+  {
+   "start": 523.0,
+   "dur": 7.0,
+   "text": "me here. Uh, you can kind of you can follow along. If you have any data sets at home, you can drop them in.",
+   "label": "8:43"
+  },
+  {
+   "start": 530.0,
+   "dur": 11.0,
+   "text": "And uh you know this stream will of course be up for forever so you guys can can uh capture some stuff and test out test out this workflow yourself here.",
+   "label": "8:50"
+  },
+  {
+   "start": 541.0,
+   "dur": 7.0,
+   "text": "Um but let's see what what else we going to do. Yes. So we're going to stitch our images together in reality scan. We're",
+   "label": "9:01"
+  },
+  {
+   "start": 548.0,
+   "dur": 9.0,
+   "text": "going to train the [music] splat in postShot. And uh let me just show you really quick kind of what we're going to get into. So we're going to start with",
+   "label": "9:08"
+  },
+  {
+   "start": 557.0,
+   "dur": 12.0,
+   "text": "this little forest scene. Monte if you want to switch me over. We're going to start with this little forest scene here. Um, and we can get into uh this I think is this the tile wall.",
+   "label": "9:17"
+  },
+  {
+   "start": 569.0,
+   "dur": 5.0,
+   "text": "Yeah, this whole tile wall. You guys saw them in intro. Big old tile wall here.",
+   "label": "9:29"
+  },
+  {
+   "start": 574.0,
+   "dur": 9.0,
+   "text": "This is in Porto Cathedral. I think this is outside of uh the Porto Cathedral. Big old tile",
+   "label": "9:34"
+  },
+  {
+   "start": 583.0,
+   "dur": 6.0,
+   "text": "wall that we stitched together. And you can see we got the reflections. I think there's a little reflection over here.",
+   "label": "9:43"
+  },
+  {
+   "start": 589.0,
+   "dur": 9.0,
+   "text": "Yeah, that's the great thing about splats is you get the reflections unlike with photoggramometry. You don't get those reflections. With a splat, you get",
+   "label": "9:49"
+  },
+  {
+   "start": 598.0,
+   "dur": 9.0,
+   "text": "all that stuff. It's very fun. Um, and we're going to also do the palace, bishop's palace here.",
+   "label": "9:58"
+  },
+  {
+   "start": 607.0,
+   "dur": 9.0,
+   "text": "And, uh, this was a big one, right? So, I'll show you guys. This was me running around with the camera.",
+   "label": "10:07"
+  },
+  {
+   "start": 616.0,
+   "dur": 4.0,
+   "text": "All right. And um we'll get into this.",
+   "label": "10:16"
+  },
+  {
+   "start": 620.0,
+   "dur": 9.0,
+   "text": "I'll show you guys how how we made this, how we piece it together. But it's very fun. Very very fun. You can see the reflections on the wall here.",
+   "label": "10:20"
+  },
+  {
+   "start": 629.0,
+   "dur": 8.0,
+   "text": "All right. That's the beauty of gajon splats. You get the reflection data over here as well. The reflections on the",
+   "label": "10:29"
+  },
+  {
+   "start": 637.0,
+   "dur": 9.0,
+   "text": "floor. You see these are all these little splats here. These little fuzzy little ellipsoids. Those are splats, right?",
+   "label": "10:37"
+  },
+  {
+   "start": 646.0,
+   "dur": 8.0,
+   "text": "That's fun. Very, very fun. So, we're going to get into some cool stuff. And before we do, uh, I want to tell you guys a little bit",
+   "label": "10:46"
+  },
+  {
+   "start": 654.0,
+   "dur": 8.0,
+   "text": "about my course over at Action VX. Like I said, I worked very hard on it. Um, I walk you guys through my process for",
+   "label": "10:54"
+  },
+  {
+   "start": 662.0,
+   "dur": 8.0,
+   "text": "photoggramometry and god and splats from start to finish. So, uh, so if you want to run it, I'll see you guys very soon. We'll get started.",
+   "label": "11:02"
+  },
+  {
+   "start": 670.0,
+   "dur": 12.0,
+   "text": "I was introduced to 3D reconstruction while working at Corridor Digital. I became [music] obsessed with scanning and since then have captured everything from tiny teapotss to massive mountains.",
+   "label": "11:10"
+  },
+  {
+   "start": 682.0,
+   "dur": 8.0,
+   "text": "Over the next 6 [music] hours, we're going to go in deep on gaj and splats and photoggramometry. We'll build out [music] a small scene in Unreal Engine",
+   "label": "11:22"
+  },
+  {
+   "start": 690.0,
+   "dur": 8.0,
+   "text": "together, build a shot in After Effects, and finally cover Nuke integration. So, I've broken this course up into five chapters, [music] each packed full with",
+   "label": "11:30"
+  },
+  {
+   "start": 698.0,
+   "dur": 4.0,
+   "text": "a bunch of lessons. all the gear that we'll need for our scanning adventures.",
+   "label": "11:38"
+  },
+  {
+   "start": 702.0,
+   "dur": 11.0,
+   "text": "[music] We're going to go out into the field and scan a bunch of objects, vehicles, and mountain ranges with drones. I'll talk with my buddies at Corridor Digital on how they're using scans and splats in their BFX pipelines.",
+   "label": "11:42"
+  },
+  {
+   "start": 713.0,
+   "dur": 7.0,
+   "text": "I think splats are a thing that people honestly haven't fully explored. If you want to recreate [music] an environment as perfectly as possible where you can",
+   "label": "11:53"
+  },
+  {
+   "start": 720.0,
+   "dur": 10.0,
+   "text": "move the camera and have it look for real, nothing's better than a galaxy splat. By the end of this course, you'll have your [music] own asset library unique to you that you'll continue adding to for the rest of your career.",
+   "label": "12:00"
+  },
+  {
+   "start": 730.0,
+   "dur": 18.0,
+   "text": "So, I am very much excited to walk you through everything I know on the topic of gosh and splats and photoggramometry.",
+   "label": "12:10"
+  },
+  {
+   "start": 748.0,
+   "dur": 8.0,
+   "text": "If I'm not mistaken, guys, I think there's still 5 days left for um pre-order on the course, and that means",
+   "label": "12:28"
+  },
+  {
+   "start": 756.0,
+   "dur": 8.0,
+   "text": "y'all get 50 bucks off of the whole thing. So, go check it out. Link in the description. Um, get all the project",
+   "label": "12:36"
+  },
+  {
+   "start": 764.0,
+   "dur": 7.0,
+   "text": "files, get a bunch of cool assets, and uh you'll build your own asset library, which is which is awesome. It's all",
+   "label": "12:44"
+  },
+  {
+   "start": 771.0,
+   "dur": 7.0,
+   "text": "makes your art unique to you. It's very, very fun. Um, so, all right, guys, let's",
+   "label": "12:51"
+  },
+  {
+   "start": 778.0,
+   "dur": 10.0,
+   "text": "get into it. Let's start with with this bench. I want to show you how I'm building this out. Stone bench. And I'm",
+   "label": "12:58"
+  },
+  {
+   "start": 788.0,
+   "dur": 4.0,
+   "text": "starting with the stone bench because it's probably the simplest to capture.",
+   "label": "13:08"
+  },
+  {
+   "start": 792.0,
+   "dur": 7.0,
+   "text": "All of this stuff comes uh from the capture. It starts at the capture step.",
+   "label": "13:12"
+  },
+  {
+   "start": 799.0,
+   "dur": 7.0,
+   "text": "And by the way, if you guys have any questions in here, hit me with an at punisher in the chat. I'll pull uh pull your comments up and talk about it.",
+   "label": "13:19"
+  },
+  {
+   "start": 806.0,
+   "dur": 7.0,
+   "text": "Also, do we have Sodamonte with us? Where's Sodom? Hello. Here I am.",
+   "label": "13:26"
+  },
+  {
+   "start": 813.0,
+   "dur": 4.0,
+   "text": "Yes. [laughter] How's it going, guys?",
+   "label": "13:33"
+  },
+  {
+   "start": 817.0,
+   "dur": 5.0,
+   "text": "Stream producer Sante, also very uh talented artist.",
+   "label": "13:37"
+  },
+  {
+   "start": 822.0,
+   "dur": 7.0,
+   "text": "Um, shout outs to Sodamonte. So, he'll be he'll be helping us as well. Um, so yes, if you guys have any questions,",
+   "label": "13:42"
+  },
+  {
+   "start": 829.0,
+   "dur": 7.0,
+   "text": "please ask them. I'm here. Uh, we'll pull you up and uh and answer them to the best of my knowledge.",
+   "label": "13:49"
+  },
+  {
+   "start": 836.0,
+   "dur": 9.0,
+   "text": "So, real quick, as an overview, we know uh we got photoggramometry, right? I've done a few tutorials on photoggramometry. By show of hands, who",
+   "label": "13:56"
+  },
+  {
+   "start": 845.0,
+   "dur": 9.0,
+   "text": "who has ever who's made a photo scan before in the chat? I want I'm curious how many of you all have made a uh a",
+   "label": "14:05"
+  },
+  {
+   "start": 854.0,
+   "dur": 8.0,
+   "text": "photo scan because photo scans um and god and splats are captured in exactly the same way",
+   "label": "14:14"
+  },
+  {
+   "start": 862.0,
+   "dur": 11.0,
+   "text": "um but the processing is a bit different and the end result is also a bit different and the use cases are also a bit different but it's nice to know that the capture process is the same.",
+   "label": "14:22"
+  },
+  {
+   "start": 873.0,
+   "dur": 10.0,
+   "text": "Uh photoggramometry is great for uh making assets [music] that you want to simulate or uh relight easily. Um",
+   "label": "14:33"
+  },
+  {
+   "start": 883.0,
+   "dur": 7.0,
+   "text": "uh whereas photoggramometry or or rather whereas um gajon splats are",
+   "label": "14:43"
+  },
+  {
+   "start": 890.0,
+   "dur": 7.0,
+   "text": "better for capturing an environment or an object and retaining its reflections.",
+   "label": "14:50"
+  },
+  {
+   "start": 897.0,
+   "dur": 8.0,
+   "text": "It's also really really great for these very fine details like hair, fur, in this case foliage that we're seeing",
+   "label": "14:57"
+  },
+  {
+   "start": 905.0,
+   "dur": 7.0,
+   "text": "here. Like if this was a photo scan, these leaves would just turn to [music]",
+   "label": "15:05"
+  },
+  {
+   "start": 912.0,
+   "dur": 7.0,
+   "text": "to mush, just dried up little chunks of of polygons. Um",
+   "label": "15:12"
+  },
+  {
+   "start": 919.0,
+   "dur": 10.0,
+   "text": "whereas here with the splats, like we're really getting some nice detail in these leaves. um down in here as well.",
+   "label": "15:19"
+  },
+  {
+   "start": 929.0,
+   "dur": 2.0,
+   "text": "Right.",
+   "label": "15:29"
+  },
+  {
+   "start": 931.0,
+   "dur": 4.0,
+   "text": "So, the fidelity is very very high with splats.",
+   "label": "15:31"
+  },
+  {
+   "start": 935.0,
+   "dur": 7.0,
+   "text": "The the drawback to splats right now is and this is quickly quickly changing is like",
+   "label": "15:35"
+  },
+  {
+   "start": 942.0,
+   "dur": 8.0,
+   "text": "what can you do with them besides just viewing them, right? And Nuke has relighting. I know Blender has uh god",
+   "label": "15:42"
+  },
+  {
+   "start": 950.0,
+   "dur": 9.0,
+   "text": "and splat integration now. um After Effects as well, Unreal Engine, they're all all of these programs are getting uh",
+   "label": "15:50"
+  },
+  {
+   "start": 959.0,
+   "dur": 7.0,
+   "text": "gosh and splat integration and are slowly adding different things that you can do with these things. Like relighting them is a",
+   "label": "15:59"
+  },
+  {
+   "start": 966.0,
+   "dur": 6.0,
+   "text": "huge one. I know Nuke does that for sure and I go over that in in the course.",
+   "label": "16:06"
+  },
+  {
+   "start": 972.0,
+   "dur": 7.0,
+   "text": "Um I know you can do some cool stuff in Cinema 4D with splats. uh Yorg who is um",
+   "label": "16:12"
+  },
+  {
+   "start": 979.0,
+   "dur": 10.0,
+   "text": "one of the artists I interview in the gajins black course. He has a great breakdown as well on his process and he",
+   "label": "16:19"
+  },
+  {
+   "start": 989.0,
+   "dur": 8.0,
+   "text": "shows you how he integrates them in into Cinema 4D and he's using it to relight and um and also to light",
+   "label": "16:29"
+  },
+  {
+   "start": 997.0,
+   "dur": 7.0,
+   "text": "uh meshes and objects as well. I saw one of you guys had that had that question.",
+   "label": "16:37"
+  },
+  {
+   "start": 1004.0,
+   "dur": 7.0,
+   "text": "Uh, so all right, one of y'all has a a 360 camera. And let me make sure. Hold on. Let me click this right thing. Here",
+   "label": "16:44"
+  },
+  {
+   "start": 1011.0,
+   "dur": 11.0,
+   "text": "we go. Boom. All right. You have a 360 camera. Uh, an Insta 360. I have one as well. Great cameras. Um, can you do splats and photogometry with it?",
+   "label": "16:51"
+  },
+  {
+   "start": 1022.0,
+   "dur": 9.0,
+   "text": "Absolutely. Absolutely. And that's kind of what I did here. So, let's start with the bench. Let me show you how I captured this thing. Uh, here we go.",
+   "label": "17:02"
+  },
+  {
+   "start": 1031.0,
+   "dur": 7.0,
+   "text": "This is what I did. I use my GoPro mission camera. It shoots 8K",
+   "label": "17:11"
+  },
+  {
+   "start": 1038.0,
+   "dur": 10.0,
+   "text": "and I, to be fair, I have never captured scans or splats in this way. I am a sucker for as much detail as possible.",
+   "label": "17:18"
+  },
+  {
+   "start": 1048.0,
+   "dur": 4.0,
+   "text": "Um, being able to tweak the raw images.",
+   "label": "17:28"
+  },
+  {
+   "start": 1052.0,
+   "dur": 9.0,
+   "text": "I usually capture with this camera right here, my A7R II. It's an older model, but man, it does a great job. It's a high megapixel camera. It shoots RAW.",
+   "label": "17:32"
+  },
+  {
+   "start": 1061.0,
+   "dur": 9.0,
+   "text": "Um, you can switch to a bunch of manual settings, which is what you want to do when you capture anything for photoggramometry or",
+   "label": "17:41"
+  },
+  {
+   "start": 1070.0,
+   "dur": 8.0,
+   "text": "for God and splats. You want to shoot manual everything. So, I have locked off the shutter speed, which is very high, by the way, because I don't want any",
+   "label": "17:50"
+  },
+  {
+   "start": 1078.0,
+   "dur": 7.0,
+   "text": "blurry images. You can see we scrub through this. I want to keep this as crisp as possible. So, we have a high",
+   "label": "17:58"
+  },
+  {
+   "start": 1085.0,
+   "dur": 11.0,
+   "text": "shutter speed um locked down. It's set to manual. It's not auto. We have um uh manual white balance as well, right?",
+   "label": "18:05"
+  },
+  {
+   "start": 1096.0,
+   "dur": 12.0,
+   "text": "So, it's not changing the color temperature of your image. We don't want half of this bench to be blue and the other half to be orange. So, we're shooting manual uh white balance.",
+   "label": "18:16"
+  },
+  {
+   "start": 1108.0,
+   "dur": 7.0,
+   "text": "What else? Aperture. I don't know if you can control aperture on the GoPro or the Insta3, but it is a higher aperture",
+   "label": "18:28"
+  },
+  {
+   "start": 1115.0,
+   "dur": 7.0,
+   "text": "because if it's lower, if it's like a f 1, whatever, or two or five even, uh you're going to have a blurry background",
+   "label": "18:35"
+  },
+  {
+   "start": 1122.0,
+   "dur": 10.0,
+   "text": "and a sharp foreground or a blurry foreground and a sharp background. You want as much of your object [music] that you're capturing to be in focus as",
+   "label": "18:42"
+  },
+  {
+   "start": 1132.0,
+   "dur": 7.0,
+   "text": "possible, right? So, that means a higher f-stop. And uh shooting outdoors is great because we have a lot of light.",
+   "label": "18:52"
+  },
+  {
+   "start": 1139.0,
+   "dur": 9.0,
+   "text": "You can crank your f-stop up to like a 16 or something. And uh everything will be still exposed and in focus. What",
+   "label": "18:59"
+  },
+  {
+   "start": 1148.0,
+   "dur": 7.0,
+   "text": "else? Um I mean I'm shooting video here, but usually when you're shooting with your images, right, you're shooting your DSLR",
+   "label": "19:08"
+  },
+  {
+   "start": 1155.0,
+   "dur": 6.0,
+   "text": "and you're shooting images, you want auto focus. That's the only auto setting we're using is autofocus.",
+   "label": "19:15"
+  },
+  {
+   "start": 1161.0,
+   "dur": 7.0,
+   "text": "Um again to keep everything in focus as possible, right? So full manual workflow. Um I know the iPhone you can",
+   "label": "19:21"
+  },
+  {
+   "start": 1168.0,
+   "dur": 8.0,
+   "text": "shoot raw on the iPhone uh raw images. You can use Lightroom mobile uh to select your manual",
+   "label": "19:28"
+  },
+  {
+   "start": 1176.0,
+   "dur": 7.0,
+   "text": "settings. There's other apps that you can use that are paid um to select your manual settings when you're shooting",
+   "label": "19:36"
+  },
+  {
+   "start": 1183.0,
+   "dur": 6.0,
+   "text": "either video or photos. Um but really you want to be shooting manual. Manual",
+   "label": "19:43"
+  },
+  {
+   "start": 1189.0,
+   "dur": 9.0,
+   "text": "raw and and flat. I like shooting flat because we get as much uh of our highlights and as much as our",
+   "label": "19:49"
+  },
+  {
+   "start": 1198.0,
+   "dur": 7.0,
+   "text": "shadows as possible. This is really important for like photoggramometry, right? You want to shoot a delit image",
+   "label": "19:58"
+  },
+  {
+   "start": 1205.0,
+   "dur": 7.0,
+   "text": "uh because you're going to relight it later. But for gaj and splats, it's less important. It's actually you you want to",
+   "label": "20:05"
+  },
+  {
+   "start": 1212.0,
+   "dur": 7.0,
+   "text": "capture um the environment as you're seeing it with your eyes, as you're seeing it through your camera. So adding",
+   "label": "20:12"
+  },
+  {
+   "start": 1219.0,
+   "dur": 8.0,
+   "text": "a little bit of it does it doesn't have to be so flat, right? Um because it's the lighting of the environment that you're trying to capture. Similar to",
+   "label": "20:19"
+  },
+  {
+   "start": 1227.0,
+   "dur": 8.0,
+   "text": "like an HDRI, you don't want to flatten out an HDRI. You want the light from the scene as it [music] is, right?",
+   "label": "20:27"
+  },
+  {
+   "start": 1235.0,
+   "dur": 3.0,
+   "text": "Oh my god. Ren, get out of here, dude.",
+   "label": "20:35"
+  },
+  {
+   "start": 1238.0,
+   "dur": 7.0,
+   "text": "Get out of here. Ren, what are you doing here? God. Oh, it's been a minute. All right.",
+   "label": "20:38"
+  },
+  {
+   "start": 1245.0,
+   "dur": 8.0,
+   "text": "It's been a minute, dude. You guys play three times a day. How do you get any work done over there playing Smash Bros.",
+   "label": "20:45"
+  },
+  {
+   "start": 1253.0,
+   "dur": 11.0,
+   "text": "three times a day? My god. I was talking about the time that you passed out when announcing I was in tears just just explaining it.",
+   "label": "20:53"
+  },
+  {
+   "start": 1264.0,
+   "dur": 6.0,
+   "text": "If you guys don't know about Ren passing [music] out while he wasn't even playing Smash Bros. he was announcing he got so",
+   "label": "21:04"
+  },
+  {
+   "start": 1270.0,
+   "dur": 10.0,
+   "text": "hyped for whoever won the tournament. He was like, \"God, he just passed out.\" Oh, this is one of the funniest things ever.",
+   "label": "21:10"
+  },
+  {
+   "start": 1280.0,
+   "dur": 3.0,
+   "text": "So freaking funny.",
+   "label": "21:20"
+  },
+  {
+   "start": 1283.0,
+   "dur": 7.0,
+   "text": "Uh, the Blackmagic camera app is your friend if you're shooting iPhone. Yeah, Blackmagic camera app. I wish they would allow you to",
+   "label": "21:23"
+  },
+  {
+   "start": 1290.0,
+   "dur": 9.0,
+   "text": "shoot pictures through that thing. Um, as far as I know, it's just video, but yeah, you get the Blackmagic um app for",
+   "label": "21:30"
+  },
+  {
+   "start": 1299.0,
+   "dur": 10.0,
+   "text": "sure. Gives you gives you full access to manual settings. Um, all right. So, we talked about settings. Okay. Let's look at where I'm putting the camera. Okay.",
+   "label": "21:39"
+  },
+  {
+   "start": 1309.0,
+   "dur": 10.0,
+   "text": "Cuz that's another very, very important thing. If you think of your camera as a flashlight and you're in a",
+   "label": "21:49"
+  },
+  {
+   "start": 1319.0,
+   "dur": 7.0,
+   "text": "dark void, you want to illuminate every part of your environment or your object as",
+   "label": "21:59"
+  },
+  {
+   "start": 1326.0,
+   "dur": 5.0,
+   "text": "possible. Whatever you shine your light on, you are going to bring into reality.",
+   "label": "22:06"
+  },
+  {
+   "start": 1331.0,
+   "dur": 9.0,
+   "text": "you're going to render. Um, so I'm doing what's called what I call the circle pass around this thing. We're",
+   "label": "22:11"
+  },
+  {
+   "start": 1340.0,
+   "dur": 12.0,
+   "text": "just doing 360s around it. And once I do a full 360 around this bench, I'm going to change my elevation. So, let's look at it from a new perspective. Let's get down here and let's do another 360.",
+   "label": "22:20"
+  },
+  {
+   "start": 1352.0,
+   "dur": 7.0,
+   "text": "Trying to stay as low as possible. Tilt it up. Looking at this thing, right? Staying low. And then let's go",
+   "label": "22:32"
+  },
+  {
+   "start": 1359.0,
+   "dur": 7.0,
+   "text": "high with it. tilt it down. We'll do another 360. These are just different perspectives. We're seeing our object or",
+   "label": "22:39"
+  },
+  {
+   "start": 1366.0,
+   "dur": 4.0,
+   "text": "environment from all these different perspectives. And that's what you want.",
+   "label": "22:46"
+  },
+  {
+   "start": 1370.0,
+   "dur": 8.0,
+   "text": "You want to look at this thing. You want to capture this object, this environment from as many perspectives as possible, from every perspective if possible. And",
+   "label": "22:50"
+  },
+  {
+   "start": 1378.0,
+   "dur": 3.0,
+   "text": "now I'm going to do one last detail pass. This is me just like just in case.",
+   "label": "22:58"
+  },
+  {
+   "start": 1381.0,
+   "dur": 9.0,
+   "text": "Let's get over top this thing. Looking down at the back of this thing. Let's get in on this little uh patch of leaves",
+   "label": "23:01"
+  },
+  {
+   "start": 1390.0,
+   "dur": 8.0,
+   "text": "here. Make sure we got everything. And you know, this is a lot of trial and error, guys. If you've never captured photoggramometry before, if you've never",
+   "label": "23:10"
+  },
+  {
+   "start": 1398.0,
+   "dur": 9.0,
+   "text": "captured splats or scans before, it's going to take some trial and error. I go over all the different shooting methods and techniques in the course. Um I'll go",
+   "label": "23:18"
+  },
+  {
+   "start": 1407.0,
+   "dur": 9.0,
+   "text": "over them briefly here uh as we get through our three our three uh environments.",
+   "label": "23:27"
+  },
+  {
+   "start": 1416.0,
+   "dur": 2.0,
+   "text": "and objects.",
+   "label": "23:36"
+  },
+  {
+   "start": 1418.0,
+   "dur": 8.0,
+   "text": "Um, but of course all this stuff is in detail in the course. Okay. So, we have this video and I want to extract the frames from it, but I don't want to",
+   "label": "23:38"
+  },
+  {
+   "start": 1426.0,
+   "dur": 4.0,
+   "text": "extract every single frame. That would be far too much.",
+   "label": "23:46"
+  },
+  {
+   "start": 1430.0,
+   "dur": 10.0,
+   "text": "Far far too much. Right. So, what I do here um is I'm using After Effects and we're",
+   "label": "23:50"
+  },
+  {
+   "start": 1440.0,
+   "dur": 6.0,
+   "text": "going to bring this bench in to a new composition here.",
+   "label": "24:00"
+  },
+  {
+   "start": 1446.0,
+   "dur": 10.0,
+   "text": "And we got it laid out. Okay, same footage we were looking at. And instead of 30 fps, let's try 5 fps. And also,",
+   "label": "24:06"
+  },
+  {
+   "start": 1456.0,
+   "dur": 8.0,
+   "text": "I'm going to take my start frame down to zero so that I know how many frames we're working with. And if I scrub to the end,",
+   "label": "24:16"
+  },
+  {
+   "start": 1464.0,
+   "dur": 9.0,
+   "text": "it's basically capturing 587 frames from this [music] video, which is which is great, right? And I can hit next frame",
+   "label": "24:24"
+  },
+  {
+   "start": 1473.0,
+   "dur": 9.0,
+   "text": "to go through all these. And what I like to do to ensure I have enough images is count",
+   "label": "24:33"
+  },
+  {
+   "start": 1482.0,
+   "dur": 8.0,
+   "text": "at least 15 to 20, let's say 20 images per quarter, per 90° of this thing. So, we're lined up at the tail end of this",
+   "label": "24:42"
+  },
+  {
+   "start": 1490.0,
+   "dur": 8.0,
+   "text": "bench. So, how many images do we have uh after 90°? So, it's 1 2 3 4 5 6 7 8 9 10",
+   "label": "24:50"
+  },
+  {
+   "start": 1498.0,
+   "dur": 9.0,
+   "text": "1 2 3 4 5 6 7 8 9 10 1 2 3 I don't know 23. We're at the uh back of the bench.",
+   "label": "24:58"
+  },
+  {
+   "start": 1507.0,
+   "dur": 7.0,
+   "text": "Now, from here, let's go to the other end of the bench. Let's see how many frames we got. 1 2 3 4 5 6 7 8 9 10. 1 2",
+   "label": "25:07"
+  },
+  {
+   "start": 1514.0,
+   "dur": 8.0,
+   "text": "3 4 5 6 7 8 9 10. 1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 6 7 8 9 10 1 2 3 4 5 Okay, 45",
+   "label": "25:14"
+  },
+  {
+   "start": 1522.0,
+   "dur": 8.0,
+   "text": "images. That's fantastic. Uh, let's just check the other quarter. 1 2 3 4 5 6 7 8 9 10",
+   "label": "25:22"
+  },
+  {
+   "start": 1530.0,
+   "dur": 9.0,
+   "text": "20 25. All right, so we have enough. We have enough. Um, at least 20 images per quarter, uh, is my kind of go-to, my",
+   "label": "25:30"
+  },
+  {
+   "start": 1539.0,
+   "dur": 4.0,
+   "text": "little check for do I have enough of these images?",
+   "label": "25:39"
+  },
+  {
+   "start": 1543.0,
+   "dur": 8.0,
+   "text": "And we do. [music] All right, we do. So, what I do here, um, let's just take our,",
+   "label": "25:43"
+  },
+  {
+   "start": 1551.0,
+   "dur": 9.0,
+   "text": "uh, our little project to, uh, trim it down. Let's go in here. I'm going to go to the last frame. I'll hit N, and that",
+   "label": "25:51"
+  },
+  {
+   "start": 1560.0,
+   "dur": 8.0,
+   "text": "will bring this little, uh, project marker down to that point. We'll trim comp to work area. And now our entire",
+   "label": "26:00"
+  },
+  {
+   "start": 1568.0,
+   "dur": 8.0,
+   "text": "composition is we're not rendering any black frames, right? This is our full composition. And we'll go control shift",
+   "label": "26:08"
+  },
+  {
+   "start": 1576.0,
+   "dur": 7.0,
+   "text": "question mark, I guess. Yeah. And that brings up our uh our output here. And",
+   "label": "26:16"
+  },
+  {
+   "start": 1583.0,
+   "dur": 8.0,
+   "text": "I'm just going to select JPEG sequence and make sure, you know, they're full quality JPEGs. You can do",
+   "label": "26:23"
+  },
+  {
+   "start": 1591.0,
+   "dur": 7.0,
+   "text": "PGs if you want, but I'm crazy. I'm going to go JPEG. And I'm going to export these images to a folder.",
+   "label": "26:31"
+  },
+  {
+   "start": 1598.0,
+   "dur": 6.0,
+   "text": "And I'm going to take those images. Oh, and one last thing here. I got to I got to say one last thing.",
+   "label": "26:38"
+  },
+  {
+   "start": 1604.0,
+   "dur": 7.0,
+   "text": "You should probably go through this thing and make sure you delete any blurry images. Okay.",
+   "label": "26:44"
+  },
+  {
+   "start": 1611.0,
+   "dur": 10.0,
+   "text": "And I found some over here. You click through. You can see this image is uh kind of blurry.",
+   "label": "26:51"
+  },
+  {
+   "start": 1621.0,
+   "dur": 9.0,
+   "text": "It's not good. You don't want blurry images. At worst, it won't align your images if it's too blurry.",
+   "label": "27:01"
+  },
+  {
+   "start": 1630.0,
+   "dur": 10.0,
+   "text": "uh at best you're going to have a blurry diffuse map. Your scan, your splat will look blurry.",
+   "label": "27:10"
+  },
+  {
+   "start": 1640.0,
+   "dur": 8.0,
+   "text": "So, I'm filtering out these images. You can either do it here in After Effects like this is not a great image for this bench.",
+   "label": "27:20"
+  },
+  {
+   "start": 1648.0,
+   "dur": 8.0,
+   "text": "All right. So, you just want to make Yeah, that's horrible here on this bench here. No good",
+   "label": "27:28"
+  },
+  {
+   "start": 1656.0,
+   "dur": 9.0,
+   "text": "where you see that's more in focus and that's blurry. So, you want to filter out those blurry images. Um, I'm in here in After Effects. You can do uh shift D.",
+   "label": "27:36"
+  },
+  {
+   "start": 1665.0,
+   "dur": 8.0,
+   "text": "No, control shift. What was it? Control, hold on. Control shift D will split the track. And you can push forward. I'm",
+   "label": "27:45"
+  },
+  {
+   "start": 1673.0,
+   "dur": 7.0,
+   "text": "using a page up, page down, and find when it's uh back in focus. Control shift D and just kind of delete this.",
+   "label": "27:53"
+  },
+  {
+   "start": 1680.0,
+   "dur": 12.0,
+   "text": "Walk it back. Right. So, I was doing that for this to make sure everything was as crisp as possible. It's going to help us in the long run.",
+   "label": "28:00"
+  },
+  {
+   "start": 1692.0,
+   "dur": 8.0,
+   "text": "Windows 10, baby. All day, all day, all night. Um, so you can do the same thing. I see.",
+   "label": "28:12"
+  },
+  {
+   "start": 1700.0,
+   "dur": 8.0,
+   "text": "Yes, you can do the same thing in Resolve. You can export every X amount of frames. You can do the same thing in Nuke to export X amount of frames from a",
+   "label": "28:20"
+  },
+  {
+   "start": 1708.0,
+   "dur": 7.0,
+   "text": "video. Um, you know, pick your poison, whatever program you want. Okay.",
+   "label": "28:28"
+  },
+  {
+   "start": 1715.0,
+   "dur": 8.0,
+   "text": "So, now that we have our images, right, exported all these images, let's find them.",
+   "label": "28:35"
+  },
+  {
+   "start": 1723.0,
+   "dur": 7.0,
+   "text": "Where you at? Stone bench. I put them in a processed folder. So, I put my raw video in the raw folder or my raw images",
+   "label": "28:43"
+  },
+  {
+   "start": 1730.0,
+   "dur": 9.0,
+   "text": "in RAW. I'll make another another folder for processed. And um yep, here's all of our images. I exported this beforehand.",
+   "label": "28:50"
+  },
+  {
+   "start": 1739.0,
+   "dur": 3.0,
+   "text": "We got 388 of them.",
+   "label": "28:59"
+  },
+  {
+   "start": 1742.0,
+   "dur": 9.0,
+   "text": "And you could come into Postshot and I got links to Postshot down below. There's a free version. It limits your resolution.",
+   "label": "29:02"
+  },
+  {
+   "start": 1751.0,
+   "dur": 4.0,
+   "text": "Um, but download it. Have fun with it.",
+   "label": "29:11"
+  },
+  {
+   "start": 1755.0,
+   "dur": 8.0,
+   "text": "It's it's it's a sweet program. Let's just start from scratch. If I dropped",
+   "label": "29:15"
+  },
+  {
+   "start": 1763.0,
+   "dur": 11.0,
+   "text": "these images, let's do Stonebench processed. I'm going to drop all these images. So, I'll just drop the processed folder into here.",
+   "label": "29:23"
+  },
+  {
+   "start": 1774.0,
+   "dur": 7.0,
+   "text": "And um I'll go over this later, but it's asking us um how we want to",
+   "label": "29:34"
+  },
+  {
+   "start": 1781.0,
+   "dur": 9.0,
+   "text": "align our images. If I drop these images in here, Poshot is going to align the images and then it's going to train uh",
+   "label": "29:41"
+  },
+  {
+   "start": 1790.0,
+   "dur": 11.0,
+   "text": "the point cloud. It's going to train the splat, right? But it has to align the images first. And that takes a long time um in postshot.",
+   "label": "29:50"
+  },
+  {
+   "start": 1801.0,
+   "dur": 8.0,
+   "text": "And I don't use this. I don't stitch them in postshot. I stitch them in reality scan because reality scan is a lot faster. It does a better job. And",
+   "label": "30:01"
+  },
+  {
+   "start": 1809.0,
+   "dur": 10.0,
+   "text": "you have a lot more options for say like scaling your your splat or your image, right? Uh not image but your scan rather.",
+   "label": "30:09"
+  },
+  {
+   "start": 1819.0,
+   "dur": 3.0,
+   "text": "But um yeah, compute from images, right?",
+   "label": "30:19"
+  },
+  {
+   "start": 1822.0,
+   "dur": 8.0,
+   "text": "It's going to align all your cameras and we can choose the best. We'll go best and um sure limit image size for this.",
+   "label": "30:22"
+  },
+  {
+   "start": 1830.0,
+   "dur": 8.0,
+   "text": "It doesn't matter. And I'm not going to start the training. Let's just import them. And",
+   "label": "30:30"
+  },
+  {
+   "start": 1838.0,
+   "dur": 7.0,
+   "text": "it will probably got our stuff imported. I'm going to start training. And down here in the",
+   "label": "30:38"
+  },
+  {
+   "start": 1845.0,
+   "dur": 7.0,
+   "text": "bottom right, which my big old head is covering. So Monte, if you want to put me over to the other side or something.",
+   "label": "30:45"
+  },
+  {
+   "start": 1852.0,
+   "dur": 7.0,
+   "text": "Thank you. It's going to start tracking all these cameras, finding all the points",
+   "label": "30:52"
+  },
+  {
+   "start": 1859.0,
+   "dur": 7.0,
+   "text": "um across all the images that align and stitch it all together. [music] And it's going to do this in four steps.",
+   "label": "30:59"
+  },
+  {
+   "start": 1866.0,
+   "dur": 4.0,
+   "text": "And uh let's just let that run. Let's see what it does.",
+   "label": "31:06"
+  },
+  {
+   "start": 1870.0,
+   "dur": 7.0,
+   "text": "But I'm going to go into Reality Scan. Uh this is free software",
+   "label": "31:10"
+  },
+  {
+   "start": 1877.0,
+   "dur": 6.0,
+   "text": "and um it's the best. I use it all the time.",
+   "label": "31:17"
+  },
+  {
+   "start": 1883.0,
+   "dur": 11.0,
+   "text": "Let's start a new scene here. All right, blank slate. I'm going to drag the same uh the same images into Reality Scan.",
+   "label": "31:23"
+  },
+  {
+   "start": 1894.0,
+   "dur": 4.0,
+   "text": "It's going to load them up. It's going to say we got 387 images.",
+   "label": "31:34"
+  },
+  {
+   "start": 1898.0,
+   "dur": 11.0,
+   "text": "Um, and we have all of these tabs across the top. This workflow one kind of gives us everything from start to finish.",
+   "label": "31:38"
+  },
+  {
+   "start": 1909.0,
+   "dur": 8.0,
+   "text": "And then this alignment is kind of it kind of breaks it down into individual steps. So, we have alignment. And that's the first thing you do is you align your scene. And I'm just going to click align",
+   "label": "31:49"
+  },
+  {
+   "start": 1917.0,
+   "dur": 9.0,
+   "text": "images. It's going to do its thing. It's going to take a few minutes. Um, but it's doing the same thing that Postshot's doing. It's going to look at",
+   "label": "31:57"
+  },
+  {
+   "start": 1926.0,
+   "dur": 12.0,
+   "text": "all of the images and it's going to find all the the similar points across all the images and stitch your whole thing together.",
+   "label": "32:06"
+  },
+  {
+   "start": 1938.0,
+   "dur": 11.0,
+   "text": "Um, I'll answer some questions. If you guys have any questions, maybe we can wait for this to do its thing. Yes, we do need me versus Ren playing Smash Bros.",
+   "label": "32:18"
+  },
+  {
+   "start": 1949.0,
+   "dur": 7.0,
+   "text": "Live. I agree 100%. I could not agree more.",
+   "label": "32:29"
+  },
+  {
+   "start": 1956.0,
+   "dur": 12.0,
+   "text": "All right, let's see. Um, is it best to use the same camera for the capture of the splat scan that I'm using to film the short that's using the asset?",
+   "label": "32:36"
+  },
+  {
+   "start": 1968.0,
+   "dur": 6.0,
+   "text": "Um, couple different answers. So I think",
+   "label": "32:48"
+  },
+  {
+   "start": 1974.0,
+   "dur": 7.0,
+   "text": "before I started this course, the the 3D reconstruction course, I would say no,",
+   "label": "32:54"
+  },
+  {
+   "start": 1981.0,
+   "dur": 10.0,
+   "text": "you need to use your DSLR with the highest megapixels possible. Um, never shoot video. Always shoot images.",
+   "label": "33:01"
+  },
+  {
+   "start": 1991.0,
+   "dur": 11.0,
+   "text": "Uh, shoot flat and then you can uh color correct later and and and match it to your footage later.",
+   "label": "33:11"
+  },
+  {
+   "start": 2002.0,
+   "dur": 8.0,
+   "text": "But my eyes were opened through the interviews that I did in the last module of the of the course. And I interview",
+   "label": "33:22"
+  },
+  {
+   "start": 2010.0,
+   "dur": 8.0,
+   "text": "Samano and I interview Yorg uh I'm forgetting his last name, but if you look up Yorg Gaj and Splat on YouTube,",
+   "label": "33:30"
+  },
+  {
+   "start": 2018.0,
+   "dur": 4.0,
+   "text": "you'll see he's got a video. It's like 45 minutes long. It's his whole process.",
+   "label": "33:38"
+  },
+  {
+   "start": 2022.0,
+   "dur": 4.0,
+   "text": "Um they all shoot video. They shoot video.",
+   "label": "33:42"
+  },
+  {
+   "start": 2026.0,
+   "dur": 9.0,
+   "text": "I mean, Sam is shooting photos for photoggramometry. Um, and I would I would always shoot photos for photoggramometry, but go dodge and",
+   "label": "33:46"
+  },
+  {
+   "start": 2035.0,
+   "dur": 7.0,
+   "text": "splats, I think you can get away with videos. Um, again, the higher the resolution, the better. 8K, I was",
+   "label": "33:55"
+  },
+  {
+   "start": 2042.0,
+   "dur": 9.0,
+   "text": "shooting 8K on my GoPro here. And um what Nico was saying,",
+   "label": "34:02"
+  },
+  {
+   "start": 2051.0,
+   "dur": 7.0,
+   "text": "and I had not heard this before, but Nico was saying, you know, yes, you do want to shoot your splat on the same",
+   "label": "34:11"
+  },
+  {
+   "start": 2058.0,
+   "dur": 9.0,
+   "text": "camera with the same settings. Not not same settings, but the same camera at least, right? Cuz we again, we want to make sure we're capturing high shutter",
+   "label": "34:18"
+  },
+  {
+   "start": 2067.0,
+   "dur": 8.0,
+   "text": "speed, um manual settings with everything. Uh, but at least on the same camera, you're shooting on the same camera because then it will actually",
+   "label": "34:27"
+  },
+  {
+   "start": 2075.0,
+   "dur": 8.0,
+   "text": "blend with your footage that you're comping it into a lot better. Um, you know, it's just like if you're if if",
+   "label": "34:35"
+  },
+  {
+   "start": 2083.0,
+   "dur": 7.0,
+   "text": "you're a comp artist and you're throwing in 3D assets over top of your 2D",
+   "label": "34:43"
+  },
+  {
+   "start": 2090.0,
+   "dur": 6.0,
+   "text": "footage, you're going to add like the film grain and the chromatic aberration.",
+   "label": "34:50"
+  },
+  {
+   "start": 2096.0,
+   "dur": 7.0,
+   "text": "All of the things that all the little attributes from your camera that you shot your movie with or your short with,",
+   "label": "34:56"
+  },
+  {
+   "start": 2103.0,
+   "dur": 7.0,
+   "text": "you're going to add those into the 3D assets from the computer that you're adding on top. So, it's like the same kind of concept.",
+   "label": "35:03"
+  },
+  {
+   "start": 2110.0,
+   "dur": 11.0,
+   "text": "By shooting your splat on the same camera that you shot your uh your footage on, it's just going to blend a lot a lot better. So, yeah, it's a good question.",
+   "label": "35:10"
+  },
+  {
+   "start": 2121.0,
+   "dur": 5.0,
+   "text": "But look, it's stitched. Heck yeah. We see all the cameras here.",
+   "label": "35:21"
+  },
+  {
+   "start": 2126.0,
+   "dur": 8.0,
+   "text": "You can see the path I was taking. You see my three rings. The top ring is a little uh little loose, but we got that bottom ring, the middle ring, and the",
+   "label": "35:26"
+  },
+  {
+   "start": 2134.0,
+   "dur": 9.0,
+   "text": "top ring with a little bit of a detail pass. Um, and it stitched everything together. Fantastic.",
+   "label": "35:34"
+  },
+  {
+   "start": 2143.0,
+   "dur": 8.0,
+   "text": "So, what we can do is we can export this uh these this camera data and bring it into Postshot, which is still working.",
+   "label": "35:43"
+  },
+  {
+   "start": 2151.0,
+   "dur": 3.0,
+   "text": "It's on step two of four.",
+   "label": "35:51"
+  },
+  {
+   "start": 2154.0,
+   "dur": 11.0,
+   "text": "So, before I do that though, what I like to do is properly scale my asset.",
+   "label": "35:54"
+  },
+  {
+   "start": 2165.0,
+   "dur": 8.0,
+   "text": "Uh because right now I think Reality Scan thinks that this is probably 10 times bigger than it actually is. So",
+   "label": "36:05"
+  },
+  {
+   "start": 2173.0,
+   "dur": 7.0,
+   "text": "what I'm doing to do that now, for one, you can use um oh uh what are they",
+   "label": "36:13"
+  },
+  {
+   "start": 2180.0,
+   "dur": 8.0,
+   "text": "called? Shoot, what are they called? Uh why am I forgetting the name of these things? It'll come to me later. We'll get there. April tags. Yes, you can use",
+   "label": "36:20"
+  },
+  {
+   "start": 2188.0,
+   "dur": 9.0,
+   "text": "April tags, which are basically like QR codes that you place in your scene, uh, that you lock down that don't move that automatically determine the scale of",
+   "label": "36:28"
+  },
+  {
+   "start": 2197.0,
+   "dur": 7.0,
+   "text": "your scene. Um, Postshot automatically recognizes them. Reality Scan automatically recognizes them. Um, and",
+   "label": "36:37"
+  },
+  {
+   "start": 2204.0,
+   "dur": 4.0,
+   "text": "it's a great way to save yourself time when you're shooting scans and whatnot.",
+   "label": "36:44"
+  },
+  {
+   "start": 2208.0,
+   "dur": 9.0,
+   "text": "So, look up April tags. Um, but we don't have April tags. So, let me show you how to scale the scene properly. What we're going to do is on the left here we have",
+   "label": "36:48"
+  },
+  {
+   "start": 2217.0,
+   "dur": 8.0,
+   "text": "these little control points. And if you're not seeing this, maybe it's because you know you got your little window. You got to click these buttons",
+   "label": "36:57"
+  },
+  {
+   "start": 2225.0,
+   "dur": 7.0,
+   "text": "up here to work your work your little windows and whatnot. Um, we got control points and I'm just going to select any",
+   "label": "37:05"
+  },
+  {
+   "start": 2232.0,
+   "dur": 10.0,
+   "text": "one of these images, right? I can click any one of these images and we can we can check it out. I'm going to zoom in here. I'm going to find a point that I can track.",
+   "label": "37:12"
+  },
+  {
+   "start": 2242.0,
+   "dur": 6.0,
+   "text": "This point right here. Why not? I'm going to make a control point and I'm going to drag it out onto that point.",
+   "label": "37:22"
+  },
+  {
+   "start": 2248.0,
+   "dur": 5.0,
+   "text": "And I'm going to hit the the right arrow to go next image. Zoom out a little bit.",
+   "label": "37:28"
+  },
+  {
+   "start": 2253.0,
+   "dur": 9.0,
+   "text": "Hit left arrow to compare. Okay. Yep, that's the point. Let's drag that point on that visual feature. And look, Rally",
+   "label": "37:33"
+  },
+  {
+   "start": 2262.0,
+   "dur": 10.0,
+   "text": "Scan automatically recognizes that point across all of these pictures. So, I'm going to go into those. And if we hit F, it will find",
+   "label": "37:42"
+  },
+  {
+   "start": 2272.0,
+   "dur": 7.0,
+   "text": "that point in that image. And if I click and drag this thing, we get this like deep fried view, which",
+   "label": "37:52"
+  },
+  {
+   "start": 2279.0,
+   "dur": 8.0,
+   "text": "allows us to see that point a little bit better. And if we hit down uh hit down arrow, it's going to go to",
+   "label": "37:59"
+  },
+  {
+   "start": 2287.0,
+   "dur": 9.0,
+   "text": "the next recognized image. And I'm just going to go through I don't know anything about that. I'm going to delete that cuz I don't know what that is.",
+   "label": "38:07"
+  },
+  {
+   "start": 2296.0,
+   "dur": 8.0,
+   "text": "I don't know what that is. I'm going to go through these and just find that point across all these images. Let's start at the bottom. Let's hit F. Yeah,",
+   "label": "38:16"
+  },
+  {
+   "start": 2304.0,
+   "dur": 7.0,
+   "text": "there it is. Now, I'm just going to hit up. I don't know what that is. All right. So, I'm going to delete. If I'm not sure,",
+   "label": "38:24"
+  },
+  {
+   "start": 2311.0,
+   "dur": 8.0,
+   "text": "I just won't I won't incorporate it. So, I'm going to go through these and just find There it is right there. Lock it in. And",
+   "label": "38:31"
+  },
+  {
+   "start": 2319.0,
+   "dur": 15.0,
+   "text": "when you let go, it automatically approves it. I'm hitting up and uh manually just making sure the program is finding that point exactly.",
+   "label": "38:39"
+  },
+  {
+   "start": 2334.0,
+   "dur": 11.0,
+   "text": "And we don't have to do all of these. We just have to do a few. Um enough, I don't know, 15 20 is probably fine.",
+   "label": "38:54"
+  },
+  {
+   "start": 2345.0,
+   "dur": 11.0,
+   "text": "Let's say we're good. All right, we're good. So, we have 0 Z and we got all these uh images that recognize 0 Z as point Z being right there. We got to do this one more time.",
+   "label": "39:05"
+  },
+  {
+   "start": 2356.0,
+   "dur": 6.0,
+   "text": "So, I'll create a new one and we'll find another spot in I don't know.",
+   "label": "39:16"
+  },
+  {
+   "start": 2362.0,
+   "dur": 4.0,
+   "text": "Where do we want to find the uh let's just Yeah. Okay. This guy right here.",
+   "label": "39:22"
+  },
+  {
+   "start": 2366.0,
+   "dur": 7.0,
+   "text": "We'll drag point one out. Get it on there. Hit the right or left arrow.",
+   "label": "39:26"
+  },
+  {
+   "start": 2373.0,
+   "dur": 8.0,
+   "text": "And um is that it? I believe this is it right there.",
+   "label": "39:33"
+  },
+  {
+   "start": 2381.0,
+   "dur": 9.0,
+   "text": "So the difference between right and left arrow versus up and down arrow, right and left is going to go next image. So if you see this image is selected and",
+   "label": "39:41"
+  },
+  {
+   "start": 2390.0,
+   "dur": 4.0,
+   "text": "I'm hitting the arrow and it's moving to the next image.",
+   "label": "39:50"
+  },
+  {
+   "start": 2394.0,
+   "dur": 9.0,
+   "text": "Yep. It's kind of hopping hopping all over a little bit, but it should be going next image. Next image, next image. If I hit up, it's going to go to",
+   "label": "39:54"
+  },
+  {
+   "start": 2403.0,
+   "dur": 6.0,
+   "text": "next recognized image where that point is recognized.",
+   "label": "40:03"
+  },
+  {
+   "start": 2409.0,
+   "dur": 8.0,
+   "text": "All right, let's hit F. I don't know what that is. I don't know what that is.",
+   "label": "40:09"
+  },
+  {
+   "start": 2417.0,
+   "dur": 3.0,
+   "text": "Ah, that's tough. It's a long shot.",
+   "label": "40:17"
+  },
+  {
+   "start": 2420.0,
+   "dur": 10.0,
+   "text": "Let's just select a camera manually and let's find that point again until reality scan",
+   "label": "40:20"
+  },
+  {
+   "start": 2430.0,
+   "dur": 10.0,
+   "text": "automatically recognizes some of these images that are a bit more legible for us. So I'll drag point one there.",
+   "label": "40:30"
+  },
+  {
+   "start": 2440.0,
+   "dur": 9.0,
+   "text": "Yep. Next. line it up.",
+   "label": "40:40"
+  },
+  {
+   "start": 2449.0,
+   "dur": 10.0,
+   "text": "And sometimes, this is a very rare rare case where reality scan isn't populating itself with a bunch of images.",
+   "label": "40:49"
+  },
+  {
+   "start": 2459.0,
+   "dur": 6.0,
+   "text": "But maybe what we do is we go to this top view and we try and find 0.1 in this top view.",
+   "label": "40:59"
+  },
+  {
+   "start": 2465.0,
+   "dur": 5.0,
+   "text": "I think it was this guy right here.",
+   "label": "41:05"
+  },
+  {
+   "start": 2470.0,
+   "dur": 8.0,
+   "text": "And then it might give us a bit more images here.",
+   "label": "41:10"
+  },
+  {
+   "start": 2478.0,
+   "dur": 9.0,
+   "text": "Got to kind of kickstart it a little bit. All right, [crying] let's just say for the sake of moving",
+   "label": "41:18"
+  },
+  {
+   "start": 2487.0,
+   "dur": 12.0,
+   "text": "forward, we'll approve these images and just assume reality scan is doing the job it needs to do.",
+   "label": "41:27"
+  },
+  {
+   "start": 2499.0,
+   "dur": 14.0,
+   "text": "Fantastic. All right, so we have 0 and we have 0.1. And what we're going to do is define the distance between these things. Okay. So all right. All right, Justin. Let's see.",
+   "label": "41:39"
+  },
+  {
+   "start": 2513.0,
+   "dur": 8.0,
+   "text": "So in alignment, we have this define distance button up here. We can click that. And I can click 0.1",
+   "label": "41:53"
+  },
+  {
+   "start": 2521.0,
+   "dur": 8.0,
+   "text": "to 0. And it thinks this is 3.17 m. It is not 3.17 m at best.",
+   "label": "42:01"
+  },
+  {
+   "start": 2529.0,
+   "dur": 12.0,
+   "text": "I'm going to click on one of these images and we're going to guess, but it's nice to bring a measuring tape with you uh just to get some sort of reference as to how big this thing is.",
+   "label": "42:09"
+  },
+  {
+   "start": 2541.0,
+   "dur": 11.0,
+   "text": "But I would say 0 to 0.1 here to here is definitely not a meter. I'd say half a meter.",
+   "label": "42:21"
+  },
+  {
+   "start": 2552.0,
+   "dur": 9.0,
+   "text": "So what we'll do is we'll go to the constraint here.",
+   "label": "42:32"
+  },
+  {
+   "start": 2561.0,
+   "dur": 5.0,
+   "text": "And let's find let's just redo this real quick.",
+   "label": "42:41"
+  },
+  {
+   "start": 2566.0,
+   "dur": 8.0,
+   "text": "Define distance from 0.1 to 0. And in the defined distance, this is super tiny on screen, I know, guys. But in this",
+   "label": "42:46"
+  },
+  {
+   "start": 2574.0,
+   "dur": 12.0,
+   "text": "defined distance between 0 and 0.1, we want to say that's 0.5 m cuz it's working in meters. And then we'll hit update.",
+   "label": "42:54"
+  },
+  {
+   "start": 2586.0,
+   "dur": 10.0,
+   "text": "And hopefully, hey, there we go. 0.5 meters. Now it recognizes 0 and 0.1 is 0.5 uh.5 m between them.",
+   "label": "43:06"
+  },
+  {
+   "start": 2596.0,
+   "dur": 9.0,
+   "text": "Sweet. You guys with me so far? Yeah. Cool.",
+   "label": "43:16"
+  },
+  {
+   "start": 2605.0,
+   "dur": 9.0,
+   "text": "So, we're um we're just prepping our point cloud. We're essentially prepping uh this this camera stitch here to be",
+   "label": "43:25"
+  },
+  {
+   "start": 2614.0,
+   "dur": 6.0,
+   "text": "trained in postshot. Is postshot still going? It's still going. It's on step three of four.",
+   "label": "43:34"
+  },
+  {
+   "start": 2620.0,
+   "dur": 8.0,
+   "text": "Um it's doing what this did uh in in a fraction of the time. We're doing extra credit stuff by defining the",
+   "label": "43:40"
+  },
+  {
+   "start": 2628.0,
+   "dur": 8.0,
+   "text": "distance. Now, let's line this up to the grid. We don't want this way off into into zspace or, you know, in some far",
+   "label": "43:48"
+  },
+  {
+   "start": 2636.0,
+   "dur": 10.0,
+   "text": "off corner of our 3D program. and we want it at the origin at 0 0 aligned properly, scaled properly. We've scaled it. Now, let's align it. So, what we're going to do, I'll go to the far right.",
+   "label": "43:56"
+  },
+  {
+   "start": 2646.0,
+   "dur": 7.0,
+   "text": "We'll go to our 3D tools, and we're going to click set ground plane. And if we double click anywhere on this point",
+   "label": "44:06"
+  },
+  {
+   "start": 2653.0,
+   "dur": 8.0,
+   "text": "cloud, it will allow us to orbit around that point. And we can use our numpad",
+   "label": "44:13"
+  },
+  {
+   "start": 2661.0,
+   "dur": 8.0,
+   "text": "to go between all these different camera views to help us align this thing. And if you don't have a numpad, you can go to",
+   "label": "44:21"
+  },
+  {
+   "start": 2669.0,
+   "dur": 7.0,
+   "text": "view here and you can go to uh the perspective view and change your view",
+   "label": "44:29"
+  },
+  {
+   "start": 2676.0,
+   "dur": 9.0,
+   "text": "over here on the right side. But uh really nice to have a numpad if you're doing 3D work. Get yourself a keyboard with a numpad.",
+   "label": "44:36"
+  },
+  {
+   "start": 2685.0,
+   "dur": 11.0,
+   "text": "Okay. So, let's align this thing up and we'll work this little gizmo. Let's line this up here.",
+   "label": "44:45"
+  },
+  {
+   "start": 2696.0,
+   "dur": 8.0,
+   "text": "And you see this really thin, faint black XY line right here, that is the origin. Now, it's always 0 0. And you",
+   "label": "44:56"
+  },
+  {
+   "start": 2704.0,
+   "dur": 8.0,
+   "text": "want to put your object, your scene right in the middle of that. Um, and",
+   "label": "45:04"
+  },
+  {
+   "start": 2712.0,
+   "dur": 8.0,
+   "text": "it'll come in at at [music] the origin in any program you bring this thing in on. So, I I see it down here,",
+   "label": "45:12"
+  },
+  {
+   "start": 2720.0,
+   "dur": 7.0,
+   "text": "right? So, we're just going to line this up to the origin. Going to rotate this.",
+   "label": "45:20"
+  },
+  {
+   "start": 2727.0,
+   "dur": 7.0,
+   "text": "Make sure it's uh properly scaled here.",
+   "label": "45:27"
+  },
+  {
+   "start": 2734.0,
+   "dur": 9.0,
+   "text": "Here's another one. Let's line this up. Fantastic.",
+   "label": "45:34"
+  },
+  {
+   "start": 2743.0,
+   "dur": 6.0,
+   "text": "And I believe that should about do it for us.",
+   "label": "45:43"
+  },
+  {
+   "start": 2749.0,
+   "dur": 6.0,
+   "text": "Let's go ahead and hide these cameras in um the 3D view. We can uncheck camera.",
+   "label": "45:49"
+  },
+  {
+   "start": 2755.0,
+   "dur": 8.0,
+   "text": "We can also uncheck points and just take a look at all our stuff here. It's looking good to me. It's on",
+   "label": "45:55"
+  },
+  {
+   "start": 2763.0,
+   "dur": 3.0,
+   "text": "the origin right in the middle scaled properly.",
+   "label": "46:03"
+  },
+  {
+   "start": 2766.0,
+   "dur": 10.0,
+   "text": "Now from here what we'll do is we want to export our camera points um in the point cloud to uh some files that post",
+   "label": "46:06"
+  },
+  {
+   "start": 2776.0,
+   "dur": 9.0,
+   "text": "can read. So if we go back to alignment we can export this little registration right here. And uh by default it it",
+   "label": "46:16"
+  },
+  {
+   "start": 2785.0,
+   "dur": 11.0,
+   "text": "selects the proper file. You have all these options, but uh internal external camera parameters, that's what you want by default. It's choosing it for you.",
+   "label": "46:25"
+  },
+  {
+   "start": 2796.0,
+   "dur": 11.0,
+   "text": "And uh go ahead and save it out. Saves a CSV file, a bunch of point data. I've already done it. So, we'll go to the next one. The uh the next one, sparse point cloud, will export a point cloud.",
+   "label": "46:36"
+  },
+  {
+   "start": 2807.0,
+   "dur": 5.0,
+   "text": "And it again automatically chooses the uh the proper file format for you.",
+   "label": "46:47"
+  },
+  {
+   "start": 2812.0,
+   "dur": 4.0,
+   "text": "Sparse point cloud is polygon file format.",
+   "label": "46:52"
+  },
+  {
+   "start": 2816.0,
+   "dur": 5.0,
+   "text": "And um let's go ahead and overwrite this because there's one thing that you want to change. You want to take export",
+   "label": "46:56"
+  },
+  {
+   "start": 2821.0,
+   "dur": 0.0,
+   "text": "[music]",
+   "label": "47:01"
+  },
+  {
+   "start": 2821.0,
+   "dur": 5.0,
+   "text": "ask key here. By default, it's set to true. You want to change that to false.",
+   "label": "47:01"
+  },
+  {
+   "start": 2826.0,
+   "dur": 4.0,
+   "text": "That's the only thing we're going to change.",
+   "label": "47:06"
+  },
+  {
+   "start": 2830.0,
+   "dur": 6.0,
+   "text": "Now, what you do is you go back to post shot. You see it's still it's still",
+   "label": "47:10"
+  },
+  {
+   "start": 2836.0,
+   "dur": 7.0,
+   "text": "trying to track the camera, guys. Um we we took some time to answer",
+   "label": "47:16"
+  },
+  {
+   "start": 2843.0,
+   "dur": 8.0,
+   "text": "questions. We scaled our scene. We did a bunch of stuff beyond just tracking the camera. Um, so I'm going to pause this.",
+   "label": "47:23"
+  },
+  {
+   "start": 2851.0,
+   "dur": 4.0,
+   "text": "I'm going to just make a new scene.",
+   "label": "47:31"
+  },
+  {
+   "start": 2855.0,
+   "dur": 9.0,
+   "text": "I don't even need to worry about that because what we're going to do is we're going to drag in uh this whole processed folder.",
+   "label": "47:35"
+  },
+  {
+   "start": 2864.0,
+   "dur": 8.0,
+   "text": "This is our processed images here. And these are our the two files that we exported from Reality Scan",
+   "label": "47:44"
+  },
+  {
+   "start": 2872.0,
+   "dur": 8.0,
+   "text": "that basically contain all of our uh camera data. I'm just going to drag the whole process folder into reality or",
+   "label": "47:52"
+  },
+  {
+   "start": 2880.0,
+   "dur": 4.0,
+   "text": "into Poshot. And now let's go through these settings. All right.",
+   "label": "48:00"
+  },
+  {
+   "start": 2884.0,
+   "dur": 7.0,
+   "text": "So from top to bottom, um yes, we want to use all the images.",
+   "label": "48:04"
+  },
+  {
+   "start": 2891.0,
+   "dur": 8.0,
+   "text": "We could select use best images, you know, and that might just automatically weed out the blurry ones for us. I've never done that. I I would rather just",
+   "label": "48:11"
+  },
+  {
+   "start": 2899.0,
+   "dur": 8.0,
+   "text": "do it manually, but go ahead and test it if you want. Um, so we're going to use all the images. And phototric",
+   "label": "48:19"
+  },
+  {
+   "start": 2907.0,
+   "dur": 9.0,
+   "text": "compensation is really nice for if you didn't shoot manual and you had auto",
+   "label": "48:27"
+  },
+  {
+   "start": 2916.0,
+   "dur": 7.0,
+   "text": "settings on of some sort. if you had auto white balance on phototric compensation is going to try and even",
+   "label": "48:36"
+  },
+  {
+   "start": 2923.0,
+   "dur": 10.0,
+   "text": "that stuff out for you. So you usually if you you know you could check that by default, you can check it. Um",
+   "label": "48:43"
+  },
+  {
+   "start": 2933.0,
+   "dur": 8.0,
+   "text": "especially if you know that you shot manual like on the the palace one I accidentally shot with auto white",
+   "label": "48:53"
+  },
+  {
+   "start": 2941.0,
+   "dur": 7.0,
+   "text": "balance. So absolutely I'm going to be checking photometric compensation there. Um for this I don't need to check it.",
+   "label": "49:01"
+  },
+  {
+   "start": 2948.0,
+   "dur": 7.0,
+   "text": "Camera poses. We're going to import our camera poses aso as opposed to computing them from images like we were doing before.",
+   "label": "49:08"
+  },
+  {
+   "start": 2955.0,
+   "dur": 4.0,
+   "text": "We're going to use what we have from reality scan.",
+   "label": "49:15"
+  },
+  {
+   "start": 2959.0,
+   "dur": 6.0,
+   "text": "We go to advanced. I don't need to worry about this right now. Default is fine.",
+   "label": "49:19"
+  },
+  {
+   "start": 2965.0,
+   "dur": 7.0,
+   "text": "Um there's different ways to train a splat, [music] right? Different algorithms. And by default, I always",
+   "label": "49:25"
+  },
+  {
+   "start": 2972.0,
+   "dur": 6.0,
+   "text": "just let splat 3 run. Uh sometimes I'll change it to MCMC.",
+   "label": "49:32"
+  },
+  {
+   "start": 2978.0,
+   "dur": 8.0,
+   "text": "Uh, it works in some works better in some cases, but for all of these ones, I'm just doing splat [music] 3. I don't want to limit my image size. I want the",
+   "label": "49:38"
+  },
+  {
+   "start": 2986.0,
+   "dur": 9.0,
+   "text": "full 8K resolution of my images [music] for the highest fidelity splat. And max splat count of 3,000 is usually chill.",
+   "label": "49:46"
+  },
+  {
+   "start": 2995.0,
+   "dur": 7.0,
+   "text": "Um, you don't need to go too much too much higher. Like you don't need to be doing 20K, 50K. I'll usually bump this",
+   "label": "49:55"
+  },
+  {
+   "start": 3002.0,
+   "dur": 7.0,
+   "text": "up to like 5K or 6K. Uh, anti-alisting checked is good. And for [music] advanced spherical harmonics. So",
+   "label": "50:02"
+  },
+  {
+   "start": 3009.0,
+   "dur": 9.0,
+   "text": "basically spherical harmonics um are like your view dependent option. So it's going to uh that's how you get the",
+   "label": "50:09"
+  },
+  {
+   "start": 3018.0,
+   "dur": 8.0,
+   "text": "reflections. And if spherical harmonics are at zero or one, I I don't think you'd be getting reflections. So you I",
+   "label": "50:18"
+  },
+  {
+   "start": 3026.0,
+   "dur": 8.0,
+   "text": "usually always keep that at three. Um, if you shot outside and you captured the",
+   "label": "50:26"
+  },
+  {
+   "start": 3034.0,
+   "dur": 9.0,
+   "text": "sky in your splat, you can create a sky model. And what that's going to do is take all of it's going to take your sky",
+   "label": "50:34"
+  },
+  {
+   "start": 3043.0,
+   "dur": 5.0,
+   "text": "and it's going to push it way up out into 3D space into the sky essentially.",
+   "label": "50:43"
+  },
+  {
+   "start": 3048.0,
+   "dur": 9.0,
+   "text": "So, make a big old dome. It feels more like a sky. If you don't check that and you captured a lot of sky in your capture, the sky will be hovering like",
+   "label": "50:48"
+  },
+  {
+   "start": 3057.0,
+   "dur": 7.0,
+   "text": "right over your head and it's going to be really weird like why is the sky right above my head? So check that box.",
+   "label": "50:57"
+  },
+  {
+   "start": 3064.0,
+   "dur": 8.0,
+   "text": "Create sky model. It's going to push it way up out there. Um and I do not start training. I'm going to uncheck that. And",
+   "label": "51:04"
+  },
+  {
+   "start": 3072.0,
+   "dur": 11.0,
+   "text": "I'm also going to uncheck stop training after a certain point because um I usually just let it run overnight. And let's hit import.",
+   "label": "51:12"
+  },
+  {
+   "start": 3083.0,
+   "dur": 3.0,
+   "text": "And look at that. It's imported in here.",
+   "label": "51:23"
+  },
+  {
+   "start": 3086.0,
+   "dur": 6.0,
+   "text": "Like you didn't have to train. You didn't have to stitch it in reality or god these programs are all so similar.",
+   "label": "51:26"
+  },
+  {
+   "start": 3092.0,
+   "dur": 8.0,
+   "text": "You didn't have to stitch it in post because we did it in reality scan. And look, there's our origin right here. You can see the origin",
+   "label": "51:32"
+  },
+  {
+   "start": 3100.0,
+   "dur": 7.0,
+   "text": "is right where we put it. And it's aligned. It's beautiful. Comes in nice and clean.",
+   "label": "51:40"
+  },
+  {
+   "start": 3107.0,
+   "dur": 5.0,
+   "text": "We got all of our cameras in here looking nice.",
+   "label": "51:47"
+  },
+  {
+   "start": 3112.0,
+   "dur": 8.0,
+   "text": "And um before we process this, what I do is I always save it at this point. We always save it. Okay, I'm not going to",
+   "label": "51:52"
+  },
+  {
+   "start": 3120.0,
+   "dur": 9.0,
+   "text": "worry too much about that because I already have this like pre-baked like any good cooking show. We have the final result done. Um",
+   "label": "52:00"
+  },
+  {
+   "start": 3129.0,
+   "dur": 8.0,
+   "text": "and what we'll do here is I'm going to hit store training context on the right side right over here. We're going to hit store training context. If you don't",
+   "label": "52:09"
+  },
+  {
+   "start": 3137.0,
+   "dur": 7.0,
+   "text": "check that, you won't be able to pause and resume training on your Splat.",
+   "label": "52:17"
+  },
+  {
+   "start": 3144.0,
+   "dur": 8.0,
+   "text": "You'll have to restart. So, please, please, please always check that box, store training context, right here. It's",
+   "label": "52:24"
+  },
+  {
+   "start": 3152.0,
+   "dur": 10.0,
+   "text": "going to allow you to pause things, look at your scene, and hit continue. Very handy, very helpful. Um,",
+   "label": "52:32"
+  },
+  {
+   "start": 3162.0,
+   "dur": 8.0,
+   "text": "yeah. I don't know. I can go over other settings, but that's really it. That's all I'm doing. Uh, it's really satisfying to turn off the cameras, turn",
+   "label": "52:42"
+  },
+  {
+   "start": 3170.0,
+   "dur": 11.0,
+   "text": "off the origin, turn off the points, and hit start training because our scene is going to populate in front of us.",
+   "label": "52:50"
+  },
+  {
+   "start": 3181.0,
+   "dur": 2.0,
+   "text": "Amazing.",
+   "label": "53:01"
+  },
+  {
+   "start": 3183.0,
+   "dur": 9.0,
+   "text": "Very, very fun. And if you double click anywhere in here, you'll orbit around that point. All right. So, that's how we're navigating around here. We're in",
+   "label": "53:03"
+  },
+  {
+   "start": 3192.0,
+   "dur": 4.0,
+   "text": "this uh what is it? Uh bottom left. It's going to tell you what things are doing.",
+   "label": "53:12"
+  },
+  {
+   "start": 3196.0,
+   "dur": 4.0,
+   "text": "But we're in camera orbit mode. That's with G.",
+   "label": "53:16"
+  },
+  {
+   "start": 3200.0,
+   "dur": 11.0,
+   "text": "And if you hit F, that's going to go into ego mode, which is basically like FPS game mode. You can use uh C and E to boom up and boom down.",
+   "label": "53:20"
+  },
+  {
+   "start": 3211.0,
+   "dur": 7.0,
+   "text": "And you can see how it's like pretty chunky. We're getting five FPS, 8 FPS. Let's pause the training. And now, wow.",
+   "label": "53:31"
+  },
+  {
+   "start": 3218.0,
+   "dur": 8.0,
+   "text": "Okay, we got we got some FPS back. We can kind of take a look at what we got so far. flying around with WD. We're in",
+   "label": "53:38"
+  },
+  {
+   "start": 3226.0,
+   "dur": 8.0,
+   "text": "ego mode by hitting F. Uh or if you hit G, you can double click and orbit around your thing. You can see how it's see-through.",
+   "label": "53:46"
+  },
+  {
+   "start": 3234.0,
+   "dur": 2.0,
+   "text": "It's a little see-through right now.",
+   "label": "53:54"
+  },
+  {
+   "start": 3236.0,
+   "dur": 12.0,
+   "text": "That's because we just started this thing. It's raw. It's got to cook for a little bit longer. Um so yeah, I don't know. Keep training.",
+   "label": "53:56"
+  },
+  {
+   "start": 3248.0,
+   "dur": 14.0,
+   "text": "Keep going. And you can filter stuff out later. You can filter out a bunch of points later. Um, but I'll answer any questions you guys have while this thing trains for a bit.",
+   "label": "54:08"
+  },
+  {
+   "start": 3262.0,
+   "dur": 12.0,
+   "text": "Hit me with an app punisher and uh it'll allow me to see your question a bit easier.",
+   "label": "54:22"
+  },
+  {
+   "start": 3274.0,
+   "dur": 5.0,
+   "text": "Yeah. Okay. So, you tried to to capture your entire house.",
+   "label": "54:34"
+  },
+  {
+   "start": 3279.0,
+   "dur": 7.0,
+   "text": "Um, but it looks like Yeah. And you tried to stitch your images. You tried to uh",
+   "label": "54:39"
+  },
+  {
+   "start": 3286.0,
+   "dur": 7.0,
+   "text": "align your images in post shot. That's your first mistake. First mistake.",
+   "label": "54:46"
+  },
+  {
+   "start": 3293.0,
+   "dur": 7.0,
+   "text": "Do it in reality scan. Please, please, please do it in reality scan. It's going to be so much faster.",
+   "label": "54:53"
+  },
+  {
+   "start": 3300.0,
+   "dur": 3.0,
+   "text": "You're going to get a much better result.",
+   "label": "55:00"
+  },
+  {
+   "start": 3303.0,
+   "dur": 16.0,
+   "text": "Um, you're going to have more control over everything. So yeah, do it in reality scan. Absolutely.",
+   "label": "55:03"
+  },
+  {
+   "start": 3319.0,
+   "dur": 11.0,
+   "text": "What's the biggest splat I've ever done and how long did it take to train? So the the palace that we did, we're going to do that next. We'll do the palace.",
+   "label": "55:19"
+  },
+  {
+   "start": 3330.0,
+   "dur": 8.0,
+   "text": "Oh, no. Maybe we'll do the palace last, but I'd say the palace was was one of the bigger ones I've done.",
+   "label": "55:30"
+  },
+  {
+   "start": 3338.0,
+   "dur": 2.0,
+   "text": "this whole thing.",
+   "label": "55:38"
+  },
+  {
+   "start": 3340.0,
+   "dur": 8.0,
+   "text": "Um, very, very fun. It was the biggest interior I've ever done, that's for sure. But, uh, technically the biggest",
+   "label": "55:40"
+  },
+  {
+   "start": 3348.0,
+   "dur": 7.0,
+   "text": "one I've ever done would have to be the mountain ranges. I've done a lot of mountain ranges and I go over that in the course as well on Action VFX linked",
+   "label": "55:48"
+  },
+  {
+   "start": 3355.0,
+   "dur": 11.0,
+   "text": "in the description. Go check it out. 50 bucks off for the next 5 days uh, before the thing drops in full on October 20th.",
+   "label": "55:55"
+  },
+  {
+   "start": 3366.0,
+   "dur": 8.0,
+   "text": "But um yeah, I'd say the mountain ranges were probably the biggest ones I've done. Those are a lot of fun. And how long does it take to train? It doesn't",
+   "label": "56:06"
+  },
+  {
+   "start": 3374.0,
+   "dur": 9.0,
+   "text": "take long, guys. Like, it really doesn't. You just let the thing cook overnight and when you show up in the morning, it's like super high fidelity.",
+   "label": "56:14"
+  },
+  {
+   "start": 3383.0,
+   "dur": 6.0,
+   "text": "Um even already with this has been going for what,",
+   "label": "56:23"
+  },
+  {
+   "start": 3389.0,
+   "dur": 6.0,
+   "text": "two minutes? Let's pause this. [music] Like, this is pretty freaking sweet.",
+   "label": "56:29"
+  },
+  {
+   "start": 3395.0,
+   "dur": 8.0,
+   "text": "It's see-through. It needs to cook for for longer. There's no doubt. But like for two minutes, this is insane.",
+   "label": "56:35"
+  },
+  {
+   "start": 3403.0,
+   "dur": 7.0,
+   "text": "Um, what will it look like an hour? What will it look like in 10 hours? You know, but at a certain point, you reach a",
+   "label": "56:43"
+  },
+  {
+   "start": 3410.0,
+   "dur": 8.0,
+   "text": "threshold where like, you know, you could you could train this thing for a month and it's not going to look any different than [music] it would if you just let it go overnight, right?",
+   "label": "56:50"
+  },
+  {
+   "start": 3418.0,
+   "dur": 9.0,
+   "text": "So, usually I let the thing go overnight. That's why it's nice to get it started. You can pause it, save your",
+   "label": "56:58"
+  },
+  {
+   "start": 3427.0,
+   "dur": 8.0,
+   "text": "project, and when you have store training context checked, you can work on other things. You can prepare other splats. Um, and then when it comes time,",
+   "label": "57:07"
+  },
+  {
+   "start": 3435.0,
+   "dur": 8.0,
+   "text": "you're going to you're going to go on a lunch break, train the thing, pull up whichever one you want, keep training it. Um, and then in the bottom right",
+   "label": "57:15"
+  },
+  {
+   "start": 3443.0,
+   "dur": 8.0,
+   "text": "down here, you can see it's got um about 2,000 of the 5,000 splats we have.",
+   "label": "57:23"
+  },
+  {
+   "start": 3451.0,
+   "dur": 3.0,
+   "text": "uh we have assigned to it right now.",
+   "label": "57:31"
+  },
+  {
+   "start": 3454.0,
+   "dur": 12.0,
+   "text": "It's going to get up to 5k splats pretty quick and then just let it train. Just let it train. Let it train. Go overnight with it.",
+   "label": "57:34"
+  },
+  {
+   "start": 3466.0,
+   "dur": 9.0,
+   "text": "Let's see. Have I tried splats in a virtual production workflow or viewed it on an LED wall at any point? No, I have not. But that is a great use case for",
+   "label": "57:46"
+  },
+  {
+   "start": 3475.0,
+   "dur": 9.0,
+   "text": "god and splats. Um yeah, use it on a virtual wall. use it as the green screen. Like, what's better than a green screen? How about the thing",
+   "label": "57:55"
+  },
+  {
+   "start": 3484.0,
+   "dur": 9.0,
+   "text": "you're trying to put your actors in in the first place? [music] Um, and because this stuff reacts",
+   "label": "58:04"
+  },
+  {
+   "start": 3493.0,
+   "dur": 6.0,
+   "text": "realistically to reflections and lighting, whichever angle you choose is going to be like as",
+   "label": "58:13"
+  },
+  {
+   "start": 3499.0,
+   "dur": 8.0,
+   "text": "if you are there at in the actual space uh with your actors. It's [music] fantastic. Yeah, very very powerful for",
+   "label": "58:19"
+  },
+  {
+   "start": 3507.0,
+   "dur": 13.0,
+   "text": "v virtual production. I have not used it for virtual production but I know it has been used uh and it's very powerful in that in that space.",
+   "label": "58:27"
+  },
+  {
+   "start": 3520.0,
+   "dur": 7.0,
+   "text": "Have I tried Meshroom for photoggramomet tree? You know way back in the day I did. Um but I'm I'm such a fan of of",
+   "label": "58:40"
+  },
+  {
+   "start": 3527.0,
+   "dur": 9.0,
+   "text": "reality scan. I don't know if Meshroom is free or not. It might be free. I feel like it might be. Maybe there's a paid version.",
+   "label": "58:47"
+  },
+  {
+   "start": 3536.0,
+   "dur": 6.0,
+   "text": "But um yeah, I've always been in Reality Scan. I I think Reality Scan is fantastic. You have a lot of options.",
+   "label": "58:56"
+  },
+  {
+   "start": 3542.0,
+   "dur": 9.0,
+   "text": "But here's what I learned about Mesh Room. Actually, recently at this event in Portugal, I met uh a guy, Ricardo,",
+   "label": "59:02"
+  },
+  {
+   "start": 3551.0,
+   "dur": 7.0,
+   "text": "and um he showed me his scanning rig. It had the like cross polarization light on",
+   "label": "59:11"
+  },
+  {
+   "start": 3558.0,
+   "dur": 11.0,
+   "text": "the lens. And um we're actually going to be doing a video together hopefully by the end of the year. Um those guys are really really talented.",
+   "label": "59:18"
+  },
+  {
+   "start": 3569.0,
+   "dur": 7.0,
+   "text": "Um and they do a lot. They do great work with photoggramometry and especially digital doubles. So they scanned me.",
+   "label": "59:29"
+  },
+  {
+   "start": 3576.0,
+   "dur": 7.0,
+   "text": "They scanned my whole face. They scan my retinas, my eyeballs, my teeth, my hands, and are going to do an insane",
+   "label": "59:36"
+  },
+  {
+   "start": 3583.0,
+   "dur": 5.0,
+   "text": "super high quality um industry quality",
+   "label": "59:43"
+  },
+  {
+   "start": 3588.0,
+   "dur": 1.0,
+   "text": "[music]",
+   "label": "59:48"
+  },
+  {
+   "start": 3589.0,
+   "dur": 9.0,
+   "text": "uh recreation of me and they're going to document the whole process and we're going to make a video for you guys on on how to do that. And what he was saying",
+   "label": "59:49"
+  },
+  {
+   "start": 3598.0,
+   "dur": 8.0,
+   "text": "is he actually uses both. He uses reality scan, Ricardo. He uses Reality Scan and he uses uh Meshroom.",
+   "label": "59:58"
+  },
+  {
+   "start": 3606.0,
+   "dur": 10.0,
+   "text": "Um, but he was saying Mushroom does a better job of of uh processing people",
+   "label": "1:00:06"
+  },
+  {
+   "start": 3616.0,
+   "dur": 8.0,
+   "text": "because in his opinion, I guess through his trial and error, through his tests, um, it just does a better job with",
+   "label": "1:00:16"
+  },
+  {
+   "start": 3624.0,
+   "dur": 8.0,
+   "text": "handling the micro movement. When you're scanning a person, if I were to multiply my micro shake by 10, I'd probably be",
+   "label": "1:00:24"
+  },
+  {
+   "start": 3632.0,
+   "dur": 3.0,
+   "text": "doing this. If I'm trying to stand still, not truly still. I'm breathing.",
+   "label": "1:00:32"
+  },
+  {
+   "start": 3635.0,
+   "dur": 9.0,
+   "text": "I'm moving up and down. There's a lot of micro shake going on with with a person when you're scanning a person or a moving object. Um, apparently according",
+   "label": "1:00:35"
+  },
+  {
+   "start": 3644.0,
+   "dur": 8.0,
+   "text": "to him and his tests, Mushroom does a better job of handling that type of noise, that type of chaos that you don't",
+   "label": "1:00:44"
+  },
+  {
+   "start": 3652.0,
+   "dur": 8.0,
+   "text": "want in a scan. You want your scans and your splats to be locked down. No movement whatsoever. It'll ruin it. Um, so yeah, I thought that was cool. I was",
+   "label": "1:00:52"
+  },
+  {
+   "start": 3660.0,
+   "dur": 20.0,
+   "text": "like, I never heard of that. But it's nice. It's nice to know.",
+   "label": "1:01:00"
+  },
+  {
+   "start": 3680.0,
+   "dur": 10.0,
+   "text": "I don't know if I understand the question. In reality scan, doesn't it take more time? And for capturing, should I need to do all angles? Like I I can't get ceiling view. I'm in an",
+   "label": "1:01:20"
+  },
+  {
+   "start": 3690.0,
+   "dur": 8.0,
+   "text": "interior. Well, ceiling view, bird's eye view, what you do is you get a selfie stick, you get a boom pole, you",
+   "label": "1:01:30"
+  },
+  {
+   "start": 3698.0,
+   "dur": 8.0,
+   "text": "get a tripod, and you get a remote shutter, and you hold it up high. Um, that's how you get the high angle view.",
+   "label": "1:01:38"
+  },
+  {
+   "start": 3706.0,
+   "dur": 9.0,
+   "text": "You need the high angle view. That's what's going to set your scan apart from someone else's is you got to you got to get go the extra mile, get the boom",
+   "label": "1:01:46"
+  },
+  {
+   "start": 3715.0,
+   "dur": 5.0,
+   "text": "pole. I go over the whole process in in the the course, the 3D reconstruction course.",
+   "label": "1:01:55"
+  },
+  {
+   "start": 3720.0,
+   "dur": 10.0,
+   "text": "Um, so go check it out. Go check it out. Yeah.",
+   "label": "1:02:00"
+  },
+  {
+   "start": 3730.0,
+   "dur": 4.0,
+   "text": "All right. Good question. What's the next steps? What am I using this for?",
+   "label": "1:02:10"
+  },
+  {
+   "start": 3734.0,
+   "dur": 9.0,
+   "text": "Beth best methods for selecting, extracting, and exporting [music] this stuff. Okay, cool. So let's talk",
+   "label": "1:02:14"
+  },
+  {
+   "start": 3743.0,
+   "dur": 8.0,
+   "text": "about filtering this out and um we can talk about use cases and everything.",
+   "label": "1:02:23"
+  },
+  {
+   "start": 3751.0,
+   "dur": 11.0,
+   "text": "Um so filtering is quite easy in postshot. They and they've they've done a a better job with it actually in some later updates.",
+   "label": "1:02:31"
+  },
+  {
+   "start": 3762.0,
+   "dur": 6.0,
+   "text": "Usually what a lot of people do is they go to a website called uh Super Splat",
+   "label": "1:02:42"
+  },
+  {
+   "start": 3768.0,
+   "dur": 11.0,
+   "text": "and um Superplat has an editor. It's basically a viewer. It's a giant online archive of everyone's splats and you can go check out people splats.",
+   "label": "1:02:48"
+  },
+  {
+   "start": 3779.0,
+   "dur": 4.0,
+   "text": "You can download people splats. I have some splats on there.",
+   "label": "1:02:59"
+  },
+  {
+   "start": 3783.0,
+   "dur": 7.0,
+   "text": "Um, but they have an editor as well. And their editor gives you some different options that you don't really get in",
+   "label": "1:03:03"
+  },
+  {
+   "start": 3790.0,
+   "dur": 8.0,
+   "text": "postshot, which is nice. But I I still rarely go out to Super Splat. I stay in Postshot",
+   "label": "1:03:10"
+  },
+  {
+   "start": 3798.0,
+   "dur": 10.0,
+   "text": "just cuz it's all here, you know. Um, so let's see if we can't just for an example filter out this bench.",
+   "label": "1:03:18"
+  },
+  {
+   "start": 3808.0,
+   "dur": 3.0,
+   "text": "All right. So, let's pause this.",
+   "label": "1:03:28"
+  },
+  {
+   "start": 3811.0,
+   "dur": 16.0,
+   "text": "We got our bench here. I'm going to save this stone bench stream.",
+   "label": "1:03:31"
+  },
+  {
+   "start": 3827.0,
+   "dur": 5.0,
+   "text": "All right. So, you see we got some floaters. right here up in the sky. You see these?",
+   "label": "1:03:47"
+  },
+  {
+   "start": 3832.0,
+   "dur": 8.0,
+   "text": "You see these things? What I like to do is I'll go to my camera on the top right and we'll go to output or no, I lied.",
+   "label": "1:03:52"
+  },
+  {
+   "start": 3840.0,
+   "dur": 10.0,
+   "text": "We'll go to radiance field and I'm going to check this depth as grayscale and we're going to invert the depth.",
+   "label": "1:04:00"
+  },
+  {
+   "start": 3850.0,
+   "dur": 14.0,
+   "text": "And this just helps me kind of see like my scene a little bit better. I can see the floaters a little bit better.",
+   "label": "1:04:10"
+  },
+  {
+   "start": 3864.0,
+   "dur": 10.0,
+   "text": "And maybe not this is not the best example for this one, but um it certainly comes in handy for ones",
+   "label": "1:04:24"
+  },
+  {
+   "start": 3874.0,
+   "dur": 8.0,
+   "text": "where we're just isolating an object. So here, let me just show you. We'll go to the radiance field. We'll drop this down. We'll select our crop box. And I'm",
+   "label": "1:04:34"
+  },
+  {
+   "start": 3882.0,
+   "dur": 7.0,
+   "text": "going to check this box right here. And we can kind of crop our scene.",
+   "label": "1:04:42"
+  },
+  {
+   "start": 3889.0,
+   "dur": 7.0,
+   "text": "And we can use our gizmo tools over here to kind of just isolate",
+   "label": "1:04:49"
+  },
+  {
+   "start": 3896.0,
+   "dur": 6.0,
+   "text": "our view to this bench.",
+   "label": "1:04:56"
+  },
+  {
+   "start": 3902.0,
+   "dur": 7.0,
+   "text": "And maybe this will give you a better [music] a better idea. I'll click off of the crop box. And and now we can see those floaters a lot better, right? Now",
+   "label": "1:05:02"
+  },
+  {
+   "start": 3909.0,
+   "dur": 10.0,
+   "text": "that we don't have a background. And we'll go back to the camera and we can kind of crank up the the max depth and really see what we need to get rid of.",
+   "label": "1:05:09"
+  },
+  {
+   "start": 3919.0,
+   "dur": 8.0,
+   "text": "All these floaters. No good. So, couple ways to get rid of those. Um,",
+   "label": "1:05:19"
+  },
+  {
+   "start": 3927.0,
+   "dur": 7.0,
+   "text": "let's go ahead and turn this off. Let's go into this bench here and um let's grab our selection tools. These guys on",
+   "label": "1:05:27"
+  },
+  {
+   "start": 3934.0,
+   "dur": 10.0,
+   "text": "the left. We have the paintbrush [music] and we can delete those points and it's gonna cut through, right? Um, so meaning",
+   "label": "1:05:34"
+  },
+  {
+   "start": 3944.0,
+   "dur": 9.0,
+   "text": "like it's gonna select them on the backside as well. And I don't know if you can",
+   "label": "1:05:44"
+  },
+  {
+   "start": 3953.0,
+   "dur": 8.0,
+   "text": "turn that off yet. They need to update that. Um, another thing they need to update is I need to be able to orbit the",
+   "label": "1:05:53"
+  },
+  {
+   "start": 3961.0,
+   "dur": 9.0,
+   "text": "camera while in this view. I can't do that. I can only zoom in and pan around, [music] but I can't orbit. So, I have to",
+   "label": "1:06:01"
+  },
+  {
+   "start": 3970.0,
+   "dur": 9.0,
+   "text": "go back into orbit view, but it takes away what I have selected. So, it's a bit annoying. But what I like to do, um, they do have this one tool that I like a",
+   "label": "1:06:10"
+  },
+  {
+   "start": 3979.0,
+   "dur": 8.0,
+   "text": "lot where if you select any one of these filters, right, we have lasso, we have box, and we have paint.",
+   "label": "1:06:19"
+  },
+  {
+   "start": 3987.0,
+   "dur": 9.0,
+   "text": "And you can check this max depth box. And we can work this up. and actually get like",
+   "label": "1:06:27"
+  },
+  {
+   "start": 3996.0,
+   "dur": 7.0,
+   "text": "kind of a 3D view on this thing or like an X-ray view on this. So, if I just wanted to delete this tree,",
+   "label": "1:06:36"
+  },
+  {
+   "start": 4003.0,
+   "dur": 8.0,
+   "text": "you could work this threshold so the bench is not being selected, you could grab uh",
+   "label": "1:06:43"
+  },
+  {
+   "start": 4011.0,
+   "dur": 3.0,
+   "text": "just that tree and delete just that tree.",
+   "label": "1:06:51"
+  },
+  {
+   "start": 4014.0,
+   "dur": 8.0,
+   "text": "Right? So, that's a really nice way of um filtering stuff out. So, I can come back here. We can look at it from the side",
+   "label": "1:06:54"
+  },
+  {
+   "start": 4022.0,
+   "dur": 5.0,
+   "text": "view. F1, F2, F3, F4. Those are going to be our different views, [music] right?",
+   "label": "1:07:02"
+  },
+  {
+   "start": 4027.0,
+   "dur": 7.0,
+   "text": "And we can, you know, get this and get this tree out of here.",
+   "label": "1:07:07"
+  },
+  {
+   "start": 4034.0,
+   "dur": 8.0,
+   "text": "Boom. From there, we can I don't want to delete that. So, we can go to deselect and we can just deselect those bits and",
+   "label": "1:07:14"
+  },
+  {
+   "start": 4042.0,
+   "dur": 7.0,
+   "text": "delete that there. Right. So, we're using our different views and everything.",
+   "label": "1:07:22"
+  },
+  {
+   "start": 4049.0,
+   "dur": 1.0,
+   "text": "[music]",
+   "label": "1:07:29"
+  },
+  {
+   "start": 4050.0,
+   "dur": 10.0,
+   "text": "So, we have all these floaters out here that are hard to see, but we use the max depth.",
+   "label": "1:07:30"
+  },
+  {
+   "start": 4060.0,
+   "dur": 8.0,
+   "text": "And maybe not from that view, but maybe from a top view or a front view,",
+   "label": "1:07:40"
+  },
+  {
+   "start": 4068.0,
+   "dur": 10.0,
+   "text": "like right in here. Let's flip this radiance field around. I want to transform this 180°.",
+   "label": "1:07:48"
+  },
+  {
+   "start": 4078.0,
+   "dur": 4.0,
+   "text": "And let's turn on our little X-ray.",
+   "label": "1:07:58"
+  },
+  {
+   "start": 4082.0,
+   "dur": 6.0,
+   "text": "And we can select everything in front of this bench.",
+   "label": "1:08:02"
+  },
+  {
+   "start": 4088.0,
+   "dur": 8.0,
+   "text": "And we can either zoom out to select everything. Or one one other thing we could do is select our camera and um go",
+   "label": "1:08:08"
+  },
+  {
+   "start": 4096.0,
+   "dur": 5.0,
+   "text": "to general and take our focal length to something like 12.",
+   "label": "1:08:16"
+  },
+  {
+   "start": 4101.0,
+   "dur": 7.0,
+   "text": "Oh, but that didn't work because we're not in uh we're not in what is it? camera view. We're in",
+   "label": "1:08:21"
+  },
+  {
+   "start": 4108.0,
+   "dur": 8.0,
+   "text": "orthographic view over here. So, that's not going to work in that case. But zooming out will do just the trick.",
+   "label": "1:08:28"
+  },
+  {
+   "start": 4116.0,
+   "dur": 8.0,
+   "text": "And we can just select even though we don't see stuff, we can select all those points in front. And that's why again I showed you that thing where we can go to",
+   "label": "1:08:36"
+  },
+  {
+   "start": 4124.0,
+   "dur": 10.0,
+   "text": "our default camera. We can turn on this grayscale. Let's turn off Where's the grid?",
+   "label": "1:08:44"
+  },
+  {
+   "start": 4134.0,
+   "dur": 3.0,
+   "text": "I want to turn off the grid.",
+   "label": "1:08:54"
+  },
+  {
+   "start": 4137.0,
+   "dur": 10.0,
+   "text": "Oh, while I'm here in the uh little preferences box, I'm using a pen, little tablet pen.",
+   "label": "1:08:57"
+  },
+  {
+   "start": 4147.0,
+   "dur": 7.0,
+   "text": "And uh if you open Postshot with a pen, your your viewer is going to go crazy.",
+   "label": "1:09:07"
+  },
+  {
+   "start": 4154.0,
+   "dur": 9.0,
+   "text": "So, you need to check this graphics tablet input box. It's going to help you out. Otherwise, it's going to be insane.",
+   "label": "1:09:14"
+  },
+  {
+   "start": 4163.0,
+   "dur": 7.0,
+   "text": "Um, you can check, you can click the scene folder. Where's the grid?",
+   "label": "1:09:23"
+  },
+  {
+   "start": 4170.0,
+   "dur": 8.0,
+   "text": "Speed, lens, current camera, frame rate, radiance, field, transform,",
+   "label": "1:09:30"
+  },
+  {
+   "start": 4178.0,
+   "dur": 10.0,
+   "text": "uh, train, info, edit. Yeah, I don't know where to grab view. There's no view up here.",
+   "label": "1:09:38"
+  },
+  {
+   "start": 4188.0,
+   "dur": 9.0,
+   "text": "It's probably in here somewhere. but I don't know where it is.",
+   "label": "1:09:48"
+  },
+  {
+   "start": 4197.0,
+   "dur": 2.0,
+   "text": "How do you turn a splat into a mesh?",
+   "label": "1:09:57"
+  },
+  {
+   "start": 4199.0,
+   "dur": 11.0,
+   "text": "Well, I wouldn't start with a splat and go to a mesh. I would probably just go to a mesh and I was I would use reality scan for that. Right.",
+   "label": "1:09:59"
+  },
+  {
+   "start": 4210.0,
+   "dur": 6.0,
+   "text": "Uh, and Reality Scan is free. [music] So, while we're here, I don't know, we could we could turn this into a mesh.",
+   "label": "1:10:10"
+  },
+  {
+   "start": 4216.0,
+   "dur": 10.0,
+   "text": "Let's Let's do it. It's going to turn this whole thing into a mesh. I don't want that. I just want the bench. So, we'll go um back to our 3D tools tab.",
+   "label": "1:10:16"
+  },
+  {
+   "start": 4226.0,
+   "dur": 10.0,
+   "text": "We'll set the reconstruction region. And uh let's go ahead and just train. I say train.",
+   "label": "1:10:26"
+  },
+  {
+   "start": 4236.0,
+   "dur": 5.0,
+   "text": "We just want to mesh the bench.",
+   "label": "1:10:36"
+  },
+  {
+   "start": 4241.0,
+   "dur": 8.0,
+   "text": "Nothing else. Cuz it's going to take a long time to mesh everything. [music] We want to put all of our computer",
+   "label": "1:10:41"
+  },
+  {
+   "start": 4249.0,
+   "dur": 10.0,
+   "text": "points into this bench and nothing else.",
+   "label": "1:10:49"
+  },
+  {
+   "start": 4259.0,
+   "dur": 5.0,
+   "text": "Okay. Something like this should be good.",
+   "label": "1:10:59"
+  },
+  {
+   "start": 4264.0,
+   "dur": 7.0,
+   "text": "And uh gives a bit more room on the back.",
+   "label": "1:11:04"
+  },
+  {
+   "start": 4271.0,
+   "dur": 8.0,
+   "text": "Yeah. Go to mesh and color. And we'll hit mesh. and it's going to mesh the thing. So that's reality scan. I would",
+   "label": "1:11:11"
+  },
+  {
+   "start": 4279.0,
+   "dur": 14.0,
+   "text": "not turn a splat into a mesh. I would use your data set that you used to build your your splat and just use it to make your mesh.",
+   "label": "1:11:19"
+  },
+  {
+   "start": 4293.0,
+   "dur": 8.0,
+   "text": "Let's see. What's the recommended widest angle between different photos for a splat? As in some of my tests getting too far from",
+   "label": "1:11:33"
+  },
+  {
+   "start": 4301.0,
+   "dur": 3.0,
+   "text": "an unknown photo, the splat breaks apart.",
+   "label": "1:11:41"
+  },
+  {
+   "start": 4304.0,
+   "dur": 9.0,
+   "text": "Yeah. So, you're talking about the capture part of things.",
+   "label": "1:11:44"
+  },
+  {
+   "start": 4313.0,
+   "dur": 11.0,
+   "text": "If you're shooting uh let's see, if you're shooting images, this would be too far apart.",
+   "label": "1:11:53"
+  },
+  {
+   "start": 4324.0,
+   "dur": 8.0,
+   "text": "You know, I'd say it's hard to do here with just next frame, skip forward, next frame. I'm I'm jumping every 10 frames or I think this is a 24 frames forward.",
+   "label": "1:12:04"
+  },
+  {
+   "start": 4332.0,
+   "dur": 9.0,
+   "text": "I think [clears throat] 30 frames forward. This is 30 frames forward. Yeah. I mean, you",
+   "label": "1:12:12"
+  },
+  {
+   "start": 4341.0,
+   "dur": 7.0,
+   "text": "you really want to when it comes to capture, I'm trying to hit at least 20 images per",
+   "label": "1:12:21"
+  },
+  {
+   "start": 4348.0,
+   "dur": 6.0,
+   "text": "quarter of this thing. That's like five right there.",
+   "label": "1:12:28"
+  },
+  {
+   "start": 4354.0,
+   "dur": 8.0,
+   "text": "That's like eight right there. No, that's not enough. So, that's where a splat is going to fall apart is like the inbetweens",
+   "label": "1:12:34"
+  },
+  {
+   "start": 4362.0,
+   "dur": 7.0,
+   "text": "where you didn't shoot a photo. It's going to look weird. And I can show you what that looks like a little bit later when we do um",
+   "label": "1:12:42"
+  },
+  {
+   "start": 4369.0,
+   "dur": 4.0,
+   "text": "when we do this bishop's palace business.",
+   "label": "1:12:49"
+  },
+  {
+   "start": 4373.0,
+   "dur": 8.0,
+   "text": "But, um yeah, you want to capture enough photos. The hardest part I think the hardest part about dodge and splats and",
+   "label": "1:12:53"
+  },
+  {
+   "start": 4381.0,
+   "dur": 8.0,
+   "text": "photoggramometry is the capture part of things. It's mysterious for a lot of people. [music] Um, it takes a lot of trial and error. And I think that's one",
+   "label": "1:13:01"
+  },
+  {
+   "start": 4389.0,
+   "dur": 9.0,
+   "text": "of the things that set this sets my my 3D reconstruction course apart. Um, is I go over the different capture techniques",
+   "label": "1:13:09"
+  },
+  {
+   "start": 4398.0,
+   "dur": 8.0,
+   "text": "and methods that guarantee you will get a good result in the end. Um, there's many different ways to capture",
+   "label": "1:13:18"
+  },
+  {
+   "start": 4406.0,
+   "dur": 4.0,
+   "text": "something, not just the circle technique.",
+   "label": "1:13:26"
+  },
+  {
+   "start": 4410.0,
+   "dur": 7.0,
+   "text": "And let let me get into it. Let me let me expand on that by moving on to the next splat. Let's do this tile wall.",
+   "label": "1:13:30"
+  },
+  {
+   "start": 4417.0,
+   "dur": 2.0,
+   "text": "Okay.",
+   "label": "1:13:37"
+  },
+  {
+   "start": 4419.0,
+   "dur": 7.0,
+   "text": "So, I have this tile wall. Big old wall full of tiles.",
+   "label": "1:13:39"
+  },
+  {
+   "start": 4426.0,
+   "dur": 8.0,
+   "text": "And I'm capturing it in a very specific way. This is the stereo pair method. Okay.",
+   "label": "1:13:46"
+  },
+  {
+   "start": 4434.0,
+   "dur": 6.0,
+   "text": "And a stereo pair is basically, if you think of stereo, left and right.",
+   "label": "1:13:54"
+  },
+  {
+   "start": 4440.0,
+   "dur": 6.0,
+   "text": "Uh, so, do you want to hop over to full screen on me real quick?",
+   "label": "1:14:00"
+  },
+  {
+   "start": 4446.0,
+   "dur": 7.0,
+   "text": "Let's [music] say you guys are what I'm capturing this lens. I'm capturing this lens right here. So, I'm always looking at this",
+   "label": "1:14:06"
+  },
+  {
+   "start": 4453.0,
+   "dur": 11.0,
+   "text": "lens right here. What I'm going to do for a stereo pair, let me find uh",
+   "label": "1:14:13"
+  },
+  {
+   "start": 4464.0,
+   "dur": 12.0,
+   "text": "flute. Yes, the flute will be perfect.",
+   "label": "1:14:24"
+  },
+  {
+   "start": 4476.0,
+   "dur": 7.0,
+   "text": "So, with a stereo pair, if I'm capturing a big old wall, like this tile wall that we're going to get into,",
+   "label": "1:14:36"
+  },
+  {
+   "start": 4483.0,
+   "dur": 11.0,
+   "text": "what I want to do is capture the same point right here from four different angles. I want to capture a point off to",
+   "label": "1:14:43"
+  },
+  {
+   "start": 4494.0,
+   "dur": 7.0,
+   "text": "the right. Okay, so I'm capturing a point at the end of this stick. Here is my camera at the end of this stick is",
+   "label": "1:14:54"
+  },
+  {
+   "start": 4501.0,
+   "dur": 7.0,
+   "text": "looking at this point. I'm going to take a photo from over here. Then I'm going to move over to the other side and take",
+   "label": "1:15:01"
+  },
+  {
+   "start": 4508.0,
+   "dur": 4.0,
+   "text": "a photo from over here looking at the lens.",
+   "label": "1:15:08"
+  },
+  {
+   "start": 4512.0,
+   "dur": 9.0,
+   "text": "That's one stereo pair. Stereo left and right. And then we're going to do another stereo pair top and bottom. So I'm going to look at this lens and from",
+   "label": "1:15:12"
+  },
+  {
+   "start": 4521.0,
+   "dur": 7.0,
+   "text": "way up here I'm going to shoot a photo from up high and I'm going to shoot a photo from down low. Okay. So that's",
+   "label": "1:15:21"
+  },
+  {
+   "start": 4528.0,
+   "dur": 8.0,
+   "text": "your left, right, top, and bottom all looking at the same point in the center of your camera.",
+   "label": "1:15:28"
+  },
+  {
+   "start": 4536.0,
+   "dur": 8.0,
+   "text": "And you're going to take a step over and you're going to shoot those four for that point. You're going to take another step over. You're going to shoot those four for that point. You're going",
+   "label": "1:15:36"
+  },
+  {
+   "start": 4544.0,
+   "dur": 9.0,
+   "text": "to go down the whole wall and then you're going to uh go to the next next layer, the next line of elevation. We",
+   "label": "1:15:44"
+  },
+  {
+   "start": 4553.0,
+   "dur": 8.0,
+   "text": "were shooting at this point. Now, we're gonna move up and we're going to capture areas of the wall from up here. You're going to do the whole thing from up",
+   "label": "1:15:53"
+  },
+  {
+   "start": 4561.0,
+   "dur": 7.0,
+   "text": "there and then you're going to do the whole thing from down here. So, what I'm doing is I'm actually",
+   "label": "1:16:01"
+  },
+  {
+   "start": 4568.0,
+   "dur": 8.0,
+   "text": "doing all that but with a video instead of a photo instead of photos. And instead of",
+   "label": "1:16:08"
+  },
+  {
+   "start": 4576.0,
+   "dur": 6.0,
+   "text": "standing at a point and going one, two, three, four, next point, one, two, three, four.",
+   "label": "1:16:16"
+  },
+  {
+   "start": 4582.0,
+   "dur": 7.0,
+   "text": "I'm just doing like one. And I'm going down the whole wall, shooting out this angle that you're",
+   "label": "1:16:22"
+  },
+  {
+   "start": 4589.0,
+   "dur": 5.0,
+   "text": "looking at. So you can switch me over again.",
+   "label": "1:16:29"
+  },
+  {
+   "start": 4594.0,
+   "dur": 8.0,
+   "text": "I'm shooting out this whole bit. I'm, you see how I'm like looking to the left a little bit. I'm not looking straight at the wall. I'm looking slightly left.",
+   "label": "1:16:34"
+  },
+  {
+   "start": 4602.0,
+   "dur": 2.0,
+   "text": "And I'm holding it at chest height.",
+   "label": "1:16:42"
+  },
+  {
+   "start": 4604.0,
+   "dur": 9.0,
+   "text": "I'mma shoot out all those going down the length of the wall until I get to the end. Okay, now we're",
+   "label": "1:16:44"
+  },
+  {
+   "start": 4613.0,
+   "dur": 9.0,
+   "text": "going to get the other part of the stereo pair. We got all the ones looking this way. Now we're going to get all the ones looking this way. So we do that.",
+   "label": "1:16:53"
+  },
+  {
+   "start": 4622.0,
+   "dur": 6.0,
+   "text": "Boom. Going down the wall. Going down the length of the wall. So we have kind of our stere we have half of our stereo",
+   "label": "1:17:02"
+  },
+  {
+   "start": 4628.0,
+   "dur": 11.0,
+   "text": "pairs for just the middle bit of this wall. Okay. Now, what I'm going to do is I get the top part of the stereo pair.",
+   "label": "1:17:08"
+  },
+  {
+   "start": 4639.0,
+   "dur": 7.0,
+   "text": "This is the top angle looking down at that [music] same middle point of the wall.",
+   "label": "1:17:19"
+  },
+  {
+   "start": 4646.0,
+   "dur": 7.0,
+   "text": "All the way down this thing. All the way down this thing.",
+   "label": "1:17:26"
+  },
+  {
+   "start": 4653.0,
+   "dur": 10.0,
+   "text": "And I get the high angle from the other side looking down this whole thing. And then we go low looking up at the wall.",
+   "label": "1:17:33"
+  },
+  {
+   "start": 4663.0,
+   "dur": 3.0,
+   "text": "the whole length of it.",
+   "label": "1:17:43"
+  },
+  {
+   "start": 4666.0,
+   "dur": 13.0,
+   "text": "And then we switch over looking up at the wall, trying to get as much of the wall in frame as possible.",
+   "label": "1:17:46"
+  },
+  {
+   "start": 4679.0,
+   "dur": 4.0,
+   "text": "And there we go. Right. So, that's all of that for like the middle of the wall.",
+   "label": "1:17:59"
+  },
+  {
+   "start": 4683.0,
+   "dur": 9.0,
+   "text": "I could have, you know, if I had a boom hole, I could do the same thing but for like the top part of the wall, the bottom part of the wall, but I think this is going to do it.",
+   "label": "1:18:03"
+  },
+  {
+   "start": 4692.0,
+   "dur": 2.0,
+   "text": "Right.",
+   "label": "1:18:12"
+  },
+  {
+   "start": 4694.0,
+   "dur": 7.0,
+   "text": "So that's the stereop pair style, stereop pair method. Um, and I'm using the circle technique and the stereop",
+   "label": "1:18:14"
+  },
+  {
+   "start": 4701.0,
+   "dur": 9.0,
+   "text": "pair technique to capture this whole thing right here. And then there's the grid run. This is like the the strafing run",
+   "label": "1:18:21"
+  },
+  {
+   "start": 4710.0,
+   "dur": 7.0,
+   "text": "with the grid. I'm kind of doing that here as well. The stereop pair technique is kind of the grid technique",
+   "label": "1:18:30"
+  },
+  {
+   "start": 4717.0,
+   "dur": 8.0,
+   "text": "where I guess if I was to explain the grid technique, um, if I were to capture like my carpet back",
+   "label": "1:18:37"
+  },
+  {
+   "start": 4725.0,
+   "dur": 8.0,
+   "text": "here, I'm not going to do a circle around the center of the carpet because that means the outside of the carpet is going to be lower resolution than the middle of the carpet. Very similar to",
+   "label": "1:18:45"
+  },
+  {
+   "start": 4733.0,
+   "dur": 15.0,
+   "text": "how this guy here, uh, let me just open up this one.",
+   "label": "1:18:53"
+  },
+  {
+   "start": 4748.0,
+   "dur": 8.0,
+   "text": "If I wanted to scan this whole forest or this whole road, I'm not going to do circle around one point on the road",
+   "label": "1:19:08"
+  },
+  {
+   "start": 4756.0,
+   "dur": 8.0,
+   "text": "because if I did that, this part of the road is going to be all janky. You're not going to get good quality over here. So, you you would do",
+   "label": "1:19:16"
+  },
+  {
+   "start": 4764.0,
+   "dur": 9.0,
+   "text": "what's called a grid run. So you would do like um come in here and I would walk I would be",
+   "label": "1:19:24"
+  },
+  {
+   "start": 4773.0,
+   "dur": 7.0,
+   "text": "looking at the the ground moving this way along the ground capturing capturing capturing come back around",
+   "label": "1:19:33"
+  },
+  {
+   "start": 4780.0,
+   "dur": 8.0,
+   "text": "capture from this this angle moving down the the way capturing this side. Boom boom boom boom boom boom. I would I would do this like back and forth kind",
+   "label": "1:19:40"
+  },
+  {
+   "start": 4788.0,
+   "dur": 8.0,
+   "text": "of checker pattern like this [music] to capture",
+   "label": "1:19:48"
+  },
+  {
+   "start": 4796.0,
+   "dur": 7.0,
+   "text": "the whole floor from this angle like this. Right? You turn around, you",
+   "label": "1:19:56"
+  },
+  {
+   "start": 4803.0,
+   "dur": 7.0,
+   "text": "get the 180 view of it. You get it from this side. Go down the thing looking at the ground. Capturing the",
+   "label": "1:20:03"
+  },
+  {
+   "start": 4810.0,
+   "dur": 7.0,
+   "text": "ground. This is the grid process. This is like the strafing run technique.",
+   "label": "1:20:10"
+  },
+  {
+   "start": 4817.0,
+   "dur": 9.0,
+   "text": "Right? And then you're going to do the same thing from over here. You're going to get it from all the cardinal directions, north,s, south, east, west.",
+   "label": "1:20:17"
+  },
+  {
+   "start": 4826.0,
+   "dur": 7.0,
+   "text": "This is how you guarantee a uniform resolution for a large area.",
+   "label": "1:20:26"
+  },
+  {
+   "start": 4833.0,
+   "dur": 3.0,
+   "text": "You're mapping it essentially, right?",
+   "label": "1:20:33"
+  },
+  {
+   "start": 4836.0,
+   "dur": 7.0,
+   "text": "And you put all those into the program and stitch it and you get equal resolution.",
+   "label": "1:20:36"
+  },
+  {
+   "start": 4843.0,
+   "dur": 10.0,
+   "text": "Um, but yeah, for Okay, so for the tile wall, same deal. I'm in here.",
+   "label": "1:20:43"
+  },
+  {
+   "start": 4853.0,
+   "dur": 3.0,
+   "text": "I got my images from the tile wall.",
+   "label": "1:20:53"
+  },
+  {
+   "start": 4856.0,
+   "dur": 9.0,
+   "text": "Let's come back out to full screen. Oh, full screen.",
+   "label": "1:20:56"
+  },
+  {
+   "start": 4865.0,
+   "dur": 6.0,
+   "text": "And I'm just trimming this thing down, right? Trimming the video.",
+   "label": "1:21:05"
+  },
+  {
+   "start": 4871.0,
+   "dur": 7.0,
+   "text": "We're going to set it to like five frames per second. We're going to set the start frame to zero.",
+   "label": "1:21:11"
+  },
+  {
+   "start": 4878.0,
+   "dur": 8.0,
+   "text": "And we're going to make sure Yep, this is a good interval.",
+   "label": "1:21:18"
+  },
+  {
+   "start": 4886.0,
+   "dur": 2.0,
+   "text": "All right, we have 160 frames for that.",
+   "label": "1:21:26"
+  },
+  {
+   "start": 4888.0,
+   "dur": 21.0,
+   "text": "I'll just bring in these other ones. Do the same deal until you have all of your processed images for your tile wall processed.",
+   "label": "1:21:28"
+  },
+  {
+   "start": 4909.0,
+   "dur": 7.0,
+   "text": "These are 8K images, so they take a minute to load, but we got all of these. We got 536 of these for this tile wall.",
+   "label": "1:21:49"
+  },
+  {
+   "start": 4916.0,
+   "dur": 8.0,
+   "text": "And I did the same thing. I went into um Reality Scan and I brought those",
+   "label": "1:21:56"
+  },
+  {
+   "start": 4924.0,
+   "dur": 6.0,
+   "text": "images in. I aligned the cameras in reality scan and I chose two points on",
+   "label": "1:22:04"
+  },
+  {
+   "start": 4930.0,
+   "dur": 7.0,
+   "text": "the wall that reality scan could agree upon. These points are these points in 3D space. I defined the distance between",
+   "label": "1:22:10"
+  },
+  {
+   "start": 4937.0,
+   "dur": 9.0,
+   "text": "them and I exported the registration and the uh the point cloud files and I brought that into postshot.",
+   "label": "1:22:17"
+  },
+  {
+   "start": 4946.0,
+   "dur": 11.0,
+   "text": "And um let's open that up for you guys. Tile wall 2. I can show you a bunch of them.",
+   "label": "1:22:26"
+  },
+  {
+   "start": 4957.0,
+   "dur": 6.0,
+   "text": "But we got this whole thing. That's pretty sweet.",
+   "label": "1:22:37"
+  },
+  {
+   "start": 4963.0,
+   "dur": 7.0,
+   "text": "Whole tile wall. And we get the reflections off of this thing, too. I'll show you a better example for reflections. Let me show you the tile",
+   "label": "1:22:43"
+  },
+  {
+   "start": 4970.0,
+   "dur": 8.0,
+   "text": "wall number one. We'll come back to this. Look at I did all these scans here.",
+   "label": "1:22:50"
+  },
+  {
+   "start": 4978.0,
+   "dur": 17.0,
+   "text": "Let's see. Portugal. I had all these. Did a bunch of them.",
+   "label": "1:22:58"
+  },
+  {
+   "start": 4995.0,
+   "dur": 6.0,
+   "text": "Look at that. Cool. Got the reflections off of this thing.",
+   "label": "1:23:15"
+  },
+  {
+   "start": 5001.0,
+   "dur": 7.0,
+   "text": "Very, very fun.",
+   "label": "1:23:21"
+  },
+  {
+   "start": 5008.0,
+   "dur": 7.0,
+   "text": "Very, very fun. See, now from up here, it kind of looks weird cuz I didn't capture from up here.",
+   "label": "1:23:28"
+  },
+  {
+   "start": 5015.0,
+   "dur": 3.0,
+   "text": "I was only able to capture.",
+   "label": "1:23:35"
+  },
+  {
+   "start": 5018.0,
+   "dur": 3.0,
+   "text": "I mean, this is it. You guys are seeing it.",
+   "label": "1:23:38"
+  },
+  {
+   "start": 5021.0,
+   "dur": 9.0,
+   "text": "We did essentially the grid technique, the strafing run, but on a vertical surface as opposed to a flat surface. So",
+   "label": "1:23:41"
+  },
+  {
+   "start": 5030.0,
+   "dur": 7.0,
+   "text": "you can see I'm moving along the wall like this. And then I",
+   "label": "1:23:50"
+  },
+  {
+   "start": 5037.0,
+   "dur": 12.0,
+   "text": "boom down. Come back like this. And boom down some more. [music] And I'm looking up at the thing. Oh, come on.",
+   "label": "1:23:57"
+  },
+  {
+   "start": 5049.0,
+   "dur": 10.0,
+   "text": "Now looking up at the thing like this. The low angle like this.",
+   "label": "1:24:09"
+  },
+  {
+   "start": 5059.0,
+   "dur": 5.0,
+   "text": "And uh then I do a high angle one looking down at it like this. You see?",
+   "label": "1:24:19"
+  },
+  {
+   "start": 5064.0,
+   "dur": 9.0,
+   "text": "See how it looks weird? It's cuz I didn't get this high with the camera. I can only get so high. I didn't have a selfie stick there.",
+   "label": "1:24:24"
+  },
+  {
+   "start": 5073.0,
+   "dur": 10.0,
+   "text": "Yeah, I see you guys talking about file size. The file size for uh for splats are actually pretty nice. Um they open quickly.",
+   "label": "1:24:33"
+  },
+  {
+   "start": 5083.0,
+   "dur": 5.0,
+   "text": "Um you can view them at a high frame rate as you're seeing here.",
+   "label": "1:24:43"
+  },
+  {
+   "start": 5088.0,
+   "dur": 9.0,
+   "text": "Let's open up the uh let's open up Bishop's Palace.",
+   "label": "1:24:48"
+  },
+  {
+   "start": 5097.0,
+   "dur": 9.0,
+   "text": "This one's cool.",
+   "label": "1:24:57"
+  },
+  {
+   "start": 5106.0,
+   "dur": 5.0,
+   "text": "Yeah. So, yeah, I didn't get up here, right? That's why it looks weird.",
+   "label": "1:25:06"
+  },
+  {
+   "start": 5111.0,
+   "dur": 7.0,
+   "text": "But you can see where I where I was all over this place. Capturing is difficult.",
+   "label": "1:25:11"
+  },
+  {
+   "start": 5118.0,
+   "dur": 6.0,
+   "text": "Knowing what to capture, what you've captured versus what you hadn't captured is hard.",
+   "label": "1:25:18"
+  },
+  {
+   "start": 5124.0,
+   "dur": 5.0,
+   "text": "So, I can walk you guys through my capture process for this. There's a lot to do. It's a lot of fun. I don't know.",
+   "label": "1:25:24"
+  },
+  {
+   "start": 5129.0,
+   "dur": 9.0,
+   "text": "Do you guys want to filter stuff out? I don't know. What else? What else do you guys want to talk about?",
+   "label": "1:25:29"
+  },
+  {
+   "start": 5138.0,
+   "dur": 3.0,
+   "text": "Would it be a bad idea for photoocating?",
+   "label": "1:25:38"
+  },
+  {
+   "start": 5141.0,
+   "dur": 8.0,
+   "text": "Uh, let's see. Two. For photoating, use a lower resolution and then a higher definition photo for making the splot.",
+   "label": "1:25:41"
+  },
+  {
+   "start": 5149.0,
+   "dur": 13.0,
+   "text": "I don't know what you mean. Would it be a bad idea for photocating? You photocating for Yeah, for camera alignment maybe.",
+   "label": "1:25:49"
+  },
+  {
+   "start": 5162.0,
+   "dur": 8.0,
+   "text": "Um, I don't know if it'd be a bad idea. If you can stitch your cameras together at",
+   "label": "1:26:02"
+  },
+  {
+   "start": 5170.0,
+   "dur": 10.0,
+   "text": "a lower resolution, it might go faster, and you can probably do that in Reality Scan, but um alignment doesn't take that long.",
+   "label": "1:26:10"
+  },
+  {
+   "start": 5180.0,
+   "dur": 4.0,
+   "text": "Even with the high-res photos, it doesn't take that long.",
+   "label": "1:26:20"
+  },
+  {
+   "start": 5184.0,
+   "dur": 7.0,
+   "text": "Um and I think at the end of the day, as long as your images stitched together, you you would just have to do some tests",
+   "label": "1:26:24"
+  },
+  {
+   "start": 5191.0,
+   "dur": 11.0,
+   "text": "with it. That that's all I could say. I hadn't done tests like that. Um, but uh but maybe I I see what you're saying.",
+   "label": "1:26:31"
+  },
+  {
+   "start": 5202.0,
+   "dur": 2.0,
+   "text": "And whoa, my camera went way out.",
+   "label": "1:26:42"
+  },
+  {
+   "start": 5204.0,
+   "dur": 7.0,
+   "text": "If you go down in resolution, you're always going to lose a bit of accuracy with the alignment. So, it really depends how like what quality you want.",
+   "label": "1:26:44"
+  },
+  {
+   "start": 5211.0,
+   "dur": 8.0,
+   "text": "And if you're fine with losing a bit of quality, might be worth it to also like lower for the training. I think it I don't know. I think you probably want",
+   "label": "1:26:51"
+  },
+  {
+   "start": 5219.0,
+   "dur": 5.0,
+   "text": "the most resolution for the alignment process [music] actually.",
+   "label": "1:26:59"
+  },
+  {
+   "start": 5224.0,
+   "dur": 9.0,
+   "text": "Yeah, I could see that. I could see that. Um, that makes sense. Yeah, like if you align with a lower resolution image,",
+   "label": "1:27:04"
+  },
+  {
+   "start": 5233.0,
+   "dur": 6.0,
+   "text": "then your alignment wouldn't be as accurate. That would make sense to me. Yeah.",
+   "label": "1:27:13"
+  },
+  {
+   "start": 5239.0,
+   "dur": 7.0,
+   "text": "Also, I love that. I love your little camera thing. It's very funny.",
+   "label": "1:27:19"
+  },
+  {
+   "start": 5246.0,
+   "dur": 4.0,
+   "text": "Um, so I lost my view in reality scan.",
+   "label": "1:27:26"
+  },
+  {
+   "start": 5250.0,
+   "dur": 12.0,
+   "text": "If that happens to you, just go to uh view here. 3D scene view and reset view and you're back in.",
+   "label": "1:27:30"
+  },
+  {
+   "start": 5262.0,
+   "dur": 5.0,
+   "text": "So yeah, we got um we meshed the bench here, which is pretty sweet.",
+   "label": "1:27:42"
+  },
+  {
+   "start": 5267.0,
+   "dur": 6.0,
+   "text": "And um we can texture it next. Mesh and color.",
+   "label": "1:27:47"
+  },
+  {
+   "start": 5273.0,
+   "dur": 9.0,
+   "text": "And we'll go to texture settings. Mosaic based takes a while. I'm going to just set it to geometric for the sake of this thing.",
+   "label": "1:27:53"
+  },
+  {
+   "start": 5282.0,
+   "dur": 14.0,
+   "text": "Uh, we'll do ability based. You know, we can just colorize it. You get the idea.",
+   "label": "1:28:02"
+  },
+  {
+   "start": 5296.0,
+   "dur": 9.0,
+   "text": "All right. So, with your 360 camera, I can just set it to 180 degree lens, flatten the images, and then put it into",
+   "label": "1:28:16"
+  },
+  {
+   "start": 5305.0,
+   "dur": 8.0,
+   "text": "real. I mean, try it. Try it. you'll probably get uh a lower resolution. Like when you're when you're taking the lens",
+   "label": "1:28:25"
+  },
+  {
+   "start": 5313.0,
+   "dur": 9.0,
+   "text": "out way wide like that, you'd have to shoot some crazy like 16K or something in order to get high quality images from",
+   "label": "1:28:33"
+  },
+  {
+   "start": 5322.0,
+   "dur": 7.0,
+   "text": "that. Um but yeah, I mean you could in theory for a quick and dirty scan you could do that. Absolutely give it a try.",
+   "label": "1:28:42"
+  },
+  {
+   "start": 5329.0,
+   "dur": 8.0,
+   "text": "I could see it working. It would just be lower resolution um lower fidelity. but see see how much fidelity you can get",
+   "label": "1:28:49"
+  },
+  {
+   "start": 5337.0,
+   "dur": 6.0,
+   "text": "out of it. It's it's definitely a viable option. One thing that I learned throughout putting this course together",
+   "label": "1:28:57"
+  },
+  {
+   "start": 5343.0,
+   "dur": 8.0,
+   "text": "um and by interviewing York is the video capture method especially for",
+   "label": "1:29:03"
+  },
+  {
+   "start": 5351.0,
+   "dur": 10.0,
+   "text": "splats is so possible. It's so doable and it works. You guys are seeing it right here. Um,",
+   "label": "1:29:11"
+  },
+  {
+   "start": 5361.0,
+   "dur": 5.0,
+   "text": "but the biggest reason why you would do that over shooting photos is time.",
+   "label": "1:29:21"
+  },
+  {
+   "start": 5366.0,
+   "dur": 8.0,
+   "text": "It takes a long time to shoot these photos. Um, so shooting a video is a lot faster. Certainly a lot faster.",
+   "label": "1:29:26"
+  },
+  {
+   "start": 5374.0,
+   "dur": 7.0,
+   "text": "Um, and if you have a few different cameras shooting video at once, which is what",
+   "label": "1:29:34"
+  },
+  {
+   "start": 5381.0,
+   "dur": 7.0,
+   "text": "York does with his setup, he's got a big old selfie stick, and he has a camera looking down, he has a camera looking at you, and he has a camera looking up at",
+   "label": "1:29:41"
+  },
+  {
+   "start": 5388.0,
+   "dur": 8.0,
+   "text": "you. So, as he orbits, he's getting those that top view, that bottom view, and that straight profile view all at",
+   "label": "1:29:48"
+  },
+  {
+   "start": 5396.0,
+   "dur": 5.0,
+   "text": "once as he does a circle around you. Um, and you can add more cameras to that.",
+   "label": "1:29:56"
+  },
+  {
+   "start": 5401.0,
+   "dur": 9.0,
+   "text": "you can make your your boom pole larger, right? And uh the capture process will be a lot faster. So, there are definitely ways to make it faster, to",
+   "label": "1:30:01"
+  },
+  {
+   "start": 5410.0,
+   "dur": 7.0,
+   "text": "make it higher fidelity with more cameras at once. It's basically like those big old um capture stages that you",
+   "label": "1:30:10"
+  },
+  {
+   "start": 5417.0,
+   "dur": 8.0,
+   "text": "guys have seen with like hundreds of cameras all in a sphere and the actor sitting in the middle and it's just one",
+   "label": "1:30:17"
+  },
+  {
+   "start": 5425.0,
+   "dur": 8.0,
+   "text": "photo from all cameras at once and it's done. You're essentially doing that but with one camera. It takes",
+   "label": "1:30:25"
+  },
+  {
+   "start": 5433.0,
+   "dur": 11.0,
+   "text": "forever. Or if you're, you have five cameras on a selfie stick at different angles and you're filming a video and it's a bit faster, right?",
+   "label": "1:30:33"
+  },
+  {
+   "start": 5444.0,
+   "dur": 10.0,
+   "text": "But yeah, I don't know. Check this out. We got scan. Uh, this is a mesh. So, we can bring this into Unreal Engine and relight this.",
+   "label": "1:30:44"
+  },
+  {
+   "start": 5454.0,
+   "dur": 5.0,
+   "text": "Um, we can clean this up as well. I'm not going to get into the cleanup. It's a little tedious.",
+   "label": "1:30:54"
+  },
+  {
+   "start": 5459.0,
+   "dur": 8.0,
+   "text": "Um, that's what the course is for. That's we get into on the course. I got some videos on it too on my channel as well.",
+   "label": "1:30:59"
+  },
+  {
+   "start": 5467.0,
+   "dur": 22.0,
+   "text": "So, um, but yeah, you can you can make a mesh with it. You can make a splat with it. It's very fun.",
+   "label": "1:31:07"
+  },
+  {
+   "start": 5489.0,
+   "dur": 8.0,
+   "text": "One thing that I learned uh as well here is uh this does take up a lot of space, a lot",
+   "label": "1:31:29"
+  },
+  {
+   "start": 5497.0,
+   "dur": 7.0,
+   "text": "of storage space. If you look at my computer, my ar my my 10 TB archive drive is almost done. My main my two TB",
+   "label": "1:31:37"
+  },
+  {
+   "start": 5504.0,
+   "dur": 11.0,
+   "text": "archive main project drive is is basically done. It's all from the scans, guys. like this course.",
+   "label": "1:31:44"
+  },
+  {
+   "start": 5515.0,
+   "dur": 6.0,
+   "text": "How big is this? It's terabytes worth.",
+   "label": "1:31:55"
+  },
+  {
+   "start": 5521.0,
+   "dur": 12.0,
+   "text": "And this is half of it. I I ran out of room. 1.75 tab of data set. This is just data. This is half the data sets I shot for this for this course. 1.37 tabytes.",
+   "label": "1:32:01"
+  },
+  {
+   "start": 5533.0,
+   "dur": 11.0,
+   "text": "And then we have this overflow folder of just data sets. We're looking at another.",
+   "label": "1:32:13"
+  },
+  {
+   "start": 5544.0,
+   "dur": 7.0,
+   "text": "Wow. Keeps going terabyte. Another terabyte. So, it's",
+   "label": "1:32:24"
+  },
+  {
+   "start": 5551.0,
+   "dur": 9.0,
+   "text": "like 2.5 terabytes of data sets from shooting. [music] This is a building. We did this building",
+   "label": "1:32:31"
+  },
+  {
+   "start": 5560.0,
+   "dur": 4.0,
+   "text": "out in the desert. Captured this whole thing with drones.",
+   "label": "1:32:40"
+  },
+  {
+   "start": 5564.0,
+   "dur": 8.0,
+   "text": "And this image is 30 megabytes. But and and there's what how many images in this thing? A thousand for that structure.",
+   "label": "1:32:44"
+  },
+  {
+   "start": 5572.0,
+   "dur": 9.0,
+   "text": "But that's just the processed image. The raw image 64 or 68 megabytes for the raw image and there's a thousand of them. Like and",
+   "label": "1:32:52"
+  },
+  {
+   "start": 5581.0,
+   "dur": 6.0,
+   "text": "then we captured so many things like yeah you can see how it gets crazy.",
+   "label": "1:33:01"
+  },
+  {
+   "start": 5587.0,
+   "dur": 8.0,
+   "text": "So yeah, storage space. That's another thing. [music] Um when you're doing all this, it can take up a lot of storage space. So once you've trained your",
+   "label": "1:33:07"
+  },
+  {
+   "start": 5595.0,
+   "dur": 8.0,
+   "text": "splat, once you've done it, like you can probably uh delete your raw your raw stuff, delete",
+   "label": "1:33:15"
+  },
+  {
+   "start": 5603.0,
+   "dur": 6.0,
+   "text": "your process stuff and just just hang out with your final result.",
+   "label": "1:33:23"
+  },
+  {
+   "start": 5609.0,
+   "dur": 9.0,
+   "text": "But uh let me walk you guys through this bishop's palace business. Let's let's do this one together. So let's start a new one.",
+   "label": "1:33:29"
+  },
+  {
+   "start": 5618.0,
+   "dur": 12.0,
+   "text": "And um in After Effects, let's look at the palace and let's see how I went through this space to ensure I had enough coverage.",
+   "label": "1:33:38"
+  },
+  {
+   "start": 5630.0,
+   "dur": 7.0,
+   "text": "And I still didn't have enough coverage. I probably spent 45 minutes in here.",
+   "label": "1:33:50"
+  },
+  {
+   "start": 5637.0,
+   "dur": 9.0,
+   "text": "So, I'm walking up the stairs. I'm thinking, \"Okay, I'm seeing everything from this angle. Cool. Very nice.",
+   "label": "1:33:57"
+  },
+  {
+   "start": 5646.0,
+   "dur": 2.0,
+   "text": "I want to see a bit of the ceiling.",
+   "label": "1:34:06"
+  },
+  {
+   "start": 5648.0,
+   "dur": 8.0,
+   "text": "And I want to see from this angle. Now, let's see it from from this angle. We need We always see the 180. Anytime you're looking in one direction, you need to make sure you need to make sure you're looking the opposite direction.",
+   "label": "1:34:08"
+  },
+  {
+   "start": 5656.0,
+   "dur": 6.0,
+   "text": "So, I'm coming back around and I'm getting this view of it. Cool.",
+   "label": "1:34:16"
+  },
+  {
+   "start": 5662.0,
+   "dur": 8.0,
+   "text": "Now, I'm looking at this wall and I'm going to see this angle of the wall. Right? This is thing I'm talking about like the the the grid technique or",
+   "label": "1:34:22"
+  },
+  {
+   "start": 5670.0,
+   "dur": 8.0,
+   "text": "the stereop pair technique. I'm getting one side of the stereop pair looking at this side of the wall and I'm focusing on the stairwell at this point. Come",
+   "label": "1:34:30"
+  },
+  {
+   "start": 5678.0,
+   "dur": 8.0,
+   "text": "back around. Now I'm going to get this side. I'm doing this because of the people. There's people all around. I'm trying not to capture the people. So I",
+   "label": "1:34:38"
+  },
+  {
+   "start": 5686.0,
+   "dur": 9.0,
+   "text": "get that side and I come back around looking up at that side and I should",
+   "label": "1:34:46"
+  },
+  {
+   "start": 5695.0,
+   "dur": 8.0,
+   "text": "Yep. get this side here going down from this angle. So that's kind of my way to capture out most of",
+   "label": "1:34:55"
+  },
+  {
+   "start": 5703.0,
+   "dur": 10.0,
+   "text": "the stairwell. Um I think I come back around. I look at the stairwell from another angle. Um now I'm getting this wall. So I'm doing the stereop pair technique.",
+   "label": "1:35:03"
+  },
+  {
+   "start": 5713.0,
+   "dur": 4.0,
+   "text": "Turn around. Get the opposite view.",
+   "label": "1:35:13"
+  },
+  {
+   "start": 5717.0,
+   "dur": 7.0,
+   "text": "The high angle tilted down both directions. and we get the low",
+   "label": "1:35:17"
+  },
+  {
+   "start": 5724.0,
+   "dur": 6.0,
+   "text": "angle tilted up both directions.",
+   "label": "1:35:24"
+  },
+  {
+   "start": 5730.0,
+   "dur": 7.0,
+   "text": "So, I'm breaking this larger environment up into smaller chunks. It's easy to get lost when you capture a large",
+   "label": "1:35:30"
+  },
+  {
+   "start": 5737.0,
+   "dur": 5.0,
+   "text": "environment like this. It's not it's not as simple as just doing three circles around a bench.",
+   "label": "1:35:37"
+  },
+  {
+   "start": 5742.0,
+   "dur": 7.0,
+   "text": "So, this is a lot of stereo pair technique, a lot of um grid technique to capture this thing. And I do again I do",
+   "label": "1:35:42"
+  },
+  {
+   "start": 5749.0,
+   "dur": 10.0,
+   "text": "think the capture process is the most difficult part of the 3D reconstruction um practice",
+   "label": "1:35:49"
+  },
+  {
+   "start": 5759.0,
+   "dur": 6.0,
+   "text": "because I don't know it's just hard. There's a lot of it's a lot of trial and error.",
+   "label": "1:35:59"
+  },
+  {
+   "start": 5765.0,
+   "dur": 6.0,
+   "text": "It's a lot of unknown. Oh, how do I know I got enough? How do I It's just practice practice practice.",
+   "label": "1:36:05"
+  },
+  {
+   "start": 5771.0,
+   "dur": 8.0,
+   "text": "So now I'm seeing the stair I'm trying to get the stairs now from the high angle. So, I'm looking down there at the high angle, seeing new bits of this palace. [music]",
+   "label": "1:36:11"
+  },
+  {
+   "start": 5779.0,
+   "dur": 9.0,
+   "text": "Now, I'm looking at the other side from the from the high angle. So, I got that.",
+   "label": "1:36:19"
+  },
+  {
+   "start": 5788.0,
+   "dur": 4.0,
+   "text": "Looking back around the other side, high angle.",
+   "label": "1:36:28"
+  },
+  {
+   "start": 5792.0,
+   "dur": 9.0,
+   "text": "Now, I'm going to do a 360 for the ceiling. So, I'm just doing a 360 around this whole thing. Tilt it up.",
+   "label": "1:36:32"
+  },
+  {
+   "start": 5801.0,
+   "dur": 5.0,
+   "text": "Make sure I got the last of the stairwell bits.",
+   "label": "1:36:41"
+  },
+  {
+   "start": 5806.0,
+   "dur": 10.0,
+   "text": "focusing on this guy. Trying to do low, medium, high, circle pass. Right. So, I'm using circle pass around these different uh carvings here.",
+   "label": "1:36:46"
+  },
+  {
+   "start": 5816.0,
+   "dur": 8.0,
+   "text": "That's my middle. This is my low. And I don't think I was able to get a high.",
+   "label": "1:36:56"
+  },
+  {
+   "start": 5824.0,
+   "dur": 6.0,
+   "text": "So, now I'm doing the same thing that I did to the stairs, stereop pair technique, but on the sides of these",
+   "label": "1:37:04"
+  },
+  {
+   "start": 5830.0,
+   "dur": 9.0,
+   "text": "stairs, right? um looking at the opposite view, right?",
+   "label": "1:37:10"
+  },
+  {
+   "start": 5839.0,
+   "dur": 12.0,
+   "text": "Remember, anytime you look at one thing one direction, you got to look at another direction. So, that's just focusing on this column or not column, but uh the stairwell here.",
+   "label": "1:37:19"
+  },
+  {
+   "start": 5851.0,
+   "dur": 11.0,
+   "text": "Now, we go up the stairs here and back down the stairs.",
+   "label": "1:37:31"
+  },
+  {
+   "start": 5862.0,
+   "dur": 7.0,
+   "text": "Up the stairs. Back down the stairs.",
+   "label": "1:37:42"
+  },
+  {
+   "start": 5869.0,
+   "dur": 7.0,
+   "text": "What else do we do? Focusing on the walls here. Yep.",
+   "label": "1:37:49"
+  },
+  {
+   "start": 5876.0,
+   "dur": 7.0,
+   "text": "Come back around. Now I'm just kind of I'm kind of fishing around. What did I What did I miss? What do I need?",
+   "label": "1:37:56"
+  },
+  {
+   "start": 5883.0,
+   "dur": 3.0,
+   "text": "Getting these walls.",
+   "label": "1:38:03"
+  },
+  {
+   "start": 5886.0,
+   "dur": 9.0,
+   "text": "And I'm trying to also connect all of these little moments too by getting some overlap with other things I've scanned before so that the program can be like,",
+   "label": "1:38:06"
+  },
+  {
+   "start": 5895.0,
+   "dur": 9.0,
+   "text": "\"Oh yeah, I recognize that thing. I saw it in this other piece of footage. This is me just weaving and bobbing around this area cuz I like this uh",
+   "label": "1:38:15"
+  },
+  {
+   "start": 5904.0,
+   "dur": 10.0,
+   "text": "this light shaft here. The way the lights bouncing off the floor. I wanted to make sure I got all the different angles of that.",
+   "label": "1:38:24"
+  },
+  {
+   "start": 5914.0,
+   "dur": 11.0,
+   "text": "Make sure I got the ceiling. And you can see, hey, I made a mistake here. I'm using auto white balance.",
+   "label": "1:38:34"
+  },
+  {
+   "start": 5925.0,
+   "dur": 7.0,
+   "text": "Let's see. Some of this is a bit more orange, some of this a bit more blue.",
+   "label": "1:38:45"
+  },
+  {
+   "start": 5932.0,
+   "dur": 3.0,
+   "text": "That's just my bad.",
+   "label": "1:38:52"
+  },
+  {
+   "start": 5935.0,
+   "dur": 9.0,
+   "text": "So, that's what I did for for capturing this thing. I brought it all into After Effects, exported my images like you guys saw at the beginning of the stream.",
+   "label": "1:38:55"
+  },
+  {
+   "start": 5944.0,
+   "dur": 5.0,
+   "text": "Uh, and then I brought all that stuff into reality scan.",
+   "label": "1:39:04"
+  },
+  {
+   "start": 5949.0,
+   "dur": 20.0,
+   "text": "Let's go ahead and save our stone bench meshed. I like to save different iterations here.",
+   "label": "1:39:09"
+  },
+  {
+   "start": 5969.0,
+   "dur": 4.0,
+   "text": "And uh, let's open up palace.",
+   "label": "1:39:29"
+  },
+  {
+   "start": 5973.0,
+   "dur": 11.0,
+   "text": "All right. So, it looks an aligned version",
+   "label": "1:39:33"
+  },
+  {
+   "start": 5984.0,
+   "dur": 9.0,
+   "text": "and a scaled version. Wonder if you could get a drone in there. It'd be so loud. Are you kidding?",
+   "label": "1:39:44"
+  },
+  {
+   "start": 5993.0,
+   "dur": 5.0,
+   "text": "So, yeah. Order of images versus overlap. Oh, to me, order of images",
+   "label": "1:39:53"
+  },
+  {
+   "start": 5998.0,
+   "dur": 1.0,
+   "text": "[clears throat]",
+   "label": "1:39:58"
+  },
+  {
+   "start": 5999.0,
+   "dur": 8.0,
+   "text": "helps with your brain to make sure you don't get lost, especially in a big space. You try and break it down into chunks and deal with those chunks and",
+   "label": "1:39:59"
+  },
+  {
+   "start": 6007.0,
+   "dur": 9.0,
+   "text": "move on to the next bit. Um, if you try and do it all just at once and hop around all these different things, you will get lost. You won't remember what",
+   "label": "1:40:07"
+  },
+  {
+   "start": 6016.0,
+   "dur": 8.0,
+   "text": "you captured. Um, so that's why order of images are important.",
+   "label": "1:40:16"
+  },
+  {
+   "start": 6024.0,
+   "dur": 10.0,
+   "text": "But to the computer, the order of images are not important. You can scramble all those images, throw them to the computer, and it's going to know where everything is. It's just for your brain when you're when you're capturing it.",
+   "label": "1:40:24"
+  },
+  {
+   "start": 6034.0,
+   "dur": 8.0,
+   "text": "And then for overlap, overlap is very important uh for the computer because if you don't have enough overlap, if you",
+   "label": "1:40:34"
+  },
+  {
+   "start": 6042.0,
+   "dur": 10.0,
+   "text": "don't have enough uh images, then the computer won't be able to align them uh into one one piece.",
+   "label": "1:40:42"
+  },
+  {
+   "start": 6052.0,
+   "dur": 9.0,
+   "text": "So that's why I'm trying to capture at least 20 photos per quarter when I'm doing my circle technique. That's",
+   "label": "1:40:52"
+  },
+  {
+   "start": 6061.0,
+   "dur": 8.0,
+   "text": "ensuring we have enough overlap. The stereop pair method, take a step over, stereop pair method, take a step over, stereop pair. The",
+   "label": "1:41:01"
+  },
+  {
+   "start": 6069.0,
+   "dur": 12.0,
+   "text": "techniques bake in overlap. So if you're following the technique, then you're getting 50 to 70% overlap between your images.",
+   "label": "1:41:09"
+  },
+  {
+   "start": 6081.0,
+   "dur": 12.0,
+   "text": "How far do you step over? Well, you you want to make sure you're seeing at least 50 to 70% of your previous images in your current images. That's really it.",
+   "label": "1:41:21"
+  },
+  {
+   "start": 6093.0,
+   "dur": 6.0,
+   "text": "That's going to allow um your software to to process all this. Is",
+   "label": "1:41:33"
+  },
+  {
+   "start": 6099.0,
+   "dur": 8.0,
+   "text": "cool, huh? Looking at this like this, you really get to see the shape of a of a building, how it was built, what went",
+   "label": "1:41:39"
+  },
+  {
+   "start": 6107.0,
+   "dur": 7.0,
+   "text": "into. It's just crazy. This was built in who knows probably the 1300s.",
+   "label": "1:41:47"
+  },
+  {
+   "start": 6114.0,
+   "dur": 6.0,
+   "text": "Wow. The architecture is just just incredible here. So, this is aligned, right? We aligned all these images in",
+   "label": "1:41:54"
+  },
+  {
+   "start": 6120.0,
+   "dur": 9.0,
+   "text": "reality scan. And um if we pull up our cameras and we go in here",
+   "label": "1:42:00"
+  },
+  {
+   "start": 6129.0,
+   "dur": 10.0,
+   "text": "and uh we go through. I'm just trying to find a point. I'll zoom in here. I'll drop a point on there. That's 0.1. And I'll essentially find another point.",
+   "label": "1:42:09"
+  },
+  {
+   "start": 6139.0,
+   "dur": 8.0,
+   "text": "Maybe it's maybe it's this little dot right here. And then I'm just guesstimating what's the um the distance between point A and B. That's how we're",
+   "label": "1:42:19"
+  },
+  {
+   "start": 6147.0,
+   "dur": 8.0,
+   "text": "going to scale our scene. You guys saw me do that earlier in the stream as well.",
+   "label": "1:42:27"
+  },
+  {
+   "start": 6155.0,
+   "dur": 7.0,
+   "text": "Um let's see. From here, we go back to the alignment.",
+   "label": "1:42:35"
+  },
+  {
+   "start": 6162.0,
+   "dur": 10.0,
+   "text": "We export the registration. We export the sparse point cloud. This is just review all the stuff I did in the beginning if you guys are just joining me.",
+   "label": "1:42:42"
+  },
+  {
+   "start": 6172.0,
+   "dur": 12.0,
+   "text": "And we go to post shot and uh let's go ahead and open this up. So bishop's palace processed.",
+   "label": "1:42:52"
+  },
+  {
+   "start": 6184.0,
+   "dur": 6.0,
+   "text": "We'll drag in the whole processed folder. It has these two files in it.",
+   "label": "1:43:04"
+  },
+  {
+   "start": 6190.0,
+   "dur": 8.0,
+   "text": "We want to use all 2,800 images. I want to turn on phototric compensation to try and balance out mistake I made. I left",
+   "label": "1:43:10"
+  },
+  {
+   "start": 6198.0,
+   "dur": 9.0,
+   "text": "auto white balance on phototric compensation is going to try and blend those together. We're importing our camera poses.",
+   "label": "1:43:18"
+  },
+  {
+   "start": 6207.0,
+   "dur": 7.0,
+   "text": "This is all fine. Splat 3 um profile or algorithm for for training this splat is",
+   "label": "1:43:27"
+  },
+  {
+   "start": 6214.0,
+   "dur": 6.0,
+   "text": "fine. I don't want to limit the image size. I want all 8K resolution.",
+   "label": "1:43:34"
+  },
+  {
+   "start": 6220.0,
+   "dur": 4.0,
+   "text": "I'm going to take the max splat count to like 5k.",
+   "label": "1:43:40"
+  },
+  {
+   "start": 6224.0,
+   "dur": 10.0,
+   "text": "I don't want to start stop training after a certain point. I want it to train forever until I say so. Um until I say it's good enough. And I don't want to start training immediately.",
+   "label": "1:43:44"
+  },
+  {
+   "start": 6234.0,
+   "dur": 4.0,
+   "text": "And we don't need to create a sky model.",
+   "label": "1:43:54"
+  },
+  {
+   "start": 6238.0,
+   "dur": 11.0,
+   "text": "We'll import these",
+   "label": "1:43:58"
+  },
+  {
+   "start": 6249.0,
+   "dur": 9.0,
+   "text": "Oh, good question. Do I edit people out um before adding it to reality scan? No,",
+   "label": "1:44:09"
+  },
+  {
+   "start": 6258.0,
+   "dur": 12.0,
+   "text": "not at all. That would take so long. You could edit them out of the the final dodge and splat. I can show you how I'm doing that.",
+   "label": "1:44:18"
+  },
+  {
+   "start": 6270.0,
+   "dur": 5.0,
+   "text": "So, we got all the stuff in here. We got our point cloud.",
+   "label": "1:44:30"
+  },
+  {
+   "start": 6275.0,
+   "dur": 8.0,
+   "text": "Very similar, right? If we double click a point, we can orbit around that point. So, we'll zoom in.",
+   "label": "1:44:35"
+  },
+  {
+   "start": 6283.0,
+   "dur": 5.0,
+   "text": "I'll just double click like the stairs here. So, we're centered up.",
+   "label": "1:44:43"
+  },
+  {
+   "start": 6288.0,
+   "dur": 8.0,
+   "text": "We got our point cloud. We got our cameras, right? That's cool.",
+   "label": "1:44:48"
+  },
+  {
+   "start": 6296.0,
+   "dur": 7.0,
+   "text": "And um now let's turn it all off.",
+   "label": "1:44:56"
+  },
+  {
+   "start": 6303.0,
+   "dur": 8.0,
+   "text": "I'll leave the points on and we'll start. Oh, before we start training, make sure store training context so we can pause and resume our training. If",
+   "label": "1:45:03"
+  },
+  {
+   "start": 6311.0,
+   "dur": 8.0,
+   "text": "you don't do that, if you pause it and you try to to restart it, it you'll have to restart the whole thing.",
+   "label": "1:45:11"
+  },
+  {
+   "start": 6319.0,
+   "dur": 20.0,
+   "text": "Uh, let's train.",
+   "label": "1:45:19"
+  },
+  {
+   "start": 6339.0,
+   "dur": 11.0,
+   "text": "It does look like a Zelda chest, actually. That's funny.",
+   "label": "1:45:39"
+  },
+  {
+   "start": 6350.0,
+   "dur": 9.0,
+   "text": "Uh, dark matter. Good question. Would it be good to get images at different distances for objects or would that not change things? It would definitely",
+   "label": "1:45:50"
+  },
+  {
+   "start": 6359.0,
+   "dur": 5.0,
+   "text": "change things. [music] It would change the resolution.",
+   "label": "1:45:59"
+  },
+  {
+   "start": 6364.0,
+   "dur": 8.0,
+   "text": "So if I do a circle pass around that stone bench at a fixed distance, right,",
+   "label": "1:46:04"
+  },
+  {
+   "start": 6372.0,
+   "dur": 9.0,
+   "text": "the resolution will be uniform throughout. But if I get really close to the bench and I scan the bench really",
+   "label": "1:46:12"
+  },
+  {
+   "start": 6381.0,
+   "dur": 8.0,
+   "text": "close up, that's going to be a much higher fidelity result than if I were 20 ft away from the bench.",
+   "label": "1:46:21"
+  },
+  {
+   "start": 6389.0,
+   "dur": 8.0,
+   "text": "So, when you're doing your circle passes and you're doing your scans, you actually do want to maintain a consistent distance from your your",
+   "label": "1:46:29"
+  },
+  {
+   "start": 6397.0,
+   "dur": 8.0,
+   "text": "object. So, I don't want to get closer to the wall, further away from the wall, closer to the wall, further away from the wall. I don't want to do that.",
+   "label": "1:46:37"
+  },
+  {
+   "start": 6405.0,
+   "dur": 2.0,
+   "text": "I want to keep it consistent.",
+   "label": "1:46:45"
+  },
+  {
+   "start": 6407.0,
+   "dur": 9.0,
+   "text": "Um, now, one thing you could do, I know for photoggramometry, you could do a what I call an insurance pass. And I I go over",
+   "label": "1:46:47"
+  },
+  {
+   "start": 6416.0,
+   "dur": 8.0,
+   "text": "all this stuff in the course, but you do an insurance pass. And that's essentially like you see your whole object. You see your entire environment",
+   "label": "1:46:56"
+  },
+  {
+   "start": 6424.0,
+   "dur": 8.0,
+   "text": "in in the frame and you capture that out and you're like, no matter what, I can stitch these together and it'll process",
+   "label": "1:47:04"
+  },
+  {
+   "start": 6432.0,
+   "dur": 7.0,
+   "text": "and it'll be fine. But a lot of the time, you want to go in for detail shots. you want to zoom into different",
+   "label": "1:47:12"
+  },
+  {
+   "start": 6439.0,
+   "dur": 8.0,
+   "text": "parts of the object or the environment to get the higher fidelity scan, the higher fidelity splat result. So, you'll",
+   "label": "1:47:19"
+  },
+  {
+   "start": 6447.0,
+   "dur": 7.0,
+   "text": "go in and you'll get those and um you can use your insurance pass to stitch",
+   "label": "1:47:27"
+  },
+  {
+   "start": 6454.0,
+   "dur": 6.0,
+   "text": "everything together and then you can deactivate those images from the texture",
+   "label": "1:47:34"
+  },
+  {
+   "start": 6460.0,
+   "dur": 8.0,
+   "text": "process in Reality Scan and just use the close-up images to texture [music] things. So, that's a good way that you",
+   "label": "1:47:40"
+  },
+  {
+   "start": 6468.0,
+   "dur": 6.0,
+   "text": "can use different resolutions uh to your advantage.",
+   "label": "1:47:48"
+  },
+  {
+   "start": 6474.0,
+   "dur": 4.0,
+   "text": "But look, like this thing is training.",
+   "label": "1:47:54"
+  },
+  {
+   "start": 6478.0,
+   "dur": 10.0,
+   "text": "Let's turn off the points and uh take a fly around.",
+   "label": "1:47:58"
+  },
+  {
+   "start": 6488.0,
+   "dur": 9.0,
+   "text": "Yeah, it's it's working. Let's pause the training really quick and you can see what it looks like in the beginning.",
+   "label": "1:48:08"
+  },
+  {
+   "start": 6497.0,
+   "dur": 1.0,
+   "text": "[music]",
+   "label": "1:48:17"
+  },
+  {
+   "start": 6498.0,
+   "dur": 12.0,
+   "text": "Pretty cool, honestly. It's pretty cool. It's like a dream, you know? You walk into a dream and come into a fully realized place.",
+   "label": "1:48:18"
+  },
+  {
+   "start": 6510.0,
+   "dur": 11.0,
+   "text": "So, there's a lot of cool stuff you could do with splats and people are getting really creative with it. Uh let's take our camera and let's give ourselves a 16 mil.",
+   "label": "1:48:30"
+  },
+  {
+   "start": 6521.0,
+   "dur": 9.0,
+   "text": "Heck, let's go 12 mil and let's uh F11 full screen.",
+   "label": "1:48:41"
+  },
+  {
+   "start": 6530.0,
+   "dur": 2.0,
+   "text": "Pretty cool.",
+   "label": "1:48:50"
+  },
+  {
+   "start": 6532.0,
+   "dur": 16.0,
+   "text": "So, what does this look like after an overnight training?",
+   "label": "1:48:52"
+  },
+  {
+   "start": 6548.0,
+   "dur": 6.0,
+   "text": "Yes, you can re-watch the stream later. 100%. Absolutely.",
+   "label": "1:49:08"
+  },
+  {
+   "start": 6554.0,
+   "dur": 11.0,
+   "text": "So, here's a here's an overnight on this thing.",
+   "label": "1:49:14"
+  },
+  {
+   "start": 6565.0,
+   "dur": 12.0,
+   "text": "Pretty sweet.",
+   "label": "1:49:25"
+  },
+  {
+   "start": 6577.0,
+   "dur": 12.0,
+   "text": "Whoa, crazy. We're inside the building.",
+   "label": "1:49:37"
+  },
+  {
+   "start": 6589.0,
+   "dur": 9.0,
+   "text": "Cool. And you can see that sky if you go like outside the the real space. You can see the sky reflection.",
+   "label": "1:49:49"
+  },
+  {
+   "start": 6598.0,
+   "dur": 8.0,
+   "text": "Let's see. That is like below the ground. Whoa. Yeah. Look back. Look back.",
+   "label": "1:49:58"
+  },
+  {
+   "start": 6606.0,
+   "dur": 7.0,
+   "text": "You see? And then if you go down, I think I saw it like when you were showing it before. [music] Maybe I'm Yeah. Like you see if you push through,",
+   "label": "1:50:06"
+  },
+  {
+   "start": 6613.0,
+   "dur": 9.0,
+   "text": "you'll see the reflections behind things cuz like this this reflection on the ground is coming",
+   "label": "1:50:13"
+  },
+  {
+   "start": 6622.0,
+   "dur": 8.0,
+   "text": "from the other side of it. It's all this stuff down here. that's underneath the ground that's like",
+   "label": "1:50:22"
+  },
+  {
+   "start": 6630.0,
+   "dur": 6.0,
+   "text": "giving you that reflection. And yeah, it's the same for the sky.",
+   "label": "1:50:30"
+  },
+  {
+   "start": 6636.0,
+   "dur": 8.0,
+   "text": "Like if we go here, so hypothetically, if you had like two",
+   "label": "1:50:36"
+  },
+  {
+   "start": 6644.0,
+   "dur": 7.0,
+   "text": "rooms, one above the other, and the ground was like shiny, would you do two separate ones so you can like,",
+   "label": "1:50:44"
+  },
+  {
+   "start": 6651.0,
+   "dur": 9.0,
+   "text": "you know, not have the reflection of one in the other room? That's a good question cuz like here",
+   "label": "1:50:51"
+  },
+  {
+   "start": 6660.0,
+   "dur": 10.0,
+   "text": "or like you're not really getting Sorry. Hold on.",
+   "label": "1:51:00"
+  },
+  {
+   "start": 6670.0,
+   "dur": 9.0,
+   "text": "See, you see where my auto settings ruined me. And I didn't get enough coverage of this side of the stairs",
+   "label": "1:51:10"
+  },
+  {
+   "start": 6679.0,
+   "dur": 7.0,
+   "text": "versus this side of the stairs. Looks a lot better, a lot cleaner. But um yeah, like you couldn't shoot. We were we",
+   "label": "1:51:19"
+  },
+  {
+   "start": 6686.0,
+   "dur": 7.0,
+   "text": "talking about Sodto Monte? Like if you shot a mirror if you had two mirrors on one wall on the opposite wall and you",
+   "label": "1:51:26"
+  },
+  {
+   "start": 6693.0,
+   "dur": 9.0,
+   "text": "did a splat of that like I mean just one mirror. If you had one mirror, I guess you can see my hands. Uh one mirror and then a room behind it,",
+   "label": "1:51:33"
+  },
+  {
+   "start": 6702.0,
+   "dur": 6.0,
+   "text": "you would see like on the room behind it, you would see both rooms. You would see the reflection room and the real room.",
+   "label": "1:51:42"
+  },
+  {
+   "start": 6708.0,
+   "dur": 5.0,
+   "text": "Yeah, that's crazy, right? Like here, let me show you.",
+   "label": "1:51:48"
+  },
+  {
+   "start": 6713.0,
+   "dur": 5.0,
+   "text": "Let me show you my office. I did an office scan for the for the course.",
+   "label": "1:51:53"
+  },
+  {
+   "start": 6718.0,
+   "dur": 9.0,
+   "text": "Uh data sets, test examples, office 2.",
+   "label": "1:51:58"
+  },
+  {
+   "start": 6727.0,
+   "dur": 2.0,
+   "text": "This is it.",
+   "label": "1:52:07"
+  },
+  {
+   "start": 6729.0,
+   "dur": 13.0,
+   "text": "Like you can go through my monitor.",
+   "label": "1:52:09"
+  },
+  {
+   "start": 6742.0,
+   "dur": 3.0,
+   "text": "But yeah, if you guys have any more questions on this thing, like I I'll show you how to filter out a person.",
+   "label": "1:52:22"
+  },
+  {
+   "start": 6745.0,
+   "dur": 7.0,
+   "text": "We'll filter out a person and uh I can show you what it looks like in",
+   "label": "1:52:25"
+  },
+  {
+   "start": 6752.0,
+   "dur": 8.0,
+   "text": "Unreal Engine. Maybe we can call it",
+   "label": "1:52:32"
+  },
+  {
+   "start": 6760.0,
+   "dur": 7.0,
+   "text": "See, here's my office and like we have the reflection of the window here,",
+   "label": "1:52:40"
+  },
+  {
+   "start": 6767.0,
+   "dur": 7.0,
+   "text": "but it's like in the monitor. It's behind the monitor.",
+   "label": "1:52:47"
+  },
+  {
+   "start": 6774.0,
+   "dur": 9.0,
+   "text": "Yo, and it's blurry. It becomes blurry depending on the screen roughness. That's so cool.",
+   "label": "1:52:54"
+  },
+  {
+   "start": 6783.0,
+   "dur": 4.0,
+   "text": "My nuke. All all the copies of Nuke.",
+   "label": "1:53:03"
+  },
+  {
+   "start": 6787.0,
+   "dur": 8.0,
+   "text": "There's too many copies of Nuke. They give you too much.",
+   "label": "1:53:07"
+  },
+  {
+   "start": 6795.0,
+   "dur": 5.0,
+   "text": "I was looking at those nuke cuz you sent me this file like um some weeks ago. Yeah.",
+   "label": "1:53:15"
+  },
+  {
+   "start": 6800.0,
+   "dur": 11.0,
+   "text": "And it's crazy how little points like maybe with like a just a few points. It's defining the letters of the text below the nuke icons super clearly.",
+   "label": "1:53:20"
+  },
+  {
+   "start": 6811.0,
+   "dur": 7.0,
+   "text": "I don't know if you can just look at the points in this interface, but it's it's very like it's surprising how well it",
+   "label": "1:53:31"
+  },
+  {
+   "start": 6818.0,
+   "dur": 8.0,
+   "text": "captures it like here. Mhm.",
+   "label": "1:53:38"
+  },
+  {
+   "start": 6826.0,
+   "dur": 9.0,
+   "text": "Oh, no.",
+   "label": "1:53:46"
+  },
+  {
+   "start": 6835.0,
+   "dur": 8.0,
+   "text": "It's hard to like pinpoint it. There it is.",
+   "label": "1:53:55"
+  },
+  {
+   "start": 6843.0,
+   "dur": 10.0,
+   "text": "Yeah, not many points at all. I guess it's text.",
+   "label": "1:54:03"
+  },
+  {
+   "start": 6853.0,
+   "dur": 8.0,
+   "text": "Oh, cameras. Jeez.",
+   "label": "1:54:13"
+  },
+  {
+   "start": 6861.0,
+   "dur": 10.0,
+   "text": "Cool. All right, let's filter out a person. Um, which one is a person? Let's go.",
+   "label": "1:54:21"
+  },
+  {
+   "start": 6871.0,
+   "dur": 23.0,
+   "text": "I'll open up a new one for you guys. This is the sistern.",
+   "label": "1:54:31"
+  },
+  {
+   "start": 6894.0,
+   "dur": 13.0,
+   "text": "Yep. We got this little scan here. splat rather.",
+   "label": "1:54:54"
+  },
+  {
+   "start": 6907.0,
+   "dur": 6.0,
+   "text": "Cool. Whoa. Crazy.",
+   "label": "1:55:07"
+  },
+  {
+   "start": 6913.0,
+   "dur": 14.0,
+   "text": "But if you want to edit out a person, so what you would do in this case, what you could do is like come from like a top angle or something.",
+   "label": "1:55:13"
+  },
+  {
+   "start": 6927.0,
+   "dur": 6.0,
+   "text": "And we'll grab any one of our filter tools and we'll have max depth checked.",
+   "label": "1:55:27"
+  },
+  {
+   "start": 6933.0,
+   "dur": 9.0,
+   "text": "And we can kind of just push this down and uh use a lasso tool.",
+   "label": "1:55:33"
+  },
+  {
+   "start": 6942.0,
+   "dur": 10.0,
+   "text": "Select those points and [music]",
+   "label": "1:55:42"
+  },
+  {
+   "start": 6952.0,
+   "dur": 8.0,
+   "text": "see what that looks like. So that's a lot of it.",
+   "label": "1:55:52"
+  },
+  {
+   "start": 6960.0,
+   "dur": 5.0,
+   "text": "We could delete that.",
+   "label": "1:56:00"
+  },
+  {
+   "start": 6965.0,
+   "dur": 14.0,
+   "text": "And then for the shoes, what we could do",
+   "label": "1:56:05"
+  },
+  {
+   "start": 6979.0,
+   "dur": 8.0,
+   "text": "Maybe same deal from the top. Turn that on.",
+   "label": "1:56:19"
+  },
+  {
+   "start": 6987.0,
+   "dur": 4.0,
+   "text": "Reveal the shoes.",
+   "label": "1:56:27"
+  },
+  {
+   "start": 6991.0,
+   "dur": 6.0,
+   "text": "And you could probably Let's go top view. Hitting F1, F2, F3.",
+   "label": "1:56:31"
+  },
+  {
+   "start": 6997.0,
+   "dur": 14.0,
+   "text": "This looks like top view, but I don't know where. Let's see.",
+   "label": "1:56:37"
+  },
+  {
+   "start": 7011.0,
+   "dur": 3.0,
+   "text": "Is it here?",
+   "label": "1:56:51"
+  },
+  {
+   "start": 7014.0,
+   "dur": 10.0,
+   "text": "Here's what we'll do. Let's go back to normal view and let's select these points and then go to top view.",
+   "label": "1:56:54"
+  },
+  {
+   "start": 7024.0,
+   "dur": 12.0,
+   "text": "Is it this? I think so.",
+   "label": "1:57:04"
+  },
+  {
+   "start": 7036.0,
+   "dur": 7.0,
+   "text": "And we can bring the uh That's confusing. I don't like that.",
+   "label": "1:57:16"
+  },
+  {
+   "start": 7043.0,
+   "dur": 6.0,
+   "text": "We'll just stick here. Deselect everything.",
+   "label": "1:57:23"
+  },
+  {
+   "start": 7049.0,
+   "dur": 9.0,
+   "text": "Just get the shoes and use the lasso. Select them.",
+   "label": "1:57:29"
+  },
+  {
+   "start": 7058.0,
+   "dur": 8.0,
+   "text": "Filter them out. That's pretty much it.",
+   "label": "1:57:38"
+  },
+  {
+   "start": 7066.0,
+   "dur": 7.0,
+   "text": "You know, you can clean it up a little bit more you want. Uh we can use the paintbrush",
+   "label": "1:57:46"
+  },
+  {
+   "start": 7073.0,
+   "dur": 12.0,
+   "text": "and select some of these points here.",
+   "label": "1:57:53"
+  },
+  {
+   "start": 7085.0,
+   "dur": 7.0,
+   "text": "Filter that stuff out. Pretty easy.",
+   "label": "1:58:05"
+  },
+  {
+   "start": 7092.0,
+   "dur": 8.0,
+   "text": "Now you got a little bit more of a shoe there, but yeah, mostly filtered out. There was a",
+   "label": "1:58:12"
+  },
+  {
+   "start": 7100.0,
+   "dur": 4.0,
+   "text": "couple over here that I filtered out as well.",
+   "label": "1:58:20"
+  },
+  {
+   "start": 7104.0,
+   "dur": 8.0,
+   "text": "They were standing like right here, but you can't see them cuz I filtered them out. It's quite easy. Yeah, quite easy",
+   "label": "1:58:24"
+  },
+  {
+   "start": 7112.0,
+   "dur": 11.0,
+   "text": "to do. And then you can bring it into Unreal Engine and uh",
+   "label": "1:58:32"
+  },
+  {
+   "start": 7123.0,
+   "dur": 6.0,
+   "text": "have a good old time. Let's see.",
+   "label": "1:58:43"
+  },
+  {
+   "start": 7129.0,
+   "dur": 7.0,
+   "text": "Where are we? Is it these guys? Which mountain range? Oh, it's this one. Here we go.",
+   "label": "1:58:49"
+  },
+  {
+   "start": 7136.0,
+   "dur": 3.0,
+   "text": "So, now you're in Unreal.",
+   "label": "1:58:56"
+  },
+  {
+   "start": 7139.0,
+   "dur": 9.0,
+   "text": "Right. And you can fly around this thing. And I think I have a little sequence.",
+   "label": "1:58:59"
+  },
+  {
+   "start": 7148.0,
+   "dur": 3.0,
+   "text": "Yeah.",
+   "label": "1:59:08"
+  },
+  {
+   "start": 7151.0,
+   "dur": 6.0,
+   "text": "Very fun. You can adjust uh your radiance field settings here.",
+   "label": "1:59:11"
+  },
+  {
+   "start": 7157.0,
+   "dur": 7.0,
+   "text": "You can take your scale and like",
+   "label": "1:59:17"
+  },
+  {
+   "start": 7164.0,
+   "dur": 7.0,
+   "text": "push it down to 0 2 and that looks kind of weird. You could take",
+   "label": "1:59:24"
+  },
+  {
+   "start": 7171.0,
+   "dur": 12.0,
+   "text": "your opacity and drop it to [music] like 0.1 or something. That looks kind of weird.",
+   "label": "1:59:31"
+  },
+  {
+   "start": 7183.0,
+   "dur": 12.0,
+   "text": "What else can we do? Spherical harmonics. You can take that up and down. That's basically going to be like your reflection, your view dependent settings.",
+   "label": "1:59:43"
+  },
+  {
+   "start": 7195.0,
+   "dur": 11.0,
+   "text": "You can take the radius up to like one or two, three, what about five, six, 7, eight.",
+   "label": "1:59:55"
+  },
+  {
+   "start": 7206.0,
+   "dur": 19.0,
+   "text": "That looks kind of weird. Almost looks like a bunch of needles. Like hay needles or something.",
+   "label": "2:00:06"
+  },
+  {
+   "start": 7225.0,
+   "dur": 7.0,
+   "text": "Wild good times. Yeah, you can bring it into Nuke, you can bring it into After Effects, you can bring it into Blender,",
+   "label": "2:00:25"
+  },
+  {
+   "start": 7232.0,
+   "dur": 6.0,
+   "text": "you can bring it into Touch Designer. Um and like I was saying, you know, a lot of uh",
+   "label": "2:00:32"
+  },
+  {
+   "start": 7238.0,
+   "dur": 10.0,
+   "text": "a lot of different softwares are getting gosh and splat integration and it's becoming a",
+   "label": "2:00:38"
+  },
+  {
+   "start": 7248.0,
+   "dur": 8.0,
+   "text": "lot easier to relight them to uh tweak the color and whatnot and to use them a bit more cuz right now like this",
+   "label": "2:00:48"
+  },
+  {
+   "start": 7256.0,
+   "dur": 8.0,
+   "text": "is this is kind of just like a glorified viewer. I'm just viewing this in a unique way. Kind of like makes it look like a helicopter. Um, but Sodamonte was",
+   "label": "2:00:56"
+  },
+  {
+   "start": 7264.0,
+   "dur": 8.0,
+   "text": "pulling stuff up in Houdini and uh doing like bunch of simulations on it because it's just a bunch of points at the end",
+   "label": "2:01:04"
+  },
+  {
+   "start": 7272.0,
+   "dur": 4.0,
+   "text": "of the day. So, there's a lot of cool stuff you can do with it. Absolutely.",
+   "label": "2:01:12"
+  },
+  {
+   "start": 7276.0,
+   "dur": 9.0,
+   "text": "Um, and yeah, in the course uh in my action VFX course, I show you how I'm making this in Unreal. Um, I I show you",
+   "label": "2:01:16"
+  },
+  {
+   "start": 7285.0,
+   "dur": 7.0,
+   "text": "how I make like a looping infinite room in After Effects. And I show you how to",
+   "label": "2:01:25"
+  },
+  {
+   "start": 7292.0,
+   "dur": 7.0,
+   "text": "relight them in Nuke [music] as well. So yeah, lots of lots of cool stuff.",
+   "label": "2:01:32"
+  },
+  {
+   "start": 7299.0,
+   "dur": 8.0,
+   "text": "All right. You want to see the sky? Let's see.",
+   "label": "2:01:39"
+  },
+  {
+   "start": 7307.0,
+   "dur": 6.0,
+   "text": "Whoa. It looks crazy.",
+   "label": "2:01:47"
+  },
+  {
+   "start": 7313.0,
+   "dur": 5.0,
+   "text": "Wild. Let's hide this. Let's look at another one.",
+   "label": "2:01:53"
+  },
+  {
+   "start": 7318.0,
+   "dur": 18.0,
+   "text": "Let's see. Why is this",
+   "label": "2:01:58"
+  },
+  {
+   "start": 7336.0,
+   "dur": 15.0,
+   "text": "that should be Let's see if I pull this out. Let's pull another one of these guys out.",
+   "label": "2:02:16"
+  },
+  {
+   "start": 7351.0,
+   "dur": 9.0,
+   "text": "Sweet. Whoa.",
+   "label": "2:02:31"
+  },
+  {
+   "start": 7360.0,
+   "dur": 5.0,
+   "text": "Whoa.",
+   "label": "2:02:40"
+  },
+  {
+   "start": 7365.0,
+   "dur": 8.0,
+   "text": "What's happening? I think I'm in some crazy like I don't know why the viewer is being so weird.",
+   "label": "2:02:45"
+  },
+  {
+   "start": 7373.0,
+   "dur": 6.0,
+   "text": "But yeah, we got this guy. It's way up there.",
+   "label": "2:02:53"
+  },
+  {
+   "start": 7379.0,
+   "dur": 13.0,
+   "text": "Oh, maybe it's chugging because I have like 18 programs open. That's probably why. [laughter]",
+   "label": "2:02:59"
+  },
+  {
+   "start": 7392.0,
+   "dur": 7.0,
+   "text": "All right. At times when I made a splat, it would not start level and I would have to translate it after the fact. Is there something you need to do every",
+   "label": "2:03:12"
+  },
+  {
+   "start": 7399.0,
+   "dur": 6.0,
+   "text": "time? Every uh every time or is there a way to start level? So that's why I use",
+   "label": "2:03:19"
+  },
+  {
+   "start": 7405.0,
+   "dur": 8.0,
+   "text": "reality scan to uh align my images is because in reality scan",
+   "label": "2:03:25"
+  },
+  {
+   "start": 7413.0,
+   "dur": 4.0,
+   "text": "once it aligns, you see how it's like off center here?",
+   "label": "2:03:33"
+  },
+  {
+   "start": 7417.0,
+   "dur": 8.0,
+   "text": "Well, what you got to do is you got to go to tools, set ground plane, and you can just align it",
+   "label": "2:03:37"
+  },
+  {
+   "start": 7425.0,
+   "dur": 6.0,
+   "text": "and figure out where you want the the origin to be.",
+   "label": "2:03:45"
+  },
+  {
+   "start": 7431.0,
+   "dur": 8.0,
+   "text": "And uh that's why I'm also using reality scan to set the scale of this thing so that when",
+   "label": "2:03:51"
+  },
+  {
+   "start": 7439.0,
+   "dur": 10.0,
+   "text": "I bring it into postshot it uh it's all nice and nice and neat and aligned properly.",
+   "label": "2:03:59"
+  },
+  {
+   "start": 7449.0,
+   "dur": 8.0,
+   "text": "But yeah, if you were to just process [music] and and stitch your images or not process, but if you were to align your cameras",
+   "label": "2:04:09"
+  },
+  {
+   "start": 7457.0,
+   "dur": 12.0,
+   "text": "in post shot, yeah, they'll come in sideways and weird and I just don't do that.",
+   "label": "2:04:17"
+  },
+  {
+   "start": 7469.0,
+   "dur": 11.0,
+   "text": "But um yeah, I' I'd go to Super Splat as well. Let's check out Let's check out Super Splat really quick.",
+   "label": "2:04:29"
+  },
+  {
+   "start": 7480.0,
+   "dur": 4.0,
+   "text": "Super splat.",
+   "label": "2:04:40"
+  },
+  {
+   "start": 7484.0,
+   "dur": 5.0,
+   "text": "So, you can come here and you can check out everyone's everyone's splats.",
+   "label": "2:04:44"
+  },
+  {
+   "start": 7489.0,
+   "dur": 12.0,
+   "text": "Someone's doing like a 3D render, right? You can you can turn your renders into splats and have it be a fun viewer for people.",
+   "label": "2:04:49"
+  },
+  {
+   "start": 7501.0,
+   "dur": 11.0,
+   "text": "Um, let's see. I got some here. Here. Let's go and see what we got.",
+   "label": "2:05:01"
+  },
+  {
+   "start": 7512.0,
+   "dur": 5.0,
+   "text": "Oh, yeah. Here's one. I'll show you the rest of the ones I did. Portugal.",
+   "label": "2:05:12"
+  },
+  {
+   "start": 7517.0,
+   "dur": 2.0,
+   "text": "[music]",
+   "label": "2:05:17"
+  },
+  {
+   "start": 7519.0,
+   "dur": 9.0,
+   "text": "But we have this guy, right? And I left all the all of the little splats down at the bottom because,",
+   "label": "2:05:19"
+  },
+  {
+   "start": 7528.0,
+   "dur": 6.0,
+   "text": "you know, [music] that's how you're getting your reflection. Without these ones down here, you don't get that reflection.",
+   "label": "2:05:28"
+  },
+  {
+   "start": 7534.0,
+   "dur": 4.0,
+   "text": "So, I leave that stuff.",
+   "label": "2:05:34"
+  },
+  {
+   "start": 7538.0,
+   "dur": 9.0,
+   "text": "But yeah, we got some cool uh some cool splats. Let me show you everything. And this is all downloadable. You guys can download these if you want",
+   "label": "2:05:38"
+  },
+  {
+   "start": 7547.0,
+   "dur": 8.0,
+   "text": "here on Super Splat. And I'm going to throw a bunch of others up on here as well. But let me show you the rest of the Portugal splats and then uh I can",
+   "label": "2:05:47"
+  },
+  {
+   "start": 7555.0,
+   "dur": 5.0,
+   "text": "answer any more questions and we'll probably call it.",
+   "label": "2:05:55"
+  },
+  {
+   "start": 7560.0,
+   "dur": 7.0,
+   "text": "[music] So yeah, we got this one. It's like a little It's called a sistern. I learned it's a pumping station. It pumps",
+   "label": "2:06:00"
+  },
+  {
+   "start": 7567.0,
+   "dur": 13.0,
+   "text": "water from here all the way up to the palace up on the hill, which you can't see from here.",
+   "label": "2:06:07"
+  },
+  {
+   "start": 7580.0,
+   "dur": 8.0,
+   "text": "Uh, let's do I hadn't trained the trash can yet. I",
+   "label": "2:06:20"
+  },
+  {
+   "start": 7588.0,
+   "dur": 10.0,
+   "text": "hadn't trained the lake yet. We got the old door.",
+   "label": "2:06:28"
+  },
+  {
+   "start": 7598.0,
+   "dur": 4.0,
+   "text": "Yeah, I got a fun old door.",
+   "label": "2:06:38"
+  },
+  {
+   "start": 7602.0,
+   "dur": 7.0,
+   "text": "You see like with splats, it really captures thin stuff like these wires so well. If",
+   "label": "2:06:42"
+  },
+  {
+   "start": 7609.0,
+   "dur": 8.0,
+   "text": "this was photoggramometry, this would just be broken up piece of dried noodle or something, you know?",
+   "label": "2:06:49"
+  },
+  {
+   "start": 7617.0,
+   "dur": 9.0,
+   "text": "But you can really see it when we uh grab like the filter view and and get the depth going. You can see",
+   "label": "2:06:57"
+  },
+  {
+   "start": 7626.0,
+   "dur": 6.0,
+   "text": "there it is. You see it's real it's real nice.",
+   "label": "2:07:06"
+  },
+  {
+   "start": 7632.0,
+   "dur": 8.0,
+   "text": "Wraps around the door right here. Right in the middle right there. Pretty cool.",
+   "label": "2:07:12"
+  },
+  {
+   "start": 7640.0,
+   "dur": 3.0,
+   "text": "What else we got?",
+   "label": "2:07:20"
+  },
+  {
+   "start": 7643.0,
+   "dur": 19.0,
+   "text": "Hadn't done the carving yet. The ship relief. I think we've done.",
+   "label": "2:07:23"
+  },
+  {
+   "start": 7662.0,
+   "dur": 5.0,
+   "text": "[music]",
+   "label": "2:07:42"
+  },
+  {
+   "start": 7667.0,
+   "dur": 5.0,
+   "text": "Oh goodness. Come on.",
+   "label": "2:07:47"
+  },
+  {
+   "start": 7672.0,
+   "dur": 8.0,
+   "text": "Yeah. got this like nice little wood ship relief. And I can turn these into uh into scans as well.",
+   "label": "2:07:52"
+  },
+  {
+   "start": 7680.0,
+   "dur": 9.0,
+   "text": "And I will cuz it's delit. It's overcast. It's a nice little asset. Nice little quick asset right here.",
+   "label": "2:08:00"
+  },
+  {
+   "start": 7689.0,
+   "dur": 8.0,
+   "text": "You can see all my cameras, right?",
+   "label": "2:08:09"
+  },
+  {
+   "start": 7697.0,
+   "dur": 14.0,
+   "text": "Just a lot of grid technique, stereop pair technique all up and down this whole thing to make sure we have consistent resolution across the board.",
+   "label": "2:08:17"
+  },
+  {
+   "start": 7711.0,
+   "dur": 12.0,
+   "text": "What else do we got? We got the bench, the tile wall we saw. Oh, I like this one. This tomb is cool.",
+   "label": "2:08:31"
+  },
+  {
+   "start": 7723.0,
+   "dur": 11.0,
+   "text": "And yeah, I would do my filtering after it's done being trained cuz yeah, it will come back if uh you keep training.",
+   "label": "2:08:43"
+  },
+  {
+   "start": 7734.0,
+   "dur": 9.0,
+   "text": "See, look how good of a job it did on this wire here. So cool.",
+   "label": "2:08:54"
+  },
+  {
+   "start": 7743.0,
+   "dur": 11.0,
+   "text": "Yeah, you can see again see the cameras this process.",
+   "label": "2:09:03"
+  },
+  {
+   "start": 7754.0,
+   "dur": 2.0,
+   "text": "Yep.",
+   "label": "2:09:14"
+  },
+  {
+   "start": 7756.0,
+   "dur": 10.0,
+   "text": "Nice and consistent. Nice even distribution of cameras so that the the the resolution is consistent.",
+   "label": "2:09:16"
+  },
+  {
+   "start": 7766.0,
+   "dur": 17.0,
+   "text": "Oh, that's how you turn off the grid. It's on the left. Here we go. Okay. Nice.",
+   "label": "2:09:26"
+  },
+  {
+   "start": 7783.0,
+   "dur": 9.0,
+   "text": "Sweet.",
+   "label": "2:09:43"
+  },
+  {
+   "start": 7792.0,
+   "dur": 9.0,
+   "text": "Oh my god, Daffy. Wow, it's been Oh, it's been years. What's up, dude? Hey, man. We're messing around with some",
+   "label": "2:09:52"
+  },
+  {
+   "start": 7801.0,
+   "dur": 5.0,
+   "text": "splats today, man.",
+   "label": "2:10:01"
+  },
+  {
+   "start": 7806.0,
+   "dur": 7.0,
+   "text": "Patty, what's up? Hope you're well, man.",
+   "label": "2:10:06"
+  },
+  {
+   "start": 7813.0,
+   "dur": 13.0,
+   "text": "What other ones do I have? Uh h",
+   "label": "2:10:13"
+  },
+  {
+   "start": 7826.0,
+   "dur": 4.0,
+   "text": "yeah yeah you saw the statue tombstone.",
+   "label": "2:10:26"
+  },
+  {
+   "start": 7830.0,
+   "dur": 12.0,
+   "text": "Maybe we can do this ornate stone carving. We'll just do this one fresh and I'll answer any more questions while it trains.",
+   "label": "2:10:30"
+  },
+  {
+   "start": 7842.0,
+   "dur": 6.0,
+   "text": "This thing is cool. All right, I'll drag the process folder in.",
+   "label": "2:10:42"
+  },
+  {
+   "start": 7848.0,
+   "dur": 9.0,
+   "text": "Uh, this is all good. Let's uncheck that. We'll go 5K and import this and",
+   "label": "2:10:48"
+  },
+  {
+   "start": 7857.0,
+   "dur": 10.0,
+   "text": "store the training context. And what",
+   "label": "2:10:57"
+  },
+  {
+   "start": 7867.0,
+   "dur": 14.0,
+   "text": "what I'm so confused. Hold on.",
+   "label": "2:11:07"
+  },
+  {
+   "start": 7881.0,
+   "dur": 15.0,
+   "text": "Okay, that is odd. Let's try that again.",
+   "label": "2:11:21"
+  },
+  {
+   "start": 7896.0,
+   "dur": 2.0,
+   "text": "What?",
+   "label": "2:11:36"
+  },
+  {
+   "start": 7898.0,
+   "dur": 7.0,
+   "text": "Hold on. I'm okay. When in doubt, nuke it. Close it.",
+   "label": "2:11:38"
+  },
+  {
+   "start": 7905.0,
+   "dur": 15.0,
+   "text": "Everything. Close it all down.",
+   "label": "2:11:45"
+  },
+  {
+   "start": 7920.0,
+   "dur": 7.0,
+   "text": "All right, let's try that again.",
+   "label": "2:12:00"
+  },
+  {
+   "start": 7927.0,
+   "dur": 8.0,
+   "text": "Ornate stone carving process folder. Do I have like other images in here? What?",
+   "label": "2:12:07"
+  },
+  {
+   "start": 7935.0,
+   "dur": 7.0,
+   "text": "No, this is clearly this.",
+   "label": "2:12:15"
+  },
+  {
+   "start": 7942.0,
+   "dur": 17.0,
+   "text": "Unless these files are wrong, but they shouldn't be cuz they're named proper.",
+   "label": "2:12:22"
+  },
+  {
+   "start": 7959.0,
+   "dur": 3.0,
+   "text": "What?",
+   "label": "2:12:39"
+  },
+  {
+   "start": 7962.0,
+   "dur": 7.0,
+   "text": "I That's insane. These images, these",
+   "label": "2:12:42"
+  },
+  {
+   "start": 7969.0,
+   "dur": 11.0,
+   "text": "cameras here are correct. This point cloud obviously not correct.",
+   "label": "2:12:49"
+  },
+  {
+   "start": 7980.0,
+   "dur": 3.0,
+   "text": "That's insane.",
+   "label": "2:13:00"
+  },
+  {
+   "start": 7983.0,
+   "dur": 29.0,
+   "text": "I'm just going to try training it and see what happens.",
+   "label": "2:13:03"
+  },
+  {
+   "start": 8012.0,
+   "dur": 6.0,
+   "text": "What?",
+   "label": "2:13:32"
+  },
+  {
+   "start": 8018.0,
+   "dur": 7.0,
+   "text": "Guys, this is crazy. I've never seen this before.",
+   "label": "2:13:38"
+  },
+  {
+   "start": 8025.0,
+   "dur": 15.0,
+   "text": "I kind of want to see what this what this looks like. Oh man, I'm so confused.",
+   "label": "2:13:45"
+  },
+  {
+   "start": 8040.0,
+   "dur": 15.0,
+   "text": "It's like, whoa, it's all wrong.",
+   "label": "2:14:00"
+  },
+  {
+   "start": 8055.0,
+   "dur": 8.0,
+   "text": "Yeah. The only thing I can think of is I like copy pasted something into something.",
+   "label": "2:14:15"
+  },
+  {
+   "start": 8063.0,
+   "dur": 5.0,
+   "text": "Let me try. Let's do a bit of troubleshooting here.",
+   "label": "2:14:23"
+  },
+  {
+   "start": 8068.0,
+   "dur": 9.0,
+   "text": "Let's go back to reality scan and",
+   "label": "2:14:28"
+  },
+  {
+   "start": 8077.0,
+   "dur": 19.0,
+   "text": "let's open up the ornate stone carving project file.",
+   "label": "2:14:37"
+  },
+  {
+   "start": 8096.0,
+   "dur": 4.0,
+   "text": "Okay.",
+   "label": "2:14:56"
+  },
+  {
+   "start": 8100.0,
+   "dur": 10.0,
+   "text": "And um you know what? Let me try something.",
+   "label": "2:15:00"
+  },
+  {
+   "start": 8110.0,
+   "dur": 13.0,
+   "text": "Let me drag this in.",
+   "label": "2:15:10"
+  },
+  {
+   "start": 8123.0,
+   "dur": 9.0,
+   "text": "See if this works. No. Okay.",
+   "label": "2:15:23"
+  },
+  {
+   "start": 8132.0,
+   "dur": 16.0,
+   "text": "I'll go to my alignment and I'm going to make sure these files are proper, which they should be because we're getting the right cameras.",
+   "label": "2:15:32"
+  },
+  {
+   "start": 8148.0,
+   "dur": 10.0,
+   "text": "I was like, is it a folder name thing?",
+   "label": "2:15:48"
+  },
+  {
+   "start": 8158.0,
+   "dur": 8.0,
+   "text": "Let's just rename this to uh processed ornate",
+   "label": "2:15:58"
+  },
+  {
+   "start": 8166.0,
+   "dur": 5.0,
+   "text": "stone carving. So, it can't be the fold.",
+   "label": "2:16:06"
+  },
+  {
+   "start": 8171.0,
+   "dur": 26.0,
+   "text": "Oh, processed two.",
+   "label": "2:16:11"
+  },
+  {
+   "start": 8197.0,
+   "dur": 11.0,
+   "text": "H. This probably a computer restart, dude. Yeah, turn off the internet.",
+   "label": "2:16:37"
+  },
+  {
+   "start": 8208.0,
+   "dur": 4.0,
+   "text": "This is wild. Let's try another one.",
+   "label": "2:16:48"
+  },
+  {
+   "start": 8212.0,
+   "dur": 6.0,
+   "text": "Um, let's try the funky trash can.",
+   "label": "2:16:52"
+  },
+  {
+   "start": 8218.0,
+   "dur": 18.0,
+   "text": "I like this trash can.",
+   "label": "2:16:58"
+  },
+  {
+   "start": 8236.0,
+   "dur": 3.0,
+   "text": "Yeah, there we go.",
+   "label": "2:17:16"
+  },
+  {
+   "start": 8239.0,
+   "dur": 9.0,
+   "text": "This trash can is sweet. So, this is again you guys s see the circle circle method here from all the different elevations.",
+   "label": "2:17:19"
+  },
+  {
+   "start": 8248.0,
+   "dur": 18.0,
+   "text": "We'll uh store the training context and save.",
+   "label": "2:17:28"
+  },
+  {
+   "start": 8266.0,
+   "dur": 16.0,
+   "text": "and we'll start training this thing.",
+   "label": "2:17:46"
+  },
+  {
+   "start": 8282.0,
+   "dur": 14.0,
+   "text": "And we could do uh we can crop this actually. So we can take the radiance field and uh go to edit. We can make a crop box on this.",
+   "label": "2:18:02"
+  },
+  {
+   "start": 8296.0,
+   "dur": 10.0,
+   "text": "That way it's just a little bit easier to see. And if we drop the radius field down, select the crop box, we can adjust it.",
+   "label": "2:18:16"
+  },
+  {
+   "start": 8306.0,
+   "dur": 41.0,
+   "text": "Cool.",
+   "label": "2:18:26"
+  },
+  {
+   "start": 8347.0,
+   "dur": 15.0,
+   "text": "Yeah, this thing is cool. And it'll turn into a good scan, too, cuz it's pretty much delit.",
+   "label": "2:19:07"
+  },
+  {
+   "start": 8362.0,
+   "dur": 14.0,
+   "text": "And no, the internet does not is not used in training. It's all local, right? It does clean up quick. It's nice.",
+   "label": "2:19:22"
+  },
+  {
+   "start": 8376.0,
+   "dur": 6.0,
+   "text": "Yeah, if you guys have any more questions, happy to answer before we call it. We'll let this train in the meantime.",
+   "label": "2:19:36"
+  },
+  {
+   "start": 8382.0,
+   "dur": 7.0,
+   "text": "Um, so the crop box um will still train. It's just a viewer.",
+   "label": "2:19:42"
+  },
+  {
+   "start": 8389.0,
+   "dur": 7.0,
+   "text": "It's just a viewer dependent kind of thing. So, it's still training what's outside of the crop box. You can use a",
+   "label": "2:19:49"
+  },
+  {
+   "start": 8396.0,
+   "dur": 8.0,
+   "text": "region of interest and only train what's in this region of interest, but when I use this, it doesn't actually it didn't work. I don't know if it's a postshot",
+   "label": "2:19:56"
+  },
+  {
+   "start": 8404.0,
+   "dur": 9.0,
+   "text": "problem or if I'm using it wrong, but um yeah, you should be able to set the region of interest and have it train just what's inside of that.",
+   "label": "2:20:04"
+  },
+  {
+   "start": 8413.0,
+   "dur": 15.0,
+   "text": "But no, crop is um just viewer dependent. It's still training what's outside.",
+   "label": "2:20:13"
+  },
+  {
+   "start": 8428.0,
+   "dur": 8.0,
+   "text": "Yeah guys, thank you for uh checking out the god and splat workflow with me. It's pretty simple, right? Like the grand scheme of things, you know, it's the",
+   "label": "2:20:28"
+  },
+  {
+   "start": 8436.0,
+   "dur": 9.0,
+   "text": "capture part that's really difficult that takes a lot of trial and error. Um but the the technical side of it is pretty straightforward. Um and you can",
+   "label": "2:20:36"
+  },
+  {
+   "start": 8445.0,
+   "dur": 7.0,
+   "text": "do a lot of cool stuff with it after the fact. So, if if you guys want to support um support myself and the channel and",
+   "label": "2:20:45"
+  },
+  {
+   "start": 8452.0,
+   "dur": 8.0,
+   "text": "and uh some handmade art, y'all go uh go grab the course down in the description.",
+   "label": "2:20:52"
+  },
+  {
+   "start": 8460.0,
+   "dur": 7.0,
+   "text": "I spent a lot of lot of time on it, a lot of effort on the 3D reconstruction course. Um",
+   "label": "2:21:00"
+  },
+  {
+   "start": 8467.0,
+   "dur": 10.0,
+   "text": "I had a lot of fun with it, too. So, yeah, go check it out. 50 bucks off right now, at least for the next 5 days until it goes down on the 20th.",
+   "label": "2:21:07"
+  },
+  {
+   "start": 8477.0,
+   "dur": 2.0,
+   "text": "Good times.",
+   "label": "2:21:17"
+  },
+  {
+   "start": 8479.0,
+   "dur": 7.0,
+   "text": "Have I tried out Spirula Studio? I have not.",
+   "label": "2:21:19"
+  },
+  {
+   "start": 8486.0,
+   "dur": 8.0,
+   "text": "It does uh it's free postshot alternative. Well, again, Postshot is free, but it does have a paid version.",
+   "label": "2:21:26"
+  },
+  {
+   "start": 8494.0,
+   "dur": 7.0,
+   "text": "Um it also does video in 3DGS out. Yep. So, yeah. Post shot, same",
+   "label": "2:21:34"
+  },
+  {
+   "start": 8501.0,
+   "dur": 4.0,
+   "text": "thing. You can drop a video, you drop a video in.",
+   "label": "2:21:41"
+  },
+  {
+   "start": 8505.0,
+   "dur": 8.0,
+   "text": "um and export the thing. But no, I have not tried Spirula. I will write it down and check it out though. There's so many",
+   "label": "2:21:45"
+  },
+  {
+   "start": 8513.0,
+   "dur": 9.0,
+   "text": "programs now. So many AI tools and everything. I I just I can't keep track of them all. There's too many.",
+   "label": "2:21:53"
+  },
+  {
+   "start": 8522.0,
+   "dur": 14.0,
+   "text": "Too many.",
+   "label": "2:22:02"
+  },
+  {
+   "start": 8536.0,
+   "dur": 6.0,
+   "text": "Absolutely, my friend. Absolutely.",
+   "label": "2:22:16"
+  },
+  {
+   "start": 8542.0,
+   "dur": 9.0,
+   "text": "Um, but uh what do I got going on? So, I came back from Portugal very inspired.",
+   "label": "2:22:22"
+  },
+  {
+   "start": 8551.0,
+   "dur": 9.0,
+   "text": "Um, I taught a audio reactive workshop there. So, I'm going to have a video coming out hopefully in the next week or two.",
+   "label": "2:22:31"
+  },
+  {
+   "start": 8560.0,
+   "dur": 9.0,
+   "text": "Um, talking about how to make anything motion detecting and make music with it, have it drive",
+   "label": "2:22:40"
+  },
+  {
+   "start": 8569.0,
+   "dur": 9.0,
+   "text": "ambient music. So, it's going to be generative ambient music based off of motion detected visuals. Um, so I'm very excited to show you guys that. Um, I'm",
+   "label": "2:22:49"
+  },
+  {
+   "start": 8578.0,
+   "dur": 7.0,
+   "text": "going to do a video with my buddy David Mallure on how to make cozy game",
+   "label": "2:22:58"
+  },
+  {
+   "start": 8585.0,
+   "dur": 9.0,
+   "text": "characters. Um, in the in the vein of like uh uh was it Poptopia or um Animal",
+   "label": "2:23:05"
+  },
+  {
+   "start": 8594.0,
+   "dur": 9.0,
+   "text": "Crossing? That that type of vibe. We're gonna do a character design video with David Mallure. And then",
+   "label": "2:23:14"
+  },
+  {
+   "start": 8603.0,
+   "dur": 7.0,
+   "text": "uh with the two buddies that I met, Josh and um Ricardo over at THU in Portugal, we're going to do a whole breakdown on",
+   "label": "2:23:23"
+  },
+  {
+   "start": 8610.0,
+   "dur": 9.0,
+   "text": "how to make uh industry quality digital doubles. They're going to recreate me in 3D and we'll walk you guys through that",
+   "label": "2:23:30"
+  },
+  {
+   "start": 8619.0,
+   "dur": 11.0,
+   "text": "process. So hopefully the [music] all that stuff is going to come out uh by the end of the year, starting with the uh motion detected visuals to make ambient music with.",
+   "label": "2:23:39"
+  },
+  {
+   "start": 8630.0,
+   "dur": 11.0,
+   "text": "But uh I'm excited, guys. I'm excited to make stuff. I'm having fun. And uh I'm going be scanning a lot of stuff, processing a lot of scans.",
+   "label": "2:23:50"
+  },
+  {
+   "start": 8641.0,
+   "dur": 8.0,
+   "text": "Uh I'm going to drop all of the sc all the Portugal scans and splats on my Patreon. And um it's been a minute since",
+   "label": "2:24:01"
+  },
+  {
+   "start": 8649.0,
+   "dur": 9.0,
+   "text": "I posted there. So, I'm going to do a little big a a little big I'm going to drop all of the scans and splats from the trip there for you guys. And",
+   "label": "2:24:09"
+  },
+  {
+   "start": 8658.0,
+   "dur": 12.0,
+   "text": "there'll be some on Super Splat if you guys want to check out the stuff on Super Splat as far as the the Gaj and Splats go. There'll be a few up there to download as well.",
+   "label": "2:24:18"
+  },
+  {
+   "start": 8670.0,
+   "dur": 15.0,
+   "text": "Uh, no. I stream on a separate computer, the Rat Nest, and all the work is done on my main computer, the Puget Systems computer.",
+   "label": "2:24:30"
+  },
+  {
+   "start": 8685.0,
+   "dur": 1.0,
+   "text": "[laughter]",
+   "label": "2:24:45"
+  },
+  {
+   "start": 8686.0,
+   "dur": 4.0,
+   "text": "Oh, man. Crazy times, guys. Crazy times.",
+   "label": "2:24:46"
+  },
+  {
+   "start": 8690.0,
+   "dur": 9.0,
+   "text": "Yeah, the AI outbreak. Goodness. It's terrifying. It's honestly terrifying. I don't like it. I",
+   "label": "2:24:50"
+  },
+  {
+   "start": 8699.0,
+   "dur": 6.0,
+   "text": "Yeah, I don't know. I don't want to go on an AI rant. There's enough people doing that, but I am 100% against it.",
+   "label": "2:24:59"
+  },
+  {
+   "start": 8705.0,
+   "dur": 4.0,
+   "text": "Uh, I hate it, don't like it, don't use it.",
+   "label": "2:25:05"
+  },
+  {
+   "start": 8709.0,
+   "dur": 7.0,
+   "text": "I don't I don't know if Gajin Splats is as close as I come to using it. I mean, I I ask chat GBT some questions",
+   "label": "2:25:09"
+  },
+  {
+   "start": 8716.0,
+   "dur": 8.0,
+   "text": "sometimes, but yeah, the amount of emails I get asking me like, \"This is",
+   "label": "2:25:16"
+  },
+  {
+   "start": 8724.0,
+   "dur": 5.0,
+   "text": "quaffle from Quobi AI.",
+   "label": "2:25:24"
+  },
+  {
+   "start": 8729.0,
+   "dur": 14.0,
+   "text": "Will you use our our software on your channel?\" No, I will not. I will not. I don't want to. I don't like it. I'm against it 100%.",
+   "label": "2:25:29"
+  },
+  {
+   "start": 8743.0,
+   "dur": 5.0,
+   "text": "Um, yeah. I think it's unethical. I don't vibe with it.",
+   "label": "2:25:43"
+  },
+  {
+   "start": 8748.0,
+   "dur": 9.0,
+   "text": "And um, I'm happy creating how I create without it. I know a lot of people disagree, but that's Yeah, I don't know.",
+   "label": "2:25:48"
+  },
+  {
+   "start": 8757.0,
+   "dur": 5.0,
+   "text": "That's how I feel on it. It's touchy and it's tricky.",
+   "label": "2:25:57"
+  },
+  {
+   "start": 8762.0,
+   "dur": 8.0,
+   "text": "And yes, I have Postshot paid. Yes, I bought it to unlock full resolution, my friend.",
+   "label": "2:26:02"
+  },
+  {
+   "start": 8770.0,
+   "dur": 6.0,
+   "text": "Ah, the free version doesn't allow you to export radiance fields. You can only train the splat. Good to know. Good to know. All right.",
+   "label": "2:26:10"
+  },
+  {
+   "start": 8776.0,
+   "dur": 8.0,
+   "text": "Yeah, man.",
+   "label": "2:26:16"
+  },
+  {
+   "start": 8784.0,
+   "dur": 6.0,
+   "text": "But yeah, guys. Um, have fun out there",
+   "label": "2:26:24"
+  },
+  {
+   "start": 8790.0,
+   "dur": null,
+   "text": "and uh stay safe, stay creative, and I'll see you guys very soon. Catch you later, guys. Peace.",
+   "label": "2:26:30"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-06T05:40:33+00:00"
+}
