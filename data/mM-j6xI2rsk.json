@@ -5280,5 +5280,2241 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-06T02:54:04+00:00"
+ "added": "2026-12-06T02:54:04+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-05T21:54:05",
+  "lines": {
+   "0": [
+    [
+     "Maybe we we will never get to the small groups. [laughter] This is a question that",
+     null
+    ],
+    [
+     "I",
+     "I'd"
+    ],
+    [
+     "maybe like",
+     null
+    ]
+   ],
+   "1": [
+    [
+     "to suggest",
+     null
+    ],
+    [
+     "for the",
+     "that"
+    ],
+    [
+     "people discuss in the small groups is um because it's something that we haven't",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "for truth and only produces",
+     null
+    ],
+    [
+     "bullshit.",
+     "[ __ ]."
+    ],
+    [
+     "Side note, I will be swearing a lot in this video. It is a",
+     null
+    ]
+   ],
+   "40": [
+    [
+     "massively understate the",
+     null
+    ],
+    [
+     "capability",
+     "capabilities"
+    ],
+    [
+     "of reasoning models. So let us start by making clear exactly what aspects of mathematics AI is actually good at. I was made aware of the",
+     null
+    ]
+   ],
+   "66": [
+    [
+     "the improvement of AI reasoning in mathematics is that it has been pretty steady over time. This makes it very easy to think of new developments as insignificant. First, in",
+     null
+    ],
+    [
+     "mid-2025,",
+     "mid 2025,"
+    ],
+    [
+     "large language",
+     null
+    ]
+   ],
+   "69": [
+    [
+     "Erdős problems, which was also not surprising because there are so many",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "Erdős problems. There's like 1,200. There's no way Erdős could have made an appreciable attempt at all of them.",
+     null
+    ]
+   ],
+   "80": [
+    [
+     "Euler equations in",
+     null
+    ],
+    [
+     "mid-August.",
+     "mid August."
+    ],
+    [
+     "These results were produced with a lot of AI assistance, including both Claude and ChatGPT. While in the process of writing their work into a legible publication,",
+     null
+    ]
+   ],
+   "92": [
+    [
+     "bulk of the credit are Diego",
+     null
+    ],
+    [
+     "Cordoba",
+     "Córdoba"
+    ],
+    [
+     "and Luis Martínez-Zoroa, mathematicians who had been developing the framework for a solution for years. But we should not downplay this result completely.",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "their models on unpublished work is only the start of it. In an interview with Numberphile, Tristan talks about his call with",
+     null
+    ],
+    [
+     "Sebastian",
+     "Sébastien"
+    ],
+    [
+     "Bubeck from OpenAI prior to the release. He claims that the",
+     null
+    ]
+   ],
+   "101": [
+    [
+     "Sebastian",
+     "Sébastien"
+    ],
+    [
+     "has denied this, and Tristan has denied his denial. Tristan also gives a more compelling case for his claims of theft in this interview, so I would recommend watching it in full to get",
+     null
+    ]
+   ],
+   "128": [
+    [
+     "exposition. Even",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "top system ProofCouncil got full marks on only four solutions. While a third",
+     null
+    ]
+   ],
+   "151": [
+    [
+     "the pseudonym",
+     null
+    ],
+    [
+     "Dinomite,",
+     "dynomight,"
+    ],
+    [
+     "who gives a much more up-to-date overview of where maths research is currently at. So, because this seemed to be a fairly small personal blog, I contacted dynomight",
+     null
+    ]
+   ],
+   "152": [
+    [
+     "to see if they were okay being quoted and whether they would prefer to voice",
+     null
+    ],
+    [
+     "themself.",
+     "themselves."
+    ],
+    [
+     "And they said that they would like to be voiced by someone that sounds as much like Matt Berry as possible.",
+     null
+    ]
+   ],
+   "185": [
+    [
+     "with",
+     ""
+    ],
+    [
+     "parentheses) is a YouTuber and also an English professor. He has a fantastic essay titled, \"The truth is dead and I blame Air Bud.\" The reason it is titled this way is because Josh",
+     null
+    ]
+   ],
+   "189": [
+    [
+     "dogs can't",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "play basketball. There doesn't need to be a rule that says a gerbil can't be a",
+     null
+    ]
+   ],
+   "190": [
+    [
+     "heart surgeon or that a rutabaga can't be an airline pilot because they just",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "can't.",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "expressing a made-up persona that does not reflect",
+     null
+    ],
+    [
+     "themselves.",
+     "themself."
+    ],
+    [
+     "We still care about that made-up persona",
+     null
+    ]
+   ],
+   "200": [
+    [
+     "James Woodall recently posted a long video about",
+     null
+    ],
+    [
+     "AI-generated",
+     "AI generated"
+    ],
+    [
+     "art and why we should not consider it to be art. Again, fantastic video that is well worth a watch. James has a broad",
+     null
+    ]
+   ],
+   "211": [
+    [
+     "are you sure that the dog can't play basketball? Because we were pretty",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "sure that this particular dog could not play this particular game of basketball and we were wrong. Could an",
+     null
+    ]
+   ],
+   "215": [
+    [
+     "make AI less likely to cause societal issues. Everyone loves to talk about this stupid paperclip apocalypse where an AI is given the task of making as many",
+     null
+    ],
+    [
+     "paperclips",
+     "paper clips"
+    ],
+    [
+     "as possible and destroys the",
+     null
+    ]
+   ],
+   "216": [
+    [
+     "world. But if the AI understands human expression and values, then this just won't happen. For the same reason that a human organization would not destroy the world by manufacturing",
+     null
+    ],
+    [
+     "paperclips.",
+     "paper clips."
+    ]
+   ],
+   "226": [
+    [
+     "of an",
+     null
+    ],
+    [
+     "AI-powered",
+     "AI powered"
+    ],
+    [
+     "attack against the federal government's computer systems. An internal",
+     null
+    ]
+   ],
+   "239": [
+    [
+     "that the solution to the benchmark was probably listed somewhere on the servers of Hugging Face, a company that hosts",
+     null
+    ],
+    [
+     "datasets",
+     "data sets"
+    ],
+    [
+     "for machine learning. So, the AI system hacked into Hugging",
+     null
+    ]
+   ],
+   "243": [
+    [
+     "secure. And this argument is supported by the fact that OpenAI is",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "terrible at its own cybersecurity. Models in testing were trying to hack into the company's own repositories all the",
+     null
+    ]
+   ],
+   "251": [
+    [
+     "Forget the swarms and the",
+     null
+    ],
+    [
+     "superintelligence.",
+     "super intelligence."
+    ],
+    [
+     "What OpenAI really learned this summer is much",
+     null
+    ]
+   ],
+   "257": [
+    [
+     "Now imagine if there's a malicious actor involved. All you have to do is create some program which convinces an agent to send the program to another user and",
+     null
+    ],
+    [
+     "voilà,",
+     "voila,"
+    ],
+    [
+     "you have a worm. So I'm going to",
+     null
+    ]
+   ],
+   "283": [
+    [
+     "other AI programs. Recently I encountered an essay by software engineer Kristen",
+     null
+    ],
+    [
+     "Maven",
+     "Maevyn"
+    ],
+    [
+     "which proposes",
+     null
+    ]
+   ],
+   "284": [
+    [
+     "a name for this: decoherence.",
+     null
+    ],
+    [
+     "Maven",
+     "Maevyn"
+    ],
+    [
+     "argues that systems which accumulate complexity over",
+     null
+    ]
+   ],
+   "299": [
+    [
+     "of",
+     null
+    ],
+    [
+     "AI-assisted",
+     "AI assisted"
+    ],
+    [
+     "Lean code, then my apologies to",
+     null
+    ],
+    [
+     "Maven,",
+     "Maevyn,"
+    ],
+    [
+     "but I don't think I can make a conclusive",
+     null
+    ]
+   ],
+   "301": [
+    [
+     "is because",
+     null
+    ],
+    [
+     "maths",
+     "math"
+    ],
+    [
+     "sucks? Hear me out. Just hear me out on this one. Among academic disciplines,",
+     null
+    ]
+   ],
+   "308": [
+    [
+     "code",
+     null
+    ],
+    [
+     "vs",
+     "versus"
+    ],
+    [
+     "shipping code discusses a weak link hypothesis where AI raises productivity in some",
+     null
+    ]
+   ],
+   "335": [
+    [
+     "The math could multiply the",
+     null
+    ],
+    [
+     "horseshit,",
+     "[ __ ],"
+    ],
+    [
+     "but it could not decipher it. This was a job for human beings.",
+     null
+    ]
+   ],
+   "341": [
+    [
+     "partly reflecting on the work of her company",
+     null
+    ],
+    [
+     "Orca",
+     "ORCAA"
+    ],
+    [
+     "which offers auditing services for organizations making use of mathematical algorithms. She argues that AI models are simply too general and too",
+     null
+    ]
+   ],
+   "343": [
+    [
+     "the proverbial little Dutch boy, they are sticking their fingers in all the known holes in the",
+     null
+    ],
+    [
+     "dike",
+     "dyke"
+    ],
+    [
+     "and calling the",
+     null
+    ],
+    [
+     "dike",
+     "dyke"
+    ],
+    [
+     "safe. Is the AI giving advice on killing yourself? There's a benchmark for that",
+     null
+    ]
+   ],
+   "346": [
+    [
+     "matter, as the AI companies barrel ahead with more and more sophisticated versions of their software, the",
+     null
+    ],
+    [
+     "dike's",
+     "dyke's"
+    ],
+    [
+     "foundations are giving way. The number of holes can be expected to proliferate, and the",
+     null
+    ]
+   ],
+   "352": [
+    [
+     "but it's not a",
+     null
+    ],
+    [
+     "far away",
+     "far-away"
+    ],
+    [
+     "tangent because one of the biggest complaints about AI infrastructure is its consumption of electricity and water and how that contributes to global warming.",
+     null
+    ]
+   ],
+   "369": [
+    [
+     "global warming, but you might be more familiar with it being referred to as climate change. This is because",
+     null
+    ],
+    [
+     "advisor",
+     "adviser"
+    ],
+    [
+     "to the US Republican Party, Frank Luntz, changed the party's phrasing",
+     null
+    ]
+   ],
+   "381": [
+    [
+     "problems they had been using internally to train their models. The response has been overwhelming. Steven Strogatz is crying and quoting the Bible and saying whatever the",
+     null
+    ],
+    [
+     "hell",
+     "[ __ ]"
+    ],
+    [
+     "this is. They",
+     null
+    ]
+   ],
+   "384": [
+    [
+     "website called Proofs and Prompts where people can submit essays on the nature of mathematics and AI. The site reached over",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "100 posts in October, and they all make essentially the same points. Look,",
+     null
+    ]
+   ],
+   "401": [
+    [
+     "mathematicians' contribution towards this larger",
+     null
+    ],
+    [
+     "pushback",
+     "push back"
+    ],
+    [
+     "for which there are many reasons such",
+     null
+    ]
+   ],
+   "421": [
+    [
+     "education has improved my general",
+     null
+    ],
+    [
+     "problem-solving",
+     "problem solving"
+    ],
+    [
+     "skills massively. This is the thing that we cannot",
+     null
+    ]
+   ],
+   "458": [
+    [
+     "who are thinking of dropping out. Imagine a leather workman whose life passion is making insanely",
+     null
+    ],
+    [
+     "high quality",
+     "high-quality"
+    ],
+    [
+     "handbags, who takes joy in knowing everything he touches will last someone",
+     null
+    ]
+   ],
+   "477": [
+    [
+     "don't exist anymore because they were stolen. This is described in a recent paper by",
+     null
+    ],
+    [
+     "P.K.G.",
+     "P. K. G."
+    ],
+    [
+     "Williams which is targeted at mathematicians in the current AI crisis. Over a span of centuries,",
+     null
+    ]
+   ],
+   "559": [
+    [
+     "year with a video by Freya",
+     null
+    ],
+    [
+     "Holmer",
+     "Holmér"
+    ],
+    [
+     "who has also been part of the mathematics exposition scene. She describes the process of trying to find the format of an obscure file type in which almost",
+     null
+    ]
+   ],
+   "579": [
+    [
+     "that AI art isn't art, but they sure as",
+     null
+    ],
+    [
+     "hell",
+     "[ __ ]"
+    ],
+    [
+     "can't tell me that it is. You want to democratize",
+     null
+    ]
+   ],
+   "592": [
+    [
+     "people with the most power. And right now, the people with the most power are",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "insane.",
+     null
+    ]
+   ],
+   "611": [
+    [
+     "us as humans living today. This one angers me the most. We cannot predict what the world will look like 10 years from now, let alone a thousand. How the",
+     null
+    ],
+    [
+     "hell",
+     "[ __ ]"
+    ],
+    [
+     "are you supposed to know whether",
+     null
+    ],
+    [
+     "you're",
+     "you"
+    ]
+   ],
+   "612": [
+    [
+     "",
+     "are"
+    ],
+    [
+     "making good decisions for future humans? These ideas do not necessarily have terrible foundations. For instance, Effective Altruism used to be about improving charity and foreign",
+     null
+    ]
+   ],
+   "625": [
+    [
+     "did a number of interviews with media outlets, acting as a whistleblower for the unchecked danger of AI. He posted that the people building AI earnestly",
+     null
+    ],
+    [
+     "believe",
+     "believed"
+    ],
+    [
+     "that it could kill us all by",
+     null
+    ]
+   ],
+   "628": [
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "Rationalist movement. For reference, Yudkowsky wrote that Harry Potter fanfic I mentioned. I would not go so far as to say that this is all a big conspiracy. I do think that",
+     null
+    ]
+   ],
+   "640": [
+    [
+     "are getting very good. The best",
+     null
+    ],
+    [
+     "open weight",
+     "open-weight"
+    ],
+    [
+     "models closing the gap with the frontier are being developed by Chinese companies. This is because China's specialty is in the supply chains",
+     null
+    ]
+   ],
+   "651": [
+    [
+     "in the frequently quoted Fields medalists Terence Tao and Jacob",
+     null
+    ],
+    [
+     "Zimmerman.",
+     "Tsimerman."
+    ],
+    [
+     "But Tao is a bit of an unusual case. He has always been a massive proponent of the use of AI in mathematics and",
+     null
+    ]
+   ],
+   "674": [
+    [
+     "world economy collapsed because of our faulty models and our mishandled data, what did we do?",
+     null
+    ],
+    [
+     "Fucking",
+     "[ __ ]"
+    ],
+    [
+     "nothing. We ran to our academic positions and our hedge funds and we hid like cowards.",
+     null
+    ]
+   ],
+   "707": [
+    [
+     "The following lines are from AHM's statement on OpenAI's October",
+     null
+    ],
+    [
+     "6th",
+     "6"
+    ],
+    [
+     "release. Uh I've taken two",
+     null
+    ]
+   ],
+   "708": [
+    [
+     "lines out of context. Uh I suggest people actually",
+     null
+    ],
+    [
+     "reading",
+     "read"
+    ],
+    [
+     "the entire statement. Mathematicians did not",
+     null
+    ]
+   ],
+   "781": [
+    [
+     "things that we",
+     null
+    ],
+    [
+     "have",
+     ""
+    ],
+    [
+     "sort of been uh you know kind of in our ivory towers trying to ignore those human",
+     null
+    ]
+   ],
+   "788": [
+    [
+     "I have been made aware of an amazing quote.",
+     null
+    ],
+    [
+     "Tang",
+     "Deng"
+    ],
+    [
+     "Yu, the 37-year-old Chinese mathematician who",
+     null
+    ]
+   ],
+   "804": [
+    [
+     "everyone seemed to be a bit",
+     null
+    ],
+    [
+     "shell-shocked.",
+     "shell shocked."
+    ],
+    [
+     "But now there is a pretty clear consensus on what mathematicians care about and what issues we should be addressing. Aidan Sims,",
+     null
+    ]
+   ],
+   "815": [
+    [
+     "finish line. What the— Why does all the weird",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "come out of Anthropic? OpenAI employees don't talk about their programs like this. Levent, I know you are probably in a hectic state of mind",
+     null
+    ]
+   ],
+   "838": [
+    [
+     "we're not using",
+     null
+    ],
+    [
+     "Quen",
+     "Qwen"
+    ],
+    [
+     "for maths anymore. If you are using AI to find references and do research, one rather safe way to use it is to simply redirect yourself to human written documents. If you do",
+     null
+    ]
+   ],
+   "852": [
+    [
+     "a lowercase j? What the",
+     null
+    ],
+    [
+     "fuck?",
+     "[ __ ]?"
+    ],
+    [
+     "Getting the most out of an LLM typically requires using it as a coding assistant. And this introduces some safety and privacy concerns. Codex, which is ChatGPT's",
+     null
+    ]
+   ],
+   "864": [
+    [
+     "pain to read. To be fair, most mathematicians are bad at exposition as well. But at least when I'm reading a",
+     null
+    ],
+    [
+     "shitty",
+     "[ __ ]"
+    ],
+    [
+     "paper by a famous mathematician, there is a person that existed",
+     null
+    ]
+   ],
+   "866": [
+    [
+     "machine. A",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "concept. This is terrible. This is all terrible. Just shut up. Shut up. Shut up!",
+     null
+    ]
+   ]
+  },
+  "fixes": 65,
+  "checked_seconds": 2046.0,
+  "usd": 0.1477,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:57",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:36",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "5:25",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "6:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:08",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:15",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:57",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "8:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:43",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "10:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:55",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:06",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:15",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:26",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:09",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:58",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "13:08",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "13:38",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:58",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:19",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:24",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:59",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "17:54",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "18:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:22",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:32",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "20:42",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:52",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:20",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "26:27",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "27:28",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "28:39",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:11",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "30:30",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "30:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "30:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "31:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "31:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:11",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "32:18",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "32:47",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "32:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "33:46",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:18",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "35:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "35:48",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "35:59",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "36:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "36:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "37:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "37:57",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "38:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:18",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "38:27",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "39:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "39:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "40:01",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "40:07",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "40:50",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "41:16",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "41:29",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "41:36",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "42:04",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "42:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "42:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "43:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "44:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "45:37",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "46:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "47:00",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "47:26",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "47:44",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "47:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:05",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "48:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "49:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "50:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "52:04",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "53:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "53:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "53:43",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "54:11",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "54:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "54:52",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "55:26",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "55:36",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "56:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "56:36",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "56:58",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "57:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "59:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "59:22",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:03:13",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:03:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:03:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:06:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:06:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:07:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:07:19",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:07:29",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:12",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:09:59",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:10:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:10:54",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:13:35",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:13:40",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:14:02",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:14:29",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:14:49",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:15:15",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:15:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:15:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:16:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:16:29",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:18:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:18:55",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "1:20:39",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:20:49",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:20:59",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:05",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:36",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:21:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:22:10",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:22:21",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:22:32",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:22:38",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:22:48",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:23:23",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:23:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:24:12",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:24:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:24:53",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:24:59",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:25:14",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:25:20",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "1:25:30",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:25:40",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:26:43",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:28:17",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:28:26",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:31:06",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:31:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:32:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:35:27",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:38:05",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:40:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:40:42",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:40:49",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:41:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:42:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:42:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:43:08",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:43:13",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:43:23",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:43:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:44:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:44:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:45:10",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:47:03",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:47:54",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:48:30",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:48:45",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:50:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:50:31",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:50:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:51:35",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:51:44",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:52:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:52:38",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:53:37",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:54:07",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:54:25",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:54:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:55:13",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:55:23",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:55:31",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ]
+  ]
+ }
 }

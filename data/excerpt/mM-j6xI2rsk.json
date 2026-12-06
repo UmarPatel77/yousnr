@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-06T02:54:54+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "no one has found a warlike purpose for the theory of numbers",
+   "t": 53.0,
+   "line": 7
+  },
+  {
+   "text": "there are so many fucking Erdős problems",
+   "t": 585.8,
+   "line": 69
+  },
+  {
+   "text": "they effectively spent $9 million on clout",
+   "t": 928.7,
+   "line": 109
+  },
+  {
+   "text": "they often produce math slop",
+   "t": 1125.0,
+   "line": 135
+  },
+  {
+   "text": "are you sure that the dog can't play basketball?",
+   "t": 1751.0,
+   "line": 211
+  },
+  {
+   "text": "the reason AI is good at maths is because maths sucks?",
+   "t": 2536.6,
+   "line": 300
+  },
+  {
+   "text": "This aged like a croissant in a rainforest",
+   "t": 2748.4,
+   "line": 324
+  },
+  {
+   "text": "The math could multiply the horseshit, but it could not decipher it",
+   "t": 2846.0,
+   "line": 335
+  },
+  {
+   "text": "The thing we don't know how to solve is politics",
+   "t": 3187.9,
+   "line": 375
+  },
+  {
+   "text": "Knowledge is institutional",
+   "t": 4277.2,
+   "line": 518
+  },
+  {
+   "text": "AI as the trillion dollar zombie",
+   "t": 6636.6,
+   "line": 830
+  }
+ ],
+ "cost": 0.08464,
+ "dropped": 5
+}
