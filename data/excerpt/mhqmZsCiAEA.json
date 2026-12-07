@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-07T14:23:38+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "If he saves his father, we could lose daddy",
+   "t": 28.0,
+   "line": 4
+  },
+  {
+   "text": "Morales can't even say it right",
+   "t": 56.2,
+   "line": 7
+  },
+  {
+   "text": "Why are you a bad guy?",
+   "t": 64.8,
+   "line": 8
+  },
+  {
+   "text": "What heroes do is die",
+   "t": 104.2,
+   "line": 15
+  },
+  {
+   "text": "or the choice makes you",
+   "t": 113.8,
+   "line": 16
+  },
+  {
+   "text": "You're not tough. You're strong",
+   "t": 121.1,
+   "line": 17
+  },
+  {
+   "text": "You were supposed to be one of us",
+   "t": 126.0,
+   "line": 18
+  },
+  {
+   "text": "Runs in a family",
+   "t": 150.0,
+   "line": 21
+  }
+ ],
+ "cost": 0.00622,
+ "dropped": 0
+}

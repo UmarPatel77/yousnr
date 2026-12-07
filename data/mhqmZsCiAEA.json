@@ -155,5 +155,43 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-07T14:23:23+00:00"
+ "added": "2026-12-07T14:23:23+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-07T09:23:23",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 35.6,
+  "usd": 0.0026,
+  "version": 3,
+  "flagged": [
+   [
+    "0:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:48",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
