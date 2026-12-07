@@ -1,0 +1,16 @@
+{
+ "checked": "2026-12-07T15:48:21+00:00",
+ "model": "4.1",
+ "words": 281,
+ "whole": true,
+ "from": 1.0,
+ "until": 160.0,
+ "picked": true,
+ "headline": "Human Written",
+ "short": "Human",
+ "ai": 1.4668262671114693e-14,
+ "assisted": 6.435627229246924e-22,
+ "human": 1.0,
+ "flagged": [],
+ "link": "https://www.pangram.com/history/f3b55e0c-1325-4a5b-97b6-d89f4a481a98"
+}
