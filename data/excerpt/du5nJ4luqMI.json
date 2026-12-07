@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-07T20:59:38+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "The Art of Enough",
+   "t": 81.9,
+   "line": 8
+  },
+  {
+   "text": "Epicureanism is the philosophy we",
+   "t": 125.9,
+   "line": 15
+  },
+  {
+   "text": "parrhusia which is honesty",
+   "t": 174.1,
+   "line": 22
+  },
+  {
+   "text": "logismos instead",
+   "t": 257.8,
+   "line": 35
+  },
+  {
+   "text": "The hermit crab",
+   "t": 267.2,
+   "line": 37
+  },
+  {
+   "text": "why not get rid of the phone?",
+   "t": 331.4,
+   "line": 44
+  },
+  {
+   "text": "ho kepos",
+   "t": 357.2,
+   "line": 46
+  },
+  {
+   "text": "fuck you money",
+   "t": 559.9,
+   "line": 71
+  },
+  {
+   "text": "friends are the ultimate form of fuck you money",
+   "t": 581.9,
+   "line": 74
+  },
+  {
+   "text": "read fewer books, but read them again",
+   "t": 626.3,
+   "line": 79
+  },
+  {
+   "text": "katastematic pleasures",
+   "t": 659.5,
+   "line": 84
+  },
+  {
+   "text": "It comes when you look up at the stars",
+   "t": 694.7,
+   "line": 89
+  },
+  {
+   "text": "what is your success criteria?",
+   "t": 1092.0,
+   "line": 142
+  },
+  {
+   "text": "bred by Martians",
+   "t": 1144.0,
+   "line": 149
+  },
+  {
+   "text": "we do experience a connection crisis",
+   "t": 1174.0,
+   "line": 153
+  },
+  {
+   "text": "It's an unfalsifiable hypothesis",
+   "t": 1206.1,
+   "line": 156
+  }
+ ],
+ "cost": 0.02204,
+ "dropped": 0
+}
