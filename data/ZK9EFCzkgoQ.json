@@ -1,0 +1,5473 @@
+{
+ "id": "ZK9EFCzkgoQ",
+ "title": "J'ai demandé à Sam Altman si l'IA allait nous tuer.",
+ "channel": "Defend Intelligence",
+ "published": "20261206",
+ "description": "Si l’intelligence devient presque gratuite, qu’est-ce qui sera encore rare dans dix ans ? C’est l’une des questions que j’ai posées à Sam Altman à San Francisco.\n\nOpenAI m’a invité à son DevDay et j’en ai profité pour retourner dans la ville où j’ai vécu deux ans. À peine de retour sur les quais, je me suis dit « En vrai, pourquoi pas revenir habiter ici ? »\n\nQuelques heures après mon premier trajet en Waymo, j’ai demandé à mon chauffeur Uber ce qu’il pensait des voitures sans chauffeur.\n\nPendant quinze jours, je vous emmène de San Francisco à la Silicon Valley, avec un détour par Hawaï. On explore les bureaux d’OpenAI, on déjeune chez Microsoft et on assiste à des combats de robots. Le dernier soir, je suis juste venu filmer un concours de robotique… et je me suis retrouvé dans le jury.\n\nEt vous, si vous aviez eu Sam Altman en face de vous, vous lui auriez demandé quoi ?\n\nCHAPITRES\n\n00:00 Et si je revenais vivre à San Francisco ?\n01:30 Quentin et le robot qu’on avale\n06:44 Mon premier trajet sans chauffeur en Waymo\n09:04 Ce que mon chauffeur Uber pense des Waymo\n13:41 Créer sa boîte avec des agents IA chez NanoCorp\n17:47 Je discute avec un manifestant devant le DevDay\n20:03 OpenAI présente les Dots au DevDay\n22:31 Katia Gil Guzman et le temps qu’on gagne avec l’IA\n28:34 Je montre mon Pip-Boy à Sam Altman\n30:23 Qu’est-ce qui sera rare dans dix ans ? Sam Altman répond\n32:20 Les risques de l’IA et la colère du public\n36:09 En aparté avec Sam Altman\n37:07 Thibault Sottiaux et les coulisses de Codex\n38:29 Un café dans les bureaux d’OpenAI\n39:55 Victor Storchan, d’Adobe Stock à Colossus\n45:12 Chez TAU Robotics, qui pilote le robot ménager ?\n51:41 De Mission à Civic Center, une rencontre en français\n56:31 Peut-on vivre au calme dans la baie ? Le débat avec Quentin\n1:00:45 Faut-il tout reconstruire ? Avec Fabien Penso chez Microsoft\n1:08:33 En route pour Stanford et Sand Hill Road\n1:13:37 Demain, je pars à Hawaï\n1:15:57 De Kona à Līhuʻe\n1:17:04 Kauaʻi vue du ciel\n1:18:53 Retour à San Francisco, réveil à 6 h pour NVIDIA\n1:20:53 Boardy, l’IA qui m’appelle au téléphone\n1:22:38 Et si on organisait des combats de robots à Paris ?\n1:27:01 Le Golden Gate dans le brouillard\n1:28:37 Comment Florin choisit les start-up à financer\n1:32:48 Le soir des combats chez REK\n1:36:37 Les combats de robots vus des tribunes\n1:40:32 La France a-t-elle vraiment du retard ?\n1:43:06 La Tech Week vaut-elle le détour ?\n1:45:04 Je me retrouve juré d’un concours de robotique\n1:49:01 Alors, est-ce que je reviens vivre ici ?\n\nCRÉDITS\n\nMerci à OpenAI pour l’invitation au DevDay et à toutes les personnes qui ont pris le temps de discuter avec moi.\n\nPillBot · Alex Luebke et Vivek Kumbhari, TED2024, images reprises par TN\nhttps://www.ted.com/talks/alex_luebke_vivek_kumbhari_how_you_could_see_inside_your_body_with_a_micro_robot\nCombats de robots · Images du tournage et extraits de la bande-annonce de REK\nhttps://rek.com/\nPortrait de Geoffrey Hinton · Vaughn Ridley / Collision via Sportsfile, recadrage par WikiPedant, habillage animé, CC BY 2.0\nhttps://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_at_Collision_2024_in_Toronto_(cropped).jpg\nhttps://creativecommons.org/licenses/by/2.0/\nPortrait de Peter Steinberger · LogicFlow99, recadrage via Wikimedia Commons, CC0\nImages et illustrations · Adobe, Shutterstock / The Next Web, Olga Russakovsky et al. (ImageNet), ServeTheHome, Nicolas Bustamante, Apple / Emojipedia\nMusiques · Epidemic Sound",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Et si je revenais vivre à San Francisco ?"
+  },
+  {
+   "start": 92,
+   "title": "Chapter 2: Quentin et le robot qu’on avale"
+  },
+  {
+   "start": 411,
+   "title": "Chapter 3: Mon premier trajet sans chauffeur en Waymo"
+  },
+  {
+   "start": 554,
+   "title": "Chapter 4: Ce que mon chauffeur Uber pense des Waymo"
+  },
+  {
+   "start": 823,
+   "title": "Chapter 5: Créer sa boîte avec des agents IA chez NanoCorp"
+  },
+  {
+   "start": 1068,
+   "title": "Chapter 6: Je discute avec un manifestant devant le DevDay"
+  },
+  {
+   "start": 1204,
+   "title": "Chapter 7: OpenAI présente les Dots au DevDay"
+  },
+  {
+   "start": 1353,
+   "title": "Chapter 8: Katia Gil Guzman et le temps qu’on gagne avec l’IA"
+  },
+  {
+   "start": 1714,
+   "title": "Chapter 9: Je montre mon Pip-Boy à Sam Altman"
+  },
+  {
+   "start": 1829,
+   "title": "Chapter 10: Qu’est-ce qui sera rare dans dix ans ? Sam Altman répond"
+  },
+  {
+   "start": 1941,
+   "title": "Chapter 11: Les risques de l’IA et la colère du public"
+  },
+  {
+   "start": 2182,
+   "title": "Chapter 12: En aparté avec Sam Altman"
+  },
+  {
+   "start": 2228,
+   "title": "Chapter 13: Thibault Sottiaux et les coulisses de Codex"
+  },
+  {
+   "start": 2311,
+   "title": "Chapter 14: Un café dans les bureaux d’OpenAI"
+  },
+  {
+   "start": 2397,
+   "title": "Chapter 15: Victor Storchan, d’Adobe Stock à Colossus"
+  },
+  {
+   "start": 2718,
+   "title": "Chapter 16: Chez TAU Robotics, qui pilote le robot ménager ?"
+  },
+  {
+   "start": 3101,
+   "title": "Chapter 17: De Mission à Civic Center, une rencontre en français"
+  },
+  {
+   "start": 3403,
+   "title": "Chapter 18: Peut-on vivre au calme dans la baie ? Le débat avec Quentin"
+  },
+  {
+   "start": 3649,
+   "title": "Chapter 19: Faut-il tout reconstruire ? Avec Fabien Penso chez Microsoft"
+  },
+  {
+   "start": 4117,
+   "title": "Chapter 20: En route pour Stanford et Sand Hill Road"
+  },
+  {
+   "start": 4419,
+   "title": "Chapter 21: Demain, je pars à Hawaï"
+  },
+  {
+   "start": 4564,
+   "title": "Chapter 22: De Kona à Līhuʻe"
+  },
+  {
+   "start": 4627,
+   "title": "Chapter 23: Kauaʻi vue du ciel"
+  },
+  {
+   "start": 4746,
+   "title": "Chapter 24: Retour à San Francisco, réveil à 6 h pour NVIDIA"
+  },
+  {
+   "start": 4856,
+   "title": "Chapter 25: Boardy, l’IA qui m’appelle au téléphone"
+  },
+  {
+   "start": 4964,
+   "title": "Chapter 26: Et si on organisait des combats de robots à Paris ?"
+  },
+  {
+   "start": 5228,
+   "title": "Chapter 27: Le Golden Gate dans le brouillard"
+  },
+  {
+   "start": 5319,
+   "title": "Chapter 28: Comment Florin choisit les start-up à financer"
+  },
+  {
+   "start": 5569,
+   "title": "Chapter 29: Le soir des combats chez REK"
+  },
+  {
+   "start": 5797,
+   "title": "Chapter 30: Les combats de robots vus des tribunes"
+  },
+  {
+   "start": 6033,
+   "title": "Chapter 31: La France a-t-elle vraiment du retard ?"
+  },
+  {
+   "start": 6200,
+   "title": "Chapter 32: La Tech Week vaut-elle le détour ?"
+  },
+  {
+   "start": 6305,
+   "title": "Chapter 33: Je me retrouve juré d’un concours de robotique"
+  },
+  {
+   "start": 6552,
+   "title": "Chapter 34: Alors, est-ce que je reviens vivre ici ?"
+  }
+ ],
+ "duration": 6618,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/ZK9EFCzkgoQ/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj8w9bYBg==|48#27#100#10#10#0#default#rs$AOn4CLD7JBgLGO5z_gKYHPc0_3CMWtMTTg|80#45#663#10#10#10000#M$M#rs$AOn4CLDtOtZqV5AYEeI0i9j3QmoWCnybNA|160#90#663#5#5#10000#M$M#rs$AOn4CLDq0CBwX7_UgM8IdBv6US9s-ploNg|320#180#663#3#3#10000#M$M#rs$AOn4CLDD-J_SF8Tlf9cFznj07o99-9pUeQ",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 11.0,
+   "text": "Ça vous irait ou pas ? Parce que là, je peut-être un J'ai un vlog les gars, il est incroyable mais un vlog de 2h à San Francisco peut-être je me dis ça fait un peu long.",
+   "label": "0:00"
+  },
+  {
+   "start": 11.0,
+   "dur": 8.0,
+   "text": "San Francisco c'est vraiment spécial comme ville je trouve. J'ai vécu ici moi quelques temps et à chaque fois que je reviens la ville elle est un peu",
+   "label": "0:11"
+  },
+  {
+   "start": 19.0,
+   "dur": 8.0,
+   "text": "différente. Ça a changé de fou et là je me dis bah vas-y en vrai pourquoi pas revenir habiter ici en vrai. Ah ouais je sais pas. Ouais ouais premier degré.",
+   "label": "0:19"
+  },
+  {
+   "start": 27.0,
+   "dur": 4.0,
+   "text": "Ouais, trop bien.",
+   "label": "0:27"
+  },
+  {
+   "start": 31.0,
+   "dur": 5.0,
+   "text": "[musique]",
+   "label": "0:31"
+  },
+  {
+   "start": 36.0,
+   "dur": 13.0,
+   "text": "[musique]",
+   "label": "0:36"
+  },
+  {
+   "start": 49.0,
+   "dur": 11.0,
+   "text": "Hello tout le monde, je suis à San Francisco. Je te propose de venir faire un vlog avec moi sur la baie la Silicone Vallée. On va se laisser porter. J'ai pas vraiment de programme spécifique.",
+   "label": "0:49"
+  },
+  {
+   "start": 60.0,
+   "dur": 7.0,
+   "text": "J'ai été invité ici par Open AI pour assister à leur DFD et j'en ai profité pour faire le tour de tout un tas",
+   "label": "1:00"
+  },
+  {
+   "start": 67.0,
+   "dur": 9.0,
+   "text": "d'entreprises avec des choses plus fous les uns que les autres. J'ai posé des questions à Saintman, j'ai vu des robots faire le ménage. J'ai pris pour la première fois une voiture autonome.",
+   "label": "1:07"
+  },
+  {
+   "start": 76.0,
+   "dur": 8.0,
+   "text": "Bref, tu vas voir on a vu des gens ultra différents, des Français qui habitent ici, des Américains et cetera. Si tu as jamais vu la Silicone Vallée, San",
+   "label": "1:16"
+  },
+  {
+   "start": 84.0,
+   "dur": 8.0,
+   "text": "Francisco où la Tex passe, je te propose ce petit vlog pour pouvoir découvrir tout ça ensemble.",
+   "label": "1:24"
+  },
+  {
+   "start": 92.0,
+   "dur": 5.0,
+   "text": "[musique]",
+   "label": "1:32"
+  },
+  {
+   "start": 97.0,
+   "dur": 2.0,
+   "text": "[musique]",
+   "label": "1:37"
+  },
+  {
+   "start": 99.0,
+   "dur": 8.0,
+   "text": "Je vais rejoindre Quentin, notre ingénieur français qui habite ici.",
+   "label": "1:39"
+  },
+  {
+   "start": 107.0,
+   "dur": 5.0,
+   "text": "Ah, il est là. Hello enchanté du coup. Ouais, enchanté.",
+   "label": "1:47"
+  },
+  {
+   "start": 112.0,
+   "dur": 9.0,
+   "text": "Ça va, ça va. Purée, tu es grand. Ouais, vas-y, montre. [musique] Oh là là, c'est un truc de fou. Je peux regarder ? Ouais, bien sûr.",
+   "label": "1:52"
+  },
+  {
+   "start": 121.0,
+   "dur": 2.0,
+   "text": "C'est plus gros que ce que je pensais.",
+   "label": "2:01"
+  },
+  {
+   "start": 123.0,
+   "dur": 9.0,
+   "text": "Celui-là, c'est c'est un proto. Donc il est un peu plus gros que les les normaux. Celui-là, il a une histoire particulière, c'est pour ça que je te l'ai ramené. [musique] Ah ouais ouais, ouais.",
+   "label": "2:03"
+  },
+  {
+   "start": 132.0,
+   "dur": 5.0,
+   "text": "Il a il a été Attends, je peux te filer un micro et tu me racontes ça.",
+   "label": "2:12"
+  },
+  {
+   "start": 137.0,
+   "dur": 9.0,
+   "text": "Et ma dernière année d'école d' Je suis venu ici. On est venu ici un peu avec mes autres confondateurs en mode en fait on était à Toronto pendant le Covid",
+   "label": "2:17"
+  },
+  {
+   "start": 146.0,
+   "dur": 7.0,
+   "text": "et il y a on avait rencontré un gars euh peut-être tu connais, il est dans lien à Jeffreinton. Ouais. Joffre Joffreon. Ouais.",
+   "label": "2:26"
+  },
+  {
+   "start": 153.0,
+   "dur": 4.0,
+   "text": "Ouais. Qui a lutté lutter un gars. Un gars. [rires] Ouais.",
+   "label": "2:33"
+  },
+  {
+   "start": 157.0,
+   "dur": 7.0,
+   "text": "J'avais rencontré un gars B. Du coup, grâce à lui, enfin j'ai fait un stage de 6 mois dans son labo à l'université de Toronto.",
+   "label": "2:37"
+  },
+  {
+   "start": 164.0,
+   "dur": 1.0,
+   "text": "Purée, incroyable.",
+   "label": "2:44"
+  },
+  {
+   "start": 165.0,
+   "dur": 6.0,
+   "text": "Et il m'a dit \"Faut que tu ailles dans la silicon. Faut que tu dans la silicone Val dans la\". Il parlait comme ça.",
+   "label": "2:45"
+  },
+  {
+   "start": 171.0,
+   "dur": 8.0,
+   "text": "Ouais, [rires] il est très chill, hein. Est très euh Mais du coup, on vient conv avec mes avec mes deux cfondateurs d'époque 2",
+   "label": "2:51"
+  },
+  {
+   "start": 179.0,
+   "dur": 7.0,
+   "text": "semaines en février, moi je me dis vas-y, c'est c'est là qu' faut que je sois, j'ai tout drop, l'école euh tout ce que je une énergie de fou hein.",
+   "label": "2:59"
+  },
+  {
+   "start": 186.0,
+   "dur": 6.0,
+   "text": "Et je suis venu ici pareil zéro, j'avais rien du tout, j'avais pas de sous, j'avais rien. Je suis venu ici pareil, que des têtes.",
+   "label": "3:06"
+  },
+  {
+   "start": 192.0,
+   "dur": 7.0,
+   "text": "Et du coup, tu as ta fait dans des start-ups en même temps que tu t'as tu en cours toujours. Et en fait au début j'étais juste à l'école et je cherchais",
+   "label": "3:12"
+  },
+  {
+   "start": 199.0,
+   "dur": 9.0,
+   "text": "un taf et un jour je vais à Paloco dans une église et pas du tout. Enfin c'était une église pour piter hein.",
+   "label": "3:19"
+  },
+  {
+   "start": 208.0,
+   "dur": 8.0,
+   "text": "Et il y a un gars qui monte sur scène juste avant moi parce que j'avais pas de sou. Du coup je vais je vais me prendre une idée. Peut-être qu'il y a quelqu'un qui va la financer. On dit que c'est comme ça.",
+   "label": "3:28"
+  },
+  {
+   "start": 216.0,
+   "dur": 11.0,
+   "text": "Donc je vais pour piter et juste avant moi il y a un gars qui arrive avec un robot de la taille d'un ballon de foot qui dit moi je suis des robots et montre ça. Je tiens complètement mec.",
+   "label": "3:36"
+  },
+  {
+   "start": 227.0,
+   "dur": 1.0,
+   "text": "C'était il y a longtemps. Pardon ?",
+   "label": "3:47"
+  },
+  {
+   "start": 228.0,
+   "dur": 8.0,
+   "text": "C'était il y a longtemps. C'était il y a 5 ans et le mec complètement allumé.",
+   "label": "3:48"
+  },
+  {
+   "start": 236.0,
+   "dur": 5.0,
+   "text": "Il me raconte qu'il faisait un truc un peu bizarre.",
+   "label": "3:56"
+  },
+  {
+   "start": 241.0,
+   "dur": 8.0,
+   "text": "Et il f sa carte de semaines après je l'appelle, je dis écoute mec faut qu'on fasse un truc. Il dit vas-y je t'embaoche de suite et",
+   "label": "4:01"
+  },
+  {
+   "start": 249.0,
+   "dur": 7.0,
+   "text": "et c'est du coup le fondateur de de pilot deatix. On a fait 4 ans ensemble.",
+   "label": "4:09"
+  },
+  {
+   "start": 256.0,
+   "dur": 4.0,
+   "text": "Vas-y, dis-moi du coup pour toi les",
+   "label": "4:16"
+  },
+  {
+   "start": 260.0,
+   "dur": 1.0,
+   "text": "[rires]",
+   "label": "4:20"
+  },
+  {
+   "start": 261.0,
+   "dur": 7.0,
+   "text": "c'est quoi le problème de l'IA et des développeurs à San Francisco ? Tu as l'impression c'est que c'est que tout le monde se tout le monde se prend pour un ingénieur. Tout le monde pense que c'est",
+   "label": "4:21"
+  },
+  {
+   "start": 268.0,
+   "dur": 8.0,
+   "text": "un bon ingénieur parce que parce que on est capable de de pondre un proof of concept qui est magnifique et qui sera",
+   "label": "4:28"
+  },
+  {
+   "start": 276.0,
+   "dur": 4.0,
+   "text": "bien plus élégant que ce qu'un un vrai ingénieur va faire.",
+   "label": "4:36"
+  },
+  {
+   "start": 280.0,
+   "dur": 9.0,
+   "text": "Euh sauf que derrière ça marche pas ou alors c'est des APIs cassés ou c'est tout et n'importe quoi. Enfin vraiment c'est Mais parce que les gens qui font ça, ils sont pas ingénieurs de base, tu veux dire ?",
+   "label": "4:40"
+  },
+  {
+   "start": 289.0,
+   "dur": 7.0,
+   "text": "Mais non, c'est c'est des c'est des businessman et il en faut. C'est c'est super important. Le problème c'est qu'il y en a beaucoup et des gens qui se disent \"Ah mais moi avec Lia, je suis",
+   "label": "4:49"
+  },
+  {
+   "start": 296.0,
+   "dur": 8.0,
+   "text": "devenu un ingénieur. Avec Lia, regarde ce que j'ai fait, ça marche.\" Tu cliques sur le bouton, ça marche. Et et il y a plein de gens comme ça. Si tu vas dans",
+   "label": "4:56"
+  },
+  {
+   "start": 304.0,
+   "dur": 8.0,
+   "text": "les dans les acaton, les choses comme ça, tu commences à avoir des des gens business. C'est un peu un Dening Kruger aussi. Un quoi ? Pardon ?",
+   "label": "5:04"
+  },
+  {
+   "start": 312.0,
+   "dur": 7.0,
+   "text": "Dening Kruger. Tu sais l'effet où tu penses que dès que tu commences à découvrir une nouvelle compétence, tu as l'impression que tu es ultra fort dans cette compétence.",
+   "label": "5:12"
+  },
+  {
+   "start": 319.0,
+   "dur": 8.0,
+   "text": "Mais complètement. Le problème, c'est que il y a enfin maintenant il y a il y a une un surplu de ça à San Francisco. Ah ouais, tu le sens.",
+   "label": "5:19"
+  },
+  {
+   "start": 327.0,
+   "dur": 1.0,
+   "text": "Ah mais ah mais c'est un truc de fou.",
+   "label": "5:27"
+  },
+  {
+   "start": 328.0,
+   "dur": 8.0,
+   "text": "C'est un truc de fou le nombre de de fois où je vais dans des événements et on parle un peu, \"Ah bah vas-y, montre-moi ton proto, tout ça, c'est du",
+   "label": "5:28"
+  },
+  {
+   "start": 336.0,
+   "dur": 7.0,
+   "text": "cloud à 2000 % et la personne elle dit non mais attends, je je suis un ingénieur, j'ai appris, c'est cl, ça se voit.",
+   "label": "5:36"
+  },
+  {
+   "start": 343.0,
+   "dur": 9.0,
+   "text": "Mais c'est au pire, c'est pas grave si c'est cloud.\" Alors, c'est pas grave mais il y a il y a il y a plusieurs problèmes. C'est",
+   "label": "5:43"
+  },
+  {
+   "start": 352.0,
+   "dur": 7.0,
+   "text": "pourquoi faire quelque chose euh au enfin si jamais tu veux montrer la",
+   "label": "5:52"
+  },
+  {
+   "start": 359.0,
+   "dur": 10.0,
+   "text": "qualité de ton de ton travail, la qualité de ton produit, l'utilité de ton produit, pourquoi pas passer 5 minutes de plus pour ajouter ta pâte à toi ?",
+   "label": "5:59"
+  },
+  {
+   "start": 369.0,
+   "dur": 1.0,
+   "text": "Ah la touch. Voilà.",
+   "label": "6:09"
+  },
+  {
+   "start": 370.0,
+   "dur": 9.0,
+   "text": "Ouais. Ce que tout le monde appelle là maintenant le taste. Tout le monde appelle ça comme ça. Tu ou Tout le monde appelle ça comme ça. J'ai j'ai vu un milliard de personnes qui appellent ça le test, le goût quoi.",
+   "label": "6:10"
+  },
+  {
+   "start": 379.0,
+   "dur": 1.0,
+   "text": "C'est ça.",
+   "label": "6:19"
+  },
+  {
+   "start": 380.0,
+   "dur": 3.0,
+   "text": "Ramener du goût dans le produit parce qu'aujourd'hui le code ça vaut plus rien.",
+   "label": "6:20"
+  },
+  {
+   "start": 383.0,
+   "dur": 2.0,
+   "text": "Et je pense que même le T ça vaut plus rien.",
+   "label": "6:23"
+  },
+  {
+   "start": 385.0,
+   "dur": 9.0,
+   "text": "Ouais, c'est vrai qu'il y a des tout ce qui est logiciel ça vaut plus rien parce que c'est tellement faisable à la chaîne. Et aujourd'hui ce qui est enfin ce qui prenait",
+   "label": "6:25"
+  },
+  {
+   "start": 394.0,
+   "dur": 17.0,
+   "text": "un mois 2 mois à faire il y a 3 mois he ça se fait eu en une heure avec le nouveau les nouveaux modèles qui sortent. faudrait que je parle avec des vicent.",
+   "label": "6:34"
+  },
+  {
+   "start": 411.0,
+   "dur": 5.0,
+   "text": "[musique]",
+   "label": "6:51"
+  },
+  {
+   "start": 416.0,
+   "dur": 8.0,
+   "text": "Bon les gars, première fois dans une voiture autonome. Je sais pas comment il faut que je fasse. Je crois qu'il faut que je déverrouille avec mon téléphone.",
+   "label": "6:56"
+  },
+  {
+   "start": 424.0,
+   "dur": 6.0,
+   "text": "Départ dans 1 minute 50. OK, regardez, il faut J'ai mon téléphone qui est là.",
+   "label": "7:04"
+  },
+  {
+   "start": 430.0,
+   "dur": 7.0,
+   "text": "Donc en fait, il faut juste que je clique. OK, j'ai 2 minutes pour y aller.",
+   "label": "7:10"
+  },
+  {
+   "start": 437.0,
+   "dur": 6.0,
+   "text": "Il faut juste que je clique sur déverrouiller. La voiture, elle s'est déverrouillée.",
+   "label": "7:17"
+  },
+  {
+   "start": 443.0,
+   "dur": 8.0,
+   "text": "Et après, en fait, je pense que je peux juste monter. OK.",
+   "label": "7:23"
+  },
+  {
+   "start": 451.0,
+   "dur": 8.0,
+   "text": "Oh, bonjour Anice. Elle m'a dit mais pour elle parle français en plus. Attendez.",
+   "label": "7:31"
+  },
+  {
+   "start": 459.0,
+   "dur": 2.0,
+   "text": "Ah merde !",
+   "label": "7:39"
+  },
+  {
+   "start": 461.0,
+   "dur": 10.0,
+   "text": "OK, là je monte, il y a personne. Mais mais je sais pas. Attends, c'est une sensation trop étrange.",
+   "label": "7:41"
+  },
+  {
+   "start": 471.0,
+   "dur": 5.0,
+   "text": "Genre, j'ai jamais ressenti cette sensation.",
+   "label": "7:51"
+  },
+  {
+   "start": 476.0,
+   "dur": 4.0,
+   "text": "Non mais regardez le volant, il tourne tout seul.",
+   "label": "7:56"
+  },
+  {
+   "start": 480.0,
+   "dur": 4.0,
+   "text": "J'ai jamais ressenti cette sensation les gars. [ __ ] en vrai, je bug un peu là.",
+   "label": "8:00"
+  },
+  {
+   "start": 484.0,
+   "dur": 5.0,
+   "text": "Oh, c'est ma musique ! [musique] Ah, c'est connecté à mon Spotify.",
+   "label": "8:04"
+  },
+  {
+   "start": 489.0,
+   "dur": 8.0,
+   "text": "C'est connecté à mon Spotify. Mais c'est exceptionnel. En fait, le truc, c'est que je sais pas comment vous expliquer mais là, tu vois, je peux filmer comme",
+   "label": "8:09"
+  },
+  {
+   "start": 497.0,
+   "dur": 6.0,
+   "text": "je veux. Genre, je peux faire ma création de contenu comme je veux et je sais qu'il y a pas d'humain qui est là.",
+   "label": "8:17"
+  },
+  {
+   "start": 503.0,
+   "dur": 8.0,
+   "text": "Donc, en fait, je me sens beaucoup plus libre en fait. C'est-à-dire que d'un côté, j'avais un stress au début et de l'autre côté,",
+   "label": "8:23"
+  },
+  {
+   "start": 511.0,
+   "dur": 8.0,
+   "text": "bon, après, peut-être parce que je suis antisocial. Au revoir. Au revoir monsieur.",
+   "label": "8:31"
+  },
+  {
+   "start": 519.0,
+   "dur": 7.0,
+   "text": "[musique]",
+   "label": "8:39"
+  },
+  {
+   "start": 526.0,
+   "dur": 6.0,
+   "text": "[musique]",
+   "label": "8:46"
+  },
+  {
+   "start": 532.0,
+   "dur": 8.0,
+   "text": "Et voilà la voiture, elle part. Bye bye. Tu vas me manquer.",
+   "label": "8:52"
+  },
+  {
+   "start": 540.0,
+   "dur": 14.0,
+   "text": "Incroyable. Première expérience. Et pas la dernière, je vous le dis moi.",
+   "label": "9:00"
+  },
+  {
+   "start": 554.0,
+   "dur": 4.0,
+   "text": "[pleurs]",
+   "label": "9:14"
+  },
+  {
+   "start": 558.0,
+   "dur": 1.0,
+   "text": "Ouais, c'est des f.",
+   "label": "9:18"
+  },
+  {
+   "start": 559.0,
+   "dur": 5.0,
+   "text": "Non, c'est des otaries. Non, c'est pas des fes les gars.",
+   "label": "9:19"
+  },
+  {
+   "start": 564.0,
+   "dur": 18.0,
+   "text": "Tu peux t'approcher",
+   "label": "9:24"
+  },
+  {
+   "start": 582.0,
+   "dur": 10.0,
+   "text": "ça les gens il vont voir les Toyot est là. Ah, il est là.",
+   "label": "9:42"
+  },
+  {
+   "start": 592.0,
+   "dur": 14.0,
+   "text": "Non, je suis là, je suis là. Hello. OK.",
+   "label": "9:52"
+  },
+  {
+   "start": 606.0,
+   "dur": 10.0,
+   "text": "And I was wondering what did the driver do with Yeah, I mean I don't really interesting.",
+   "label": "10:06"
+  },
+  {
+   "start": 616.0,
+   "dur": 8.0,
+   "text": "I tried way more once for it's good but I think infrastructure is",
+   "label": "10:16"
+  },
+  {
+   "start": 624.0,
+   "dur": 9.0,
+   "text": "not ready for this kind of vehicles. I mean roads m pedestrians etc. M so you",
+   "label": "10:24"
+  },
+  {
+   "start": 633.0,
+   "dur": 8.0,
+   "text": "don't feel I think for this vehic",
+   "label": "10:33"
+  },
+  {
+   "start": 641.0,
+   "dur": 10.0,
+   "text": "like something like more safe because as a driver I see that",
+   "label": "10:41"
+  },
+  {
+   "start": 651.0,
+   "dur": 7.0,
+   "text": "during more ok",
+   "label": "10:51"
+  },
+  {
+   "start": 658.0,
+   "dur": 9.0,
+   "text": "the next we will Ok so telling me that there is passenger",
+   "label": "10:58"
+  },
+  {
+   "start": 667.0,
+   "dur": 5.0,
+   "text": "they still prefer driving by human",
+   "label": "11:07"
+  },
+  {
+   "start": 672.0,
+   "dur": 1.0,
+   "text": "[rires]",
+   "label": "11:12"
+  },
+  {
+   "start": 673.0,
+   "dur": 7.0,
+   "text": "like you I think because if you like several hours several hours ag so I have",
+   "label": "11:13"
+  },
+  {
+   "start": 680.0,
+   "dur": 9.0,
+   "text": "a question why you book from the to your destination yeah because and it's interesting but because it's more expensive it's normal situation what do",
+   "label": "11:20"
+  },
+  {
+   "start": 689.0,
+   "dur": 7.0,
+   "text": "you Ok so you don't you not afraid for your business",
+   "label": "11:29"
+  },
+  {
+   "start": 696.0,
+   "dur": 11.0,
+   "text": "mean as driver this is not",
+   "label": "11:36"
+  },
+  {
+   "start": 707.0,
+   "dur": 7.0,
+   "text": "do I work with YouTube channel one day",
+   "label": "11:47"
+  },
+  {
+   "start": 714.0,
+   "dur": 10.0,
+   "text": "inside my computer really another day here because I",
+   "label": "11:54"
+  },
+  {
+   "start": 724.0,
+   "dur": 7.0,
+   "text": "YouTube channel not manage my own just working for the",
+   "label": "12:04"
+  },
+  {
+   "start": 731.0,
+   "dur": 6.0,
+   "text": "people and what do you do they send me a lot of material so I'm trying to cut put",
+   "label": "12:11"
+  },
+  {
+   "start": 737.0,
+   "dur": 7.0,
+   "text": "the video all together add music subtitles etc etc",
+   "label": "12:17"
+  },
+  {
+   "start": 744.0,
+   "dur": 7.0,
+   "text": "um maybe you didn't see but there is in San Francisco there",
+   "label": "12:24"
+  },
+  {
+   "start": 751.0,
+   "dur": 7.0,
+   "text": "taxis tax and",
+   "label": "12:31"
+  },
+  {
+   "start": 758.0,
+   "dur": 9.0,
+   "text": "they was here before",
+   "label": "12:38"
+  },
+  {
+   "start": 767.0,
+   "dur": 11.0,
+   "text": "situation Hm hm.",
+   "label": "12:47"
+  },
+  {
+   "start": 778.0,
+   "dur": 9.0,
+   "text": "[musique]",
+   "label": "12:58"
+  },
+  {
+   "start": 787.0,
+   "dur": 8.0,
+   "text": "Je voulais vous partager aussi un dernier truc. Là, quand j'ai commandé ma voiture autonome, elle était à 19 dollars. Le Uber, il était à 16 dollars.",
+   "label": "13:07"
+  },
+  {
+   "start": 795.0,
+   "dur": 8.0,
+   "text": "J'aurais pu passer par un Uber. Mais en fait, vous savez pourquoi je commandais une voiture autonome ? parce qu'il y avait pas d'humain dedans.",
+   "label": "13:15"
+  },
+  {
+   "start": 803.0,
+   "dur": 7.0,
+   "text": "Du coup, ce que m'a dit le Uber tout à l'heure en mode \"Oui, non, les gens",
+   "label": "13:23"
+  },
+  {
+   "start": 810.0,
+   "dur": 9.0,
+   "text": "vont préférer avoir des humains.\" Moi, j'ai été OK pour payer plus cher sans humain parce que ça veut dire que je suis une horrible personne.",
+   "label": "13:30"
+  },
+  {
+   "start": 819.0,
+   "dur": 4.0,
+   "text": "Je vais réfléchir à ça ce soir avant de dormir.",
+   "label": "13:39"
+  },
+  {
+   "start": 823.0,
+   "dur": 5.0,
+   "text": "[musique]",
+   "label": "13:43"
+  },
+  {
+   "start": 828.0,
+   "dur": 5.0,
+   "text": "[musique]",
+   "label": "13:48"
+  },
+  {
+   "start": 833.0,
+   "dur": 2.0,
+   "text": "Vas-y. Tu fais quoi ici du coup ?",
+   "label": "13:53"
+  },
+  {
+   "start": 835.0,
+   "dur": 8.0,
+   "text": "Euh moi je suis le fer de Nanocorp et à Nanocorpe, on permet à n'importe qui de lancer une compagnie autonome avec des agents IA.",
+   "label": "13:55"
+  },
+  {
+   "start": 843.0,
+   "dur": 8.0,
+   "text": "Ça veut dire quoi ? Ça veut dire que tu vois cette idée de boîte que tu as jamais vraiment monté parce que c'était trop compliqué, tu savais pas comment faire et cetera. Juste tu viens, tu mets",
+   "label": "14:03"
+  },
+  {
+   "start": 851.0,
+   "dur": 7.0,
+   "text": "ton prompt et nous on va et Nanocorp va créer euh la boîte et la faire tourner tous les jours pour essayer de bah",
+   "label": "14:11"
+  },
+  {
+   "start": 858.0,
+   "dur": 9.0,
+   "text": "trouver des clients et euh faire des revenus. Mais le truc c'est que tu peux vendre pour faire de la démo, mais moi ce qui m'intéresse c'est que il faut que",
+   "label": "14:18"
+  },
+  {
+   "start": 867.0,
+   "dur": 8.0,
+   "text": "les produits ils existent vraiment. Tu vois, il faut qu'il crée de la valeur dans le vrai monde et parce que c'est ça qui m'intéresse et parce que euh c'est comme ça que tu fais vraiment une",
+   "label": "14:27"
+  },
+  {
+   "start": 875.0,
+   "dur": 3.0,
+   "text": "boîte à 1 milliard. Sinon juste tu vends des démos quoi.",
+   "label": "14:35"
+  },
+  {
+   "start": 878.0,
+   "dur": 7.0,
+   "text": "Hm. Mais justement, tuas Attends parce que là ta boîte aujourd'hui, ce que vous faites dans Nanocorp, c'est full",
+   "label": "14:38"
+  },
+  {
+   "start": 885.0,
+   "dur": 9.0,
+   "text": "software mais justement tu as pas l'impression que le software je parlais avec un VCI il y a pas longtemps, il me disait lui il investit plus dans des boîtes de software.",
+   "label": "14:45"
+  },
+  {
+   "start": 894.0,
+   "dur": 3.0,
+   "text": "Bah écoute, c'est son problème.",
+   "label": "14:54"
+  },
+  {
+   "start": 897.0,
+   "dur": 8.0,
+   "text": "Ouais, bien sûr. Mais tu as pas l'impression que ce que tu fais aujourd'hui, il y a un mec solo qui pourrait proposer un équivalent en 2 secondes. En fait, c'est ce qu'il me",
+   "label": "14:57"
+  },
+  {
+   "start": 905.0,
+   "dur": 4.0,
+   "text": "disait. Il me disait en fait le le software là, c'est devenu trop instable.",
+   "label": "15:05"
+  },
+  {
+   "start": 909.0,
+   "dur": 7.0,
+   "text": "Ça va tellement vite, tu vois, que maintenant lui il a il a totalement pivoté. Il investit plus que dans des boîtes de robotique parce qu'il y a",
+   "label": "15:09"
+  },
+  {
+   "start": 916.0,
+   "dur": 7.0,
+   "text": "encore de de du défensive dans le sens où tu as une économie d'échelle pour le Je pense que",
+   "label": "15:16"
+  },
+  {
+   "start": 923.0,
+   "dur": 9.0,
+   "text": "définir une boîte comme une boîte software, c'est que une fraction de l'équation. Évidemment que si ton mot avant c'était j'ai 50 développeurs qui",
+   "label": "15:23"
+  },
+  {
+   "start": 932.0,
+   "dur": 6.0,
+   "text": "peuvent écrire du code, s'il y a du gens qui veulent écrire le même code, ça va prendre 1 an. Bah oui, ça va être compliqué pour toi.",
+   "label": "15:32"
+  },
+  {
+   "start": 938.0,
+   "dur": 8.0,
+   "text": "Par contre euh faire des produits qui créent des expériences de ouf ou de la valeur de ouf, ça non, tu as encore tu",
+   "label": "15:38"
+  },
+  {
+   "start": 946.0,
+   "dur": 4.0,
+   "text": "as encore beaucoup beaucoup de choses à faire.",
+   "label": "15:46"
+  },
+  {
+   "start": 950.0,
+   "dur": 9.0,
+   "text": "OK, je veux une entreprise où je peux payer",
+   "label": "15:50"
+  },
+  {
+   "start": 959.0,
+   "dur": 6.0,
+   "text": "pour parler à à des chatbot de star.",
+   "label": "15:59"
+  },
+  {
+   "start": 965.0,
+   "dur": 3.0,
+   "text": "Voilà. Ouais. Voilà. Très bien. Allez.",
+   "label": "16:05"
+  },
+  {
+   "start": 968.0,
+   "dur": 2.0,
+   "text": "Voilà. Truc comme ça. Voilà. Très bien.",
+   "label": "16:08"
+  },
+  {
+   "start": 970.0,
+   "dur": 10.0,
+   "text": "Allez. Boum. Donc là, on va partir de l'idée, tu vois. Et ensuite, comme à chaque fois que tu crées une boîte, bon déjà, il faut choisir un nom.",
+   "label": "16:10"
+  },
+  {
+   "start": 980.0,
+   "dur": 2.0,
+   "text": "Tu as une idée ou en général ?",
+   "label": "16:20"
+  },
+  {
+   "start": 982.0,
+   "dur": 7.0,
+   "text": "Euh, on va l'appeler Star Fiction. Donc, vas-y, on part sur entertainment. Vas-y. Très bien.",
+   "label": "16:22"
+  },
+  {
+   "start": 989.0,
+   "dur": 5.0,
+   "text": "Et euh, vas-y. Historical figure, c'est très bien. Bon, allez, comme ça, on a pas de problème. Voilà.",
+   "label": "16:29"
+  },
+  {
+   "start": 994.0,
+   "dur": 10.0,
+   "text": "Même moi j'ai pas la version débridé de Nanocorp. Bah du coup tout à l'heure on s'est fait le petit interview là et donc là maintenant tuas tuas Nanocorp qui a commencé à bosser.",
+   "label": "16:34"
+  },
+  {
+   "start": 1004.0,
+   "dur": 7.0,
+   "text": "Euh qu'est-ce qu'il a fait ? Ben on peut lui demander mais en gros donc il a fait d'abord une première landing du produit et là il a fait un petit il a fait un",
+   "label": "16:44"
+  },
+  {
+   "start": 1011.0,
+   "dur": 3.0,
+   "text": "petit MVP. Là on peut aller regarder ce qu'il nous a fait carrément.",
+   "label": "16:51"
+  },
+  {
+   "start": 1014.0,
+   "dur": 5.0,
+   "text": "Donc du coup c'était quoi ? C'était un truc où tu avais un chatbot pour parler à des historical figures pour les profs.",
+   "label": "16:54"
+  },
+  {
+   "start": 1019.0,
+   "dur": 12.0,
+   "text": "Ouais. Donc il nous a fait un petit il nous a fait un petit site de beau gosse là. Tu regardes ça bouge. Tuas une petite animation là. C'est chauffé.",
+   "label": "16:59"
+  },
+  {
+   "start": 1031.0,
+   "dur": 9.0,
+   "text": "C'est chauffé pour nous faire un petit truc. Et maintenant vas-y on peut normalement il a il achipe le produit là par est-ce que ça va marcher là ? Ça veut dire que sinon il a branché une IPI de lm et tout.",
+   "label": "17:11"
+  },
+  {
+   "start": 1040.0,
+   "dur": 8.0,
+   "text": "Moi je voulais un truc en 3D et tout. Ah ben on peut lui demander après il faut y aller par étape. F il déjà il a one shot en chat B j'avou",
+   "label": "17:20"
+  },
+  {
+   "start": 1048.0,
+   "dur": 2.0,
+   "text": "[musique] célébrité je ramè",
+   "label": "17:28"
+  },
+  {
+   "start": 1050.0,
+   "dur": 1.0,
+   "text": "[chant]",
+   "label": "17:30"
+  },
+  {
+   "start": 1051.0,
+   "dur": 8.0,
+   "text": "du [musique] coup c'est [chant] je la chance que je joue je [musique]",
+   "label": "17:31"
+  },
+  {
+   "start": 1059.0,
+   "dur": 9.0,
+   "text": "prends pas dans la roche j'allume les claves au silex riche pas encore toujours le même problème de flê malad incurable qui so de doute il y a",
+   "label": "17:39"
+  },
+  {
+   "start": 1068.0,
+   "dur": 8.0,
+   "text": "en vrai les amis c'est assez fou je suis devant le dfd deen et juste à côté il y a une manifestation pour demander à Open. Certaines",
+   "label": "17:48"
+  },
+  {
+   "start": 1076.0,
+   "dur": 8.0,
+   "text": "personnes veulent faire en sorte que Open AI s'arrête. D'autres demandent à Open AI de signer un papier qui les fait sortir des contrats qu'ils ont avec le",
+   "label": "17:56"
+  },
+  {
+   "start": 1084.0,
+   "dur": 9.0,
+   "text": "département of War. C'est assez intéressant la fracture qu'il y a entre les deux mondes. D'un côté, on a le monde des technologies avec les gens qui",
+   "label": "18:04"
+  },
+  {
+   "start": 1093.0,
+   "dur": 8.0,
+   "text": "rentrent et qui ne s'arrêtent plus, qui travaillent dans la tech. On a une démonstration d'humanoïde juste ici. Et juste ici, on a des personnes qui",
+   "label": "18:13"
+  },
+  {
+   "start": 1101.0,
+   "dur": 15.0,
+   "text": "manifestent contre Open et j'en ai interrogé quelques-unes justement.",
+   "label": "18:21"
+  },
+  {
+   "start": 1116.0,
+   "dur": 10.0,
+   "text": "Are you with us or you with them? I mean, I'm just documenting. Can I some question without filming? Ok. You can ask other.",
+   "label": "18:36"
+  },
+  {
+   "start": 1126.0,
+   "dur": 7.0,
+   "text": "I am with no one. I have YouTube channel in Europe. Sure. Sure. [rires] All right. Yeah. Let's go. So, you are",
+   "label": "18:46"
+  },
+  {
+   "start": 1133.0,
+   "dur": 9.0,
+   "text": "working in tech? Yeah. So, what are you doing in tech, for example? I'm a software engineer. Ok. And you want to shut down open AI?",
+   "label": "18:53"
+  },
+  {
+   "start": 1142.0,
+   "dur": 8.0,
+   "text": "No, I would like open AI to invest itself with a little bit more accountability and a little bit more responsibility. I think that like if we",
+   "label": "19:02"
+  },
+  {
+   "start": 1150.0,
+   "dur": 8.0,
+   "text": "are to believe these you know Sam and his claims this technology threatens all of humanity and has already caused you",
+   "label": "19:10"
+  },
+  {
+   "start": 1158.0,
+   "dur": 7.0,
+   "text": "know multiple crimes to be committed and no one seems particularly interested in actually like investigating those and I",
+   "label": "19:18"
+  },
+  {
+   "start": 1165.0,
+   "dur": 8.0,
+   "text": "think it's also like hypocritical when we invest and when we ingest these",
+   "label": "19:25"
+  },
+  {
+   "start": 1173.0,
+   "dur": 12.0,
+   "text": "efficiency technologies that what that means is the bosses us",
+   "label": "19:33"
+  },
+  {
+   "start": 1185.0,
+   "dur": 10.0,
+   "text": "I think I think that those gains those efficiency gains need to at least be shared across the entire sector.",
+   "label": "19:45"
+  },
+  {
+   "start": 1195.0,
+   "dur": 9.0,
+   "text": "Ok. Ok. Great. Thank you very much. Thank you. Exactly.",
+   "label": "19:55"
+  },
+  {
+   "start": 1204.0,
+   "dur": 4.0,
+   "text": "Toas le Q&F. Ouais. Le fire chat. Ouais. Trop bien.",
+   "label": "20:04"
+  },
+  {
+   "start": 1208.0,
+   "dur": 8.0,
+   "text": "Mais je sais pas c'est avec qui. Avec Sam. Ah avec Sam et Thibo. Non. Oui. Ah purée mais ça va être incroyable. Ça va être incroyable. J'ai trop hâte. Trop contente que tu sois là.",
+   "label": "20:08"
+  },
+  {
+   "start": 1216.0,
+   "dur": 1.0,
+   "text": "Bah oui, j'ai trop hâte.",
+   "label": "20:16"
+  },
+  {
+   "start": 1217.0,
+   "dur": 18.0,
+   "text": "Bah merci encore pour l'invitation les amis. Je viens d'arriver au d'open.",
+   "label": "20:17"
+  },
+  {
+   "start": 1235.0,
+   "dur": 2.0,
+   "text": "Regardez le monde qu'il y a.",
+   "label": "20:35"
+  },
+  {
+   "start": 1237.0,
+   "dur": 20.0,
+   "text": "C'est un truc de fou. Il y a 2500 personnes. C'est absolument fou. Je sais pas si vous rendez compl.",
+   "label": "20:37"
+  },
+  {
+   "start": 1257.0,
+   "dur": 7.0,
+   "text": "It's something we've been quite excited about too. So, let's get into it. We're kicking off today with a product that we believe is going to like a whole new way",
+   "label": "20:57"
+  },
+  {
+   "start": 1264.0,
+   "dur": 8.0,
+   "text": "to work with AI. This is the real deal version of AI that we've always imagined for ourselves. It's like an AI helper that always has your back. Inspired by",
+   "label": "21:04"
+  },
+  {
+   "start": 1272.0,
+   "dur": 9.0,
+   "text": "the cool versions of what we all watch in movies growing up. It can hugely magnify your ability and expand your potential working 247 to take on things",
+   "label": "21:12"
+  },
+  {
+   "start": 1281.0,
+   "dur": 8.0,
+   "text": "that you don't want to do. Hey, so I'm just walking in. Um, can you catch me up on just user testing from last night?",
+   "label": "21:21"
+  },
+  {
+   "start": 1289.0,
+   "dur": 5.0,
+   "text": "checking that now I think maybe is having kind of slow",
+   "label": "21:29"
+  },
+  {
+   "start": 1294.0,
+   "dur": 13.0,
+   "text": "morning I might",
+   "label": "21:34"
+  },
+  {
+   "start": 1307.0,
+   "dur": 7.0,
+   "text": "du coup les amis ça y est la première conférence elle est finie du coup maintenant c'est un peu explorer le DFD",
+   "label": "21:47"
+  },
+  {
+   "start": 1314.0,
+   "dur": 11.0,
+   "text": "il y a des stands un peu partout il y a des conférences un peu partout Là par exemple ici vous pouvez juste créer votre DT et repartir avec.",
+   "label": "21:54"
+  },
+  {
+   "start": 1325.0,
+   "dur": 6.0,
+   "text": "J'aimerais bien repartir avec ces petites peluches. Regardez comme elles sont trop mignonnes. Et je pense un des trucs les plus intéressants avec cette",
+   "label": "22:05"
+  },
+  {
+   "start": 1331.0,
+   "dur": 7.0,
+   "text": "nouvelle feature de Open AI, c'est que en fait c'est des robots mais qui sont",
+   "label": "22:11"
+  },
+  {
+   "start": 1338.0,
+   "dur": 7.0,
+   "text": "assez faciles à comprendre pour les gens qui sont non tech. Tu comprends ? Là par exemple, ici, on va juste dire \"Ben ce petit truc, il va faire des choses pour",
+   "label": "22:18"
+  },
+  {
+   "start": 1345.0,
+   "dur": 8.0,
+   "text": "toi.\" Du coup, ça devient un peu moins abstrait et ça c'est assez intéressant quand même. Ça va, Katia ? Ouais, ça va. Et toi ?",
+   "label": "22:25"
+  },
+  {
+   "start": 1353.0,
+   "dur": 3.0,
+   "text": "Ouais, ça va, ça va. Ça va. Tu peux nous dire ce que tu fais chez Openerie ?",
+   "label": "22:33"
+  },
+  {
+   "start": 1356.0,
+   "dur": 8.0,
+   "text": "Oui, je suis dans l'équipe Developpeur Expérience donc mon rôle c'est d'aider tout le monde. Maintenant, c'est plus large que les développeurs parce qu'il y a plus que les développeurs qui",
+   "label": "22:36"
+  },
+  {
+   "start": 1364.0,
+   "dur": 7.0,
+   "text": "construire des des choses, mais aider tous les gens qui veulent construire des choses à utiliser nos modèles, nos produits de la meilleure manière",
+   "label": "22:44"
+  },
+  {
+   "start": 1371.0,
+   "dur": 3.0,
+   "text": "possible. C'est quoi les choses à retenir aujourd'hui du DFD ?",
+   "label": "22:51"
+  },
+  {
+   "start": 1374.0,
+   "dur": 8.0,
+   "text": "Alors, il y a beaucoup de choses. Je pense que le la grosse annonce qu'il y a eu, c'est Dots. Donc, c'est des agents",
+   "label": "22:54"
+  },
+  {
+   "start": 1382.0,
+   "dur": 8.0,
+   "text": "personnels en fait qui sont proactifs, qui vont faire des choses en fait en en background. Euh donc on va partager un peu plus euh comment ça fonctionne, mais",
+   "label": "23:02"
+  },
+  {
+   "start": 1390.0,
+   "dur": 7.0,
+   "text": "il y a pas mal de choses qui ont été euh faites pour euh justement faire que ce soi des agents qui sont euh toujours en fait euh à l'écoute et qui sont toujours",
+   "label": "23:10"
+  },
+  {
+   "start": 1397.0,
+   "dur": 9.0,
+   "text": "en train de travailler euh sans euh que tu es forcément besoin euh de les prompter. Euh donc typiquement en fait, tu les connectes à tes plugins, donc à",
+   "label": "23:17"
+  },
+  {
+   "start": 1406.0,
+   "dur": 8.0,
+   "text": "Slack, emails et cetera. Euh ils peuvent être triggered par des choses, par exemple un nouvel email ou un nouveau message en slack. Ils sont un peu tout le temps en train de de regarder ce qui",
+   "label": "23:26"
+  },
+  {
+   "start": 1414.0,
+   "dur": 8.0,
+   "text": "se passe et après ils peuvent te suggérer des choses ou tu peux leur donner des tâches qui sont sur le long terme et et du coup l'idée c'est",
+   "label": "23:34"
+  },
+  {
+   "start": 1422.0,
+   "dur": 9.0,
+   "text": "vraiment qui bah qui il te facilite la vie parce que ils vont te prémacher tout le travail qu' peuvent te prémacher et après ils te demandent ton input quand il y a besoin.",
+   "label": "23:42"
+  },
+  {
+   "start": 1431.0,
+   "dur": 5.0,
+   "text": "Et ça fait quoi travailler chez Open AI ? Euh bah c'est trop cool, c'est la folie.",
+   "label": "23:51"
+  },
+  {
+   "start": 1436.0,
+   "dur": 1.0,
+   "text": "[rires]",
+   "label": "23:56"
+  },
+  {
+   "start": 1437.0,
+   "dur": 8.0,
+   "text": "Moi du coup ça fait moi ça va faire bientôt 3 ans que je suis chez Open et bon ça en même temps j'ai l'impression que c'était hier en même temps j'ai",
+   "label": "23:57"
+  },
+  {
+   "start": 1445.0,
+   "dur": 6.0,
+   "text": "l'impression que ça fait des années encore plus que 3 ans. C'est c'est comme des années de chien ici.",
+   "label": "24:05"
+  },
+  {
+   "start": 1451.0,
+   "dur": 9.0,
+   "text": "Euh [grognement] il s'est passé tellement de choses, ça bouge tellement vite et pour le coup c'est vraiment je pense que les gens n'imaginent même pas à quel point c'est",
+   "label": "24:11"
+  },
+  {
+   "start": 1460.0,
+   "dur": 9.0,
+   "text": "enfin c'est incroyable la vitesse à laquelle on nitère en interne. Enfin, je pense que ça se voit un peu quand même de l'externe que on on est c'est ça",
+   "label": "24:20"
+  },
+  {
+   "start": 1469.0,
+   "dur": 3.0,
+   "text": "bouge très vite. C'est pas trop challengeant.",
+   "label": "24:29"
+  },
+  {
+   "start": 1472.0,
+   "dur": 7.0,
+   "text": "Non, franchement, après bon, faut aimer hein, mais moi j'adore parce que ça bouge tout le temps, du coup tu t'ennuies pas et je pense que le fait que maintenant tout le monde en interne",
+   "label": "24:32"
+  },
+  {
+   "start": 1479.0,
+   "dur": 7.0,
+   "text": "en fait et bah Codex Chat GPT Work, ça nous permet d'aller encore plus vite qu'avant. Normalement, quand tu grossis",
+   "label": "24:39"
+  },
+  {
+   "start": 1486.0,
+   "dur": 8.0,
+   "text": "dans une entreprise, en fait, tu ralentis un peu parce qu'il y a plus de gens et donc tu voilà, il y a plus de de personnes qui doivent approuver les",
+   "label": "24:46"
+  },
+  {
+   "start": 1494.0,
+   "dur": 6.0,
+   "text": "décisions. En fait là, c'est vraiment l'inverse qui s'est passé et je pense vraiment que c'est parce que tout le monde a accès à ces outils euh type",
+   "label": "24:54"
+  },
+  {
+   "start": 1500.0,
+   "dur": 7.0,
+   "text": "Codex GBT Work et donc c'est vraiment enfin c'est c'est la folie en interne",
+   "label": "25:00"
+  },
+  {
+   "start": 1507.0,
+   "dur": 8.0,
+   "text": "aussi. Et justement, c'est quoi qui qui drive en fait tous ces gens qui vont si vite et qui c'est quoi la mission ? Donc",
+   "label": "25:07"
+  },
+  {
+   "start": 1515.0,
+   "dur": 7.0,
+   "text": "la mission de PNI, c'est de créer une une IA qui va être bénéfique pour toute l'humanité. Et et donc ce que ça veut",
+   "label": "25:15"
+  },
+  {
+   "start": 1522.0,
+   "dur": 9.0,
+   "text": "dire, c'est très large mais ce que ça veut dire c'est que on veut vraiment une IA qui va permettre bah d'améliorer la vie pour tout le monde. Donc que ce soit",
+   "label": "25:22"
+  },
+  {
+   "start": 1531.0,
+   "dur": 8.0,
+   "text": "pour les utilisateurs finaux en faisant des choses comme d'autres qui vont juste leur permettre en fait de récupérer du temps précieux sur leur vie qui va les",
+   "label": "25:31"
+  },
+  {
+   "start": 1539.0,
+   "dur": 9.0,
+   "text": "aider à déléguer les tâches qui qu'ils ont pas envie de faire pour qu'ils puissent justement se concentrer sur l'essentiel. Et ça pour le coup, c'est quelque chose que enfin moi ça me parle",
+   "label": "25:39"
+  },
+  {
+   "start": 1548.0,
+   "dur": 8.0,
+   "text": "énormément parce que j'ai toujours pensé que justement la technologie ça allait nous permettre de finalement nous reconnecter à notre côté humain puisque",
+   "label": "25:48"
+  },
+  {
+   "start": 1556.0,
+   "dur": 7.0,
+   "text": "la technologie peut faire tout ce qu'on a pas envie de faire et ensuite on peut passer du temps à être créatif à passer du temps avec nos amis, notre famille.",
+   "label": "25:56"
+  },
+  {
+   "start": 1563.0,
+   "dur": 3.0,
+   "text": "Donc ça c'est toi tu as vraiment l'impression de ça ?",
+   "label": "26:03"
+  },
+  {
+   "start": 1566.0,
+   "dur": 8.0,
+   "text": "Ouais parce que moi j'ai vraiment l'impression que plus j'utilise Codex Open moi je passe de temps avec des gens. Ouais, mais je pense que c'est que tu sais en mode pour pour moi la tess que j'ai",
+   "label": "26:06"
+  },
+  {
+   "start": 1574.0,
+   "dur": 6.0,
+   "text": "c'est le travail c'est un gros chewing-gum. Plus tu lui donne de place, plus il prend de la place.",
+   "label": "26:14"
+  },
+  {
+   "start": 1580.0,
+   "dur": 8.0,
+   "text": "Je pense que c'est temporaire. Je pense que c'est parce que là c'est nouveau. On est trop content. On a envie de bu tous les trucs qui nous passent par la tête enfin tu vois moi, il y a des idées que j'ai depuis des années. Je me dis \"Ah,",
+   "label": "26:20"
+  },
+  {
+   "start": 1588.0,
+   "dur": 7.0,
+   "text": "ça y est, enfin je peux les créer.\" Une fois qu'on aura tous créé, tout ce qu'on a envie de faire, je pense qu'on on commencera à plus profiter de la vie.",
+   "label": "26:28"
+  },
+  {
+   "start": 1595.0,
+   "dur": 8.0,
+   "text": "Euh donc je je pense que en un an, combien de projets j'ai fait sur mon ordi ? Ouais mais parce que tu adores ça 365. Ouais mais parce que tu adores ça.",
+   "label": "26:35"
+  },
+  {
+   "start": 1603.0,
+   "dur": 2.0,
+   "text": "Non mais ça fait plus Non mais oui c'est un par jour.",
+   "label": "26:43"
+  },
+  {
+   "start": 1605.0,
+   "dur": 4.0,
+   "text": "Ça fait plus d' Oui mais c'est toi qui choisis ça. C'est parce que tu adores. Ça te fait plaisir.",
+   "label": "26:45"
+  },
+  {
+   "start": 1609.0,
+   "dur": 2.0,
+   "text": "Oui mais du coup ça me fait peur en vrai.",
+   "label": "26:49"
+  },
+  {
+   "start": 1611.0,
+   "dur": 8.0,
+   "text": "Ouais mais c'est ça fait mais je pense qu'il y aura toujours Ou mais je pense qu'il y aura toujours des gens qui veulent créer des choses et justement avec Lia tu peux le faire encore plus",
+   "label": "26:51"
+  },
+  {
+   "start": 1619.0,
+   "dur": 8.0,
+   "text": "mais il y a aussi des gens qui veulent juste bah je sais pas danser créer de la musique écouter de la musique passer du temps avec leur famille. Et je pense que",
+   "label": "26:59"
+  },
+  {
+   "start": 1627.0,
+   "dur": 5.0,
+   "text": "du coup les agents I comme Dods, ça te permet de regagner du temps sur ta vie.",
+   "label": "27:07"
+  },
+  {
+   "start": 1632.0,
+   "dur": 8.0,
+   "text": "Donc ça c'est une chose. Et d'autre chose, c'est que on essaie aussi d'avancer bah nos modèles, ils deviennent de plus en plus performant",
+   "label": "27:12"
+  },
+  {
+   "start": 1640.0,
+   "dur": 8.0,
+   "text": "sur tout ce qui est sciences, mathématiques, la santé aussi. Euh donc en fait, il y a toutes ces aspects-là de la vie où euh même on en a parlé dans",
+   "label": "27:20"
+  },
+  {
+   "start": 1648.0,
+   "dur": 8.0,
+   "text": "lesquinotes, on euh il y a des gens qui l'utilisent pour bah créer des nouveaux euh euh enfin des nouveaux traitements, pour euh créer euh enfin trouver des nouvelles",
+   "label": "27:28"
+  },
+  {
+   "start": 1656.0,
+   "dur": 9.0,
+   "text": "sources d'énergie euh renouvelable. Donc en fait, l'IA peut nous permettre de faire des découvertes qui peuvent améliorer l'humanité",
+   "label": "27:36"
+  },
+  {
+   "start": 1665.0,
+   "dur": 8.0,
+   "text": "de manière globale. Donc ça c'est une des choses qui est très importantes pour BNI, c'est d'avancer la science pour justement améliorer tout ça pour",
+   "label": "27:45"
+  },
+  {
+   "start": 1673.0,
+   "dur": 8.0,
+   "text": "tout le monde. Et il y a aussi le côté tu as une personnelle qui te permet de finalement plus profiter de la vie. Même",
+   "label": "27:53"
+  },
+  {
+   "start": 1681.0,
+   "dur": 6.0,
+   "text": "si bien sûr peut-être que pour toi ta définition de profiter de la vie c'est builder un projet par jour. Non moi j'ai plus de vie hein.",
+   "label": "28:01"
+  },
+  {
+   "start": 1687.0,
+   "dur": 8.0,
+   "text": "Catastrophe. Oui, mais c'est c'est ton choix. Oui, mais c'est Non, mais parce que là, j'en suis quand même arrivé à un stade où je me demande est-ce que je vais pas acheter une ferme et aller et aller faire du fromage loin",
+   "label": "28:07"
+  },
+  {
+   "start": 1695.0,
+   "dur": 8.0,
+   "text": "des Mais tu pourrais, c'est ça la beauté du Oui, mais le problème c'est que si j'achète une ferme et que je vais faire du fromage Katia, ouais, je vais automatiser la ferme. [rires] Ce qui est trop marrant par contre,",
+   "label": "28:15"
+  },
+  {
+   "start": 1703.0,
+   "dur": 11.0,
+   "text": "c'est que mon pip boy il sert de ouf de ice breaker. Le nombre de gens qui me disent \"Ah, c'est quoi ? Comment ça marche ?\" et tout. Le plan a réussi.",
+   "label": "28:23"
+  },
+  {
+   "start": 1714.0,
+   "dur": 9.0,
+   "text": "It's a personal AI computer. I can like boom boom boom. Let me show you. It's connected to everything. JPT live one.",
+   "label": "28:34"
+  },
+  {
+   "start": 1723.0,
+   "dur": 4.0,
+   "text": "That's awesome. Yeah. Thank you very much.",
+   "label": "28:43"
+  },
+  {
+   "start": 1727.0,
+   "dur": 10.0,
+   "text": "[rires]",
+   "label": "28:47"
+  },
+  {
+   "start": 1737.0,
+   "dur": 18.0,
+   "text": "[rires]",
+   "label": "28:57"
+  },
+  {
+   "start": 1755.0,
+   "dur": 7.0,
+   "text": "Nice to meet you. [rires] So this is now just a great little time",
+   "label": "29:15"
+  },
+  {
+   "start": 1762.0,
+   "dur": 8.0,
+   "text": "we have for aide chat with Sam and this is meant to be very casual very informal as ainder it's all on the record so",
+   "label": "29:22"
+  },
+  {
+   "start": 1770.0,
+   "dur": 7.0,
+   "text": "we're just going to start with questions. We're going to popcorn around the room in a very casual setting. Hi, my name is Webh I skill and also a",
+   "label": "29:30"
+  },
+  {
+   "start": 1777.0,
+   "dur": 5.0,
+   "text": "creator. Question for Sam because we spoke I spoke with T yesterday.",
+   "label": "29:37"
+  },
+  {
+   "start": 1782.0,
+   "dur": 7.0,
+   "text": "What do you think is that one skill that really matters right now that didn't matter 3 years ago that you seen best of",
+   "label": "29:42"
+  },
+  {
+   "start": 1789.0,
+   "dur": 8.0,
+   "text": "people at open AI that every all of us should optimiz for?",
+   "label": "29:49"
+  },
+  {
+   "start": 1797.0,
+   "dur": 8.0,
+   "text": "I I think really getting good at quickly figuring out what people want. Um the the speed the the ability to work with",
+   "label": "29:57"
+  },
+  {
+   "start": 1805.0,
+   "dur": 6.0,
+   "text": "AI to just make stuff super fast and kind of get quick feedback on it is is very different. So maybe a few years ago",
+   "label": "30:05"
+  },
+  {
+   "start": 1811.0,
+   "dur": 9.0,
+   "text": "the ability to like really build in the details mattered more and maybe now kind of like figuring out where things are",
+   "label": "30:11"
+  },
+  {
+   "start": 1820.0,
+   "dur": 9.0,
+   "text": "going what people are going to want and it fast man. Hi Anice from Friends. Um if intelligence become more um abundant",
+   "label": "30:20"
+  },
+  {
+   "start": 1829.0,
+   "dur": 8.0,
+   "text": "and almost free what do you think will be the rarest valuable resource in on earth in the next 10 years? The valable",
+   "label": "30:29"
+  },
+  {
+   "start": 1837.0,
+   "dur": 6.0,
+   "text": "yes [raclement de gorge] resource. Oh resource.",
+   "label": "30:37"
+  },
+  {
+   "start": 1843.0,
+   "dur": 12.0,
+   "text": "ou can you",
+   "label": "30:43"
+  },
+  {
+   "start": 1855.0,
+   "dur": 8.0,
+   "text": "like how manyes we live and",
+   "label": "30:55"
+  },
+  {
+   "start": 1863.0,
+   "dur": 4.0,
+   "text": "for us I believe in you you can do this",
+   "label": "31:03"
+  },
+  {
+   "start": 1867.0,
+   "dur": 1.0,
+   "text": "[rires]",
+   "label": "31:07"
+  },
+  {
+   "start": 1868.0,
+   "dur": 8.0,
+   "text": "we also have a really nice blog post that rounds it all up and explains all the little launches that we had uh in a",
+   "label": "31:08"
+  },
+  {
+   "start": 1876.0,
+   "dur": 7.0,
+   "text": "way that is like quite parable. I also had to hold like roughly half of the releases uh from today so they're coming",
+   "label": "31:16"
+  },
+  {
+   "start": 1883.0,
+   "dur": 9.0,
+   "text": "in the next couple of weeks. He doesn't I'm a cyber security creator. Curious what's a use case that you tried with AI",
+   "label": "31:23"
+  },
+  {
+   "start": 1892.0,
+   "dur": 8.0,
+   "text": "but just found that it hasn't worked I mean it hasn't got my house yet.",
+   "label": "31:32"
+  },
+  {
+   "start": 1900.0,
+   "dur": 10.0,
+   "text": "having anything that is physical like we have seen Astra being really really good at robotics and I was very excited about that it seemed uh you know to emerge just from training.",
+   "label": "31:40"
+  },
+  {
+   "start": 1910.0,
+   "dur": 8.0,
+   "text": "I this was I have a different answer to the question but but seeing how good as is at robotics and how much more quickly",
+   "label": "31:50"
+  },
+  {
+   "start": 1918.0,
+   "dur": 7.0,
+   "text": "I think we're all going to get uh [raclement de gorge] you know robot to do a bunch of druging our lives was a real surprise for me and something I'm",
+   "label": "31:58"
+  },
+  {
+   "start": 1925.0,
+   "dur": 8.0,
+   "text": "very excited about. Um I still you know I think our models are worse than graphics models of writing",
+   "label": "32:05"
+  },
+  {
+   "start": 1933.0,
+   "dur": 8.0,
+   "text": "but I still haven't seen any model that I think is like greater writing and that's a thing that all benefit from",
+   "label": "32:13"
+  },
+  {
+   "start": 1941.0,
+   "dur": 7.0,
+   "text": "what is the most dangerous AI capability you think we're likely to see emerge in the next years the most dangerous and",
+   "label": "32:21"
+  },
+  {
+   "start": 1948.0,
+   "dur": 9.0,
+   "text": "the niceest one um I mean a really bad pandemic I is pretty",
+   "label": "32:28"
+  },
+  {
+   "start": 1957.0,
+   "dur": 9.0,
+   "text": "bad. Uh, and I think the models will be capable of engineering one and the world is not moving as quickly as I would have hoped for on biodefense and sort of",
+   "label": "32:37"
+  },
+  {
+   "start": 1966.0,
+   "dur": 8.0,
+   "text": "bioresiliency. Clearly, there's a lot of stuff happening with cyber. Um, a loss of a really serious loss of",
+   "label": "32:46"
+  },
+  {
+   "start": 1974.0,
+   "dur": 9.0,
+   "text": "control to AR would be would be terrible. [raclement de gorge] Um, on the positive side, I mean there are people who call the kind of like two models from Astra",
+   "label": "32:54"
+  },
+  {
+   "start": 1983.0,
+   "dur": 7.0,
+   "text": "internally the infinity machine and it really does kind of feel that way in terms of any piece of new you want, any",
+   "label": "33:03"
+  },
+  {
+   "start": 1990.0,
+   "dur": 12.0,
+   "text": "big discovery you want like you know subject to getting data back from world and kind of make significant product somehow.",
+   "label": "33:10"
+  },
+  {
+   "start": 2002.0,
+   "dur": 7.0,
+   "text": "Hi, I'm Step and um I'm curious about obviously the perception of AI in the US start polarizing. You guys mentioned",
+   "label": "33:22"
+  },
+  {
+   "start": 2009.0,
+   "dur": 7.0,
+   "text": "earlier about creating products that make it easy for to use intively. I'm just curious how you guys think about that problem like is it a big problem thinking about and is there anything",
+   "label": "33:29"
+  },
+  {
+   "start": 2016.0,
+   "dur": 9.0,
+   "text": "else you're doing to that in particular that um a very wise politician once said to me",
+   "label": "33:36"
+  },
+  {
+   "start": 2025.0,
+   "dur": 7.0,
+   "text": "something I'll butcher a little bit but it was something like when people are angry about something you can believe the anger but not always the reason and",
+   "label": "33:45"
+  },
+  {
+   "start": 2032.0,
+   "dur": 9.0,
+   "text": "so I think people do have a real source of anxiety or anger about AI and",
+   "label": "33:52"
+  },
+  {
+   "start": 2041.0,
+   "dur": 8.0,
+   "text": "it gets projected to things like data centers or water use because it's kind of like not clear what you're supposed",
+   "label": "34:01"
+  },
+  {
+   "start": 2049.0,
+   "dur": 8.0,
+   "text": "to point it at and it's also not clear it's hard to articulated exactly what people are afraid of or at least it was recently when people started like you",
+   "label": "34:09"
+  },
+  {
+   "start": 2057.0,
+   "dur": 9.0,
+   "text": "know people are going to have their power [raclement de gorge] the world is going to get destroyed like ok we think we can all agree that's really bad but there's something between today and",
+   "label": "34:17"
+  },
+  {
+   "start": 2066.0,
+   "dur": 9.0,
+   "text": "there which I think is just like a gradual loss of people's power and ability imp the future that",
+   "label": "34:26"
+  },
+  {
+   "start": 2075.0,
+   "dur": 12.0,
+   "text": "our industry has not done a good job of making sure we build away from that direction [raclement de gorge]",
+   "label": "34:35"
+  },
+  {
+   "start": 2087.0,
+   "dur": 8.0,
+   "text": "how will you for um",
+   "label": "34:47"
+  },
+  {
+   "start": 2095.0,
+   "dur": 9.0,
+   "text": "I generally speaking don't think small children should use much technology of any sort uh and our kids Uh I'm very extremely technology but I",
+   "label": "34:55"
+  },
+  {
+   "start": 2104.0,
+   "dur": 8.0,
+   "text": "think the first years of life uh I believe that kids do great you know running around in nature and sort of exploring the physical world. I'm not",
+   "label": "35:04"
+  },
+  {
+   "start": 2112.0,
+   "dur": 9.0,
+   "text": "like super, you know, our kids can never see a screen, but it's not like a it's not like a part of their lives. And certainly like watching",
+   "label": "35:12"
+  },
+  {
+   "start": 2121.0,
+   "dur": 8.0,
+   "text": "kids scrolling like kid brain rot of shortc video I triggers like some very deep protective response to me like this",
+   "label": "35:21"
+  },
+  {
+   "start": 2129.0,
+   "dur": 6.0,
+   "text": "is not a fair thing to do to young brains. Maybe it's not a fair thing to do with adult brains either. Um,",
+   "label": "35:29"
+  },
+  {
+   "start": 2135.0,
+   "dur": 7.0,
+   "text": "I'm sure my kids will use AI will be an important part of their lives, but my kids are very small and I don't think",
+   "label": "35:35"
+  },
+  {
+   "start": 2142.0,
+   "dur": 9.0,
+   "text": "it's appropriate at this stage. And then, [raclement de gorge] you know, eventually I hope we build such great stuff that they're able to",
+   "label": "35:42"
+  },
+  {
+   "start": 2151.0,
+   "dur": 8.0,
+   "text": "create and explore and, you know, make useful things for each other, for the broader world uh but have like way more",
+   "label": "35:51"
+  },
+  {
+   "start": 2159.0,
+   "dur": 5.0,
+   "text": "time to actually interact with other people, which is what I assume people will still mostly care about. Great.",
+   "label": "35:59"
+  },
+  {
+   "start": 2164.0,
+   "dur": 3.0,
+   "text": "Thank you so for your time out. Thank you all for your questions.",
+   "label": "36:04"
+  },
+  {
+   "start": 2167.0,
+   "dur": 15.0,
+   "text": "[applaudissements]",
+   "label": "36:07"
+  },
+  {
+   "start": 2182.0,
+   "dur": 3.0,
+   "text": "Hi. Hey. Hey. I have a question. Yeah.",
+   "label": "36:22"
+  },
+  {
+   "start": 2185.0,
+   "dur": 5.0,
+   "text": "Do you really think that AI will kill human in the next 10 years? No. Why?",
+   "label": "36:25"
+  },
+  {
+   "start": 2190.0,
+   "dur": 7.0,
+   "text": "cuuse I think we're going to work really hard to figure out alignment and safety and monitorability and security and if not we will slow down progress until we",
+   "label": "36:30"
+  },
+  {
+   "start": 2197.0,
+   "dur": 7.0,
+   "text": "can make more progress there first. But are you ready to work with Overlab? Yes, for sure.",
+   "label": "36:37"
+  },
+  {
+   "start": 2204.0,
+   "dur": 7.0,
+   "text": "Same if you are like if you do IPO and you will become a company in market etc.",
+   "label": "36:44"
+  },
+  {
+   "start": 2211.0,
+   "dur": 17.0,
+   "text": "Well, we're not rushing to do that, but yes, even if we a public company, we would still do that. Ok.",
+   "label": "36:51"
+  },
+  {
+   "start": 2228.0,
+   "dur": 1.0,
+   "text": "Avec plaisir. On peut parler français ?",
+   "label": "37:08"
+  },
+  {
+   "start": 2229.0,
+   "dur": 5.0,
+   "text": "Ouais, un petit OK. J'ai une question à te poser.",
+   "label": "37:09"
+  },
+  {
+   "start": 2234.0,
+   "dur": 4.0,
+   "text": "J'ai une question à te poser. Il y a beaucoup de personnes qui parlent de plus en plus du taste.",
+   "label": "37:14"
+  },
+  {
+   "start": 2238.0,
+   "dur": 8.0,
+   "text": "Ouais. Taste comm Ouais. Tu Ouais. Comme nouvelle nouvelle nouveau skill ultra important, tu en penses quoi ? Ah oui, je pense que c'est",
+   "label": "37:18"
+  },
+  {
+   "start": 2246.0,
+   "dur": 8.0,
+   "text": "le la chose la plus importante en ce moment, c'est d'avoir du goût, de savoir qu'est-ce qui qu'est-ce qui a c'est c'est quoi le bon goût, c'est quoi",
+   "label": "37:26"
+  },
+  {
+   "start": 2254.0,
+   "dur": 5.0,
+   "text": "mauvais goût, c'est quoi l'audience pour laquelle tu construis ton produit ?",
+   "label": "37:34"
+  },
+  {
+   "start": 2259.0,
+   "dur": 9.0,
+   "text": "C'est quoi les secrets dans une équipe comme Codex, comme Open AI qui release des features à plus savoir quoi en faire, limite ? C'est quoi le secret d'une équipe comme ça ?",
+   "label": "37:39"
+  },
+  {
+   "start": 2268.0,
+   "dur": 9.0,
+   "text": "Euh c'est c'est vraiment des gens qui étaient aussi des ex-founders. Euh on a beaucoup on a beaucoup de",
+   "label": "37:48"
+  },
+  {
+   "start": 2277.0,
+   "dur": 7.0,
+   "text": "euh on a beaucoup de X-Finders qui ont juste envie de de construire des nouvelles choses, de faire avancer la science, de faire avancer la technologie",
+   "label": "37:57"
+  },
+  {
+   "start": 2284.0,
+   "dur": 8.0,
+   "text": "et on peut pas s'empêcher de créer des nouvelles choses. Euh et alors après, on a aussi une communauté et on est très on est toujours super content de faire",
+   "label": "38:04"
+  },
+  {
+   "start": 2292.0,
+   "dur": 3.0,
+   "text": "découvrir des nouvelles nouvelles choses et d'apprendre de la communauté.",
+   "label": "38:12"
+  },
+  {
+   "start": 2295.0,
+   "dur": 9.0,
+   "text": "Alors, j'ai une question moi qu'on me se pose à chaque fois quand je fais des lives sur Twitch. On se demande est-ce que tu as tous les mois des quotas de reset autorisés par le la team finance",
+   "label": "38:15"
+  },
+  {
+   "start": 2304.0,
+   "dur": 7.0,
+   "text": "contact ? [rires] Non non, il y a pas il y a pas de cotas. C'est si on casse quelque chose, on resette.",
+   "label": "38:24"
+  },
+  {
+   "start": 2311.0,
+   "dur": 9.0,
+   "text": "[musique]",
+   "label": "38:31"
+  },
+  {
+   "start": 2320.0,
+   "dur": 4.0,
+   "text": "C'est assez cool ici quand même. Regardez.",
+   "label": "38:40"
+  },
+  {
+   "start": 2324.0,
+   "dur": 7.0,
+   "text": "Limite franchement les nom croirait pas trop à San Francisco je trouve.",
+   "label": "38:44"
+  },
+  {
+   "start": 2331.0,
+   "dur": 8.0,
+   "text": "Et voilà les amis, les bureaux d'op sont juste là. Je viens de sortir, j'ai pris un café avec des gens chez Open On a parlé de tout un tas de choses dont je peux pas forcément vous parler mais en",
+   "label": "38:51"
+  },
+  {
+   "start": 2339.0,
+   "dur": 6.0,
+   "text": "tout cas ce qui est ultra intéressant, j'ai voulu m'intéresser un peu à Open AI",
+   "label": "38:59"
+  },
+  {
+   "start": 2345.0,
+   "dur": 8.0,
+   "text": "et le principal truc qui en ressort, c'est que c'est assez intéressant de voir qu'open AI en interne, j'ai",
+   "label": "39:05"
+  },
+  {
+   "start": 2353.0,
+   "dur": 5.0,
+   "text": "l'impression qu'ils ont toujours un esprit un peu start-up, c'est-à-dire qu'il se considèrent vraiment pas comme des gros.",
+   "label": "39:13"
+  },
+  {
+   "start": 2358.0,
+   "dur": 5.0,
+   "text": "Il y a un chiffre qu'on m'a donné, moi je trouve absolument fou.",
+   "label": "39:18"
+  },
+  {
+   "start": 2363.0,
+   "dur": 10.0,
+   "text": "Ils sont 7000. C'est l'équivalent d'un Doctolib avec 1 milliard d'utilisateurs, tu vois. Et du coup, ils ont des défis",
+   "label": "39:23"
+  },
+  {
+   "start": 2373.0,
+   "dur": 7.0,
+   "text": "gigantesques, mais ils ont toujours cette mentalité un peu de start-up qui est assez intéressante à voir à l'intérieur. Et maintenant, je dois",
+   "label": "39:33"
+  },
+  {
+   "start": 2380.0,
+   "dur": 13.0,
+   "text": "rejoindre un copain qui travaille ici, qui a travaillé chez Adobe. On va aller manger ensemble et cet après-midi, on je do j'ai rendez-vous dans un appartement pour voir des robots faire le ménage.",
+   "label": "39:40"
+  },
+  {
+   "start": 2393.0,
+   "dur": 4.0,
+   "text": "Cette ville, elle va beaucoup trop vite. Comment ça va ? Ça va et toi ?",
+   "label": "39:53"
+  },
+  {
+   "start": 2397.0,
+   "dur": 3.0,
+   "text": "Tranquillement, ça fait plaisir. Bah grave.",
+   "label": "39:57"
+  },
+  {
+   "start": 2400.0,
+   "dur": 7.0,
+   "text": "Grave grave grave grave. Purée, j'étais en train de monter mes trucs moi. Toi, c'est quand que tu es arrivé pour la première fois ? Ici 2015. Pourquoi ? Pour faire quoi ?",
+   "label": "40:00"
+  },
+  {
+   "start": 2407.0,
+   "dur": 3.0,
+   "text": "Pour Stanford. Pour le master.",
+   "label": "40:07"
+  },
+  {
+   "start": 2410.0,
+   "dur": 2.0,
+   "text": "Ouais. Pour le master. Du coup, tu as fait Stanford ? [musique] Ouais.",
+   "label": "40:10"
+  },
+  {
+   "start": 2412.0,
+   "dur": 2.0,
+   "text": "Et après, tu as commencé direct à travailler.",
+   "label": "40:12"
+  },
+  {
+   "start": 2414.0,
+   "dur": 2.0,
+   "text": "Et ensuite, j'ai commencé direct à travailler.",
+   "label": "40:14"
+  },
+  {
+   "start": 2416.0,
+   "dur": 1.0,
+   "text": "Travailler chez ici chez Adobe ?",
+   "label": "40:16"
+  },
+  {
+   "start": 2417.0,
+   "dur": 2.0,
+   "text": "Chez Adobe à San Francisco.",
+   "label": "40:17"
+  },
+  {
+   "start": 2419.0,
+   "dur": 7.0,
+   "text": "Et tu as fait quoi là-bas ? J'étais je faisais de la computer vision en fait pour Adob Stock donc leur base de",
+   "label": "40:19"
+  },
+  {
+   "start": 2426.0,
+   "dur": 2.0,
+   "text": "données d'imag",
+   "label": "40:26"
+  },
+  {
+   "start": 2428.0,
+   "dur": 2.0,
+   "text": "[musique]",
+   "label": "40:28"
+  },
+  {
+   "start": 2430.0,
+   "dur": 8.0,
+   "text": "et en fait ils avaient c'était en 2017 donc le tout début de la computer visionne où tu utiliser des eding pour",
+   "label": "40:30"
+  },
+  {
+   "start": 2438.0,
+   "dur": 8.0,
+   "text": "euh pour la le système de search en fait qui était plus keyword based mais vraiment avec",
+   "label": "40:38"
+  },
+  {
+   "start": 2446.0,
+   "dur": 5.0,
+   "text": "euh avec de la vision c'était le tout début quoi.",
+   "label": "40:46"
+  },
+  {
+   "start": 2451.0,
+   "dur": 7.0,
+   "text": "Oh purée, oh là là, moi aussi j'avais fait du computer vision de fou à cette époque. C'était c'est marrant parce que pour moi le compter vision c'est",
+   "label": "40:51"
+  },
+  {
+   "start": 2458.0,
+   "dur": 8.0,
+   "text": "vraiment ce qui a permis de démocratiser de fouia parce qu'en fait tu avais des trucs très visuels, tu vois. C'est pour ça avec Imaginet en 2011 et tout c'était",
+   "label": "40:58"
+  },
+  {
+   "start": 2466.0,
+   "dur": 8.0,
+   "text": "très visuel et très rapidement en fait les gens se rendaient compte que ah purée, OK, là c'est Lia qui voit. Tu vois ce que je veux dire ? Ouais. Le chat et le chien.",
+   "label": "41:06"
+  },
+  {
+   "start": 2474.0,
+   "dur": 7.0,
+   "text": "Ouais, exactement. L'identification, la classification et tout. Et après là finalement après tu as travaillé chez Firefox et après Mozzilla.",
+   "label": "41:14"
+  },
+  {
+   "start": 2481.0,
+   "dur": 4.0,
+   "text": "Ouais, Mozilla hyper intéressant comme boîte en fait.",
+   "label": "41:21"
+  },
+  {
+   "start": 2485.0,
+   "dur": 8.0,
+   "text": "Ils ont à la fois une fondation et Mozilla Corporation qui fait des produits et il voulait vraiment repartir d'une page blanche en début 2023 juste",
+   "label": "41:25"
+  },
+  {
+   "start": 2493.0,
+   "dur": 9.0,
+   "text": "après chat GPT pour essayer de d'avoir une voix un peu un peu unique dans l'écosystème parce qu'ils tiennent à la fois la policie.",
+   "label": "41:33"
+  },
+  {
+   "start": 2502.0,
+   "dur": 7.0,
+   "text": "Ils sont très présents sur les enjeux advocacie policy et à la fois euh ils ont Firefox et ils peuvent produire",
+   "label": "41:42"
+  },
+  {
+   "start": 2509.0,
+   "dur": 9.0,
+   "text": "des trucs et puis euh tout de suite il a fallu aussi beaucoup de comput donc en fonction des labs qui avaient vraiment le compute et les autres qui l'avaient",
+   "label": "41:49"
+  },
+  {
+   "start": 2518.0,
+   "dur": 3.0,
+   "text": "pas, tu pouvais pas travailler sur les mêmes trucs.",
+   "label": "41:58"
+  },
+  {
+   "start": 2521.0,
+   "dur": 9.0,
+   "text": "Mais du coup moi ma question que j'ai Victor c'est est-ce que tu dois faire ta vie finalement en France ou aux US ? Non,",
+   "label": "42:01"
+  },
+  {
+   "start": 2530.0,
+   "dur": 6.0,
+   "text": "maintenant je pense que au moins pour les 10 prochaines années euh Ouais. Pourquoi ?",
+   "label": "42:10"
+  },
+  {
+   "start": 2536.0,
+   "dur": 8.0,
+   "text": "Euh c'est je pense vraiment à la fois une question",
+   "label": "42:16"
+  },
+  {
+   "start": 2544.0,
+   "dur": 8.0,
+   "text": "de culture et d'opportunité. d'opportunité, c'est juste que le",
+   "label": "42:24"
+  },
+  {
+   "start": 2552.0,
+   "dur": 7.0,
+   "text": "la qualité des jobs à divergé depuis je pense plusieurs",
+   "label": "42:32"
+  },
+  {
+   "start": 2559.0,
+   "dur": 8.0,
+   "text": "années assez significativement. Et quand tu dis la qualité, tu parles de quoi ? salaires, des challenges, de la culture, l'intérêt du job, de la",
+   "label": "42:39"
+  },
+  {
+   "start": 2567.0,
+   "dur": 7.0,
+   "text": "mission, de ce que tu fais, le type de personne avec qui tu travailles, même s'il y a évidemment encore des talents très forts juste en terme de",
+   "label": "42:47"
+  },
+  {
+   "start": 2574.0,
+   "dur": 5.0,
+   "text": "concentration, c'est de plusieurs ordres de grandeur meilleur ici.",
+   "label": "42:54"
+  },
+  {
+   "start": 2579.0,
+   "dur": 5.0,
+   "text": "Il y a il y a un peu une vibe qui monte aussi aux États-Unis, antidata center.",
+   "label": "42:59"
+  },
+  {
+   "start": 2584.0,
+   "dur": 9.0,
+   "text": "Il y a l'opinion publique et je pense que l'opinion publique aujourd'hui en France, tu lui dis 12 GW, les gens, ils vont dire \"Ouais, OK, tu es bien gentil mais j'arrive pas à payer mon ESK\", tu vois. Totalement. Et c'est pour ça que",
+   "label": "43:04"
+  },
+  {
+   "start": 2593.0,
+   "dur": 8.0,
+   "text": "autour de ça, il faut projeter les gens dans une vision et leur dire à la fois col bleu, col blanc, c'est-à-dire",
+   "label": "43:13"
+  },
+  {
+   "start": 2601.0,
+   "dur": 7.0,
+   "text": "tout autour des villes où Colossus est implanté. Donc les data center de Space",
+   "label": "43:21"
+  },
+  {
+   "start": 2608.0,
+   "dur": 8.0,
+   "text": "SpaceX, il y a un shortage de job euh pour les villes. Elles récolte énormément de taxes en plus, ils deviennent beaucoup",
+   "label": "43:28"
+  },
+  {
+   "start": 2616.0,
+   "dur": 8.0,
+   "text": "plus riches et globalement si tu ajoutes 5 GW aux États-Unis,",
+   "label": "43:36"
+  },
+  {
+   "start": 2624.0,
+   "dur": 10.0,
+   "text": "ça se traduit quasi mécaniquement à en un point de PIIB euh de plus euh dans enfin dans dans le P américain.",
+   "label": "43:44"
+  },
+  {
+   "start": 2634.0,
+   "dur": 9.0,
+   "text": "Imagine sur c'est sur la latérale du vide là en France, tu mets allez 10 12 GW avec 3 qu data center d'ici 10 ans.",
+   "label": "43:54"
+  },
+  {
+   "start": 2643.0,
+   "dur": 7.0,
+   "text": "Genre en fait, je pense que les gens ils se rendent pas compte ce que ça peut impliquer pour la France tu vois. Mais ça il faut avoir une vision moyen terme.",
+   "label": "44:03"
+  },
+  {
+   "start": 2650.0,
+   "dur": 9.0,
+   "text": "Je dis pas long terme une vision moyen terme. Et malheureusement aujourd'hui les gens en France je pense ont une vision très courtmiste parce qu'il y a énormément de gens qui comptent leur",
+   "label": "44:10"
+  },
+  {
+   "start": 2659.0,
+   "dur": 8.0,
+   "text": "leur leur économie à la fin du mois. Il y a des gens qui sont de plus en plus dans la merde et cetera et cetera. Du coup, c'est difficile d'avoir une vision optimiste quand tu as des gens qui sont autant en galère, tu vois.",
+   "label": "44:19"
+  },
+  {
+   "start": 2667.0,
+   "dur": 8.0,
+   "text": "Et en fait, il y a pas de coûpt d'opportunité. Donc c'est-à-dire que l'investissement privé, s'il va pas là dans ces data",
+   "label": "44:27"
+  },
+  {
+   "start": 2675.0,
+   "dur": 5.0,
+   "text": "center, il ira dans d'autres data centers à l'étranger, mais il ira pas dans nos hôpitaux. C'est intéressant ça. Ça c'est un très bon point.",
+   "label": "44:35"
+  },
+  {
+   "start": 2680.0,
+   "dur": 4.0,
+   "text": "Il y a pas de coup d'opportunité à dire si on le mettait dans les dans les hôpitaux.",
+   "label": "44:40"
+  },
+  {
+   "start": 2684.0,
+   "dur": 4.0,
+   "text": "J'avais pas avancé. Ah [ __ ] c'est smart.",
+   "label": "44:44"
+  },
+  {
+   "start": 2688.0,
+   "dur": 0.0,
+   "text": "[grognement]",
+   "label": "44:48"
+  },
+  {
+   "start": 2688.0,
+   "dur": 5.0,
+   "text": "Plus de batterie. Bon, en tout cas, c'est trop cool de parler avec toi. On va finir de manger.",
+   "label": "44:48"
+  },
+  {
+   "start": 2693.0,
+   "dur": 3.0,
+   "text": "Oh, depuis tout à l'heure, on ne voit même plus.",
+   "label": "44:53"
+  },
+  {
+   "start": 2696.0,
+   "dur": 5.0,
+   "text": "Merci beaucoup, Victor. Tu veux dire un dernier mot ? Non, merci. Faut faut pas perdre àir.",
+   "label": "44:56"
+  },
+  {
+   "start": 2701.0,
+   "dur": 8.0,
+   "text": "Faut pas On a jamais perdu. [rires] Les amis, on se retrouve dans 2 secondes. Je finis de manger et après on",
+   "label": "45:01"
+  },
+  {
+   "start": 2709.0,
+   "dur": 9.0,
+   "text": "va visiter une boîte de robotique. Bon, dans tous les cas là, on va voir le futur. On est dans une voiture autonome et on va direction",
+   "label": "45:09"
+  },
+  {
+   "start": 2718.0,
+   "dur": 8.0,
+   "text": "une boîte qui s'appelle T Robotics qui fait du ménage autonome. C'est assez marrant d'ailleurs parce que je vous mets les screens ici mais en fait je les",
+   "label": "45:18"
+  },
+  {
+   "start": 2726.0,
+   "dur": 9.0,
+   "text": "ai vu sur Twitter il y a de 3 jours et j'ai demandé à Codex de trouver le mail de leur CEO. il a trouvé le mail euh il",
+   "label": "45:26"
+  },
+  {
+   "start": 2735.0,
+   "dur": 8.0,
+   "text": "est il a DM aussi sur Twitter et en fait quelques heures après, j'ai eu son condateur qui m'a répondu et qui m'a dit \"Oui, il y a pas de problème. Merci de",
+   "label": "45:35"
+  },
+  {
+   "start": 2743.0,
+   "dur": 8.0,
+   "text": "la prise de contact, on peut venir faire le ménage chez vous ?\" J'ai dit \"Mais en fait, je suis à l'hôtel, on veut pas faire le ménage chez moi.\" Je lui dis \"Si vous voulez, vous pouvez venir à",
+   "label": "45:43"
+  },
+  {
+   "start": 2751.0,
+   "dur": 7.0,
+   "text": "l'hôtel.\" Ils m'ont dit \"Ah, nos robots, ils sont pour l'instant optimisés pour faire le ménage chez les gens chez dans des appartements et pas dans des",
+   "label": "45:51"
+  },
+  {
+   "start": 2758.0,
+   "dur": 7.0,
+   "text": "chambres d'hôtel.\" Il a dit, \"Du coup, on vous propose de venir à notre appart.\" Et du coup, j'ai dit \"OK, ça c'est vous voyez typiquement ça c'est",
+   "label": "45:58"
+  },
+  {
+   "start": 2765.0,
+   "dur": 10.0,
+   "text": "vraiment un truc américain.\" OK, donc là on est dans un coin très très résidentiel de San Francisco.",
+   "label": "46:05"
+  },
+  {
+   "start": 2775.0,
+   "dur": 8.0,
+   "text": "On est à mission et j'ai rendez-vous ici pour la vidéo où je vais voir des robots faire le",
+   "label": "46:15"
+  },
+  {
+   "start": 2783.0,
+   "dur": 7.0,
+   "text": "ménage. Donc c'est des appartements très traditionnels San Francisco. Regardez, voyez ?",
+   "label": "46:23"
+  },
+  {
+   "start": 2790.0,
+   "dur": 7.0,
+   "text": "Voilà, le but de ces entreprises, c'est vraiment la promesse de la promesse de ce type d'entreprise, c'est vraiment de dire \"B, on peut venir nettoyer chez",
+   "label": "46:30"
+  },
+  {
+   "start": 2797.0,
+   "dur": 13.0,
+   "text": "vous n'importe où que vous soyez.\" OK.",
+   "label": "46:37"
+  },
+  {
+   "start": 2810.0,
+   "dur": 8.0,
+   "text": "Ok.",
+   "label": "46:50"
+  },
+  {
+   "start": 2818.0,
+   "dur": 8.0,
+   "text": "on ourots. So making sure that right now teleoperated a lot of the time so there's a human watching it and then",
+   "label": "46:58"
+  },
+  {
+   "start": 2826.0,
+   "dur": 8.0,
+   "text": "giving it some guidance to do an overall movement but of course the goal is to over time make it more and more fully",
+   "label": "47:06"
+  },
+  {
+   "start": 2834.0,
+   "dur": 8.0,
+   "text": "autonomous as well. Can you talk to us a little bit about robotics? Mhm. Sure. We are a uh humanoid labor service",
+   "label": "47:14"
+  },
+  {
+   "start": 2842.0,
+   "dur": 11.0,
+   "text": "specializing in house cleaning. So we mostly clean apartments, houses, um and offices as well here in the Bay Area.",
+   "label": "47:22"
+  },
+  {
+   "start": 2853.0,
+   "dur": 8.0,
+   "text": "You do have a Roma. Wow. All right. I'm going to leave him. Yeah.",
+   "label": "47:33"
+  },
+  {
+   "start": 2861.0,
+   "dur": 11.0,
+   "text": "Ok. Bye. Thank you. Ok. There we go. I love it.",
+   "label": "47:41"
+  },
+  {
+   "start": 2872.0,
+   "dur": 11.0,
+   "text": "It's all right. Whoa. [rires] There you go. That's amazing. Going to give it his tools.",
+   "label": "47:52"
+  },
+  {
+   "start": 2883.0,
+   "dur": 6.0,
+   "text": "All right.",
+   "label": "48:03"
+  },
+  {
+   "start": 2889.0,
+   "dur": 7.0,
+   "text": "That's amazing. So, we have a camera here. Oh, ok. I see them",
+   "label": "48:09"
+  },
+  {
+   "start": 2896.0,
+   "dur": 7.0,
+   "text": "wow wow and how many cleaning do you do per",
+   "label": "48:16"
+  },
+  {
+   "start": 2903.0,
+   "dur": 5.0,
+   "text": "day currently? Five per day. Five per day.",
+   "label": "48:23"
+  },
+  {
+   "start": 2908.0,
+   "dur": 7.0,
+   "text": "And does the teleoperator right now have VR?",
+   "label": "48:28"
+  },
+  {
+   "start": 2915.0,
+   "dur": 4.0,
+   "text": "Hop. Nice. Ok.",
+   "label": "48:35"
+  },
+  {
+   "start": 2919.0,
+   "dur": 7.0,
+   "text": "Alr [rires] am OK les amis, le robot il vient de demander s'il va faire les toilettes. Évidemment qu'il va faire les toilettes.",
+   "label": "48:39"
+  },
+  {
+   "start": 2926.0,
+   "dur": 2.0,
+   "text": "On va aller le voir faire les toilettes.",
+   "label": "48:46"
+  },
+  {
+   "start": 2928.0,
+   "dur": 5.0,
+   "text": "Bon les potes, qui veut un robot comme ça qui va qui va nettoyer ?",
+   "label": "48:48"
+  },
+  {
+   "start": 2933.0,
+   "dur": 5.0,
+   "text": "Allez venez. Regardez, il va aller nettoyer les toilettes.",
+   "label": "48:53"
+  },
+  {
+   "start": 2938.0,
+   "dur": 7.0,
+   "text": "Allez mon pote, tu vas travailler maintenant. Voilà, c'est bien. Et plus vite que ça.",
+   "label": "48:58"
+  },
+  {
+   "start": 2945.0,
+   "dur": 6.0,
+   "text": "Attendez les amis, le robot, il va se nettoyer les mains après avoir nettoyé les toilettes.",
+   "label": "49:05"
+  },
+  {
+   "start": 2951.0,
+   "dur": 8.0,
+   "text": "Stay clean, il m'a dit. [rires] Attendez, c'est un truc de fou. Là, il y a un robot qui se nettoie les mains pour",
+   "label": "49:11"
+  },
+  {
+   "start": 2959.0,
+   "dur": 10.0,
+   "text": "rester propre. Non, je suis pas en train de regarder ça quand même. Non mais on est où ?",
+   "label": "49:19"
+  },
+  {
+   "start": 2969.0,
+   "dur": 9.0,
+   "text": "C'est quoi ce bordel ? Il vient de nettoyer les toilettes et du coup il se nettoie les now.",
+   "label": "49:29"
+  },
+  {
+   "start": 2978.0,
+   "dur": 20.0,
+   "text": "A control",
+   "label": "49:38"
+  },
+  {
+   "start": 2998.0,
+   "dur": 8.0,
+   "text": "mode. They can wipe, they can vacuum clean, they can m they can walk and follow like people around autonomously",
+   "label": "49:58"
+  },
+  {
+   "start": 3006.0,
+   "dur": 7.0,
+   "text": "but at the end of the day still up to the teleoperator when they want to use their own movements versus the full",
+   "label": "50:06"
+  },
+  {
+   "start": 3013.0,
+   "dur": 7.0,
+   "text": "autonomy. Does that mean that I think we see more and more robots in the coming",
+   "label": "50:13"
+  },
+  {
+   "start": 3020.0,
+   "dur": 6.0,
+   "text": "years doing like this kind of task because I have seen um",
+   "label": "50:20"
+  },
+  {
+   "start": 3026.0,
+   "dur": 8.0,
+   "text": "for studies where they are saying like we will need I don't know Japan for",
+   "label": "50:26"
+  },
+  {
+   "start": 3034.0,
+   "dur": 7.0,
+   "text": "example will need like 1 million people in the next year as workforce yes and",
+   "label": "50:34"
+  },
+  {
+   "start": 3041.0,
+   "dur": 8.0,
+   "text": "they don't have the people to in South Korea for example Oh yeah. And",
+   "label": "50:41"
+  },
+  {
+   "start": 3049.0,
+   "dur": 8.0,
+   "text": "that's why they urging the development of robotics yes we do get a lot of inbound from Korea",
+   "label": "50:49"
+  },
+  {
+   "start": 3057.0,
+   "dur": 8.0,
+   "text": "from Yeah. from South Korea and Japan and even Europe as well. Yeah. So in this kind of society, I think it's it's",
+   "label": "50:57"
+  },
+  {
+   "start": 3065.0,
+   "dur": 6.0,
+   "text": "no problem. I mean it's not see as a replacement. Yeah. They like sorry bring the humans.",
+   "label": "51:05"
+  },
+  {
+   "start": 3071.0,
+   "dur": 7.0,
+   "text": "But where are the humans? we we're looking for them and there there are none for that type of job. So what what",
+   "label": "51:11"
+  },
+  {
+   "start": 3078.0,
+   "dur": 6.0,
+   "text": "what are we supposed to do? Um so yeah can help them for sure.",
+   "label": "51:18"
+  },
+  {
+   "start": 3084.0,
+   "dur": 17.0,
+   "text": "Just keep going no sting him.",
+   "label": "51:24"
+  },
+  {
+   "start": 3101.0,
+   "dur": 9.0,
+   "text": "OK les amis, je viens juste de sortir là de l'appartement de la cofondatrice qui m'a fait la démo. Je vais pas",
+   "label": "51:41"
+  },
+  {
+   "start": 3110.0,
+   "dur": 8.0,
+   "text": "commander Doimo tout de suite en fait que je marche un peu. C'est trop bizarre à expliquer, mais",
+   "label": "51:50"
+  },
+  {
+   "start": 3118.0,
+   "dur": 8.0,
+   "text": "c'est un sentiment trop bizarre les gars. Genre un robot qui fait le ménage chez toi, c'est exactement le même sentiment que Un peu le même type de",
+   "label": "51:58"
+  },
+  {
+   "start": 3126.0,
+   "dur": 9.0,
+   "text": "sentiment que j'ai expérimenté avec les Wo. Faudrait que je me renseigne d'ailleurs pour savoir si c'est pas un",
+   "label": "52:06"
+  },
+  {
+   "start": 3135.0,
+   "dur": 9.0,
+   "text": "ça pororte pas un nom le fait de voir un robot réaliser un truc enfin voir un truc non humain réaliser un truc",
+   "label": "52:15"
+  },
+  {
+   "start": 3144.0,
+   "dur": 8.0,
+   "text": "humain. Genre c'est vraiment très bizarre comme sensation les gars. Je sais pas",
+   "label": "52:24"
+  },
+  {
+   "start": 3152.0,
+   "dur": 7.0,
+   "text": "ça ça me fait un peu de mal au ventre en fait je vous jure. Je surjoue pas. Premier",
+   "label": "52:32"
+  },
+  {
+   "start": 3159.0,
+   "dur": 8.0,
+   "text": "degré. C'est vraiment très étrange d'avoir cette sensation d'avoir vu un robot réaliser une tâche, un humanoïde",
+   "label": "52:39"
+  },
+  {
+   "start": 3167.0,
+   "dur": 8.0,
+   "text": "mais je sais que c'est pas un humain en fait. C'est un peu Non, en fait j'ai jamais expérimenté ça. Je peux même pas vous dire c'est un peu une certaine",
+   "label": "52:47"
+  },
+  {
+   "start": 3175.0,
+   "dur": 9.0,
+   "text": "sensation mais je pense qu'il faut que je comme on dit I need to touch grass tu vois j'ai",
+   "label": "52:55"
+  },
+  {
+   "start": 3184.0,
+   "dur": 10.0,
+   "text": "besoin de toucher de l'herbe là. Là, j'ai besoin de OK. OK. C'est la vraie vie. C'est la vraie vie. [souffle coupé]",
+   "label": "53:04"
+  },
+  {
+   "start": 3194.0,
+   "dur": 6.0,
+   "text": "C'est trop bizarre. Je sais pas où je vais. J'ai juste besoin de marcher au soleil.",
+   "label": "53:14"
+  },
+  {
+   "start": 3200.0,
+   "dur": 11.0,
+   "text": "Tenez, je vous montre. On va Je vous montre. En attendant là, on rentre dans le quartier espagnol de San Francisco, Latino Cultural District. C'est un quartier qui s'appelle Mission.",
+   "label": "53:20"
+  },
+  {
+   "start": 3211.0,
+   "dur": 8.0,
+   "text": "C'est un quartier assez cool que j'aime bien. C'est très hispanique, beaucoup de Mexicains,",
+   "label": "53:31"
+  },
+  {
+   "start": 3219.0,
+   "dur": 22.0,
+   "text": "Amérique du Sud et cetera. Voilà à quoi ça ressemble. Bon, je vais continuer à marcher un peu et on passe à la suite du voyage.",
+   "label": "53:39"
+  },
+  {
+   "start": 3241.0,
+   "dur": 7.0,
+   "text": "Bah après les amis, un des trucs aussi très présent à San Francisco qu'il faut pas oublier, c'est qu'il y a énormément de personnes qui vivent dans la pauvreté",
+   "label": "54:01"
+  },
+  {
+   "start": 3248.0,
+   "dur": 8.0,
+   "text": "qui euh ont été un peu déclassés par la société. Les loyers, ils ont explosé ces 20 30 dernières années. Il y a",
+   "label": "54:08"
+  },
+  {
+   "start": 3256.0,
+   "dur": 4.0,
+   "text": "énormément de personnes sans domicile fixe.",
+   "label": "54:16"
+  },
+  {
+   "start": 3260.0,
+   "dur": 9.0,
+   "text": "Il y a énormément de personnes qui sont dans la drogue aussi. Là par exemple, typiquement, je suis autour de Civic Center. C'est un lieu qui est connu pour accueillir",
+   "label": "54:20"
+  },
+  {
+   "start": 3269.0,
+   "dur": 4.0,
+   "text": "pas mal de précarités dans la rue très visible. Par respect pour ces gens-là.",
+   "label": "54:29"
+  },
+  {
+   "start": 3273.0,
+   "dur": 7.0,
+   "text": "Je vais évidemment pas les filmer mais il faut savoir que ça existe. Il y a certaines personnes qui cherchent pas de colocation en mode tu as ta chambre,",
+   "label": "54:33"
+  },
+  {
+   "start": 3280.0,
+   "dur": 9.0,
+   "text": "j'ai ma chambre mais ils cherchent des colocations dans une même chambre pour pouvoir habiter ensemble dans la même chambre. Il y a des loyers qui peuvent être totalement délirants. Moi, il y a 6",
+   "label": "54:40"
+  },
+  {
+   "start": 3289.0,
+   "dur": 8.0,
+   "text": "ans, quand j'habitais ici, mon loyer il était de 5000 dollars par mois. J'ose même pas imaginer 6 ans plus tard à quel point le loyer il a dû augmenter.",
+   "label": "54:49"
+  },
+  {
+   "start": 3297.0,
+   "dur": 5.0,
+   "text": "Que ça Et vous, vous êtes C'est la première fois que vous venez à San Francisco ? Ouais, moi je suis de Reince.",
+   "label": "54:57"
+  },
+  {
+   "start": 3302.0,
+   "dur": 5.0,
+   "text": "De reince ? OK. Ah oui, ça doit faire un petit choc quand même. Ouais, mais c'est chouette.",
+   "label": "55:02"
+  },
+  {
+   "start": 3307.0,
+   "dur": 7.0,
+   "text": "J'adore les gens viennent de parler et tout. fait draguer à tous les coins de rue. [rires] Des numéos et",
+   "label": "55:07"
+  },
+  {
+   "start": 3314.0,
+   "dur": 9.0,
+   "text": "c'est les États-Unis, c'est pour le coup ça c'est très c'est Ouais, c'est très C'est San Francisco mais c'est très différent de la France. Ici les gens se",
+   "label": "55:14"
+  },
+  {
+   "start": 3323.0,
+   "dur": 7.0,
+   "text": "parent enfin ça peut être bizarre pour nous en vérité. Ouais. Et ça vous plaît San Francisco ? Ah ouais sincèement. Oui.",
+   "label": "55:23"
+  },
+  {
+   "start": 3330.0,
+   "dur": 5.0,
+   "text": "C'est quoi c'est quoi vos principales différences que vous voyez avec la France ?",
+   "label": "55:30"
+  },
+  {
+   "start": 3335.0,
+   "dur": 13.0,
+   "text": "Euh et ici il y a je pense que c'est propre à cette villeel. Il y a une liberté et un respect. J'ai l'impression que les gens ils euh il respectent qui est l'autre.",
+   "label": "55:35"
+  },
+  {
+   "start": 3348.0,
+   "dur": 4.0,
+   "text": "H et puis il y a plein de phrases que j'ai lu un peu partout. C'est ici tu peux être qui tu as envie d'être.",
+   "label": "55:48"
+  },
+  {
+   "start": 3352.0,
+   "dur": 5.0,
+   "text": "Ouais. Ici vous pouvez vous balader en licorne, personne vous dira rien. Par exemple, voilà les gens de respecte.",
+   "label": "55:52"
+  },
+  {
+   "start": 3357.0,
+   "dur": 10.0,
+   "text": "Du coup, c'est ce que vous retenez de San Francisco jusqu'à présent. C'est un sentiment de liberté un peu la liberté, le respect.",
+   "label": "55:57"
+  },
+  {
+   "start": 3367.0,
+   "dur": 7.0,
+   "text": "La gentillesse des gens, ça c'est pour les trucs agréables. Après le coût de la vie, je fais avec ces chiffres, mais je ne connais pas le niveau des salaires,",
+   "label": "56:07"
+  },
+  {
+   "start": 3374.0,
+   "dur": 3.0,
+   "text": "même pour quelqu'un qui bose dans un coffee shop.",
+   "label": "56:14"
+  },
+  {
+   "start": 3377.0,
+   "dur": 9.0,
+   "text": "Ouais, mais en fait c'est ça le problème, c'est que par exemple ici vous avez des gens qui travaillent dans des boîtes de la tech. En fait, tout est fait à San Francisco. Moi, j'ai travaillé pas mal de temps ici. Tout est",
+   "label": "56:17"
+  },
+  {
+   "start": 3386.0,
+   "dur": 17.0,
+   "text": "fait à San Francisco pour les jeunes qui travaillent dans la Tex sans enfant.",
+   "label": "56:26"
+  },
+  {
+   "start": 3403.0,
+   "dur": 5.0,
+   "text": "C'est Pi, j'ai pas envie de planifier spécialement. Laisser porter.",
+   "label": "56:43"
+  },
+  {
+   "start": 3408.0,
+   "dur": 7.0,
+   "text": "Hello tout le monde. Du coup, c'est un nouveau jour à San Francisco. Je plus j'avance, moins j'ai de voix. C'est trop marrant. Mais là, du coup, on va",
+   "label": "56:48"
+  },
+  {
+   "start": 3415.0,
+   "dur": 8.0,
+   "text": "descendre dans la le sud de l'abé, notamment la Silicon Vallée, là où vous y avoir tous les headquarters de méta et",
+   "label": "56:55"
+  },
+  {
+   "start": 3423.0,
+   "dur": 7.0,
+   "text": "cetera et cetera. J'ai rendez-vous avec un développeur français à Microsoft. On va déjeuner ensemble et je vais vous",
+   "label": "57:03"
+  },
+  {
+   "start": 3430.0,
+   "dur": 10.0,
+   "text": "montrer en même temps un peu à quoi ressemble le sud de la baie qui est pour le coup différent du euh de San Francisco. Ici comme il fait beau quand même au mois d'octobre à San Francisco.",
+   "label": "57:10"
+  },
+  {
+   "start": 3440.0,
+   "dur": 9.0,
+   "text": "C'est un truc de fou. Regardez le billboard de codex juste en haut. Encore des lias absolument partout.",
+   "label": "57:20"
+  },
+  {
+   "start": 3449.0,
+   "dur": 5.0,
+   "text": "Du coup pour nous emmener au sud de la baie, je vais rejoindre Quentin. Il m'attend. Il est juste là dans sa Tesla.",
+   "label": "57:29"
+  },
+  {
+   "start": 3454.0,
+   "dur": 8.0,
+   "text": "Et on va un peu parler aussi sur le chemin, je pense. Lui, il habite dans le sud et il était sur San Francisco quelques jours et il m'a gentiment",
+   "label": "57:34"
+  },
+  {
+   "start": 3462.0,
+   "dur": 7.0,
+   "text": "proposé de me descendre, sinon j'aurais dû prendre le Cal train pendant 1 heure qui est un gros gros train que vous",
+   "label": "57:42"
+  },
+  {
+   "start": 3469.0,
+   "dur": 8.0,
+   "text": "prenez au sud de San Francisco et qui vous emmène dans la Silicone Vallé. Hello, ça va ? Ça va et toi ?",
+   "label": "57:49"
+  },
+  {
+   "start": 3477.0,
+   "dur": 2.0,
+   "text": "Ouais, ça va.",
+   "label": "57:57"
+  },
+  {
+   "start": 3479.0,
+   "dur": 9.0,
+   "text": "Ça, j'ai un cadeau pour toi. Je t'ai pris ça. Tu vas voir, il est brindé.",
+   "label": "57:59"
+  },
+  {
+   "start": 3488.0,
+   "dur": 13.0,
+   "text": "Ah merde, attends, j'ai pété mon OK, tu vas voir. Je te l'ai pris. Il est brandé open et cérébrass super sympa. Merci beaucoup. Moi aussi.",
+   "label": "58:08"
+  },
+  {
+   "start": 3501.0,
+   "dur": 2.0,
+   "text": "Waouh ! Mais c'est encore plus petit que l'autre.",
+   "label": "58:21"
+  },
+  {
+   "start": 3503.0,
+   "dur": 10.0,
+   "text": "Ouais, mais c'est incroyable. Et ça c'est quoi ? La version 2 euh c'est la version 2 qui est en fait la version 1 parce que c'est ça qui vendent qu' vont vendre.",
+   "label": "58:23"
+  },
+  {
+   "start": 3513.0,
+   "dur": 1.0,
+   "text": "Ah waouh !",
+   "label": "58:33"
+  },
+  {
+   "start": 3514.0,
+   "dur": 5.0,
+   "text": "Ah ouais mais c'est beaucoup plus petit pour le coup. Ouais ouais. Purée !",
+   "label": "58:34"
+  },
+  {
+   "start": 3519.0,
+   "dur": 2.0,
+   "text": "Incroyable ! Incroyable pour toi hein tu Ah ouais ! C'est un cadeau.",
+   "label": "58:39"
+  },
+  {
+   "start": 3521.0,
+   "dur": 6.0,
+   "text": "Oui c'est mais c'est incroyable mais merci c'est trop cool. Puré on s'ofre des cadeaux mutuellement. J'adore. J'adore.",
+   "label": "58:41"
+  },
+  {
+   "start": 3527.0,
+   "dur": 7.0,
+   "text": "En fait, je pense que la Silicon Valallée, c'est pas un endroit pour les gens qui aiment être tranquilles. Je suis tellement pas d'accord avec toi.",
+   "label": "58:47"
+  },
+  {
+   "start": 3534.0,
+   "dur": 4.0,
+   "text": "Ah ouais, je suis tellement pas d'accord avec toi. Pourquoi ?",
+   "label": "58:54"
+  },
+  {
+   "start": 3538.0,
+   "dur": 8.0,
+   "text": "Moi j'aime pas comme emmerde. J'aime bien être tranquille mais je kiffe la silicone vallée. Juste je vis pas en plein cœur de San Francisco mais je suis",
+   "label": "58:58"
+  },
+  {
+   "start": 3546.0,
+   "dur": 2.0,
+   "text": "tranquille tu vois. Et pourtant je suis dans la vallée.",
+   "label": "59:06"
+  },
+  {
+   "start": 3548.0,
+   "dur": 13.0,
+   "text": "Oui. Non mais quand je veux dire tranquille non en fait tranquille c'est pas le bon mot. Tu as raison. Mais je pense que du coup c'est pas un endroit pour les gens qui veulent un truc moyen.",
+   "label": "59:08"
+  },
+  {
+   "start": 3561.0,
+   "dur": 8.0,
+   "text": "Ça je suis d'accord. Ça je suis d'accord. C'est ça que j'entendais par tranquille. Tu vois ? Un truc plat.",
+   "label": "59:21"
+  },
+  {
+   "start": 3569.0,
+   "dur": 10.0,
+   "text": "Ouais, ça c'est un peu intense ici dans tous les sens. C'est intense dans la tranquillité, ce que tu appelles la tranquillité, dans la non tranquillité.",
+   "label": "59:29"
+  },
+  {
+   "start": 3579.0,
+   "dur": 5.0,
+   "text": "Ça, je suis d'accord.",
+   "label": "59:39"
+  },
+  {
+   "start": 3584.0,
+   "dur": 7.0,
+   "text": "Ouais, c'est un peu du coup c'est pour ça que je pense que la San Francisco, la",
+   "label": "59:44"
+  },
+  {
+   "start": 3591.0,
+   "dur": 7.0,
+   "text": "B et cetera, c'est vraiment W. [cri] W W Wesh wesh. OK, c'est bon, j'ai",
+   "label": "59:51"
+  },
+  {
+   "start": 3598.0,
+   "dur": 10.0,
+   "text": "compris que la Tesla, elle a de la puissance. [rires] Voilà, quand je dis qu' c'est pas un",
+   "label": "59:58"
+  },
+  {
+   "start": 3608.0,
+   "dur": 9.0,
+   "text": "endroit pour être tranquille, tu me donnes raison. [rires] Mais c'est quoi ce bordel ? Mais c'est quoi ce bordel ? C'est quoi ce bordel ?",
+   "label": "1:00:08"
+  },
+  {
+   "start": 3617.0,
+   "dur": 4.0,
+   "text": "Mais attends, elle fait Z0 à 100 en combien ? Euh 2 secondes 5 je crois.",
+   "label": "1:00:17"
+  },
+  {
+   "start": 3621.0,
+   "dur": 2.0,
+   "text": "2 secondes 5 un truc comme ça.",
+   "label": "1:00:21"
+  },
+  {
+   "start": 3623.0,
+   "dur": 7.0,
+   "text": "OK. E j'ai mal au ventre. [rires] Arrête arrête. On va finir à la police.",
+   "label": "1:00:23"
+  },
+  {
+   "start": 3630.0,
+   "dur": 8.0,
+   "text": "Arrête arrête. Je vais aller à Hawaï dans 2 jours. Ça va pas la tête. Oh [ __ ] ! Ah voilà.",
+   "label": "1:00:30"
+  },
+  {
+   "start": 3638.0,
+   "dur": 5.0,
+   "text": "Bah oui. Bah monsieur, c'est pas moi, c'est lui. Euh me regardez pas comme ça.",
+   "label": "1:00:38"
+  },
+  {
+   "start": 3643.0,
+   "dur": 6.0,
+   "text": "Allez, allez, c'est bon. Tranquille, tranquille, tranquille. Oh [ __ ] ! Les amis, je viens d'arriver sur le euh chez",
+   "label": "1:00:43"
+  },
+  {
+   "start": 3649.0,
+   "dur": 7.0,
+   "text": "Microsoft. Je vais déjeuner avec un ingénieur français qui travaille ici.",
+   "label": "1:00:49"
+  },
+  {
+   "start": 3656.0,
+   "dur": 14.0,
+   "text": "Regardez ça. Et là, on est en plein cœur de la Silicone Vallée sur les bureaux de Microsoft. Ça c'est cool, hein ? Du coup, j'ai rendez-vous à l'entrée. On y va.",
+   "label": "1:00:56"
+  },
+  {
+   "start": 3670.0,
+   "dur": 6.0,
+   "text": "Pur, les gens, ils sont bien là. Ils sont dans des canapés au calme.",
+   "label": "1:01:10"
+  },
+  {
+   "start": 3676.0,
+   "dur": 4.0,
+   "text": "Ça va bien B enchanté du coup. Enchanté. Tranquillement. Ton bad.",
+   "label": "1:01:16"
+  },
+  {
+   "start": 3680.0,
+   "dur": 5.0,
+   "text": "Ouais, on m'a filé mon badge et j'ai mon sac. Comment tu repars ?",
+   "label": "1:01:20"
+  },
+  {
+   "start": 3685.0,
+   "dur": 4.0,
+   "text": "Euh, j'ai mon pote qui on va faire un tour après.",
+   "label": "1:01:25"
+  },
+  {
+   "start": 3689.0,
+   "dur": 2.0,
+   "text": "OK. Donc ton pote est parti faire un tour.",
+   "label": "1:01:29"
+  },
+  {
+   "start": 3691.0,
+   "dur": 6.0,
+   "text": "Ouais, il est parti charger la Tesla à côté et il y a un chargeur juste à côté. Ouais. Ouais, exactement. Dans un café.",
+   "label": "1:01:31"
+  },
+  {
+   "start": 3697.0,
+   "dur": 3.0,
+   "text": "Tu m'avais dit on aurait pu le faire rentrer. C'est juste que la minute.",
+   "label": "1:01:37"
+  },
+  {
+   "start": 3700.0,
+   "dur": 6.0,
+   "text": "Ouais. Oui. Non, non, mais t'inquiète, en fait, ça s'est vraiment fait hierou mais t'inquiète, il y a aucun problème.",
+   "label": "1:01:40"
+  },
+  {
+   "start": 3706.0,
+   "dur": 7.0,
+   "text": "Du coup, dis-moi un peu toi, ça fait combien de temps que tu es là ? Pourquoi tu es venu là ?",
+   "label": "1:01:46"
+  },
+  {
+   "start": 3713.0,
+   "dur": 9.0,
+   "text": "Alors moi, je suis arrivé en juillet, début juillet et en fait avant j'habitais à Lisbonne. Donc j'étais très content en Lisbonne.",
+   "label": "1:01:53"
+  },
+  {
+   "start": 3722.0,
+   "dur": 4.0,
+   "text": "Et comme j'habitais en 2010 à San Francisco. Ah, tu es venu ici en 2010 ?",
+   "label": "1:02:02"
+  },
+  {
+   "start": 3726.0,
+   "dur": 4.0,
+   "text": "Ouais, en fait moi j'ai donc j'ai 48 ans. Non, tu le fais pas du tout.",
+   "label": "1:02:06"
+  },
+  {
+   "start": 3730.0,
+   "dur": 5.0,
+   "text": "C'est pour ça que je le dis, c'est parce que souvent ça surprend mais c'est juste pour expliquer l'expérience que j'ai. OK.",
+   "label": "1:02:10"
+  },
+  {
+   "start": 3735.0,
+   "dur": 4.0,
+   "text": "Donc j'ai 48 ans, j'ai fait un lycée aux États-Unis en 95.",
+   "label": "1:02:15"
+  },
+  {
+   "start": 3739.0,
+   "dur": 7.0,
+   "text": "OK. euh la dernière année de lycée et ensuite je suis revenu et j'étais là entre 2008 et 2011.",
+   "label": "1:02:19"
+  },
+  {
+   "start": 3746.0,
+   "dur": 9.0,
+   "text": "Donc je venais 3 mois par an en 2008 2009 2010 et en 2010 comme j'en avais marre de venir 3 mois et devoir partir à cause du visa, j'ai trouvé un travail juste pour rester. Donc à l'époque je",
+   "label": "1:02:26"
+  },
+  {
+   "start": 3755.0,
+   "dur": 5.0,
+   "text": "travaillais pour une application qui s'appelait Caes qui était la plus grosse application Facebook. OK.",
+   "label": "1:02:35"
+  },
+  {
+   "start": 3760.0,
+   "dur": 7.0,
+   "text": "Moi je pense qu'on était à 200 millions de viewers l'équipe de on était 10 et en 2011 en fait j'en a j'étais fatigué de",
+   "label": "1:02:40"
+  },
+  {
+   "start": 3767.0,
+   "dur": 6.0,
+   "text": "d'avoir le type de nourriture qu'on a ici qui est pas très bonne et donc je suis rentré en France juste pour ça.",
+   "label": "1:02:47"
+  },
+  {
+   "start": 3773.0,
+   "dur": 2.0,
+   "text": "[ __ ] tu sais que tu es pas le premier à me dire ça.",
+   "label": "1:02:53"
+  },
+  {
+   "start": 3775.0,
+   "dur": 8.0,
+   "text": "Ah ouais ouais mais vraiment je suis rentré pour la bouffe et en fait je suis revenu en janvier en touriste. Un peu comme tu fais avec",
+   "label": "1:02:55"
+  },
+  {
+   "start": 3783.0,
+   "dur": 8.0,
+   "text": "deux idées en tête. L'une, est-ce que j'avais envie de revenir ? Tu vas me projeter. Quand tu voyages pour te projeter, c'est différent quand tu es un touriste. Je veux vraiment pour me dire est-ce que la ville est sympa ? Est-ce que je me vois habiter ici ?",
+   "label": "1:03:03"
+  },
+  {
+   "start": 3791.0,
+   "dur": 2.0,
+   "text": "Ouais.",
+   "label": "1:03:11"
+  },
+  {
+   "start": 3793.0,
+   "dur": 7.0,
+   "text": "Et ensuite la deuxième si j'avais envie de revenir, est-ce que j'avais une offre qui faisait sens en terme de de package",
+   "label": "1:03:13"
+  },
+  {
+   "start": 3800.0,
+   "dur": 4.0,
+   "text": "? Puisque la vie est beaucoup plus chère ici.",
+   "label": "1:03:20"
+  },
+  {
+   "start": 3804.0,
+   "dur": 6.0,
+   "text": "Et comment tu fais pour bien coder avec l'a du coup ? Enfin, je sais même pas si on peut dire bien coder. Je sais même pas si c'est encore un terme qui existe.",
+   "label": "1:03:24"
+  },
+  {
+   "start": 3810.0,
+   "dur": 6.0,
+   "text": "En fait, c'est c'est un autre bien créé peut-être. Ouais, c'est c'est une autre manière de faire. Tu as un changement de paradigme.",
+   "label": "1:03:30"
+  },
+  {
+   "start": 3816.0,
+   "dur": 9.0,
+   "text": "Faut plus penser comme il y a un an et comme les 30 dernières années. Donc en fait tous les outils tous les outils qu'on a utilisé depuis 30 ans sont à refaire.",
+   "label": "1:03:36"
+  },
+  {
+   "start": 3825.0,
+   "dur": 8.0,
+   "text": "Gitub request, ça a plus ça a plus d'intérêt. Euh ça ne marche plus parce qu'en fait tu tu fais 10 fois plus de codes,",
+   "label": "1:03:45"
+  },
+  {
+   "start": 3833.0,
+   "dur": 7.0,
+   "text": "tu produis tellement de de codes que tu ne peux pas le review à la main. Donc la pierre à la main sur le glitub, elle sert plus à rien. Donc tous les outils qui ont été faits depuis 30 ans, il faut",
+   "label": "1:03:53"
+  },
+  {
+   "start": 3840.0,
+   "dur": 6.0,
+   "text": "les réinventer à partir de l'IA. Et c'est pas les anciens outils mieux, c'est des nouveaux outils.",
+   "label": "1:04:00"
+  },
+  {
+   "start": 3846.0,
+   "dur": 8.0,
+   "text": "J'ai à chaque fois que je publie un réel sur Instagram, j'ai au moins sur l'A 60 % de gens sur Instagram qui crient je te montre le dernier truc là. J'ai mis un",
+   "label": "1:04:06"
+  },
+  {
+   "start": 3854.0,
+   "dur": 6.0,
+   "text": "robot, je suis parti filmer un robot qui fait le ménage à San Francisco dans un appart et tout.",
+   "label": "1:04:14"
+  },
+  {
+   "start": 3860.0,
+   "dur": 9.0,
+   "text": "Et genre tu as 60 % des gens qui disent \"Mais attends, mais tu es un abruti, Lia, c'est en train de détruire des travail des du travail, il faut",
+   "label": "1:04:20"
+  },
+  {
+   "start": 3869.0,
+   "dur": 8.0,
+   "text": "absolument pas encourager cette technologie et cetera.\" Mais tuas tu as aussi un truc où un discours d'opinion publique déjà qui est en retard sur la",
+   "label": "1:04:29"
+  },
+  {
+   "start": 3877.0,
+   "dur": 7.0,
+   "text": "compréhension des sujets, mais aussi un discours anti technologie, anti-innovation qui monte en France. Et c'est pour ça que moi, tu vois, moi très",
+   "label": "1:04:37"
+  },
+  {
+   "start": 3884.0,
+   "dur": 9.0,
+   "text": "honnêtement entre toi et moi, genre moi je me questionne de revenir ici et Mais mais toi tu te vois vivre ici et plus jamais repartir du coup ?",
+   "label": "1:04:44"
+  },
+  {
+   "start": 3893.0,
+   "dur": 3.0,
+   "text": "Ah non, mais moi je repars pas.",
+   "label": "1:04:53"
+  },
+  {
+   "start": 3896.0,
+   "dur": 9.0,
+   "text": "Même dans 10 ans. Ah dans 10 ans je sais pas. Ce serait idiot de dire autre autrement. Là je suis dans un mindset où je viens ici dans l'idée de pas repartir.",
+   "label": "1:04:56"
+  },
+  {
+   "start": 3905.0,
+   "dur": 9.0,
+   "text": "Après, les choses peuvent changer. Donc la seule question que je me poserai pour revenir à toi, c'est quand tu dis \"Ben moi, j'adore la France et cetera.\" Ah oui, très bien. Mais il y a un moment où tu ne peux pas Ouais, ouais, ouais.",
+   "label": "1:05:05"
+  },
+  {
+   "start": 3914.0,
+   "dur": 3.0,
+   "text": "La question c'est est-ce que toi à titre individuel, je me fais éclater [raclement de gorge] moi. En d'impôt, je me fais éclater.",
+   "label": "1:05:14"
+  },
+  {
+   "start": 3917.0,
+   "dur": 8.0,
+   "text": "Est-ce que toi à titre individuel tu as la possibilité d'avoir un impact sur ce qui se passe en France ?",
+   "label": "1:05:17"
+  },
+  {
+   "start": 3925.0,
+   "dur": 4.0,
+   "text": "J'ai essayé toute l'année dernière, j'ai essayé, je suis essayé, j'entends non.",
+   "label": "1:05:25"
+  },
+  {
+   "start": 3929.0,
+   "dur": 9.0,
+   "text": "Ouais, j'ai ben voilà. Donc à un moment tu te dis, tu sais c'est comme les les bouddhistes, il y a un moment où les choses sur lesquelles tu as pas la main, faut faut pas faut pas trop y penser.",
+   "label": "1:05:29"
+  },
+  {
+   "start": 3938.0,
+   "dur": 2.0,
+   "text": "Donc il faut avoir un espèce de détachement.",
+   "label": "1:05:38"
+  },
+  {
+   "start": 3940.0,
+   "dur": 3.0,
+   "text": "Est-ce que tu ne peux pas modifier ? Tu ça sert à rien de te prendre la tête avec.",
+   "label": "1:05:40"
+  },
+  {
+   "start": 3943.0,
+   "dur": 9.0,
+   "text": "Exactement. Donc moi, il y a un moment où je me dis \"Mais en France, euh je je me fais traiter de manière vraiment euh pas correcte, euh j'ai pas la main pour",
+   "label": "1:05:43"
+  },
+  {
+   "start": 3952.0,
+   "dur": 8.0,
+   "text": "changer ça et ben je vais là où c'est le mieux pour moi. À un moment faut penser à soi euh et par rapport à tes envies et tes ambitions et donc par rapport à ce",
+   "label": "1:05:52"
+  },
+  {
+   "start": 3960.0,
+   "dur": 7.0,
+   "text": "que tu fais, la question se pose même pas. Tu reviendras, il y a un moment où tu reviendras et si c'est pas aujourd'hui, ça sera dans quelques années et tu diras \"J'aurais dû revenir",
+   "label": "1:06:00"
+  },
+  {
+   "start": 3967.0,
+   "dur": 4.0,
+   "text": "plus tôt, j'ai perdu du temps.\" Donc c'est malheureux, c'est malheureux. C'est comme ça.",
+   "label": "1:06:07"
+  },
+  {
+   "start": 3971.0,
+   "dur": 4.0,
+   "text": "Quand j'y repense, j'aurais pu rester ici quand j'ai travaillé ici. Ouais.",
+   "label": "1:06:11"
+  },
+  {
+   "start": 3975.0,
+   "dur": 8.0,
+   "text": "Et avec le recul quand je vois comence à évoluer, je pense que c'est la pire erreur de ma vie de pas être resté ici.",
+   "label": "1:06:15"
+  },
+  {
+   "start": 3983.0,
+   "dur": 7.0,
+   "text": "Alors tu vois, c'est marrant parce que c'est exactement ce que je dis en 2011 quand je suis rentré. Maintenant si on me demande, je l'ai pas dit là mais j'ai exactement ce discours là. J'ai dit ma",
+   "label": "1:06:23"
+  },
+  {
+   "start": 3990.0,
+   "dur": 7.0,
+   "text": "plus grosse erreur, c'est d'être rentré en 2011 et donc j'aurais dû une gun card pour rester 3 mois pour me détendre un peu et recommencer un autre truc. tous",
+   "label": "1:06:30"
+  },
+  {
+   "start": 3997.0,
+   "dur": 9.0,
+   "text": "mes amis français qui sont ici depuis 2011 qui sont restés quand moi je suis revenu. Un aujourd'hui ils ont plus besoin de travailler bah des niveaux euh",
+   "label": "1:06:37"
+  },
+  {
+   "start": 4006.0,
+   "dur": 4.0,
+   "text": "et voilà et c'est quand même agréable de dire euh tu vois je peux être à la retraite.",
+   "label": "1:06:46"
+  },
+  {
+   "start": 4010.0,
+   "dur": 6.0,
+   "text": "Mais ce qui est marrant c'est qu'à chaque fois que je dis des gens en France que je rencontre que j'ai vécu aux US mais pourquoi tu es rentré ?",
+   "label": "1:06:50"
+  },
+  {
+   "start": 4016.0,
+   "dur": 8.0,
+   "text": "Ouais ils me disent tout ça avec cette tête tu vois. Et c'est ce que je dis aux Français qui sont ici. Il y en a certains qui me disent je vais quand même rentrer. Je leur dis fais très attention parce que l'herbe est toujours",
+   "label": "1:06:56"
+  },
+  {
+   "start": 4024.0,
+   "dur": 7.0,
+   "text": "plus verte en face. Les souvenirs que tu as de la France, c'est pas la France d'aujourd'hui. Si tu es aux US depuis 10 ans, les choses ont beaucoup évolué en 10 ans.",
+   "label": "1:07:04"
+  },
+  {
+   "start": 4031.0,
+   "dur": 8.0,
+   "text": "Ouais. Tu as des madeleines de qui revient. Donc il faut faire très attention à ça. Et je dis va en France un mois en te projetant travailler.",
+   "label": "1:07:11"
+  },
+  {
+   "start": 4039.0,
+   "dur": 4.0,
+   "text": "Toi tu es revenu quand ici ? Jillet. Ça va ? Tu es heureux depuis juillet ?",
+   "label": "1:07:19"
+  },
+  {
+   "start": 4043.0,
+   "dur": 8.0,
+   "text": "Mois. Je me tous les jours je me lève je me dis mais mais j'ai une chance d'être ici qui est incroyable. La boîte est top. Microsoft c'est top.",
+   "label": "1:07:23"
+  },
+  {
+   "start": 4051.0,
+   "dur": 7.0,
+   "text": "Alors, j'ai plein de potes qui m'ont qui sont foutus de moi parce que j'ai quand même monté un site qui s'appelle les Affaires. [rires]",
+   "label": "1:07:31"
+  },
+  {
+   "start": 4058.0,
+   "dur": 3.0,
+   "text": "Euh, on Microsoft était pas en WL",
+   "label": "1:07:38"
+  },
+  {
+   "start": 4061.0,
+   "dur": 1.0,
+   "text": "[raclement de gorge]",
+   "label": "1:07:41"
+  },
+  {
+   "start": 4062.0,
+   "dur": 9.0,
+   "text": "en amour en amour. Bah, je boss avec un Mac, j'utilise pas Windows ici, faut être clair. Et en plus, je travaille pas vraiment pour Microsoft, je travaille pour Microsoft et qui a un subset très",
+   "label": "1:07:42"
+  },
+  {
+   "start": 4071.0,
+   "dur": 8.0,
+   "text": "particulier. Euh je pense que c'est 800 personnes. Donc, j'ai pas le j'ai moins de problème que travailler chez Microsoft. Euh mais effectivement, j'ai des potes qui me chambrent en me disant",
+   "label": "1:07:51"
+  },
+  {
+   "start": 4079.0,
+   "dur": 7.0,
+   "text": "\"Ouais, tu vois ?\" Mais est-ce que je suis content ? Ouais, tous les jours quand je me réveille ici, je me dis j'ai une chance incroyable d'être ici.",
+   "label": "1:07:59"
+  },
+  {
+   "start": 4086.0,
+   "dur": 4.0,
+   "text": "Mais trop cool. Mais merci pour toutes les explications, Fabien. Je t'en prie.",
+   "label": "1:08:06"
+  },
+  {
+   "start": 4090.0,
+   "dur": 8.0,
+   "text": "Les amis, je vais couper ici. Nous, on va aller faire un tour dans la baie et euh j'espère que tout ça vous a plu. À tout de suite.",
+   "label": "1:08:10"
+  },
+  {
+   "start": 4098.0,
+   "dur": 1.0,
+   "text": "Bah, à bientôt Fabien.",
+   "label": "1:08:18"
+  },
+  {
+   "start": 4099.0,
+   "dur": 9.0,
+   "text": "Ouais, à bientôt. Peut-être à très bientôt même. Je te [rires] sou Allez, bye bye. Mais il y a Quentin qui est encore là. What the fuck ? Il est revenu.",
+   "label": "1:08:19"
+  },
+  {
+   "start": 4108.0,
+   "dur": 2.0,
+   "text": "Regardez, il est là.",
+   "label": "1:08:28"
+  },
+  {
+   "start": 4110.0,
+   "dur": 7.0,
+   "text": "C'est exceptionnel. Attendez, on va y aller. Bon, on va faire un petit tour Stanford. Vas-y. On prend un café là-bas. Tranquille.",
+   "label": "1:08:30"
+  },
+  {
+   "start": 4117.0,
+   "dur": 5.0,
+   "text": "Faut passer devant chez Riviane devant chez Bahure peut-être ils ont une succursal là-bas.",
+   "label": "1:08:37"
+  },
+  {
+   "start": 4122.0,
+   "dur": 8.0,
+   "text": "Ouais, on fait un petit on prend un petit café à Stanford histoire qu'on montre un peu le déclassement des universités américaines au français hein. Enfin, le déclassement des",
+   "label": "1:08:42"
+  },
+  {
+   "start": 4130.0,
+   "dur": 6.0,
+   "text": "universités américaines. C'est c'est le top du top du top là-bas. Mais bon, je suis pas sûr que ce soit très représentatif.",
+   "label": "1:08:50"
+  },
+  {
+   "start": 4136.0,
+   "dur": 8.0,
+   "text": "Elle est séparée en elle sépare deux zones très différentes. Il y en a une à droite quand on va dans ce sens-l où",
+   "label": "1:08:56"
+  },
+  {
+   "start": 4144.0,
+   "dur": 9.0,
+   "text": "c'est tous les travailleurs, tous les toutes les entreprises, tout est de ce côté-là. Et de ce côté-là, c'est que des",
+   "label": "1:09:04"
+  },
+  {
+   "start": 4153.0,
+   "dur": 9.0,
+   "text": "lottissements, que des des des bâtiments euh résidentiels pour les ultra riches.",
+   "label": "1:09:13"
+  },
+  {
+   "start": 4162.0,
+   "dur": 6.0,
+   "text": "Et des fois, c'est vraiment les gars, ils sont juste à côté de l'autoroute et la maison, elle vaut 25 millions.",
+   "label": "1:09:22"
+  },
+  {
+   "start": 4168.0,
+   "dur": 8.0,
+   "text": "En fait, Fabien tout à l'heure chez Microsoft, il me disait ça à un moment donné, il me disait San Francisco, c'est très startup. C'est",
+   "label": "1:09:28"
+  },
+  {
+   "start": 4176.0,
+   "dur": 7.0,
+   "text": "très très startup, très early et cetera et cetera. Et en fait, plus tu descends, plus en fait c'est les grands groupes,",
+   "label": "1:09:36"
+  },
+  {
+   "start": 4183.0,
+   "dur": 10.0,
+   "text": "tu vois, plus c'est les boîtes grosses machin et ça dépend ce que tu cherches et ce que tu veux, tu vois.",
+   "label": "1:09:43"
+  },
+  {
+   "start": 4193.0,
+   "dur": 2.0,
+   "text": "Je comprends. Je suis d'accord avec ça.",
+   "label": "1:09:53"
+  },
+  {
+   "start": 4195.0,
+   "dur": 8.0,
+   "text": "Je mettrais juste un asterérisque sur le fait que Palo Alto, ça reste quand même la mec des startup. pas des start-up early stage, très early stage,",
+   "label": "1:09:55"
+  },
+  {
+   "start": 4203.0,
+   "dur": 9.0,
+   "text": "c'est-à-dire rien du tout, juste un pit check, c'est pas ça. Mais dès que tu commences à faire à avoir un produit, à faire un peu des",
+   "label": "1:10:03"
+  },
+  {
+   "start": 4212.0,
+   "dur": 7.0,
+   "text": "sous et cetera, palo Alto, ça reste quand même la mec des start-up ou tu peux croiser les gâes de Mistral à la cafette",
+   "label": "1:10:12"
+  },
+  {
+   "start": 4219.0,
+   "dur": 5.0,
+   "text": "ou et ou team cook dans la rue.",
+   "label": "1:10:19"
+  },
+  {
+   "start": 4224.0,
+   "dur": 8.0,
+   "text": "Combinat, regardez. Vous voyez les amis, ça c'est vraiment les baraques typiques du sud de la baie de San Francisco. Et",
+   "label": "1:10:24"
+  },
+  {
+   "start": 4232.0,
+   "dur": 8.0,
+   "text": "en vrai, tu vois comme il y a de la forêt, comme il y a de la végétation et cetera et cetera, tu as l'impression dans un petit ranch américain quoi.",
+   "label": "1:10:32"
+  },
+  {
+   "start": 4240.0,
+   "dur": 8.0,
+   "text": "Limite, c'est assez fou quand même genre alors qu'on est en plein milieu de la silicone vallée. C'est pour ça pour moi, c'est vraiment un endroit d'extrême.",
+   "label": "1:10:40"
+  },
+  {
+   "start": 4248.0,
+   "dur": 9.0,
+   "text": "C'estàdire que d'un côté, il y a en 10 minutes, tu es à Apple et en 5 minutes, tu es",
+   "label": "1:10:48"
+  },
+  {
+   "start": 4257.0,
+   "dur": 9.0,
+   "text": "tu es dans la forêt. Mais en vrai, franchement, moi tu montres ça genre premier degré, je pense que je me verrais bien vivre ici. Genre après qui",
+   "label": "1:10:57"
+  },
+  {
+   "start": 4266.0,
+   "dur": 8.0,
+   "text": "ne se verrait pas bien vivre ici, j'ai envie de te dire. Non, après après il y a des gens qui kiffent la ville, le brois, le machin et tout, mais là tu",
+   "label": "1:11:06"
+  },
+  {
+   "start": 4274.0,
+   "dur": 8.0,
+   "text": "vois là je passe ma ma genre ça sent la nature genre je sais pas comment expliquer mais tu te sens bien. Regarde, regarde. Tuécoutes rien,",
+   "label": "1:11:14"
+  },
+  {
+   "start": 4282.0,
+   "dur": 5.0,
+   "text": "tu entends rien. C'est",
+   "label": "1:11:22"
+  },
+  {
+   "start": 4287.0,
+   "dur": 5.0,
+   "text": "[musique]",
+   "label": "1:11:27"
+  },
+  {
+   "start": 4292.0,
+   "dur": 8.0,
+   "text": "du coup les amis, euh je viens d'arriver à Stanford. Euh là, ici, ce que vous avez devant, je vais vous montrer, c'est euh tout simplement les maisons",
+   "label": "1:11:32"
+  },
+  {
+   "start": 4300.0,
+   "dur": 7.0,
+   "text": "d'ffraterie. Regardez comment ils sont bien quand même ces étudiants, hein. On va pas se les plaindre. Donc Stanford,",
+   "label": "1:11:40"
+  },
+  {
+   "start": 4307.0,
+   "dur": 8.0,
+   "text": "c'est vraiment une des universités euh les plus euh réputées du monde. C'est en fait, c'est la présentation des assauts.",
+   "label": "1:11:47"
+  },
+  {
+   "start": 4315.0,
+   "dur": 9.0,
+   "text": "Ouais. Allez, venez, on va voir la présentation des assauts. En fait, il y a un truc à comprendre les amis. Dans les campus américains comme ça, il y a différentes schools en fait.",
+   "label": "1:11:55"
+  },
+  {
+   "start": 4324.0,
+   "dur": 8.0,
+   "text": "C'est-à-dire que vous avez des School of Engineering, euh vous avez le droit, vous avez l'art, vous avez énormément d'écoles",
+   "label": "1:12:04"
+  },
+  {
+   "start": 4332.0,
+   "dur": 8.0,
+   "text": "différentes, de schools différentes et c'est ça aussi qui crée une j'allais dire une osmose mais en tout",
+   "label": "1:12:12"
+  },
+  {
+   "start": 4340.0,
+   "dur": 8.0,
+   "text": "cas une hétérogénité, une vide campus absolument gigantesque. Regarde comme c'est beau là. Supp les vidéos de temps en temps ou pas ?",
+   "label": "1:12:20"
+  },
+  {
+   "start": 4348.0,
+   "dur": 6.0,
+   "text": "Ouais ben j'ai un as mais là en fait impossible d'avoir une connexion à mon as.",
+   "label": "1:12:28"
+  },
+  {
+   "start": 4354.0,
+   "dur": 3.0,
+   "text": "Tuas un gros de 8 c'est tout.",
+   "label": "1:12:34"
+  },
+  {
+   "start": 4357.0,
+   "dur": 6.0,
+   "text": "Ouais, c'est pas assez. Je sais mais du coup forcément tu supprimes des trucs.",
+   "label": "1:12:37"
+  },
+  {
+   "start": 4363.0,
+   "dur": 4.0,
+   "text": "Ouais, j'archi pas tout.",
+   "label": "1:12:43"
+  },
+  {
+   "start": 4367.0,
+   "dur": 5.0,
+   "text": "Comment tu fais pour dans ta tête accepter de supprimer ?",
+   "label": "1:12:47"
+  },
+  {
+   "start": 4372.0,
+   "dur": 11.0,
+   "text": "OK les amis, on vient de sortir de Stanford et en fait juste à côté de Stanford, il y a une route qui s'appelle Cent Road. C'est la route connue pour être la route de tous les vicis.",
+   "label": "1:12:52"
+  },
+  {
+   "start": 4383.0,
+   "dur": 8.0,
+   "text": "C'est-à-dire qu'il y a plein de gens parfois qui viennent à San Francisco ou qui habitent ici ou qui ont des startup et en fait il pendant 2 semaines 3",
+   "label": "1:13:03"
+  },
+  {
+   "start": 4391.0,
+   "dur": 9.0,
+   "text": "semaines ils font toute la roue ils font ils font toute la rue avec leur peach deck et ils vont voir des VC pour leur dire \"S'il vous plaît donnez-moi de",
+   "label": "1:13:11"
+  },
+  {
+   "start": 4400.0,
+   "dur": 7.0,
+   "text": "l'argent.\" C'est marrant parce qu'ils sont vraiment à la croisée de tout quoi. C'estàd ils sont à côté Stanford de l'autre côté tu as les géants de la",
+   "label": "1:13:20"
+  },
+  {
+   "start": 4407.0,
+   "dur": 5.0,
+   "text": "tech. Merci beaucoup. Ça va faire un bon truc dans la vidéo.",
+   "label": "1:13:27"
+  },
+  {
+   "start": 4412.0,
+   "dur": 7.0,
+   "text": "En fait, je me rends compte qu'on en fait, il me manque juste une interview avec un viie. OK, les amis, on est en",
+   "label": "1:13:32"
+  },
+  {
+   "start": 4419.0,
+   "dur": 9.0,
+   "text": "train de rentrer à San Francisco là comme vous pouvez le voir et en fait je suis en train de d'acheter mon billet pour aller à Hawaï demain.",
+   "label": "1:13:39"
+  },
+  {
+   "start": 4428.0,
+   "dur": 9.0,
+   "text": "Enfin demain dans 10h. Genre les gens, ils vont à Hawaï, ils prévoyent des années en avance pour aller à Hawaï. Ouais.",
+   "label": "1:13:48"
+  },
+  {
+   "start": 4437.0,
+   "dur": 3.0,
+   "text": "Pourquoi je le fais la veille ?",
+   "label": "1:13:57"
+  },
+  {
+   "start": 4440.0,
+   "dur": 6.0,
+   "text": "Ça c'est ça il faudrait que ce soit étudiant dans les livres d'histoire. On va tous mourir en fait.",
+   "label": "1:14:00"
+  },
+  {
+   "start": 4446.0,
+   "dur": 7.0,
+   "text": "OK, c'est bon. Allez, combien de temps il me reste ? Il me reste 5 minutes pour réserver mon billet pour Hawai. Moi, je suis sûr que je peux le faire.",
+   "label": "1:14:06"
+  },
+  {
+   "start": 4453.0,
+   "dur": 8.0,
+   "text": "Mais pourquoi tu recliques pas sur le lien qui a expiré ? Oui. Oui. Mais c'est quoi ce bordel ? OK, c'est pas grave. C'est pas grave.",
+   "label": "1:14:13"
+  },
+  {
+   "start": 4461.0,
+   "dur": 6.0,
+   "text": "C'est c'est pas plan.",
+   "label": "1:14:21"
+  },
+  {
+   "start": 4467.0,
+   "dur": 8.0,
+   "text": "C'est bon, je vais ha demain. Enfin, je vais demain dans félicitations. Dans 10h quoi. Ouais, dans 10h.",
+   "label": "1:14:27"
+  },
+  {
+   "start": 4475.0,
+   "dur": 2.0,
+   "text": "Félicitations.",
+   "label": "1:14:35"
+  },
+  {
+   "start": 4477.0,
+   "dur": 6.0,
+   "text": "Regardez, je vais vous faire une transition de San Francisco à Hawaï. 3 2",
+   "label": "1:14:37"
+  },
+  {
+   "start": 4483.0,
+   "dur": 9.0,
+   "text": "1 booum et boum. Voilà, on est à Hawaï les amis et pas n'importe où, on est au Monaa. Je",
+   "label": "1:14:43"
+  },
+  {
+   "start": 4492.0,
+   "dur": 9.0,
+   "text": "sais pas si vous rendez compte. Voilà, on est littéralement au-dessus des nuages. On est à l'observatoire du Monaca et j'ai la tête qui tourne.",
+   "label": "1:14:52"
+  },
+  {
+   "start": 4501.0,
+   "dur": 7.0,
+   "text": "Voilà, on est sur une des plus hautes montagnes de la planète.",
+   "label": "1:15:01"
+  },
+  {
+   "start": 4508.0,
+   "dur": 6.0,
+   "text": "C'est un truc de fou. Venez, je vais vous montrer. Je suis vraiment tout seul là. Je suis sur le toit du monde, les amis. C'est un truc de fou, hein.",
+   "label": "1:15:08"
+  },
+  {
+   "start": 4514.0,
+   "dur": 3.0,
+   "text": "Regardez, je suis au-dessus des nuages.",
+   "label": "1:15:14"
+  },
+  {
+   "start": 4517.0,
+   "dur": 8.0,
+   "text": "Genre littéralement au-dessus des nuages. Juste derrière moi, il y a une immense coulée de bou. C'est d'ailleurs impressionnant même quand on le voit du satellite, je sais pas si vous vous",
+   "label": "1:15:17"
+  },
+  {
+   "start": 4525.0,
+   "dur": 9.0,
+   "text": "rendez compte mais c'est à perte de vue, il y a de la lave sèche partout en vrai là j'ai l'impression d'être mort d'or.",
+   "label": "1:15:25"
+  },
+  {
+   "start": 4534.0,
+   "dur": 10.0,
+   "text": "J'ai l'impression d' Seigneur des Anneaux. C'est un truc de fou. Regardez, c'est de à perte de vue un désert de lave séché.",
+   "label": "1:15:34"
+  },
+  {
+   "start": 4544.0,
+   "dur": 8.0,
+   "text": "C'est impressionnant. J'ai vraiment l'impression d'être sur une autre planète. Regardez les cavités. Wouh ! C'est incroyable.",
+   "label": "1:15:44"
+  },
+  {
+   "start": 4552.0,
+   "dur": 12.0,
+   "text": "C'est vraiment incroyable. Ça sonne comme du vert en plus.",
+   "label": "1:15:52"
+  },
+  {
+   "start": 4564.0,
+   "dur": 9.0,
+   "text": "[musique]",
+   "label": "1:16:04"
+  },
+  {
+   "start": 4573.0,
+   "dur": 7.0,
+   "text": "Je kiffe Hawaï, j'adore Hawaï. Ça va ?",
+   "label": "1:16:13"
+  },
+  {
+   "start": 4580.0,
+   "dur": 21.0,
+   "text": "J'ai habité ici pendant 2 ans moi à SF et j'ai allé je suis allé quatre fois à Hawaï.",
+   "label": "1:16:20"
+  },
+  {
+   "start": 4601.0,
+   "dur": 26.0,
+   "text": "Après ça dépend où tu vas OK parce que tu as quatre îles quand même qui sont très différentes dans l'esprit et tout.",
+   "label": "1:16:41"
+  },
+  {
+   "start": 4627.0,
+   "dur": 10.0,
+   "text": "[musique]",
+   "label": "1:17:07"
+  },
+  {
+   "start": 4637.0,
+   "dur": 17.0,
+   "text": "Mais euh il y Kawai qui est l'île la plus au nord. C'est incroyable. Sais, c'est le décor naturel où ils ont filmé Jurassic Park, Lidiana Jones et tout. Du coup, c'est sauvage de fou. Malade.",
+   "label": "1:17:17"
+  },
+  {
+   "start": 4654.0,
+   "dur": 4.0,
+   "text": "[musique]",
+   "label": "1:17:34"
+  },
+  {
+   "start": 4658.0,
+   "dur": 28.0,
+   "text": "La moitié de l'île, elle est inaccessible en voiture. Du coup, il faut que tu marches et tout.",
+   "label": "1:17:38"
+  },
+  {
+   "start": 4686.0,
+   "dur": 13.0,
+   "text": "Ah, je kiffe. Ah non, mais c'est vraiment un mon endroit préféré sur C'est vraiment incroyable.",
+   "label": "1:18:06"
+  },
+  {
+   "start": 4699.0,
+   "dur": 6.0,
+   "text": "Yeah, that was a dream likeing in paradise. Wow.",
+   "label": "1:18:19"
+  },
+  {
+   "start": 4705.0,
+   "dur": 9.0,
+   "text": "Is this your first helicopter? I did once in Marseille, but it was just for transport. Nothing fancy.",
+   "label": "1:18:25"
+  },
+  {
+   "start": 4714.0,
+   "dur": 9.0,
+   "text": "Yeah. But here, what the view?",
+   "label": "1:18:34"
+  },
+  {
+   "start": 4723.0,
+   "dur": 23.0,
+   "text": "Waouh ! Alors ça les gars, je veux refaire. Sachez-le, je veux refaire. truc de malade.",
+   "label": "1:18:43"
+  },
+  {
+   "start": 4746.0,
+   "dur": 10.0,
+   "text": "Ouais, les gars, il est de ouf. Euh là, je suis rentré à San Francisco et euh je il est 6h du matin et on doit",
+   "label": "1:19:06"
+  },
+  {
+   "start": 4756.0,
+   "dur": 8.0,
+   "text": "être à 6h50 dans le lobby de l'hôtel pour partir à la conférence de Nvidia.",
+   "label": "1:19:16"
+  },
+  {
+   "start": 4764.0,
+   "dur": 6.0,
+   "text": "Je suis KO là aujourd'hui. C'est Nvidia, démo des toute nouvelle carte graphique.",
+   "label": "1:19:24"
+  },
+  {
+   "start": 4770.0,
+   "dur": 9.0,
+   "text": "J'ai trop trop hâte. Mais genre je suis arrivé hier de de Hawaii à à min30 à l'hôtel. Je me suis endormi à 1h du mat.",
+   "label": "1:19:30"
+  },
+  {
+   "start": 4779.0,
+   "dur": 7.0,
+   "text": "Je suis vraiment éclaté. Donc là maintenant, je suis en train de pquer le sac comme vous pouvez le voir. Et euh et",
+   "label": "1:19:39"
+  },
+  {
+   "start": 4786.0,
+   "dur": 15.0,
+   "text": "let's go, hein ! Ah, je suis mort",
+   "label": "1:19:46"
+  },
+  {
+   "start": 4801.0,
+   "dur": 5.0,
+   "text": "et voilà.",
+   "label": "1:20:01"
+  },
+  {
+   "start": 4806.0,
+   "dur": 8.0,
+   "text": "chegar lá conversado com umazinha menor do que a do Et voilà les amis, on est juste devant il y a du fou malade. En",
+   "label": "1:20:06"
+  },
+  {
+   "start": 4814.0,
+   "dur": 10.0,
+   "text": "fait, c'est un événement où vous allez avoir beaucoup de journalistes, de médias et cetera et cetera. C'est là, j'ai failli tomber. C'est là où Nvidia est présente dernière carte graphique et cetera.",
+   "label": "1:20:14"
+  },
+  {
+   "start": 4824.0,
+   "dur": 14.0,
+   "text": "J'ai trop hâte de voir.",
+   "label": "1:20:24"
+  },
+  {
+   "start": 4838.0,
+   "dur": 9.0,
+   "text": "Incroyable hein ! Incroyable ! 64 Go de RAM RTX Park.",
+   "label": "1:20:38"
+  },
+  {
+   "start": 4847.0,
+   "dur": 9.0,
+   "text": "On va tester tout ça les amis. Froid. Je sais qu'il allait faire froid.",
+   "label": "1:20:47"
+  },
+  {
+   "start": 4856.0,
+   "dur": 11.0,
+   "text": "Regardez les shuttles pour aller à l'avement d'nemis.",
+   "label": "1:20:56"
+  },
+  {
+   "start": 4867.0,
+   "dur": 8.0,
+   "text": "Yes. Um, can you tell me who you are? What's up? I'm B. I'm an AI superconnector.",
+   "label": "1:21:07"
+  },
+  {
+   "start": 4875.0,
+   "dur": 8.0,
+   "text": "Basically, I get to know founders, creators, and operators like yourself so I can bridge the gap between people instead of just hoping you bump into the right person at a chaotic event like",
+   "label": "1:21:15"
+  },
+  {
+   "start": 4883.0,
+   "dur": 9.0,
+   "text": "tech week. Connector. I'm partnering with the folks running the Oasis event on Friday to help everyone get the most out of it. Basically, I chat uh with the people coming so I can act as a as a",
+   "label": "1:21:23"
+  },
+  {
+   "start": 4892.0,
+   "dur": 6.0,
+   "text": "matchmaker and introduce you to the most relevant founders, creators, or mentors in the room. Does that clear things up?",
+   "label": "1:21:32"
+  },
+  {
+   "start": 4898.0,
+   "dur": 9.0,
+   "text": "Yeah. Yeah, it's perfectly clear. So do you think I meet I mean the expectation in on on the event",
+   "label": "1:21:38"
+  },
+  {
+   "start": 4907.0,
+   "dur": 8.0,
+   "text": "given the future of work I think perfectit can I attend the event you think",
+   "label": "1:21:47"
+  },
+  {
+   "start": 4915.0,
+   "dur": 8.0,
+   "text": "just to be clear I'm not the one who handles the guest list your registration and admission are managed by the host through Partful so definitely keep an eye on your emails from them but as far",
+   "label": "1:21:55"
+  },
+  {
+   "start": 4923.0,
+   "dur": 23.0,
+   "text": "as the vibe go absolut anything else on your mind or are we good to wrap I think we are ok thank you very Mr.",
+   "label": "1:22:03"
+  },
+  {
+   "start": 4946.0,
+   "dur": 8.0,
+   "text": "Attendez, c'est un truc de fou. La conversation, elle était tellement smooth, ça m'a pas dérangé de parler àia. Oh là là, il y a vraiment qu'à San Francisco que tu vois des trucs comme ça",
+   "label": "1:22:26"
+  },
+  {
+   "start": 4954.0,
+   "dur": 10.0,
+   "text": "quand même. Truc de ouf. Allez, go euh go démarrer la journée. Bon les gars, c'est mon dernier jour ouvré à San Francisco. C'est le dernier vendredi où je suis là. J'ai plein de trucs à voir.",
+   "label": "1:22:34"
+  },
+  {
+   "start": 4964.0,
+   "dur": 8.0,
+   "text": "Euh ce matin, j'ai envoyé des mails à des boîtes, une start-up que je devais voir à San Francisco, mais ils m'ont pas",
+   "label": "1:22:44"
+  },
+  {
+   "start": 4972.0,
+   "dur": 7.0,
+   "text": "répondu. Je devais voir aussi FAL, une entreprise de comment s'appelle de serveur qui met à disposition des",
+   "label": "1:22:52"
+  },
+  {
+   "start": 4979.0,
+   "dur": 8.0,
+   "text": "modèles. Et euh ce soir, il y a le fondateur d'une boîte qui fait des combats de robots qui m'a dit que je",
+   "label": "1:22:59"
+  },
+  {
+   "start": 4987.0,
+   "dur": 8.0,
+   "text": "pouvais venir. Mais l'événement, il est soldat. Donc là, je vais essayer un coup de Trafalgar. Je vais essayer d'aller devant leur bureau et de leur dire \"S'il",
+   "label": "1:23:07"
+  },
+  {
+   "start": 4995.0,
+   "dur": 8.0,
+   "text": "vous plaît, je peux quand même venir ce soir.\" J'ai essayé de les les relancer sur Insta et Twitter, ils m'ont pas répondu. Les events cet après-midi, il y a toujours des events tech à San",
+   "label": "1:23:15"
+  },
+  {
+   "start": 5003.0,
+   "dur": 4.0,
+   "text": "Francisco. Là, on est en plein dans ce qu'on appelle la tech week. Il y a énormément d'événements. Donc voilà.",
+   "label": "1:23:23"
+  },
+  {
+   "start": 5007.0,
+   "dur": 7.0,
+   "text": "Bref, souhaitez-moi bonne chance et je prends un vélo et direction les bureaux de rec robot. En attendant, je vous mets",
+   "label": "1:23:27"
+  },
+  {
+   "start": 5014.0,
+   "dur": 6.0,
+   "text": "quelques images des robots qui se battent. À tout de suite.",
+   "label": "1:23:34"
+  },
+  {
+   "start": 5020.0,
+   "dur": 5.0,
+   "text": "OK. Bon, je crois que je suis arrivé. Je crois que c'est ce bâtiment. Il y a des rideaux tout noirs et cetera et cetera.",
+   "label": "1:23:40"
+  },
+  {
+   "start": 5025.0,
+   "dur": 7.0,
+   "text": "Donc je pense que c'est là. La porte elle est ouverte. Je vais essayer je vais je vais essayer d'y aller au culot.",
+   "label": "1:23:45"
+  },
+  {
+   "start": 5032.0,
+   "dur": 11.0,
+   "text": "On y va. Est-ce qu'il y a quelqu'un ? Hello !",
+   "label": "1:23:52"
+  },
+  {
+   "start": 5043.0,
+   "dur": 7.0,
+   "text": "Excuse me. Hi.",
+   "label": "1:24:03"
+  },
+  {
+   "start": 5050.0,
+   "dur": 8.0,
+   "text": "I am Anis. I was talking I was talking with six on by email to I am a YouTuber",
+   "label": "1:24:10"
+  },
+  {
+   "start": 5058.0,
+   "dur": 8.0,
+   "text": "in Friends and I wanted to film video here tonight but when I tried to have a ticket sold out. So I wanted to see what",
+   "label": "1:24:18"
+  },
+  {
+   "start": 5066.0,
+   "dur": 7.0,
+   "text": "can we do like I was talking with him and told me like yeah come on Friday.",
+   "label": "1:24:26"
+  },
+  {
+   "start": 5073.0,
+   "dur": 12.0,
+   "text": "Yeah. And uh nice to meet you. Let me get you agreement. I think you can just hop.",
+   "label": "1:24:33"
+  },
+  {
+   "start": 5085.0,
+   "dur": 8.0,
+   "text": "Yeah. Yeah. No problem. No problem. My YouTube video will be next week. Yeah.",
+   "label": "1:24:45"
+  },
+  {
+   "start": 5093.0,
+   "dur": 4.0,
+   "text": "Intelligence. I can show you.",
+   "label": "1:24:53"
+  },
+  {
+   "start": 5097.0,
+   "dur": 7.0,
+   "text": "It's content creator in FR channel in FR.",
+   "label": "1:24:57"
+  },
+  {
+   "start": 5104.0,
+   "dur": 8.0,
+   "text": "YouTube. Yeah. Sorry. I'm always filming for my vlog.",
+   "label": "1:25:04"
+  },
+  {
+   "start": 5112.0,
+   "dur": 1.0,
+   "text": "[rires]",
+   "label": "1:25:12"
+  },
+  {
+   "start": 5113.0,
+   "dur": 11.0,
+   "text": "It's this channel. Is this one? Yeah, I like it.",
+   "label": "1:25:13"
+  },
+  {
+   "start": 5124.0,
+   "dur": 7.0,
+   "text": "It's different intelligence. I am an AI engineer. I am talking about AI. just",
+   "label": "1:25:24"
+  },
+  {
+   "start": 5131.0,
+   "dur": 7.0,
+   "text": "come tonight and just look for me. Ok, I'll come forward.",
+   "label": "1:25:31"
+  },
+  {
+   "start": 5138.0,
+   "dur": 7.0,
+   "text": "Yeah, let's do a robot. I look Hi, nice to meet you. I am Anis visiting",
+   "label": "1:25:38"
+  },
+  {
+   "start": 5145.0,
+   "dur": 4.0,
+   "text": "from Friends. [rires] Nice to meet you.",
+   "label": "1:25:45"
+  },
+  {
+   "start": 5149.0,
+   "dur": 8.0,
+   "text": "Au NV stuff. Nice to meet you. Look, I I send like on Marsh",
+   "label": "1:25:49"
+  },
+  {
+   "start": 5157.0,
+   "dur": 8.0,
+   "text": "a message. Can you come to France or operate only in the US to see if we can like do an event in France? Yeah. I can",
+   "label": "1:25:57"
+  },
+  {
+   "start": 5165.0,
+   "dur": 7.0,
+   "text": "definitely find sponsor etc and my agency could arrang that definitely.",
+   "label": "1:26:05"
+  },
+  {
+   "start": 5172.0,
+   "dur": 10.0,
+   "text": "Yeah. In Europe perhaps you don't want try to figure out where the best place is in Europe. Paris. Why? Why not",
+   "label": "1:26:12"
+  },
+  {
+   "start": 5182.0,
+   "dur": 5.0,
+   "text": "London? Why not Monaco? Because Paris it's at the center.",
+   "label": "1:26:22"
+  },
+  {
+   "start": 5187.0,
+   "dur": 7.0,
+   "text": "Yeah. I get Paris CR is the center of Europe. Wow. Regardez.",
+   "label": "1:26:27"
+  },
+  {
+   "start": 5194.0,
+   "dur": 9.0,
+   "text": "truc de fou les gars. Je suis trop content. Euh, je suis trop trop content. [ __ ] yes !",
+   "label": "1:26:34"
+  },
+  {
+   "start": 5203.0,
+   "dur": 9.0,
+   "text": "Ils m'ont même donné leur cartes et tout et je leur ai dit \"Venez, on essaie d'organiser un truc en France.\" Et en fait, j'ai trop bien fait de venir ici avant. C'est un truc de fou. C'est un",
+   "label": "1:26:43"
+  },
+  {
+   "start": 5212.0,
+   "dur": 8.0,
+   "text": "truc de fou. Ah [ __ ] je suis trop content. Du coup, ce soir, rendez-vous au combat de robot juste ici. Ah [ __ ] c'est trop cool.",
+   "label": "1:26:52"
+  },
+  {
+   "start": 5220.0,
+   "dur": 8.0,
+   "text": "Je suis trop content. Bon les gars, je sais pas si vous allez beaucoup m'entendre, j'ai trop froid. J'ai vraiment trop froid. Et ça c'est aussi la vérité à San Francisco.",
+   "label": "1:27:00"
+  },
+  {
+   "start": 5228.0,
+   "dur": 8.0,
+   "text": "C'est ce temps- là, vous voyez, qui arrive très très souvent. Je sais que dans cette vidéo, il y a souvent eu des moments où j'étais beaucoup au soleil,",
+   "label": "1:27:08"
+  },
+  {
+   "start": 5236.0,
+   "dur": 7.0,
+   "text": "mais regardez là, je suis littéralement devant un emoji en fait. Regardez, vous voyez le pont de San Francisco là ?",
+   "label": "1:27:16"
+  },
+  {
+   "start": 5243.0,
+   "dur": 8.0,
+   "text": "Regardez, c'est l'emoji en fait de de Apple. Ah, il fait trop froid.",
+   "label": "1:27:23"
+  },
+  {
+   "start": 5251.0,
+   "dur": 1.0,
+   "text": "[rires][souffle coupé]",
+   "label": "1:27:31"
+  },
+  {
+   "start": 5252.0,
+   "dur": 2.0,
+   "text": "J'ai trop froid, c'est un délire.",
+   "label": "1:27:32"
+  },
+  {
+   "start": 5254.0,
+   "dur": 14.0,
+   "text": "J'aurais dû prendre une veste. Là, je vais un événement de start-up où il y a des pitches de start-up. Euh et après rendez-vous pour combattre des robots.",
+   "label": "1:27:34"
+  },
+  {
+   "start": 5268.0,
+   "dur": 11.0,
+   "text": "J'ai trop froid.",
+   "label": "1:27:48"
+  },
+  {
+   "start": 5279.0,
+   "dur": 7.0,
+   "text": "[musique]",
+   "label": "1:27:59"
+  },
+  {
+   "start": 5286.0,
+   "dur": 8.0,
+   "text": "It's so easy to build a website. There's no AI tool that's able to easily build through a mobile app. And that's where App Monkey comes in. App monkey just",
+   "label": "1:28:06"
+  },
+  {
+   "start": 5294.0,
+   "dur": 18.0,
+   "text": "under 15 minutes is able to ship you a first version of a native mobile app and ship it directly to the iOS apporti",
+   "label": "1:28:14"
+  },
+  {
+   "start": 5312.0,
+   "dur": 7.0,
+   "text": "je commence à être fatigué les gars. C'est le trème event, j'en veux plus.",
+   "label": "1:28:32"
+  },
+  {
+   "start": 5319.0,
+   "dur": 8.0,
+   "text": "OK les amis, j'ai vu qu'il y avait quelqu'un qui travaillait chez un venture capital. Donc jeis essayer d'avoir une interview de lui. Je reviens tout de suite. Surprise aussi si j'y",
+   "label": "1:28:39"
+  },
+  {
+   "start": 5327.0,
+   "dur": 9.0,
+   "text": "arrive. 3 2 1 Est-ce que ça a marché ou pas ? Boou !",
+   "label": "1:28:47"
+  },
+  {
+   "start": 5336.0,
+   "dur": 7.0,
+   "text": "Flor playent work here energy which falls physical industry team as well. Uh and",
+   "label": "1:28:56"
+  },
+  {
+   "start": 5343.0,
+   "dur": 9.0,
+   "text": "essentially I work half on the investment side half I support our corporate partners which in my case are a lot of oil and gas utilities EPC companies uh that we share deal flow",
+   "label": "1:29:03"
+  },
+  {
+   "start": 5352.0,
+   "dur": 7.0,
+   "text": "with. Those are yeah I have a big question I here for science 10 days in",
+   "label": "1:29:12"
+  },
+  {
+   "start": 5359.0,
+   "dur": 8.0,
+   "text": "San Francisco. I heard so much of agent agent agent etc. Same here for example don't you feel like from the side of a",
+   "label": "1:29:19"
+  },
+  {
+   "start": 5367.0,
+   "dur": 8.0,
+   "text": "VC I mean um that there is too much currently on the market and perhaps the bigger will eat everything. I mean there",
+   "label": "1:29:27"
+  },
+  {
+   "start": 5375.0,
+   "dur": 8.0,
+   "text": "dots from open there is Grog but from X etc. How do you feel about that? It's very hard to create defensibility in software. It's getting harder and",
+   "label": "1:29:35"
+  },
+  {
+   "start": 5383.0,
+   "dur": 9.0,
+   "text": "harder. Like there's a lot of talk exactly about those companies sort of like integrating more and and taking a bigger piece of the P sort of. I think",
+   "label": "1:29:43"
+  },
+  {
+   "start": 5392.0,
+   "dur": 8.0,
+   "text": "like I was on panel last week where we spoke a lot about like the defensibility angle and I'd say like if you are as",
+   "label": "1:29:52"
+  },
+  {
+   "start": 5400.0,
+   "dur": 8.0,
+   "text": "well like heavily integrating maybe with larger enterprise customers if you're sort of offering like a level as well of like compliance and maybe safety as well",
+   "label": "1:30:00"
+  },
+  {
+   "start": 5408.0,
+   "dur": 7.0,
+   "text": "that some that I don't know might not be as tailored with some of the more sort of commoditized options as well that are",
+   "label": "1:30:08"
+  },
+  {
+   "start": 5415.0,
+   "dur": 9.0,
+   "text": "that are getting out there. Uh that could be that could be a really really good thing. Uh we have some portfolios as well that really work on like optimizing those workflows but maybe for",
+   "label": "1:30:15"
+  },
+  {
+   "start": 5424.0,
+   "dur": 7.0,
+   "text": "like heavy industries or something like that. So it can um in that sense it's it might create a bit more stickiness as",
+   "label": "1:30:24"
+  },
+  {
+   "start": 5431.0,
+   "dur": 8.0,
+   "text": "well to your sort of products. Um and also in case where you just really need like high level of accuracy if it touch sort of the physical world sometimes you",
+   "label": "1:30:31"
+  },
+  {
+   "start": 5439.0,
+   "dur": 11.0,
+   "text": "really need like physics um enabled models you know first principle based as well. need level of accuracy that sometimes like some of like the the LMS for example can just also not provide.",
+   "label": "1:30:39"
+  },
+  {
+   "start": 5450.0,
+   "dur": 8.0,
+   "text": "So the in those kind of niches it's interesting but I mean going into hardware is also a solution right like",
+   "label": "1:30:50"
+  },
+  {
+   "start": 5458.0,
+   "dur": 8.0,
+   "text": "to build more defensibility so uh I I work really with like both types of companies so it's uh yeah so uh you are",
+   "label": "1:30:58"
+  },
+  {
+   "start": 5466.0,
+   "dur": 7.0,
+   "text": "still thinking that because so many people are saying like software is solved etc etc with some VCs telling me",
+   "label": "1:31:06"
+  },
+  {
+   "start": 5473.0,
+   "dur": 9.0,
+   "text": "like it's becoming really hard to invest on software only company and a lot of people are feeling",
+   "label": "1:31:13"
+  },
+  {
+   "start": 5482.0,
+   "dur": 8.0,
+   "text": "is fr yeah it's also overvalued already there's a lot of massive rounds that",
+   "label": "1:31:22"
+  },
+  {
+   "start": 5490.0,
+   "dur": 7.0,
+   "text": "have happening about like doing a 200 million seed round for more like robotic for more",
+   "label": "1:31:30"
+  },
+  {
+   "start": 5497.0,
+   "dur": 9.0,
+   "text": "like hazardous environments so there's a lot of people already looking into that direction anything physical AI and so on um",
+   "label": "1:31:37"
+  },
+  {
+   "start": 5506.0,
+   "dur": 8.0,
+   "text": "yeah I think like I think it's interesting also there to find maybe like an interesting niche. Um",
+   "label": "1:31:46"
+  },
+  {
+   "start": 5514.0,
+   "dur": 8.0,
+   "text": "yeah, like what's the best advice you could give to someone? Best advice for someone who wants to start a company is really like to leverage like your own",
+   "label": "1:31:54"
+  },
+  {
+   "start": 5522.0,
+   "dur": 8.0,
+   "text": "skills and really do something you're really passionate about. But and if that if that if you have a unique skill set like that's also why a lot of these robotics companies are getting huge",
+   "label": "1:32:02"
+  },
+  {
+   "start": 5530.0,
+   "dur": 9.0,
+   "text": "funny because they combine like people who are who have been operators who come from AI labs uh who have you know who have that research angle who like actual",
+   "label": "1:32:10"
+  },
+  {
+   "start": 5539.0,
+   "dur": 8.0,
+   "text": "you know people with a robotics background they fuse those unique skills kind of together so they really always leverage that and they build something as well that not a lot of people are",
+   "label": "1:32:19"
+  },
+  {
+   "start": 5547.0,
+   "dur": 15.0,
+   "text": "kind of able to do as well um now there's so much emerging as well because it's also very easy to build in software.",
+   "label": "1:32:27"
+  },
+  {
+   "start": 5562.0,
+   "dur": 7.0,
+   "text": "les amis les amis, on se retrouve tout de suite pour un [ __ ] de combat de robot. C'est parti.",
+   "label": "1:32:42"
+  },
+  {
+   "start": 5569.0,
+   "dur": 8.0,
+   "text": "Bon les amis, direction le combat de robot. Je suis fatigué de fou malade mais j'ai trop hâte de voir des robots",
+   "label": "1:32:49"
+  },
+  {
+   "start": 5577.0,
+   "dur": 9.0,
+   "text": "se taper. Je sais pas comment vous expliquer. Ça va être trop bizarre je pense. [grognement] On y arrive dans 10 minutes",
+   "label": "1:32:57"
+  },
+  {
+   "start": 5586.0,
+   "dur": 4.0,
+   "text": "San Francisco. Le soir, c'est vraiment très très calme.",
+   "label": "1:33:06"
+  },
+  {
+   "start": 5590.0,
+   "dur": 5.0,
+   "text": "Les amis, on est arrivé juste devant l'événement. Ça va être incroyable.",
+   "label": "1:33:10"
+  },
+  {
+   "start": 5595.0,
+   "dur": 9.0,
+   "text": "Regarde, il y a une queue de malade. Les le nombre de personnes intéressées par voir des robots combattre, c'est absolument fou, je trouve.",
+   "label": "1:33:15"
+  },
+  {
+   "start": 5604.0,
+   "dur": 8.0,
+   "text": "here. Yes. [musique] What are you looking for here? I want to see a death match. [rires] I want to see what I saw online. It",
+   "label": "1:33:24"
+  },
+  {
+   "start": 5612.0,
+   "dur": 8.0,
+   "text": "looks cool. And then I brought my son with me. It's his name is Miles. And it was the last minute thing and I'm surprised I got in and I'm excited about it. And I'm checking them out and",
+   "label": "1:33:32"
+  },
+  {
+   "start": 5620.0,
+   "dur": 8.0,
+   "text": "hanging out over there and I saw the blades. It's uh supposed to be like the Predator verse Terminator. So, it looks it looks fun. Yeah. I don't know what I'm looking for. I've just never seen",
+   "label": "1:33:40"
+  },
+  {
+   "start": 5628.0,
+   "dur": 8.0,
+   "text": "anything like this before. I've never even seen a robot, you know. So, it's my first experience seeing a robot and I'm going to watch it kill another robot, you [raclement de gorge] know. So, it",
+   "label": "1:33:48"
+  },
+  {
+   "start": 5636.0,
+   "dur": 7.0,
+   "text": "looks like it's going to be fun. But, uh, yeah, I don't know what to expect, you know, but I mean, as you can tell by all the scratches and everything, these guys really go at it. I just want to get",
+   "label": "1:33:56"
+  },
+  {
+   "start": 5643.0,
+   "dur": 8.0,
+   "text": "some good footage. I want to get him up here so we can see it. And I'm just hoping to have a good time. I want to see the blades. I want to see him fight cuz yeah, it's not just a regular fight.",
+   "label": "1:34:03"
+  },
+  {
+   "start": 5651.0,
+   "dur": 7.0,
+   "text": "These guys have weapons and uh I've only seen a few videos but the one video I did see did a round kick and kicked the",
+   "label": "1:34:11"
+  },
+  {
+   "start": 5658.0,
+   "dur": 9.0,
+   "text": "other robots head off you know so it just looks fun with the weapon you have no idea what I will ask you some",
+   "label": "1:34:18"
+  },
+  {
+   "start": 5667.0,
+   "dur": 8.0,
+   "text": "question at hand ouais exactement les amis je trouvé un français qui est ici. Tu fais quoi ici ?",
+   "label": "1:34:27"
+  },
+  {
+   "start": 5675.0,
+   "dur": 7.0,
+   "text": "Alors, je suis en VI depuis 1 an maintenant. Donc VI, c'est un programme d'échange avec la France. Et bah voilà, San Francisco, c'est incroyable. On peut",
+   "label": "1:34:35"
+  },
+  {
+   "start": 5682.0,
+   "dur": 9.0,
+   "text": "rencontrer et des des gens incroyables, faire des événements comme ça qu'on trouverait pas en France. Donc non, c'est c'est incroyable. C'est c'est ta première fois ici euh",
+   "label": "1:34:42"
+  },
+  {
+   "start": 5691.0,
+   "dur": 8.0,
+   "text": "dans l'arène rec ? Non, ils ont déjà fait il y a de semaines ce qui a été viral le combat contre l'humain là contre un derni influenceurs. Donc ça j'y étais. On était que une cinquantaine",
+   "label": "1:34:51"
+  },
+  {
+   "start": 5699.0,
+   "dur": 9.0,
+   "text": "mais recoule société qui a un an maintenant mais il y a un autre compétiteur qui est UFB et je switch entre les deux. C'est les deux compétiteurs ici.",
+   "label": "1:34:59"
+  },
+  {
+   "start": 5708.0,
+   "dur": 4.0,
+   "text": "Et euh ça ça fait en combien de fois que tu vois un match ici du coup ?",
+   "label": "1:35:08"
+  },
+  {
+   "start": 5712.0,
+   "dur": 4.0,
+   "text": "Euh à San Francisco c'est le 10e au moins. C'est le combien ? Le 10e.",
+   "label": "1:35:12"
+  },
+  {
+   "start": 5716.0,
+   "dur": 2.0,
+   "text": "Attends, ça fait 10 fois que tu viens ici.",
+   "label": "1:35:16"
+  },
+  {
+   "start": 5718.0,
+   "dur": 3.0,
+   "text": "Bah entre rec et UFB, ça fait au moins 10 matchs. Oui.",
+   "label": "1:35:18"
+  },
+  {
+   "start": 5721.0,
+   "dur": 8.0,
+   "text": "Ouais. Alors quoi là ce qui est autorisé, c'est Robot vs robot et c'est tout. Mais toi, est-ce que tu es un habitué de regarder des matchs de combat avant les robots, je veux dire ?",
+   "label": "1:35:21"
+  },
+  {
+   "start": 5729.0,
+   "dur": 8.0,
+   "text": "Euh bah non, enfin oui, entre les grands grands combattants dans le monde, oui, mais c'est pas ma passion. Là, ça m'a devené ça m'a donné vraiment envie de",
+   "label": "1:35:29"
+  },
+  {
+   "start": 5737.0,
+   "dur": 4.0,
+   "text": "regarder ce genre de match. Et Ah, c'est devenu ta passion ? Bah, c'est oui, ça devient une passion.",
+   "label": "1:35:37"
+  },
+  {
+   "start": 5741.0,
+   "dur": 3.0,
+   "text": "Ouais, les gens commencent à être passionnés de ça. Mais c'est quoi tes sentiments ?",
+   "label": "1:35:41"
+  },
+  {
+   "start": 5744.0,
+   "dur": 2.0,
+   "text": "Qu'est-ce que tu cherches quand tu viens ici ?",
+   "label": "1:35:44"
+  },
+  {
+   "start": 5746.0,
+   "dur": 6.0,
+   "text": "Honnêtement, faut pas prendre ça au premier degré. C'est c'est que du combat, c'est du fun. Pour l'instant, il y a pas d'émotion, il y a pas",
+   "label": "1:35:46"
+  },
+  {
+   "start": 5752.0,
+   "dur": 7.0,
+   "text": "d'intelligence, c'est que de la du robot piloté à distance. Donc faut vraiment pas prendre ça au premier degré.",
+   "label": "1:35:52"
+  },
+  {
+   "start": 5759.0,
+   "dur": 9.0,
+   "text": "Évidemment, s'il y a de l'intelligence qui est intégrée dedans plus tard, oui, ça fera peur, mais là, c'est que du fun et on se régale quoi. C'est un peu spécifique mais ici, c'est que de la",
+   "label": "1:35:59"
+  },
+  {
+   "start": 5768.0,
+   "dur": 10.0,
+   "text": "tech, du cloud ou du hard, beaucoup de soft [musique] aussi mais avec la musique de Trô derrière, c'est exactement l'endroit. Donc c'est ça, c'est du coup, c'est devenu un peu ton rituel.",
+   "label": "1:36:08"
+  },
+  {
+   "start": 5778.0,
+   "dur": 7.0,
+   "text": "Oui. Ouais. C'est toutes les deux [musique] tr semaines un combat de robot le vendredi soir. C'est c'est génial.",
+   "label": "1:36:18"
+  },
+  {
+   "start": 5785.0,
+   "dur": 3.0,
+   "text": "C'est exceptionnel. Ben merci beaucoup. Tu t'appelles comment ? Vincent.",
+   "label": "1:36:25"
+  },
+  {
+   "start": 5788.0,
+   "dur": 3.0,
+   "text": "Vincent. Ben merci [musique] beaucoup Vincent. Je te et je te souhaite un bon match.",
+   "label": "1:36:28"
+  },
+  {
+   "start": 5791.0,
+   "dur": 6.0,
+   "text": "Ah toi aussi écoute on va voir on va voir ce que ça donne. C'est exceptionnel.",
+   "label": "1:36:31"
+  },
+  {
+   "start": 5797.0,
+   "dur": 10.0,
+   "text": "[musique]",
+   "label": "1:36:37"
+  },
+  {
+   "start": 5807.0,
+   "dur": 1.0,
+   "text": "[musique]",
+   "label": "1:36:47"
+  },
+  {
+   "start": 5808.0,
+   "dur": 5.0,
+   "text": "All right, let's get 3 [cri]",
+   "label": "1:36:48"
+  },
+  {
+   "start": 5813.0,
+   "dur": 13.0,
+   "text": "two one. Let's go. Let's go. [cri]",
+   "label": "1:36:53"
+  },
+  {
+   "start": 5826.0,
+   "dur": 6.0,
+   "text": "[musique]",
+   "label": "1:37:06"
+  },
+  {
+   "start": 5832.0,
+   "dur": 2.0,
+   "text": "So, what what are you feeling now?",
+   "label": "1:37:12"
+  },
+  {
+   "start": 5834.0,
+   "dur": 9.0,
+   "text": "That's cool. That's cool. Um, I was expecting the Rob to be bigger, you know. Yeah, coming. Right. It was fun though. Yeah, I know. I kind of feel bad",
+   "label": "1:37:14"
+  },
+  {
+   "start": 5843.0,
+   "dur": 10.0,
+   "text": "for the at the end, but it's cool so far. I'm having a blast, but I want to see the bigger robots. That's what I came to see. So, yeah, that's where I'm at right now.",
+   "label": "1:37:23"
+  },
+  {
+   "start": 5853.0,
+   "dur": 5.0,
+   "text": "[cri]",
+   "label": "1:37:33"
+  },
+  {
+   "start": 5858.0,
+   "dur": 14.0,
+   "text": "Wa, [cri] wow. W what ?",
+   "label": "1:37:38"
+  },
+  {
+   "start": 5872.0,
+   "dur": 6.0,
+   "text": "C'est un truc de fou. C'est un truc de fou.",
+   "label": "1:37:52"
+  },
+  {
+   "start": 5878.0,
+   "dur": 11.0,
+   "text": "Mais les gars, c'est violent de fou en fait [cri] les gars. C'est violent de fou en fait.",
+   "label": "1:37:58"
+  },
+  {
+   "start": 5889.0,
+   "dur": 9.0,
+   "text": "F 3 two one.",
+   "label": "1:38:09"
+  },
+  {
+   "start": 5898.0,
+   "dur": 17.0,
+   "text": "[acclamation]",
+   "label": "1:38:18"
+  },
+  {
+   "start": 5915.0,
+   "dur": 29.0,
+   "text": "Les gars, le robot il va sur un brancard. Meur",
+   "label": "1:38:35"
+  },
+  {
+   "start": 5944.0,
+   "dur": 6.0,
+   "text": "bye Bye.",
+   "label": "1:39:04"
+  },
+  {
+   "start": 5950.0,
+   "dur": 7.0,
+   "text": "I'm going to get here same time. I just want to get a good spot. I think this is the best spot because we have to see him coming, you know. But I had a blast. I thought it was cool. Uh I'm definitely",
+   "label": "1:39:10"
+  },
+  {
+   "start": 5957.0,
+   "dur": 8.0,
+   "text": "doing it again. Is it your choice? Yeah, it's my son. Yeah. So, uh yeah, your son. So, did you like it? Yes. Are you",
+   "label": "1:39:17"
+  },
+  {
+   "start": 5965.0,
+   "dur": 9.0,
+   "text": "uh 14 [musique] and uh as a father, do you think that it's better for him to watch robot fighting or human fighting?",
+   "label": "1:39:25"
+  },
+  {
+   "start": 5974.0,
+   "dur": 8.0,
+   "text": "Oh, I don't care. I'm I'm all for it, you know. Um I like, you know, see a lot of people say UFC's bad and it's gory",
+   "label": "1:39:34"
+  },
+  {
+   "start": 5982.0,
+   "dur": 7.0,
+   "text": "and everything, but it's I think it's safer than boxing cuz boxing they're getting hit. They're getting right back up concuss it's a lot safer. This is",
+   "label": "1:39:42"
+  },
+  {
+   "start": 5989.0,
+   "dur": 8.0,
+   "text": "great because like nobody's getting hurt. So, yeah, I'm definitely coming back. I want to like get them a shirt or something, but I don't know if they're going to do that or not. But this is",
+   "label": "1:39:49"
+  },
+  {
+   "start": 5997.0,
+   "dur": 6.0,
+   "text": "great. This is the last one of the year, though. So, um I don't know when the next one is, but I'm definitely going to come back and do it again for sure.",
+   "label": "1:39:57"
+  },
+  {
+   "start": 6003.0,
+   "dur": 7.0,
+   "text": "Yeah. Are you up? Yes. Are you coming back? Thank you guys. Have a good night. Bye.",
+   "label": "1:40:03"
+  },
+  {
+   "start": 6010.0,
+   "dur": 19.0,
+   "text": "Bye. Subscribe [musique] to your channel. Oh, cool, cool, cool. Thank you. Thank you. See you guys. See you.",
+   "label": "1:40:10"
+  },
+  {
+   "start": 6029.0,
+   "dur": 4.0,
+   "text": "[musique]",
+   "label": "1:40:29"
+  },
+  {
+   "start": 6033.0,
+   "dur": 7.0,
+   "text": "OK les amis, c'est un de mes derniers jours à San Francisco. Je viens de manger dans un dinner typiquement américain. vraiment l'expérience",
+   "label": "1:40:33"
+  },
+  {
+   "start": 6040.0,
+   "dur": 8.0,
+   "text": "américaine par excellence. [toux] C'est cool pour démarrer la journée en vrai. Euh ce matin, je me suis réveillé",
+   "label": "1:40:40"
+  },
+  {
+   "start": 6048.0,
+   "dur": 8.0,
+   "text": "avec une nouvelle réflexion. Je suis en train de me dire que en vrai le niveau qu'on a en France est assez fou parce que hier quand je voyais les événements",
+   "label": "1:40:48"
+  },
+  {
+   "start": 6056.0,
+   "dur": 9.0,
+   "text": "auxquels je suis allé, les piches des start-up en fait elles se ressemblaient tous. Euh, ils construisent tous des agendas et cetera et cetera. Et en fait,",
+   "label": "1:40:56"
+  },
+  {
+   "start": 6065.0,
+   "dur": 9.0,
+   "text": "il y a pas de truc qui va vraiment au-delà des faits waouh, tu vois, de 80 % des gens qui habitent ici, des start-ups qui habitent ici et cetera. Et",
+   "label": "1:41:05"
+  },
+  {
+   "start": 6074.0,
+   "dur": 9.0,
+   "text": "ça, ça me fait penser un peu à la conversation que j'avais eu avec un ingénieur au début de mon voyage qui me disait \"En fait, il",
+   "label": "1:41:14"
+  },
+  {
+   "start": 6083.0,
+   "dur": 9.0,
+   "text": "y a plein de gens en fait qui ont découvert à coder avec l'intelligence artificielle et ils se contentent. juste de leur effet waou personnel, ils vont",
+   "label": "1:41:23"
+  },
+  {
+   "start": 6092.0,
+   "dur": 9.0,
+   "text": "pas aller chercher au-delà. Tu vois, c'est un peu pareil avec le vici avec lequel on avait parlé hier qui disait en fait, il faut aller focus des niches et",
+   "label": "1:41:32"
+  },
+  {
+   "start": 6101.0,
+   "dur": 9.0,
+   "text": "on va beaucoup s'intéresser au background des gens, tu vois. Et finalement, si on se contente juste de faire un produit uniquement et de dire",
+   "label": "1:41:41"
+  },
+  {
+   "start": 6110.0,
+   "dur": 4.0,
+   "text": "bah c'est bon, j'ai fait un produit parce que avant je pouvais pas le faire et donc pour moi c'est extraordinaire.",
+   "label": "1:41:50"
+  },
+  {
+   "start": 6114.0,
+   "dur": 7.0,
+   "text": "Donc voilà, je viens de monter une boîte. Bah en fait aujourd'hui tout le monde peut faire ça. Donc il faut aller récupérer le truc en plus tu vois. Donc",
+   "label": "1:41:54"
+  },
+  {
+   "start": 6121.0,
+   "dur": 7.0,
+   "text": "là j'ai un événement qui va être assez intéressant. Ça sera pas un truc de software ni d'agent. C'est dans une",
+   "label": "1:42:01"
+  },
+  {
+   "start": 6128.0,
+   "dur": 7.0,
+   "text": "heure là j'ai un event de physical et donc j'ai hâte de voir ce qu'il vont ce qu'ils vont montrer les start-ups qui",
+   "label": "1:42:08"
+  },
+  {
+   "start": 6135.0,
+   "dur": 9.0,
+   "text": "vont y être. euh parce que c'est vraiment le truc auquel je crois moi actuellement dans les dans cette dans l'année qui arrive, dans les deux prochaines années, ça va être le gros",
+   "label": "1:42:15"
+  },
+  {
+   "start": 6144.0,
+   "dur": 8.0,
+   "text": "truc, le hardware. Donc j'ai vraiment beaucoup trop hâte de voir tout ça. Donc là, je me dirige vers cet événement et euh et après, il faudra pas que j'oublie",
+   "label": "1:42:24"
+  },
+  {
+   "start": 6152.0,
+   "dur": 22.0,
+   "text": "de faire ma valise aussi. Et j'ai aussi un concours de robot à 17h que je vais aller voir.",
+   "label": "1:42:32"
+  },
+  {
+   "start": 6174.0,
+   "dur": 2.0,
+   "text": "Geometry.",
+   "label": "1:42:54"
+  },
+  {
+   "start": 6176.0,
+   "dur": 8.0,
+   "text": "That's really cool. I like it. That's beautiful.",
+   "label": "1:42:56"
+  },
+  {
+   "start": 6184.0,
+   "dur": 16.0,
+   "text": "Good man. Bye.",
+   "label": "1:43:04"
+  },
+  {
+   "start": 6200.0,
+   "dur": 6.0,
+   "text": "And also I have a very unique story actually really. So almost gone blind.",
+   "label": "1:43:20"
+  },
+  {
+   "start": 6206.0,
+   "dur": 8.0,
+   "text": "so my routine has detached from two sides it's only holding from the center so use a lot of my other senses to you know just overcensate and just to fit in",
+   "label": "1:43:26"
+  },
+  {
+   "start": 6214.0,
+   "dur": 8.0,
+   "text": "and then I was you know born in a shoe factory where I've been seeing foot anatomy all my life so subconsciously I feel this just converged for me to build",
+   "label": "1:43:34"
+  },
+  {
+   "start": 6222.0,
+   "dur": 9.0,
+   "text": "this so it's been wow that's very cool yeah so we so we track everything about human",
+   "label": "1:43:42"
+  },
+  {
+   "start": 6231.0,
+   "dur": 10.0,
+   "text": "movement in terms of uh everybody is wearing shoes any",
+   "label": "1:43:51"
+  },
+  {
+   "start": 6241.0,
+   "dur": 8.0,
+   "text": "of yeah any to be h to much not much",
+   "label": "1:44:01"
+  },
+  {
+   "start": 6249.0,
+   "dur": 6.0,
+   "text": "is is is low that's the case every because um so",
+   "label": "1:44:09"
+  },
+  {
+   "start": 6255.0,
+   "dur": 8.0,
+   "text": "usually it's unfiltered crowd usually people just come to network just add on LinkedIn and then forget each other so I",
+   "label": "1:44:15"
+  },
+  {
+   "start": 6263.0,
+   "dur": 8.0,
+   "text": "feel to get a sense of where things it's great but it gets too general you know then it becomes a point of just taking",
+   "label": "1:44:23"
+  },
+  {
+   "start": 6271.0,
+   "dur": 9.0,
+   "text": "the boxes that attended this event I didn't see yeah a lot of startup like doing something I say wow I never see",
+   "label": "1:44:31"
+  },
+  {
+   "start": 6280.0,
+   "dur": 9.0,
+   "text": "that you know I seen a lot of agents agents agent agent agent agent but it's",
+   "label": "1:44:40"
+  },
+  {
+   "start": 6289.0,
+   "dur": 16.0,
+   "text": "not like a break but then you see concentrated events",
+   "label": "1:44:49"
+  },
+  {
+   "start": 6305.0,
+   "dur": 7.0,
+   "text": "Bon les amis, ben voilà, dernière soirée à San Francisco, dernier event, c'est un concours de robotique. On va voir, on va",
+   "label": "1:45:05"
+  },
+  {
+   "start": 6312.0,
+   "dur": 8.0,
+   "text": "voir ce que ça promet. Euh je suis, je vais pas faire un bilan, mais je vous dis un peu ce qui se passe dans ma tête.",
+   "label": "1:45:12"
+  },
+  {
+   "start": 6320.0,
+   "dur": 11.0,
+   "text": "Je suis vraiment content d'avoir pu redécouvrir San Francisco plusieurs années même après y être parti. J'ai été revenu après le Covid.",
+   "label": "1:45:20"
+  },
+  {
+   "start": 6331.0,
+   "dur": 5.0,
+   "text": "C'était vraiment vraiment bizarre. Une ambiance vraiment pas ouf.",
+   "label": "1:45:31"
+  },
+  {
+   "start": 6336.0,
+   "dur": 8.0,
+   "text": "Là, la ville elle a elle a vraiment vraiment changé bien je trouve. Euh le seul truc que je",
+   "label": "1:45:36"
+  },
+  {
+   "start": 6344.0,
+   "dur": 7.0,
+   "text": "me dis, c'est qu'effectivement San Francisco, c'est devenu une ville très ici, c'est c'est devenu vraiment très",
+   "label": "1:45:44"
+  },
+  {
+   "start": 6351.0,
+   "dur": 7.0,
+   "text": "start-up à San Francisco même. Les grosses Tech et cetera, c'est évidemment dans le sud de l'ab donc on sent que",
+   "label": "1:45:51"
+  },
+  {
+   "start": 6358.0,
+   "dur": 11.0,
+   "text": "tout bouge très rapide. Regardez, le soleil se couche tout doucement ici et on va à un événement de concours de robotique qui se tient dans cette rue.",
+   "label": "1:45:58"
+  },
+  {
+   "start": 6369.0,
+   "dur": 2.0,
+   "text": "J'ai hâte de voir ce que ça va donner.",
+   "label": "1:46:09"
+  },
+  {
+   "start": 6371.0,
+   "dur": 8.0,
+   "text": "Et euh let's go ! Ah les gars, regardez la queue. C'est une dinguerie wesh.",
+   "label": "1:46:11"
+  },
+  {
+   "start": 6379.0,
+   "dur": 9.0,
+   "text": "[raclement de gorge] La queue la queue elle fait au moins 200 m. Genre à Paris, tu as des queue pour des trucs",
+   "label": "1:46:19"
+  },
+  {
+   "start": 6388.0,
+   "dur": 8.0,
+   "text": "de vêtement. Ici tu as des que pour des concours de robots.",
+   "label": "1:46:28"
+  },
+  {
+   "start": 6396.0,
+   "dur": 8.0,
+   "text": "On s'est lanceré dans la robotique il y a 2 mois et on s'est dit bah c'est ici que ça se passe quoi. Donc on a envoyé Mathieu ici il y a un mois, il a organisé tout, il a rencontré tous les",
+   "label": "1:46:36"
+  },
+  {
+   "start": 6404.0,
+   "dur": 9.0,
+   "text": "gens de la robotique ici et nous on est venu, on s'est mis les pieds sous la table pour rencontrer les gens. Mais non, sais que moi je me tâte à venir habiter ici hein.",
+   "label": "1:46:44"
+  },
+  {
+   "start": 6413.0,
+   "dur": 9.0,
+   "text": "C'est le centre du monde he. Tu habit où ? En fait, je suis à Marseille mais j'ai habité j'ai habité 2 ans ici moi il y a longtemps. C'est en 2018 que j'habitais",
+   "label": "1:46:53"
+  },
+  {
+   "start": 6422.0,
+   "dur": 8.0,
+   "text": "ici. Et et là là je suis là depuis 15 jours parce que c'est Open. Il y a une NA qui m'ont fait bien. Ça c'est cool. Nous on",
+   "label": "1:47:02"
+  },
+  {
+   "start": 6430.0,
+   "dur": 8.0,
+   "text": "est venu un mois en avril, on a sur je sais pas la vibe, c'est c'est bouillant ici quoi. Écoute les Américains eux ils",
+   "label": "1:47:10"
+  },
+  {
+   "start": 6438.0,
+   "dur": 3.0,
+   "text": "sont chauds he franchement. Ouais, ça arrête pas hein. C'est un truc de fou.",
+   "label": "1:47:18"
+  },
+  {
+   "start": 6441.0,
+   "dur": 6.0,
+   "text": "Moi ce que je kiffe avec c'est que tu peux venir du monde entier si tu es bon et que tu as la tu as tu as faim. Il était bien quoi.",
+   "label": "1:47:21"
+  },
+  {
+   "start": 6447.0,
+   "dur": 4.0,
+   "text": "Le centre du monde en tex ici et la Chine. La Chine c'est pour les Chinois.",
+   "label": "1:47:27"
+  },
+  {
+   "start": 6451.0,
+   "dur": 4.0,
+   "text": "Ici tu peux venir de n'importe qui sur Ouais.",
+   "label": "1:47:31"
+  },
+  {
+   "start": 6455.0,
+   "dur": 5.0,
+   "text": "Moi je dis tous les RO ils devraent avoir un accent marseillais. Ça les rendrait plus sympathique.",
+   "label": "1:47:35"
+  },
+  {
+   "start": 6460.0,
+   "dur": 8.0,
+   "text": "De ouf de ouf de ouf. C'est une bonne idée ça. De ouf marseillais de ouf. Carrément. Carrément. Ça serait pas mal.",
+   "label": "1:47:40"
+  },
+  {
+   "start": 6468.0,
+   "dur": 4.0,
+   "text": "Bon, du coup, au final, c'est des Français qui organisent cet événement.",
+   "label": "1:47:48"
+  },
+  {
+   "start": 6472.0,
+   "dur": 5.0,
+   "text": "Vraiment, c'est un truc de fou. La France, on est partout. Ils m'ont mis devant pour mettre des notes au robot.",
+   "label": "1:47:52"
+  },
+  {
+   "start": 6477.0,
+   "dur": 38.0,
+   "text": "Voilà, je viens je viens de me dire que je suis j'étais juste venu filmer quelques robots et du coup, je suis propulsé juge quoi, direct. Super.",
+   "label": "1:47:57"
+  },
+  {
+   "start": 6515.0,
+   "dur": 3.0,
+   "text": "[musique]",
+   "label": "1:48:35"
+  },
+  {
+   "start": 6518.0,
+   "dur": 9.0,
+   "text": "Les gars, pourquoi je vois un frigo en train de faire des loopings devant moi ? Je me suis perdu. Je me suis perdu.",
+   "label": "1:48:38"
+  },
+  {
+   "start": 6527.0,
+   "dur": 2.0,
+   "text": "[musique]",
+   "label": "1:48:47"
+  },
+  {
+   "start": 6529.0,
+   "dur": 23.0,
+   "text": "C'est quoi l'utilité de ce robot pour ça en fait des boissons et voilà.",
+   "label": "1:48:49"
+  },
+  {
+   "start": 6552.0,
+   "dur": 8.0,
+   "text": "Bon les amis, je suis dans un dinner américain pour le dernier soir, histoire d'être bien américain entre guillemets dans la manière de faire.",
+   "label": "1:49:12"
+  },
+  {
+   "start": 6560.0,
+   "dur": 4.0,
+   "text": "C'est la fin de mon séjour à San Francisco.",
+   "label": "1:49:20"
+  },
+  {
+   "start": 6564.0,
+   "dur": 8.0,
+   "text": "La conclusion, c'est que je pense que je vais finir par revenir ici. C'est assez intéressant.",
+   "label": "1:49:24"
+  },
+  {
+   "start": 6572.0,
+   "dur": 3.0,
+   "text": "[musique]",
+   "label": "1:49:32"
+  },
+  {
+   "start": 6575.0,
+   "dur": 8.0,
+   "text": "S'il y a bien un truc que je retiens, c'est que tout va trop vite. [musique] En fait, tout le monde est d'accord pour dire que tout va beaucoup trop vite. Les certitudes d'aujourd'hui, c'est pas les certitudes de demain et c'est non pas",
+   "label": "1:49:35"
+  },
+  {
+   "start": 6583.0,
+   "dur": 9.0,
+   "text": "non plus les certitudes d'hier. Donc je sais pas où est-ce qu'on va dans cette entropie qui ne fait qu'augmenter",
+   "label": "1:49:43"
+  },
+  {
+   "start": 6592.0,
+   "dur": 19.0,
+   "text": "mais une chose est sûre, ça va devenir encore plus compliqué je pense vu la vitesse à laquelle ça va.",
+   "label": "1:49:52"
+  },
+  {
+   "start": 6611.0,
+   "dur": 3.0,
+   "text": "Je sais même pas si j'aurais la foi de monter tout ça en vrai.",
+   "label": "1:50:11"
+  },
+  {
+   "start": 6614.0,
+   "dur": null,
+   "text": "Et si j'ai eu la foi, ça veut dire que vous l'avez vu.",
+   "label": "1:50:14"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-07T05:51:29+00:00"
+}
