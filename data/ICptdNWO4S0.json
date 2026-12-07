@@ -1,0 +1,352 @@
+{
+ "id": "ICptdNWO4S0",
+ "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+ "channel": "Fireship",
+ "published": "20261207",
+ "description": "Start a free 14-day CodeRabbit Triage trial, no credit card required: https://coderabbit.link/fireship-013\n\nTaylor Otwell spent 15 years defending PHP, then rebuilt Laravel in Rust in 2 months. Let's dive in.\n\nWant more Fireship?\n\n🗞️ Newsletter: https://bytes.dev\n🧠 Courses: https://fireship.dev",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The rise of Laravel Rust"
+  },
+  {
+   "start": 64,
+   "title": "Chapter 2: Architectural shifts"
+  },
+  {
+   "start": 130,
+   "title": "Chapter 3: Performance and trade-offs"
+  },
+  {
+   "start": 171,
+   "title": "Chapter 4: The role of AI in coding"
+  },
+  {
+   "start": 194,
+   "title": "Chapter 5: The broader Rust migration"
+  },
+  {
+   "start": 237,
+   "title": "Chapter 6: Rust vs. C++ and Go"
+  },
+  {
+   "start": 277,
+   "title": "Chapter 7: Limits of the Rust trend"
+  },
+  {
+   "start": 305,
+   "title": "Chapter 8: The state of PHP"
+  },
+  {
+   "start": 328,
+   "title": "Chapter 9: Automated PR management"
+  }
+ ],
+ "duration": 380,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/ICptdNWO4S0/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjnp9zYBg==|48#27#100#10#10#0#default#rs$AOn4CLAuJOvbUrLy37XNQB5dhBfjS7NeFg|80#45#77#10#10#5000#M$M#rs$AOn4CLBvTN03GulQVnTj2Bo5R5sq-kvkBg|160#90#77#5#5#5000#M$M#rs$AOn4CLABaTtQ6ymmCTKZahLZLgA-GThTAw|320#180#77#3#3#5000#M$M#rs$AOn4CLDg27cTNEfLpNprlPh1tHewkredpQ",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 9.0,
+   "text": "A few days ago, Taylor Uwell, the guy who spent 15 years telling the internet that PHP isn't dead, released Laravel Rust, a brand new framework that Laravel",
+   "label": "0:00"
+  },
+  {
+   "start": 9.0,
+   "dur": 7.0,
+   "text": "claims handles 18 times more traffic than the original, which as of Tuesday has been renamed Laravel PHP. So yeah,",
+   "label": "0:09"
+  },
+  {
+   "start": 16.0,
+   "dur": 7.0,
+   "text": "PHP bros are on life support right now, but even the language itself poetically predicted its own death because it's the only language that lets you choose",
+   "label": "0:16"
+  },
+  {
+   "start": 23.0,
+   "dur": 8.0,
+   "text": "between die and exit for the exact same outcome. Taylor says he built it in two months with cloud agents. as someone on Hacker News asked if the launch was a",
+   "label": "0:23"
+  },
+  {
+   "start": 31.0,
+   "dur": 8.0,
+   "text": "supply chain attack and his take on people calling Rust ugly was quote brother I've been doing PHP let me cook but he wasn't done there because the",
+   "label": "0:31"
+  },
+  {
+   "start": 39.0,
+   "dur": 9.0,
+   "text": "next day he released Laravel go then the day after that someone released Laravel cobalt but Laravel is not the only framework being overhauled by AI agents",
+   "label": "0:39"
+  },
+  {
+   "start": 48.0,
+   "dur": 8.0,
+   "text": "in today's video we'll find out why every tool you use is quietly being rewritten in Rust and how the Rust evangelism strike force is winning the battle for the future of programming",
+   "label": "0:48"
+  },
+  {
+   "start": 56.0,
+   "dur": 8.0,
+   "text": "languages just not the way anyone expected It is December 7th, 2026 and you're watching the code report. But first off, let's get one thing straight.",
+   "label": "0:56"
+  },
+  {
+   "start": 64.0,
+   "dur": 8.0,
+   "text": "This new Laravel framework isn't PHP calling Rust through a foreign functions interface or a faster runtime for your existing app. It's an entirely new",
+   "label": "1:04"
+  },
+  {
+   "start": 72.0,
+   "dur": 8.0,
+   "text": "framework on Axe Summon Tokyo that that compiles to a single binary. So none of your composer packages come along and neither do Blade or Livewire. What you",
+   "label": "1:12"
+  },
+  {
+   "start": 80.0,
+   "dur": 8.0,
+   "text": "get instead is a compiler which works like the strictest code reviewer in the world. But where comparing a column to the wrong type fails the build, a form",
+   "label": "1:20"
+  },
+  {
+   "start": 88.0,
+   "dur": 7.0,
+   "text": "that doesn't declare who can submit it won't compile, and raw SQL that looks like string interpolation becomes bound parameters at compile time. But if none",
+   "label": "1:28"
+  },
+  {
+   "start": 95.0,
+   "dur": 8.0,
+   "text": "of that archaic programming jargon matters to you, the one thing that does matter is that Laravel now handles 18 times more traffic than the original PHP",
+   "label": "1:35"
+  },
+  {
+   "start": 103.0,
+   "dur": 8.0,
+   "text": "version. And to test that 18x, Laravel had seven benchmarks serve the same tiny API with 200 posts for 10 authors. At",
+   "label": "1:43"
+  },
+  {
+   "start": 111.0,
+   "dur": 7.0,
+   "text": "its peak, Rust handled 1,774 requests per second. It compared to PHP's 97 requests per second. And even",
+   "label": "1:51"
+  },
+  {
+   "start": 118.0,
+   "dur": 8.0,
+   "text": "Laravel Go was able to 10x PHP's performance. I guess that's why they call PHP the programmer humiliation protocol because as an interpreted",
+   "label": "1:58"
+  },
+  {
+   "start": 126.0,
+   "dur": 4.0,
+   "text": "language, it needs to parse hope and pray every time a new request comes in.",
+   "label": "2:06"
+  },
+  {
+   "start": 130.0,
+   "dur": 7.0,
+   "text": "But here's the thing. At a normal 50 requests per second, median latency was 62 milliseconds versus 78 milliseconds.",
+   "label": "2:10"
+  },
+  {
+   "start": 137.0,
+   "dur": 8.0,
+   "text": "So the typical end user wouldn't even notice a difference. But the thing this could change dramatically is your cloud build because PHP burned 52% more of the",
+   "label": "2:17"
+  },
+  {
+   "start": 145.0,
+   "dur": 8.0,
+   "text": "CPU than Rust did. To be fair to PHP though, it was actually running on Franken PHP, an app server written in Go, so PHP technically lost while being",
+   "label": "2:25"
+  },
+  {
+   "start": 153.0,
+   "dur": 9.0,
+   "text": "carried by a compiled language. And PHP still has a big time advantage over Rust at build time. The cold builds on Rust take about 3 minutes compared to PHP's",
+   "label": "2:33"
+  },
+  {
+   "start": 162.0,
+   "dur": 9.0,
+   "text": "27 seconds. But if you're a diehard PHP fan, the big question is why would our Lambo driving hero do this to us? Well, Taylor Uwell wrote a letter asking how",
+   "label": "2:42"
+  },
+  {
+   "start": 171.0,
+   "dur": 8.0,
+   "text": "many ambitious new projects in 2027 and beyond will choose PHP. The sad but realistic answer to that question is almost zero because humans aren't the",
+   "label": "2:51"
+  },
+  {
+   "start": 179.0,
+   "dur": 8.0,
+   "text": "ones writing code anymore. PHP is actually a great language to work with and much easier to read and write compared to Rust. But if humans aren't the ones writing the code, its",
+   "label": "2:59"
+  },
+  {
+   "start": 187.0,
+   "dur": 7.0,
+   "text": "performance limitations for most applications just aren't acceptable. But Laravel is actually late to this party and developer tooling has been quietly",
+   "label": "3:07"
+  },
+  {
+   "start": 194.0,
+   "dur": 9.0,
+   "text": "switching to Rust for years. UV and Rough in the Python ecosystem are oxidized. JavaScript build tools like Vit and Rolldown use Rust. Nex.js uses",
+   "label": "3:14"
+  },
+  {
+   "start": 203.0,
+   "dur": 9.0,
+   "text": "the Rust based TurboAC, not to mention Tailwind version 4 and countless other projects. And BunJS famously spent $165,000 in tokens just to switch from",
+   "label": "3:23"
+  },
+  {
+   "start": 212.0,
+   "dur": 9.0,
+   "text": "Zigg to Rust to achieve a 2% performance gain. And the best part is that nobody actually had to learn Rust is since nappy RS and PIO3 compile to it in",
+   "label": "3:32"
+  },
+  {
+   "start": 221.0,
+   "dur": 9.0,
+   "text": "native modules you install like any other package. And that means the regular JavaScript developer gets a llinter claiming to be 50 to 100 times faster without ever meeting a borrow",
+   "label": "3:41"
+  },
+  {
+   "start": 230.0,
+   "dur": 7.0,
+   "text": "checker. But why is Rust winning the systems programming language war over other languages like C++, Go, or Zigg?",
+   "label": "3:50"
+  },
+  {
+   "start": 237.0,
+   "dur": 7.0,
+   "text": "The reason people love Rust is that it pairs C-level speed with a compiler that kills whole classes of memory bugs before they ship. And the same can't be",
+   "label": "3:57"
+  },
+  {
+   "start": 244.0,
+   "dur": 9.0,
+   "text": "said for a language like C++, which makes it extremely easy for the unskilled developer to blow their entire leg off. But for that reason, many developers who don't have the balls to",
+   "label": "4:04"
+  },
+  {
+   "start": 253.0,
+   "dur": 9.0,
+   "text": "use C++ choose Go instead. Go is a great language, but Rust has a big advantage over it as well because it has no garbage collector. And garbage",
+   "label": "4:13"
+  },
+  {
+   "start": 262.0,
+   "dur": 7.0,
+   "text": "collection can add additional compute overhead at runtime. And for that reason, Discord moved one of its services off Go in 2020 because it was",
+   "label": "4:22"
+  },
+  {
+   "start": 269.0,
+   "dur": 8.0,
+   "text": "producing garbage collection spikes every 2 minutes. But the war is not over yet, and it's too early to say that Rust has won definitively. Like Microsoft",
+   "label": "4:29"
+  },
+  {
+   "start": 277.0,
+   "dur": 8.0,
+   "text": "recently ported TypeScript's compiler to Go because Go looked more like their existing codebase and Prisma moved its query engine from Rust to TypeScript",
+   "label": "4:37"
+  },
+  {
+   "start": 285.0,
+   "dur": 3.0,
+   "text": "because shuttling data across that boundary cost them more than Rust saved.",
+   "label": "4:45"
+  },
+  {
+   "start": 288.0,
+   "dur": 8.0,
+   "text": "In addition, the creator of Curl, Daniel Stenberg, looked at two AI rewrites that turned 185,000 lines of C into 340,000",
+   "label": "4:48"
+  },
+  {
+   "start": 296.0,
+   "dur": 9.0,
+   "text": "lines of Rust. And what he found is that only 14 of the 81 curl vulnerabilities confirmed this year were the kind that Rust might have prevented. The bottom",
+   "label": "4:56"
+  },
+  {
+   "start": 305.0,
+   "dur": 7.0,
+   "text": "line is that Rust may not be the best choice for every project. But it's one big disadvantage, the fact that its code is ugly as hell to look at is no more.",
+   "label": "5:05"
+  },
+  {
+   "start": 312.0,
+   "dur": 9.0,
+   "text": "Because when you're whipping a swarm of AI slaves to write it for you, who cares what the code looks like? So, let's go ahead and pour one out for PHP, which looks like a dead programming language",
+   "label": "5:12"
+  },
+  {
+   "start": 321.0,
+   "dur": 7.0,
+   "text": "for the 20th year in a row. But whether you choose Rust or PHP for your next project, you need to check out Code Rabbit, the sponsor of today's video.",
+   "label": "5:21"
+  },
+  {
+   "start": 328.0,
+   "dur": 8.0,
+   "text": "They know you're tired of drowning in pull requests, so they created code rabbit triage, which gives you a next best action view for all your team's PRs",
+   "label": "5:28"
+  },
+  {
+   "start": 336.0,
+   "dur": 7.0,
+   "text": "across every repo. It ranks each one as P1 through P3 based on factors like security risk, review effort, and which",
+   "label": "5:36"
+  },
+  {
+   "start": 343.0,
+   "dur": 9.0,
+   "text": "PRs are blocking other PRs. Then it uses that context to tell you which one to review next, why it's ranked there, and who on your team should act on it. You",
+   "label": "5:43"
+  },
+  {
+   "start": 352.0,
+   "dur": 9.0,
+   "text": "can even set rules that let it address review feedback, repair failing CI, or merge low-risk PRs automatically once your required checks and reviews pass. A",
+   "label": "5:52"
+  },
+  {
+   "start": 361.0,
+   "dur": 7.0,
+   "text": "Code Rabbit is the number one most installed AI app on GitHub, and teams of all sizes use it to ship code they can actually trust without getting stuck in",
+   "label": "6:01"
+  },
+  {
+   "start": 368.0,
+   "dur": 5.0,
+   "text": "PR hell. Start a 14-day free trial of their advanced plan at the link below.",
+   "label": "6:08"
+  },
+  {
+   "start": 373.0,
+   "dur": null,
+   "text": "This has been the Code Report. Thanks for watching, and I will see you in the next one.",
+   "label": "6:13"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-07T23:53:53+00:00"
+}
