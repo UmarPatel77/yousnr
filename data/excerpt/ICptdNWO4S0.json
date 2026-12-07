@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-07T23:54:16+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Laravel Rust, a brand new framework",
+   "t": 6.2,
+   "line": 0
+  },
+  {
+   "text": "lets you choose between die and exit for the exact same outcome",
+   "t": 22.3,
+   "line": 2
+  },
+  {
+   "text": "brother I've been doing PHP let me cook",
+   "t": 34.8,
+   "line": 4
+  },
+  {
+   "text": "1,774 requests per second",
+   "t": 112.5,
+   "line": 14
+  },
+  {
+   "text": "PHP's 97 requests per second",
+   "t": 115.4,
+   "line": 14
+  },
+  {
+   "text": "programmer humiliation protocol",
+   "t": 122.7,
+   "line": 15
+  },
+  {
+   "text": "median latency was 62 milliseconds versus 78 milliseconds",
+   "t": 133.5,
+   "line": 17
+  },
+  {
+   "text": "almost zero because humans aren't the",
+   "t": 177.0,
+   "line": 22
+  },
+  {
+   "text": "BunJS famously spent $165,000 in tokens",
+   "t": 208.4,
+   "line": 26
+  },
+  {
+   "text": "blow their entire leg off",
+   "t": 248.5,
+   "line": 31
+  },
+  {
+   "text": "Discord moved one of its services off Go",
+   "t": 265.9,
+   "line": 33
+  },
+  {
+   "text": "only 14 of the 81 curl vulnerabilities",
+   "t": 298.4,
+   "line": 38
+  },
+  {
+   "text": "whipping a swarm of AI slaves",
+   "t": 312.9,
+   "line": 40
+  },
+  {
+   "text": "pour one out for PHP",
+   "t": 317.9,
+   "line": 40
+  }
+ ],
+ "cost": 0.01187,
+ "dropped": 0
+}

@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-07T23:54:54+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "a single unfinished golf simulator from 2001",
+   "t": 30.2,
+   "line": 4
+  },
+  {
+   "text": "scrap project wound up having a use case",
+   "t": 91.2,
+   "line": 13
+  },
+  {
+   "text": "pretty good ROI on a botched golf sim",
+   "t": 300.1,
+   "line": 39
+  },
+  {
+   "text": "this thing came out like goddamn Michael Carter Williams",
+   "t": 637.0,
+   "line": 84
+  },
+  {
+   "text": "anti-B butterfly effect",
+   "t": 776.1,
+   "line": 102
+  },
+  {
+   "text": "WB's Nemesis system",
+   "t": 843.1,
+   "line": 110
+  },
+  {
+   "text": "exclusive rights to the idea of letting people play a separate miniame",
+   "t": 928.9,
+   "line": 121
+  },
+  {
+   "text": "trying to own the basic concept of navigation and",
+   "t": 1059.4,
+   "line": 137
+  },
+  {
+   "text": "Simpsons Road Rage",
+   "t": 1072.8,
+   "line": 139
+  },
+  {
+   "text": "the decision to settle",
+   "t": 1101.8,
+   "line": 142
+  },
+  {
+   "text": "it was developed by Steve Waznjak",
+   "t": 1208.1,
+   "line": 156
+  },
+  {
+   "text": "the Portopia Serial Murder Case",
+   "t": 1337.4,
+   "line": 173
+  },
+  {
+   "text": "responsible for starting both the JRPG and stealth genres",
+   "t": 1462.7,
+   "line": 189
+  }
+ ],
+ "cost": 0.02538,
+ "dropped": 0
+}

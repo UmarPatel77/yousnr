@@ -348,5 +348,94 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-07T23:53:53+00:00"
+ "added": "2026-12-07T23:53:53+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-07T18:53:53",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 108.8,
+  "usd": 0.0079,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:42",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:14",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:32",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:41",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:37",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }
