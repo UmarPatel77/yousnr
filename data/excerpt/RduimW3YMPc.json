@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-07T16:58:02+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "in 1981, he began work on an animated film called The Overcoat",
+   "t": 10.1,
+   "line": 0
+  },
+  {
+   "text": "the most stagnantly beautiful thing they have ever seen",
+   "t": 29.0,
+   "line": 2
+  },
+  {
+   "text": "But Nornstein's claim is simply untrue",
+   "t": 216.0,
+   "line": 23
+  },
+  {
+   "text": "simply said, \"I don't need it.\"",
+   "t": 236.0,
+   "line": 26
+  },
+  {
+   "text": "voted as the greatest animation of all time",
+   "t": 323.7,
+   "line": 36
+  },
+  {
+   "text": "every creative challenge should lie at the edge of what was possible",
+   "t": 695.4,
+   "line": 86
+  },
+  {
+   "text": "shedding tears of blood",
+   "t": 991.6,
+   "line": 123
+  },
+  {
+   "text": "\"We have art so that we do not die of the truth.\"",
+   "t": 1103.9,
+   "line": 136
+  },
+  {
+   "text": "even returning money he received from a bank",
+   "t": 1238.1,
+   "line": 153
+  },
+  {
+   "text": "You cannot make art without principles like some spineless rag",
+   "t": 1284.0,
+   "line": 159
+  }
+ ],
+ "cost": 0.01749,
+ "dropped": 1
+}
