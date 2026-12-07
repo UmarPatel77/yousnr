@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-07T20:58:56+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "four minutes and three seconds",
+   "t": 105.9,
+   "line": 12
+  },
+  {
+   "text": "filling out tax-related forms for the IRS",
+   "t": 168.7,
+   "line": 19
+  },
+  {
+   "text": "a pathetic loser, but I am happy to be that way",
+   "t": 429.5,
+   "line": 53
+  },
+  {
+   "text": "pernicious nonsense on an almost astrological scale",
+   "t": 524.5,
+   "line": 65
+  },
+  {
+   "text": "Robert Trivers called \"parental investment.\"",
+   "t": 740.3,
+   "line": 92
+  },
+  {
+   "text": "pipefish",
+   "t": 1006.1,
+   "line": 123
+  },
+  {
+   "text": "People Magazine and Penthouse",
+   "t": 1432.9,
+   "line": 178
+  },
+  {
+   "text": "\"Coolidge Effect.\"",
+   "t": 1454.2,
+   "line": 180
+  },
+  {
+   "text": "\"Tell that to Mrs. Coolidge.\"",
+   "t": 1503.8,
+   "line": 186
+  },
+  {
+   "text": "my fiancé's in town",
+   "t": 1718.1,
+   "line": 213
+  },
+  {
+   "text": "Average-ness seems to factor out all the bad things",
+   "t": 2074.0,
+   "line": 260
+  },
+  {
+   "text": "\"To be a man is to suffer",
+   "t": 2603.8,
+   "line": 325
+  },
+  {
+   "text": "Larry Summers",
+   "t": 2639.4,
+   "line": 330
+  },
+  {
+   "text": "he's my clone",
+   "t": 2992.5,
+   "line": 378
+  },
+  {
+   "text": "\"solve that puzzle.\"",
+   "t": 3073.2,
+   "line": 388
+  }
+ ],
+ "cost": 0.03522,
+ "dropped": 0
+}

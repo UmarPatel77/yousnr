@@ -2446,5 +2446,1493 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-07T20:58:22+00:00"
+ "added": "2026-12-07T20:58:22+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-07T15:58:22",
+  "lines": {
+   "7": [
+    [
+     "American spends on sex. And the data I'm going to follow",
+     null
+    ],
+    [
+     "up",
+     ""
+    ],
+    [
+     "from was summarized",
+     null
+    ],
+    [
+     "by this",
+     ""
+    ],
+    [
+     "in this wonderful book by James",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "dancing, ogling, cruising the boulevard, toning up in gyms, toning up in beauty parlors, rehearsing",
+     null
+    ],
+    [
+     "pickup",
+     "pick up"
+    ],
+    [
+     "lines, showering, thinking about sex,",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "My children only",
+     null
+    ],
+    [
+     "have each",
+     "have--each"
+    ],
+    [
+     "of them have half my DNA. If I",
+     null
+    ],
+    [
+     "was",
+     "were"
+    ],
+    [
+     "to clone, they would have all of it.",
+     null
+    ]
+   ],
+   "52": [
+    [
+     "helping friends and students, and jogging in",
+     null
+    ],
+    [
+     "circles ignoring",
+     "circles--ignoring"
+    ],
+    [
+     "the solemn imperative to spread my genes.",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "if it's unnatural, you're",
+     null
+    ],
+    [
+     "not",
+     ""
+    ],
+    [
+     "going to think much about flying in a plane or refrigerating food or surviving",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "Well, don't even think penis and vagina.",
+     null
+    ],
+    [
+     "There's",
+     "There are"
+    ],
+    [
+     "a lot of animals that have neither one.",
+     null
+    ]
+   ],
+   "89": [
+    [
+     "I just described male and female roughly in terms of a size difference. Males are the smaller",
+     null
+    ],
+    [
+     "",
+     "of the"
+    ],
+    [
+     "sex cells; females are the bigger.",
+     null
+    ]
+   ],
+   "117": [
+    [
+     "which really does sum up",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "hundred",
+     null
+    ],
+    [
+     "years",
+     ""
+    ],
+    [
+     "of",
+     null
+    ],
+    [
+     "mate selection",
+     "mate-selection"
+    ],
+    [
+     "research.",
+     null
+    ]
+   ],
+   "132": [
+    [
+     "not be, and in fact they aren't. They're about the same size because the parental",
+     null
+    ],
+    [
+     "investment",
+     ""
+    ],
+    [
+     "is equal. You should be able to predict",
+     null
+    ]
+   ],
+   "135": [
+    [
+     "And this is in large part because elephant seals compete for harems of females. It's a",
+     null
+    ],
+    [
+     "\"winner-take-all.\"",
+     "\"winner take all.\""
+    ]
+   ],
+   "145": [
+    [
+     "Most",
+     null
+    ],
+    [
+     "cultures most",
+     "cultures--most"
+    ],
+    [
+     "human cultures are polygamous.",
+     null
+    ]
+   ],
+   "147": [
+    [
+     "We don't mate for life. We do a series of",
+     null
+    ],
+    [
+     "pair bondings",
+     "peer-bondings"
+    ],
+    [
+     "for some period of time. It could be for life, but",
+     null
+    ],
+    [
+     "it need",
+     "indeed may"
+    ],
+    [
+     "not be and usually isn't.",
+     null
+    ]
+   ],
+   "148": [
+    [
+     "Males are bigger than females. Human",
+     null
+    ],
+    [
+     "males the",
+     "males--the"
+    ],
+    [
+     "size estimates vary so much, but the average human male is about",
+     null
+    ],
+    [
+     "15%",
+     "fifteen percent"
+    ],
+    [
+     "larger than the average human female.",
+     null
+    ]
+   ],
+   "155": [
+    [
+     "evolutionary point of view",
+     null
+    ],
+    [
+     "you",
+     ""
+    ],
+    [
+     "to",
+     null
+    ],
+    [
+     "evolve males",
+     "evolve--males"
+    ],
+    [
+     "to evolve the capacity to produce more sperm than other males.",
+     null
+    ]
+   ],
+   "162": [
+    [
+     "They are far more likely to kill one another and to harm one another. Male sex hormones, like testosterone, are",
+     null
+    ],
+    [
+     "the sort",
+     ""
+    ],
+    [
+     "not the sort of thing one",
+     null
+    ]
+   ],
+   "163": [
+    [
+     "would want to inject in somebody unless you want them to turn kind of mean.",
+     null
+    ],
+    [
+     "It",
+     ""
+    ],
+    [
+     "They increase aggressiveness, both in humans and in other primates.",
+     null
+    ]
+   ],
+   "170": [
+    [
+     "So, what do we know cross-culturally and psychologically? Well, prostitution is a universally,",
+     null
+    ],
+    [
+     "near",
+     ""
+    ],
+    [
+     "or near universally, male interest.",
+     null
+    ]
+   ],
+   "173": [
+    [
+     "In every society, males have done some sort of depictions of naked females for the",
+     null
+    ],
+    [
+     "purpose",
+     "purposes"
+    ],
+    [
+     "of arousal.",
+     null
+    ]
+   ],
+   "177": [
+    [
+     "to look",
+     null
+    ],
+    [
+     "at",
+     ""
+    ],
+    [
+     "a picture either of",
+     null
+    ],
+    [
+     "a",
+     "the"
+    ],
+    [
+     "female's hindquarters or of a celebrity monkey, a socially dominant monkey,",
+     null
+    ]
+   ],
+   "182": [
+    [
+     "farm separately. And the person showing around his wife pointed out that there",
+     null
+    ],
+    [
+     "was",
+     "were"
+    ],
+    [
+     "a lot of hens; she noticed that",
+     null
+    ],
+    [
+     "there's",
+     "there were"
+    ],
+    [
+     "a lot of hens but only one",
+     null
+    ]
+   ],
+   "191": [
+    [
+     "Well,",
+     null
+    ],
+    [
+     "there's",
+     "there are"
+    ],
+    [
+     "indirect measures, such",
+     null
+    ],
+    [
+     "as",
+     ""
+    ],
+    [
+     "who goes to prostitutes. But",
+     null
+    ],
+    [
+     "there's",
+     "there are"
+    ],
+    [
+     "also fairly direct measures. One fairly direct measure is you could ask people in anonymous surveys.",
+     null
+    ]
+   ],
+   "197": [
+    [
+     "Professor Chun last year in this course had clickers, and he got people to do it. We are not so",
+     null
+    ],
+    [
+     "high-tech,",
+     "high tech,"
+    ],
+    [
+     "so we'll just do it in our heads.",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "But",
+     null
+    ],
+    [
+     "here's",
+     "here is"
+    ],
+    [
+     "the way the answers come out. Women say less than one in the next month.",
+     null
+    ]
+   ],
+   "199": [
+    [
+     "That doesn't mean they want less than one; that means many of them--many of them say zero, some say one",
+     null
+    ],
+    [
+     "",
+     "and"
+    ],
+    [
+     "so on.",
+     null
+    ],
+    [
+     "1 4",
+     "One--four"
+    ],
+    [
+     "to five.",
+     null
+    ]
+   ],
+   "201": [
+    [
+     "from this population. So, you could ask, \"Would you have sex with a desirable partner you have known--so somebody really",
+     null
+    ],
+    [
+     "desirable for",
+     "desirable--for"
+    ],
+    [
+     "a year;",
+     null
+    ]
+   ],
+   "202": [
+    [
+     "women say yes, six months--unsure, week or",
+     null
+    ],
+    [
+     "less no.",
+     "less--no."
+    ],
+    [
+     "Men [laughter]--and",
+     null
+    ],
+    [
+     "say yes And",
+     ""
+    ],
+    [
+     "with men",
+     null
+    ]
+   ],
+   "204": [
+    [
+     "This is all",
+     null
+    ],
+    [
+     "Q&A",
+     "Q"
+    ],
+    [
+     "&",
+     null
+    ],
+    [
+     "",
+     "A,"
+    ],
+    [
+     "pen and pencil sort of things. Some brave scientists have",
+     null
+    ]
+   ],
+   "212": [
+    [
+     "In this study, the",
+     null
+    ],
+    [
+     "25%",
+     "twenty five percent"
+    ],
+    [
+     "of males who said \"no\" apologized profusely,",
+     null
+    ]
+   ],
+   "221": [
+    [
+     "Some studies prior to",
+     null
+    ],
+    [
+     "that prior to",
+     ""
+    ],
+    [
+     "AIDS – this",
+     null
+    ],
+    [
+     "is",
+     "was"
+    ],
+    [
+     "many years ago – found gay men to be extremely promiscuous, often having over a hundred or over a thousand partners.",
+     null
+    ]
+   ],
+   "234": [
+    [
+     "The difference between fifteen and",
+     null
+    ],
+    [
+     "25",
+     "twenty-five"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "35",
+     "thirty-five"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "45",
+     "forty-five"
+    ],
+    [
+     "may matter a lot for his status in the community, his physical strength, his lifespan but from the standpoint of his sperm it doesn't matter hugely.",
+     null
+    ]
+   ],
+   "239": [
+    [
+     "of view, there's actually a very big difference between a",
+     null
+    ],
+    [
+     "20-year-old",
+     "twenty-year old"
+    ],
+    [
+     "and a",
+     null
+    ],
+    [
+     "50-year-old,",
+     "fifty-year old,"
+    ],
+    [
+     "from a male standpoint looking at a female, because the one can have offspring and the other cannot.",
+     null
+    ]
+   ],
+   "246": [
+    [
+     "What does this mean",
+     null
+    ],
+    [
+     "when",
+     ""
+    ],
+    [
+     "we say we",
+     null
+    ],
+    [
+     "find wait you",
+     "find--you"
+    ],
+    [
+     "know, yeah, they really are very attractive people.",
+     null
+    ]
+   ],
+   "254": [
+    [
+     "intact teeth –",
+     null
+    ],
+    [
+     "it's",
+     "that's"
+    ],
+    [
+     "very big – and an average face.",
+     null
+    ],
+    [
+     "Now",
+     "And"
+    ],
+    [
+     "that last part might seem a little bit strange.",
+     null
+    ]
+   ],
+   "274": [
+    [
+     "They don't cheat. So the hair, for instance, is identical--so they",
+     null
+    ],
+    [
+     "don't you",
+     "don't--you"
+    ],
+    [
+     "can't use hair cues. But they're pretty attractive.",
+     null
+    ]
+   ],
+   "286": [
+    [
+     "beyond the scope of this class. But",
+     null
+    ],
+    [
+     "crudely",
+     "currently"
+    ],
+    [
+     "the idea is that this is a really handsome guy; he's young, he's healthy,",
+     null
+    ]
+   ],
+   "295": [
+    [
+     "I'm going to",
+     ""
+    ],
+    [
+     "I'll mention them to capture the debate, but the thing to keep in mind here is that biology,",
+     null
+    ]
+   ],
+   "298": [
+    [
+     "There have been many studies where you take a baby and",
+     null
+    ],
+    [
+     "you",
+     ""
+    ],
+    [
+     "swaddle it in blue and describe it as a boy versus swaddle it in",
+     null
+    ]
+   ],
+   "303": [
+    [
+     "Some",
+     null
+    ],
+    [
+     "of",
+     "if"
+    ],
+    [
+     "you may have firsthand experience with this if you're a man with a name that could be taken as a woman's name –",
+     null
+    ]
+   ],
+   "306": [
+    [
+     "saying, \"Oh,\" people are high-fiving each other there",
+     null
+    ],
+    [
+     "People",
+     ""
+    ],
+    [
+     "--you'll often find some degree of surprise and some degree of",
+     null
+    ]
+   ],
+   "324": [
+    [
+     "autism, Asperger's Syndrome, conduct disorder and psychopathy are",
+     null
+    ],
+    [
+     "predominantly",
+     "predominately"
+    ],
+    [
+     "male.",
+     null
+    ]
+   ],
+   "325": [
+    [
+     "And Simon Baron-Cohen suggests",
+     null
+    ],
+    [
+     "that basically,",
+     "that--basically,"
+    ],
+    [
+     "he has this slogan where he says, \"To be a man is to suffer",
+     null
+    ]
+   ],
+   "327": [
+    [
+     "Final bit of",
+     null
+    ],
+    [
+     "trivia This",
+     "trivia--This"
+    ],
+    [
+     "is Simon",
+     null
+    ],
+    [
+     "Baron-Cohen,",
+     "Baron Cohen,"
+    ],
+    [
+     "who is a very famous developmental psychologist,",
+     null
+    ]
+   ],
+   "331": [
+    [
+     "hiss at this point.",
+     null
+    ],
+    [
+     "But",
+     ""
+    ],
+    [
+     "And Larry Summers is no longer president of Harvard for various reasons, but one reason was this",
+     null
+    ]
+   ],
+   "338": [
+    [
+     "more variation. This means that",
+     null
+    ],
+    [
+     "there's",
+     "there are"
+    ],
+    [
+     "more male retarded people and more males who are just horribly bad at this, but it also means there are more male geniuses.",
+     null
+    ]
+   ],
+   "351": [
+    [
+     "And the numbers vary and it's very difficult to estimate it properly. As you could imagine,",
+     null
+    ],
+    [
+     "there's",
+     "there are"
+    ],
+    [
+     "all sorts of problems with this sort of research.",
+     null
+    ]
+   ],
+   "352": [
+    [
+     "But there's some proportion of the population that's exclusively",
+     null
+    ],
+    [
+     "homosexual some",
+     "homosexual--some"
+    ],
+    [
+     "proportion of the population of men who are only attracted to other men,",
+     null
+    ]
+   ],
+   "355": [
+    [
+     "You may, you know, be experimenting, be whatever. The question is, \"What do you want to do?\" All things being equal, what sort of",
+     null
+    ],
+    [
+     "person if",
+     "person--if"
+    ],
+    [
+     "you could be sexually or romantically involved with any person, who would it be?",
+     null
+    ]
+   ],
+   "372": [
+    [
+     "behavioral genetic tests, and you by now know how to do",
+     null
+    ],
+    [
+     "them you",
+     "them--you'd"
+    ],
+    [
+     "look for differences between monozygotic and",
+     null
+    ]
+   ],
+   "373": [
+    [
+     "dizygotic twins,",
+     null
+    ],
+    [
+     "you",
+     "you'd"
+    ],
+    [
+     "do the adoption comparison--you know adopted siblings and biological siblings. The answer is yes,",
+     null
+    ]
+   ],
+   "389": [
+    [
+     "course",
+     null
+    ],
+    [
+     "the",
+     "that"
+    ],
+    [
+     "reading responses would be really easy and just require you reciting back things, but that proved to be too boring. So, just solve this deepest of all puzzle.",
+     null
+    ]
+   ],
+   "392": [
+    [
+     "Any questions or thoughts? Yes?",
+     null
+    ],
+    [
+     "",
+     "Student: I like your leather jacket. Professor Paul Bloom:"
+    ],
+    [
+     "Thank you very much.",
+     null
+    ]
+   ]
+  },
+  "fixes": 71,
+  "checked_seconds": 940.8,
+  "usd": 0.0679,
+  "version": 3,
+  "flagged": [
+   [
+    "0:12",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:03",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:58",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:51",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:54",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:47",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "8:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "13:29",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:47",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:54",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "17:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "17:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "18:06",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "19:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "19:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "19:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:38",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "20:47",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "22:44",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "22:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "23:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "23:43",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "24:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "24:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:47",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "26:04",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:20",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "26:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "26:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "26:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:36",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "28:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "28:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "29:42",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "29:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "30:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "31:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:03",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:38",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "33:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "33:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "33:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "35:46",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "36:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "37:45",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "37:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "40:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "41:27",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "43:11",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "43:17",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "43:34",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "43:43",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "43:54",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:03",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "46:02",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "46:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "46:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "46:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "47:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "49:01",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "49:09",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "49:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "49:51",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "51:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "51:40",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "51:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "52:09",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
