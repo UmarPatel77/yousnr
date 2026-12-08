@@ -31,6 +31,8 @@ a{color:inherit;text-decoration:none}
 .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
 .brand{font-size:20px;letter-spacing:-.3px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
 .tag{color:var(--mute);font-size:12px}
+.brandrow{display:flex;align-items:baseline;gap:14px}
+.navlink{font-size:14px;font-weight:500;color:var(--mute)}.navlink:hover{color:var(--fg)}
 {{METERS_CSS}}
 .top .meterbox{margin:0 auto}
 .vid{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
@@ -114,7 +116,7 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate">{{DONATE}}</span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div><span class="tag">All signal, no noise</span></div>
+  <div class="top"><span class="brandrow"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><a class="navlink" href="/recent/">Recent</a></span><div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate">{{DONATE}}</span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div><span class="tag">All signal, no noise</span></div>
 
   <div class="vid">
     <img src="https://i.ytimg.com/vi/{{ID}}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
