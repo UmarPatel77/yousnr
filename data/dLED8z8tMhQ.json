@@ -797,5 +797,443 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-08T22:48:09+00:00"
+ "added": "2026-12-08T22:48:09+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-08T17:48:09",
+  "lines": {
+   "3": [
+    [
+     "Weil Gotshal expected to wind down its operations Something like this just falling through seemingly overnight is really concerning",
+     null
+    ],
+    [
+     "",
+     "to"
+    ],
+    [
+     "a lot of attorneys in big law.",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "Very sudden collapse collapse overnight",
+     null
+    ],
+    [
+     "$2 billion of revenue last year basically went poof",
+     ""
+    ],
+    [
+     "So ladies and gentlemen of the jury, what even is big law?",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "They do important stuff like represent these cats in lawsuits, handle mergers, acquisitions and bankruptcies, and investigate whether your CEO is",
+     null
+    ],
+    [
+     "pulling’",
+     "pullin’"
+    ],
+    [
+     "extramarital tail.",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "",
+     "FREEEEE MEEEEEEEEEEE"
+    ],
+    [
+     "Flu season can come at you fast, folks, but it's a lot easier to handle with Zoc Doc.",
+     null
+    ]
+   ],
+   "52": [
+    [
+     "But depending on the firm, they may get in fact an equal slice as, you know,",
+     null
+    ],
+    [
+     "non-rainmaker",
+     "non rainmaker"
+    ],
+    [
+     "schmucks who",
+     null
+    ],
+    [
+     "you know",
+     ""
+    ],
+    [
+     "aren't really doing much at all.",
+     null
+    ]
+   ],
+   "55": [
+    [
+     "Historically, these studs would be fine to make as much as their",
+     null
+    ],
+    [
+     "non-rainmaker",
+     "non rainmaker"
+    ],
+    [
+     "partners and stay at one firm for their whole career.",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "The loyalty erosion is sort of a",
+     null
+    ],
+    [
+     "two-way",
+     "two way"
+    ],
+    [
+     "street, so the firms will say, oh, well, our employees and our partners are not loyal to us,",
+     null
+    ]
+   ],
+   "67": [
+    [
+     "And this is where we get back to the news that everyone was",
+     null
+    ],
+    [
+     "pissing",
+     "p*ssing"
+    ],
+    [
+     "their sh*t over at the beginning of this program the collapse of Weil Gotshal",
+     null
+    ]
+   ],
+   "68": [
+    [
+     "It was a",
+     null
+    ],
+    [
+     "95-year-old",
+     "95 year old"
+    ],
+    [
+     "practice with over",
+     null
+    ],
+    [
+     "1,000",
+     "a thousand"
+    ],
+    [
+     "lawyers offices in the US, Asia and Europe, and partners raking in cajillions of dollars.",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "So for you, this was this was your competitor for a long time Yeah. That you saw just get iced.",
+     null
+    ],
+    [
+     "",
+     "Yeah!"
+    ],
+    [
+     "Was it surprising to you?",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "Other people hear that this person did this and is concerned that the bank is going to run",
+     null
+    ],
+    [
+     "run",
+     ""
+    ],
+    [
+     "out of money, and so they go to take more money out of the bank.",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "Lawyers have the freedom to jump ship for",
+     null
+    ],
+    [
+     "whoever's",
+     "whoever is"
+    ],
+    [
+     "offering them a better dealio.",
+     null
+    ]
+   ],
+   "112": [
+    [
+     "And for good",
+     null
+    ],
+    [
+     "work",
+     "work_"
+    ],
+    [
+     "I'm Dan Toomey. I missed everything because of big law.",
+     null
+    ]
+   ],
+   "121": [
+    [
+     "And with that, this meeting is Is- It comes",
+     null
+    ],
+    [
+     "",
+     "af-"
+    ],
+    [
+     "I”m supposed to say it before the title.",
+     null
+    ]
+   ],
+   "122": [
+    [
+     "I have to say",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "before the title",
+     null
+    ],
+    [
+     "drop-",
+     "dro-"
+    ],
+    [
+     "This meeting is adjourned.",
+     null
+    ]
+   ]
+  },
+  "fixes": 18,
+  "checked_seconds": 270.0,
+  "usd": 0.0194,
+  "version": 3,
+  "flagged": [
+   [
+    "0:16",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:58",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:40",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:23",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "6:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:38",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "7:02",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:23",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:04",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "8:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:36",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "12:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "13:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "13:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "13:56",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "14:41",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:47",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:54",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }
