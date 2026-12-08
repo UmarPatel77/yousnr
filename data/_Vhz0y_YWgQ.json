@@ -2936,5 +2936,175 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-08T05:02:00+00:00"
+ "added": "2026-12-08T05:02:00+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-08T00:02:01",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 256.6,
+  "usd": 0.0185,
+  "version": 3,
+  "flagged": [
+   [
+    "0:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:01:33",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

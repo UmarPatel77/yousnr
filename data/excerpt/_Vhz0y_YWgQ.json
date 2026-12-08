@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-08T05:02:35+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "models are made for an empty world",
+   "t": 250.5,
+   "line": 28
+  },
+  {
+   "text": "capital labor in the douglas function",
+   "t": 259.3,
+   "line": 29
+  },
+  {
+   "text": "finance is about allocation",
+   "t": 462.2,
+   "line": 55
+  },
+  {
+   "text": "integrated value which combines financial",
+   "t": 544.6,
+   "line": 65
+  },
+  {
+   "text": "partnerships is the underrated",
+   "t": 830.8,
+   "line": 102
+  },
+  {
+   "text": "the business of business is business",
+   "t": 904.0,
+   "line": 112
+  },
+  {
+   "text": "you don't have to be a rocket scientist",
+   "t": 1156.0,
+   "line": 144
+  },
+  {
+   "text": "adam smith the real book he wrote was moral sentiments",
+   "t": 1301.6,
+   "line": 162
+  },
+  {
+   "text": "my favorite example is kodak",
+   "t": 1471.3,
+   "line": 184
+  },
+  {
+   "text": "we also need is some brown",
+   "t": 1957.1,
+   "line": 245
+  },
+  {
+   "text": "that's heidelberg cement",
+   "t": 2600.3,
+   "line": 328
+  },
+  {
+   "text": "what would our children do",
+   "t": 3205.0,
+   "line": 409
+  },
+  {
+   "text": "we are like protestants",
+   "t": 3217.8,
+   "line": 410
+  }
+ ],
+ "cost": 0.03385,
+ "dropped": 0
+}
