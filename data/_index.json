@@ -375,6 +375,14 @@
 "bleeps": 0,
 "dur": 1439
 },
+"_Vhz0y_YWgQ": {
+"title": "#ESMLunchTalk (ep.03): \"Principles of Sustainable Finance\" with Dirk Schoenmaker and Rolf Strauch",
+"channel": "European Stability Mechanism (ESM)",
+"added": "2026-12-08T05:02:00+00:00",
+"v": 3,
+"bleeps": 0,
+"dur": 3751
+},
 "_c2e1NcI3Sc": {
 "title": "Beat LeBron, Win $100,000",
 "channel": "MrBeast",
@@ -430,6 +438,14 @@
 "v": 3,
 "bleeps": 0,
 "dur": 118
+},
+"dLED8z8tMhQ": {
+"title": "Is big law cooked?",
+"channel": "Good Work",
+"added": "2026-12-08T22:48:09+00:00",
+"v": 3,
+"bleeps": 0,
+"dur": 906
 },
 "dLUqBZItYOs": {
 "title": "Jonathan Blow on coroutines and concurrency",
@@ -654,21 +670,5 @@
 "v": 3,
 "bleeps": 0,
 "dur": 961
-},
-"_Vhz0y_YWgQ": {
-"title": "#ESMLunchTalk (ep.03): \"Principles of Sustainable Finance\" with Dirk Schoenmaker and Rolf Strauch",
-"channel": "European Stability Mechanism (ESM)",
-"added": "2026-12-08T05:02:00+00:00",
-"v": 3,
-"bleeps": 0,
-"dur": 3751
-},
-"dLED8z8tMhQ": {
-"title": "Is big law cooked?",
-"channel": "Good Work",
-"added": "2026-12-08T22:48:09+00:00",
-"v": 3,
-"bleeps": 0,
-"dur": 906
 }
 }

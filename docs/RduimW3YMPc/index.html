@@ -830,7 +830,14 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     body.querySelectorAll('.flash').forEach(function(f){f.classList.remove('flash')});
     if(hit){show('tr');hit.classList.add('flash');hit.scrollIntoView({block:'center'})}
   }
-  var m=location.hash.match(/t=(\d+)/);
+  // A YouTube-style start time also works (?t=90, ?t=90s, ?t=1m30s, ?t=1h2m3s): a yousnr.com/watch?v=ID&t=…
+  // link arrives here that way. The address bar is then tidied to the page's own link, #t= and all.
+  var m=location.hash.match(/t=(\d+)/),q=new URLSearchParams(location.search).get('t');
+  if(!m&&q){
+    var p=q.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/i);
+    if(p&&(p[1]||p[2]||p[3]))m=[0,(+p[1]||0)*3600+(+p[2]||0)*60+(+p[3]||0)];
+  }
+  if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname+(m?'#t='+m[1]:location.hash));
   if(m)jumpTo(+m[1]);
 })();
 </script>
