@@ -86,6 +86,11 @@ GitHub Pages only serves static files and can't fetch from YouTube. So transcrip
 - `docs/<ID>/index.html` is one real page per video (fast, and Google can index it).
 - `docs/404.html` doubles as the router. GitHub Pages serves it for any path that doesn't exist, and it reads the URL and redirects to `/<ID>/`. If that ID hasn't been added, it shows "No transcript for this video yet".
 
+**Recent** (yousnr.com/recent, linked as "Recent" next to the logo on every page) lists every video on the site, newest first.
+- **Each row:** its thumbnail and length, title, channel, how long ago it was added, and its "In their words" line.
+- **Search** looks through titles, channels and the "In their words" lines.
+- **Built by** `write_indexes()` from `data/_index.json` and the excerpts, so it updates with each new video and each new excerpt. The error screens' "Browse transcripts" link goes here too.
+
 ## Adding videos
 
 ```bash

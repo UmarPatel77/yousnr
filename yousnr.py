@@ -1747,19 +1747,44 @@ def write_page(d):
     (out / "index.html").write_text(render_page(d), encoding="utf-8")
 
 
+def recent_page(items):
+    """yousnr.com/recent: every video on the site, newest first, with its "In their words" line."""
+    rows = []
+    for d in items:
+        vid, title, channel = d["id"], d.get("title") or d["id"], d.get("channel") or ""
+        said, added, dur = excerpt.plain(vid), d.get("added") or "", int(d.get("dur") or 0)
+        try:
+            dt = datetime.datetime.fromisoformat(added)
+            when = f"{dt:%b} {dt.day}, {dt.year}"
+        except ValueError:
+            when = ""
+        rows.append(
+            f'    <li class="item"><a href="/{vid}/"><span class="thumb"><img src="https://i.ytimg.com/vi/{vid}/mqdefault.jpg" alt="" '
+            f'loading="lazy" decoding="async">' + (f'<span class="dur">{ts(dur)}</span>' if dur else "") + "</span>"
+            f'<span class="info"><span class="t">{html.escape(title)}</span><span class="c">{html.escape(channel)}'
+            + (" · " if channel and when else "") + (f'<time datetime="{html.escape(added)}">{when}</time>' if when else "")
+            + "</span>" + (f'<span class="x">{html.escape(said)}</span>' if said else "") + "</span></a></li>")
+    page = (TEMPLATES / "recent.html").read_text(encoding="utf-8").replace("{{COUNT}}", f"{len(items):,}") \
+        .replace("{{DONATE}}", donate_links()).replace("{{METERS_CSS}}", meters_part("css")) \
+        .replace("{{METERS_JS}}", meters_part("js"))
+    return page.replace("{{LIST}}", "\n".join(rows))
+
+
 def write_indexes(index=None):
-    """Home page, ids.json, sitemap and the fixed files. Cheap: reads only data/_index.json."""
+    """Home page, /recent, ids.json, sitemap and the fixed files. Cheap: data/_index.json and the excerpts."""
     index = _load_index() if index is None else index
     items = sorted(({"id": k, **v} for k, v in index.items()), key=lambda d: d.get("added") or "", reverse=True)
     DOCS.mkdir(exist_ok=True)
     home = (TEMPLATES / "home.html").read_text(encoding="utf-8").replace("{{DONATE}}", donate_links()) \
-        .replace("{{METERS_CSS}}", meters_part("css")).replace("{{METERS_JS}}", meters_part("js"))   # no public list of past videos
+        .replace("{{METERS_CSS}}", meters_part("css")).replace("{{METERS_JS}}", meters_part("js"))   # the list is on /recent
     (DOCS / "index.html").write_text(home, encoding="utf-8")
+    (DOCS / "recent").mkdir(exist_ok=True)
+    (DOCS / "recent" / "index.html").write_text(recent_page(items), encoding="utf-8")
     (DOCS / "404.html").write_text((TEMPLATES / "404.html").read_text(encoding="utf-8"), encoding="utf-8")
     (DOCS / "CNAME").write_text("yousnr.com\n", encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
     (DOCS / "ids.json").write_text(json.dumps([d["id"] for d in items]), encoding="utf-8")
-    urls = [f"{SITE}/"] + [f"{SITE}/{d['id']}/" for d in items]
+    urls = [f"{SITE}/", f"{SITE}/recent/"] + [f"{SITE}/{d['id']}/" for d in items]
     (DOCS / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -2698,8 +2723,9 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
         acc.ON_BOT_CHECK = lambda: rotate_warp(fetcher)
     pangram = Pangram(fetcher)
 
-    def excerpt_done(vid, urgent=False):       # put it on the page and publish it
+    def excerpt_done(vid, urgent=False):       # put it on the page (and its line on /recent) and publish it
         write_page(json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8")))
+        write_indexes()
         fetcher.pending.append(vid)
         if urgent:
             fetcher.push_soon = True
