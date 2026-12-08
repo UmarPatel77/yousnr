@@ -1,0 +1,2940 @@
+{
+ "id": "_Vhz0y_YWgQ",
+ "title": "#ESMLunchTalk (ep.03): \"Principles of Sustainable Finance\" with Dirk Schoenmaker and Rolf Strauch",
+ "channel": "European Stability Mechanism (ESM)",
+ "published": "20220824",
+ "description": "About the book\n\nFinance is widely seen as an obstacle to a better world. Principles of Sustainable Finance explains how the financial sector can be mobilized to counter this and provides many examples and tools. Using finance as a means to achieve social goals we can divert the planet and its economy from its current path to a world that is sustainable for all.\n\nWritten for undergraduate, graduate, and executive students of finance, economics, business, and sustainability, this textbook combines theory, empirical data, and policy to explain the sustainability challenges for corporate investment. It shows how investors and bankers can steer funding to sustainable companies and projects without sacrificing return and thus speed up the transition to a sustainable economy.\n\nAbout ESM\n\nThe European Stability Mechanism (ESM) is the permanent crisis resolution mechanism for the countries of the euro area. Like its predecessor -- the temporary European Financial Stability Facility (EFSF) -- the ESM provides financial assistance to euro area Member States experiencing or threatened by financing difficulties.",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The need for investment"
+  },
+  {
+   "start": 134,
+   "title": "Chapter 2: Principles of the book"
+  },
+  {
+   "start": 365,
+   "title": "Chapter 3: Core themes of the journey"
+  },
+  {
+   "start": 560,
+   "title": "Chapter 4: Environmental and social goals"
+  },
+  {
+   "start": 841,
+   "title": "Chapter 5: Integrated value creation"
+  },
+  {
+   "start": 1103,
+   "title": "Chapter 6: Mainstreaming sustainability"
+  },
+  {
+   "start": 1333,
+   "title": "Chapter 7: Public-private partnerships"
+  },
+  {
+   "start": 1644,
+   "title": "Chapter 8: Navigating current challenges"
+  },
+  {
+   "start": 1881,
+   "title": "Chapter 9: The role of taxonomy"
+  },
+  {
+   "start": 2292,
+   "title": "Chapter 10: Supervision and risk"
+  },
+  {
+   "start": 2484,
+   "title": "Chapter 11: Action for the banking sector"
+  },
+  {
+   "start": 2747,
+   "title": "Chapter 12: Equity and financial structure"
+  },
+  {
+   "start": 3013,
+   "title": "Chapter 13: Generational change and mindset"
+  },
+  {
+   "start": 3341,
+   "title": "Chapter 14: Global equity and development"
+  }
+ ],
+ "duration": 3751,
+ "category": "News & Politics",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/_Vhz0y_YWgQ/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj525iYBg==|48#27#100#10#10#0#default#rs$AOn4CLDzJsI_3_VvmT71Eoi5OZZHfiSvHA|80#45#377#10#10#10000#M$M#rs$AOn4CLDKx191dgDOYaW8yt5vC4YGhSumsg|160#90#377#5#5#10000#M$M#rs$AOn4CLCjjzMPD5GMo5ITK3ND68PwLa_fJw",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 28.0,
+   "text": "[Music]",
+   "label": "0:00"
+  },
+  {
+   "start": 28.0,
+   "dur": 7.0,
+   "text": "hello everyone let me welcome you to this lunch talk and let me particularly welcome today's",
+   "label": "0:28"
+  },
+  {
+   "start": 35.0,
+   "dur": 8.0,
+   "text": "guest lukchon marker i'm very pleased to have you with us we will talk about the book that direction",
+   "label": "0:35"
+  },
+  {
+   "start": 43.0,
+   "dur": 7.0,
+   "text": "marker co-authored with willem schramada the principles of sustainable finance",
+   "label": "0:43"
+  },
+  {
+   "start": 50.0,
+   "dur": 10.0,
+   "text": "now today energy energy security green energy is on everyone's mind",
+   "label": "0:50"
+  },
+  {
+   "start": 60.0,
+   "dur": 10.0,
+   "text": "and a lot of people think how we can square the need for energy and security with the same pressing",
+   "label": "1:00"
+  },
+  {
+   "start": 70.0,
+   "dur": 7.0,
+   "text": "issue of climate change that we all know is is a major concern there are short-term questions there are",
+   "label": "1:10"
+  },
+  {
+   "start": 77.0,
+   "dur": 8.0,
+   "text": "long-term questions how this will go how it look does the long-run look what we know for sure is that",
+   "label": "1:17"
+  },
+  {
+   "start": 85.0,
+   "dur": 9.0,
+   "text": "we need to invest a lot a lot of effort is needed of getting this done of getting toward energy independence of getting towards this more sustainable",
+   "label": "1:25"
+  },
+  {
+   "start": 94.0,
+   "dur": 8.0,
+   "text": "economy and we know that the money that is needed to a large extent has to come from the private",
+   "label": "1:34"
+  },
+  {
+   "start": 102.0,
+   "dur": 7.0,
+   "text": "sector and the private sector has to make a big effort the economy corporates the financial system have to",
+   "label": "1:42"
+  },
+  {
+   "start": 109.0,
+   "dur": 8.0,
+   "text": "make a big effort the european commission has estimated just to put out a number that we need one trillion of investment",
+   "label": "1:49"
+  },
+  {
+   "start": 117.0,
+   "dur": 9.0,
+   "text": "overall we need an additional investment a gap that exists today of 350 billion",
+   "label": "1:57"
+  },
+  {
+   "start": 126.0,
+   "dur": 8.0,
+   "text": "so this is a big amount of money that has to be found that has to be channeled to the economy",
+   "label": "2:06"
+  },
+  {
+   "start": 134.0,
+   "dur": 8.0,
+   "text": "now look we turn to your book the principles of sustainable finance it is a textbook",
+   "label": "2:14"
+  },
+  {
+   "start": 142.0,
+   "dur": 9.0,
+   "text": "but and so when you would in the classic way go into a bookstore and would try to find it you have to go to the finance section and there you",
+   "label": "2:22"
+  },
+  {
+   "start": 151.0,
+   "dur": 9.0,
+   "text": "will probably get it but when i read the book and when you look through for me it is much more kind of a holistic vision",
+   "label": "2:31"
+  },
+  {
+   "start": 160.0,
+   "dur": 7.0,
+   "text": "of the society of the economy and it includes a lot of practical steps",
+   "label": "2:40"
+  },
+  {
+   "start": 167.0,
+   "dur": 8.0,
+   "text": "that you want different actors in the system to take in order to make that transition so i think it's in a way it's",
+   "label": "2:47"
+  },
+  {
+   "start": 175.0,
+   "dur": 8.0,
+   "text": "a textbook but for me reading it is much more it's more visionary well clear you are a professor at",
+   "label": "2:55"
+  },
+  {
+   "start": 183.0,
+   "dur": 8.0,
+   "text": "erasmus university professor for banking and finance at erasmus university that you write a textbook but at the same time you have always been very involved",
+   "label": "3:03"
+  },
+  {
+   "start": 191.0,
+   "dur": 9.0,
+   "text": "in policy discussions and you wrote this book prior to the pandemic prior before we got all into this discussion that we",
+   "label": "3:11"
+  },
+  {
+   "start": 200.0,
+   "dur": 9.0,
+   "text": "have nowadays at a stage when i think not too many have thought about it also as a textbook as something that you want",
+   "label": "3:20"
+  },
+  {
+   "start": 209.0,
+   "dur": 7.0,
+   "text": "to put forward and i was just wondering if before we started whether you could tell us a bit about what motivates you",
+   "label": "3:29"
+  },
+  {
+   "start": 216.0,
+   "dur": 8.0,
+   "text": "to do that what motivated you to make the extra effort in investing in that topic and bringing for and putting forward that",
+   "label": "3:36"
+  },
+  {
+   "start": 224.0,
+   "dur": 8.0,
+   "text": "book thank you rolf yeah what was the real reason is um",
+   "label": "3:44"
+  },
+  {
+   "start": 232.0,
+   "dur": 9.0,
+   "text": "equality uh the environment matters and the song the same for social issues social inequality especially in the",
+   "label": "3:52"
+  },
+  {
+   "start": 241.0,
+   "dur": 9.0,
+   "text": "third world countries and it is amazing that our economic and finance models just don't pay attention to him",
+   "label": "4:01"
+  },
+  {
+   "start": 250.0,
+   "dur": 8.0,
+   "text": "their models are made for an empty world and that was the case at the start of the industrial revolution",
+   "label": "4:10"
+  },
+  {
+   "start": 258.0,
+   "dur": 7.0,
+   "text": "and we had only capital labor in the douglas function for the die-hard economist and",
+   "label": "4:18"
+  },
+  {
+   "start": 265.0,
+   "dur": 9.0,
+   "text": "we forgot to update our models and and i'm sorry to say that finance is almost the most conservative of all",
+   "label": "4:25"
+  },
+  {
+   "start": 274.0,
+   "dur": 7.0,
+   "text": "sectors but they are late to updating so that's why i'm very sorry that our textbook is still the only one",
+   "label": "4:34"
+  },
+  {
+   "start": 281.0,
+   "dur": 8.0,
+   "text": "and so the really depressing need that we the ecology climate change biodiversity has to be",
+   "label": "4:41"
+  },
+  {
+   "start": 289.0,
+   "dur": 8.0,
+   "text": "addressed by everybody including finance that is the motivation for for writing it and that's why i",
+   "label": "4:49"
+  },
+  {
+   "start": 297.0,
+   "dur": 7.0,
+   "text": "i use the concept of learning objectives and explaining everything and small exercises but in the end it is a",
+   "label": "4:57"
+  },
+  {
+   "start": 304.0,
+   "dur": 7.0,
+   "text": "narrative it is really about why and how can you do it",
+   "label": "5:04"
+  },
+  {
+   "start": 311.0,
+   "dur": 8.0,
+   "text": "and then everybody can do the details themselves later on that's really about uh i would almost say call to action to",
+   "label": "5:11"
+  },
+  {
+   "start": 319.0,
+   "dur": 8.0,
+   "text": "work in a different way i i think it is and um when well when you say that finance is among the more",
+   "label": "5:19"
+  },
+  {
+   "start": 327.0,
+   "dur": 8.0,
+   "text": "conservative parts of the society then obviously we need kind of an extra push of getting there because we need a",
+   "label": "5:27"
+  },
+  {
+   "start": 335.0,
+   "dur": 8.0,
+   "text": "lot of finance for it i mean you already opened up in giving kind of the main gist of the book why don't you take it and now present to",
+   "label": "5:35"
+  },
+  {
+   "start": 343.0,
+   "dur": 7.0,
+   "text": "us the main ideas of the book and then also for the audience we will have some exchanges in the meantime you",
+   "label": "5:43"
+  },
+  {
+   "start": 350.0,
+   "dur": 8.0,
+   "text": "can post your questions in the chat and then we will take them up in our discussions so please be active please",
+   "label": "5:50"
+  },
+  {
+   "start": 358.0,
+   "dur": 7.0,
+   "text": "post your questions the floor is yours thank you ralph and",
+   "label": "5:58"
+  },
+  {
+   "start": 365.0,
+   "dur": 7.0,
+   "text": "let me first introduce my co-author of this wilhelm scramara so i'm from university and i from policy background",
+   "label": "6:05"
+  },
+  {
+   "start": 372.0,
+   "dur": 10.0,
+   "text": "he has been a sustainable investor in practice and he invented himself he had to invent the methods",
+   "label": "6:12"
+  },
+  {
+   "start": 382.0,
+   "dur": 8.0,
+   "text": "which which were not there so it was really nice that he went through the steps how to make new methods",
+   "label": "6:22"
+  },
+  {
+   "start": 390.0,
+   "dur": 7.0,
+   "text": "to to check the financial and the sustainability side of equities of companies before investing in them and",
+   "label": "6:30"
+  },
+  {
+   "start": 397.0,
+   "dur": 9.0,
+   "text": "in that way we make a nice mix i'm not seeing the slides yet",
+   "label": "6:37"
+  },
+  {
+   "start": 406.0,
+   "dur": 8.0,
+   "text": "yeah they're coming okay so um and um this is a journey",
+   "label": "6:46"
+  },
+  {
+   "start": 414.0,
+   "dur": 8.0,
+   "text": "and then the first bit is about why should we go on this journey and that's an extremely important question because if",
+   "label": "6:54"
+  },
+  {
+   "start": 422.0,
+   "dur": 8.0,
+   "text": "you don't answer properly you won't get on the bus the second is it is not about finance it",
+   "label": "7:02"
+  },
+  {
+   "start": 430.0,
+   "dur": 8.0,
+   "text": "is really about what companies in the real world in the real economy are doing and then the people who are financing either",
+   "label": "7:10"
+  },
+  {
+   "start": 438.0,
+   "dur": 6.0,
+   "text": "banks or asset managers who are financing companies",
+   "label": "7:18"
+  },
+  {
+   "start": 444.0,
+   "dur": 8.0,
+   "text": "what kind of tools can you use to finance and the interesting thing is",
+   "label": "7:24"
+  },
+  {
+   "start": 452.0,
+   "dur": 9.0,
+   "text": "if you go to school to a university you learn finances about risk and return",
+   "label": "7:32"
+  },
+  {
+   "start": 461.0,
+   "dur": 7.0,
+   "text": "but in reality finance is about allocation allocation to the economy so you allocate to",
+   "label": "7:41"
+  },
+  {
+   "start": 468.0,
+   "dur": 9.0,
+   "text": "sustainable companies funds and you stop allocating to unsustainable companies that's what sustainable finance is about about",
+   "label": "7:48"
+  },
+  {
+   "start": 477.0,
+   "dur": 7.0,
+   "text": "allocation not all day about thinking about risks and how to avoid them it's really about the educational",
+   "label": "7:57"
+  },
+  {
+   "start": 484.0,
+   "dur": 9.0,
+   "text": "role of finance and the people in the audience and especially the people at the european stability mechanism",
+   "label": "8:04"
+  },
+  {
+   "start": 493.0,
+   "dur": 8.0,
+   "text": "know how important it is because when markets close the esm allocates money to countries in need",
+   "label": "8:13"
+  },
+  {
+   "start": 501.0,
+   "dur": 8.0,
+   "text": "there's also an allocational function they have a lot of conditions when you get money or not but in the end it is about",
+   "label": "8:21"
+  },
+  {
+   "start": 509.0,
+   "dur": 8.0,
+   "text": "increase they need money and you allocate it to them and the same with sustainability and the final bit of the book is",
+   "label": "8:29"
+  },
+  {
+   "start": 517.0,
+   "dur": 8.0,
+   "text": "we need a changing mindset to get there just to summarize in one sentence the book is",
+   "label": "8:37"
+  },
+  {
+   "start": 525.0,
+   "dur": 8.0,
+   "text": "current methods are built on profit maximization financial failure maximize",
+   "label": "8:45"
+  },
+  {
+   "start": 533.0,
+   "dur": 7.0,
+   "text": "the financial value of the company both for shareholders and for debt investors",
+   "label": "8:53"
+  },
+  {
+   "start": 540.0,
+   "dur": 8.0,
+   "text": "and the new idea in the book is that we need to move to integrated value which combines financial",
+   "label": "9:00"
+  },
+  {
+   "start": 548.0,
+   "dur": 9.0,
+   "text": "social and environmental value and how to do that i will explain in a minute",
+   "label": "9:08"
+  },
+  {
+   "start": 557.0,
+   "dur": 3.0,
+   "text": "on the next slide",
+   "label": "9:17"
+  },
+  {
+   "start": 560.0,
+   "dur": 2.0,
+   "text": "[Music]",
+   "label": "9:20"
+  },
+  {
+   "start": 562.0,
+   "dur": 7.0,
+   "text": "so this is the main driver uh as i said to you rolf for the book is",
+   "label": "9:22"
+  },
+  {
+   "start": 569.0,
+   "dur": 7.0,
+   "text": "uh and i love this because it is interdisciplinary i always love to go to other disciplines and to combine it this",
+   "label": "9:29"
+  },
+  {
+   "start": 576.0,
+   "dur": 9.0,
+   "text": "is from the stockholm resilience center they made this planetary boundaries framework and there are like 20 or 30",
+   "label": "9:36"
+  },
+  {
+   "start": 585.0,
+   "dur": 7.0,
+   "text": "authors on the paper from all different parts of science and i show it to you because it is not",
+   "label": "9:45"
+  },
+  {
+   "start": 592.0,
+   "dur": 8.0,
+   "text": "only about climate change but also biodiversity land system change which is a synonym",
+   "label": "9:52"
+  },
+  {
+   "start": 600.0,
+   "dur": 8.0,
+   "text": "for deforestation fresh water is still cream but we know it's getting yellow red so if you go to the yellow red you're kept in the",
+   "label": "10:00"
+  },
+  {
+   "start": 608.0,
+   "dur": 8.0,
+   "text": "denture zone uh biochemical flows phosphor nitrogen and",
+   "label": "10:08"
+  },
+  {
+   "start": 616.0,
+   "dur": 8.0,
+   "text": "i'm in the netherlands and we have a big crisis in agriculture because of nitrogen we put out twice as much nitrogen than",
+   "label": "10:16"
+  },
+  {
+   "start": 624.0,
+   "dur": 8.0,
+   "text": "water and land can absorb that's because of fertilizer too many cattle",
+   "label": "10:24"
+  },
+  {
+   "start": 632.0,
+   "dur": 7.0,
+   "text": "and we are now in the middle of it in the netherlands and then you have a few other things in the novel entities is nowadays",
+   "label": "10:32"
+  },
+  {
+   "start": 639.0,
+   "dur": 8.0,
+   "text": "filled in us the plastic that we have all the plastics in the ocean in nature and the microplastics",
+   "label": "10:39"
+  },
+  {
+   "start": 647.0,
+   "dur": 8.0,
+   "text": "but just to show that there are different elements and i've been teaching this for a long time and i've never thought about farming and",
+   "label": "10:47"
+  },
+  {
+   "start": 655.0,
+   "dur": 7.0,
+   "text": "agriculture and now it is hitting the wall in the netherlands and that's what",
+   "label": "10:55"
+  },
+  {
+   "start": 662.0,
+   "dur": 9.0,
+   "text": "what i want to instill to you whether you are a beer brewer in south africa you need water",
+   "label": "11:02"
+  },
+  {
+   "start": 671.0,
+   "dur": 7.0,
+   "text": "for making the beer and if water is running out at cape town your production process will be stopped and that's the",
+   "label": "11:11"
+  },
+  {
+   "start": 678.0,
+   "dur": 7.0,
+   "text": "way to think about it to see this awesome kite post what can happen where you have to",
+   "label": "11:18"
+  },
+  {
+   "start": 685.0,
+   "dur": 8.0,
+   "text": "look at on the next slide uh i show the social side that's from from kate rayworth",
+   "label": "11:25"
+  },
+  {
+   "start": 693.0,
+   "dur": 9.0,
+   "text": "and food security adequate income education and decent work is quite important we get a",
+   "label": "11:33"
+  },
+  {
+   "start": 702.0,
+   "dur": 8.0,
+   "text": "due diligence directive in europe not in your value chain if you have your clothes made in vietnam",
+   "label": "11:42"
+  },
+  {
+   "start": 710.0,
+   "dur": 8.0,
+   "text": "that we will check there is no child labor and you're paying decent wage living wage so the family can live from it",
+   "label": "11:50"
+  },
+  {
+   "start": 718.0,
+   "dur": 8.0,
+   "text": "that's not yet done by the major fashion retailers gender equality we all know and",
+   "label": "11:58"
+  },
+  {
+   "start": 726.0,
+   "dur": 7.0,
+   "text": "political voice many people live below these social foundations this we can all combine",
+   "label": "12:06"
+  },
+  {
+   "start": 733.0,
+   "dur": 8.0,
+   "text": "on the next slide in the sustainable development goals they have been",
+   "label": "12:13"
+  },
+  {
+   "start": 741.0,
+   "dur": 10.0,
+   "text": "at the same time of paris 2015 the united nations came with the sustainable development goals the shorthand is sdgs",
+   "label": "12:21"
+  },
+  {
+   "start": 751.0,
+   "dur": 8.0,
+   "text": "17 of them like climate action but also light below water no poverty decent work",
+   "label": "12:31"
+  },
+  {
+   "start": 759.0,
+   "dur": 9.0,
+   "text": "an interestingly number 17 are partnerships and my colleagues at the rotterdam school of management say",
+   "label": "12:39"
+  },
+  {
+   "start": 768.0,
+   "dur": 8.0,
+   "text": "this is not something for a government on its own or for companies on its own or we as consumers and we can buy different products or services on our",
+   "label": "12:48"
+  },
+  {
+   "start": 776.0,
+   "dur": 7.0,
+   "text": "own but if we work together we can get there and because",
+   "label": "12:56"
+  },
+  {
+   "start": 783.0,
+   "dur": 8.0,
+   "text": "the standard answer of an economist is okay we have carbon emissions too much put out the carbon tax and then",
+   "label": "13:03"
+  },
+  {
+   "start": 791.0,
+   "dur": 7.0,
+   "text": "everything is solved but reality is we have to work together we need the government yes for pricing",
+   "label": "13:11"
+  },
+  {
+   "start": 798.0,
+   "dur": 9.0,
+   "text": "we need government for initiating infrastructure and for example the hydrogen infrastructure",
+   "label": "13:18"
+  },
+  {
+   "start": 807.0,
+   "dur": 8.0,
+   "text": "is now starting rotterdam today shell announced to put a 1 billion factory for hydrogen out that is the",
+   "label": "13:27"
+  },
+  {
+   "start": 815.0,
+   "dur": 8.0,
+   "text": "queen the green hydrogen one of the energy sources of the future and then we need to work together to",
+   "label": "13:35"
+  },
+  {
+   "start": 823.0,
+   "dur": 10.0,
+   "text": "make it happen the market won't do it on its own so we need the government and the private sector intend them so partnerships is the underrated",
+   "label": "13:43"
+  },
+  {
+   "start": 833.0,
+   "dur": 8.0,
+   "text": "sdg in the next slide",
+   "label": "13:53"
+  },
+  {
+   "start": 841.0,
+   "dur": 7.0,
+   "text": "and that's where my marketing begins so how to put these sdgs together so we have a few",
+   "label": "14:01"
+  },
+  {
+   "start": 848.0,
+   "dur": 8.0,
+   "text": "sustainable development calls on the environment life on land life below water fighting climate",
+   "label": "14:08"
+  },
+  {
+   "start": 856.0,
+   "dur": 9.0,
+   "text": "a change that's the e of environment then we have all the societal things like november",
+   "label": "14:16"
+  },
+  {
+   "start": 865.0,
+   "dur": 9.0,
+   "text": "health so that's the s and then finally we have uh the ones on the economy decent work and sustainable",
+   "label": "14:25"
+  },
+  {
+   "start": 874.0,
+   "dur": 7.0,
+   "text": "production and consumption so we have these three elements f s and e",
+   "label": "14:34"
+  },
+  {
+   "start": 881.0,
+   "dur": 9.0,
+   "text": "and now comes uh the main insight of the book on the next slide how to rank these factors",
+   "label": "14:41"
+  },
+  {
+   "start": 890.0,
+   "dur": 7.0,
+   "text": "and that's not high powered signs this is just common sense and",
+   "label": "14:50"
+  },
+  {
+   "start": 897.0,
+   "dur": 7.0,
+   "text": "if we look at finance as usual and we normally quote friedman milton friedman",
+   "label": "14:57"
+  },
+  {
+   "start": 904.0,
+   "dur": 7.0,
+   "text": "the business of business is business so the shareholder expects company management",
+   "label": "15:04"
+  },
+  {
+   "start": 911.0,
+   "dur": 7.0,
+   "text": "to maximize financial value so f is put the only one irrelevant",
+   "label": "15:11"
+  },
+  {
+   "start": 918.0,
+   "dur": 8.0,
+   "text": "we are slightly getting slightly smarter if we don't pay any attention at all to social and environmental issues",
+   "label": "15:18"
+  },
+  {
+   "start": 926.0,
+   "dur": 8.0,
+   "text": "they know we get shortcuts so you do the minimal which is instrumental to keep the financial value creation",
+   "label": "15:26"
+  },
+  {
+   "start": 934.0,
+   "dur": 9.0,
+   "text": "going so you take care a little bit that you can still hire employees because the young people understand they don't want to",
+   "label": "15:34"
+  },
+  {
+   "start": 943.0,
+   "dur": 8.0,
+   "text": "work for the dirty companies so you did minimal needed to keep business going the second one and that's what the book",
+   "label": "15:43"
+  },
+  {
+   "start": 951.0,
+   "dur": 7.0,
+   "text": "is about is we don't have only shareholders but we have employees customers suppliers at",
+   "label": "15:51"
+  },
+  {
+   "start": 958.0,
+   "dur": 9.0,
+   "text": "the value chain for the garment factory up to vietnam but we also have broader society and environment",
+   "label": "15:58"
+  },
+  {
+   "start": 967.0,
+   "dur": 8.0,
+   "text": "relevant stakeholders so we have financial social and environmental stakeholders and we are working",
+   "label": "16:07"
+  },
+  {
+   "start": 975.0,
+   "dur": 8.0,
+   "text": "to optimize not maximize but to optimize the business model for all three",
+   "label": "16:15"
+  },
+  {
+   "start": 983.0,
+   "dur": 7.0,
+   "text": "factors so we want the company business model work for all three we need a profit to survive",
+   "label": "16:23"
+  },
+  {
+   "start": 990.0,
+   "dur": 8.0,
+   "text": "but we need to address societal concerns that we need to keep the environment going to do",
+   "label": "16:30"
+  },
+  {
+   "start": 998.0,
+   "dur": 8.0,
+   "text": "business in the future and here it's called stakeholder value but that's basically the concept of integrated value",
+   "label": "16:38"
+  },
+  {
+   "start": 1006.0,
+   "dur": 9.0,
+   "text": "that's what really the book is about and then number three 3.0 that are uh we are i think a lot of",
+   "label": "16:46"
+  },
+  {
+   "start": 1015.0,
+   "dur": 7.0,
+   "text": "listeners from europe so we have ethica bank in italy the gls in germany",
+   "label": "16:55"
+  },
+  {
+   "start": 1022.0,
+   "dur": 9.0,
+   "text": "in my home country uh triota's bank and maybe a small anecdote when i started writing the book i went to them",
+   "label": "17:02"
+  },
+  {
+   "start": 1031.0,
+   "dur": 9.0,
+   "text": "and i asked how do you do it and do you say oh we do it the other way around when we get a business plan from clients",
+   "label": "17:11"
+  },
+  {
+   "start": 1040.0,
+   "dur": 8.0,
+   "text": "we first look at the impact and if that's positive then in the second stage we look whether the business plan is viable so the",
+   "label": "17:20"
+  },
+  {
+   "start": 1048.0,
+   "dur": 9.0,
+   "text": "financial side because we need to stay alive and we need profit but we first look at impact and it's quite powerful because from day",
+   "label": "17:28"
+  },
+  {
+   "start": 1057.0,
+   "dur": 8.0,
+   "text": "one they are now 13 years from day one they are only financed by watchful farmers they were referred to finance windmills",
+   "label": "17:37"
+  },
+  {
+   "start": 1065.0,
+   "dur": 6.0,
+   "text": "they never did fossil they do like these",
+   "label": "17:45"
+  },
+  {
+   "start": 1071.0,
+   "dur": 8.0,
+   "text": "family farms who take care of disabled people where they can have daycare that kind of thing are also on the",
+   "label": "17:51"
+  },
+  {
+   "start": 1079.0,
+   "dur": 8.0,
+   "text": "social side and the cultural side they are financing only things with a possible impact these are the frontrunners this is a",
+   "label": "17:59"
+  },
+  {
+   "start": 1087.0,
+   "dur": 7.0,
+   "text": "very small group ethica bank is small gls triotic bank is small in that but they are the front runners to show what is",
+   "label": "18:07"
+  },
+  {
+   "start": 1094.0,
+   "dur": 9.0,
+   "text": "possible so the real thing is number two so can mainstream business and can mainstream finance",
+   "label": "18:14"
+  },
+  {
+   "start": 1103.0,
+   "dur": 8.0,
+   "text": "integrate social and environmental into their cold version not as a condition but in their cold",
+   "label": "18:23"
+  },
+  {
+   "start": 1111.0,
+   "dur": 7.0,
+   "text": "function and because i think sticklets did a lot of things which was really nice but you only",
+   "label": "18:31"
+  },
+  {
+   "start": 1118.0,
+   "dur": 8.0,
+   "text": "focused on the reporting side and let's report on all the environmental and social issues but so i think if you really want to get",
+   "label": "18:38"
+  },
+  {
+   "start": 1126.0,
+   "dur": 6.0,
+   "text": "there we have to put it in the coal function of the government and not companies in the financial sector and",
+   "label": "18:46"
+  },
+  {
+   "start": 1132.0,
+   "dur": 9.0,
+   "text": "to finish off on the next slide so if we follow the integrated value thing",
+   "label": "18:52"
+  },
+  {
+   "start": 1141.0,
+   "dur": 7.0,
+   "text": "then if we take a tobacco company we see a lot of profit a lot of jobs",
+   "label": "19:01"
+  },
+  {
+   "start": 1148.0,
+   "dur": 8.0,
+   "text": "making the cigarettes but we all know we've promised you that we have extra cost of health care",
+   "label": "19:08"
+  },
+  {
+   "start": 1156.0,
+   "dur": 8.0,
+   "text": "you don't have to be a rocket scientist if you add them up you've net negative thus the integrated value is negative",
+   "label": "19:16"
+  },
+  {
+   "start": 1164.0,
+   "dur": 8.0,
+   "text": "and if you put the next one what is the financial system and the reporting system reporting to you",
+   "label": "19:24"
+  },
+  {
+   "start": 1172.0,
+   "dur": 7.0,
+   "text": "the profit they make and why is this important because",
+   "label": "19:32"
+  },
+  {
+   "start": 1179.0,
+   "dur": 9.0,
+   "text": "both the company and the investors and the banks who are financing them take the decision on the right hand side",
+   "label": "19:39"
+  },
+  {
+   "start": 1188.0,
+   "dur": 7.0,
+   "text": "they're taking decisions on the profit if um you will take an integrated",
+   "label": "19:48"
+  },
+  {
+   "start": 1195.0,
+   "dur": 8.0,
+   "text": "failure decision you would never touch the tobacco company i'm now at a pension further for health care in the netherlands and they won one of the first because",
+   "label": "19:55"
+  },
+  {
+   "start": 1203.0,
+   "dur": 8.0,
+   "text": "they had the doctors and the nurses see the patients coming to the hospital they were one of the first pension funds",
+   "label": "20:03"
+  },
+  {
+   "start": 1211.0,
+   "dur": 8.0,
+   "text": "to exclude tobacco companies for moral reasons because they don't want to earn profit",
+   "label": "20:11"
+  },
+  {
+   "start": 1219.0,
+   "dur": 7.0,
+   "text": "with their assets with their investments from that side and i'm mentioning it",
+   "label": "20:19"
+  },
+  {
+   "start": 1226.0,
+   "dur": 8.0,
+   "text": "because we are so trained to think on the money that to do sustainable finance",
+   "label": "20:26"
+  },
+  {
+   "start": 1234.0,
+   "dur": 9.0,
+   "text": "there are many reasons so you get a carbon tax or better reduce your emissions ahead of it so regulation",
+   "label": "20:34"
+  },
+  {
+   "start": 1243.0,
+   "dur": 8.0,
+   "text": "taxation coming ngos consumers are pushing you so reputation",
+   "label": "20:43"
+  },
+  {
+   "start": 1251.0,
+   "dur": 8.0,
+   "text": "future-proofing your business model because when the new things are there if you're ready for it you can survive like the car companies now",
+   "label": "20:51"
+  },
+  {
+   "start": 1259.0,
+   "dur": 9.0,
+   "text": "transferring to electric cars because in 10 years time combustion cars will not be made anymore",
+   "label": "20:59"
+  },
+  {
+   "start": 1268.0,
+   "dur": 9.0,
+   "text": "but the final reason is the moral one that you do it because you feel responsibility",
+   "label": "21:08"
+  },
+  {
+   "start": 1277.0,
+   "dur": 8.0,
+   "text": "as a corporate as a financial as a person because the board of a bank",
+   "label": "21:17"
+  },
+  {
+   "start": 1285.0,
+   "dur": 8.0,
+   "text": "the board of a company and the employees are individuals who can take that poor response but everybody has to",
+   "label": "21:25"
+  },
+  {
+   "start": 1293.0,
+   "dur": 8.0,
+   "text": "take its own answer but we are not using economics and fines to talk about morals but if you go",
+   "label": "21:33"
+  },
+  {
+   "start": 1301.0,
+   "dur": 7.0,
+   "text": "back to adam smith the real book he wrote was moral sentiments we all remember the wealth of nations",
+   "label": "21:41"
+  },
+  {
+   "start": 1308.0,
+   "dur": 9.0,
+   "text": "with the baker who's working hard and for its own benefit and keep the economy running but this first book was about moral sentiments",
+   "label": "21:48"
+  },
+  {
+   "start": 1317.0,
+   "dur": 8.0,
+   "text": "that we have to take that into account and as fine as people as economists we find it difficult to admit i think that's the real debate once you",
+   "label": "21:57"
+  },
+  {
+   "start": 1325.0,
+   "dur": 8.0,
+   "text": "have passed that hurdle we can do a lot thanks thank you very much for this for this",
+   "label": "22:05"
+  },
+  {
+   "start": 1333.0,
+   "dur": 9.0,
+   "text": "broad overview um and a lot a lot of stimulating thoughts of course um maybe we can first",
+   "label": "22:13"
+  },
+  {
+   "start": 1342.0,
+   "dur": 9.0,
+   "text": "dig a bit into this point of partnership and how to scale it up right you say there are those those",
+   "label": "22:22"
+  },
+  {
+   "start": 1351.0,
+   "dur": 9.0,
+   "text": "banks that do what they're what they should be doing in order to have a more sustainable economy or to have sustainable finance",
+   "label": "22:31"
+  },
+  {
+   "start": 1360.0,
+   "dur": 9.0,
+   "text": "but it it should become mainstream and a key point of your book we need a a change in mindset um",
+   "label": "22:40"
+  },
+  {
+   "start": 1369.0,
+   "dur": 7.0,
+   "text": "and now you brought forward this appeal which eventually is a moral appeal but i wonder just how far how much can we",
+   "label": "22:49"
+  },
+  {
+   "start": 1376.0,
+   "dur": 7.0,
+   "text": "expect really from business to be forthcoming on its own or where do they need to kind of partner",
+   "label": "22:56"
+  },
+  {
+   "start": 1383.0,
+   "dur": 9.0,
+   "text": "up or be basically forced by politics in order to move into the right direction what is your your view on this",
+   "label": "23:03"
+  },
+  {
+   "start": 1392.0,
+   "dur": 9.0,
+   "text": "interplay between politics and and business in moving forward in generating the mind change",
+   "label": "23:12"
+  },
+  {
+   "start": 1401.0,
+   "dur": 7.0,
+   "text": "the interesting thing is when a financial crisis happened these sustainable banks or they call",
+   "label": "23:21"
+  },
+  {
+   "start": 1408.0,
+   "dur": 7.0,
+   "text": "themselves values based banks like triodos ethica and then gls",
+   "label": "23:28"
+  },
+  {
+   "start": 1415.0,
+   "dur": 8.0,
+   "text": "they didn't make a loss and then the mainstream bank started to look at their business model so they had",
+   "label": "23:35"
+  },
+  {
+   "start": 1423.0,
+   "dur": 9.0,
+   "text": "slightly less profit but far less fall down and now uh the major banks are",
+   "label": "23:43"
+  },
+  {
+   "start": 1432.0,
+   "dur": 1.0,
+   "text": "[Music]",
+   "label": "23:52"
+  },
+  {
+   "start": 1433.0,
+   "dur": 8.0,
+   "text": "so i think and that's what you see like with tesla tesla made",
+   "label": "23:53"
+  },
+  {
+   "start": 1441.0,
+   "dur": 7.0,
+   "text": "the electric car possible but also sexy and now other comp so you need a few front premiers who do it by does",
+   "label": "24:01"
+  },
+  {
+   "start": 1448.0,
+   "dur": 8.0,
+   "text": "entrepreneurship have i don't have to explain that of ailments so you need entrepreneurship for the new things whether the sustainability or digital",
+   "label": "24:08"
+  },
+  {
+   "start": 1456.0,
+   "dur": 7.0,
+   "text": "transformation and how apple so you need the starters and",
+   "label": "24:16"
+  },
+  {
+   "start": 1463.0,
+   "dur": 8.0,
+   "text": "the good news is i made a moral appeal at the end the good news is that the business case for sustainability is getting very strong",
+   "label": "24:23"
+  },
+  {
+   "start": 1471.0,
+   "dur": 8.0,
+   "text": "we my favorite example is kodak we went to digital photography kodak stage with the paper base",
+   "label": "24:31"
+  },
+  {
+   "start": 1479.0,
+   "dur": 7.0,
+   "text": "and then it failed and the same is now happening with the car industry the ones who are not trans",
+   "label": "24:39"
+  },
+  {
+   "start": 1486.0,
+   "dur": 8.0,
+   "text": "transforming we lose out which are the last one because now gets interesting because if you are the last oil company",
+   "label": "24:46"
+  },
+  {
+   "start": 1494.0,
+   "dur": 9.0,
+   "text": "to move then you know for sure if you try to sell your refineries you get zero for it or even negative",
+   "label": "24:54"
+  },
+  {
+   "start": 1503.0,
+   "dur": 7.0,
+   "text": "value because you have to clean them up if the government is strong enough so if you're too late in the game",
+   "label": "25:03"
+  },
+  {
+   "start": 1510.0,
+   "dur": 10.0,
+   "text": "your sector has moved and you are behind so this idea of transition is helping business to do it on their own as a business case",
+   "label": "25:10"
+  },
+  {
+   "start": 1520.0,
+   "dur": 8.0,
+   "text": "and now it gets interesting if for example the steel industry which is very",
+   "label": "25:20"
+  },
+  {
+   "start": 1528.0,
+   "dur": 8.0,
+   "text": "polluting and not only the carbon the use of lot of water and they have the finest",
+   "label": "25:28"
+  },
+  {
+   "start": 1536.0,
+   "dur": 8.0,
+   "text": "so they're desperate for a new business model also to survive in the local community so",
+   "label": "25:36"
+  },
+  {
+   "start": 1544.0,
+   "dur": 9.0,
+   "text": "if we have shell making this hydrogen factory in rotterdam then the government helps out",
+   "label": "25:44"
+  },
+  {
+   "start": 1553.0,
+   "dur": 8.0,
+   "text": "by taking the coordination for cutting the infrastructure to the big manufacturing areas in the netherlands",
+   "label": "25:53"
+  },
+  {
+   "start": 1561.0,
+   "dur": 9.0,
+   "text": "getting it to germany because we have the rhine and the mars in the netherlands so to ship it down to the rural area",
+   "label": "26:01"
+  },
+  {
+   "start": 1570.0,
+   "dur": 8.0,
+   "text": "if we can make that all happen then the heavy industry can go on a fast track to hydrogen",
+   "label": "26:10"
+  },
+  {
+   "start": 1578.0,
+   "dur": 7.0,
+   "text": "because you know a heavy industry cannot use solar or wind energy because it's not enough power so you need stuff like",
+   "label": "26:18"
+  },
+  {
+   "start": 1585.0,
+   "dur": 8.0,
+   "text": "the green hydrogen and that kind of things doing it together so for the transitions",
+   "label": "26:25"
+  },
+  {
+   "start": 1593.0,
+   "dur": 9.0,
+   "text": "masuka mariana masakata calls it the initial investor and also the coordinating role and the",
+   "label": "26:33"
+  },
+  {
+   "start": 1602.0,
+   "dur": 8.0,
+   "text": "execution should be by the market because we all know the private companies are more efficient so there they should have to push that the money",
+   "label": "26:42"
+  },
+  {
+   "start": 1610.0,
+   "dur": 8.0,
+   "text": "is at risk are they are innovating had the confident medicine was not made by governments but by private companies",
+   "label": "26:50"
+  },
+  {
+   "start": 1618.0,
+   "dur": 8.0,
+   "text": "but the governments gave them money to do it quickly so we need to move together that's a nice example by prepaying",
+   "label": "26:58"
+  },
+  {
+   "start": 1626.0,
+   "dur": 9.0,
+   "text": "the big pharmaceutical companies the european commission the u.s they they sped up",
+   "label": "27:06"
+  },
+  {
+   "start": 1635.0,
+   "dur": 9.0,
+   "text": "and speeded up the development of these medicines there was a real nice example of cooperation between the market and the government",
+   "label": "27:15"
+  },
+  {
+   "start": 1644.0,
+   "dur": 8.0,
+   "text": "yeah i mean i think this complementarity is is probably a key point um and in order to",
+   "label": "27:24"
+  },
+  {
+   "start": 1652.0,
+   "dur": 8.0,
+   "text": "match initiative infrastructure i mean against all of what i also said at the start if you think about the current situation",
+   "label": "27:32"
+  },
+  {
+   "start": 1660.0,
+   "dur": 7.0,
+   "text": "and think about oil industry in our gas industry so it's a very difficult setting right we",
+   "label": "27:40"
+  },
+  {
+   "start": 1667.0,
+   "dur": 7.0,
+   "text": "want to have oil and gas security to some extent companies are making excess profits because of the high",
+   "label": "27:47"
+  },
+  {
+   "start": 1674.0,
+   "dur": 8.0,
+   "text": "prices get more money out from the european trading system for carbon trading that",
+   "label": "27:54"
+  },
+  {
+   "start": 1682.0,
+   "dur": 8.0,
+   "text": "may be okay but also it puts up inflationary pressures we just read in the news that in germany",
+   "label": "28:02"
+  },
+  {
+   "start": 1690.0,
+   "dur": 8.0,
+   "text": "a major gas company is going basically into insolvency and has major financial problems",
+   "label": "28:10"
+  },
+  {
+   "start": 1698.0,
+   "dur": 8.0,
+   "text": "i mean you put on the long term perspective and probably in the long term everyone can agree with you that the last one will be the one that",
+   "label": "28:18"
+  },
+  {
+   "start": 1706.0,
+   "dur": 7.0,
+   "text": "is hit and that is why also it makes sense to move at in early but when you're so in such a kind of",
+   "label": "28:26"
+  },
+  {
+   "start": 1713.0,
+   "dur": 9.0,
+   "text": "convoluted setting what is it that you can tell the companies that you can tell the government i mean this is my way of looking at it",
+   "label": "28:33"
+  },
+  {
+   "start": 1722.0,
+   "dur": 7.0,
+   "text": "and that is why now you should be doing move into that direction how do you look at that situation yeah so",
+   "label": "28:42"
+  },
+  {
+   "start": 1729.0,
+   "dur": 7.0,
+   "text": "this is a major shock and a very sad shock because of the war and cream and then you have to deal with it",
+   "label": "28:49"
+  },
+  {
+   "start": 1736.0,
+   "dur": 9.0,
+   "text": "so our minister for uh for climate and the same in in germany where the queens are in the",
+   "label": "28:56"
+  },
+  {
+   "start": 1745.0,
+   "dur": 8.0,
+   "text": "government in our case we have the the korean liberal party being in charge of climate he is opening the coal plants",
+   "label": "29:05"
+  },
+  {
+   "start": 1753.0,
+   "dur": 9.0,
+   "text": "the coal powered i think that's reality everybody understands that so we have to deal with problems as they come along",
+   "label": "29:13"
+  },
+  {
+   "start": 1762.0,
+   "dur": 7.0,
+   "text": "but then at the same token should speed up that's often forgotten",
+   "label": "29:22"
+  },
+  {
+   "start": 1769.0,
+   "dur": 5.0,
+   "text": "reducing electricity needs so isolating",
+   "label": "29:29"
+  },
+  {
+   "start": 1774.0,
+   "dur": 1.0,
+   "text": "[Music]",
+   "label": "29:34"
+  },
+  {
+   "start": 1775.0,
+   "dur": 9.0,
+   "text": "making real estate transport is a huge user of energy",
+   "label": "29:35"
+  },
+  {
+   "start": 1784.0,
+   "dur": 9.0,
+   "text": "so at the one hand we have to deal with the problem as it comes but we should speed up the reduction of energy use",
+   "label": "29:44"
+  },
+  {
+   "start": 1793.0,
+   "dur": 7.0,
+   "text": "and we should speed up also the alternatives and the good news is the north sea",
+   "label": "29:53"
+  },
+  {
+   "start": 1800.0,
+   "dur": 7.0,
+   "text": "is now almost fully filled with if you take all the plants together the naughty will be full of",
+   "label": "30:00"
+  },
+  {
+   "start": 1807.0,
+   "dur": 7.0,
+   "text": "windmills and i i introduced this hydrogen thing",
+   "label": "30:07"
+  },
+  {
+   "start": 1814.0,
+   "dur": 9.0,
+   "text": "this today announced in rotterdam in sweden has sweden is really ahead of the game in europe partly because they have a high carbon",
+   "label": "30:14"
+  },
+  {
+   "start": 1823.0,
+   "dur": 7.0,
+   "text": "tax they already do steel making in a cleaner way so things are happening so we have to deal with",
+   "label": "30:23"
+  },
+  {
+   "start": 1830.0,
+   "dur": 9.0,
+   "text": "reality and at the same time keep on speeding up the conversion uh in a proper way",
+   "label": "30:30"
+  },
+  {
+   "start": 1839.0,
+   "dur": 9.0,
+   "text": "and and let's be honest uh until two years ago shell bp were having low",
+   "label": "30:39"
+  },
+  {
+   "start": 1848.0,
+   "dur": 8.0,
+   "text": "profits now they have high profits that's very clear and i really hope",
+   "label": "30:48"
+  },
+  {
+   "start": 1856.0,
+   "dur": 8.0,
+   "text": "that they use the profits to deliver the energy we need today but they also use it for conversion in two ways and not give it all back to the",
+   "label": "30:56"
+  },
+  {
+   "start": 1864.0,
+   "dur": 9.0,
+   "text": "shareholders yeah indeed there is and i already open up um to questions",
+   "label": "31:04"
+  },
+  {
+   "start": 1873.0,
+   "dur": 8.0,
+   "text": "from the audience and thank you for already being forced coming on this because it's actually a point that very nicely fits into the discussion and the",
+   "label": "31:13"
+  },
+  {
+   "start": 1881.0,
+   "dur": 7.0,
+   "text": "comment and the question i i get is that it makes reference to the european parliament that supported to add nuclear",
+   "label": "31:21"
+  },
+  {
+   "start": 1888.0,
+   "dur": 8.0,
+   "text": "energy and gas within the taxonomy framework and what is your view on this maybe also",
+   "label": "31:28"
+  },
+  {
+   "start": 1896.0,
+   "dur": 9.0,
+   "text": "to maybe because not everyone knows in the audience what the taxonomy is maybe also word on how you see taxonomy",
+   "label": "31:36"
+  },
+  {
+   "start": 1905.0,
+   "dur": 8.0,
+   "text": "what it does why it is necessary and how do you see the particular issue because also we have now as i said a problem in a burning",
+   "label": "31:45"
+  },
+  {
+   "start": 1913.0,
+   "dur": 8.0,
+   "text": "situation yeah so the the taxonomy so the interesting thing is",
+   "label": "31:53"
+  },
+  {
+   "start": 1921.0,
+   "dur": 7.0,
+   "text": "europe is really ahead on all of these issues so the european commission started quite",
+   "label": "32:01"
+  },
+  {
+   "start": 1928.0,
+   "dur": 8.0,
+   "text": "a few years ago a group a highlighted group on sustainable finance turned out to report and then one of the major",
+   "label": "32:08"
+  },
+  {
+   "start": 1936.0,
+   "dur": 8.0,
+   "text": "recommendations was to make a taxonomy of green investments",
+   "label": "32:16"
+  },
+  {
+   "start": 1944.0,
+   "dur": 9.0,
+   "text": "like climate is now defined but biodiversity will come and so there are six elements on what are cream",
+   "label": "32:24"
+  },
+  {
+   "start": 1953.0,
+   "dur": 7.0,
+   "text": "investments that's very good but what we also need is some brown",
+   "label": "32:33"
+  },
+  {
+   "start": 1960.0,
+   "dur": 8.0,
+   "text": "taxonomy what we should stop because if we do a bit more renewables hooray but if we don't reduce",
+   "label": "32:40"
+  },
+  {
+   "start": 1968.0,
+   "dur": 8.0,
+   "text": "fossil we don't get there in the netherlands we have this if the traffic is stopped because they",
+   "label": "32:48"
+  },
+  {
+   "start": 1976.0,
+   "dur": 7.0,
+   "text": "are repairing the roads so we need the maintenance because we need to get from a to b and you only get from a to b",
+   "label": "32:56"
+  },
+  {
+   "start": 1983.0,
+   "dur": 2.0,
+   "text": "[Music]",
+   "label": "33:03"
+  },
+  {
+   "start": 1985.0,
+   "dur": 7.0,
+   "text": "if you really leave a and that's what we forgetting the brown taxonomy is equally important",
+   "label": "33:05"
+  },
+  {
+   "start": 1992.0,
+   "dur": 10.0,
+   "text": "as the green taxonomy and now we get to stage two once you get a system going",
+   "label": "33:12"
+  },
+  {
+   "start": 2002.0,
+   "dur": 7.0,
+   "text": "what happens to it my first job after my phd in school of economics was bank of england",
+   "label": "33:22"
+  },
+  {
+   "start": 2009.0,
+   "dur": 7.0,
+   "text": "i broke without the banking supervision department we made",
+   "label": "33:29"
+  },
+  {
+   "start": 2016.0,
+   "dur": 8.0,
+   "text": "the capital weights for semi-government so you know you have the government which are very low risk rates in ocd that's any government like",
+   "label": "33:36"
+  },
+  {
+   "start": 2024.0,
+   "dur": 6.0,
+   "text": "municipalities or government type bodies we had like two or three",
+   "label": "33:44"
+  },
+  {
+   "start": 2030.0,
+   "dur": 7.0,
+   "text": "buckets and guess what happened uh luckily i had didn't have to root with my colleagues",
+   "label": "33:50"
+  },
+  {
+   "start": 2037.0,
+   "dur": 7.0,
+   "text": "they could at least one or two feet visits each week from a local government body explaining that they should be in a",
+   "label": "33:57"
+  },
+  {
+   "start": 2044.0,
+   "dur": 8.0,
+   "text": "lower bucket than they were they should have like a 10 risk weight rather than 20 and that's now exactly what's happening",
+   "label": "34:04"
+  },
+  {
+   "start": 2052.0,
+   "dur": 7.0,
+   "text": "in brussels so france uh lobbied for nuclear then some others came around said we",
+   "label": "34:12"
+  },
+  {
+   "start": 2059.0,
+   "dur": 9.0,
+   "text": "fought ahead but then we need also guests so now the lobby is open this happens this is really a pity",
+   "label": "34:19"
+  },
+  {
+   "start": 2068.0,
+   "dur": 7.0,
+   "text": "because it used to be science-based the taxonomy a lot of private sector people the commission to put a lot of effort in now",
+   "label": "34:28"
+  },
+  {
+   "start": 2075.0,
+   "dur": 8.0,
+   "text": "we're getting this uh things floppied in that's reality that's life with policy that's always",
+   "label": "34:35"
+  },
+  {
+   "start": 2083.0,
+   "dur": 7.0,
+   "text": "happening and i think the honest answer is and rolf you are german",
+   "label": "34:43"
+  },
+  {
+   "start": 2090.0,
+   "dur": 8.0,
+   "text": "that you germans germany was the first to close nuclear after the",
+   "label": "34:50"
+  },
+  {
+   "start": 2098.0,
+   "dur": 8.0,
+   "text": "accident in japan but reality is probably that we have to keep the existing facilities",
+   "label": "34:58"
+  },
+  {
+   "start": 2106.0,
+   "dur": 7.0,
+   "text": "open for a bit longer um gas is more difficult because gas is less clean than people think",
+   "label": "35:06"
+  },
+  {
+   "start": 2113.0,
+   "dur": 8.0,
+   "text": "because using it is okay but if you prepare it take it upstream",
+   "label": "35:13"
+  },
+  {
+   "start": 2121.0,
+   "dur": 9.0,
+   "text": "a lot of is disappearing in the methane is disappearing in the atmosphere so the production the upstreaming of gas",
+   "label": "35:21"
+  },
+  {
+   "start": 2130.0,
+   "dur": 7.0,
+   "text": "is not that clean it is less dirty than oil and coal but not",
+   "label": "35:30"
+  },
+  {
+   "start": 2137.0,
+   "dur": 8.0,
+   "text": "it's not as clean as people think so as an intermediate we need it but",
+   "label": "35:37"
+  },
+  {
+   "start": 2145.0,
+   "dur": 7.0,
+   "text": "so that's the problem once you make a taxonomy you get lobby but now we have a taxonomy we can make",
+   "label": "35:45"
+  },
+  {
+   "start": 2152.0,
+   "dur": 8.0,
+   "text": "policies so in banking supervision the ecb is checking with banks do you have your lungs to the green sectors or not",
+   "label": "35:52"
+  },
+  {
+   "start": 2160.0,
+   "dur": 7.0,
+   "text": "so the good news of the taxonomy is that policies are now possible",
+   "label": "36:00"
+  },
+  {
+   "start": 2167.0,
+   "dur": 8.0,
+   "text": "i i so let me just also then since you addressed me take a few points from my perspective",
+   "label": "36:07"
+  },
+  {
+   "start": 2175.0,
+   "dur": 8.0,
+   "text": "and first on the green versus brown i mean what i do understand and what i think is very important that we create a",
+   "label": "36:15"
+  },
+  {
+   "start": 2183.0,
+   "dur": 7.0,
+   "text": "functioning market right we want to have a market for sustainable finance that's something new",
+   "label": "36:23"
+  },
+  {
+   "start": 2190.0,
+   "dur": 7.0,
+   "text": "and that is basically the process that the commission wanted to support and here we don't need to see only the",
+   "label": "36:30"
+  },
+  {
+   "start": 2197.0,
+   "dur": 9.0,
+   "text": "taxonomy we also need to see the other regulations that request data because for having a functioning market we need",
+   "label": "36:37"
+  },
+  {
+   "start": 2206.0,
+   "dur": 7.0,
+   "text": "to have clarity on what is in that market and i mean yesterday i talked to",
+   "label": "36:46"
+  },
+  {
+   "start": 2213.0,
+   "dur": 8.0,
+   "text": "a group of bankers and obviously this issue of green washing of pretending that there was something green in it because there are no standards was a big",
+   "label": "36:53"
+  },
+  {
+   "start": 2221.0,
+   "dur": 8.0,
+   "text": "issue and that i think was the main concern to be uh to be addressed here and i think on that one with all the",
+   "label": "37:01"
+  },
+  {
+   "start": 2229.0,
+   "dur": 8.0,
+   "text": "deficiencies that we see but i think you said europe is in the lead and i agree europe has made great strides in",
+   "label": "37:09"
+  },
+  {
+   "start": 2237.0,
+   "dur": 7.0,
+   "text": "actually preparing for such a market and laying the foundations of such a market based on true information and that i",
+   "label": "37:17"
+  },
+  {
+   "start": 2244.0,
+   "dur": 7.0,
+   "text": "think is certainly a good step i mean again and then we can discuss about the",
+   "label": "37:24"
+  },
+  {
+   "start": 2251.0,
+   "dur": 7.0,
+   "text": "some smaller parts or some some detailed issues so that i think european being in the lead and having",
+   "label": "37:31"
+  },
+  {
+   "start": 2258.0,
+   "dur": 9.0,
+   "text": "that market per se is good yes maybe one can do more on the issue of how to handle brown",
+   "label": "37:38"
+  },
+  {
+   "start": 2267.0,
+   "dur": 7.0,
+   "text": "sectors here probably also other players come in i think regulators the risk that it",
+   "label": "37:47"
+  },
+  {
+   "start": 2274.0,
+   "dur": 9.0,
+   "text": "entails of being of investing in brown sectors that may be running out that may run into financial problems",
+   "label": "37:54"
+  },
+  {
+   "start": 2283.0,
+   "dur": 9.0,
+   "text": "that is an angle that will be coming in also in the system in the financial system but maybe from different actors or through a different in a way",
+   "label": "38:03"
+  },
+  {
+   "start": 2292.0,
+   "dur": 8.0,
+   "text": "maybe just a final final point on on this discussion that you and and on the question between or also of gas",
+   "label": "38:12"
+  },
+  {
+   "start": 2300.0,
+   "dur": 7.0,
+   "text": "and nuclear and i'm not going to take a a stand here and fully understand the arguments and there are certainly also politics",
+   "label": "38:20"
+  },
+  {
+   "start": 2307.0,
+   "dur": 7.0,
+   "text": "within this that is there is no question at the same time it is indeed this cross-cutting issue that we have in",
+   "label": "38:27"
+  },
+  {
+   "start": 2314.0,
+   "dur": 9.0,
+   "text": "germany in other countries what helps in the very short run and do we need that energy and do we switch on the coal",
+   "label": "38:34"
+  },
+  {
+   "start": 2323.0,
+   "dur": 7.0,
+   "text": "mines but or the coal power producers but not the nuclear power producers what is the priority is",
+   "label": "38:43"
+  },
+  {
+   "start": 2330.0,
+   "dur": 8.0,
+   "text": "it carbon emission and we are happy to live in the short run with more nuclear waste um so i think they are short-term and",
+   "label": "38:50"
+  },
+  {
+   "start": 2338.0,
+   "dur": 10.0,
+   "text": "longer-term priorities that may come in here which go beyond the question of pure lobbying at the same time i do understand why",
+   "label": "38:58"
+  },
+  {
+   "start": 2348.0,
+   "dur": 7.0,
+   "text": "there is this argument there and i do also understand that there is this issue with the no harm principle",
+   "label": "39:08"
+  },
+  {
+   "start": 2355.0,
+   "dur": 7.0,
+   "text": "that is enshrined in taxonomy that says you should do the good thing and you should not put more harm which makes",
+   "label": "39:15"
+  },
+  {
+   "start": 2362.0,
+   "dur": 8.0,
+   "text": "obviously raises a certain question and issue how this is handled just a bit of reflection on my side i",
+   "label": "39:22"
+  },
+  {
+   "start": 2370.0,
+   "dur": 7.0,
+   "text": "see you want to react yeah and to pick up on that the regulators are cutting into action",
+   "label": "39:30"
+  },
+  {
+   "start": 2377.0,
+   "dur": 9.0,
+   "text": "it was really interesting to see so i already mentioned that the european central bank is looking at carbon risks and how banks are dealing with it",
+   "label": "39:37"
+  },
+  {
+   "start": 2386.0,
+   "dur": 7.0,
+   "text": "they're doing climate stress tests and they are preparing",
+   "label": "39:46"
+  },
+  {
+   "start": 2393.0,
+   "dur": 7.0,
+   "text": "for a biodiversity stress test at the the network cleaning the financial system",
+   "label": "39:53"
+  },
+  {
+   "start": 2400.0,
+   "dur": 8.0,
+   "text": "the central banks and the supervisors i was in a big working group with central banker supervision academics",
+   "label": "40:00"
+  },
+  {
+   "start": 2408.0,
+   "dur": 9.0,
+   "text": "and we got central banking in the biosphere so that's coming and i've been proposing for quite a while",
+   "label": "40:08"
+  },
+  {
+   "start": 2417.0,
+   "dur": 8.0,
+   "text": "large exposure limits now we have large exposure limits on individual companies but i can imagine that at some point",
+   "label": "40:17"
+  },
+  {
+   "start": 2425.0,
+   "dur": 8.0,
+   "text": "a supervisor would say okay i put a large exposure limit on your carbon emissions in your portfolio",
+   "label": "40:25"
+  },
+  {
+   "start": 2433.0,
+   "dur": 8.0,
+   "text": "or on by reversing loss in your portfolio this is going to come this is in the making and",
+   "label": "40:33"
+  },
+  {
+   "start": 2441.0,
+   "dur": 9.0,
+   "text": "and i'm mentioning it because also that financial sector participants can prepare for that so like",
+   "label": "40:41"
+  },
+  {
+   "start": 2450.0,
+   "dur": 8.0,
+   "text": "the industry will get its carbon tax uh financial institutions will get the recommendations from uh from the",
+   "label": "40:50"
+  },
+  {
+   "start": 2458.0,
+   "dur": 11.0,
+   "text": "supervisor from the ecb and the other supervisors so that's coming and you can prepare for that",
+   "label": "40:58"
+  },
+  {
+   "start": 2469.0,
+   "dur": 7.0,
+   "text": "i mean that i think already moves a bit into the direction also of questions that we get here from from the audience",
+   "label": "41:09"
+  },
+  {
+   "start": 2476.0,
+   "dur": 8.0,
+   "text": "on how central banks can actually support the process of sustainable finance and what they can do let me put",
+   "label": "41:16"
+  },
+  {
+   "start": 2484.0,
+   "dur": 8.0,
+   "text": "it in a slightly different form and format to you if you think central bank action is one thing if you think about the banking",
+   "label": "41:24"
+  },
+  {
+   "start": 2492.0,
+   "dur": 9.0,
+   "text": "sector and we talked before about the industry let me give you a quote from frank elderson a compatriot and who in",
+   "label": "41:32"
+  },
+  {
+   "start": 2501.0,
+   "dur": 7.0,
+   "text": "the ecb is in charge of the actually of the environmental and climate risks portfolio",
+   "label": "41:41"
+  },
+  {
+   "start": 2508.0,
+   "dur": 8.0,
+   "text": "and then ask me for your reaction frank ellison said unlike in 2008 financial cri in the 2008 financial crisis the",
+   "label": "41:48"
+  },
+  {
+   "start": 2516.0,
+   "dur": 7.0,
+   "text": "financial industry now has an opportunity to be part of the solution if you have to ask something from the",
+   "label": "41:56"
+  },
+  {
+   "start": 2523.0,
+   "dur": 8.0,
+   "text": "financial industry and you would have to complete the sentence if you want to be part of the lewis",
+   "label": "42:03"
+  },
+  {
+   "start": 2531.0,
+   "dur": 7.0,
+   "text": "solution you should be engaging in an action what is the priority action that you want to see from the banking",
+   "label": "42:11"
+  },
+  {
+   "start": 2538.0,
+   "dur": 10.0,
+   "text": "sector the first one sentence",
+   "label": "42:18"
+  },
+  {
+   "start": 2548.0,
+   "dur": 8.0,
+   "text": "frank has been the front runner in the netherlands and now at the ecb the founder chairman of this network for premium financial system",
+   "label": "42:28"
+  },
+  {
+   "start": 2556.0,
+   "dur": 8.0,
+   "text": "and that's really uh from a risk to an opportunity that's really nice",
+   "label": "42:36"
+  },
+  {
+   "start": 2564.0,
+   "dur": 7.0,
+   "text": "and what would you be your priority i would say any sustainability transition",
+   "label": "42:44"
+  },
+  {
+   "start": 2571.0,
+   "dur": 8.0,
+   "text": "because if you happen to finance the energy sector then renewable but also helping shell to",
+   "label": "42:51"
+  },
+  {
+   "start": 2579.0,
+   "dur": 7.0,
+   "text": "switch from oil to the hydrogen which are already doing but if you happen to be for example in",
+   "label": "42:59"
+  },
+  {
+   "start": 2586.0,
+   "dur": 8.0,
+   "text": "the construction sector this is a small secret the most carbon intensive company and you take the",
+   "label": "43:06"
+  },
+  {
+   "start": 2594.0,
+   "dur": 9.0,
+   "text": "amount of emissions over sales is not bp or total or shell that's heidelberg cement",
+   "label": "43:14"
+  },
+  {
+   "start": 2603.0,
+   "dur": 6.0,
+   "text": "cement making is extremely energy carbon intensive",
+   "label": "43:23"
+  },
+  {
+   "start": 2609.0,
+   "dur": 1.0,
+   "text": "[Music]",
+   "label": "43:29"
+  },
+  {
+   "start": 2610.0,
+   "dur": 8.0,
+   "text": "so if you make construction your new house new office buildings the old way of doing that is doing with",
+   "label": "43:30"
+  },
+  {
+   "start": 2618.0,
+   "dur": 7.0,
+   "text": "a lot of concrete they're now recycling a little bit but still so that's hugely carbon intensive",
+   "label": "43:38"
+  },
+  {
+   "start": 2625.0,
+   "dur": 9.0,
+   "text": "the alternative which we in the past always laughed at the wooden houses in the us they're storing carbon",
+   "label": "43:45"
+  },
+  {
+   "start": 2634.0,
+   "dur": 9.0,
+   "text": "the trees which you use for uh when you grow reforestation and in germany scandinavia we know how",
+   "label": "43:54"
+  },
+  {
+   "start": 2643.0,
+   "dur": 7.0,
+   "text": "to do that then you store carbon in your ear house if you have a wooden house",
+   "label": "44:03"
+  },
+  {
+   "start": 2650.0,
+   "dur": 9.0,
+   "text": "and they can even make flat buildings from what's happening like a 10 storey flat building is already made from roots",
+   "label": "44:10"
+  },
+  {
+   "start": 2659.0,
+   "dur": 7.0,
+   "text": "so if you happen to finance the construction sector then you could help out by",
+   "label": "44:19"
+  },
+  {
+   "start": 2666.0,
+   "dur": 7.0,
+   "text": "these innovators who have these new construction techniques which are from a business perspective",
+   "label": "44:26"
+  },
+  {
+   "start": 2673.0,
+   "dur": 7.0,
+   "text": "quite risky because it's new our clients picking it up or not yet they will pick it up in five years time",
+   "label": "44:33"
+  },
+  {
+   "start": 2680.0,
+   "dur": 7.0,
+   "text": "but are they picking it up tomorrow so on the business risk phase it looks quite risky",
+   "label": "44:40"
+  },
+  {
+   "start": 2687.0,
+   "dur": 8.0,
+   "text": "if you take a long-term view then it is the business of the future like the the smell the cement building construction",
+   "label": "44:47"
+  },
+  {
+   "start": 2695.0,
+   "dur": 7.0,
+   "text": "company will lose out like kodak if they don't change but that will bring my call to action",
+   "label": "44:55"
+  },
+  {
+   "start": 2702.0,
+   "dur": 7.0,
+   "text": "try to find a new business models in the sustainability transition whether it is agriculture circular",
+   "label": "45:02"
+  },
+  {
+   "start": 2709.0,
+   "dur": 8.0,
+   "text": "or energy transition and allocate your load or investment to these",
+   "label": "45:09"
+  },
+  {
+   "start": 2717.0,
+   "dur": 7.0,
+   "text": "so call on the watch for the new business models now that um",
+   "label": "45:17"
+  },
+  {
+   "start": 2724.0,
+   "dur": 9.0,
+   "text": "and that that's certainly a good good call i mean again you you said yourself it's maybe also not always an easy to make call because there are risks",
+   "label": "45:24"
+  },
+  {
+   "start": 2733.0,
+   "dur": 7.0,
+   "text": "involved and even though the sector per se may be moving you don't know who of the new entrants",
+   "label": "45:33"
+  },
+  {
+   "start": 2740.0,
+   "dur": 7.0,
+   "text": "will be the winner or will be who will be the loser which a little bit brings me also into",
+   "label": "45:40"
+  },
+  {
+   "start": 2747.0,
+   "dur": 9.0,
+   "text": "this into a more broader question on do we need other changes to the financial system right so we say europe",
+   "label": "45:47"
+  },
+  {
+   "start": 2756.0,
+   "dur": 6.0,
+   "text": "is a bank financed economy which means typically from a bank you get a loan",
+   "label": "45:56"
+  },
+  {
+   "start": 2762.0,
+   "dur": 8.0,
+   "text": "uh but maybe we don't because we want to really the economy to change we don't we need more equity rather than loans",
+   "label": "46:02"
+  },
+  {
+   "start": 2770.0,
+   "dur": 8.0,
+   "text": "but we know that typically in europe we have a problem here and we need to get equity markets growing and to say on top",
+   "label": "46:10"
+  },
+  {
+   "start": 2778.0,
+   "dur": 9.0,
+   "text": "we need a different orientation in equity markets how can we move the composition of finance and in both directions having more different maybe",
+   "label": "46:18"
+  },
+  {
+   "start": 2787.0,
+   "dur": 9.0,
+   "text": "streams of finance and also get a more sustainable orientation yeah and let me first say one thing on",
+   "label": "46:27"
+  },
+  {
+   "start": 2796.0,
+   "dur": 8.0,
+   "text": "the on the banking together with another boat we are appealing very strongly for a brown",
+   "label": "46:36"
+  },
+  {
+   "start": 2804.0,
+   "dur": 8.0,
+   "text": "capital surcharge because of the risk of stranded assets and don't reduce a couple charges for",
+   "label": "46:44"
+  },
+  {
+   "start": 2812.0,
+   "dur": 8.0,
+   "text": "green loans because as we just concluded they will be risky like any other business loan but at least they don't get the stranded",
+   "label": "46:52"
+  },
+  {
+   "start": 2820.0,
+   "dur": 9.0,
+   "text": "asset risk and that's important because banking even if you move to more equity is two thirds of financing in europe so getting",
+   "label": "47:00"
+  },
+  {
+   "start": 2829.0,
+   "dur": 7.0,
+   "text": "the capital adequacy system uh helping out can be quite useful and they're working on it but it will go",
+   "label": "47:09"
+  },
+  {
+   "start": 2836.0,
+   "dur": 8.0,
+   "text": "slow better one and pillar truly already doing it the data the the your supervised refund if you don't do your business all right you get a bit",
+   "label": "47:16"
+  },
+  {
+   "start": 2844.0,
+   "dur": 7.0,
+   "text": "extra capital charge how to get equity going well when i worked at the ministry of",
+   "label": "47:24"
+  },
+  {
+   "start": 2851.0,
+   "dur": 8.0,
+   "text": "finance for 10 years we always had to prepare notes for the minister and you know that rolf howard works",
+   "label": "47:31"
+  },
+  {
+   "start": 2859.0,
+   "dur": 7.0,
+   "text": "you work for the boone's bank and out to esem so you have to write for your boss come to the meeting and then we have to write how to get the",
+   "label": "47:39"
+  },
+  {
+   "start": 2866.0,
+   "dur": 7.0,
+   "text": "venture capital market going never ending story in the us your venture capital and you have apple and",
+   "label": "47:46"
+  },
+  {
+   "start": 2873.0,
+   "dur": 7.0,
+   "text": "in europe you don't have anything so our risk risk of first culture",
+   "label": "47:53"
+  },
+  {
+   "start": 2880.0,
+   "dur": 8.0,
+   "text": "is not helping out so that's i would almost say a cultural thing although we're doing a lot",
+   "label": "48:00"
+  },
+  {
+   "start": 2888.0,
+   "dur": 8.0,
+   "text": "uh a lot on fintech is happening also on sustainability uh there are a lot of venture capital funds who are",
+   "label": "48:08"
+  },
+  {
+   "start": 2896.0,
+   "dur": 7.0,
+   "text": "looking out for small startups to be financed it is slightly changing",
+   "label": "48:16"
+  },
+  {
+   "start": 2903.0,
+   "dur": 8.0,
+   "text": "and we need to um be a bit smart and like our pension funds our big insurance companies have lots of",
+   "label": "48:23"
+  },
+  {
+   "start": 2911.0,
+   "dur": 8.0,
+   "text": "money but they have no management power and they don't have the skills to make these small um",
+   "label": "48:31"
+  },
+  {
+   "start": 2919.0,
+   "dur": 9.0,
+   "text": "investments we uh we are proposing and i i came together with my call of duty we did some work for the oecd",
+   "label": "48:39"
+  },
+  {
+   "start": 2928.0,
+   "dur": 10.0,
+   "text": "have aggregator funds so this echocat fund is managing this pool of small",
+   "label": "48:48"
+  },
+  {
+   "start": 2938.0,
+   "dur": 7.0,
+   "text": "venture capital private equity into startups in sustainability and then",
+   "label": "48:58"
+  },
+  {
+   "start": 2945.0,
+   "dur": 8.0,
+   "text": "they manage it and by having a big pool they diversify and then the pension fund can take a stake",
+   "label": "49:05"
+  },
+  {
+   "start": 2953.0,
+   "dur": 7.0,
+   "text": "in these aggregator fronts so we also need new structures and like if we pension friendly invest",
+   "label": "49:13"
+  },
+  {
+   "start": 2960.0,
+   "dur": 8.0,
+   "text": "in real estate it invests in the real estate manager who's running real estate so we need to",
+   "label": "49:20"
+  },
+  {
+   "start": 2968.0,
+   "dur": 7.0,
+   "text": "make that type of things uh that's already been happening but we can do more there so we have to put more",
+   "label": "49:28"
+  },
+  {
+   "start": 2975.0,
+   "dur": 7.0,
+   "text": "structure in the financial system uh and i agree for the new stuff happening",
+   "label": "49:35"
+  },
+  {
+   "start": 2982.0,
+   "dur": 7.0,
+   "text": "we need a capital of risk and that's equity and because it is too risky for bank loans",
+   "label": "49:42"
+  },
+  {
+   "start": 2989.0,
+   "dur": 7.0,
+   "text": "and then we get the argument that we need government guarantees but let's keep it in the market and",
+   "label": "49:49"
+  },
+  {
+   "start": 2996.0,
+   "dur": 8.0,
+   "text": "do it by equity let's try it i i i can fully agree with that i would like to take up",
+   "label": "49:56"
+  },
+  {
+   "start": 3004.0,
+   "dur": 9.0,
+   "text": "at least two questions that are coming in from the floor that i find are very interesting so one question uh is related actually",
+   "label": "50:04"
+  },
+  {
+   "start": 3013.0,
+   "dur": 8.0,
+   "text": "to the change in the key metric of companies working um that that you said we need there and",
+   "label": "50:13"
+  },
+  {
+   "start": 3021.0,
+   "dur": 8.0,
+   "text": "look at the integrated value to get into sustainable finance 2.0 and 3.0 uh even so and here the question that is",
+   "label": "50:21"
+  },
+  {
+   "start": 3029.0,
+   "dur": 8.0,
+   "text": "posed to which extent this is also a question of a generational change is it also a question of from from your",
+   "label": "50:29"
+  },
+  {
+   "start": 3037.0,
+   "dur": 9.0,
+   "text": "perspective of well new people younger people may be coming in and uh or giving more power to the young",
+   "label": "50:37"
+  },
+  {
+   "start": 3046.0,
+   "dur": 8.0,
+   "text": "because they have a longer-term interest if i talk to my children and which are kind of not so grown-up children",
+   "label": "50:46"
+  },
+  {
+   "start": 3054.0,
+   "dur": 7.0,
+   "text": "they have a lot of concerns and we see it in a number of countries that environmental issue in politics in elections is high with the young",
+   "label": "50:54"
+  },
+  {
+   "start": 3061.0,
+   "dur": 8.0,
+   "text": "generation so is it from your perspective also a generational thing that we that matters here and that you would",
+   "label": "51:01"
+  },
+  {
+   "start": 3069.0,
+   "dur": 8.0,
+   "text": "like to see playing through in the corporate sector and and also in the financial industry or do you expect",
+   "label": "51:09"
+  },
+  {
+   "start": 3077.0,
+   "dur": 7.0,
+   "text": "more from the younger generation as an investment group yeah the interesting thing is for",
+   "label": "51:17"
+  },
+  {
+   "start": 3084.0,
+   "dur": 7.0,
+   "text": "my students they all think sustainable so for our generation they're all for you",
+   "label": "51:24"
+  },
+  {
+   "start": 3091.0,
+   "dur": 9.0,
+   "text": "slightly younger we think especially if you talk about it for them at this second nature",
+   "label": "51:31"
+  },
+  {
+   "start": 3100.0,
+   "dur": 8.0,
+   "text": "what i see in my classes they don't make the link to finance and when i do the book it works really nicely",
+   "label": "51:40"
+  },
+  {
+   "start": 3108.0,
+   "dur": 7.0,
+   "text": "um so our old-fashioned teaching methods on uh profit maximization is not helping out",
+   "label": "51:48"
+  },
+  {
+   "start": 3115.0,
+   "dur": 8.0,
+   "text": "so we really need to move out um i'm on an impact economy foundation in the netherlands",
+   "label": "51:55"
+  },
+  {
+   "start": 3123.0,
+   "dur": 7.0,
+   "text": "and we haven't commissioned 2100 with young people and the goal is",
+   "label": "52:03"
+  },
+  {
+   "start": 3130.0,
+   "dur": 9.0,
+   "text": "to prepare them to get on company boats we really need young people in company boards in",
+   "label": "52:10"
+  },
+  {
+   "start": 3139.0,
+   "dur": 8.0,
+   "text": "financial institutions uh in several cases where i was involved i've been asking strongly for it because",
+   "label": "52:19"
+  },
+  {
+   "start": 3147.0,
+   "dur": 7.0,
+   "text": "we all always think we need experience yes we need that but we also need a new perspective",
+   "label": "52:27"
+  },
+  {
+   "start": 3154.0,
+   "dur": 9.0,
+   "text": "and the best decision making is made if you have a diverse group ethnic diverse gender diverse and also the first on generation because of",
+   "label": "52:34"
+  },
+  {
+   "start": 3163.0,
+   "dur": 8.0,
+   "text": "sustainability outlook and that's really underestimated because the only thing we can think of with young people",
+   "label": "52:43"
+  },
+  {
+   "start": 3171.0,
+   "dur": 7.0,
+   "text": "is that they don't have experience and that's the wrong attitude so yes please put them",
+   "label": "52:51"
+  },
+  {
+   "start": 3178.0,
+   "dur": 7.0,
+   "text": "on responsible institutions smart ceos talk already to the young new hires in the company so the smartphones are doing",
+   "label": "52:58"
+  },
+  {
+   "start": 3185.0,
+   "dur": 7.0,
+   "text": "it they know this they talk to the young people because they are digital better but also better than sustainability they are the future",
+   "label": "53:05"
+  },
+  {
+   "start": 3192.0,
+   "dur": 4.0,
+   "text": "so they talk to them to see where things are going",
+   "label": "53:12"
+  },
+  {
+   "start": 3196.0,
+   "dur": 1.0,
+   "text": "[Music]",
+   "label": "53:16"
+  },
+  {
+   "start": 3197.0,
+   "dur": 8.0,
+   "text": "in denmark when they discuss a business proposal the first question they ask is",
+   "label": "53:17"
+  },
+  {
+   "start": 3205.0,
+   "dur": 9.0,
+   "text": "what would our children do and by that question they look at the long run implications",
+   "label": "53:25"
+  },
+  {
+   "start": 3214.0,
+   "dur": 8.0,
+   "text": "in the netherlands we think we are quite ahead but still we are like protestants so when we get the sustainable thing on",
+   "label": "53:34"
+  },
+  {
+   "start": 3222.0,
+   "dur": 8.0,
+   "text": "the board table then the first thing oh it's very costly is it possible we get that kind of thinking but by asking this dentist question what would our children",
+   "label": "53:42"
+  },
+  {
+   "start": 3230.0,
+   "dur": 8.0,
+   "text": "do then you completely move the description and i think that's exactly so either you have the young people",
+   "label": "53:50"
+  },
+  {
+   "start": 3238.0,
+   "dur": 8.0,
+   "text": "in your board or you ask that question and that's just shifting the perspective because the",
+   "label": "53:58"
+  },
+  {
+   "start": 3246.0,
+   "dur": 8.0,
+   "text": "like the farming crisis in the netherlands it's partly a big problem because we didn't have the new business model",
+   "label": "54:06"
+  },
+  {
+   "start": 3254.0,
+   "dur": 8.0,
+   "text": "already once we see the new bus business model then the question is only how are you free and not if and when",
+   "label": "54:14"
+  },
+  {
+   "start": 3262.0,
+   "dur": 8.0,
+   "text": "and so this generation shift and don't underestimate",
+   "label": "54:22"
+  },
+  {
+   "start": 3270.0,
+   "dur": 6.0,
+   "text": "the the middle and older age because we are able to change our mindset as well",
+   "label": "54:30"
+  },
+  {
+   "start": 3276.0,
+   "dur": 8.0,
+   "text": "i i was very lucky with uh my professor charles kutrax and he's now in his 80s but he's still",
+   "label": "54:36"
+  },
+  {
+   "start": 3284.0,
+   "dur": 8.0,
+   "text": "young of mine and and so it is possible but you you want you have to want to do it and it's fun even at the older age to",
+   "label": "54:44"
+  },
+  {
+   "start": 3292.0,
+   "dur": 9.0,
+   "text": "the new things but that's a bit of a spirit way of working i i agree with that i mean obviously we",
+   "label": "54:52"
+  },
+  {
+   "start": 3301.0,
+   "dur": 7.0,
+   "text": "all should be learning want to be learning and we can change our mind just from my own perspective also here with",
+   "label": "55:01"
+  },
+  {
+   "start": 3308.0,
+   "dur": 8.0,
+   "text": "colleagues at the esm i think it's much better having diversity in the room rather than ask your question ask yourself the question",
+   "label": "55:08"
+  },
+  {
+   "start": 3316.0,
+   "dur": 8.0,
+   "text": "and putting yourself in a quote-unquote diverse perspective so i i think the point that you made about diversity in general and about also the young generation",
+   "label": "55:16"
+  },
+  {
+   "start": 3324.0,
+   "dur": 9.0,
+   "text": "if you want to have a creative process you need to interact then you need to talk and nobody can give you the creativity of another person so on",
+   "label": "55:24"
+  },
+  {
+   "start": 3333.0,
+   "dur": 8.0,
+   "text": "that one i would have a clear preferences a clear preference which way to go maybe can i raise another question with you that",
+   "label": "55:33"
+  },
+  {
+   "start": 3341.0,
+   "dur": 8.0,
+   "text": "came up that obviously is very i mean a very important one in general one which is more from a global perspective",
+   "label": "55:41"
+  },
+  {
+   "start": 3349.0,
+   "dur": 8.0,
+   "text": "the distributional aspect and here the question the the the point that comes up is how can we bridge the gap between developing countries and",
+   "label": "55:49"
+  },
+  {
+   "start": 3357.0,
+   "dur": 9.0,
+   "text": "developed economies right on and that you mentioned biodiversity i mean for biodiversity the main gains so",
+   "label": "55:57"
+  },
+  {
+   "start": 3366.0,
+   "dur": 7.0,
+   "text": "certainly are are to be made also in developing countries and and and there we need to do a lot in order to protect",
+   "label": "56:06"
+  },
+  {
+   "start": 3373.0,
+   "dur": 9.0,
+   "text": "biodiversity at the same time those countries argue well you already made the development that we want to make and you",
+   "label": "56:13"
+  },
+  {
+   "start": 3382.0,
+   "dur": 7.0,
+   "text": "cannot preclude it for us so we need redistribution is sustainable finance a means of",
+   "label": "56:22"
+  },
+  {
+   "start": 3389.0,
+   "dur": 8.0,
+   "text": "organizing that or what would it take to have that organized within a financial system what is your thought on that",
+   "label": "56:29"
+  },
+  {
+   "start": 3397.0,
+   "dur": 8.0,
+   "text": "well thanks for the question and my compliments to the one who's putting down the question i think that's the most difficult",
+   "label": "56:37"
+  },
+  {
+   "start": 3405.0,
+   "dur": 8.0,
+   "text": "question we face because with the queen deal luckily in the parliament they needed",
+   "label": "56:45"
+  },
+  {
+   "start": 3413.0,
+   "dur": 8.0,
+   "text": "the queens a third-party majority so if you want to do you can do a lot but if we do everything in europe then",
+   "label": "56:53"
+  },
+  {
+   "start": 3421.0,
+   "dur": 7.0,
+   "text": "there's a drop in the ocean so we really uh need to help out i'm reminded of this important issue",
+   "label": "57:01"
+  },
+  {
+   "start": 3428.0,
+   "dur": 8.0,
+   "text": "because we most of us are ethnocentric at least iron indonesian students in class remind me of this you have developed",
+   "label": "57:08"
+  },
+  {
+   "start": 3436.0,
+   "dur": 10.0,
+   "text": "so you're saying no deforestation so we in indonesia are not allowed to develop how can you say that and i think she's right the student was was happening this",
+   "label": "57:16"
+  },
+  {
+   "start": 3446.0,
+   "dur": 7.0,
+   "text": "year in february and if we look back at paris",
+   "label": "57:26"
+  },
+  {
+   "start": 3453.0,
+   "dur": 7.0,
+   "text": "one way is reducing emissions together the other one was filling a climate fund",
+   "label": "57:33"
+  },
+  {
+   "start": 3460.0,
+   "dur": 8.0,
+   "text": "up to 8 100 billion to help out so rich countries would feel it",
+   "label": "57:40"
+  },
+  {
+   "start": 3468.0,
+   "dur": 7.0,
+   "text": "and then india indonesia and africa can fast track from no energy no electricity",
+   "label": "57:48"
+  },
+  {
+   "start": 3475.0,
+   "dur": 9.0,
+   "text": "to solar or whatever solution so we can help them out fast track but then we need to help them out",
+   "label": "57:55"
+  },
+  {
+   "start": 3484.0,
+   "dur": 7.0,
+   "text": "we need to help them out with solutions so we really need if we say please don't follow our",
+   "label": "58:04"
+  },
+  {
+   "start": 3491.0,
+   "dur": 8.0,
+   "text": "example of dirty energy than clean energy then if we ask them we need to help them out with money",
+   "label": "58:11"
+  },
+  {
+   "start": 3499.0,
+   "dur": 8.0,
+   "text": "and expertise uh secondly and not so difficult",
+   "label": "58:19"
+  },
+  {
+   "start": 3507.0,
+   "dur": 7.0,
+   "text": "there are a lot of coffins risks in africa in asia so investors try to",
+   "label": "58:27"
+  },
+  {
+   "start": 3514.0,
+   "dur": 9.0,
+   "text": "tend to run away the risk conversion is quite natural well if you really want to make impact as a pension fund or as a bank",
+   "label": "58:34"
+  },
+  {
+   "start": 3523.0,
+   "dur": 7.0,
+   "text": "then the canes are 10 times bigger if you do it in africa or in latin america middle america",
+   "label": "58:43"
+  },
+  {
+   "start": 3530.0,
+   "dur": 9.0,
+   "text": "or southeast asia and how to do it that's extremely difficult",
+   "label": "58:50"
+  },
+  {
+   "start": 3539.0,
+   "dur": 8.0,
+   "text": "because if we are following the stock market index that's 230 in the us 130 in europe and then a tiny bit in the",
+   "label": "58:59"
+  },
+  {
+   "start": 3547.0,
+   "dur": 8.0,
+   "text": "rest of the world so if we follow the stock market index we don't invest in these countries and",
+   "label": "59:07"
+  },
+  {
+   "start": 3555.0,
+   "dur": 9.0,
+   "text": "i haven't come to a solution to this one yet but i encourage everybody wherever you're working try to think about it",
+   "label": "59:15"
+  },
+  {
+   "start": 3564.0,
+   "dur": 7.0,
+   "text": "because whatever you can contribute by not only working at home while you're already moving fast and you",
+   "label": "59:24"
+  },
+  {
+   "start": 3571.0,
+   "dur": 9.0,
+   "text": "do a marginal plus which is fine but the real benefits are in these other countries try to be open to also financing these",
+   "label": "59:31"
+  },
+  {
+   "start": 3580.0,
+   "dur": 8.0,
+   "text": "countries that's extremely powerful if you manage to but it's a very difficult one to do because of the coffins risks and other things",
+   "label": "59:40"
+  },
+  {
+   "start": 3588.0,
+   "dur": 9.0,
+   "text": "so it's a big challenge but i think we should address that question",
+   "label": "59:48"
+  },
+  {
+   "start": 3597.0,
+   "dur": 6.0,
+   "text": "um and i perfectly agree with you just to complement what you said from my perspective so what i have heard and",
+   "label": "59:57"
+  },
+  {
+   "start": 3603.0,
+   "dur": 9.0,
+   "text": "what certainly exists also more and more in the international donor community is exactly this idea of",
+   "label": "1:00:03"
+  },
+  {
+   "start": 3612.0,
+   "dur": 8.0,
+   "text": "packaging strategies in order to develop not only an institution not only a specific project but also the",
+   "label": "1:00:12"
+  },
+  {
+   "start": 3620.0,
+   "dur": 7.0,
+   "text": "institutional part to give more security but also for give some kind of risk sharing finance to the private sector to",
+   "label": "1:00:20"
+  },
+  {
+   "start": 3627.0,
+   "dur": 7.0,
+   "text": "cater for this additional risk which has at least advantage it's not the public sector only giving money but at least",
+   "label": "1:00:27"
+  },
+  {
+   "start": 3634.0,
+   "dur": 8.0,
+   "text": "you kind of complement each other and maybe by that you can enlarge the resources available but you are right",
+   "label": "1:00:34"
+  },
+  {
+   "start": 3642.0,
+   "dur": 9.0,
+   "text": "for really making an impact for really achieving the redistribution that may be necessary um a lot more money would have",
+   "label": "1:00:42"
+  },
+  {
+   "start": 3651.0,
+   "dur": 9.0,
+   "text": "to be mobilized and and we are not there yet so can i give",
+   "label": "1:00:51"
+  },
+  {
+   "start": 3660.0,
+   "dur": 7.0,
+   "text": "the big asset manager in in france they do together with the international finance corporation that is the private",
+   "label": "1:01:00"
+  },
+  {
+   "start": 3667.0,
+   "dur": 8.0,
+   "text": "sector arm of the world bank and imf together they have a fund to finance african banks",
+   "label": "1:01:07"
+  },
+  {
+   "start": 3675.0,
+   "dur": 9.0,
+   "text": "and then the african banks on the ground can make the loans to to the business because from france and from washington they have no clue what to do",
+   "label": "1:01:15"
+  },
+  {
+   "start": 3684.0,
+   "dur": 9.0,
+   "text": "but by financing the local banks with this guarantee from the ifc they empower the local banks to finance",
+   "label": "1:01:24"
+  },
+  {
+   "start": 3693.0,
+   "dur": 8.0,
+   "text": "entrepreneurs farmers small smallholder farmers and that are exciting solutions",
+   "label": "1:01:33"
+  },
+  {
+   "start": 3701.0,
+   "dur": 7.0,
+   "text": "indeed you noted we are running out of time indeed the hour has been flying was just",
+   "label": "1:01:41"
+  },
+  {
+   "start": 3708.0,
+   "dur": 8.0,
+   "text": "a big big pleasure to be here with you to discuss with you we got really a lot of reaction questions",
+   "label": "1:01:48"
+  },
+  {
+   "start": 3716.0,
+   "dur": 9.0,
+   "text": "from the audience thanks to you for participating for listening in so again wish you all a good afternoon i hope you",
+   "label": "1:01:56"
+  },
+  {
+   "start": 3725.0,
+   "dur": 7.0,
+   "text": "found it interesting and again a big thank you to your dog",
+   "label": "1:02:05"
+  },
+  {
+   "start": 3732.0,
+   "dur": 18.0,
+   "text": "[Music]",
+   "label": "1:02:12"
+  },
+  {
+   "start": 3750.0,
+   "dur": null,
+   "text": "you",
+   "label": "1:02:30"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-08T05:02:00+00:00"
+}
