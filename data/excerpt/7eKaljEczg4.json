@@ -1,0 +1,44 @@
+{
+ "made": "2026-12-08T00:03:15+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "idiot savants who have like one area of extreme expertise",
+   "t": 33.9,
+   "line": 4
+  },
+  {
+   "text": "mathematicians are kind of an odd Bunch",
+   "t": 55.0,
+   "line": 7
+  },
+  {
+   "text": "a hundred really gifted mathematicians and a hundred really gifted painters",
+   "t": 80.6,
+   "line": 10
+  },
+  {
+   "text": "mathematicians would have far higher",
+   "t": 86.5,
+   "line": 10
+  },
+  {
+   "text": "this factor called the G factor",
+   "t": 99.7,
+   "line": 12
+  },
+  {
+   "text": "head size and brain size relative to body and neural conduction speed",
+   "t": 108.4,
+   "line": 13
+  },
+  {
+   "text": "Earl hunts research",
+   "t": 128.6,
+   "line": 15
+  }
+ ],
+ "cost": 0.00699,
+ "dropped": 1
+}
