@@ -88,7 +88,7 @@ a{color:var(--accent)}
       offline:['The transcript server is offline','New videos can’t be fetched right now. Videos already on YouSNR still work. Try again later.'],
       failed:['Something went wrong','Couldn’t get this transcript. Try again in a minute.']
     }[kind]||['Something went wrong','Couldn’t get this transcript. Try again in a minute.'];
-    show('<h2>'+m[0]+'</h2><p class="mute">'+m[1]+'</p><p>'+yt+' · <a href="/">Browse transcripts</a></p>');
+    show('<h2>'+m[0]+'</h2><p class="mute">'+m[1]+'</p><p>'+yt+' · <a href="/recent/">Browse transcripts</a></p>');
   }
 
   fetch('/ids.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(ids){

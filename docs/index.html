@@ -22,6 +22,8 @@ button{border:0;background:var(--fg);color:var(--bg);border-radius:20px;padding:
 code{background:var(--chip);padding:1px 6px;border-radius:4px}
 .head{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin:0 0 6px}
 .head h1{margin:0}
+.brandrow{display:flex;align-items:baseline;gap:16px}
+.navlink{font-size:15px;font-weight:500;color:var(--mute);text-decoration:none}.navlink:hover{color:var(--fg)}
 .meterbox{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
 .meters{display:grid;grid-template-columns:auto auto;gap:5px 18px;font-size:11px;line-height:15px;color:var(--mute)}
 .meters.three{grid-template-columns:auto auto auto}.meters[hidden]{display:none}
@@ -46,7 +48,7 @@ code{background:var(--chip);padding:1px 6px;border-radius:4px}
 <body>
 <div class="wrap">
   <div class="head">
-    <h1><span class="you">You</span><span class="snr">SNR</span></h1>
+    <div class="brandrow"><h1><span class="you">You</span><span class="snr">SNR</span></h1><a class="navlink" href="/recent/">Recent</a></div>
     <div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div>
   </div>
   <p><strong>All signal, no noise.</strong> Swap <code>tube</code> for <code>snr</code> in any YouTube link to read the video instead of watching it.</p>
