@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-08T00:10:43+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "As you can tell, I wasn't cut out for it",
+   "t": 52.8,
+   "line": 6
+  },
+  {
+   "text": "I would advise not trying to draw with turbulence",
+   "t": 107.5,
+   "line": 12
+  },
+  {
+   "text": "modified simplicity pattern M4745",
+   "t": 153.6,
+   "line": 18
+  },
+  {
+   "text": "everything about this costume had to be as large as possible",
+   "t": 159.3,
+   "line": 19
+  },
+  {
+   "text": "balancing on that line of being realistic while also being completely ridiculous",
+   "t": 170.3,
+   "line": 21
+  },
+  {
+   "text": "which is a nice little bit of irony there",
+   "t": 196.6,
+   "line": 24
+  },
+  {
+   "text": "3D scanned Stups' face and hat",
+   "t": 260.2,
+   "line": 32
+  },
+  {
+   "text": "invited to work full-time uh for the Stupendium",
+   "t": 300.5,
+   "line": 38
+  },
+  {
+   "text": "complete the pre-production collections for my skill tree",
+   "t": 420.9,
+   "line": 54
+  },
+  {
+   "text": "mass-produced and impractical for anything other than sitting behind a desk",
+   "t": 514.0,
+   "line": 65
+  }
+ ],
+ "cost": 0.01548,
+ "dropped": 4
+}
