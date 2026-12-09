@@ -1,0 +1,592 @@
+{
+ "id": "snAhsXyO3Ck",
+ "title": "Spaceship You",
+ "channel": "CGP Grey",
+ "published": "20200430",
+ "description": "Grey's Director Commentary for \"Spaceship You\":  https://www.youtube.com/watch?v=lZTs-xXEucc&list=PLqs5ohhass_Ti_MyDhtRvw59GgGKcdstB\n\n## Patrons\n\nSteven Snow, Bob Kunz, John Buchan, Nevin Spoljaric, Donal Botkin, BN-12, Chris Chapin, Richard Jenkins, Phil Gardner, Martin, سليمان العقل, Steven Grimm, Colin Millions, Saki Comandao, Jason Lewandowski, Andrea Di Biagio, David F Watson, Ben Schwab, Elliot Lepley, rictic, Bobby, Marco Arment, Shallon Brown, Shantanu Raj, emptymachine, George Lin, Henry Ng, Jeffrey Podis, Thunda Plum, Awoo, David Tyler, Derek Bonner, Derek Jackson, Fuesu, iulus, Jordan Earls, Joshua Jamison, Mikko, Nick Fish, Nick Gibson, Orbit_Junkie, Ron Bowes, Tómas Árni Jónasson, Tyler Bryant, Zach Whittle, Oliver Steele, Kermit Norlund, Kevin Costello, Ben Delo, Arctic May, Bear, chrysilis, David Palomares, Emil, Erik Parasiuk, Esteban Santana Santana, Freddi Hørlyck, Frederick The Great, John Rogers, ken mcfarlane, Leon, Maarten van der Blij, Peter Lomax, Rhys Parry, ShiroiYami, Tijmen van Dien, Tristan Watts-Willis, Veronica Peshterianu, Dag Viggo Lokøen, John Lee, Maxime Zielony, Bryan McLemore, Elizabeth Keathley, Alex Simonides, Felix Weis, Melvin Sowah, Giulio Bontadini, Paul Alom, Ryan Tripicchio, Scot Melville\n\nMusic by: Mattia Vlad Morleo \nTrack Name: Passando\nhttps://www.mattiavladmorleo.com/\nhttps://open.spotify.com/artist/2VBeBMU2ZBdmqnsBZ45CXE\n\nSoundscape by: http://www.davidreesmusic.com",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The lockdown mission"
+  },
+  {
+   "start": 69,
+   "title": "Chapter 2: Priming the core"
+  },
+  {
+   "start": 151,
+   "title": "Chapter 3: Creating exercise space"
+  },
+  {
+   "start": 255,
+   "title": "Chapter 4: Establishing sleep hygiene"
+  },
+  {
+   "start": 340,
+   "title": "Chapter 5: Managing recreation"
+  },
+  {
+   "start": 476,
+   "title": "Chapter 6: Station for creation"
+  }
+ ],
+ "duration": 658,
+ "category": "Howto & Style",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/snAhsXyO3Ck/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiYtpuoBg==|48#27#100#10#10#0#default#rs$AOn4CLBY10MeI4HJO7bjHPAOwTM7brb-4g|80#45#133#10#10#5000#M$M#rs$AOn4CLBO4MUPITi2txfB64L2M9T_R66wVA|160#90#133#5#5#5000#M$M#rs$AOn4CLBCh_FkEovzB7EELNR-UgZzgIUHUg|320#180#133#3#3#5000#M$M#rs$AOn4CLC06mPVn4pAqCDoSJy5J2tMZQ-QcQ",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 11.0,
+   "text": "Pandemic season. This is not the first, nor will it be the last time, you lock yourself down and we isolate from each other to protect ourselves and to protect those more vulnerable than ourselves.",
+   "label": "0:00"
+  },
+  {
+   "start": 11.0,
+   "dur": 8.0,
+   "text": "The practical effect of this isolation on you is that your home is no longer your home, but has transformed into a vessel that,",
+   "label": "0:11"
+  },
+  {
+   "start": 19.0,
+   "dur": 5.0,
+   "text": "along with many others, has left Earth to orbit around her. Alone, together.",
+   "label": "0:19"
+  },
+  {
+   "start": 24.0,
+   "dur": 5.0,
+   "text": "Those remaining on Earth have their mission, to mitigate the dangers of the outside.",
+   "label": "0:24"
+  },
+  {
+   "start": 29.0,
+   "dur": 9.0,
+   "text": "And while here inside, it may seem like you have naught to do but watch and wait, aboard this ship, isolated for a season with length unknown,",
+   "label": "0:29"
+  },
+  {
+   "start": 38.0,
+   "dur": 6.0,
+   "text": "there are dangers too. What can start as a break from life, will, unchecked, become something much worse.",
+   "label": "0:38"
+  },
+  {
+   "start": 44.0,
+   "dur": 8.0,
+   "text": "Darkness and disorder and a slow drift into abyss, where, out here, no one can physically help you.",
+   "label": "0:44"
+  },
+  {
+   "start": 52.0,
+   "dur": 5.0,
+   "text": "So, you cannot just wait. Like those below, you above have things to do.",
+   "label": "0:52"
+  },
+  {
+   "start": 57.0,
+   "dur": 12.0,
+   "text": "Eventually Earth will need people to return, to help spin back up the wheels of the human world. Your mission: return better than you left. To accomplish this, you must maintain the vessel.",
+   "label": "0:57"
+  },
+  {
+   "start": 69.0,
+   "dur": 2.0,
+   "text": "Welcome aboard Spaceship You.",
+   "label": "1:09"
+  },
+  {
+   "start": 71.0,
+   "dur": 10.0,
+   "text": "The core generator of Spaceship You is your health, with two parts: the physical and the mental. For the ship to stay functional, this generator must spin.",
+   "label": "1:11"
+  },
+  {
+   "start": 81.0,
+   "dur": 7.0,
+   "text": "Arriving in orbit, it starts with some momentum to keep things going at first, to afford a little time to adjust.",
+   "label": "1:21"
+  },
+  {
+   "start": 88.0,
+   "dur": 7.0,
+   "text": "But as with all motion, the passive forces of the universe work to slow that which is active, to bring darkness and disorder.",
+   "label": "1:28"
+  },
+  {
+   "start": 95.0,
+   "dur": 9.0,
+   "text": "If the core slows too much, if it all drifts too far and becomes too dark, recovery on your own is increasingly unlikely.",
+   "label": "1:35"
+  },
+  {
+   "start": 104.0,
+   "dur": 3.0,
+   "text": "So, how to prime the core, and keep it running during this journey.",
+   "label": "1:44"
+  },
+  {
+   "start": 107.0,
+   "dur": 5.0,
+   "text": "The mental and physical are halves of a whole, so accelerating one accelerates the other.",
+   "label": "1:47"
+  },
+  {
+   "start": 112.0,
+   "dur": 7.0,
+   "text": "Each adds to the total momentum, making additional pushing easier, priming the core, creating motion, making light and order.",
+   "label": "1:52"
+  },
+  {
+   "start": 119.0,
+   "dur": 8.0,
+   "text": "While you could start with either side, if the core is low, prime with the physical half. It has sturdier grips. The mental half,",
+   "label": "1:59"
+  },
+  {
+   "start": 127.0,
+   "dur": 6.0,
+   "text": "while vital for the higher operations of the ship, is a slipperier place to start. You are on your own.",
+   "label": "2:07"
+  },
+  {
+   "start": 133.0,
+   "dur": 9.0,
+   "text": "Your brain and how it thinks are all you have. And brains, when dangerously apathetic or agitated, usually can't just think themselves better.",
+   "label": "2:13"
+  },
+  {
+   "start": 142.0,
+   "dur": 9.0,
+   "text": "Brains are complicated messes, but physical activity is simple and brings brains back to baseline. When the ship is in trouble, prime with the physical.",
+   "label": "2:22"
+  },
+  {
+   "start": 151.0,
+   "dur": 2.0,
+   "text": "OK, now what?",
+   "label": "2:31"
+  },
+  {
+   "start": 153.0,
+   "dur": 8.0,
+   "text": "Back in the before time, you may not have noticed how much your physical environment determined what you did. The library helped you study. The office helped you work.",
+   "label": "2:33"
+  },
+  {
+   "start": 161.0,
+   "dur": 1.0,
+   "text": "The vacation helped you relax.",
+   "label": "2:41"
+  },
+  {
+   "start": 162.0,
+   "dur": 9.0,
+   "text": "The couch helped you… couch. Then, as now, getting yourself to the right physical space at the right time is a big part of the job of existing.",
+   "label": "2:42"
+  },
+  {
+   "start": 171.0,
+   "dur": 6.0,
+   "text": "Yet, here you are, in one all-room. Thus, the first task is to divide your physical space.",
+   "label": "2:51"
+  },
+  {
+   "start": 177.0,
+   "dur": 7.0,
+   "text": "No matter how small your vessel, there will be at least four sides to create four vital stations to operate the ship.",
+   "label": "2:57"
+  },
+  {
+   "start": 184.0,
+   "dur": 9.0,
+   "text": "The first is for exercise. Something… beyond the bare minimum to survive. So that priming the core is easier when you need to.",
+   "label": "3:04"
+  },
+  {
+   "start": 193.0,
+   "dur": 4.0,
+   "text": "Create this simplest station first. It doesn't need to be big. It doesn't need equipment to start.",
+   "label": "3:13"
+  },
+  {
+   "start": 197.0,
+   "dur": 7.0,
+   "text": "It just needs to be empty. Your communicator contains more than enough body weight exercises you can start today.",
+   "label": "3:17"
+  },
+  {
+   "start": 204.0,
+   "dur": 8.0,
+   "text": "From this point on, crossing this border is how you mentally and physically decide to do the exercise. Now, depending on the kind of person you are,",
+   "label": "3:24"
+  },
+  {
+   "start": 212.0,
+   "dur": 9.0,
+   "text": "exercise will feel like bitter medicine at first, speaking from deep experience here. But you are on a solo mission in space.",
+   "label": "3:32"
+  },
+  {
+   "start": 221.0,
+   "dur": 7.0,
+   "text": "The generator your life depends on requires physical effort to operate. Exercise is non-optional.",
+   "label": "3:41"
+  },
+  {
+   "start": 228.0,
+   "dur": 4.0,
+   "text": "While Spaceship You is isolated, there are resupplies available.",
+   "label": "3:48"
+  },
+  {
+   "start": 232.0,
+   "dur": 9.0,
+   "text": "A small amount of equipment, after decontamination, can make a big difference. If your ship is lucky enough to have access to a biosphere, be sure to use that as well.",
+   "label": "3:52"
+  },
+  {
+   "start": 241.0,
+   "dur": 6.0,
+   "text": "Your exercise station is a vital part of returning better than before, whatever else might happen on this journey.",
+   "label": "4:01"
+  },
+  {
+   "start": 247.0,
+   "dur": 8.0,
+   "text": "The next station to create is sleep. Unlike exercise, it's not simple to just lie down and one, two, three… [fingers snap] …sleep.",
+   "label": "4:07"
+  },
+  {
+   "start": 255.0,
+   "dur": 8.0,
+   "text": "So to help this process you create and respect, even sanctify, the sleep station boundaries as where you go to sleep only.",
+   "label": "4:15"
+  },
+  {
+   "start": 263.0,
+   "dur": 9.0,
+   "text": "If you use the sleep station to keep up with social media, or watch stuff, or eat, or all at once, you degrade the station. Degrade your ability to sleep.",
+   "label": "4:23"
+  },
+  {
+   "start": 272.0,
+   "dur": 7.0,
+   "text": "Degrade mission success. Maintaining hygiene out here is important. And the hygiene of the stations is part of that.",
+   "label": "4:32"
+  },
+  {
+   "start": 279.0,
+   "dur": 9.0,
+   "text": "With sleep hygiene often the most difficult. Even if you respect the area, your brain may chatter away, not cooperating. You can distract it with a sleepy novel.",
+   "label": "4:39"
+  },
+  {
+   "start": 288.0,
+   "dur": 7.0,
+   "text": "Or maybe a sleepy listen. But if it does not yield within thirty minutes, leave. Try again later.",
+   "label": "4:48"
+  },
+  {
+   "start": 295.0,
+   "dur": 6.0,
+   "text": "This is where you go to sleep, not to linger, worrying about how you can’t. It will be hard at first.",
+   "label": "4:55"
+  },
+  {
+   "start": 301.0,
+   "dur": 8.0,
+   "text": "But like exercise, the more you do only the sanctified activity within the sanctified borders, the more the sanctified station can help you",
+   "label": "5:01"
+  },
+  {
+   "start": 309.0,
+   "dur": 4.0,
+   "text": "accomplish what you want. And you must get a handle on sleep.",
+   "label": "5:09"
+  },
+  {
+   "start": 313.0,
+   "dur": 9.0,
+   "text": "Without the constraints of Earth, you will drift into a random sleep schedule. Which will make it harder to sleep. Which drains the core. Which makes everything else harder.",
+   "label": "5:13"
+  },
+  {
+   "start": 322.0,
+   "dur": 4.0,
+   "text": "Keep your sleep connected to Earth with an alarm for getting up. Again, bitter medicine.",
+   "label": "5:22"
+  },
+  {
+   "start": 326.0,
+   "dur": 8.0,
+   "text": "But, out here, you must create your own structure to accomplish the mission. And you can set the alarm for whatever feels right.",
+   "label": "5:26"
+  },
+  {
+   "start": 334.0,
+   "dur": 6.0,
+   "text": "It is the consistent waking time that matters. That acts as the psychological anchor point across the coming days.",
+   "label": "5:34"
+  },
+  {
+   "start": 340.0,
+   "dur": 8.0,
+   "text": "Your mission clock now has a start time, with sleep and exercise. But that leaves a lot of open hours. What to do?",
+   "label": "5:40"
+  },
+  {
+   "start": 348.0,
+   "dur": 6.0,
+   "text": "Well, you're probably watching this from your default station: couch, which comes pre-installed on all vessels.",
+   "label": "5:48"
+  },
+  {
+   "start": 354.0,
+   "dur": 8.0,
+   "text": "It's pretty comfy, and NetMeTube+ does have a tetra-trillion hours of streaming video, much of which is amazing.",
+   "label": "5:54"
+  },
+  {
+   "start": 362.0,
+   "dur": 3.0,
+   "text": "And you do have a lot of time.",
+   "label": "6:02"
+  },
+  {
+   "start": 365.0,
+   "dur": 10.0,
+   "text": "[with emphasis] But, but... You will, burn through the list of things you truly enjoy surprisingly fast. The stream of streaming looks infinite, but it isn't.",
+   "label": "6:05"
+  },
+  {
+   "start": 375.0,
+   "dur": 6.0,
+   "text": "And getting to the effective end of things worth watching is a mixed achievement get.",
+   "label": "6:15"
+  },
+  {
+   "start": 381.0,
+   "dur": 6.0,
+   "text": "You’ll then have stuff just on, half watching, slumping down, not really paying attention.",
+   "label": "6:21"
+  },
+  {
+   "start": 387.0,
+   "dur": 9.0,
+   "text": "Perhaps along with some games that can easily eat into the hours and hide the current state of the core. Such that you don’t notice until too late, you’ve started to drift.",
+   "label": "6:27"
+  },
+  {
+   "start": 396.0,
+   "dur": 6.0,
+   "text": "Couch contains twin dangers. This lapse into lethargy, along with the amping of anxiety.",
+   "label": "6:36"
+  },
+  {
+   "start": 402.0,
+   "dur": 10.0,
+   "text": "When things are bad on Earth it's natural to want to follow every development, every detail, which can descend into a self-irradiation with novel anxieties",
+   "label": "6:42"
+  },
+  {
+   "start": 412.0,
+   "dur": 7.0,
+   "text": "and angers over that which you can not affect. This unactionable agitation de-baselines the brain and drains the core.",
+   "label": "6:52"
+  },
+  {
+   "start": 419.0,
+   "dur": 8.0,
+   "text": "Look around you. This is your actionable environment. So, take action from couch. Tidy it and sanctify the boundaries of a new recreation station",
+   "label": "6:59"
+  },
+  {
+   "start": 427.0,
+   "dur": 10.0,
+   "text": "where you will engage with entertainment you enjoy, when actually giving it your full attention, or fun that’s really fun, or leisure where you feel better for having done it.",
+   "label": "7:07"
+  },
+  {
+   "start": 437.0,
+   "dur": 3.0,
+   "text": "This is also a good spot to have communicator coffee chats.",
+   "label": "7:17"
+  },
+  {
+   "start": 440.0,
+   "dur": 7.0,
+   "text": "Not quite the same as the real thing, but palliative and, others in their ships are more open to them than you might expect.",
+   "label": "7:20"
+  },
+  {
+   "start": 447.0,
+   "dur": 3.0,
+   "text": "When it's recreation time, see who is around.",
+   "label": "7:27"
+  },
+  {
+   "start": 450.0,
+   "dur": 10.0,
+   "text": "This station should be a refreshing place, but it does have a tendency to become a bit blah and spread out more than the others if left unchecked.",
+   "label": "7:30"
+  },
+  {
+   "start": 460.0,
+   "dur": 10.0,
+   "text": "So while with sleep, you want to schedule consistent time. with exercise you need to make sure you’re spending a minimum of time, with recreation keep an eye on the maximum and the quality of time.",
+   "label": "7:40"
+  },
+  {
+   "start": 470.0,
+   "dur": 6.0,
+   "text": "Now, taking action within your radius brings us to the final station: creation.",
+   "label": "7:50"
+  },
+  {
+   "start": 476.0,
+   "dur": 9.0,
+   "text": "Before discussing the inside of this border, recognize you’ve already done creation outside, creating the environment around yourself to be useful to yourself.",
+   "label": "7:56"
+  },
+  {
+   "start": 485.0,
+   "dur": 7.0,
+   "text": "Starting a feedback loop where you affect the environment positively and the environment positively affects you.",
+   "label": "8:05"
+  },
+  {
+   "start": 492.0,
+   "dur": 9.0,
+   "text": "So while creation station will have borders like the others, the ultimate scope of your potential creation is everything you have the power to affect, which includes yourself.",
+   "label": "8:12"
+  },
+  {
+   "start": 501.0,
+   "dur": 7.0,
+   "text": "It is here where, through work, you can create things humans value. Through study and research… knowledge. Through practice… skills.",
+   "label": "8:21"
+  },
+  {
+   "start": 508.0,
+   "dur": 8.0,
+   "text": "Depending on what your Earth work is, you might be able to continue that up here. If so, you’re remotely helping keep the wheels of the world turning",
+   "label": "8:28"
+  },
+  {
+   "start": 516.0,
+   "dur": 8.0,
+   "text": "by creating or doing what others value. If a student, continue learning and expanding and demonstrating your ability to accomplish what is required,",
+   "label": "8:36"
+  },
+  {
+   "start": 524.0,
+   "dur": 7.0,
+   "text": "creating, improving your future self. But if your work or studies can’t be done in isolation, you’re still going to create something.",
+   "label": "8:44"
+  },
+  {
+   "start": 531.0,
+   "dur": 7.0,
+   "text": "You have all the hours you need to pursue new skills to become better at something then you were before.",
+   "label": "8:51"
+  },
+  {
+   "start": 538.0,
+   "dur": 6.0,
+   "text": "Which is how this station keeps the mental half of the core in top shape. This station will be the most different depending",
+   "label": "8:58"
+  },
+  {
+   "start": 544.0,
+   "dur": 6.0,
+   "text": "on who you are and what you want to do or achieve. Crafts are creation. Coding is creation.",
+   "label": "9:04"
+  },
+  {
+   "start": 550.0,
+   "dur": 6.0,
+   "text": "So is cooking. This station is up to you, which can be a bit daunting. But one suggestion.",
+   "label": "9:10"
+  },
+  {
+   "start": 556.0,
+   "dur": 6.0,
+   "text": "In a funny way, this station is like sleep. One, two, three… [fingers snap] …work. Doesn’t work.",
+   "label": "9:16"
+  },
+  {
+   "start": 562.0,
+   "dur": 6.0,
+   "text": "So, just like sleep, keep this station especially hygienic. Clear of everything except what to focus on.",
+   "label": "9:22"
+  },
+  {
+   "start": 568.0,
+   "dur": 7.0,
+   "text": "Crossing the border only to create, not to consume. Do not watch NetMeTube+ here!",
+   "label": "9:28"
+  },
+  {
+   "start": 575.0,
+   "dur": 8.0,
+   "text": "You have a place for that. If you’re too tempted, get up and leave. That’s ok. It’s better to be honest and keep the borders strict.",
+   "label": "9:35"
+  },
+  {
+   "start": 583.0,
+   "dur": 9.0,
+   "text": "Don’t even consume food during creation. Go when you need that break. Return when you’re ready. Like with sleep, this doesn’t happen instantly.",
+   "label": "9:43"
+  },
+  {
+   "start": 592.0,
+   "dur": 7.0,
+   "text": "So allow yourself to be a bit bored at the start before slipping into it. So, these are the four stations of the ship.",
+   "label": "9:52"
+  },
+  {
+   "start": 599.0,
+   "dur": 9.0,
+   "text": "Make them feel like truly different spaces. Then as the only crew, maintain the stations, and the stations will maintain you.",
+   "label": "9:59"
+  },
+  {
+   "start": 608.0,
+   "dur": 12.0,
+   "text": "Each Spaceship You is different, and figuring out how to best run it over the course of the day, the week, or longer isn’t easy. At times you will fail and things will get worse.",
+   "label": "10:08"
+  },
+  {
+   "start": 620.0,
+   "dur": 1.0,
+   "text": "That happens.",
+   "label": "10:20"
+  },
+  {
+   "start": 621.0,
+   "dur": 8.0,
+   "text": "But there is no point in berating yourself. There is only one thing to do: keep the core spinning. Complete the mission.",
+   "label": "10:21"
+  },
+  {
+   "start": 629.0,
+   "dur": 4.0,
+   "text": "Come back better than before. See you on Earth, Captain.",
+   "label": "10:29"
+  },
+  {
+   "start": 633.0,
+   "dur": null,
+   "text": "[wistful ambient music fades slowly]",
+   "label": "10:33"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-09T02:46:31+00:00"
+}
