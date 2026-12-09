@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-09T15:13:00+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "when there's an elephant in the room, introduce them",
+   "t": 46.2,
+   "line": 5
+  },
+  {
+   "text": "I have experienced a deathbed conversion. I just bought a Macintosh",
+   "t": 170.5,
+   "line": 28
+  },
+  {
+   "text": "Randy Pausch, web journalist",
+   "t": 402.7,
+   "line": 62
+  },
+  {
+   "text": "we're gonna work on what those other 21 guys are doing",
+   "t": 578.2,
+   "line": 89
+  },
+  {
+   "text": "experience is what you get when you didn't get what you wanted",
+   "t": 698.5,
+   "line": 112
+  },
+  {
+   "text": "head fake or indirect learning",
+   "t": 712.9,
+   "line": 115
+  },
+  {
+   "text": "the brick walls are there for a reason",
+   "t": 1107.8,
+   "line": 177
+  },
+  {
+   "text": "Let's call him Dean Wormer",
+   "t": 1455.0,
+   "line": 239
+  },
+  {
+   "text": "Two rules: no shooting violence and no pornography",
+   "t": 2030.0,
+   "line": 341
+  },
+  {
+   "text": "the Dream Fulfillment Factory",
+   "t": 2744.6,
+   "line": 426
+  },
+  {
+   "text": "like, a really pissed off centaur",
+   "t": 3503.0,
+   "line": 557
+  },
+  {
+   "text": "you're a Tigger or you're an Eeyore",
+   "t": 3736.3,
+   "line": 593
+  }
+ ],
+ "cost": 0.05323,
+ "dropped": 4
+}
