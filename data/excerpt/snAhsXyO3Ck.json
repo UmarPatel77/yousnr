@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-09T02:46:55+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Alone, together",
+   "t": 22.9,
+   "line": 2
+  },
+  {
+   "text": "The core generator of Spaceship You is your health",
+   "t": 71.0,
+   "line": 10
+  },
+  {
+   "text": "if the core is low, prime with the physical",
+   "t": 121.5,
+   "line": 17
+  },
+  {
+   "text": "The couch helped you… couch",
+   "t": 162.0,
+   "line": 24
+  },
+  {
+   "text": "create and respect, even sanctify, the sleep station boundaries",
+   "t": 256.8,
+   "line": 37
+  },
+  {
+   "text": "couch, which comes pre-installed on all vessels",
+   "t": 351.4,
+   "line": 50
+  },
+  {
+   "text": "NetMeTube+ does have a tetra-trillion hours of streaming video",
+   "t": 355.6,
+   "line": 51
+  },
+  {
+   "text": "a self-irradiation with novel anxieties",
+   "t": 409.4,
+   "line": 58
+  },
+  {
+   "text": "This unactionable agitation de-baselines the brain",
+   "t": 414.8,
+   "line": 59
+  },
+  {
+   "text": "One, two, three… …work. Doesn’t work",
+   "t": 559.2,
+   "line": 79
+  },
+  {
+   "text": "Do not watch NetMeTube+ here!",
+   "t": 572.4,
+   "line": 81
+  },
+  {
+   "text": "maintain the stations, and the stations will maintain you",
+   "t": 603.8,
+   "line": 85
+  },
+  {
+   "text": "See you on Earth, Captain",
+   "t": 631.1,
+   "line": 89
+  }
+ ],
+ "cost": 0.01372,
+ "dropped": 0
+}
