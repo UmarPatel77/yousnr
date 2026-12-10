@@ -11,6 +11,7 @@ Settings (environment, or ~/.config/yousnr.env on a server):
   YOUSNR_EXCERPTS_PER_HOUR     how many the server makes an hour at most (new videos first), default 20
 """
 import datetime
+import difflib
 import json
 import os
 import re
@@ -296,7 +297,11 @@ def make(vid, quiet=False):
            "dropped": len(picks) - len(frags)}
     if not frags:
         out["failed"] = "no fragment matched the transcript word for word"
-    _write(EX_DIR / f"{vid}.json", json.dumps(out, ensure_ascii=False, indent=1))
+    with _lock:
+        _write(EX_DIR / f"{vid}.json", json.dumps(out, ensure_ascii=False, indent=1))
+        if follow(vid, lines):                   # a word check finished while Claude was picking: its words
+            out = result(vid) or out
+            frags = out.get("fragments") or frags
     if not quiet:
         print(f"  {vid}: " + (" … ".join(f["text"] for f in frags) or out["failed"])
               + f"   (${cost:.3f}; ${spent():.2f} of ${st['budget']:.2f} this month)")
@@ -337,6 +342,127 @@ def pin(vid, picks, by="hand"):
 def plain(vid):
     frags = ((result(vid) or {}).get("fragments")) or []
     return " … ".join(f["text"] for f in frags)
+
+
+# ---------------------------------------------------------------- following later word fixes
+_lock = threading.RLock()       # the excerpt file: Claude's new picks vs. a word check carrying old ones over
+
+
+def follow(vid, before=None, after=None):
+    """Keep the excerpt quoting the transcript as it reads now. Its words are copied out when it's made, and a
+    word check can change them later: a full re-transcription, a re-check with newer rules, or a check that
+    finishes while Claude is still picking. Each fragment that's no longer in the transcript word for word is
+    carried over to the new words: through `before` (the lines it was copied from) when known, else by the
+    closest match where it was. Same fragments, so hand-picked ones too; free, no new AI call.
+    after: the lines now (default: read the video's file). Returns [(old text, new text)] for the fragments
+    it changed (empty: nothing to do)."""
+    with _lock:
+        r = result(vid)
+        frags = (r or {}).get("fragments") or []
+        if not frags:
+            return []
+        if after is None:
+            try:
+                after = lines_of(json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8")))
+            except Exception:
+                return []
+        if not after:
+            return []
+        out, last_end, changed = [], None, []
+        for f in frags:
+            near = _pos_near(after, f)
+            loc = locate(f["text"], after, near)
+            if loc and loc[0][0] == near and _text_between(after, *loc) == f["text"]:
+                out.append(f)                    # still word for word where it was
+                last_end = loc[1]
+                continue
+            loc = (_carry(f, before, after) if before else None) or _closest(f["text"], after, near)
+            text = _text_between(after, *loc) if loc else ""
+            if not text or (last_end is not None and loc[0] <= last_end):
+                out.append(f)                    # can't place it (or it would run into the one before): as it was
+                continue
+            nf = dict(f, text=text, t=round(_time_of(after, loc[0]), 1), line=after[loc[0][0]][0])
+            if nf != f:
+                changed.append((f["text"], text))
+            out.append(nf)
+            last_end = loc[1]
+        if changed:
+            _write(EX_DIR / f"{vid}.json", json.dumps(dict(r, fragments=out, followed=_now()), ensure_ascii=False, indent=1))
+        return changed
+
+
+def _flat(lines):
+    """Every word as (line position, word position, normalised word), skipping bare punctuation (as locate())."""
+    out = []
+    for li, (*_, t) in enumerate(lines):
+        for wi, w in enumerate(t.split()):
+            n = _norm(w)
+            if n:
+                out.append((li, wi, n))
+    return out
+
+
+def _pos_near(lines, f):
+    """Where fragment f starts, as a position in `lines`: its line if that's still there, else by its time."""
+    seg, t, best = f.get("line"), float(f.get("t") or 0), 0
+    for n, (s, start, *_) in enumerate(lines):
+        if s == seg:
+            return n
+        if start <= t:
+            best = n
+    return best
+
+
+def _carry(f, before, after):
+    """Fragment f's span in `after`, through `before`: the words it covered there, lined up with what the same
+    lines (and one or two either side, as a fix can move a word across a line break) say now."""
+    loc = locate(f["text"], before, _pos_near(before, f))
+    if not loc:
+        return None
+    lo, hi = before[loc[0][0]][0] - 2, before[loc[1][0]][0] + 2          # segment numbers: the same in both
+    a = [x for x in _flat(before) if lo <= before[x[0]][0] <= hi]
+    b = [x for x in _flat(after) if lo <= after[x[0]][0] <= hi]
+    i0 = next((k for k, x in enumerate(a) if x[:2] == loc[0]), None)
+    i1 = next((k for k, x in enumerate(a) if x[:2] == loc[1]), None)
+    if not b or i0 is None or i1 is None:
+        return None
+    ops =difflib.SequenceMatcher(None, [x[2] for x in a], [x[2] for x in b], autojunk=False).get_opcodes()
+
+    def to_after(i, start):
+        for tag, a0, a1, b0, b1 in ops:
+            if a0 <= i < a1:
+                if tag == "equal" or a1 - a0 == b1 - b0:      # the same word, or one of a word-for-word swap
+                    return b0 + (i - a0)
+                if b0 == b1:                                  # taken out: the next word on, or the one before
+                    return b0 if start else b0 - 1
+                return b0 if start else b1 - 1                # replaced: all of what replaced it
+        return None
+
+    j0, j1 = to_after(i0, True), to_after(i1, False)
+    if j0 is None or j1 is None or not 0 <= j0 <= j1 < len(b):
+        return None
+    return b[j0][:2], b[j1][:2]
+
+
+def _closest(text, lines, near, reach=3):
+    """The stretch within `reach` lines of `near` that reads most like `text` (most words in common, in order),
+    for a fragment whose old lines aren't known. None if nothing comes close (under half its words)."""
+    want = [w for w in (_norm(x) for x in text.split()) if w]
+    flat = [x for x in _flat(lines) if abs(x[0] - near) <= reach]
+    best = None
+    for s in range(len(flat)):
+        for n in range(max(1, len(want) - 2), len(want) + 3):
+            if s + n > len(flat):
+                break
+            got = [x[2] for x in flat[s:s + n]]
+            same = max(sum(x == y for x, y in zip(want, got)), sum(x == y for x, y in zip(want[::-1], got[::-1])))
+            score = (difflib.SequenceMatcher(None, want, got, autojunk=False).ratio(), same,
+                     -abs(flat[s][0] - near), -abs(n - len(want)))
+            if best is None or score > best[0]:
+                best = (score, s, s + n - 1)
+    if not want or best is None or best[0][0] < 0.5:
+        return None
+    return flat[best[1]][:2], flat[best[2]][:2]
 
 
 class Excerpter:
