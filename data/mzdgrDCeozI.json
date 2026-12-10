@@ -3607,5 +3607,537 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-10T16:26:29+00:00"
+ "added": "2026-12-10T16:26:29+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-10T11:26:30",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 871.6,
+  "usd": 0.0629,
+  "version": 3,
+  "flagged": [
+   [
+    "0:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:16",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:37",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "9:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:08",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "13:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:36",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "19:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:18",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "20:28",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "20:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:45",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "22:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:01",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:23",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "28:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:39",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "29:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:47",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "31:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "37:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "40:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "42:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:20",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "43:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:16",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "46:31",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "47:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "52:51",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "53:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:49",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "56:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "56:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "59:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:02:46",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:04:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:04:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:04:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:04:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:05:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:05:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:26",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:07:53",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:10",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:09:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:09:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:13:33",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:15:14",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

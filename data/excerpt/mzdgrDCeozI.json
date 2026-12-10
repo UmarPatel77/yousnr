@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-10T16:27:15+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the unified field",
+   "t": 345.2,
+   "line": 46
+  },
+  {
+   "text": "You can print that on a t-shirt",
+   "t": 352.3,
+   "line": 47
+  },
+  {
+   "text": "the antelope with a limp",
+   "t": 533.9,
+   "line": 70
+  },
+  {
+   "text": "poof, a Lambo appears in their driveway",
+   "t": 2140.0,
+   "line": 276
+  },
+  {
+   "text": "They bought, they've sold, and they've waited",
+   "t": 2279.3,
+   "line": 294
+  },
+  {
+   "text": "super super smart guys cosplaying at finance",
+   "t": 2420.5,
+   "line": 312
+  },
+  {
+   "text": "excitement is wildly overbid in finance",
+   "t": 2875.2,
+   "line": 369
+  },
+  {
+   "text": "taking deterministic phenomenon and pretending they're random",
+   "t": 3063.9,
+   "line": 395
+  },
+  {
+   "text": "the gamma trap",
+   "t": 3314.9,
+   "line": 428
+  },
+  {
+   "text": "guys from the trailer park",
+   "t": 3704.1,
+   "line": 475
+  },
+  {
+   "text": "dollar cost averaging was a sound riskmanagement strategy for a hedge fund",
+   "t": 4124.4,
+   "line": 531
+  },
+  {
+   "text": "Evidence audited, externally audited, multi-year returns",
+   "t": 4452.8,
+   "line": 572
+  }
+ ],
+ "cost": 0.05152,
+ "dropped": 3
+}
