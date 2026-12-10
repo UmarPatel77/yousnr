@@ -1,0 +1,3611 @@
+{
+ "id": "mzdgrDCeozI",
+ "title": "Ex-Tudor Quant PM: “There Hasn't Been a New Idea in Trading for 15 Years”",
+ "channel": "Odds on Open",
+ "published": "20260430",
+ "description": "In this episode of Odds on Open, we go deep into the mechanics of edge, credibility, and the structural evolution of the hedge fund industry. Host Ethan sits down with Tom Costello, a veteran Quant PM formerly of Tudor Investment Corp and Moore Capital, to deconstruct what separates the top-tier \"pod shops\" from the bottom 40% of funds that fail to preserve capital.\n\nTom challenges the common perception of market randomness, arguing instead for a deterministic view of market structure where alpha is captured by modeling participant incentives rather than just price action. We discuss the \"Unified Field Theory of Finance,\" the operational reality of running a billion-dollar book, and why the most dangerous trap for a PM is the \"gamma trap\"—trading steady returns for catastrophic tail risk.\n\n00:00 Intro\n01:18 Building institutional credibility for early-stage managers\n03:01 The Pareto distribution of hedge fund returns\n04:25 Applying the Unified Field Theory of Finance to fair value\n08:14 Trading against human incentives in a deterministic market\n13:54 Why allocators don’t steal alpha from prospective PMs\n18:26 Organizational advantages and risk management in pod shops\n25:16 Evaluating career edge in quantitative finance for 2026\n30:48 Paul Tudor Jones and the art of game selection\n33:42 Analyzing the economic viability of starting a new fund\n35:16 Identifying common retail pitfalls: Mean reversion and arbitrage\n38:55 Why there hasn't been a new trading idea in 15 years\n43:22 Case study: Building NLP systems and managing strategy decay\n50:33 Managing tail risk: Physics vs. deterministic financial distributions\n55:33 Identifying the gamma trap in short-volatility strategies\n59:10 Career pathing for PMs after a fund blow-up\n1:07:53 SBF and FTX: Credibility vs. the \"Founder-Genius\" archetype\n1:13:44 Establishing proof-of-concept through audited multi-year returns",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Intro"
+  },
+  {
+   "start": 79,
+   "title": "Chapter 2: Building institutional credibility for early-stage managers"
+  },
+  {
+   "start": 187,
+   "title": "Chapter 3: The Pareto distribution of hedge fund returns"
+  },
+  {
+   "start": 265,
+   "title": "Chapter 4: Applying the Unified Field Theory of Finance to fair value"
+  },
+  {
+   "start": 494,
+   "title": "Chapter 5: Trading against human incentives in a deterministic market"
+  },
+  {
+   "start": 842,
+   "title": "Chapter 6: Why allocators don’t steal alpha from prospective PMs"
+  },
+  {
+   "start": 1106,
+   "title": "Chapter 7: Organizational advantages and risk management in pod shops"
+  },
+  {
+   "start": 1520,
+   "title": "Chapter 8: Evaluating career edge in quantitative finance for 2026"
+  },
+  {
+   "start": 1851,
+   "title": "Chapter 9: Paul Tudor Jones and the art of game selection"
+  },
+  {
+   "start": 2029,
+   "title": "Chapter 10: Analyzing the economic viability of starting a new fund"
+  },
+  {
+   "start": 2116,
+   "title": "Chapter 11: Identifying common retail pitfalls: Mean reversion and arbitrage"
+  },
+  {
+   "start": 2342,
+   "title": "Chapter 12: Why there hasn't been a new trading idea in 15 years"
+  },
+  {
+   "start": 2612,
+   "title": "Chapter 13: Case study: Building NLP systems and managing strategy decay"
+  },
+  {
+   "start": 3036,
+   "title": "Chapter 14: Managing tail risk: Physics vs. deterministic financial distributions"
+  },
+  {
+   "start": 3340,
+   "title": "Chapter 15: Identifying the gamma trap in short-volatility strategies"
+  },
+  {
+   "start": 3557,
+   "title": "Chapter 16: Career pathing for PMs after a fund blow-up"
+  },
+  {
+   "start": 4073,
+   "title": "Chapter 17: SBF and FTX: Credibility vs. the \"Founder-Genius\" archetype"
+  },
+  {
+   "start": 4430,
+   "title": "Chapter 18: Establishing proof-of-concept through audited multi-year returns"
+  }
+ ],
+ "duration": 4559,
+ "category": "Autos & Vehicles",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/mzdgrDCeozI/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjyncvPBg==|48#27#100#10#10#0#default#rs$AOn4CLBSjZuo4GXm7D1Kr9v-TwNwoh2agw|80#45#457#10#10#10000#M$M#rs$AOn4CLCP4RsaCV-81KzAZ8YXXny-1jvCpA|160#90#457#5#5#10000#M$M#rs$AOn4CLDLso9_f6-6kYPVL4xJ2Kk6cjHpUA|320#180#457#3#3#10000#M$M#rs$AOn4CLBikKVtzyuYt8wiXAo0hMjccKXbtw",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 5.12,
+   "text": "everybody in quantitative finance is a genius. That doesn't make you special. It makes you just like everybody else.",
+   "label": "0:00"
+  },
+  {
+   "start": 5.2,
+   "dur": 8.8,
+   "text": "One of the things I love most about the hedge fund industry is how unfailingly honest it is. In order to succeed, you're going to go to the same 2,000",
+   "label": "0:05"
+  },
+  {
+   "start": 14.0,
+   "dur": 7.92,
+   "text": "institutional clients that buy into hedge funds. They know exactly what you're doing. They know how you're doing it. They can deconstruct your portfolio without knowing anything except the",
+   "label": "0:14"
+  },
+  {
+   "start": 21.92,
+   "dur": 7.84,
+   "text": "results. If you show me what your results are, I can deconstruct absolutely everything you do. Even the best strategies lose money 40% of the",
+   "label": "0:21"
+  },
+  {
+   "start": 29.76,
+   "dur": 8.639,
+   "text": "time. You can lose money in operational ways. So long as you're honest [music] about it, generally speaking, people will forgive you, but lie about your returns. Not only should I not invest",
+   "label": "0:29"
+  },
+  {
+   "start": 38.399,
+   "dur": 8.721,
+   "text": "with you, I better call my friends who are allocators and make sure they don't either. Every idea you come up with as a second year analyst, third year analyst, fifth year analyst has been thought of a",
+   "label": "0:38"
+  },
+  {
+   "start": 47.12,
+   "dur": 8.72,
+   "text": "hundred times by somebody else. I haven't seen a real new idea in trading in at least 15 years. I have a good friend who's an investment banker and he",
+   "label": "0:47"
+  },
+  {
+   "start": 55.84,
+   "dur": 8.0,
+   "text": "says that if he had to do all over again, [music] he would do something completely different. The money is great, but there's a lot of easier ways to get the money. Comparing what a",
+   "label": "0:55"
+  },
+  {
+   "start": 63.84,
+   "dur": 8.56,
+   "text": "retail trader does to what a quantitative hedge fund does is like comparing driving a bus on the New Jersey Turnpike with winning a Formula 1 race. If you want to get into trading",
+   "label": "1:03"
+  },
+  {
+   "start": 72.4,
+   "dur": 5.12,
+   "text": "for the excitement, don't do it for a living.",
+   "label": "1:12"
+  },
+  {
+   "start": 77.52,
+   "dur": 2.4,
+   "text": "Tom, thank you so much for coming on the pod.",
+   "label": "1:17"
+  },
+  {
+   "start": 79.92,
+   "dur": 4.08,
+   "text": "Ethan, my very great pleasure. I've been looking forward to this.",
+   "label": "1:19"
+  },
+  {
+   "start": 84.0,
+   "dur": 3.759,
+   "text": "What is the number one goal of a hedge fund manager?",
+   "label": "1:24"
+  },
+  {
+   "start": 87.759,
+   "dur": 8.161,
+   "text": "So the the number one goal of a hedge fund manager is to be successful. In order to be successful, there's a a number of",
+   "label": "1:27"
+  },
+  {
+   "start": 95.92,
+   "dur": 8.0,
+   "text": "things that you need to do that most hedge fund managers don't do. Um the very first priority in my mind is has",
+   "label": "1:35"
+  },
+  {
+   "start": 103.92,
+   "dur": 7.28,
+   "text": "always been uh to establish cred enough credibility so that when you go to the typical hedge fund investor which is",
+   "label": "1:43"
+  },
+  {
+   "start": 111.2,
+   "dur": 7.44,
+   "text": "going to be an institutional financial manager that you can provide a story that they are that first of all that",
+   "label": "1:51"
+  },
+  {
+   "start": 118.64,
+   "dur": 7.119,
+   "text": "they believe that's truthful that can be backed up with data. But the goal is to establish enough credibility so that",
+   "label": "1:58"
+  },
+  {
+   "start": 125.759,
+   "dur": 8.641,
+   "text": "when you say things they believe it and they will then invest in your fund which is apart from turning a profit garnering",
+   "label": "2:05"
+  },
+  {
+   "start": 134.4,
+   "dur": 5.12,
+   "text": "investment is by far the hardest thing a hedge fund manager does.",
+   "label": "2:14"
+  },
+  {
+   "start": 139.52,
+   "dur": 6.719,
+   "text": "So how do the early stage managers get to the point of credibility? It sounds like you know you don't have the talent.",
+   "label": "2:19"
+  },
+  {
+   "start": 146.239,
+   "dur": 2.801,
+   "text": "Well it's hard to garner the talent.",
+   "label": "2:26"
+  },
+  {
+   "start": 149.04,
+   "dur": 6.559,
+   "text": "it's hard to get the capital as well um given that you need to raise from the allocators. How does that work?",
+   "label": "2:29"
+  },
+  {
+   "start": 155.599,
+   "dur": 8.241,
+   "text": "Well, uh there are some metrics. The everybody starts with friends and family money pretty much unless you've come from a big bank and you're being",
+   "label": "2:35"
+  },
+  {
+   "start": 163.84,
+   "dur": 8.56,
+   "text": "sponsored by someone internally or one of your big customers or something, you're starting out with a a large pool of capital. Um but if you're starting on",
+   "label": "2:43"
+  },
+  {
+   "start": 172.4,
+   "dur": 7.52,
+   "text": "your own, if you're coming up from nothing, then you're probably going to start with friends and family money. Uh",
+   "label": "2:52"
+  },
+  {
+   "start": 179.92,
+   "dur": 7.92,
+   "text": "to put some context to this um people talk about the hedge fund industry and the hedge fund that that's too broad in",
+   "label": "2:59"
+  },
+  {
+   "start": 187.84,
+   "dur": 9.039,
+   "text": "my mind. When I say the hedge fund industry I'm talking about hedge fund returns are PTO distributed so it's like a chart of wealth right Elon's up there",
+   "label": "3:07"
+  },
+  {
+   "start": 196.879,
+   "dur": 8.481,
+   "text": "at the top and then a bunch of other billionaires and and it gets flat pretty quickly in the hedge fund industry. that PTO distribution right around the 40%",
+   "label": "3:16"
+  },
+  {
+   "start": 205.36,
+   "dur": 7.2,
+   "text": "mark, you know, 60% profitable. The bottom 40% of hedge funds lose money every year.",
+   "label": "3:25"
+  },
+  {
+   "start": 212.56,
+   "dur": 6.16,
+   "text": "So, and 25% the the bottom 25% will go out of business and be replaced by",
+   "label": "3:32"
+  },
+  {
+   "start": 218.72,
+   "dur": 7.519,
+   "text": "another 25% pretty much every year. So, that 40% at the bottom, there's nothing",
+   "label": "3:38"
+  },
+  {
+   "start": 226.239,
+   "dur": 7.681,
+   "text": "we can do to help them, frankly, because they're asking the wrong questions. AI is not going to help them. machine learning is not going to there's no",
+   "label": "3:46"
+  },
+  {
+   "start": 233.92,
+   "dur": 7.679,
+   "text": "tools that they can learn. They they misunderstand the markets in a fundamental way and they can't really be saved. What the rest of the industry",
+   "label": "3:53"
+  },
+  {
+   "start": 241.599,
+   "dur": 8.161,
+   "text": "thinks about is what I focused on and [clears throat] trying to explain that to the bottom 40% or at least maybe some",
+   "label": "4:01"
+  },
+  {
+   "start": 249.76,
+   "dur": 8.719,
+   "text": "of the guys in the middle that are thinking about what markets really are and can see their way to finding more money. What are some of the things that",
+   "label": "4:09"
+  },
+  {
+   "start": 258.479,
+   "dur": 6.641,
+   "text": "the 40% the bottom 40% what do they miss that the other 60% get?",
+   "label": "4:18"
+  },
+  {
+   "start": 265.12,
+   "dur": 7.359,
+   "text": "That's a that's a a big list. Um first and foremost I think they they miss they have a fundamental misunderstanding of",
+   "label": "4:25"
+  },
+  {
+   "start": 272.479,
+   "dur": 8.401,
+   "text": "what a market is. A market is uh it's a barometer right. So it is a it is a tool",
+   "label": "4:32"
+  },
+  {
+   "start": 280.88,
+   "dur": 7.44,
+   "text": "for processing information in the wider world. something happens in the straight of four moves, you learn about that, you",
+   "label": "4:40"
+  },
+  {
+   "start": 288.32,
+   "dur": 6.0,
+   "text": "figure out its impact on various equities, and those assets all get repriced to include that information.",
+   "label": "4:48"
+  },
+  {
+   "start": 294.32,
+   "dur": 8.64,
+   "text": "The guys on the bottom don't really think about that. They don't think about alpha as being the thing that's left over after you hedge away everything else. They don't think about capital",
+   "label": "4:54"
+  },
+  {
+   "start": 302.96,
+   "dur": 9.76,
+   "text": "preservation at all. In fact, most of them don't even think about risk management. They think there's a good time to be high risk and a good time to be low risk. And that's market timing.",
+   "label": "5:02"
+  },
+  {
+   "start": 312.72,
+   "dur": 8.8,
+   "text": "that doesn't work for anybody. So, um, what they're trying to do is treat the markets like a casino. They want to buy",
+   "label": "5:12"
+  },
+  {
+   "start": 321.52,
+   "dur": 8.16,
+   "text": "a lottery ticket or they want to find some trick that is right all the time like selling options premium which looks",
+   "label": "5:21"
+  },
+  {
+   "start": 329.68,
+   "dur": 8.64,
+   "text": "like it's right all the time until it isn't and then you lose, you know, money overall. And they don't really think about the the larger structure of the",
+   "label": "5:29"
+  },
+  {
+   "start": 338.32,
+   "dur": 8.159,
+   "text": "market in the top tier. That's all anybody thinks about, right? the the uh the watch word the the unified field",
+   "label": "5:38"
+  },
+  {
+   "start": 346.479,
+   "dur": 9.041,
+   "text": "theory of finance for the top portion is all the finances of probability of discounted cash flows. You can print that on a t-shirt but that's it. That's",
+   "label": "5:46"
+  },
+  {
+   "start": 355.52,
+   "dur": 8.959,
+   "text": "how you come up with fair value for absolutely any asset. There's a future cash flow or there's a probability of a future cash flow discounted to today.",
+   "label": "5:55"
+  },
+  {
+   "start": 364.479,
+   "dur": 9.44,
+   "text": "That's what the value is right now. We can disagree about when the cash flows occur or what the probability is or what the amount is. There's all sorts of differing models for determining that.",
+   "label": "6:04"
+  },
+  {
+   "start": 373.919,
+   "dur": 9.84,
+   "text": "But once you do that, you calculate fair value. And if current price is above it, you sell it. And if current price is below it, you buy it. And that's it.",
+   "label": "6:13"
+  },
+  {
+   "start": 383.759,
+   "dur": 8.0,
+   "text": "That's all they do in that top 20%. They do it over different time horizons and with various efficiencies. So there's a",
+   "label": "6:23"
+  },
+  {
+   "start": 391.759,
+   "dur": 8.88,
+   "text": "a breath of performance. But um but that's the story. And that I think is the thing that the bottom 40% miss. If",
+   "label": "6:31"
+  },
+  {
+   "start": 400.639,
+   "dur": 8.801,
+   "text": "you look at crypto is a great example because there's so many geniuses in the field but nobody knows anything about finance.",
+   "label": "6:40"
+  },
+  {
+   "start": 409.44,
+   "dur": 8.4,
+   "text": "So you've got a get a kid from Caltech who knows he's a much better mathematician than me. Uh and he builds a high frequency system but he doesn't",
+   "label": "6:49"
+  },
+  {
+   "start": 417.84,
+   "dur": 8.799,
+   "text": "know that a high frequency marketmaking system has a short volatility bias. It's basically a mean reversion system right that's betting that everything goes back",
+   "label": "6:57"
+  },
+  {
+   "start": 426.639,
+   "dur": 8.241,
+   "text": "to normal. So when volatility spikes, he takes a loss. That happened to roughly 50% of the market makers in crypto on",
+   "label": "7:06"
+  },
+  {
+   "start": 434.88,
+   "dur": 7.36,
+   "text": "1010 this last year. So they're just not thinking about it in the right way. It's not that they're not smart enough to do",
+   "label": "7:14"
+  },
+  {
+   "start": 442.24,
+   "dur": 5.92,
+   "text": "it. Of course they are. In fact, everybody in quantitative finance is a genius. That doesn't make you special.",
+   "label": "7:22"
+  },
+  {
+   "start": 448.16,
+   "dur": 7.36,
+   "text": "That makes you just like everybody else, right? But what they know in finance is the kind of thing that I've been learning for the",
+   "label": "7:28"
+  },
+  {
+   "start": 455.52,
+   "dur": 7.679,
+   "text": "last 35 years. Uh it's that it it is not a random number generator. It's a deterministic system where everybody is",
+   "label": "7:35"
+  },
+  {
+   "start": 463.199,
+   "dur": 8.321,
+   "text": "trying to outsmart everybody else. And you need to appreciate that every inefficiency in the market is directly related to somebody else thinking",
+   "label": "7:43"
+  },
+  {
+   "start": 471.52,
+   "dur": 8.799,
+   "text": "they're going to do better than you by doing it. That's it. That's the real nut to crack. That's what quantitative finance is really about is understanding",
+   "label": "7:51"
+  },
+  {
+   "start": 480.319,
+   "dur": 8.16,
+   "text": "their incentives, estimating them, modeling them, and producing a profit because you're able to successfully predict their behavior. That's the real",
+   "label": "8:00"
+  },
+  {
+   "start": 488.479,
+   "dur": 5.761,
+   "text": "trick. The rest is just, you know, math's kind of math.",
+   "label": "8:08"
+  },
+  {
+   "start": 494.24,
+   "dur": 8.16,
+   "text": "When people think about markets in the correct way, what are the ways in which that manifests it manifests itself? How does",
+   "label": "8:14"
+  },
+  {
+   "start": 502.4,
+   "dur": 9.04,
+   "text": "that present itself in say organizational structure? you know what are what are the results of thinking about the market in as a deterministic",
+   "label": "8:22"
+  },
+  {
+   "start": 511.44,
+   "dur": 3.68,
+   "text": "system where participants are trying to outsmart one another.",
+   "label": "8:31"
+  },
+  {
+   "start": 515.12,
+   "dur": 6.96,
+   "text": "Okay. So uh one one way you can think about what a successful hedge fund does",
+   "label": "8:35"
+  },
+  {
+   "start": 522.08,
+   "dur": 7.199,
+   "text": "versus an unsuccessful one is that a successful hedge fund makes money when other people make mistakes.",
+   "label": "8:42"
+  },
+  {
+   "start": 529.279,
+   "dur": 9.12,
+   "text": "Um so that's basically what they're looking for, right? They're looking for the antelope with a limp. They're they're trying to find the person who's",
+   "label": "8:49"
+  },
+  {
+   "start": 538.399,
+   "dur": 8.56,
+   "text": "doing something that's obviously incorrect. Say that last buyer at the top of a trend, right? You know, a trend's going to go, you know, it's also",
+   "label": "8:58"
+  },
+  {
+   "start": 546.959,
+   "dur": 7.201,
+   "text": "going to stop. That last guy, if you can figure out when he's in via some method other than just looking at the trend,",
+   "label": "9:06"
+  },
+  {
+   "start": 554.16,
+   "dur": 8.239,
+   "text": "that's going to be an opportunity to garner profit because you're not actually looking at, you know, a number of standard deviations or whatever. or",
+   "label": "9:14"
+  },
+  {
+   "start": 562.399,
+   "dur": 7.201,
+   "text": "maybe that's a part of your calculation, but what you're actually looking at is a specific decision making that's",
+   "label": "9:22"
+  },
+  {
+   "start": 569.6,
+   "dur": 8.08,
+   "text": "occurring in the in the head of that person. And one of the things I've always thought was that um AI, you know,",
+   "label": "9:29"
+  },
+  {
+   "start": 577.68,
+   "dur": 9.52,
+   "text": "even if they do come up with a AGI, it's never going to do materially better in the markets than the cumulative results of the hedge fund industry right now.",
+   "label": "9:37"
+  },
+  {
+   "start": 587.2,
+   "dur": 7.84,
+   "text": "And that's because we're already capturing all the alpha that's readily capturable. The thing we would need to do better than that is we'd need to be",
+   "label": "9:47"
+  },
+  {
+   "start": 595.04,
+   "dur": 7.44,
+   "text": "able to know what people are actually deciding and when. How new information changes people's minds. If that if we",
+   "label": "9:55"
+  },
+  {
+   "start": 602.48,
+   "dur": 6.799,
+   "text": "could find a way to obtain that information in a timely fashion, we could predict every blip of the market.",
+   "label": "10:02"
+  },
+  {
+   "start": 609.279,
+   "dur": 10.8,
+   "text": "And maybe that's part of the trick too is you need to appreciate that the people you think are manipulating the market are not manipulating the market. They're trying to turn a profit.",
+   "label": "10:09"
+  },
+  {
+   "start": 620.079,
+   "dur": 7.681,
+   "text": "Right? Now, sometimes they will uh be aggressive on the buy side or the sell side when you wouldn't be. But that",
+   "label": "10:20"
+  },
+  {
+   "start": 627.76,
+   "dur": 7.759,
+   "text": "doesn't mean they're manipulating the market. That means that's the side they think should they should be on to optimize their P&L.",
+   "label": "10:27"
+  },
+  {
+   "start": 635.519,
+   "dur": 7.281,
+   "text": "And you know in the in the bottom 40% uh they just don't think of it in those",
+   "label": "10:35"
+  },
+  {
+   "start": 642.8,
+   "dur": 9.68,
+   "text": "terms. They think uh there's there's one right side to you know it's time to buy Nvidia. They buy it. There's no reason",
+   "label": "10:42"
+  },
+  {
+   "start": 652.48,
+   "dur": 8.64,
+   "text": "anybody would sell it because this is the right moment to buy. They think uh you know I'm correct. Everyone else is incorrect. Because they're incorrect and",
+   "label": "10:52"
+  },
+  {
+   "start": 661.12,
+   "dur": 8.88,
+   "text": "doing things that are opposed to my interests. they must be lying or manipulating or cheating or you know that's not how it works. There's way too",
+   "label": "11:01"
+  },
+  {
+   "start": 670.0,
+   "dur": 8.24,
+   "text": "much competition in the in the traditional capital markets for any of that sort of thing to occur.",
+   "label": "11:10"
+  },
+  {
+   "start": 678.24,
+   "dur": 4.24,
+   "text": "I I want to leave room there for there's tail events. There's always tail events.",
+   "label": "11:18"
+  },
+  {
+   "start": 682.48,
+   "dur": 7.359,
+   "text": "some somebody will be busted for insider trading or you know one of the market making firms will pay a fine for front",
+   "label": "11:22"
+  },
+  {
+   "start": 689.839,
+   "dur": 8.961,
+   "text": "running or there's there's always a small amount of uh mayhem at the edges but it's very very unusual given how",
+   "label": "11:29"
+  },
+  {
+   "start": 698.8,
+   "dur": 6.479,
+   "text": "potentially profitable it would be generally speaking uh one of the things I love most about the hedge fund",
+   "label": "11:38"
+  },
+  {
+   "start": 705.279,
+   "dur": 6.881,
+   "text": "industry is how unfailingly honest it is sort of the opposite impression the media gives you",
+   "label": "11:45"
+  },
+  {
+   "start": 712.16,
+   "dur": 8.48,
+   "text": "But in order to succeed, you're going to go to the same 500 or 2,000 institutional clients that buy into",
+   "label": "11:52"
+  },
+  {
+   "start": 720.64,
+   "dur": 7.36,
+   "text": "hedge funds. They know exactly what you're doing. They know how you're doing it. They can deconstruct your portfolio without knowing anything except the",
+   "label": "12:00"
+  },
+  {
+   "start": 728.0,
+   "dur": 8.48,
+   "text": "results. These uh markets are known. I can figure out what the variance was for IBM yesterday or three months ago or 30",
+   "label": "12:08"
+  },
+  {
+   "start": 736.48,
+   "dur": 8.24,
+   "text": "years ago in a blink of an eye. So, if you show me what your results are and tell me just generally speaking what you're doing and what your general",
+   "label": "12:16"
+  },
+  {
+   "start": 744.72,
+   "dur": 7.2,
+   "text": "holding period is, I can deconstruct absolutely everything you do. Which means that every story I tell to a",
+   "label": "12:24"
+  },
+  {
+   "start": 751.92,
+   "dur": 4.0,
+   "text": "potential investor needs to be the truth.",
+   "label": "12:31"
+  },
+  {
+   "start": 755.92,
+   "dur": 9.52,
+   "text": "That is the critical success point. If you're viewed as being dishonest in any way, you're never going to succeed in the hedge fund industry.",
+   "label": "12:35"
+  },
+  {
+   "start": 765.44,
+   "dur": 4.56,
+   "text": "Tell those investors the truth. You can make mistakes. People make mistakes.",
+   "label": "12:45"
+  },
+  {
+   "start": 770.0,
+   "dur": 6.56,
+   "text": "Even the best strategies lose money, you know, 60% of the time or excuse me, 40%",
+   "label": "12:50"
+  },
+  {
+   "start": 776.56,
+   "dur": 4.719,
+   "text": "of the time, maybe 45% of the time potentially.",
+   "label": "12:56"
+  },
+  {
+   "start": 781.279,
+   "dur": 8.161,
+   "text": "That's not the kind of thing that's a problem. Everybody expects you to lose money sometimes. If you don't lose money sometimes, it's indicative of a problem.",
+   "label": "13:01"
+  },
+  {
+   "start": 789.44,
+   "dur": 7.92,
+   "text": "You can even make a mistake, big operational mistake, a problem with a bank, something. You can lose money in operational ways. So long as you're",
+   "label": "13:09"
+  },
+  {
+   "start": 797.36,
+   "dur": 9.039,
+   "text": "honest about it, generally speaking, people will forgive you. But lie about your returns. Say that you produce your returns without being short gamma while",
+   "label": "13:17"
+  },
+  {
+   "start": 806.399,
+   "dur": 4.401,
+   "text": "producing a a return distribution that looks short gamma.",
+   "label": "13:26"
+  },
+  {
+   "start": 810.8,
+   "dur": 8.08,
+   "text": "Either you don't know what you're talking about, which means I shouldn't invest with you, or you're being dishonest about it, which means not only should I not invest with you, I better",
+   "label": "13:30"
+  },
+  {
+   "start": 818.88,
+   "dur": 7.84,
+   "text": "call my friends who are allocators and make sure they don't either. and I because I know they'll thank me for doing so. So, it's extremely honest in",
+   "label": "13:38"
+  },
+  {
+   "start": 826.72,
+   "dur": 6.96,
+   "text": "my opinion, the most honest end of the financial industry. Marktomarket accounting is what does that to us?",
+   "label": "13:46"
+  },
+  {
+   "start": 833.68,
+   "dur": 8.959,
+   "text": "Let's say I'm a hedge fund manager starting out and I'm pitching, call it a systematic strategy to an allocator.",
+   "label": "13:53"
+  },
+  {
+   "start": 842.639,
+   "dur": 9.76,
+   "text": "What if they steal my alpha? You know, I'm thinking there, you know, these guys, you know, maybe they want to recreate what I'm doing, my secret sauce. like how am I going to let that happen?",
+   "label": "14:02"
+  },
+  {
+   "start": 852.399,
+   "dur": 7.68,
+   "text": "I love that question. So, uh I at one point I was head of equity trading in a about a billion dollar quant fund. So, I",
+   "label": "14:12"
+  },
+  {
+   "start": 860.079,
+   "dur": 9.12,
+   "text": "was the allocator. I interviewed prospective portfolio managers, you know, 10 times a week, something like that, for a couple of years.",
+   "label": "14:20"
+  },
+  {
+   "start": 869.199,
+   "dur": 10.0,
+   "text": "Uh and the advice I I wrote a book about this a couple years ago, which I know you read. Um the advice I give in the book is don't ever ask that question.",
+   "label": "14:29"
+  },
+  {
+   "start": 879.199,
+   "dur": 8.401,
+   "text": "I've seen circumstances where people have tried to steal another person's strategy, but it was never from the top down. It was always the bottom up. Think",
+   "label": "14:39"
+  },
+  {
+   "start": 887.6,
+   "dur": 8.4,
+   "text": "about it from my perspective. Okay, I'm head of equity trading. I have half a billion dollars to allocate. I've got to give it to somebody. If I'm going to",
+   "label": "14:47"
+  },
+  {
+   "start": 896.0,
+   "dur": 7.36,
+   "text": "give it to anybody to run a particular trading strategy, I might as well give it to the guy who built the strategy.",
+   "label": "14:56"
+  },
+  {
+   "start": 903.36,
+   "dur": 5.36,
+   "text": "Taking his idea is not going to get me that much. Ideas aren't worth anything.",
+   "label": "15:03"
+  },
+  {
+   "start": 908.72,
+   "dur": 8.32,
+   "text": "A proven, reliable strategy producing results, even a back test is fiction, but if you're producing positive",
+   "label": "15:08"
+  },
+  {
+   "start": 917.04,
+   "dur": 8.239,
+   "text": "results, that has real value. That's what an allocator will buy, right? Um,",
+   "label": "15:17"
+  },
+  {
+   "start": 925.279,
+   "dur": 7.601,
+   "text": "so there's there's nothing but downside in me trying to steal your alpha and steal your idea. Your idea isn't that un",
+   "label": "15:25"
+  },
+  {
+   "start": 932.88,
+   "dur": 7.6,
+   "text": "isn't that unique. For 20 years more, some of the smartest people in the world have been pouring over quantitative",
+   "label": "15:32"
+  },
+  {
+   "start": 940.48,
+   "dur": 8.32,
+   "text": "finance. They've been using the resources of about a $300 billion a year industry and they've been promised vast",
+   "label": "15:40"
+  },
+  {
+   "start": 948.8,
+   "dur": 8.88,
+   "text": "wealth if they succeed in outsmarting everybody else. Believe me, every idea you come up with as a second year analyst, third year analyst, fifth year",
+   "label": "15:48"
+  },
+  {
+   "start": 957.68,
+   "dur": 7.2,
+   "text": "analyst has been thought of a hundred times by somebody else. They're way ahead of you. The only way you're going",
+   "label": "15:57"
+  },
+  {
+   "start": 964.88,
+   "dur": 9.759,
+   "text": "to get out in front of all of that is to be taking a completely unique spin on something that has been seen before. My",
+   "label": "16:04"
+  },
+  {
+   "start": 974.639,
+   "dur": 8.721,
+   "text": "one thing that's been kind of uh interesting in the last 10 years or so is high frequency trading has been um",
+   "label": "16:14"
+  },
+  {
+   "start": 983.36,
+   "dur": 7.039,
+   "text": "a much higher focus. It's become much more profitable. And I think that's because the technology put that in a",
+   "label": "16:23"
+  },
+  {
+   "start": 990.399,
+   "dur": 8.0,
+   "text": "place where it couldn't have been 30 years ago, right? You just couldn't get that much of a speed advantage.",
+   "label": "16:30"
+  },
+  {
+   "start": 998.399,
+   "dur": 7.841,
+   "text": "Now, it's a different story, though. I think we're coming to the end there, too. I think we're at the point where all of that alpha or at least the vast",
+   "label": "16:38"
+  },
+  {
+   "start": 1006.24,
+   "dur": 8.64,
+   "text": "majority of it has been teased out. the next set of strategies, the next set of alpha producing structures will be uh",
+   "label": "16:46"
+  },
+  {
+   "start": 1014.88,
+   "dur": 4.079,
+   "text": "smaller and shorter lived than some of the things in the past.",
+   "label": "16:54"
+  },
+  {
+   "start": 1018.959,
+   "dur": 6.321,
+   "text": "Where do you think where do you think call the future of alpha will come from?",
+   "label": "16:58"
+  },
+  {
+   "start": 1025.28,
+   "dur": 10.72,
+   "text": "That's a very good question. Uh I like um emerging markets are always less efficient which means they're smaller in size but larger in spread.",
+   "label": "17:05"
+  },
+  {
+   "start": 1036.0,
+   "dur": 7.36,
+   "text": "As they increase in size, they increase in efficiency. Spreads spreads decline, but the size increases. So instead of",
+   "label": "17:16"
+  },
+  {
+   "start": 1043.36,
+   "dur": 6.64,
+   "text": "getting, you know, 10% of a 100 million, you're getting 1% of 10 billion. So it",
+   "label": "17:23"
+  },
+  {
+   "start": 1050.0,
+   "dur": 8.799,
+   "text": "it nets up the basically what you're doing when you're building a profitable trading strategy is you're trying to find a way to introduce market",
+   "label": "17:30"
+  },
+  {
+   "start": 1058.799,
+   "dur": 7.361,
+   "text": "efficiency, make the market more responsive to outside information either faster or more more accurately or",
+   "label": "17:38"
+  },
+  {
+   "start": 1066.16,
+   "dur": 8.639,
+   "text": "whatever. Um but we've seen a bit of a stasis. You know, most of the innovation on the large hedge fund side has become",
+   "label": "17:46"
+  },
+  {
+   "start": 1074.799,
+   "dur": 7.361,
+   "text": "a question of legal structure. uh Millennium builds their internal structure differently. So, how much they",
+   "label": "17:54"
+  },
+  {
+   "start": 1082.16,
+   "dur": 6.96,
+   "text": "pay people uh versus whether or not they have an internal team trading against them or there's those are the kinds of",
+   "label": "18:02"
+  },
+  {
+   "start": 1089.12,
+   "dur": 7.12,
+   "text": "innovations we've seen in the in more recent years. Prior to that, it was strictly find a guy who looks like he's",
+   "label": "18:09"
+  },
+  {
+   "start": 1096.24,
+   "dur": 9.76,
+   "text": "producing P&L that is uncorrelated to what you've got now. Slap him down in a chair, give him some money, and see what happens.",
+   "label": "18:16"
+  },
+  {
+   "start": 1106.0,
+   "dur": 7.6,
+   "text": "On the topic of the organizational structures, um something that is often spoken about is",
+   "label": "18:26"
+  },
+  {
+   "start": 1113.6,
+   "dur": 10.24,
+   "text": "the genius in the structure of the pod shops and in everything they do in that they are very much well welloiled machines.",
+   "label": "18:33"
+  },
+  {
+   "start": 1123.84,
+   "dur": 5.199,
+   "text": "Um risk management is done exceptionally well at at all of them.",
+   "label": "18:43"
+  },
+  {
+   "start": 1129.039,
+   "dur": 9.361,
+   "text": "I feel like maybe I'm wrong on this, but um that is another thing um that",
+   "label": "18:49"
+  },
+  {
+   "start": 1138.4,
+   "dur": 6.8,
+   "text": "hedge fund managers starting out may not think extremely deeply about uh is the sophistication of of of these",
+   "label": "18:58"
+  },
+  {
+   "start": 1145.2,
+   "dur": 7.44,
+   "text": "participants and how honestly how well-run the businesses are. What can",
+   "label": "19:05"
+  },
+  {
+   "start": 1152.64,
+   "dur": 6.88,
+   "text": "maybe not just emerging hedge fund managers but what can investors in general learn from the processes and the",
+   "label": "19:12"
+  },
+  {
+   "start": 1159.52,
+   "dur": 7.279,
+   "text": "seriousness from which these guys run their businesses, strategies, teams, funds, etc.",
+   "label": "19:19"
+  },
+  {
+   "start": 1166.799,
+   "dur": 9.361,
+   "text": "So, uh you kind of one thing I think is very useful here is to think about the industry as a set of filters, right? Um,",
+   "label": "19:26"
+  },
+  {
+   "start": 1176.16,
+   "dur": 10.16,
+   "text": "Jen, when when I was coming up, uh, I got my first job on the hedge fund side because I come from the big bank side. I started on the swaps desk at JP Morgan.",
+   "label": "19:36"
+  },
+  {
+   "start": 1186.32,
+   "dur": 6.64,
+   "text": "Uh, I moved to Deutsch Bank where I did some modeling for strategies. Then I went to work in more capital. I got that",
+   "label": "19:46"
+  },
+  {
+   "start": 1192.96,
+   "dur": 8.48,
+   "text": "job because they had already filtered me as having a decade in on the cell side. So they knew I was an institutional guy.",
+   "label": "19:52"
+  },
+  {
+   "start": 1201.44,
+   "dur": 8.88,
+   "text": "I understood the basics of risk management. given my experience or whatever and I was well suited to the role. Um, they can't go out and hire a",
+   "label": "20:01"
+  },
+  {
+   "start": 1210.32,
+   "dur": 8.32,
+   "text": "guy at a college to do that job because it just doesn't have the basis of knowledge. Right. So, these pod shops,",
+   "label": "20:10"
+  },
+  {
+   "start": 1218.64,
+   "dur": 9.76,
+   "text": "you're right, they are exceptionally wellrun. And the reason they're so wellrun is because filters been have been applied to them too. I don't know if you've ever spoken to Izzy Englander.",
+   "label": "20:18"
+  },
+  {
+   "start": 1228.4,
+   "dur": 7.84,
+   "text": "I think that would be a great conversation for you to have. But the man's brilliant. Stephven Cohen is a brilliant man. Paul Tudtor Jones is a",
+   "label": "20:28"
+  },
+  {
+   "start": 1236.24,
+   "dur": 7.84,
+   "text": "brilliant man. Uh, you know, Lewis Bacon, in my opinion, the best macroeconomic market strategist alive.",
+   "label": "20:36"
+  },
+  {
+   "start": 1244.08,
+   "dur": 7.68,
+   "text": "Um, and they've been filtered as well, right? Not only are they the guys who could turn to profit trading, but they",
+   "label": "20:44"
+  },
+  {
+   "start": 1251.76,
+   "dur": 7.6,
+   "text": "were the guys that could hire people to turn to profit trading, riskmanage this overall structure, put the business",
+   "label": "20:51"
+  },
+  {
+   "start": 1259.36,
+   "dur": 9.12,
+   "text": "practices in place, this guy gets paid that much and when he does this, he gets that. And you know, those sorts of innovations all come from it's just a",
+   "label": "20:59"
+  },
+  {
+   "start": 1268.48,
+   "dur": 8.319,
+   "text": "few guys. How many pod shops when we say that are we talking about 50 maybe globally?",
+   "label": "21:08"
+  },
+  {
+   "start": 1276.799,
+   "dur": 8.161,
+   "text": "uh and they've all been filtered over time, right? They have access to capital. They they know how to solve those problems in a way that the",
+   "label": "21:16"
+  },
+  {
+   "start": 1284.96,
+   "dur": 6.719,
+   "text": "customer wants solved. So, yeah, I I would argue that um one of the",
+   "label": "21:24"
+  },
+  {
+   "start": 1291.679,
+   "dur": 7.761,
+   "text": "effects of that is all of those filters before you get into a large pod shop uh",
+   "label": "21:31"
+  },
+  {
+   "start": 1299.44,
+   "dur": 6.16,
+   "text": "means that you need to decide that that's what you want to do much earlier, right? like",
+   "label": "21:39"
+  },
+  {
+   "start": 1305.6,
+   "dur": 7.76,
+   "text": "uh when I went to work at JP Morgan, I I thought I wanted to work on Wall Street, but uh I didn't have it in my",
+   "label": "21:45"
+  },
+  {
+   "start": 1313.36,
+   "dur": 9.6,
+   "text": "head, well, I want to be at Quant. I want to work on the exotic swaps desk for a couple years and then, you know, work for, you know, some other guy building two-factor models or whatever.",
+   "label": "21:53"
+  },
+  {
+   "start": 1322.96,
+   "dur": 7.52,
+   "text": "I I hadn't planned all that out very carefully. Uh now I think you need to because there's so much competition for",
+   "label": "22:02"
+  },
+  {
+   "start": 1330.48,
+   "dur": 7.439,
+   "text": "it's a very high status job. Uh, and you're going to get filtered like crazy before you get there. Millennium is not",
+   "label": "22:10"
+  },
+  {
+   "start": 1337.919,
+   "dur": 7.601,
+   "text": "going to offer a kid out of college, you know, some huge job as a PM. He's not even going to offer you an analyst job",
+   "label": "22:17"
+  },
+  {
+   "start": 1345.52,
+   "dur": 8.32,
+   "text": "because the hedge funds don't typically train. Now, it's a little bit different in the high frequency shops. They do do some of that, right? They've realized",
+   "label": "22:25"
+  },
+  {
+   "start": 1353.84,
+   "dur": 8.16,
+   "text": "that they need a different skill set that's more math intensive. So that still works, but that's become even more competitive because everybody with a",
+   "label": "22:33"
+  },
+  {
+   "start": 1362.0,
+   "dur": 7.44,
+   "text": "math degree on the whole planet wants to go to work at Chain Street or, you know, Hudson River Trading or whatever, right?",
+   "label": "22:42"
+  },
+  {
+   "start": 1369.44,
+   "dur": 6.08,
+   "text": "So, I don't know. I to say those businesses are wellrun,",
+   "label": "22:49"
+  },
+  {
+   "start": 1375.52,
+   "dur": 10.399,
+   "text": "tightly run is an understatement. You're if you're going to work there, you're going to have extremely careful risk management structures built around you.",
+   "label": "22:55"
+  },
+  {
+   "start": 1385.919,
+   "dur": 8.401,
+   "text": "uh you're going to that are fairly standardized in the industry for reasons that are well known. Um you're going to have careful supervision. You're not",
+   "label": "23:05"
+  },
+  {
+   "start": 1394.32,
+   "dur": 8.4,
+   "text": "going to be trading equities today and equities and currencies tomorrow and hey, I think I'm going to add in a little crypto. Those kinds of decisions you don't make anymore. When you go to",
+   "label": "23:14"
+  },
+  {
+   "start": 1402.72,
+   "dur": 7.12,
+   "text": "work at one of those shops, they don't hire you. They hire you as a set of cash flows. And that cash flow, the source of",
+   "label": "23:22"
+  },
+  {
+   "start": 1409.84,
+   "dur": 8.56,
+   "text": "those cash flows, they need to know in advance. So maybe once you're there, people realize how smart you are, how good you are at this. You come up with",
+   "label": "23:29"
+  },
+  {
+   "start": 1418.4,
+   "dur": 7.36,
+   "text": "new ideas. Maybe you can build a little credibility internally, but going in the door, the only thing they're going to be interested in is the",
+   "label": "23:38"
+  },
+  {
+   "start": 1425.76,
+   "dur": 8.64,
+   "text": "things you can prove. I don't forgive me. I don't even know that's answering your question. It's just the place where my brain went when you brought it up.",
+   "label": "23:45"
+  },
+  {
+   "start": 1434.4,
+   "dur": 8.56,
+   "text": "Not at all. But and and what you've said there, there's something that I've been thinking about a lot recently that that I just need to ask you.",
+   "label": "23:54"
+  },
+  {
+   "start": 1442.96,
+   "dur": 9.199,
+   "text": "It seems like the way jobs become high status is because people see other people in the past go through the same",
+   "label": "24:02"
+  },
+  {
+   "start": 1452.159,
+   "dur": 8.961,
+   "text": "path and then they back test you know they look at what happened to these guys right and they go okay that is going to be what will happen to me. So I see a",
+   "label": "24:12"
+  },
+  {
+   "start": 1461.12,
+   "dur": 11.039,
+   "text": "guy, he worked at say Saskuana right after graduating. He spent 20 years there. Uh and now he's fabulously wealthy. Um he has so much opportunity.",
+   "label": "24:21"
+  },
+  {
+   "start": 1472.159,
+   "dur": 7.12,
+   "text": "Everyone hails him as as a as as an amazing trader and picked the the best career one could go into. Um and then",
+   "label": "24:32"
+  },
+  {
+   "start": 1479.279,
+   "dur": 6.961,
+   "text": "people try to say oh okay though that that's exactly going that that is going to be my situation if I enter the",
+   "label": "24:39"
+  },
+  {
+   "start": 1486.24,
+   "dur": 8.319,
+   "text": "industry at this time. And obviously that is a foolish way to think because there are so many tailwinds these guys",
+   "label": "24:46"
+  },
+  {
+   "start": 1494.559,
+   "dur": 7.041,
+   "text": "were riding. The circumstances back then were different to today. And so this is more a question about the industry as a",
+   "label": "24:54"
+  },
+  {
+   "start": 1501.6,
+   "dur": 8.959,
+   "text": "whole. Um you know if you were to aggregate HFT um pod shop quant or you trying to be a PM",
+   "label": "25:01"
+  },
+  {
+   "start": 1510.559,
+   "dur": 10.24,
+   "text": "is there still edge in choosing to go down that path in 2026? That's a perfectly legitimate question. I",
+   "label": "25:10"
+  },
+  {
+   "start": 1520.799,
+   "dur": 8.88,
+   "text": "markets markets are not universally efficient. They never will be. Uh because the cost of information from",
+   "label": "25:20"
+  },
+  {
+   "start": 1529.679,
+   "dur": 10.721,
+   "text": "various parties differs in blah blah blah. You want to have a conversation about the economics. We can go into all that. Joe Stiglets and yada yada.",
+   "label": "25:29"
+  },
+  {
+   "start": 1540.4,
+   "dur": 7.68,
+   "text": "uh but but you have successfully identified um um an issue and that is that there's",
+   "label": "25:40"
+  },
+  {
+   "start": 1548.08,
+   "dur": 7.68,
+   "text": "a moment right um I I think of my old bosses Paul Jud",
+   "label": "25:48"
+  },
+  {
+   "start": 1555.76,
+   "dur": 8.64,
+   "text": "Jones and Lewis Bacon became millionaires because they were in some respects they were in the right place at the right time. Were they brilliant?",
+   "label": "25:55"
+  },
+  {
+   "start": 1564.4,
+   "dur": 2.56,
+   "text": "Were they excellent at what they did?",
+   "label": "26:04"
+  },
+  {
+   "start": 1566.96,
+   "dur": 6.24,
+   "text": "Did they do all the right things in that moment? beyond a doubt. That's beyond dispute.",
+   "label": "26:06"
+  },
+  {
+   "start": 1573.2,
+   "dur": 8.8,
+   "text": "But that's not what because lots of people have done that and not gotten anywhere near that level of success. I'm I in some respects I'm kind of a good",
+   "label": "26:13"
+  },
+  {
+   "start": 1582.0,
+   "dur": 8.24,
+   "text": "example of this. I've been in finance for 35 years. I've been managing money for 20 of them. I've never had a down year. You've never heard of me. No one's",
+   "label": "26:22"
+  },
+  {
+   "start": 1590.24,
+   "dur": 12.88,
+   "text": "ever heard of me. And that's partly because, you know, I come from the Louiswis Bacon school of no press is good press. But but with that said, I'm I'm nobody really in the industry.",
+   "label": "26:30"
+  },
+  {
+   "start": 1603.12,
+   "dur": 7.919,
+   "text": "I'm a PM and I was head of equity trading, but I'm not a big deal. I'm not a billionaire. I'm not even close. Even",
+   "label": "26:43"
+  },
+  {
+   "start": 1611.039,
+   "dur": 4.864,
+   "text": "my ex-wife isn't a billionaire and she's plenty rich now.",
+   "label": "26:51"
+  },
+  {
+   "start": 1615.903,
+   "dur": 0.817,
+   "text": "[laughter]",
+   "label": "26:55"
+  },
+  {
+   "start": 1616.72,
+   "dur": 8.959,
+   "text": "I uh So, yeah, there there is a moment, right? They were in the right place at the right time for that moment to be the",
+   "label": "26:56"
+  },
+  {
+   "start": 1625.679,
+   "dur": 8.561,
+   "text": "guy that said, \"Yeah, I'm gonna be, you know, the global macro hedge fund manager, right? I was in the right place for the right at the right time for a",
+   "label": "27:05"
+  },
+  {
+   "start": 1634.24,
+   "dur": 8.96,
+   "text": "guy who, you know, had the economics background that I did that knew enough math to work as a quant. I had a skill set that was easily adaptable to what",
+   "label": "27:14"
+  },
+  {
+   "start": 1643.2,
+   "dur": 8.959,
+   "text": "finance needed at that moment. Now, my entire job at JP Morgan, you can have done for you by turning on a Bloomberg terminal.",
+   "label": "27:23"
+  },
+  {
+   "start": 1652.159,
+   "dur": 8.961,
+   "text": "It's all done. It's all encoded. It's all standard. It's all So for the last 20 years, it's been a different set of priorities. The last",
+   "label": "27:32"
+  },
+  {
+   "start": 1661.12,
+   "dur": 9.679,
+   "text": "10, it's been high frequency. But that road is going to come to an end fairly quickly, too, I think. So, the really question is what's the next thing going to be?",
+   "label": "27:41"
+  },
+  {
+   "start": 1670.799,
+   "dur": 4.401,
+   "text": "It's entirely possible it'll be something that neither of us can see.",
+   "label": "27:50"
+  },
+  {
+   "start": 1675.2,
+   "dur": 8.079,
+   "text": "uh you know um when everything goes up on crypto rails you'll have markets",
+   "label": "27:55"
+  },
+  {
+   "start": 1683.279,
+   "dur": 8.561,
+   "text": "connected to one another in a much more efficient way. There'll be an element of high frequency there arbitrageing between you know the Dubai real estate",
+   "label": "28:03"
+  },
+  {
+   "start": 1691.84,
+   "dur": 9.76,
+   "text": "market in Dubai and Dubai tokens for real estate in Chicago or whatever.",
+   "label": "28:11"
+  },
+  {
+   "start": 1701.6,
+   "dur": 2.799,
+   "text": "There's always going to be something.",
+   "label": "28:21"
+  },
+  {
+   "start": 1704.399,
+   "dur": 6.561,
+   "text": "Predicting it is is beyond my ken, tragically. But yes, I will say that if",
+   "label": "28:24"
+  },
+  {
+   "start": 1710.96,
+   "dur": 8.319,
+   "text": "you're a kid in college right now, uh I I don't think you should look at what my career did. I don't think you should",
+   "label": "28:30"
+  },
+  {
+   "start": 1719.279,
+   "dur": 9.201,
+   "text": "look at Paul Tudtor Jones's career. I don't think you should look at even your friends who went to Jane Street and were making real money in a couple of years.",
+   "label": "28:39"
+  },
+  {
+   "start": 1728.48,
+   "dur": 3.84,
+   "text": "I don't I think that channel is going to be really crowded.",
+   "label": "28:48"
+  },
+  {
+   "start": 1732.32,
+   "dur": 8.239,
+   "text": "Uh I think you'd be better off, you know, trying to find some other route is my opinion.",
+   "label": "28:52"
+  },
+  {
+   "start": 1740.559,
+   "dur": 6.801,
+   "text": "I agree. And I think it's a shame that so many people try to play the status games and then",
+   "label": "29:00"
+  },
+  {
+   "start": 1747.36,
+   "dur": 7.76,
+   "text": "map on other people's paths to to them and then think that they'll just it'll just be there's this certainty that in 20 years they'll end up similar to",
+   "label": "29:07"
+  },
+  {
+   "start": 1755.12,
+   "dur": 8.4,
+   "text": "someone else. I have a I have a good friend who's an investment banker. U he and I were involved in some projects early on in our careers and we just",
+   "label": "29:15"
+  },
+  {
+   "start": 1763.52,
+   "dur": 12.48,
+   "text": "stayed in touch for 20 years. And he says that if he had it to do all over again, he would do something completely different because he has a friend who has a ambulance supply company.",
+   "label": "29:23"
+  },
+  {
+   "start": 1776.0,
+   "dur": 6.799,
+   "text": "It's 10 employees and he supplies most of the uh you know local governments in",
+   "label": "29:36"
+  },
+  {
+   "start": 1782.799,
+   "dur": 7.281,
+   "text": "the US with their ambulance supplies at stratospheric markups. The guy's 10 employees. He works six hours a day and",
+   "label": "29:42"
+  },
+  {
+   "start": 1790.08,
+   "dur": 8.959,
+   "text": "he's worth $150 million. And in the meantime, my buddy's, you know, doing those 20our days in investment banking,",
+   "label": "29:50"
+  },
+  {
+   "start": 1799.039,
+   "dur": 8.801,
+   "text": "banging his head against the wall trying to get, you know, a couple of million bucks. I think it's the same thing in the hedge fund space.",
+   "label": "29:59"
+  },
+  {
+   "start": 1807.84,
+   "dur": 3.199,
+   "text": "I there are things about it I love.",
+   "label": "30:07"
+  },
+  {
+   "start": 1811.039,
+   "dur": 7.12,
+   "text": "Status isn't the thing that uh that should draw you to it because frankly",
+   "label": "30:11"
+  },
+  {
+   "start": 1818.159,
+   "dur": 6.64,
+   "text": "uh you know I think it it makes you one of the least popular people in the world to say what do you do? Well I work at a",
+   "label": "30:18"
+  },
+  {
+   "start": 1824.799,
+   "dur": 7.441,
+   "text": "hedge fund. You know nine times out of 10 the person I say that to is going to look down at me because of it. They're",
+   "label": "30:24"
+  },
+  {
+   "start": 1832.24,
+   "dur": 6.319,
+   "text": "going to think I'm a bad person because of what I do. I completely disagree, but",
+   "label": "30:32"
+  },
+  {
+   "start": 1838.559,
+   "dur": 9.12,
+   "text": "that's what they're going to think. So, the money is great, but there's a lot of easier ways to get the money in my opinion.",
+   "label": "30:38"
+  },
+  {
+   "start": 1847.679,
+   "dur": 3.441,
+   "text": "You work for Paul Tudtor Jones at Tutor.",
+   "label": "30:47"
+  },
+  {
+   "start": 1851.12,
+   "dur": 7.12,
+   "text": "And on this topic of game selection, do you think he when starting out",
+   "label": "30:51"
+  },
+  {
+   "start": 1858.24,
+   "dur": 8.319,
+   "text": "saw the industry, saw what was happening and said, \"Oh, money management's going to be huge.\" Um, or did he just kind of fall into it little by little? And I'm",
+   "label": "30:58"
+  },
+  {
+   "start": 1866.559,
+   "dur": 7.681,
+   "text": "I'm asking that question because he's so exceptional, because he's, you know, he's Paul Tudtor Jones. Did even he did he think about did he have this",
+   "label": "31:06"
+  },
+  {
+   "start": 1874.24,
+   "dur": 5.919,
+   "text": "foresight to and this vision of what the industry would become?",
+   "label": "31:14"
+  },
+  {
+   "start": 1880.159,
+   "dur": 7.041,
+   "text": "I I'm speculating about it. So, I worked for Paul Tudtor Jones. I don't know him particularly well. We've had a few",
+   "label": "31:20"
+  },
+  {
+   "start": 1887.2,
+   "dur": 6.56,
+   "text": "conversations, but uh you know, it was a big shop when I was there. Uh there was intervening management layers between",
+   "label": "31:27"
+  },
+  {
+   "start": 1893.76,
+   "dur": 8.72,
+   "text": "Paul and I. So, uh Lewis Bacon I know who is a friend of Paul's, he's just much less known in the media. Uh I know",
+   "label": "31:33"
+  },
+  {
+   "start": 1902.48,
+   "dur": 7.439,
+   "text": "much better. I I worked directly with him for a long time. Um, and I but to",
+   "label": "31:42"
+  },
+  {
+   "start": 1909.919,
+   "dur": 6.48,
+   "text": "get to the punchline, if you just want me to speculate on it, I would say that neither of them saw [snorts] it coming.",
+   "label": "31:49"
+  },
+  {
+   "start": 1916.399,
+   "dur": 8.081,
+   "text": "I think they were both good traders. I think trading is what they like. Uh, I think they've been smart enough to hook",
+   "label": "31:56"
+  },
+  {
+   "start": 1924.48,
+   "dur": 6.079,
+   "text": "up with good managers because frankly, you don't want to run the business if you're a hedge fund manager, right?",
+   "label": "32:04"
+  },
+  {
+   "start": 1930.559,
+   "dur": 8.72,
+   "text": "You've got to have a good, you know, a CFO or an operations guy, somebody to actually pay everybody's salary and make sure the accounting gets done right. And",
+   "label": "32:10"
+  },
+  {
+   "start": 1939.279,
+   "dur": 8.0,
+   "text": "that's a lot of work, more than you imagine. So, you need somebody to do all that for you. And uh they both got very",
+   "label": "32:19"
+  },
+  {
+   "start": 1947.279,
+   "dur": 6.721,
+   "text": "lucky in that regard where they got great operational people. They had the right kind of perspective on risk",
+   "label": "32:27"
+  },
+  {
+   "start": 1954.0,
+   "dur": 7.76,
+   "text": "management which uh is essential in the industry. And that's the thing more than anything else that I think gave them",
+   "label": "32:34"
+  },
+  {
+   "start": 1961.76,
+   "dur": 4.799,
+   "text": "credibility with the largest hedge fund investors. So you think about it, right?",
+   "label": "32:41"
+  },
+  {
+   "start": 1966.559,
+   "dur": 7.12,
+   "text": "Um, you know, I run a fund. I only get 20% of the P&L. My my firm only gets 20%",
+   "label": "32:46"
+  },
+  {
+   "start": 1973.679,
+   "dur": 8.72,
+   "text": "of the P&L from that. I've got to pay everybody's salaries. My partners get a piece of it. Uh, you know, my firm may",
+   "label": "32:53"
+  },
+  {
+   "start": 1982.399,
+   "dur": 4.721,
+   "text": "go and make uh, you know, $10 million, but it doesn't mean I make $10 million.",
+   "label": "33:02"
+  },
+  {
+   "start": 1987.12,
+   "dur": 7.52,
+   "text": "Nothing close. And it's the same is true for Paul Tudtor Jones. The same is true for Lewis Baker, for Izzy England or",
+   "label": "33:07"
+  },
+  {
+   "start": 1994.64,
+   "dur": 9.12,
+   "text": "whoever, right? So the only way you're going to get really paid in the hedge fund industry if you grow to a very large size when you're",
+   "label": "33:14"
+  },
+  {
+   "start": 2003.76,
+   "dur": 10.159,
+   "text": "managing 10 billion dollars, you know, you're delivering a 15% return, taking 20% of that, there's quite a bit left after you pay everybody's salary, right?",
+   "label": "33:23"
+  },
+  {
+   "start": 2013.919,
+   "dur": 8.0,
+   "text": "But running a small fund is just not going to be that much for you. You'd be better off just trading your own money probably.",
+   "label": "33:33"
+  },
+  {
+   "start": 2021.919,
+   "dur": 7.921,
+   "text": "Yeah. I was talking to a friend about this and he's, you know, friend from my school and very very driven guy and",
+   "label": "33:41"
+  },
+  {
+   "start": 2029.84,
+   "dur": 10.319,
+   "text": "he was talking about one day he wants to start a fund and he's he's very intelligent. So I have no doubt that he could perhaps do something of this sort.",
+   "label": "33:49"
+  },
+  {
+   "start": 2040.159,
+   "dur": 9.92,
+   "text": "and he asked me how viable um I I thought it was. And I I",
+   "label": "34:00"
+  },
+  {
+   "start": 2050.079,
+   "dur": 8.56,
+   "text": "told him, you know, if you really run the math on it, um for most people it is really not viable. As in I remember we",
+   "label": "34:10"
+  },
+  {
+   "start": 2058.639,
+   "dur": 7.28,
+   "text": "were talking and the example I gave and we were talking about was raising $100 million, which number one is extremely",
+   "label": "34:18"
+  },
+  {
+   "start": 2065.919,
+   "dur": 6.96,
+   "text": "hard to do, especially like starting out that is extremely hard to do. um you can't even get 2120 on that today,",
+   "label": "34:25"
+  },
+  {
+   "start": 2072.879,
+   "dur": 9.04,
+   "text": "right? Especially starting out. Uh and then you have all your staffing. Um you're like when you I you know started",
+   "label": "34:32"
+  },
+  {
+   "start": 2081.919,
+   "dur": 6.641,
+   "text": "going through it. Um plus you're in an expensive place like New York. Uh really the amount that enters your pocket and",
+   "label": "34:41"
+  },
+  {
+   "start": 2088.56,
+   "dur": 7.92,
+   "text": "then from there um really truly grows your net worth is not what it seems on the surface. You know, I think everyone",
+   "label": "34:48"
+  },
+  {
+   "start": 2096.48,
+   "dur": 7.84,
+   "text": "thinks of this guy running billion dollar hedge fund as just balling in cash, right? He like he $100 [snorts]",
+   "label": "34:56"
+  },
+  {
+   "start": 2104.32,
+   "dur": 8.4,
+   "text": "bills just throwing them everywhere on the street. Uh when the when the reality is a different story, right? Can you talk a little bit about that and what",
+   "label": "35:04"
+  },
+  {
+   "start": 2112.72,
+   "dur": 3.28,
+   "text": "people outside the industry kind of get wrong?",
+   "label": "35:12"
+  },
+  {
+   "start": 2116.0,
+   "dur": 8.48,
+   "text": "Sure. So right now there are I would finger in the air there's probably",
+   "label": "35:16"
+  },
+  {
+   "start": 2124.48,
+   "dur": 8.4,
+   "text": "eight or 10 million super smart engineering students out there thinking they're going to write a program trading system.",
+   "label": "35:24"
+  },
+  {
+   "start": 2132.88,
+   "dur": 10.08,
+   "text": "They write a piece of code. They get themselves a Robin Hood account. They connect it to the API and poof, a Lambo appears in their driveway.",
+   "label": "35:32"
+  },
+  {
+   "start": 2142.96,
+   "dur": 8.8,
+   "text": "This is not real life. Okay. when someone is starting out, they make the same set of mistakes that every other smart guy in the industry uh makes",
+   "label": "35:42"
+  },
+  {
+   "start": 2151.76,
+   "dur": 7.599,
+   "text": "because they're learning the same things about it. So, you know, they will all have it in their head, well, I can't really do market timing, right? Because",
+   "label": "35:51"
+  },
+  {
+   "start": 2159.359,
+   "dur": 8.321,
+   "text": "that doesn't work because I can't figure out when things are going to go up and when they're going to go down. But I can figure out mean reversion. So, I'll",
+   "label": "35:59"
+  },
+  {
+   "start": 2167.68,
+   "dur": 12.32,
+   "text": "build a mean reversion strategy. They do that and it doesn't work. Why? because every mean reversal strategy that works has already been running for a decade more for 40 years.",
+   "label": "36:07"
+  },
+  {
+   "start": 2180.0,
+   "dur": 6.88,
+   "text": "Okay, I will do, you know, uh, S&P 500 arbitrage. So, you build this whole",
+   "label": "36:20"
+  },
+  {
+   "start": 2186.88,
+   "dur": 7.84,
+   "text": "matrix and guess what? Everybody's doing that, too. And they're coll-located. So, they're getting the trade and you're not. Okay, that won't work. I'll do",
+   "label": "36:26"
+  },
+  {
+   "start": 2194.72,
+   "dur": 7.6,
+   "text": "momentum trading. I'll figure out a momentum factor with this and that, and they do that, and that doesn't work. And then depending on how much math they",
+   "label": "36:34"
+  },
+  {
+   "start": 2202.32,
+   "dur": 7.12,
+   "text": "have, they'll do principal component analysis or they do some sort of factor deconstruction and then they go off into",
+   "label": "36:42"
+  },
+  {
+   "start": 2209.44,
+   "dur": 5.04,
+   "text": "other directions, opening and closing the time horizon, all sorts of things.",
+   "label": "36:49"
+  },
+  {
+   "start": 2214.48,
+   "dur": 4.8,
+   "text": "Um, and yeah, that's that's the big mistake.",
+   "label": "36:54"
+  },
+  {
+   "start": 2219.28,
+   "dur": 7.04,
+   "text": "They assume that because they have a new idea for them that it's a new idea for",
+   "label": "36:59"
+  },
+  {
+   "start": 2226.32,
+   "dur": 11.44,
+   "text": "everyone. And that's absolutely not the case. I've been in uh financial I've been in institutional finance for 35 years.",
+   "label": "37:06"
+  },
+  {
+   "start": 2237.76,
+   "dur": 8.72,
+   "text": "In that whole time I think I've had one original idea and in truth I kind of stole it from Joe Stiglets, right? It was an extension of what he had already",
+   "label": "37:17"
+  },
+  {
+   "start": 2246.48,
+   "dur": 7.84,
+   "text": "come up with. He did get the Nobel Prize for it. So it's not nothing but that's one idea. Everything else I've",
+   "label": "37:26"
+  },
+  {
+   "start": 2254.32,
+   "dur": 7.12,
+   "text": "ever done was an extension of or adding on to or whatever, right? Taking this",
+   "label": "37:34"
+  },
+  {
+   "start": 2261.44,
+   "dur": 7.52,
+   "text": "massive knowledge and trying to extend it one more rational step in order to find some opportunity for alpha. And",
+   "label": "37:41"
+  },
+  {
+   "start": 2268.96,
+   "dur": 6.399,
+   "text": "that's it. That's that's it. The the strategies, you know, the strategies",
+   "label": "37:48"
+  },
+  {
+   "start": 2275.359,
+   "dur": 7.521,
+   "text": "I've employed um have only ever done three things. They bought, they've sold, and they've waited.",
+   "label": "37:55"
+  },
+  {
+   "start": 2282.88,
+   "dur": 8.32,
+   "text": "That's all anybody else is doing either, right? So, you need to approach it if you're going to start out in the industry and you say, \"Okay, I want to",
+   "label": "38:02"
+  },
+  {
+   "start": 2291.2,
+   "dur": 6.56,
+   "text": "be a great trader. I want to find a way to get great profits.\" You can't do that as a lottery ticket because luck will",
+   "label": "38:11"
+  },
+  {
+   "start": 2297.76,
+   "dur": 10.16,
+   "text": "not hold out. You can't say, \"I'm going to go all in on this high conviction bet, and when it goes my way, I'm going to make a bunch of money.\" No. Sooner or later, you're going to lose that way.",
+   "label": "38:17"
+  },
+  {
+   "start": 2307.92,
+   "dur": 8.24,
+   "text": "What you need to think about is how you can get a systemic information advantage over somebody in some small way and",
+   "label": "38:27"
+  },
+  {
+   "start": 2316.16,
+   "dur": 8.08,
+   "text": "reproduce that a great many times. And even then, even if you can do that, even if you can figure out a way to outsmart everybody",
+   "label": "38:36"
+  },
+  {
+   "start": 2324.24,
+   "dur": 3.839,
+   "text": "else in the market, you're not going to be able to do it with much money.",
+   "label": "38:44"
+  },
+  {
+   "start": 2328.079,
+   "dur": 6.801,
+   "text": "Unless, of course, you're multi-millionaire, in which case, what are you bothering with trading for anyway? You can do without the stress.",
+   "label": "38:48"
+  },
+  {
+   "start": 2334.88,
+   "dur": 7.44,
+   "text": "Um, so yeah, I I the by far the biggest mistake anybody makes is they underestimate the competition. They",
+   "label": "38:54"
+  },
+  {
+   "start": 2342.32,
+   "dur": 9.2,
+   "text": "think if I come up with an idea, any idea, it'll work and then that'll be the great source of wealth for me. And it's the exact opposite. It's by far the most",
+   "label": "39:02"
+  },
+  {
+   "start": 2351.52,
+   "dur": 8.16,
+   "text": "efficient market in the world. Meaning the competition is better at this than it is in any other discipline. You'd be",
+   "label": "39:11"
+  },
+  {
+   "start": 2359.68,
+   "dur": 12.64,
+   "text": "better off trying to build a social media platform against Facebook and Twitter and whatever. There's more room for competition in that market than there is in trading in my opinion.",
+   "label": "39:19"
+  },
+  {
+   "start": 2372.32,
+   "dur": 8.16,
+   "text": "I haven't heard a real new idea in some time. I mean, high frequency guys do math in a",
+   "label": "39:32"
+  },
+  {
+   "start": 2380.48,
+   "dur": 6.72,
+   "text": "different way. They, you know, they look at this angle or that angle or from this perspective or that perspective. They",
+   "label": "39:40"
+  },
+  {
+   "start": 2387.2,
+   "dur": 8.24,
+   "text": "change things around. The technology is advanced, so people will have faster chips to do things on. But I haven't",
+   "label": "39:47"
+  },
+  {
+   "start": 2395.44,
+   "dur": 6.96,
+   "text": "seen a real new idea in trading in at least 15 years.",
+   "label": "39:55"
+  },
+  {
+   "start": 2402.4,
+   "dur": 6.08,
+   "text": "Wow. That's no real new idea in 15 years is that's ridiculous.",
+   "label": "40:02"
+  },
+  {
+   "start": 2408.48,
+   "dur": 9.2,
+   "text": "Just better people being better at doing the things that we already know how to do. You know, even crypto,",
+   "label": "40:08"
+  },
+  {
+   "start": 2417.68,
+   "dur": 8.48,
+   "text": "uh, crypto is sort of a bunch of super super super smart guys cosplaying at finance, right? Crypto was built for the",
+   "label": "40:17"
+  },
+  {
+   "start": 2426.16,
+   "dur": 7.12,
+   "text": "retail industry. It wasn't built for institutions. And that's the easiest money in finance is taking money from",
+   "label": "40:26"
+  },
+  {
+   "start": 2433.28,
+   "dur": 5.2,
+   "text": "retail, right? Because it's where you have the biggest information advantage. They don't really know what's going on.",
+   "label": "40:33"
+  },
+  {
+   "start": 2438.48,
+   "dur": 8.56,
+   "text": "And if you know even a little about what's really going on, it's easy to find somebody who's wrong. And that's most of the crypto space. Now, there's a",
+   "label": "40:38"
+  },
+  {
+   "start": 2447.04,
+   "dur": 7.2,
+   "text": "lot of really great and innovative ideas in the crypto space, and a lot of that will inevitably produce great",
+   "label": "40:47"
+  },
+  {
+   "start": 2454.24,
+   "dur": 12.16,
+   "text": "efficiency, but it's not going to be in trading. There are new no new trading ideas in there. None that won't end up with somebody in prison.",
+   "label": "40:54"
+  },
+  {
+   "start": 2466.4,
+   "dur": 6.32,
+   "text": "The other thing that I feel is not talked about and what people trying to",
+   "label": "41:06"
+  },
+  {
+   "start": 2472.72,
+   "dur": 6.24,
+   "text": "get into the industry uh specifically some variation of quantitative trading.",
+   "label": "41:12"
+  },
+  {
+   "start": 2478.96,
+   "dur": 7.359,
+   "text": "uh what I think a lot of people trying to enter the industry get wrong is especially having say not done an",
+   "label": "41:18"
+  },
+  {
+   "start": 2486.319,
+   "dur": 9.28,
+   "text": "internship they don't actually understand what the nature of the work is when the reality is what you said of just advancing this little thing a",
+   "label": "41:26"
+  },
+  {
+   "start": 2495.599,
+   "dur": 8.801,
+   "text": "little bit then advancing it some more then advancing it some more I feel like people have this vision where they're sitting on the trading floor they're",
+   "label": "41:35"
+  },
+  {
+   "start": 2504.4,
+   "dur": 6.4,
+   "text": "they're they're you know the the the [snorts] wind is blowing and they have 16 monitors and they're calling the shots like, \"Oh,",
+   "label": "41:44"
+  },
+  {
+   "start": 2510.8,
+   "dur": 8.319,
+   "text": "Algo number five is uh is down. We got to cut cut, right?\" Or or they're like just in a in a flow state where there's",
+   "label": "41:50"
+  },
+  {
+   "start": 2519.119,
+   "dur": 8.72,
+   "text": "just programming the entire day when I feel like the reality and this is the reality of all work is that most of it is boring, right? Can you speak to that",
+   "label": "41:59"
+  },
+  {
+   "start": 2527.839,
+   "dur": 8.48,
+   "text": "as well? The day-to-day what it actually feels like and the misconceptions people have. Yeah, I had I I for my book I came",
+   "label": "42:07"
+  },
+  {
+   "start": 2536.319,
+   "dur": 6.641,
+   "text": "up with what I thought was a really great analogy. So comparing a retail trader what a retail trader does to what",
+   "label": "42:16"
+  },
+  {
+   "start": 2542.96,
+   "dur": 9.28,
+   "text": "a quantitative hedge fund does is like comparing driving a bus on the New Jersey turnpike with winning a Formula 1 race.",
+   "label": "42:22"
+  },
+  {
+   "start": 2552.24,
+   "dur": 4.72,
+   "text": "Totally different things. One has absolutely nothing to do with the other.",
+   "label": "42:32"
+  },
+  {
+   "start": 2556.96,
+   "dur": 7.28,
+   "text": "uh and yeah in a successful quantitative hedge fund is a great deal of mundanity",
+   "label": "42:36"
+  },
+  {
+   "start": 2564.24,
+   "dur": 7.52,
+   "text": "though AI is going to change that. In my current fund we use AI as basically research assistance. They do all the",
+   "label": "42:44"
+  },
+  {
+   "start": 2571.76,
+   "dur": 9.04,
+   "text": "data cleaning. They do all the the mundane uh you know data structures and making sure this set of data is associated with",
+   "label": "42:51"
+  },
+  {
+   "start": 2580.8,
+   "dur": 5.76,
+   "text": "that set of data and a lot of the the really low-level grunt stuff. we've",
+   "label": "43:00"
+  },
+  {
+   "start": 2586.56,
+   "dur": 6.4,
+   "text": "handed off to AI. Um, with that said,",
+   "label": "43:06"
+  },
+  {
+   "start": 2592.96,
+   "dur": 8.0,
+   "text": "yeah, it is not uh the day on day. In fact, it isn't even a goal to make it exciting. The goal is to make it as",
+   "label": "43:12"
+  },
+  {
+   "start": 2600.96,
+   "dur": 11.359,
+   "text": "unexciting as possible. What you want to do like Goldman Sachs Goldman Sachs trading floor collectively makes money 365 days a year.",
+   "label": "43:20"
+  },
+  {
+   "start": 2612.319,
+   "dur": 6.641,
+   "text": "A stunning statistic when you think that through, right? They almost never lose",
+   "label": "43:32"
+  },
+  {
+   "start": 2618.96,
+   "dur": 8.8,
+   "text": "money on a full day. Almost never. And the reason is that they built this decision-making structure that is always",
+   "label": "43:38"
+  },
+  {
+   "start": 2627.76,
+   "dur": 8.48,
+   "text": "one step ahead of the competition in some small way. And they manage the risks between them well enough so that",
+   "label": "43:47"
+  },
+  {
+   "start": 2636.24,
+   "dur": 11.68,
+   "text": "the net result is a profit on virtually every day. have one down day every third year or something. And and Gold Coleman is not a particularly quantitative shop.",
+   "label": "43:56"
+  },
+  {
+   "start": 2647.92,
+   "dur": 6.72,
+   "text": "They're still highly discretionary. In quantitative work, it's even more disciplined. You know, the kind of thing",
+   "label": "44:07"
+  },
+  {
+   "start": 2654.64,
+   "dur": 11.12,
+   "text": "that leads to a profit is here's a good example. So in 2003, I built my first successful quantitative trading system.",
+   "label": "44:14"
+  },
+  {
+   "start": 2665.76,
+   "dur": 7.52,
+   "text": "This was a system which used natural language parsing to read the news and trade the result. Now I had this is",
+   "label": "44:25"
+  },
+  {
+   "start": 2673.28,
+   "dur": 6.319,
+   "text": "where that Joe Stiglets idea comes in, right? I had a different vision of how you apply that information to markets.",
+   "label": "44:33"
+  },
+  {
+   "start": 2679.599,
+   "dur": 7.121,
+   "text": "So I I was working through that from sort of a different direction and it turned out to be wildly successful. That",
+   "label": "44:39"
+  },
+  {
+   "start": 2686.72,
+   "dur": 8.56,
+   "text": "was the big idea. So I wrote a system which read the news. This was so early in the equation, by the way, that there was nobody I could buy a news database",
+   "label": "44:46"
+  },
+  {
+   "start": 2695.28,
+   "dur": 9.039,
+   "text": "from at that time. Nobody was storing it. It was just produced on the wire and then thrown away. So, I had First off, that's 2003 to think of that.",
+   "label": "44:55"
+  },
+  {
+   "start": 2704.319,
+   "dur": 8.321,
+   "text": "Kudos because I feel like people are trying to think about that today when starting out. They're like, whoa, you know, but please continue.",
+   "label": "45:04"
+  },
+  {
+   "start": 2712.64,
+   "dur": 8.4,
+   "text": "So, 2003, I built this thing. The very first thing I had to build was a tool to read the newswire and store all the data in the database. So I could use it for",
+   "label": "45:12"
+  },
+  {
+   "start": 2721.04,
+   "dur": 9.039,
+   "text": "back testing. It took me two I'd started coding in 2001 but I needed two years of data to test. So that was the only way I",
+   "label": "45:21"
+  },
+  {
+   "start": 2730.079,
+   "dur": 7.52,
+   "text": "could get it. 2003 I actually built the system. Uh so it used natural language parsing. It parsed all this information",
+   "label": "45:30"
+  },
+  {
+   "start": 2737.599,
+   "dur": 11.441,
+   "text": "and it traded the result. Had a holding period between 3 days and about 12 days something like that. So not a super long hold period but medium-sized.",
+   "label": "45:37"
+  },
+  {
+   "start": 2749.04,
+   "dur": 8.4,
+   "text": "I built that system. I I went through the drama of getting being allowed to turn it on. I got it turned on. We got",
+   "label": "45:49"
+  },
+  {
+   "start": 2757.44,
+   "dur": 4.48,
+   "text": "some risk thrown into it. Started doing spectacularly well.",
+   "label": "45:57"
+  },
+  {
+   "start": 2761.92,
+   "dur": 8.399,
+   "text": "After about a year, sharp ratio started to decline, returns started to uh level off a little bit. Things started to",
+   "label": "46:01"
+  },
+  {
+   "start": 2770.319,
+   "dur": 6.561,
+   "text": "decay. So, what was the work I needed to do then? Well, I needed to look at the results I'd produced and find better",
+   "label": "46:10"
+  },
+  {
+   "start": 2776.88,
+   "dur": 8.56,
+   "text": "hedges. So instead of using like the S&P for a hedge, I had to use sector ETFs or something, right? And then once I did",
+   "label": "46:16"
+  },
+  {
+   "start": 2785.44,
+   "dur": 6.24,
+   "text": "that, performance improved. I got another couple of years out of it.",
+   "label": "46:25"
+  },
+  {
+   "start": 2791.68,
+   "dur": 6.88,
+   "text": "Now it's declining again. Now what do I do? Well, okay, I get rid of the sector ETFs as hedges and I start treating beta",
+   "label": "46:31"
+  },
+  {
+   "start": 2798.56,
+   "dur": 7.2,
+   "text": "and gamma hedging separately. So I'm maybe going to do a little bit of options hedging or whatever. I'm gonna fine-tune the results so I'm getting",
+   "label": "46:38"
+  },
+  {
+   "start": 2805.76,
+   "dur": 6.96,
+   "text": "more idiosyncratic risk than uh you know than market risk than beta.",
+   "label": "46:45"
+  },
+  {
+   "start": 2812.72,
+   "dur": 8.16,
+   "text": "Uh so the big idea in 2001 or 2003 was this really great big thing, this new",
+   "label": "46:52"
+  },
+  {
+   "start": 2820.88,
+   "dur": 13.6,
+   "text": "thing, right? But in 2005 and in 2007 and 2009 and 2010, that was simple financial engineering.",
+   "label": "47:00"
+  },
+  {
+   "start": 2834.48,
+   "dur": 7.839,
+   "text": "That was the same sort of boring stuff that I'd been doing as a research analyst 10 years before, right? finding a better way to hedge this structure and",
+   "label": "47:14"
+  },
+  {
+   "start": 2842.319,
+   "dur": 7.28,
+   "text": "improve the performance. So, you know, one big idea and it turned into quite a bit of money. It was a very very",
+   "label": "47:22"
+  },
+  {
+   "start": 2849.599,
+   "dur": 3.841,
+   "text": "profitable strategy over the nine years I ran it.",
+   "label": "47:29"
+  },
+  {
+   "start": 2853.44,
+   "dur": 8.24,
+   "text": "Uh but for eight years of it, it was just elbows up to, you know, in the mud up to",
+   "label": "47:33"
+  },
+  {
+   "start": 2861.68,
+   "dur": 7.52,
+   "text": "your elbows wrestling with making sure that it squeezed as much alpha out of the markets as it could. It was frankly",
+   "label": "47:41"
+  },
+  {
+   "start": 2869.2,
+   "dur": 9.2,
+   "text": "dull work kind of work that you know I appreciate because I don't I I think excitement is wildly overbid in finance.",
+   "label": "47:49"
+  },
+  {
+   "start": 2878.4,
+   "dur": 7.04,
+   "text": "I nothing I like better than making a nice steady profit every single day. Don't tell me we lost a bunch of money.",
+   "label": "47:58"
+  },
+  {
+   "start": 2885.44,
+   "dur": 8.72,
+   "text": "I don't want to know. Let's put steps in place to make sure we don't. You know, excitement is over bid in finance.",
+   "label": "48:05"
+  },
+  {
+   "start": 2894.16,
+   "dur": 7.919,
+   "text": "Oh yeah. Yeah. If you're if you want to get into trading for the excitement, don't do it for a living.",
+   "label": "48:14"
+  },
+  {
+   "start": 2902.079,
+   "dur": 2.321,
+   "text": "That's you're you're in the wrong game.",
+   "label": "48:22"
+  },
+  {
+   "start": 2904.4,
+   "dur": 4.32,
+   "text": "And that attitude alone will keep you from advancing in my opinion.",
+   "label": "48:24"
+  },
+  {
+   "start": 2908.72,
+   "dur": 7.28,
+   "text": "And would you argue that the type of person that wants to get in for the excitement? That's already an indicator that it's not for you.",
+   "label": "48:28"
+  },
+  {
+   "start": 2916.0,
+   "dur": 8.319,
+   "text": "Yeah, exactly. If if you think, \"Wow, that would be a really great exciting job.\" That's the that's the wrong choice. Go",
+   "label": "48:36"
+  },
+  {
+   "start": 2924.319,
+   "dur": 8.401,
+   "text": "to work in Silicon Valley. Find an exciting job in venture capital. Don't do it in trading because there's an",
+   "label": "48:44"
+  },
+  {
+   "start": 2932.72,
+   "dur": 8.879,
+   "text": "excess of excitement, you know. And one of my little favorite little statistics, I don't know that this really applies,",
+   "label": "48:52"
+  },
+  {
+   "start": 2941.599,
+   "dur": 4.72,
+   "text": "but maybe we can just think about it a little bit outside the box.",
+   "label": "49:01"
+  },
+  {
+   "start": 2946.319,
+   "dur": 7.121,
+   "text": "One of the things that an early analyst will do is he'll look at a price chart and he'll say, \"Well, some days it moves up a little or down a little, but some",
+   "label": "49:06"
+  },
+  {
+   "start": 2953.44,
+   "dur": 8.8,
+   "text": "days it really moves up a lot.\" And like there's three of those days a year, so if I could just predict those, I'll make a huge amount of money. And they invest",
+   "label": "49:13"
+  },
+  {
+   "start": 2962.24,
+   "dur": 7.119,
+   "text": "this huge amount of effort in trying to predict those days. And what they don't realize is that the reason those days",
+   "label": "49:22"
+  },
+  {
+   "start": 2969.359,
+   "dur": 5.041,
+   "text": "are so big is because no one was able to predict them.",
+   "label": "49:29"
+  },
+  {
+   "start": 2974.4,
+   "dur": 7.679,
+   "text": "That's what a market does when something happens that no one else expected, that no one had already put a position on or",
+   "label": "49:34"
+  },
+  {
+   "start": 2982.079,
+   "dur": 8.321,
+   "text": "hedged for whatever. That's what a market does. It shows you a great big move up or down, right? So, they've just",
+   "label": "49:42"
+  },
+  {
+   "start": 2990.4,
+   "dur": 8.4,
+   "text": "spent uh, you know, who knows how much energy and effort trying to pred predict the thing that is least predictable all",
+   "label": "49:50"
+  },
+  {
+   "start": 2998.8,
+   "dur": 7.36,
+   "text": "because they're drawn to it for excitement's sake. you know, and it's one of those weird psychological ways",
+   "label": "49:58"
+  },
+  {
+   "start": 3006.16,
+   "dur": 5.52,
+   "text": "that, you know, that sort of attitude makes you waste time.",
+   "label": "50:06"
+  },
+  {
+   "start": 3011.68,
+   "dur": 8.96,
+   "text": "How do top hedge funds think about pricing the unexpected or do they even try to price the unexpected?",
+   "label": "50:11"
+  },
+  {
+   "start": 3020.64,
+   "dur": 8.64,
+   "text": "Well, uh, you know, you think about it as a as a distribution, right? I I tend to think of everything these days as a distribution.",
+   "label": "50:20"
+  },
+  {
+   "start": 3029.28,
+   "dur": 6.72,
+   "text": "uh you know it's not um what it'll be like one time you know it's like what it is what is it the propensity of times",
+   "label": "50:29"
+  },
+  {
+   "start": 3036.0,
+   "dur": 8.64,
+   "text": "that I do it so what you're really asking about is tail risk and there's been a spectacular amount of",
+   "label": "50:36"
+  },
+  {
+   "start": 3044.64,
+   "dur": 7.12,
+   "text": "intellectual energy thrown into trying to manage tail risk in fact I would argue that the difference between",
+   "label": "50:44"
+  },
+  {
+   "start": 3051.76,
+   "dur": 8.799,
+   "text": "physics and trading financial you know financial return statistics is that in physics they're dealing with",
+   "label": "50:51"
+  },
+  {
+   "start": 3060.559,
+   "dur": 10.56,
+   "text": "truly random phenomenon and in trading they're taking deterministic phenomenon and pretending they're random because it's the only tools they've got.",
+   "label": "51:00"
+  },
+  {
+   "start": 3071.119,
+   "dur": 8.161,
+   "text": "So there, you know, we look at tail risk and we try and find some quantitative way to measure and grapple with it.",
+   "label": "51:11"
+  },
+  {
+   "start": 3079.28,
+   "dur": 6.96,
+   "text": "And I find it's very easy to get a hold of as soon as you realize that most of that tail risk is just a product of",
+   "label": "51:19"
+  },
+  {
+   "start": 3086.24,
+   "dur": 8.879,
+   "text": "somebody outsmarting you. They knew you didn't. So if you look not at the result, but look at the",
+   "label": "51:26"
+  },
+  {
+   "start": 3095.119,
+   "dur": 7.361,
+   "text": "cause, it's going to be a little bit easier to get to. But what do large funds do uh to anticipate tail risk?",
+   "label": "51:35"
+  },
+  {
+   "start": 3102.48,
+   "dur": 5.76,
+   "text": "Well, a variety of things. It really depends the level at which the decision is made, right?",
+   "label": "51:42"
+  },
+  {
+   "start": 3108.24,
+   "dur": 6.72,
+   "text": "Um what's a what's a good example? So, I'm not going to name the firm I was working",
+   "label": "51:48"
+  },
+  {
+   "start": 3114.96,
+   "dur": 7.119,
+   "text": "at, but the firm had a basis trader uh which was his his trade was US",
+   "label": "51:54"
+  },
+  {
+   "start": 3122.079,
+   "dur": 9.121,
+   "text": "treasuries against US Treasury futures, cheapest to deliver, that sort of thing, right? So, very very stable",
+   "label": "52:02"
+  },
+  {
+   "start": 3131.2,
+   "dur": 9.04,
+   "text": "uh structure, very stable return series, huge leverage, massive leverage.",
+   "label": "52:11"
+  },
+  {
+   "start": 3140.24,
+   "dur": 7.76,
+   "text": "He would trade these two assets and he made a lot of money on it. And eventually the risk manager figured out that the reason he was making so much",
+   "label": "52:20"
+  },
+  {
+   "start": 3148.0,
+   "dur": 8.64,
+   "text": "money on it was that he was buying his treasuries at 1 in the afternoon and he was hedging them at 25959",
+   "label": "52:28"
+  },
+  {
+   "start": 3156.64,
+   "dur": 8.8,
+   "text": "right before the market closed. So he looked like he was market neutral, but in reality all day long he'd been carrying this huge beta.",
+   "label": "52:36"
+  },
+  {
+   "start": 3165.44,
+   "dur": 6.24,
+   "text": "That's his tail risk, right? that was the tail risk that was showing up in his returns that nobody could figure out.",
+   "label": "52:45"
+  },
+  {
+   "start": 3171.68,
+   "dur": 7.84,
+   "text": "Eventually the risk manager of the CI CRO figured it out and forbid him from doing it anymore. And there was a lot of",
+   "label": "52:51"
+  },
+  {
+   "start": 3179.52,
+   "dur": 6.559,
+   "text": "drama about that. Um so that's one way to handle tail risk is figure out the",
+   "label": "52:59"
+  },
+  {
+   "start": 3186.079,
+   "dur": 8.961,
+   "text": "actual source and either buy into it or don't buy into it. More often than not, you're going to not buy into it. That",
+   "label": "53:06"
+  },
+  {
+   "start": 3195.04,
+   "dur": 8.72,
+   "text": "big move is not something that's reliable. What you want is reliable, something you can predict, right? All the finances are probability of",
+   "label": "53:15"
+  },
+  {
+   "start": 3203.76,
+   "dur": 7.52,
+   "text": "discounted cash flows. In my experience, probability is where most of the room is, right? Not that hard to figure out,",
+   "label": "53:23"
+  },
+  {
+   "start": 3211.28,
+   "dur": 7.2,
+   "text": "you know, what the range of future dividends will be from Nvidia or what their revenue is going to look like or",
+   "label": "53:31"
+  },
+  {
+   "start": 3218.48,
+   "dur": 8.16,
+   "text": "whatever. you know, you can predict that within a certain range, but the probabilities are what's important.",
+   "label": "53:38"
+  },
+  {
+   "start": 3226.64,
+   "dur": 6.8,
+   "text": "That story, I think, is so interesting because the incentives that are at play",
+   "label": "53:46"
+  },
+  {
+   "start": 3233.44,
+   "dur": 7.119,
+   "text": "when you're at a big fund are ones where how do I take as much risk as possible",
+   "label": "53:53"
+  },
+  {
+   "start": 3240.559,
+   "dur": 9.28,
+   "text": "uh ride beta somewhat so that I can get my 20% cut? And so I have a question I guess in two parts about that.",
+   "label": "54:00"
+  },
+  {
+   "start": 3249.839,
+   "dur": 0.321,
+   "text": "Sure.",
+   "label": "54:09"
+  },
+  {
+   "start": 3250.16,
+   "dur": 8.159,
+   "text": "Um today at very sophisticated shops are there ways in which people can actually game the system and then you don't have",
+   "label": "54:10"
+  },
+  {
+   "start": 3258.319,
+   "dur": 3.04,
+   "text": "to tell me if you think there ways you don't have to say which ones those are.",
+   "label": "54:18"
+  },
+  {
+   "start": 3261.359,
+   "dur": 6.881,
+   "text": "And then number two how do those guys I guess prevent their traders PMs from doing that sort of thing.",
+   "label": "54:21"
+  },
+  {
+   "start": 3268.24,
+   "dur": 8.4,
+   "text": "I had the benefit of working with some exceptionally smart uh chief risk officers. the chief risk",
+   "label": "54:28"
+  },
+  {
+   "start": 3276.64,
+   "dur": 9.439,
+   "text": "officer at Moore Capital and the chief risk officer at Caxton. I was very close to both of them. They were transcendently brilliant individuals.",
+   "label": "54:36"
+  },
+  {
+   "start": 3286.079,
+   "dur": 3.601,
+   "text": "Nobody was going to put anything over on them.",
+   "label": "54:46"
+  },
+  {
+   "start": 3289.68,
+   "dur": 10.8,
+   "text": "I don't know who the CRO is at Millennium. I'd be shocked if it isn't someone equally as intelligent. Um, is there a way you can game the system?",
+   "label": "54:49"
+  },
+  {
+   "start": 3300.48,
+   "dur": 8.0,
+   "text": "You know, a bigger problem is that you're gonna you're gonna think you're gaming the system and you're really not.",
+   "label": "55:00"
+  },
+  {
+   "start": 3308.48,
+   "dur": 7.119,
+   "text": "Uh, one problem I've seen even experienced traders, one trap I've seen them fall into, is the is the gamma",
+   "label": "55:08"
+  },
+  {
+   "start": 3315.599,
+   "dur": 8.0,
+   "text": "trap, right? Gamma hedging is much more difficult than it looks like. It's it's not simple.",
+   "label": "55:15"
+  },
+  {
+   "start": 3323.599,
+   "dur": 8.801,
+   "text": "You can go out there and sell options for the premium and make money 99 days out of 100. And for 98 of those 99 days,",
+   "label": "55:23"
+  },
+  {
+   "start": 3332.4,
+   "dur": 8.56,
+   "text": "you're sure you're brilliant. You've come up with something totally new. It's going to make you rich. You don't make much money every day, but you make it",
+   "label": "55:32"
+  },
+  {
+   "start": 3340.96,
+   "dur": 8.48,
+   "text": "every day. So, all you need to do is multiply your size by 10,000 or whatever, and you're going to get rich because it makes money every day. You",
+   "label": "55:40"
+  },
+  {
+   "start": 3349.44,
+   "dur": 6.24,
+   "text": "think you've cracked the code. You haven't cracked the code. What you've done is you've compressed your risk.",
+   "label": "55:49"
+  },
+  {
+   "start": 3355.68,
+   "dur": 12.32,
+   "text": "you've traded uh you know a 1% gain or a half a percent or tenth of a percent gain every day for a 150% loss on the 99th day.",
+   "label": "55:55"
+  },
+  {
+   "start": 3368.0,
+   "dur": 7.28,
+   "text": "Right? So when you average that over years you're going to be a loser",
+   "label": "56:08"
+  },
+  {
+   "start": 3375.28,
+   "dur": 9.76,
+   "text": "but on the way up you get paid. So, you know, hedge fund, you're a portfolio manager at a hedge fund, you're going to get paid every year. You get a check.",
+   "label": "56:15"
+  },
+  {
+   "start": 3385.04,
+   "dur": 8.4,
+   "text": "Maybe they hold back some, pay in stock later, whatever. But you're going to get paid every year. So, if you make money being short gamma, year one, you get",
+   "label": "56:25"
+  },
+  {
+   "start": 3393.44,
+   "dur": 9.359,
+   "text": "paid. Year two, you get paid. Year three, you lose more than you made in the last two. So, you're a net loser overall, but you still got paid. Maybe",
+   "label": "56:33"
+  },
+  {
+   "start": 3402.799,
+   "dur": 5.121,
+   "text": "you get fired. You go to another shop and do the same thing over again.",
+   "label": "56:42"
+  },
+  {
+   "start": 3407.92,
+   "dur": 8.879,
+   "text": "That's a a common error. I've seen it many many times. Now, I would imagine that the Millennium guys",
+   "label": "56:47"
+  },
+  {
+   "start": 3416.799,
+   "dur": 9.681,
+   "text": "and Bridgewater guys and you know, all of everybody is smart enough to see that coming. Now, uh so yeah, I would not bet",
+   "label": "56:56"
+  },
+  {
+   "start": 3426.48,
+   "dur": 10.72,
+   "text": "on being able to let you kind of have to invert all of these all of this thinking, right? The reason they're that big is because they know how to do this.",
+   "label": "57:06"
+  },
+  {
+   "start": 3437.2,
+   "dur": 7.04,
+   "text": "Therefore, your ability to do it is not going to work. Don't try and gain the system. Try and be honest. Try and",
+   "label": "57:17"
+  },
+  {
+   "start": 3444.24,
+   "dur": 8.4,
+   "text": "being a smart guy maybe is a requirement for quantitative finance as opposed to something that makes you special. But um",
+   "label": "57:24"
+  },
+  {
+   "start": 3452.64,
+   "dur": 9.28,
+   "text": "but there is a value in it. I mean, it's not like it's nothing. And with all the critical things I've said, how difficult it is and all of that, people come into",
+   "label": "57:32"
+  },
+  {
+   "start": 3461.92,
+   "dur": 7.52,
+   "text": "the industry cold, build successful strategies, and make vast amounts of money every single year. Something new",
+   "label": "57:41"
+  },
+  {
+   "start": 3469.44,
+   "dur": 8.48,
+   "text": "comes along every single year. It's usually a small improvement on something that exists already, but that's not the point if you're the guy who's doing it,",
+   "label": "57:49"
+  },
+  {
+   "start": 3477.92,
+   "dur": 7.679,
+   "text": "right? So, I don't want to be too discouraging there. There is a path for this. It's just there's a whole lot of",
+   "label": "57:57"
+  },
+  {
+   "start": 3485.599,
+   "dur": 8.161,
+   "text": "people in line to get on that path. A lot more than there used to be. You know, when I went to more capital, it",
+   "label": "58:05"
+  },
+  {
+   "start": 3493.76,
+   "dur": 8.4,
+   "text": "really wasn't that crowded. Now, people would knife you in your sleep to get into more capital. And it's a family",
+   "label": "58:13"
+  },
+  {
+   "start": 3502.16,
+   "dur": 7.679,
+   "text": "fund now. to get into Millennium or to get into 72 or two sigma, you know, the shops that are that are doing that sort",
+   "label": "58:22"
+  },
+  {
+   "start": 3509.839,
+   "dur": 5.601,
+   "text": "of thing, people will, you know, there's a a whole lot of people want to be there and there's very",
+   "label": "58:29"
+  },
+  {
+   "start": 3515.44,
+   "dur": 7.359,
+   "text": "few roles available for them to take. So on the topic of people gaming the",
+   "label": "58:35"
+  },
+  {
+   "start": 3522.799,
+   "dur": 10.0,
+   "text": "system, uh, you know, having this return stream where they've compressed their risk, make money for two years, blow up, move to new fund, try to do the same thing.",
+   "label": "58:42"
+  },
+  {
+   "start": 3532.799,
+   "dur": 8.8,
+   "text": "When fund managers blow up, can they bounce back? Can they, you know, I imagine, and I'm just thinking about, say you're at a pod shop and maybe you",
+   "label": "58:52"
+  },
+  {
+   "start": 3541.599,
+   "dur": 8.081,
+   "text": "don't own your track record and you got fired, but you say you left. Um, yeah. How does that work?",
+   "label": "59:01"
+  },
+  {
+   "start": 3549.68,
+   "dur": 7.439,
+   "text": "So, I I can only tell you about my experience. Uh I'm a peasant. I went to",
+   "label": "59:09"
+  },
+  {
+   "start": 3557.119,
+   "dur": 8.641,
+   "text": "a state university. I um you know, my father was um of modest means. We grew",
+   "label": "59:17"
+  },
+  {
+   "start": 3565.76,
+   "dur": 7.359,
+   "text": "up what most people would call poor. Uh I did not go to eaten. I did not go to Oxbridge.",
+   "label": "59:25"
+  },
+  {
+   "start": 3573.119,
+   "dur": 9.44,
+   "text": "Most of the people I worked with at JP Morgan and and through the rest of my career were those people. Um,",
+   "label": "59:33"
+  },
+  {
+   "start": 3582.559,
+   "dur": 7.841,
+   "text": "just as an a brief anecdote, I was the smartest kid in all of my grammar schools. We moved around a lot. I was the smartest kid in my high school",
+   "label": "59:42"
+  },
+  {
+   "start": 3590.4,
+   "dur": 7.76,
+   "text": "classes. I was the smartest kid in most of my college classes. I'd be surprised if it wasn't all of them. I'm trying to be open-minded. I'd say I was smarter",
+   "label": "59:50"
+  },
+  {
+   "start": 3598.16,
+   "dur": 10.08,
+   "text": "than most of my professors as well. When I got to JP Morgan, I was nobody. I was in the bottom 25% at best.",
+   "label": "59:58"
+  },
+  {
+   "start": 3608.24,
+   "dur": 8.16,
+   "text": "The the they had drawn in the best, most accomplished, most advanced,",
+   "label": "1:00:08"
+  },
+  {
+   "start": 3616.4,
+   "dur": 8.159,
+   "text": "hardest working, most self-disciplined, top of the top of the top. Take the hardest schools in the world, the most",
+   "label": "1:00:16"
+  },
+  {
+   "start": 3624.559,
+   "dur": 8.721,
+   "text": "difficult program. take the top 2% of the people that graduate from that program and filter them by personality and that's who walked in the door at JP",
+   "label": "1:00:24"
+  },
+  {
+   "start": 3633.28,
+   "dur": 8.48,
+   "text": "Morgan in 1990. Right? I was so outclassed. I had no idea that it these people existed.",
+   "label": "1:00:33"
+  },
+  {
+   "start": 3641.76,
+   "dur": 6.64,
+   "text": "Uh in most of the hedge fund industry it's people like that too. Maybe their, you know, father is the house in the",
+   "label": "1:00:41"
+  },
+  {
+   "start": 3648.4,
+   "dur": 8.8,
+   "text": "house of lords or uh, you know, their great-grandfather was treasury secretary to secretary to Warren Harding or some",
+   "label": "1:00:48"
+  },
+  {
+   "start": 3657.2,
+   "dur": 6.96,
+   "text": "stuff like that. They've got family connections, school connections, and other connections that embed them in the",
+   "label": "1:00:57"
+  },
+  {
+   "start": 3664.16,
+   "dur": 11.199,
+   "text": "industry in a way that I never really had. The only thing I had was a sharp mind and a an unhealthy work ethic. I worked too hard.",
+   "label": "1:01:04"
+  },
+  {
+   "start": 3675.359,
+   "dur": 8.321,
+   "text": "Um, so I never blew up. I've had periods where I had singledigit returns, but",
+   "label": "1:01:15"
+  },
+  {
+   "start": 3683.68,
+   "dur": 8.96,
+   "text": "I've never blown up. Never had a down year in managing money. Um, so I can't really speak to what would happen if you",
+   "label": "1:01:23"
+  },
+  {
+   "start": 3692.64,
+   "dur": 7.199,
+   "text": "do that, having never done it. I imagine based on all my other experience in the industry that if it happened to me, I'd",
+   "label": "1:01:32"
+  },
+  {
+   "start": 3699.839,
+   "dur": 7.921,
+   "text": "just be out. that they don't have room for second chances for guys from the trailer park. You know what I mean? If",
+   "label": "1:01:39"
+  },
+  {
+   "start": 3707.76,
+   "dur": 10.88,
+   "text": "you went to eaten and you played polo with the prince, they'll find room for you somewhere else. But I think that's how it goes.",
+   "label": "1:01:47"
+  },
+  {
+   "start": 3718.64,
+   "dur": 4.56,
+   "text": "And if that means the world's unfair, then guess what? World's unfair.",
+   "label": "1:01:58"
+  },
+  {
+   "start": 3723.2,
+   "dur": 8.56,
+   "text": "Don't like it? Don't have to. But that's how the world is, right? That's that's another thing about the hedge fund industry is you don't get anything for",
+   "label": "1:02:03"
+  },
+  {
+   "start": 3731.76,
+   "dur": 3.28,
+   "text": "pretending the world is any different than it really is.",
+   "label": "1:02:11"
+  },
+  {
+   "start": 3735.04,
+   "dur": 7.2,
+   "text": "You know, you um one example and I promised you some controversial stuff that'll get people",
+   "label": "1:02:15"
+  },
+  {
+   "start": 3742.24,
+   "dur": 8.48,
+   "text": "mad at me. There are very very very few women in institutional trading.",
+   "label": "1:02:22"
+  },
+  {
+   "start": 3750.72,
+   "dur": 6.96,
+   "text": "Very few. Why? I don't know. None of my business. Let them figure that out. I will tell you this though, one effect of",
+   "label": "1:02:30"
+  },
+  {
+   "start": 3757.68,
+   "dur": 8.72,
+   "text": "that is that when you meet a woman in institutional trading, they are unbelievably competent. I think the",
+   "label": "1:02:37"
+  },
+  {
+   "start": 3766.4,
+   "dur": 8.0,
+   "text": "smartest person I ever met was someone, a woman I worked with at Tutor who is now CIO of UBS,",
+   "label": "1:02:46"
+  },
+  {
+   "start": 3774.4,
+   "dur": 8.24,
+   "text": "uh, who's not only is she a very, very nice person. Um, but she's",
+   "label": "1:02:54"
+  },
+  {
+   "start": 3782.64,
+   "dur": 8.159,
+   "text": "I think the smartest human I've ever met. She's just off the charts brilliant. I've had I've been lucky enough to work with a bunch of women in",
+   "label": "1:03:02"
+  },
+  {
+   "start": 3790.799,
+   "dur": 8.161,
+   "text": "the industry. And all of them were absolutely the best of the best of the best of the best. Better than 99% of the men.",
+   "label": "1:03:10"
+  },
+  {
+   "start": 3798.96,
+   "dur": 8.8,
+   "text": "And that's because there aren't that many of them. They don't it's it's not a priority. You don't get anything just for being female in trading. It's",
+   "label": "1:03:18"
+  },
+  {
+   "start": 3807.76,
+   "dur": 7.76,
+   "text": "results. Which isn't to say there isn't politics. I just mentioned there are some politics in the industry. It's impossible to avoid. You can't have",
+   "label": "1:03:27"
+  },
+  {
+   "start": 3815.52,
+   "dur": 3.68,
+   "text": "three people in the same room without there being politics.",
+   "label": "1:03:35"
+  },
+  {
+   "start": 3819.2,
+   "dur": 5.04,
+   "text": "But very very little as little as is possible.",
+   "label": "1:03:39"
+  },
+  {
+   "start": 3824.24,
+   "dur": 7.599,
+   "text": "The overwhelming thing that you're judged on even more than your personality and your charisma and your good looks or whatever is your",
+   "label": "1:03:44"
+  },
+  {
+   "start": 3831.839,
+   "dur": 9.441,
+   "text": "performance. If I'm, you know, delivering 20% return and a three and a half sharp and you're delivering 10%",
+   "label": "1:03:51"
+  },
+  {
+   "start": 3841.28,
+   "dur": 6.64,
+   "text": "return and a one and a half sharp, you would damn well better be related to somebody or I'm getting your capital.",
+   "label": "1:04:01"
+  },
+  {
+   "start": 3847.92,
+   "dur": 6.879,
+   "text": "The thing they care about is making money. So, it's all about performance.",
+   "label": "1:04:07"
+  },
+  {
+   "start": 3854.799,
+   "dur": 7.201,
+   "text": "That's something that's often spoken about. It is the most meritocratic industry that's said very often. But",
+   "label": "1:04:14"
+  },
+  {
+   "start": 3862.0,
+   "dur": 7.839,
+   "text": "then you've also said um you went to a state school, you didn't go to Eaton, you didn't go to these",
+   "label": "1:04:22"
+  },
+  {
+   "start": 3869.839,
+   "dur": 7.52,
+   "text": "elite institutions or um have that network of guys who went to these elite institutions. And so this is a more I",
+   "label": "1:04:29"
+  },
+  {
+   "start": 3877.359,
+   "dur": 6.881,
+   "text": "guess broad question about how truly meritocratic it is when these guys have",
+   "label": "1:04:37"
+  },
+  {
+   "start": 3884.24,
+   "dur": 8.079,
+   "text": "gotten all the right inputs. So maybe it appears meritocratic when they're there, but you think about the ecosystem that",
+   "label": "1:04:44"
+  },
+  {
+   "start": 3892.319,
+   "dur": 6.881,
+   "text": "they're embedded in and the mindset. Say dad was a a hedge fund manager. Um coached him. Okay, this is how you think",
+   "label": "1:04:52"
+  },
+  {
+   "start": 3899.2,
+   "dur": 8.08,
+   "text": "about things. Even in sports, um there are ideas that that they've just internalized that are much more difficult for someone from a different",
+   "label": "1:04:59"
+  },
+  {
+   "start": 3907.28,
+   "dur": 4.96,
+   "text": "background to grasp. You know, how do you think about that?",
+   "label": "1:05:07"
+  },
+  {
+   "start": 3912.24,
+   "dur": 9.119,
+   "text": "Uh well I I think you've hit on something important and the thing it ties us back to the broader conversation we've been having. There's a set of",
+   "label": "1:05:12"
+  },
+  {
+   "start": 3921.359,
+   "dur": 9.2,
+   "text": "filters and the goal is credibility. a degree from Oxford, Oxbridge or from MIT or from Harvard buys you a great deal of",
+   "label": "1:05:21"
+  },
+  {
+   "start": 3930.559,
+   "dur": 7.681,
+   "text": "credibility that going to Ruckers doesn't and not without good reason right to",
+   "label": "1:05:30"
+  },
+  {
+   "start": 3938.24,
+   "dur": 6.4,
+   "text": "but with that said if you can demonstrate if you can provide real evidence well",
+   "label": "1:05:38"
+  },
+  {
+   "start": 3944.64,
+   "dur": 9.12,
+   "text": "that's more firmly relied upon than someone's breeding or their network or their reputation.",
+   "label": "1:05:44"
+  },
+  {
+   "start": 3953.76,
+   "dur": 8.16,
+   "text": "you want to you want to make money on your network and your reputation and your your family's connections, you should go to venture capital where",
+   "label": "1:05:53"
+  },
+  {
+   "start": 3961.92,
+   "dur": 7.6,
+   "text": "network is everything, right? If you want to make money, if you're if you're like me and you're a peasant, if you",
+   "label": "1:06:01"
+  },
+  {
+   "start": 3969.52,
+   "dur": 8.0,
+   "text": "come from a lower socioeconomic background where you're not given any real education in how Wall Street works,",
+   "label": "1:06:09"
+  },
+  {
+   "start": 3977.52,
+   "dur": 9.2,
+   "text": "training is about as good as going to get in my opinion. And that's why you see like so Jane Street will hire",
+   "label": "1:06:17"
+  },
+  {
+   "start": 3986.72,
+   "dur": 7.359,
+   "text": "people that probably don't have uh like they hired Sam Bankman Freed,",
+   "label": "1:06:26"
+  },
+  {
+   "start": 3994.079,
+   "dur": 7.361,
+   "text": "but Sam Bankman Freed couldn't get a job at Tutor Washington. He he wouldn't be allowed to sweep the floor there because",
+   "label": "1:06:34"
+  },
+  {
+   "start": 4001.44,
+   "dur": 7.2,
+   "text": "his his personality made him lose so much credibility. But at Jane Street, they weren't really worried so much",
+   "label": "1:06:41"
+  },
+  {
+   "start": 4008.64,
+   "dur": 8.8,
+   "text": "about his personality and his whatever, right? What they were worried about was his game theory and math skills and you know, and even then he lost a bunch of",
+   "label": "1:06:48"
+  },
+  {
+   "start": 4017.44,
+   "dur": 6.08,
+   "text": "money. So, you know, maybe I should be questioning the wisdom of their decision.",
+   "label": "1:06:57"
+  },
+  {
+   "start": 4023.52,
+   "dur": 5.599,
+   "text": "With that said, I don't think it's purely meritocratic.",
+   "label": "1:07:03"
+  },
+  {
+   "start": 4029.119,
+   "dur": 6.801,
+   "text": "I do think it's as meritocratic as it gets. Uh, you know, I know if someone",
+   "label": "1:07:09"
+  },
+  {
+   "start": 4035.92,
+   "dur": 8.879,
+   "text": "came to me as a portfolio manager and had two years of rock solid history and was tapping a source of alpha that I",
+   "label": "1:07:15"
+  },
+  {
+   "start": 4044.799,
+   "dur": 6.8,
+   "text": "didn't already have in my head and, you know, it'd be very hard for me to say no to them. And I don't care if they, you",
+   "label": "1:07:24"
+  },
+  {
+   "start": 4051.599,
+   "dur": 8.24,
+   "text": "know, a third eye in the middle of their forehead or, you know, there I can't think of any individual characteristic",
+   "label": "1:07:31"
+  },
+  {
+   "start": 4059.839,
+   "dur": 6.72,
+   "text": "that would discourage me if they represented a true source of complimentary alpha because that means",
+   "label": "1:07:39"
+  },
+  {
+   "start": 4066.559,
+   "dur": 6.641,
+   "text": "I'd make money on them and you know that overrides every other instinct.",
+   "label": "1:07:46"
+  },
+  {
+   "start": 4073.2,
+   "dur": 8.639,
+   "text": "You bring up an interesting case with Sam Bankman Freed and of credibility because obviously he's very nerdy. Um",
+   "label": "1:07:53"
+  },
+  {
+   "start": 4081.839,
+   "dur": 8.72,
+   "text": "there's a um but I would also argue that he fits a certain archetype of genius whiz kid that could build up",
+   "label": "1:08:01"
+  },
+  {
+   "start": 4090.559,
+   "dur": 8.961,
+   "text": "credibility. You know, especially now you think of a quant uh you know that scene in the big short where uh Jared Vennet, the banker, he he points at his",
+   "label": "1:08:10"
+  },
+  {
+   "start": 4099.52,
+   "dur": 8.639,
+   "text": "his Asian quant who got uh first in a math competition in China. He looks at the camera and goes no fine and I was second in a math",
+   "label": "1:08:19"
+  },
+  {
+   "start": 4108.159,
+   "dur": 6.881,
+   "text": "competition. Yeah. Well, it's true. Um so Sam Bang, I don't understand the Jane",
+   "label": "1:08:28"
+  },
+  {
+   "start": 4115.04,
+   "dur": 8.319,
+   "text": "Street decision-making that brought him on board. It's the only conclusion I can come to. This is a guy who when he finally went out and started FTX, he",
+   "label": "1:08:35"
+  },
+  {
+   "start": 4123.359,
+   "dur": 8.561,
+   "text": "believed that dollar cost averaging was a sound riskmanagement strategy for a hedge fund, which tells me that the guy",
+   "label": "1:08:43"
+  },
+  {
+   "start": 4131.92,
+   "dur": 6.48,
+   "text": "should never have been invested with that amount of money. Um, but that image that you talk about, I think that's the",
+   "label": "1:08:51"
+  },
+  {
+   "start": 4138.4,
+   "dur": 8.48,
+   "text": "startup slashfounder image where if they're a little sociopathic, you kind of expect that where charisma comes in a",
+   "label": "1:08:58"
+  },
+  {
+   "start": 4146.88,
+   "dur": 7.76,
+   "text": "lot of different forms and sometimes it's just being weird. They put an over overt emphasis on that.",
+   "label": "1:09:06"
+  },
+  {
+   "start": 4154.64,
+   "dur": 5.28,
+   "text": "Let me tell you, he's not he would have been laughed out of 72.",
+   "label": "1:09:14"
+  },
+  {
+   "start": 4159.92,
+   "dur": 8.0,
+   "text": "Englander would never hire someone like that because he didn't have the ideas to back up his quantitative weirdness.",
+   "label": "1:09:19"
+  },
+  {
+   "start": 4167.92,
+   "dur": 8.319,
+   "text": "Right? So, he was a startup founder. He was not a trader and as evidenced by the fact that you know the very first thing",
+   "label": "1:09:27"
+  },
+  {
+   "start": 4176.239,
+   "dur": 8.08,
+   "text": "he did as a trader was have his people get out over their skis in terms of duration and blow up his portfolio.",
+   "label": "1:09:36"
+  },
+  {
+   "start": 4184.319,
+   "dur": 9.281,
+   "text": "And even today he still goes out on social media and says no I was solvent all along which means he doesn't know what solvent means either.",
+   "label": "1:09:44"
+  },
+  {
+   "start": 4193.6,
+   "dur": 11.84,
+   "text": "You know, in the traditional financial world, uh, it is much more conservative, much more steady. You need to convey the image that you're unflapable.",
+   "label": "1:09:53"
+  },
+  {
+   "start": 4205.44,
+   "dur": 9.279,
+   "text": "That charismatic weirdo thing works in Silicon Valley. It does not work on Wall Street or Park Avenue now, right?",
+   "label": "1:10:05"
+  },
+  {
+   "start": 4214.719,
+   "dur": 8.721,
+   "text": "Can you get a get a job at JP Morgan as a quant doing stuff like that? Well, maybe if you're really good, but they're going to keep you in your box. They're",
+   "label": "1:10:14"
+  },
+  {
+   "start": 4223.44,
+   "dur": 11.6,
+   "text": "never going to let you out because you don't have the credibility to put in front of investors. You don't have the credibility to uh enhance the firm's image in the way they want it enhanced.",
+   "label": "1:10:23"
+  },
+  {
+   "start": 4235.04,
+   "dur": 8.32,
+   "text": "Oddball weirdo from the Bay Area doesn't fly. It does in venture capital. You want a startup? Yeah, great. Here's half",
+   "label": "1:10:35"
+  },
+  {
+   "start": 4243.36,
+   "dur": 3.76,
+   "text": "a million dollars. Let's see what you can build.",
+   "label": "1:10:43"
+  },
+  {
+   "start": 4247.12,
+   "dur": 9.92,
+   "text": "You know, are you going to get a $500 billion dollar book on the swaps desk? No, not a prayer.",
+   "label": "1:10:47"
+  },
+  {
+   "start": 4257.04,
+   "dur": 6.96,
+   "text": "So, we've gone full circle. Almost. Credibility is the most important thing. We're back to credibility.",
+   "label": "1:10:57"
+  },
+  {
+   "start": 4264.0,
+   "dur": 8.56,
+   "text": "Yeah. Well, in the traditional finance, the traditional hedge fund space, I believe it is. Yes. Um, credibility comes through a lot of channels, but",
+   "label": "1:11:04"
+  },
+  {
+   "start": 4272.56,
+   "dur": 9.28,
+   "text": "it's always the same thing. Can I Is this guy telling me the truth? If he is, are the ideas he's talking about valid?",
+   "label": "1:11:12"
+  },
+  {
+   "start": 4281.84,
+   "dur": 8.399,
+   "text": "Is he making sense? Are the the ideas that he bring forth consistent with my overall view of the market as a machine?",
+   "label": "1:11:21"
+  },
+  {
+   "start": 4290.239,
+   "dur": 8.641,
+   "text": "Knowing that everything is connected and I I pretty much understand how everything works with everything else. I know, you know, what to expect of",
+   "label": "1:11:30"
+  },
+  {
+   "start": 4298.88,
+   "dur": 8.16,
+   "text": "equities when bonds goes one way or the other or what happens when the currency goes this way and where do bonds go and what do equities probably do and when",
+   "label": "1:11:38"
+  },
+  {
+   "start": 4307.04,
+   "dur": 10.24,
+   "text": "they do it? Why? Right? All of that stuff makes sense to me. So, is the thing he's saying something that fits into that program?",
+   "label": "1:11:47"
+  },
+  {
+   "start": 4317.28,
+   "dur": 7.919,
+   "text": "Does he convey a seriousness? Is he responsible? or is he going to show up, you know, high on Coke and Tuesday",
+   "label": "1:11:57"
+  },
+  {
+   "start": 4325.199,
+   "dur": 8.881,
+   "text": "morning after being out all night Monday night and do something stupid that's going to cost us money? You know, you're being given a responsibility when you've",
+   "label": "1:12:05"
+  },
+  {
+   "start": 4334.08,
+   "dur": 4.4,
+   "text": "got that decision-making authority, right? You can do stupid things with it.",
+   "label": "1:12:14"
+  },
+  {
+   "start": 4338.48,
+   "dur": 7.199,
+   "text": "Wouldn't be the first hedge fund in the world where somebody just took a trade and put it in the bottom drawer. Even worse, there's",
+   "label": "1:12:18"
+  },
+  {
+   "start": 4345.679,
+   "dur": 7.52,
+   "text": "even if you do all that, right, is he so arrogant that he believes he's smarter than everybody else? Look at uh you",
+   "label": "1:12:25"
+  },
+  {
+   "start": 4353.199,
+   "dur": 9.201,
+   "text": "remember Amaranth uh hedge fund that blew up. The guy Brian was uh he was taking up",
+   "label": "1:12:33"
+  },
+  {
+   "start": 4362.4,
+   "dur": 7.759,
+   "text": "the entire options structure of the natural gas markets times two or three, right? I",
+   "label": "1:12:42"
+  },
+  {
+   "start": 4370.159,
+   "dur": 6.881,
+   "text": "mean, he was way way out over his skis because he believed he was smarter than everybody else.",
+   "label": "1:12:50"
+  },
+  {
+   "start": 4377.04,
+   "dur": 8.8,
+   "text": "As soon as you believe that, you're going to be taught otherwise. So, these are all part of the things people are thinking about. You know, when they are either investing in you by giving you a",
+   "label": "1:12:57"
+  },
+  {
+   "start": 4385.84,
+   "dur": 8.48,
+   "text": "chair in their hedge fund or investing in you because you've started your own, you need to find a way to convince these very, very serious, very thoughtful",
+   "label": "1:13:05"
+  },
+  {
+   "start": 4394.32,
+   "dur": 9.68,
+   "text": "people who know as much about the markets as you do that you're providing an uncorrelated positive cash flow. That's the goal.",
+   "label": "1:13:14"
+  },
+  {
+   "start": 4404.0,
+   "dur": 9.44,
+   "text": "That's what a hedge fund is really designed to do is to be a a hedge for PIMCO in a way that they don't have to pay for. They get paid for taking it on",
+   "label": "1:13:24"
+  },
+  {
+   "start": 4413.44,
+   "dur": 10.4,
+   "text": "or, you know, and I say PIMCO as a as an example of one of the large institutions that puts a portion of your assets in alternative managers.",
+   "label": "1:13:33"
+  },
+  {
+   "start": 4423.84,
+   "dur": 6.399,
+   "text": "I want to extract one last bit of operational alpha from you. Okay.",
+   "label": "1:13:43"
+  },
+  {
+   "start": 4430.239,
+   "dur": 8.721,
+   "text": "I'm an emerging manager. Let's say and I hear everything you're saying. Credibility is the most important thing.",
+   "label": "1:13:50"
+  },
+  {
+   "start": 4438.96,
+   "dur": 2.4,
+   "text": "I need to build up credibility.",
+   "label": "1:13:58"
+  },
+  {
+   "start": 4441.36,
+   "dur": 7.92,
+   "text": "Out of everything that I can do, what is the single most important thing that I need to do when talking to allocators",
+   "label": "1:14:01"
+  },
+  {
+   "start": 4449.28,
+   "dur": 3.52,
+   "text": "that enforces this idea that I am credible?",
+   "label": "1:14:09"
+  },
+  {
+   "start": 4452.8,
+   "dur": 8.32,
+   "text": "Evidence audited, externally audited, multi-year returns.",
+   "label": "1:14:12"
+  },
+  {
+   "start": 4461.12,
+   "dur": 8.16,
+   "text": "Once you can provide that, everything else is just color and uh you know, personality really. If you've got two",
+   "label": "1:14:21"
+  },
+  {
+   "start": 4469.28,
+   "dur": 9.28,
+   "text": "years, if and I say two years because in equities that's sort of the benchmark, right? If you can provide two years of returns that have been audited that are",
+   "label": "1:14:29"
+  },
+  {
+   "start": 4478.56,
+   "dur": 8.4,
+   "text": "confirmed by an auditor, then that's reality. That's what you are. You are a business that produces that cash flow.",
+   "label": "1:14:38"
+  },
+  {
+   "start": 4486.96,
+   "dur": 8.88,
+   "text": "So, there's other things that you'll need to talk about. You'll need to talk about scaling. You'll need to talk about the how, where, and why. Um, but that's",
+   "label": "1:14:46"
+  },
+  {
+   "start": 4495.84,
+   "dur": 9.92,
+   "text": "that's the thing that will do it in the end. If you've got two years of, you know, qualified returns and two years is standard.",
+   "label": "1:14:55"
+  },
+  {
+   "start": 4505.76,
+   "dur": 8.399,
+   "text": "If you went to MIT, you can maybe get away with one year. You know what I mean? There's there's tradeoffs that everybody makes. If your idea is really",
+   "label": "1:15:05"
+  },
+  {
+   "start": 4514.159,
+   "dur": 7.841,
+   "text": "unique, if you've divineed something that no one else has figured out, but is still consistent with that general",
+   "label": "1:15:14"
+  },
+  {
+   "start": 4522.0,
+   "dur": 7.92,
+   "text": "picture of how markets work and you went to a good school and you're, you know, this and that and the other, all of",
+   "label": "1:15:22"
+  },
+  {
+   "start": 4529.92,
+   "dur": 8.319,
+   "text": "those things matter. But yeah, in the end, you want to walk in their office, say things which they absolutely believe.",
+   "label": "1:15:29"
+  },
+  {
+   "start": 4538.239,
+   "dur": 4.0,
+   "text": "What would make anyone believe you when you're talking about money?",
+   "label": "1:15:38"
+  },
+  {
+   "start": 4542.239,
+   "dur": 4.641,
+   "text": "proof, you know, proof more than anything else.",
+   "label": "1:15:42"
+  },
+  {
+   "start": 4546.88,
+   "dur": 7.279,
+   "text": "So, credibility comes from proof. It comes from evidence. I love that. Tom, thank you so much for coming on Odds on Open.",
+   "label": "1:15:46"
+  },
+  {
+   "start": 4554.159,
+   "dur": null,
+   "text": "No, my pleasure. It's great to talk to you.",
+   "label": "1:15:54"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-10T16:26:29+00:00"
+}
