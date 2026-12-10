@@ -1563,7 +1563,7 @@ def render_page(d):
     vid = d["id"]
     chapters = sorted(d.get("chapters") or [], key=lambda c: c["start"])
     fixed = (d.get("corrected") or {}).get("lines") or {}
-    nfix = sum(1 for pieces in fixed.values() for _, o in pieces if o is not None)
+    nfix = fix_count(d)
     checking = not d.get("corrected") and acc is not None and bool(acc.available())   # word check still to come
     pg = pangram_result(vid)
 
@@ -1682,6 +1682,7 @@ def run_upgrade(vid, log=print):
     if not f.exists():
         return None
     d = json.loads(f.read_text(encoding="utf-8"))
+    before = excerpt.lines_of(d)                       # the words as they read before this check
     entry = {"v": acc.version_of(d), "bleeps": acc.bleep_count(d)}
     rules = acc.pending(entry)
     if not rules:
@@ -1690,6 +1691,7 @@ def run_upgrade(vid, log=print):
             relaid = acc.relayout(d)                   # free: saved fixes laid out with the current rules
             save(d, quiet=True)
             if relaid:
+                excerpt_follows(vid, before, d, log)
                 write_page(d)
                 log(f"  {vid}: fixes laid out again (free)")
                 return "relaid"
@@ -1701,10 +1703,30 @@ def run_upgrade(vid, log=print):
     log(f"  upgrade: {'; '.join(r['what'] for r in rules)}")
     r = acc.correct(d, mode="selective", meta=d, log=log, only_reasons=reasons if d.get("corrected") else None)
     save(d, quiet=True)
+    excerpt_follows(vid, before, d, log)
     write_page(d)
     log(f"  upgraded to rules v{acc.CURRENT}: {r['fixes']} fix(es) in total; this run cost "
         f"${acc.spent_this_month():.2f} of ${acc.settings()['budget']:.2f} used this month")
     return r
+
+
+def excerpt_follows(vid, before, d, log=print):
+    """After a word check: "In their words" takes the corrected words too (its share card and its line on /recent
+    with it), so it never quotes a word the transcript below has since fixed. The caller rewrites the page."""
+    try:
+        changed = excerpt.follow(vid, before, excerpt.lines_of(d))
+        if changed:
+            write_indexes()
+            log(f"  {vid}: 'In their words' took the corrected words: "
+                + "; ".join(f'"{a}" -> "{b}"' for a, b in changed))
+    except Exception as e:
+        log(f"  {vid}: couldn't bring its excerpt up to date: {e.__class__.__name__}: {e}")
+
+
+def fix_count(d):
+    """How many words the word checks changed (the "N words corrected" under the title)."""
+    lines = (d.get("corrected") or {}).get("lines") or {}
+    return sum(1 for pieces in lines.values() for _, o in pieces if o is not None)
 
 
 def run_correction(vid, mode="selective", engines=None, log=print):
@@ -1715,8 +1737,10 @@ def run_correction(vid, mode="selective", engines=None, log=print):
     if not f.exists():
         raise RuntimeError(f"{vid} isn't on the site yet")
     d = json.loads(f.read_text(encoding="utf-8"))
+    before = excerpt.lines_of(d)                       # the words as they read before this check
     r = acc.correct(d, mode=mode, engines=engines, meta=d, log=log)
     save(d)
+    excerpt_follows(vid, before, d, log)
     write_page(d)
     log(f"  corrections ({mode}): {r['fixes']} word change(s); checked {r['checked_seconds']:.0f}s of audio "
         f"with {', '.join(r['engines']) or 'no engine'}; cost ${r['usd']:.3f} "
@@ -2682,7 +2706,14 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 vid = m.group(1)
                 h = excerpt.html(vid, html.escape)
                 if h:
-                    return self._send(200, "application/json", json.dumps({"html": h}))
+                    out = {"html": h}
+                    try:                             # the word check's count once it's over, so an open
+                        d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
+                        if d.get("corrected"):       # page stops saying "double-checking"
+                            out["fixes"] = fix_count(d)
+                    except Exception:
+                        pass
+                    return self._send(200, "application/json", json.dumps(out))
                 r = excerpt.result(vid)
                 pending = (DATA / f"{vid}.json").exists() and excerpt.enabled() and not (r and r.get("failed"))
                 return self._send(404, "application/json", json.dumps({"pending": bool(pending)}))
