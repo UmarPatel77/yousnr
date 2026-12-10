@@ -758,13 +758,20 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   }
   wireCut();
   // A video added in the last half hour may not have it yet: it's made right after the word check, so ask
-  // the server for it instead of waiting for this page to be republished.
+  // the server for it instead of waiting for this page to be republished. When it comes, the check is over,
+  // so the note under the title stops saying "double-checking" (the corrected words come with a reload).
   (function(){
     var slot=document.getElementById('cutslot'),added=Date.parse('2026-10-13T22:10:35+00:00'),t0=Date.now();
     if(document.getElementById('cut')||!slot||isNaN(added)||Date.now()-added>30*60000)return;
+    function checked(n){
+      var note=document.querySelector('.meta .fixnote');
+      if(!note||note.textContent.indexOf('double-checking')<0)return;
+      if(n)note.textContent=' · '+n+' word'+(n===1?'':'s')+' corrected; reload to see '+(n===1?'it':'them');
+      else note.parentNode.removeChild(note);
+    }
     function ask(){
       fetch(api+'/api/excerpt/06MiFKudGtE').then(function(r){return r.json().then(function(j){return [r.ok,j]})}).then(function(x){
-        if(x[0]&&x[1].html){slot.innerHTML=x[1].html;wireCut();return}
+        if(x[0]&&x[1].html){slot.innerHTML=x[1].html;wireCut();if(typeof x[1].fixes==='number')checked(x[1].fixes);return}
         if(x[1]&&x[1].pending&&Date.now()-t0<8*60000)setTimeout(ask,8000);
       }).catch(function(){if(Date.now()-t0<8*60000)setTimeout(ask,15000)});
     }
