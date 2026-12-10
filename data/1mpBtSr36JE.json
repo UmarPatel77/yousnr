@@ -3179,5 +3179,865 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-10T20:56:41+00:00"
+ "added": "2026-12-10T20:56:41+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "assemblyai"
+  ],
+  "at": "2026-12-10T15:56:42",
+  "lines": {
+   "63": [
+    [
+     "Obviously, you're",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "really successful in trial, so you're telling a story. Is that a right way to think about what you're doing when you're in front of a jury or no? I'm taking the",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "what I was take what's coming to mind in the middle of some of our previous conversations. This is like oh he's telling a",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "story the same way he would tell like explain something to a",
+     null
+    ]
+   ],
+   "169": [
+    [
+     "getting to talk to them, observe them, hear about their deals. Like I sit on board meetings sometime and I'm part part of the",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "board. They'll call me and just like kind of data dump",
+     null
+    ]
+   ],
+   "184": [
+    [
+     "There's got to be fucking",
+     "[ __ ]"
+    ],
+    [
+     "ideas like from being around these people, from being on these phone calls, from seeing these deals that you're just like, \"Damn, this is clever.",
+     null
+    ]
+   ],
+   "185": [
+    [
+     "I'm going to use this for me.\" You mentioned one already where it's just like, \"Oh",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "I wasn't taking care of my body.\" And like I like I learned that from Tom. I need to like that's beneficial to me.",
+     null
+    ]
+   ],
+   "260": [
+    [
+     "You're a secretive",
+     null
+    ],
+    [
+     "motherfucker",
+     "[ __ ]"
+    ],
+    [
+     "Well, I just don't you know, Egon is very well capitalized. I don't need him knowing everything. I'm kidding.",
+     null
+    ]
+   ],
+   "312": [
+    [
+     "So, we I know you're",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "texting me those little green bubbles. So, we were we were doing a I'm in the middle of a crazy stretch right now. I'm doing seven",
+     null
+    ]
+   ],
+   "313": [
+    [
+     "episodes in seven days in three different cities. And the these are new recordings and then I have over that time two or three episodes that we're releasing. So, the",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "I have to do for",
+     null
+    ]
+   ],
+   "382": [
+    [
+     "I'm looking for or the way you would even describe. I don't want to",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "psychoanalyze you.",
+     null
+    ]
+   ],
+   "397": [
+    [
+     "Okay. You're like this Mr. Wolf character. It's like, oh",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "I got a problem. This guy can fix it.",
+     null
+    ]
+   ],
+   "399": [
+    [
+     "Okay. So that is very entrepreneurial. I don't know why the hell I have to convince you that you're an entrepreneur. What the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "is going on here?",
+     null
+    ]
+   ],
+   "407": [
+    [
+     "you're good at and you just put it in one vehicle. It's like really",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "simple and you don't have to have a name. Just like you use the the example of Ari like he happened to now put it",
+     null
+    ]
+   ],
+   "457": [
+    [
+     "then uh I don't mean to interrupt you because I want to hear more about this, but like people freak the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "out because they're being talked about a certain way in social media and I heard you say it's like are you having real",
+     null
+    ]
+   ],
+   "487": [
+    [
+     "restaurant and he'd be like, \"Oh, Arnold, great to see you. Good to see you again. Let me get you your table.\" He's like, \"What the",
+     null
+    ],
+    [
+     "fuck's",
+     "[ __ ]"
+    ],
+    [
+     "wrong with this guy? He's acting like, you know, my world's not ending. And he's like, oh, the guy didn't he didn't see the movie.",
+     null
+    ]
+   ]
+  },
+  "fixes": 14,
+  "checked_seconds": 1001.5,
+  "usd": 0.0723,
+  "version": 3,
+  "flagged": [
+   [
+    "1:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:28",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:10",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:06",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:36",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "22:22",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "22:28",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "22:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "23:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "26:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "27:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "29:35",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "30:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:10",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "30:19",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "30:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "31:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "31:56",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:17",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "38:24",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "38:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "39:22",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "40:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:02",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "41:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "42:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:31",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "44:38",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "44:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:28",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "46:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "47:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:18",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "48:27",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "49:10",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:18",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "49:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:18",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "51:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "52:00",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "52:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "52:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "55:13",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "55:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "57:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "58:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:46",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "58:58",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "59:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "59:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "59:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:01:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:01:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:02:17",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

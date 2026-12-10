@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-10T20:59:26+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the closest crocodile to the boat",
+   "t": 12.9,
+   "line": 1
+  },
+  {
+   "text": "no matter how many you kill, more come",
+   "t": 33.3,
+   "line": 4
+  },
+  {
+   "text": "I can't just uh be a potted plant",
+   "t": 210.8,
+   "line": 29
+  },
+  {
+   "text": "\"They never disagree with me. They serve no purpose",
+   "t": 284.7,
+   "line": 40
+  },
+  {
+   "text": "I don't coach witnesses",
+   "t": 943.4,
+   "line": 129
+  },
+  {
+   "text": "a Buffett level simplicity",
+   "t": 1161.9,
+   "line": 157
+  },
+  {
+   "text": "I might miss a trade. I don't want to miss a trend",
+   "t": 1191.0,
+   "line": 161
+  },
+  {
+   "text": "creating a box around the whiteboard",
+   "t": 1906.3,
+   "line": 258
+  },
+  {
+   "text": "we trained robots to give massages",
+   "t": 2083.9,
+   "line": 282
+  },
+  {
+   "text": "Novelty unfolds time. Monomony collapses it",
+   "t": 2573.8,
+   "line": 353
+  },
+  {
+   "text": "this Mr. Wolf character",
+   "t": 2899.4,
+   "line": 397
+  },
+  {
+   "text": "you like your problem",
+   "t": 3183.0,
+   "line": 439
+  },
+  {
+   "text": "That's the definition of noise",
+   "t": 3398.2,
+   "line": 467
+  },
+  {
+   "text": "It's a transference, right?",
+   "t": 3447.9,
+   "line": 475
+  },
+  {
+   "text": "ferociously intelligent.\"",
+   "t": 3673.8,
+   "line": 507
+  }
+ ],
+ "cost": 0.05352,
+ "dropped": 1
+}
