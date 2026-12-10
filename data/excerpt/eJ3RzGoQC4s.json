@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-10T20:10:37+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "make people want things they didn't need",
+   "t": 72.3,
+   "line": 9
+  },
+  {
+   "text": "torches of freedom",
+   "t": 744.4,
+   "line": 102
+  },
+  {
+   "text": "from a needs to a desires culture",
+   "t": 977.1,
+   "line": 133
+  },
+  {
+   "text": "the engineering of consent",
+   "t": 1709.9,
+   "line": 227
+  },
+  {
+   "text": "constantly moving happiness machines",
+   "t": 1783.8,
+   "line": 237
+  },
+  {
+   "text": "adding an egg",
+   "t": 4877.2,
+   "line": 632
+  },
+  {
+   "text": "depth boys",
+   "t": 4950.2,
+   "line": 643
+  },
+  {
+   "text": "psychic driving",
+   "t": 6225.1,
+   "line": 803
+  },
+  {
+   "text": "the hidden persuaders",
+   "t": 6617.6,
+   "line": 854
+  },
+  {
+   "text": "there is a policeman inside all our heads",
+   "t": 7776.1,
+   "line": 1005
+  },
+  {
+   "text": "socialism in one person",
+   "t": 9305.8,
+   "line": 1198
+  },
+  {
+   "text": "Lifestyles",
+   "t": 9680.8,
+   "line": 1248
+  },
+  {
+   "text": "what he wants you to do save his butt",
+   "t": 12639.7,
+   "line": 1630
+  },
+  {
+   "text": "doggy treats",
+   "t": 13767.3,
+   "line": 1776
+  },
+  {
+   "text": "slaves of our own desires",
+   "t": 13950.6,
+   "line": 1799
+  }
+ ],
+ "cost": 0.12075,
+ "dropped": 0
+}
