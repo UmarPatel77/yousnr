@@ -33,7 +33,7 @@ USAGE = DATA / "_usage.json"
 ENGINES = ("elevenlabs", "assemblyai")
 # What each engine charges per hour of audio, in parts, as its price page lists them (checked Dec 2026; the
 # page header shows these too). YouSNR sends key terms (the rare words it's unsure of) to both.
-PRICES = {"elevenlabs": (("Scribe v2", 0.20), ("key terms", 0.05)),           # elevenlabs.io/pricing/api
+PRICES = {"elevenlabs": (("Scribe v3", 0.20), ("key terms", 0.05)),           # elevenlabs.io/pricing/api
           "assemblyai": (("Universal-3.5 Pro", 0.21), ("key terms", 0.05))}   # assemblyai.com/pricing (STT-3.7,
 PRICE_PER_HOUR = {e: round(sum(p for _, p in parts), 4) for e, parts in PRICES.items()}   # its successor: same)
 WEIGHT = {"youtube": 1.0, "captions": 0.7, "assemblyai": 1.0, "elevenlabs": 1.1}
@@ -60,11 +60,65 @@ def settings():
             "primary": os.environ.get("YOUSNR_PRIMARY", "elevenlabs")}
 
 
-def available():
+def configured():
     """Engines with a key set, primary first."""
     have = [e for e in ENGINES if os.environ.get(f"{e.upper()}_API_KEY")]
     p = settings()["primary"]
     return sorted(have, key=lambda e: e != p)
+
+
+def available():
+    """The engines a word check uses now: those with a key, minus any that ran out of credits (each gets another
+    try every few hours, so a top-up or a new billing month brings it back on its own)."""
+    st, now = engine_states(), time.time()
+    return [e for e in configured() if not (st.get(e) and st[e].get("retry", 0) > now)]
+
+
+# ---------------------------------------------------------------- an account that ran out of credits
+STATES = DATA / "_engines.json"     # {engine: {"since", "why", "retry"}} while its account is out of credits
+RETRY_OUT = 3 * 3600                # how long an empty account sits out before YouSNR tries it again
+OUT_OF_CREDITS = re.compile(r"quota_exceeded|exceeds your quota|insufficient[_ ](credit|balance|fund)|"
+                            r"payment[_ ]required|HTTP 402|balance", re.I)
+
+
+def engine_states():
+    try:
+        return json.loads(STATES.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+def out_of_credits(engine):
+    """{"since": iso time, "why": its message, "retry": unix time} while the engine's account is empty, else None."""
+    return engine_states().get(engine) or None
+
+
+def _set_state(engine, value):
+    with _usage_lock:
+        st = engine_states()
+        if (st.get(engine) or None) == value:
+            return
+        if value:
+            st[engine] = value
+        else:
+            st.pop(engine, None)
+        DATA.mkdir(exist_ok=True)
+        tmp = STATES.with_name(STATES.name + ".tmp")
+        tmp.write_text(json.dumps(st, indent=1), encoding="utf-8")
+        os.replace(tmp, STATES)
+
+
+def _note_result(engine, error=None):
+    """After each request: an out-of-credits refusal sets the engine aside for RETRY_OUT; anything that works
+    brings it back."""
+    if error is None:
+        if out_of_credits(engine):
+            _set_state(engine, None)
+    elif OUT_OF_CREDITS.search(str(error)):
+        prev = out_of_credits(engine) or {}
+        why = re.sub(r"\s+", " ", re.sub(r"^.*?\"message\":\s*\"", "", str(error))).strip(' "}')[:160]
+        _set_state(engine, {"since": prev.get("since") or datetime.datetime.now().isoformat(timespec="seconds"),
+                            "why": why, "retry": time.time() + RETRY_OUT})
 
 
 _usage_lock = threading.Lock()
@@ -584,13 +638,24 @@ def audio_seconds(path):
 # ---------------------------------------------------------------- engines
 
 def transcribe(engine, path, terms):
-    """-> [(start_seconds, word)] in the file's own timeline. Retries once without key terms if refused."""
+    """-> [(start_seconds, word)] in the file's own timeline. Retries once without key terms if refused. Notes
+    when an engine's account is out of credits (and when it works again), for available() and the header."""
     try:
-        return _transcribe(engine, path, terms)
-    except RuntimeError as e:
-        if terms and re.search(r"HTTP 4(00|22)", str(e)):
-            return _transcribe(engine, path, [])
+        try:
+            out = _transcribe(engine, path, terms)
+        except RuntimeError as e:
+            if terms and re.search(r"HTTP 4(00|22)", str(e)) and not OUT_OF_CREDITS.search(str(e)):
+                out = _transcribe(engine, path, [])
+            else:
+                raise
+    except Exception as e:
+        _note_result(engine, e)
         raise
+    _note_result(engine)
+    return out
+
+
+ELEVENLABS_MODELS = ("scribe_v3", "scribe_v2")   # the newest first; the next one if ElevenLabs refuses a model
 
 
 def _transcribe(engine, path, terms):
@@ -599,11 +664,14 @@ def _transcribe(engine, path, terms):
     if not key:
         raise RuntimeError(f"{engine.upper()}_API_KEY isn't set")
     if engine == "elevenlabs":
-        data = [("model_id", "scribe_v2"), ("timestamps_granularity", "word"), ("tag_audio_events", "false")]
-        data += [("keyterms", t) for t in terms]
-        with open(path, "rb") as fh:
-            r = requests.post("https://api.elevenlabs.io/v1/speech-to-text", headers={"xi-api-key": key},
-                              data=data, files={"file": (Path(path).name, fh)}, timeout=900)
+        for model in ELEVENLABS_MODELS:
+            data = [("model_id", model), ("timestamps_granularity", "word"), ("tag_audio_events", "false")]
+            data += [("keyterms", t) for t in terms]
+            with open(path, "rb") as fh:
+                r = requests.post("https://api.elevenlabs.io/v1/speech-to-text", headers={"xi-api-key": key},
+                                  data=data, files={"file": (Path(path).name, fh)}, timeout=900)
+            if not (r.status_code in (400, 404, 422) and "model" in r.text.lower()):
+                break
         if r.status_code != 200:
             raise RuntimeError(f"ElevenLabs HTTP {r.status_code}: {r.text[:200]}")
         return [(float(w["start"]), w["text"]) for w in r.json().get("words", [])
@@ -739,9 +807,15 @@ def correct(d, mode="selective", engines=None, meta=None, log=print, captions=No
                 channel=(meta or {}).get("channel") or d.get("channel", ""))
     meta.setdefault("chapters", d.get("chapters") or [])
     duration = meta.get("duration") or d.get("duration") or (segs[-1]["start"] + 10 if segs else 0)
+    picked = engines
     engines = [e for e in (engines or available()) if e in ENGINES]
+    if not picked:
+        for e in configured():
+            if e not in engines:
+                log(f"    · {e} skipped: out of credits since {(out_of_credits(e) or {}).get('since', '?')[:16]}")
     if not engines:
-        raise RuntimeError("no speech-recognition keys set (ELEVENLABS_API_KEY / ASSEMBLYAI_API_KEY)")
+        raise RuntimeError("no speech-recognition service to use: no ELEVENLABS_API_KEY / ASSEMBLYAI_API_KEY, or "
+                           "every account is out of credits")
     surf, p_norm, line_of, first = tokens_of(segs)
     terms = context_terms(meta, meta["chapters"])
     CACHE.mkdir(exist_ok=True)

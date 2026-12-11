@@ -1723,6 +1723,18 @@ def excerpt_follows(vid, before, d, log=print):
         log(f"  {vid}: couldn't bring its excerpt up to date: {e.__class__.__name__}: {e}")
 
 
+def engines_line():
+    """The word-check engines for status lines ("elevenlabs, assemblyai"), marking one that's out of credits."""
+    out = []
+    for e in acc.configured():
+        o = acc.out_of_credits(e)
+        if o:
+            d = datetime.datetime.fromisoformat(o["since"])
+            e += f" (out of credits since {d:%b} {d.day}; tried again every {acc.RETRY_OUT // 3600} h)"
+        out.append(e)
+    return ", ".join(out)
+
+
 def fix_count(d):
     """How many words the word checks changed (the "N words corrected" under the title)."""
     lines = (d.get("corrected") or {}).get("lines") or {}
@@ -1898,7 +1910,7 @@ class Corrector:
             self.views = json.loads(self.VIEWS.read_text(encoding="utf-8"))
         except Exception:
             self.views = {}
-        self.enabled = acc is not None and bool(acc.available())
+        self.enabled = acc is not None and bool(acc.configured())
         self.per_hour = int(os.environ.get("YOUSNR_UPGRADES_PER_HOUR", "6"))
         if self.enabled:
             threading.Thread(target=self.loop, daemon=True).start()
@@ -2774,7 +2786,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
     print(f"  local:  http://localhost:{port}/watch?v=265-EZJ_aJE")
     if corrector.enabled:
         st = acc.settings()
-        print(f"  corrections: on ({', '.join(acc.available())}); budget ${acc.spent_this_month():.2f} of "
+        print(f"  corrections: on ({engines_line()}); budget ${acc.spent_this_month():.2f} of "
               f"${st['budget']:.2f} used this month; full re-transcription at {st['full_at']} views")
     else:
         print("  corrections: off (set ELEVENLABS_API_KEY / ASSEMBLYAI_API_KEY to turn on)")
@@ -3039,7 +3051,8 @@ _meters = {"at": 0.0, "el": None, "lock": threading.Lock()}
 
 
 def _elevenlabs_account():
-    """(left, limit, reset unix) from ElevenLabs itself, checked at most every 10 minutes; None if it can't say."""
+    """(left, limit, reset unix, plan) from ElevenLabs itself, checked at most every 10 minutes; None if it can't
+    say (the key needs the "User" permission for this)."""
     with _meters["lock"]:
         if time.time() - _meters["at"] < 600:
             return _meters["el"]
@@ -3052,7 +3065,8 @@ def _elevenlabs_account():
                 b = r.json() if r.status_code == 200 else {}
                 if "character_limit" in b:
                     _meters["el"] = (int(b["character_limit"]) - int(b.get("character_count") or 0),
-                                     int(b["character_limit"]), b.get("next_character_count_reset_unix"))
+                                     int(b["character_limit"]), b.get("next_character_count_reset_unix"),
+                                     str(b.get("tier") or ""))
             except Exception:
                 pass
         return _meters["el"]
@@ -3124,44 +3138,70 @@ def meters():
     spent = _lifetime_spent()
     tiles, details, extra = [], [], []
 
-    def tile(name, left, total, text, sub, note, into=tiles):
+    def tile(name, left, total, text, sub, note, into=tiles, low=None):
         into.append({"name": name, "text": text, "sub": sub, "note": note,
-                     "low": bool(total) and left / total < 0.15})
+                     "low": (bool(total) and left / total < 0.15) if low is None else low})
 
     engines = [e for e in ("elevenlabs", "assemblyai") if (os.environ.get(f"{e.upper()}_API_KEY") or "").strip()]
     if engines and acc is not None:
         cap = acc.settings()["budget"]
         month = acc.this_month()
         left = max(0.0, cap - float(month.get("usd", 0)))
-        rate = sum(acc.PRICE_PER_HOUR[e] for e in engines)     # every unclear stretch goes to each of them
+        names = {"elevenlabs": "ElevenLabs", "assemblyai": "AssemblyAI"}
+        out = {e: acc.out_of_credits(e) for e in engines}             # an account that ran out of credits
+        running = [e for e in engines if not out[e]]
+        rate = sum(acc.PRICE_PER_HOUR[e] for e in (running or engines))   # each unclear stretch goes to each
         tile("Word checks", left, cap, f"{money(left)}/{whole(cap)}", f"≈ {hours(left / rate)} of audio · resets {day(first)}",
              f"Word checks: {money(left)} of this month's {whole(cap)} left, about {hours(left / rate)} of audio "
              f"at ${rate:.2f} an hour; resets on the 1st")
-        both = len(engines) > 1
+        both = len(running) > 1
+        if running and len(running) < len(engines):
+            how = (f"{' and '.join(names[e] for e in engines if out[e])} is out of credits, so for now each unclear "
+                   f"stretch goes to {names[running[0]]} alone, at ${rate:.2f} an hour: ")
+        elif not running:
+            how = "Both services are out of credits, so word checks wait until one is topped up: "
+        else:
+            how = (f"Each unclear stretch goes to both services below, so an hour of it costs ${rate:.2f}: " if both
+                   else f"An hour of unclear audio costs ${rate:.2f}: ")
         details.append({"name": "Word checks", "lines": [
             f"YouSNR spends at most {whole(cap)} a month re-listening to words YouTube may have misheard: "
             f"{money(left)} left",
-            (f"Each unclear stretch goes to both services below, so an hour of it costs ${rate:.2f}: " if both else
-             f"An hour of unclear audio costs ${rate:.2f}: ") + f"about {hours(left / rate)} left",
+            how + f"about {hours(left / rate)} left",
             f"Resets on the 1st ({day(first)})"]})
         for e in engines:
-            name, per = {"elevenlabs": "ElevenLabs", "assemblyai": "AssemblyAI"}[e], acc.PRICE_PER_HOUR[e]
+            name, per = names[e], acc.PRICE_PER_HOUR[e]
             secs = float((month.get("seconds") or {}).get(e, 0))
             lines = [f"${per:.2f} per hour of audio: " + " + ".join(f"${p:.2f} {what}" for what, p in acc.PRICES[e])
-                     + (", billed to the second" if e == "assemblyai" else ""),
+                     + ", billed to the second",
                      f"This month: {hours(secs / 3600)} of audio, {money(secs / 3600 * per)}"]
+            if out[e]:
+                since = datetime.datetime.fromisoformat(out[e]["since"]).date()
+                other = names[next((x for x in engines if x != e), e)]
+                lines.insert(0, f"Out of credits since {day(since)}. Until it's topped up or the plan renews, "
+                                f"{other} re-listens alone, and one service on its own only fills in bleeped words "
+                                f"(YouSNR tries {name} again every {acc.RETRY_OUT // 3600} hours)")
             if e == "elevenlabs":
                 el = _elevenlabs_account()
                 if el:
-                    a_left, a_limit, reset = el
+                    a_left, a_limit, reset, plan = el
                     renews = f", renews {day(datetime.date.fromtimestamp(int(reset)))}" if reset else ""
-                    lines.append(f"Account: {short(a_left)} of {short(a_limit)} credits left{renews}; "
-                                 "unused credits roll over, up to twice the plan")
-                    tile(name, a_left, a_limit, f"{short(a_left)}/{short(a_limit)} cr", renews.lstrip(", ") or "credits",
-                         f"ElevenLabs account: {a_left:,} of {a_limit:,} credits left{renews}", into=extra)
+                    lines.append(f"Account: {short(a_left)} of {short(a_limit)} plan credits left{renews}"
+                                 + ("; they don't roll over" if plan.lower() == "free"
+                                    else "; unused ones roll over, up to twice the plan")
+                                 + ". After them comes any prepaid Pay As You Go balance (it lasts 12 months)")
+                    tile(name, a_left, a_limit, "out of credits" if out[e] else f"{short(a_left)}/{short(a_limit)} cr",
+                         renews.lstrip(", ") or ("rare-word fixes paused" if out[e] else "credits"),
+                         (f"ElevenLabs is out of credits: until it's topped up or renews, only bleeped words get fixed"
+                          if out[e] else f"ElevenLabs account: {a_left:,} of {a_limit:,} credits left{renews}"),
+                         into=tiles if out[e] else extra, low=True if out[e] else None)
                 else:
-                    lines.append("Account: plan credits renew each month on the plan's billing date; "
-                                 "unused ones roll over, up to twice the plan")
+                    lines.append("Account: the plan's monthly allowance first, then any prepaid Pay As You Go balance "
+                                 "(it lasts 12 months); when both are used up, ElevenLabs stops until the plan renews "
+                                 "or it's topped up")
+                    if out[e]:
+                        tile(name, 0, 0, "out of credits", "rare-word fixes paused",
+                             "ElevenLabs is out of credits: until it's topped up or renews, only bleeped words get fixed",
+                             low=True)
             else:
                 a = _account_left(e, spent[e])
                 if a:
@@ -3172,6 +3212,9 @@ def meters():
                          f"AssemblyAI account: about {money(a_left)} left (YouSNR's own tally since {since})", into=extra)
                 else:
                     lines.append("Account: prepaid; it never expires and refills only when topped up")
+                if out[e]:
+                    tile(name, 0, 0, "out of credits", "rare-word fixes paused",
+                         f"{name} is out of credits: until it's topped up, only bleeped words get fixed", low=True)
             details.append({"name": name, "lines": lines, "link": PRICE_PAGES[e]})
     pst = pangram_settings()
     if pst["key"]:
@@ -3242,6 +3285,13 @@ def show_balances():
     def count(n, word):
         return f"{n} {word}" + ("" if n == 1 else "s")
 
+    def out_line(engine):                      # an account that refused a word check for lack of credits
+        o = acc.out_of_credits(engine) if acc is not None else None
+        if o:
+            d = datetime.datetime.fromisoformat(o["since"])
+            print(f"               OUT OF CREDITS since {d:%b} {d.day} {d:%H:%M}: word checks skip it and try it "
+                  f"again every {acc.RETRY_OUT // 3600} hours ({o.get('why', '')[:90]})")
+
     def made_this_month(folder, field):
         n = 0
         for f in folder.glob("*.json"):
@@ -3279,6 +3329,7 @@ def show_balances():
             acct = key_state(code, b)
     print(f"  ElevenLabs   account: {acct}")
     print(f"               YouSNR this month: ${ours['elevenlabs']:.2f} ({secs.get('elevenlabs', 0) / 60:.0f} min of audio)")
+    out_line("elevenlabs")
 
     k = (os.environ.get("ASSEMBLYAI_API_KEY") or "").strip()
     if not k:
@@ -3292,6 +3343,7 @@ def show_balances():
             acct += "; AssemblyAI shows the balance only at https://www.assemblyai.com/dashboard/account/billing"
     print(f"  AssemblyAI   account: {acct}{told('assemblyai')}")
     print(f"               YouSNR this month: ${ours['assemblyai']:.2f} ({secs.get('assemblyai', 0) / 60:.0f} min of audio)")
+    out_line("assemblyai")
     if acc is not None:
         print(f"               word checks together: ${acc.spent_this_month():.2f} of the "
               f"${acc.settings()['budget']:.2f} monthly cap")
@@ -3358,9 +3410,9 @@ def show_status(port=8787, lines=15):
               + (_sandbox_fix(sb).replace("  Fix:", "\n    fix:") + ", then restart YouSNR" if _sandbox_fix(sb) else ""))
     else:
         print("  browser sandbox: not checked yet (it is the next time the browser opens)")
-    if acc is not None and acc.available():
+    if acc is not None and acc.configured():
         st = acc.settings()
-        print(f"  corrections: {', '.join(acc.available())}; ${acc.spent_this_month():.2f} of ${st['budget']:.2f} used this month")
+        print(f"  corrections: {engines_line()}; ${acc.spent_this_month():.2f} of ${st['budget']:.2f} used this month")
     else:
         print("  corrections: off (no ElevenLabs / AssemblyAI key found)")
     est = excerpt.settings()
@@ -3633,9 +3685,10 @@ def main():
         signin()
 
     if args.cmd == "correct":
-        if acc is None or not acc.available():
+        if acc is None or not acc.configured():
             sys.exit("Set ELEVENLABS_API_KEY and/or ASSEMBLYAI_API_KEY first (see README), then open a new window.")
-        engines = [e.strip() for e in args.engines.split(",") if e.strip()] or None
+        # by hand: every service with a key, even one that ran out of credits (you may have just topped it up)
+        engines = [e.strip() for e in args.engines.split(",") if e.strip()] or acc.configured()
         for v in args.videos:
             vid = video_id(v)
             print(f"{vid}:")
@@ -3706,7 +3759,7 @@ def main():
             print(f"  {eng}: {sec / 60:.1f} minutes of audio")
         for row in (m.get("log") or [])[-15:]:
             print("  " + "  ".join(str(x) for x in row))
-        print(f"Engines with keys: {', '.join(acc.available()) or 'none'}; primary: {st['primary']}; "
+        print(f"Engines with keys: {engines_line() or 'none'}; primary: {st['primary']}; "
               f"full re-transcription at {st['full_at']} views")
 
     if args.cmd == "bakeoff":
