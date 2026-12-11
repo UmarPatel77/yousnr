@@ -19,5 +19,6 @@ data/_pangram_usage.json
 data/_excerpt_usage.json
 data/_balances.json
 data/_engines.json
+data/_stt_rates.json
 .hold
 .deploy-failed
