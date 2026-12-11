@@ -3183,10 +3183,75 @@
  "corrected": {
   "mode": "selective",
   "engines": [
+   "elevenlabs",
    "assemblyai"
   ],
-  "at": "2026-12-10T15:56:42",
+  "at": "2026-12-11T14:28:14",
   "lines": {
+   "10": [
+    [
+     "just like, you can be a state of war. so so much",
+     null
+    ],
+    [
+     "that you",
+     "they"
+    ],
+    [
+     "almost become unbothered and he's like this is just like I'm so used to being there's a million problems",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "I think it's much more important than that. Ed",
+     null
+    ],
+    [
+     "Catmull,",
+     "Camel,"
+    ],
+    [
+     "the founder of Pixar, uh, came on this podcast and he",
+     null
+    ],
+    [
+     "said",
+     "says"
+    ],
+    [
+     "something that's really interesting. You know, I've read every single book about",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "Steve Jobs. I've read I find the history of Pixar fascinating as well. And he's like, \"A lot of people don't know that we were be we there was",
+     null
+    ],
+    [
+     "a 10-year",
+     "10ear"
+    ],
+    [
+     "period",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "between the time Pixar went public and obviously Steve Jobs",
+     null
+    ],
+    [
+     "was",
+     "is"
+    ],
+    [
+     "the largest shareholder and then we were acquired by Disney.\" He says, \"In that 10-year period, Steve Jobs fired two people from",
+     null
+    ]
+   ],
    "63": [
     [
      "Obviously, you're",
@@ -3215,6 +3280,84 @@
      null
     ]
    ],
+   "84": [
+    [
+     "room of people who have never heard the story before. 14 different names that you and John Smith did this and and and",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "Samantha did that and you can't track",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "A players recognize other A players, which is why top companies like Ramp, Shopify, 11 Labs, Uber, and",
+     null
+    ],
+    [
+     "DoorDash",
+     "Door Dash"
+    ],
+    [
+     "all use",
+     null
+    ],
+    [
+     "Deel.",
+     "deal."
+    ],
+    [
+     "Many of the top founders I",
+     null
+    ]
+   ],
+   "109": [
+    [
+     "11 Labs has a great description of the value",
+     null
+    ],
+    [
+     "Deel",
+     "deal"
+    ],
+    [
+     "can give your company. He said, \"We built 11 Labs to break down language and communication barriers.",
+     null
+    ]
+   ],
+   "127": [
+    [
+     "They",
+     null
+    ],
+    [
+     "can",
+     "could"
+    ],
+    [
+     "reach the conclusion they could do it themselves. Where if you share the right amount of information and not unnecessary information, you're not giving your opponent or acquirer um",
+     null
+    ]
+   ],
+   "157": [
+    [
+     "investment decision and he has this sort of like a",
+     null
+    ],
+    [
+     "Buffett-level",
+     "Buffett level"
+    ],
+    [
+     "simplicity of",
+     null
+    ]
+   ],
    "169": [
     [
      "getting to talk to them, observe them, hear about their deals. Like I sit on board meetings sometime and I'm part part of the",
@@ -3231,7 +3374,7 @@
    ],
    "184": [
     [
-     "There's got to be fucking",
+     "There's gotta be fucking",
      "[ __ ]"
     ],
     [
@@ -3253,6 +3396,170 @@
      null
     ]
    ],
+   "199": [
+    [
+     "of educationally based it's a little harder, right?",
+     null
+    ],
+    [
+     "You're",
+     "Are you"
+    ],
+    [
+     "not doing surgeries on on TV? I try I've tried a lot of cases",
+     null
+    ],
+    [
+     "in",
+     ""
+    ],
+    [
+     "the public life. People see",
+     null
+    ]
+   ],
+   "211": [
+    [
+     "and I still probably",
+     null
+    ],
+    [
+     "would've",
+     "would have"
+    ],
+    [
+     "won, you know, and you start saying to yourself, how many times can you try a case? When I was doing more criminal SEC related cases, I remember being in the criminal",
+     null
+    ]
+   ],
+   "218": [
+    [
+     "down path number two which is I mean I could have gone and been an intern at",
+     null
+    ],
+    [
+     "Lehman",
+     "Leman"
+    ],
+    [
+     "or Goldman or done something like that. I could have done a lot of things.",
+     null
+    ]
+   ],
+   "225": [
+    [
+     "That is exactly what",
+     null
+    ],
+    [
+     "AppLovin",
+     "Apploven"
+    ],
+    [
+     "has done with their advertising platform.",
+     null
+    ]
+   ],
+   "226": [
+    [
+     "AppLovin",
+     "Apploven"
+    ],
+    [
+     "connects you with over a billion potential new customers in mobile games.",
+     null
+    ],
+    [
+     "AppLovin",
+     "Apploven"
+    ],
+    [
+     "allows you to capture undivided attention.",
+     null
+    ],
+    [
+     "AppLovin ads are full",
+     "Apploving"
+    ]
+   ],
+   "228": [
+    [
+     "That is retention that blows other ad platforms out of the water. And you can launch on",
+     null
+    ],
+    [
+     "AppLovin",
+     "Apploven"
+    ],
+    [
+     "in minutes. You set the goal and",
+     null
+    ],
+    [
+     "AppLovin",
+     "AppLin"
+    ],
+    [
+     "achieves it. No",
+     null
+    ]
+   ],
+   "232": [
+    [
+     "We just had uh Vlad from",
+     null
+    ],
+    [
+     "Robinhood",
+     "Robin Hood"
+    ],
+    [
+     "on the podcast. And something that was interesting in that conversation I don't think I knew beforehand was that he had actually started another business before",
+     null
+    ]
+   ],
+   "246": [
+    [
+     "Okay. So, in his book when him and Egon Durban",
+     null
+    ],
+    [
+     "they're",
+     "were"
+    ],
+    [
+     "buying all the the they're buying the WWE, they're buying UFC, uh",
+     null
+    ]
+   ],
+   "247": [
+    [
+     "they were buying IMG, and people",
+     null
+    ],
+    [
+     "would",
+     "were"
+    ],
+    [
+     "keep asking him was like, \"What are you doing, dude? Like, you're you're you're an agent. Like, you're supposed to be just this talent agent, but now you're",
+     null
+    ]
+   ],
+   "249": [
+    [
+     "Is this the, you know, new, you know,",
+     null
+    ],
+    [
+     "CAA",
+     "CIA"
+    ],
+    [
+     "part, you know, the like the further elevation of like what Opus is doing earlier?\" And he's like, \"Why does it",
+     null
+    ]
+   ],
    "260": [
     [
      "You're a secretive",
@@ -3264,6 +3571,34 @@
     ],
     [
      "Well, I just don't you know, Egon is very well capitalized. I don't need him knowing everything. I'm kidding.",
+     null
+    ]
+   ],
+   "272": [
+    [
+     "that it is now isolating people that it is causing",
+     null
+    ],
+    [
+     "caustic",
+     "costic"
+    ],
+    [
+     "debate that it is problematic and that maybe we should all be reading the newspaper more okay if I",
+     null
+    ]
+   ],
+   "298": [
+    [
+     "part of the reason why when I practice law, I don't really like I don't go to mediations. I don't like this",
+     null
+    ],
+    [
+     "in-between",
+     "in between"
+    ],
+    [
+     "zone of settlement. It's kind of like",
      null
     ]
    ],
@@ -3295,6 +3630,156 @@
      null
     ]
    ],
+   "314": [
+    [
+     "that. And",
+     null
+    ],
+    [
+     "we",
+     ""
+    ],
+    [
+     "we're at uh actually Michael Rubin's house. And Chris, who's on my crew, I'm about to go sit down with Michael Rubin. And he's asking me a",
+     null
+    ]
+   ],
+   "315": [
+    [
+     "question about uh the mashup that we need to post for the episodes coming out tomorrow. I was like, \"No, no,",
+     null
+    ],
+    [
+     "no",
+     ""
+    ],
+    [
+     "Michael Rubin. Not thinking about anything else",
+     null
+    ],
+    [
+     "but",
+     "for"
+    ],
+    [
+     "Michael Rubin. Michael Rubin done.",
+     null
+    ]
+   ],
+   "322": [
+    [
+     "book called Michael Jordan",
+     null
+    ],
+    [
+     "A",
+     ""
+    ],
+    [
+     "Life",
+     null
+    ],
+    [
+     "It's",
+     "is"
+    ],
+    [
+     "one of my favorite books I ever read. It's like 700 page biography of um uh Jordan by the same guy named Roland Lzby if I",
+     null
+    ]
+   ],
+   "337": [
+    [
+     "you know, criminal defense and",
+     null
+    ],
+    [
+     "SEC-type",
+     "SEC type"
+    ],
+    [
+     "work a chapter. I consider corporate litigation a chapter. I consider this",
+     null
+    ]
+   ],
+   "340": [
+    [
+     "I think it'd have to be a pretty cool name. We'd have to",
+     null
+    ],
+    [
+     "We'd",
+     "we"
+    ],
+    [
+     "need a good name. Just use your your",
+     null
+    ],
+    [
+     "own",
+     ""
+    ],
+    [
+     "It's just your name. I see. And it's a Spyro chapter. I mean, this podcast is just my name.",
+     null
+    ]
+   ],
+   "353": [
+    [
+     "Novelty unfolds time.",
+     null
+    ],
+    [
+     "Monotony",
+     "Monomony"
+    ],
+    [
+     "collapses it. Exactly. Right. Yeah.",
+     null
+    ]
+   ],
+   "364": [
+    [
+     "look at any of them.",
+     null
+    ],
+    [
+     "I",
+     "I've"
+    ],
+    [
+     "spent the last decade reading more than 400 biographies of history's greatest founders. And if I had to distill what I learned down to a",
+     null
+    ]
+   ],
+   "367": [
+    [
+     "important companies in the world use work OS. Companies like",
+     null
+    ],
+    [
+     "Anthropic,",
+     "Enthropic,"
+    ],
+    [
+     "OpenAI, and Cursor all use work OS. Work",
+     null
+    ]
+   ],
+   "369": [
+    [
+     "there are some requirements that you cannot ignore like single signon,",
+     null
+    ],
+    [
+     "SCIM,",
+     "scam,"
+    ],
+    [
+     "role-based access, audit logs, and more.",
+     null
+    ]
+   ],
    "382": [
     [
      "I'm looking for or the way you would even describe. I don't want to",
@@ -3306,6 +3791,56 @@
     ],
     [
      "psychoanalyze you.",
+     null
+    ]
+   ],
+   "386": [
+    [
+     "you see this on the selection of the books that I read for founders podcast where you know I'll cover Rockefeller",
+     null
+    ],
+    [
+     "like",
+     ""
+    ],
+    [
+     "we talked",
+     null
+    ],
+    [
+     "and",
+     "in"
+    ],
+    [
+     "Henry Ford made perfect sense and then I just did one on like who",
+     null
+    ]
+   ],
+   "391": [
+    [
+     "That there is some risk",
+     null
+    ],
+    [
+     "aversion",
+     "adversion"
+    ],
+    [
+     "to jumping all the way in on one life life",
+     null
+    ]
+   ],
+   "396": [
+    [
+     "Yeah, for sure. But you could also have a structure. So like uh you you ever seen",
+     null
+    ],
+    [
+     "Pulp",
+     "Pul"
+    ],
+    [
+     "Fiction? Sure.",
      null
     ]
    ],
@@ -3351,6 +3886,42 @@
      null
     ]
    ],
+   "408": [
+    [
+     "together that",
+     null
+    ],
+    [
+     "the",
+     ""
+    ],
+    [
+     "fact that you know TKO owns UFC and WWE but he didn't he did that after the fact. Right.",
+     null
+    ]
+   ],
+   "435": [
+    [
+     "of that when you're like uh when you did that thing with Emily Chang, you were playing basketball with",
+     null
+    ],
+    [
+     "Joakim",
+     "Joe Kim"
+    ],
+    [
+     "Noah and he tells",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "story of like I think a woman",
+     null
+    ]
+   ],
    "457": [
     [
      "then uh I don't mean to interrupt you because I want to hear more about this, but like people freak the",
@@ -3365,9 +3936,31 @@
      null
     ]
    ],
+   "484": [
+    [
+     "Yeah. Yeah, I think this has to do with we have a hard time stepping outside of ourselves. Uh Arnold",
+     null
+    ],
+    [
+     "Schwarzenegger",
+     "Schwinger"
+    ],
+    [
+     "has this great uh autobiography he wrote when he",
+     null
+    ]
+   ],
    "487": [
     [
-     "restaurant and he'd be like, \"Oh, Arnold, great to see you. Good to see you again. Let me get you your table.\" He's like, \"What the",
+     "restaurant and",
+     null
+    ],
+    [
+     "they'd",
+     "he'd"
+    ],
+    [
+     "be like, \"Oh, Arnold, great to see you. Good to see you again. Let me get you your table.\" He's like, \"What the",
      null
     ],
     [
@@ -3378,11 +3971,67 @@
      "wrong with this guy? He's acting like, you know, my world's not ending. And he's like, oh, the guy didn't he didn't see the movie.",
      null
     ]
+   ],
+   "495": [
+    [
+     "a mutual friend",
+     null
+    ],
+    [
+     "in",
+     "of"
+    ],
+    [
+     "Michael Ovitz and I remember the first or second time I had dinner with him. Uh, you know, he's met thousands of people throughout his",
+     null
+    ]
+   ],
+   "496": [
+    [
+     "lifetime and he was telling me like who he considers like a a real friend and one of them was our mutual friend Rick",
+     null
+    ],
+    [
+     "Gerson.",
+     "Eersonen."
+    ],
+    [
+     "And I go, \"Why is Rick one of your closest friends?\" He goes, \"Cuz",
+     null
+    ]
+   ],
+   "504": [
+    [
+     "before he died. And",
+     null
+    ],
+    [
+     "Munger's",
+     "Munger is"
+    ],
+    [
+     "unfiltered. He's 99 years old at the time. He like you bring up any founder.",
+     null
+    ]
+   ],
+   "515": [
+    [
+     "and if I'm used to transitioning I'm going to be it's going to be easier on me to transition from not being able to play anymore. And you know",
+     null
+    ],
+    [
+     "Munger",
+     "Mer"
+    ],
+    [
+     "had a lot",
+     null
+    ]
    ]
   },
-  "fixes": 14,
+  "fixes": 66,
   "checked_seconds": 1001.5,
-  "usd": 0.0723,
+  "usd": 0.1419,
   "version": 3,
   "flagged": [
    [

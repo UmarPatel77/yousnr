@@ -29,7 +29,7 @@
    "line": 129
   },
   {
-   "text": "a Buffett level simplicity",
+   "text": "a Buffett-level simplicity",
    "t": 1161.9,
    "line": 157
   },
@@ -49,7 +49,7 @@
    "line": 282
   },
   {
-   "text": "Novelty unfolds time. Monomony collapses it",
+   "text": "Novelty unfolds time. Monotony collapses it",
    "t": 2573.8,
    "line": 353
   },
@@ -80,5 +80,6 @@
   }
  ],
  "cost": 0.05352,
- "dropped": 1
+ "dropped": 1,
+ "followed": "2026-12-11T19:28:58+00:00"
 }
