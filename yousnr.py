@@ -3111,8 +3111,8 @@ PRICE_PAGES = {"elevenlabs": "https://elevenlabs.io/pricing/api", "assemblyai": 
 
 
 def meters():
-    """What's left for each paid service, for the page header. tiles: one line each (what's left, in dollars)
-    plus a second in the service's own unit and when it refills. details (behind "What these mean"): how each
+    """What's left for each paid service, for the page header. tiles: one line each (what's left: dollars, or for
+    a speech-to-text account, hours of audio) plus a second in the service's own unit and when it refills. details (behind "What these mean"): how each
     service charges, what YouSNR used this month, and how YouSNR's caps and the accounts themselves refill.
     Not Claude: YouSNR can only estimate its spending there from token counts, which drift from the real bill
     (`yousnr balances` still shows the estimate)."""
@@ -3182,18 +3182,33 @@ def meters():
                                 f"(YouSNR tries {name} again every {acc.RETRY_OUT // 3600} hours)")
             if e == "elevenlabs":
                 el = _elevenlabs_account()
+                m = acc.credits_per_hour(e)             # what an hour of audio has really cost it, in credits
+                if m:
+                    lines.insert(len(lines) - 1, f"Measured on YouSNR's checks: {m[0]:,.0f} credits per hour of audio "
+                                                 f"(the median of its last {m[1]} check{'s' * (m[1] != 1)}, {hours(m[2] / 3600)} of audio)")
                 if el:
                     a_left, a_limit, reset, plan = el
                     renews = f", renews {day(datetime.date.fromtimestamp(int(reset)))}" if reset else ""
-                    lines.append(f"Account: {short(a_left)} of {short(a_limit)} plan credits left{renews}"
-                                 + ("; they don't roll over" if plan.lower() == "free"
+                    h_left = a_left / m[0] if m else None
+                    lines.append(f"Account: {short(a_left)} of {short(a_limit)} credits left"
+                                 + (f", about {hours(h_left)} of speech to text" if m else
+                                    " (in hours of audio once a check has measured what one costs)")
+                                 + f"{renews}. The plan's credits come first"
+                                 + (" and don't roll over" if plan.lower() == "free"
                                     else "; unused ones roll over, up to twice the plan")
-                                 + ". After them comes any prepaid Pay As You Go balance (it lasts 12 months)")
-                    tile(name, a_left, a_limit, "out of credits" if out[e] else f"{short(a_left)}/{short(a_limit)} cr",
-                         renews.lstrip(", ") or ("rare-word fixes paused" if out[e] else "credits"),
-                         (f"ElevenLabs is out of credits: until it's topped up or renews, only bleeped words get fixed"
-                          if out[e] else f"ElevenLabs account: {a_left:,} of {a_limit:,} credits left{renews}"),
-                         into=tiles if out[e] else extra, low=True if out[e] else None)
+                                 + "; after them, any prepaid Pay As You Go credits (they last 12 months)")
+                    if out[e]:
+                        tile(name, a_left, a_limit, "out of credits", renews.lstrip(", ") or "rare-word fixes paused",
+                             "ElevenLabs is out of credits: until it's topped up or renews, only bleeped words get fixed",
+                             low=True)
+                    elif m:
+                        tile(name, a_left, a_limit, f"{hours(h_left)} left", f"{short(a_left)} credits{renews}".replace(", ", " · "),
+                             f"ElevenLabs account: {a_left:,} credits left, about {hours(h_left)} of speech to text at "
+                             f"the {m[0]:,.0f} credits an hour YouSNR's checks have cost{renews}",
+                             into=extra, low=a_left / max(a_limit, 1) < 0.15 or h_left < 3)
+                    else:
+                        tile(name, a_left, a_limit, f"{short(a_left)}/{short(a_limit)} cr", renews.lstrip(", ") or "credits",
+                             f"ElevenLabs account: {a_left:,} of {a_limit:,} credits left{renews}", into=extra)
                 else:
                     lines.append("Account: the plan's monthly allowance first, then any prepaid Pay As You Go balance "
                                  "(it lasts 12 months); when both are used up, ElevenLabs stops until the plan renews "
@@ -3208,7 +3223,7 @@ def meters():
                     a_left, amount, since = a
                     lines.append(f"Account: about {money(a_left)} left (≈ {hours(a_left / per)}); prepaid, "
                                  "never expires, refills only when topped up")
-                    tile(name, a_left, amount, f"{money(a_left)} left", f"≈ {hours(a_left / per)} · prepaid",
+                    tile(name, a_left, amount, f"{hours(a_left / per)} left", f"{money(a_left)} · prepaid",
                          f"AssemblyAI account: about {money(a_left)} left (YouSNR's own tally since {since})", into=extra)
                 else:
                     lines.append("Account: prepaid; it never expires and refills only when topped up")
@@ -3321,7 +3336,10 @@ def show_balances():
             left = int(b.get("character_limit") or 0) - int(b.get("character_count") or 0)
             reset = b.get("next_character_count_reset_unix")
             when = (", resets " + time.strftime("%b %d", time.localtime(int(reset)))) if reset else ""
-            acct = f"{left:,} of {int(b['character_limit']):,} credits left ({b.get('tier') or '?'} plan{when})"
+            m = acc.credits_per_hour("elevenlabs") if acc is not None else None
+            acct = (f"{left:,} of {int(b['character_limit']):,} credits left ({b.get('tier') or '?'} plan{when})"
+                    + (f"; about {left / m[0]:.1f} hours of speech to text at the {m[0]:,.0f} credits an hour "
+                       f"YouSNR's last {m[1]} checks cost" if m else ""))
         elif code in (401, 403) and "permission" in json.dumps(b).lower():
             acct = ("this key isn't allowed to read the account balance; give it the 'User: read' permission "
                     "in ElevenLabs, or see the balance at https://elevenlabs.io/app/subscription")

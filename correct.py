@@ -124,6 +124,54 @@ def _note_result(engine, error=None):
 _usage_lock = threading.Lock()
 
 
+# ---------------------------------------------------------------- what an hour of audio really costs an account
+RATES = DATA / "_stt_rates.json"    # {engine: [[credits, seconds of audio, when], ...]} for its last 30 checks
+
+
+def _record_cost(engine, credits, seconds):
+    if not (credits and credits > 0 and seconds and seconds > 0):
+        return
+    with _usage_lock:
+        try:
+            st = json.loads(RATES.read_text(encoding="utf-8"))
+        except Exception:
+            st = {}
+        st[engine] = (st.get(engine) or [])[-29:] + [[round(float(credits), 1), round(seconds, 1),
+                                                      datetime.datetime.now().isoformat(timespec="seconds")]]
+        DATA.mkdir(exist_ok=True)
+        tmp = RATES.with_name(RATES.name + ".tmp")
+        tmp.write_text(json.dumps(st, indent=1), encoding="utf-8")
+        os.replace(tmp, RATES)
+
+
+def credits_per_hour(engine):
+    """What an hour of audio has really cost on the engine's account, in its own credits, from YouSNR's last
+    checks: (credits per hour, checks measured, seconds of audio in them), or None before the first one. The
+    median, so one odd reading doesn't move it. ElevenLabs only: its credits turn into dollars at a rate that
+    depends on the plan and on how they were bought, so the list price can't say."""
+    try:
+        got = json.loads(RATES.read_text(encoding="utf-8")).get(engine) or []
+    except Exception:
+        return None
+    rates = sorted(c / (sec / 3600) for c, sec, _ in got if sec > 0)
+    if not rates:
+        return None
+    return rates[len(rates) // 2], len(rates), sum(sec for _, sec, _ in got)
+
+
+def _el_credits_used(key):
+    """ElevenLabs' running count of the account's credits used this cycle (the key needs the "User" permission),
+    or None."""
+    try:
+        import requests
+        r = requests.get("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": key}, timeout=10)
+        if r.status_code == 200:
+            return int(r.json().get("character_count"))
+    except Exception:
+        pass
+    return None
+
+
 def _month():
     return datetime.date.today().strftime("%Y-%m")
 
@@ -664,6 +712,7 @@ def _transcribe(engine, path, terms):
     if not key:
         raise RuntimeError(f"{engine.upper()}_API_KEY isn't set")
     if engine == "elevenlabs":
+        used = _el_credits_used(key)                  # to measure what this request costs in the account's credits
         for model in ELEVENLABS_MODELS:
             data = [("model_id", model), ("timestamps_granularity", "word"), ("tag_audio_events", "false")]
             data += [("keyterms", t) for t in terms]
@@ -674,6 +723,12 @@ def _transcribe(engine, path, terms):
                 break
         if r.status_code != 200:
             raise RuntimeError(f"ElevenLabs HTTP {r.status_code}: {r.text[:200]}")
+        try:                                           # its own figure when it sends one, else the account's count
+            cost = float(r.headers.get("character-cost") or r.headers.get("x-character-count"))
+        except (TypeError, ValueError):
+            after = _el_credits_used(key) if used is not None else None
+            cost = after - used if after is not None else None
+        _record_cost("elevenlabs", cost, audio_seconds(path))
         return [(float(w["start"]), w["text"]) for w in r.json().get("words", [])
                 if w.get("type", "word") == "word" and w.get("text", "").strip()]
     if engine == "assemblyai":
