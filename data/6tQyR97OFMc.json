@@ -3576,5 +3576,733 @@
   "language_code": "hi"
  },
  "source": "youtube",
- "added": "2026-12-14T21:49:04+00:00"
+ "added": "2026-12-14T21:49:04+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-14T16:49:05",
+  "lines": {
+   "0": [
+    [
+     "Okay we are going across now live to the Rogers Centre in Toronto in fact let's go",
+     "ओके वी आर गोइंग अक्रॉस नाउ लाइव टू द रजर सेंटर एंड टोरंटो इनफैक्ट लेट्स गो अक्रॉस"
+    ]
+   ],
+   "1": [
+    [
+     "across to the Rogers Centre in Toronto It's not live where Prime Minister Narendra Modi will be addressing the community event",
+     "टू द रजर सेंटर एंड टंटो इट्स नॉट लाइव वेयर प्राइम मिनिस्टर नरेंद्र मोदी विल बी एड्रेसिंग द कम्युनिटी इवेंट"
+    ]
+   ],
+   "3": [
+    [
+     "Each of you is a bridge between India and Canada Through your hard work determination",
+     "ईच ऑफ यू इज अ ब्रिज बिटवीन इंडिया एंड कनाडा थ्रू योर हार्ड वर्क डिटरमिनेशन"
+    ]
+   ],
+   "4": [
+    [
+     "dedication you have helped both countries shine on the global stage।",
+     "डडीकेशन यू हैव हेल्प बोथ कंट्रीज शाइन ऑन द ग्लोबल स्टेज।"
+    ]
+   ],
+   "6": [
+    [
+     "You have not only achieved great success but you have also made both Canada and India proud।",
+     "यू हैव नॉट ओनली अचीव्ड ग्रेट सक्सेस बट यू हैव आल्सो मेड बोथ कनाडा एंड इंडिया प्राउड।"
+    ]
+   ],
+   "8": [
+    [
+     "Distinguished guests dignitaries ladies and gentlemen today is the moment we makeी",
+     "डिस्टिंग्विश टेस्ट डिग्नेटरीज लेडीज एंड जेंटलमैन टुडे इज द मोमेंट वी"
+    ]
+   ],
+   "38": [
+    [
+     "Now I invite the Prime Minister of India who is admired around the world and",
+     "नाउ आई इनवाइट द प्राइम मिनिस्टर ऑफ इंडिया हु इज एडमायर्ड अराउंड द वर्ल्ड"
+    ]
+   ],
+   "41": [
+    [
+     "पलट के दोबारा नहीं देखा",
+     null
+    ],
+    [
+     "",
+     "जा"
+    ],
+    [
+     "जाता।",
+     null
+    ],
+    [
+     "Ladies and gentlemen Prime Minister of India Shri Narendra Modiी।",
+     "लेडीज एंड जेंटलमैन प्राइम मिनिस्टर ऑफ इंडिया श्री नरेंद्र मोदी।"
+    ]
+   ],
+   "126": [
+    [
+     "तो प्रोफेसर सुजाता राम दोराई ने मैथमेटिक्स के क्षेत्र में नए आयाम",
+     null
+    ],
+    [
+     "गढ़े",
+     "गड़े"
+    ]
+   ],
+   "197": [
+    [
+     "और",
+     null
+    ],
+    [
+     "य",
+     "यह"
+    ],
+    [
+     "एक बेहतर वैश्विक व्यवस्था के लिए भी जरूरी है।",
+     null
+    ]
+   ],
+   "382": [
+    [
+     "वी ड्रीम आप मुझे बताइए",
+     null
+    ],
+    [
+     "आपकी",
+     "आप की"
+    ],
+    [
+     "आत्मा क्या कहती है",
+     null
+    ]
+   ],
+   "460": [
+    [
+     "ये है। [प्रशंसा][हौसला",
+     null
+    ],
+    [
+     "",
+     "बढ़ाने की आवाज़]"
+    ],
+    [
+     "इन दोनों संकल्पों में साझेदारी की अनेक संभावनाएं हैं।",
+     null
+    ]
+   ],
+   "556": [
+    [
+     "और इस बार इसकी थीम भी बहुत सुंदर है।",
+     null
+    ],
+    [
+     "Return to Roots।",
+     "रिटर्न टू रूट्स।"
+    ]
+   ]
+  },
+  "fixes": 12,
+  "checked_seconds": 1140.7,
+  "usd": 0.1616,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:37",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:10",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:45",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "9:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:02",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "11:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:36",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "16:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "17:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "17:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "18:29",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "18:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "18:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "19:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:44",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "21:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:23",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "22:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "24:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "25:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "26:17",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "26:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "26:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "28:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "29:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "29:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "30:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "30:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "30:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "31:28",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "33:51",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "37:28",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "41:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "41:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "41:59",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "42:31",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "42:57",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "43:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "44:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "44:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "44:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "45:10",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "45:28",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "45:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "47:22",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "50:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "51:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "52:59",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "53:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "53:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "53:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "54:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "54:32",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "55:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "55:54",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "56:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "58:10",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "58:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "59:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "59:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:00:14",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:00:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:00:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:01:08",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:01:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:01:31",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:01:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }
