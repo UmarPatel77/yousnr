@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-15T19:06:46+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "how the hell did we manage 167 years without this proof?",
+   "t": 25.0,
+   "line": 2
+  },
+  {
+   "text": "as worthless as the Fermat uh quote",
+   "t": 42.6,
+   "line": 4
+  },
+  {
+   "text": "the idiot was a awarded an",
+   "t": 63.5,
+   "line": 7
+  },
+  {
+   "text": "AIs are pre-trained on mainstream",
+   "t": 71.0,
+   "line": 8
+  },
+  {
+   "text": "axioms which are beliefs",
+   "t": 80.3,
+   "line": 9
+  },
+  {
+   "text": "multiplicative identity",
+   "t": 89.4,
+   "line": 10
+  },
+  {
+   "text": "So if K is a cat, it doesn't work",
+   "t": 118.5,
+   "line": 14
+  },
+  {
+   "text": "mainstream drivel",
+   "t": 243.7,
+   "line": 29
+  },
+  {
+   "text": "internally inconsistent",
+   "t": 348.2,
+   "line": 43
+  },
+  {
+   "text": "demote pi or",
+   "t": 378.3,
+   "line": 47
+  },
+  {
+   "text": "It's unremarkable garbage",
+   "t": 427.0,
+   "line": 53
+  },
+  {
+   "text": "They haven't done math in the last 150 years",
+   "t": 434.3,
+   "line": 54
+  },
+  {
+   "text": "Top 0.1%",
+   "t": 470.5,
+   "line": 59
+  }
+ ],
+ "cost": 0.01093,
+ "dropped": 1
+}

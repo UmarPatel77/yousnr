@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-15T19:03:42+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Men are better YouTubers than women",
+   "t": 0.2,
+   "line": 0
+  },
+  {
+   "text": "Maybe that was just a weird coincidence",
+   "t": 26.8,
+   "line": 4
+  },
+  {
+   "text": "I think you mean which male YouTuber is the best cook?",
+   "t": 158.2,
+   "line": 23
+  },
+  {
+   "text": "Okay, men. Men. Men. Men. A box",
+   "t": 182.2,
+   "line": 26
+  },
+  {
+   "text": "I'm a girly YouTuber",
+   "t": 413.1,
+   "line": 55
+  },
+  {
+   "text": "I am a woman. It could have also been the purple hair",
+   "t": 593.7,
+   "line": 80
+  },
+  {
+   "text": "gender devaluation",
+   "t": 709.3,
+   "line": 93
+  },
+  {
+   "text": "male as norm bias",
+   "t": 852.8,
+   "line": 110
+  },
+  {
+   "text": "When a woman makes content, it can become women's content",
+   "t": 873.8,
+   "line": 113
+  },
+  {
+   "text": "female demon fighting pop stars",
+   "t": 1007.4,
+   "line": 129
+  },
+  {
+   "text": "Their audiences appear to skew predominantly male",
+   "t": 1108.6,
+   "line": 143
+  },
+  {
+   "text": "70% of my audience was men",
+   "t": 1326.1,
+   "line": 170
+  },
+  {
+   "text": "If I go to gaming, it's all men",
+   "t": 1566.7,
+   "line": 202
+  }
+ ],
+ "cost": 0.02866,
+ "dropped": 3
+}
