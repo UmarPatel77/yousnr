@@ -1547,5 +1547,579 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-15T15:11:44+00:00"
+ "added": "2026-12-15T15:11:44+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-15T10:11:44",
+  "lines": {
+   "4": [
+    [
+     "Coming out of a tech YouTuber. The first thing that I would",
+     null
+    ],
+    [
+     "All men.",
+     "Oh man."
+    ],
+    [
+     "Maybe that was just a weird coincidence. Come on. Game theory.",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "it's only four. And mainstay channels like 8bit Ryan,",
+     null
+    ],
+    [
+     "Bijuu,",
+     "Beiju,"
+    ],
+    [
+     "Mike, and",
+     null
+    ],
+    [
+     "Dawko",
+     "Dorco"
+    ],
+    [
+     "are regularly making videos about having",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "I have spoken to hours to Stampy,",
+     null
+    ],
+    [
+     "DanTDM Jacksepticeye,",
+     "Dantm, Jack Septic Guy,"
+    ],
+    [
+     "Markiplier, Mark",
+     null
+    ],
+    [
+     "Rober,",
+     "Robber,"
+    ],
+    [
+     "[music]",
+     null
+    ],
+    [
+     "CaptainSparklez MatPat,",
+     "Captain Sparkles, Matt Back,"
+    ],
+    [
+     "KSI, Technoblade, Mumbo Jumbo,",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "Ryan",
+     null
+    ],
+    [
+     "Trahan,",
+     "Dryhan,"
+    ],
+    [
+     "Fitz, Schwat, Steven, Ninja, Tom Scott, and many more.",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "Okay, one, two. Jen is technically part of prank first prank with Jesse. So, I'm not counting them. I'm counting",
+     null
+    ],
+    [
+     "female-run channels",
+     "femaleun"
+    ]
+   ],
+   "28": [
+    [
+     "Hm. Shar and",
+     null
+    ],
+    [
+     "Pokimane",
+     "Pokémon man"
+    ],
+    [
+     "were also in that",
+     null
+    ],
+    [
+     "MrBeast",
+     "Mr. Beast"
+    ],
+    [
+     "video. I will come back to that. But in the meantime, men, men, men. Uh,",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "aren't content creators or we don't create. Like, if you're on Instagram or",
+     null
+    ],
+    [
+     "TikTok,",
+     "Tik Tok,"
+    ],
+    [
+     "you know that there is a much even split [music] of creators. You",
+     null
+    ]
+   ],
+   "42": [
+    [
+     "Just to add to",
+     null
+    ],
+    [
+     "Nadine's",
+     "Naen's"
+    ],
+    [
+     "research, it's not that there's not a lot of women creators. It's estimated that roughly 69",
+     null
+    ]
+   ],
+   "56": [
+    [
+     "Did you guys know that? Because I didn't. Recently there's been this trend going around",
+     null
+    ],
+    [
+     "TikTok",
+     "Tik Tok"
+    ],
+    [
+     "where girls are expressing that just because they're",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "came across this [music]",
+     null
+    ],
+    [
+     "TikTok,",
+     "Tik Tok,"
+    ],
+    [
+     "which pointed out something about this trend and my own channel that I hadn't realized. And it actually drove me to",
+     null
+    ]
+   ],
+   "93": [
+    [
+     "actually",
+     null
+    ],
+    [
+     "well known",
+     "wellknown"
+    ],
+    [
+     "and documented as gender devaluation. the process where anything associated with women or femininity is [music] seen as less",
+     null
+    ]
+   ],
+   "108": [
+    [
+     "seriously we take women in general who create entertainment even if the entertainment is meant to be",
+     null
+    ],
+    [
+     "gender neutral",
+     "genderneutral"
+    ],
+    [
+     "for anybody to enjoy.",
+     null
+    ]
+   ],
+   "116": [
+    [
+     "was a young girl. But if a young boy tells you his favorite YouTuber is",
+     null
+    ],
+    [
+     "LaurenZSide,",
+     "Lauren Zside,"
+    ],
+    [
+     "would some people assume that he's watching content intended for",
+     null
+    ]
+   ],
+   "118": [
+    [
+     "game. At what point does my content become girls content? And why didn't",
+     null
+    ],
+    [
+     "Mark's",
+     "MarkX"
+    ],
+    [
+     "become boys content? A girl being",
+     null
+    ]
+   ],
+   "139": [
+    [
+     "I mean, a lot of you have probably been thinking, Lauren, there's plenty of women who are showcased and are part of the broader YouTube conversation. What about Michelle Carr? What about",
+     null
+    ],
+    [
+     "Pokimane?",
+     "Pokemon?"
+    ]
+   ],
+   "140": [
+    [
+     "What about",
+     null
+    ],
+    [
+     "Valkyrae?",
+     "Falky?"
+    ],
+    [
+     "And I'm so glad you brought that up because [music] yes, I have seen them showcased a lot as far as some of the greatest YouTubers go. All",
+     null
+    ]
+   ],
+   "166": [
+    [
+     "And I just I just love our community so much. And and and girls can game. Yeah, girls.",
+     null
+    ],
+    [
+     "can game",
+     ""
+    ],
+    [
+     "Absolutely, Katie. [laughter]",
+     null
+    ]
+   ],
+   "172": [
+    [
+     "question is yes,",
+     null
+    ],
+    [
+     "and",
+     "then"
+    ],
+    [
+     "it's not just female YouTubers that were devaluing. Maybe it's their female audiences, too.",
+     null
+    ]
+   ],
+   "207": [
+    [
+     "Okay, life simulation games. I thought this was",
+     null
+    ],
+    [
+     "Jaiden,",
+     "Jaden,"
+    ],
+    [
+     "but it's not. [laughter] Somebody talking about",
+     null
+    ],
+    [
+     "Jaiden.",
+     "Jaden."
+    ],
+    [
+     "No, me. No Lauren Z. Oh, there we go. Okay, a lady.",
+     null
+    ]
+   ],
+   "252": [
+    [
+     "people immediately come to mind when we're asked who the",
+     null
+    ],
+    [
+     "greatest",
+     "greatests"
+    ],
+    [
+     "are or who we should take advice from and why others don't. Because I don't want to be",
+     null
+    ]
+   ]
+  },
+  "fixes": 24,
+  "checked_seconds": 401.7,
+  "usd": 0.0569,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:03",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:10",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:54",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:54",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "21:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:36",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
