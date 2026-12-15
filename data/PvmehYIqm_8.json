@@ -411,5 +411,243 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-15T14:21:45+00:00"
+ "added": "2026-12-15T14:21:45+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-15T09:21:45",
+  "lines": {
+   "1": [
+    [
+     "to give my opinion of the",
+     null
+    ],
+    [
+     "Riemann",
+     "Reman"
+    ],
+    [
+     "hypothesis and its proofs and you know the AI",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "It's worthless. It doesn't mean it. It's as worthless as the",
+     null
+    ],
+    [
+     "Fermat",
+     "firmat"
+    ],
+    [
+     "uh quote",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "let's go back to the",
+     null
+    ],
+    [
+     "axiom",
+     "axum"
+    ],
+    [
+     "itself. The",
+     null
+    ],
+    [
+     "axiom",
+     "aim"
+    ],
+    [
+     "itself, the mainstream",
+     null
+    ],
+    [
+     "axiom",
+     "action"
+    ],
+    [
+     "which is used in",
+     null
+    ],
+    [
+     "proof-checking",
+     "proof checking"
+    ],
+    [
+     "software as if",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "it's reliable software like",
+     null
+    ],
+    [
+     "Lean L-E-A-N",
+     "leen L E A N"
+    ],
+    [
+     "uh is is is basically",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "pre-trained on mainstream",
+     null
+    ],
+    [
+     "drivel.",
+     "dril."
+    ],
+    [
+     "Okay,",
+     null
+    ],
+    [
+     "Drivel D-R-I-V-E-L.",
+     "dril. D r i v e l."
+    ]
+   ],
+   "30": [
+    [
+     "Mainstream",
+     null
+    ],
+    [
+     "drivel.",
+     "dril."
+    ],
+    [
+     "What do I think of the proofs? I don't think anything",
+     null
+    ],
+    [
+     "They're.",
+     "there."
+    ],
+    [
+     "To me, they don't. They're meaningless garbage because they're based on axioms",
+     null
+    ]
+   ],
+   "53": [
+    [
+     "study it and maybe read it several times. So that is my view on the",
+     null
+    ],
+    [
+     "Riemann",
+     "reman"
+    ],
+    [
+     "hypothesis. It's unremarkable garbage.",
+     null
+    ]
+   ],
+   "55": [
+    [
+     "Don't ask me again about crap like",
+     null
+    ],
+    [
+     "Riemann",
+     "reman"
+    ],
+    [
+     "hypothesis or",
+     null
+    ],
+    [
+     "Fermat's",
+     "firmats"
+    ],
+    [
+     "uh little theorem.",
+     null
+    ]
+   ]
+  },
+  "fixes": 14,
+  "checked_seconds": 104.2,
+  "usd": 0.0148,
+  "version": 3,
+  "flagged": [
+   [
+    "0:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:17",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
