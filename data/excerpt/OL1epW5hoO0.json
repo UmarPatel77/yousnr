@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-15T19:21:12+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "not so much as a description but as a branding exercise",
+   "t": 83.4,
+   "line": 7
+  },
+  {
+   "text": "the A-G-I-G-O-D is where the money is",
+   "t": 194.2,
+   "line": 17
+  },
+  {
+   "text": "a very, very large zip file of everything we've ever written down",
+   "t": 251.0,
+   "line": 23
+  },
+  {
+   "text": "a bloke in Manila being paid two quid an hour",
+   "t": 283.4,
+   "line": 26
+  },
+  {
+   "text": "Nothing about AI is artificial. It's",
+   "t": 322.9,
+   "line": 30
+  },
+  {
+   "text": "the enclosure of the common",
+   "t": 748.2,
+   "line": 74
+  },
+  {
+   "text": "AI is the cover story for the enclosure of the knowledge commons",
+   "t": 966.7,
+   "line": 98
+  },
+  {
+   "text": "general intellect",
+   "t": 1101.1,
+   "line": 112
+  },
+  {
+   "text": "That's not a super-intelligence. That's a monoculture",
+   "t": 1235.9,
+   "line": 125
+  },
+  {
+   "text": "a bloke called Neil",
+   "t": 1468.5,
+   "line": 148
+  },
+  {
+   "text": "That's Dario Amodei having a panic attack",
+   "t": 1530.1,
+   "line": 154
+  },
+  {
+   "text": "where is our royalty check?",
+   "t": 1580.0,
+   "line": 160
+  }
+ ],
+ "cost": 0.02081,
+ "dropped": 3
+}

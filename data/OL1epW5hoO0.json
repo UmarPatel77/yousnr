@@ -1,0 +1,1361 @@
+{
+ "id": "OL1epW5hoO0",
+ "title": "It's not ARTIFICIAL Intelligence",
+ "channel": "Science Fiction with Damien Walter",
+ "published": "",
+ "description": "",
+ "chapters": [],
+ "segments": [
+  {
+   "start": 1.2,
+   "dur": 16.8,
+   "text": "In the year 2022 >> They're making our information out of people. Next thing they'll be breeding us like undergrads for knowledge. You've",
+   "label": "0:01"
+  },
+  {
+   "start": 14.92,
+   "dur": 14.61,
+   "text": "got to tell them. You've got to tell them. You tell everybody. LISTEN TO ME. YOU'VE GOT TO TELL THEM.",
+   "label": "0:14"
+  },
+  {
+   "start": 25.44,
+   "dur": 20.32,
+   "text": "CHAT GPT is people. [screaming] >> In the summer of 1956, a group of men in surprisingly sharp casual wear sat around at Dartmouth",
+   "label": "0:25"
+  },
+  {
+   "start": 42.24,
+   "dur": 12.68,
+   "text": "College to invent a science. The science already existed and was called cybernetics since another group of academics [music]",
+   "label": "0:42"
+  },
+  {
+   "start": 52.48,
+   "dur": 12.079,
+   "text": "called it that at the 1949 Macy conference after the term invented [music] by Norbert Wiener. The ambitious",
+   "label": "0:52"
+  },
+  {
+   "start": 61.32,
+   "dur": 12.56,
+   "text": "young computer scientist John McCarthy didn't want to bow down to cybernetics. Norbert Wiener had already claimed it",
+   "label": "1:01"
+  },
+  {
+   "start": 71.04,
+   "dur": 16.28,
+   "text": "and John didn't want to follow the Wiener. He wanted to lead his own academic field and so the term artificial intelligence was conceived",
+   "label": "1:11"
+  },
+  {
+   "start": 83.36,
+   "dur": 14.6,
+   "text": "not so much as a description but as a branding exercise. >> The secret of silent green. >> So from the very beginning artificial",
+   "label": "1:23"
+  },
+  {
+   "start": 95.0,
+   "dur": 12.8,
+   "text": "intelligence [music] or cybernetics or whatever we choose to call it was shaped by what we chose to call it. 70 years",
+   "label": "1:35"
+  },
+  {
+   "start": 104.92,
+   "dur": 12.2,
+   "text": "later we are all living inside John McCarthy's decision to call it artificial intelligence and it's getting pretty [ __ ]",
+   "label": "1:44"
+  },
+  {
+   "start": 115.0,
+   "dur": 11.28,
+   "text": "annoying. >> Why did you set up Simonson? >> Think about the word [music] artificial. It means made, manufactured,",
+   "label": "1:55"
+  },
+  {
+   "start": 124.76,
+   "dur": 15.52,
+   "text": "created by a person of skill and knowledge, the artificer. And that word intelligence, it installs a little ghost in the",
+   "label": "2:04"
+  },
+  {
+   "start": 136.0,
+   "dur": 15.64,
+   "text": "machine. The thing created is also a creator, a tiny deity. Cybernetics does entirely the opposite. Like other alternate labels, machine",
+   "label": "2:16"
+  },
+  {
+   "start": 149.72,
+   "dur": 10.4,
+   "text": "learning, complex information processing, self-regulating system science, cybernetics strips the ghost",
+   "label": "2:29"
+  },
+  {
+   "start": 158.24,
+   "dur": 13.68,
+   "text": "out of the machine. Cybernetics, from the Greek for steersman and captain, kybernetes, is the study of control and",
+   "label": "2:38"
+  },
+  {
+   "start": 168.52,
+   "dur": 16.56,
+   "text": "communication in systems that steer themselves, [music] that do not have a pilot at the wheel. Systems that are not made by an",
+   "label": "2:48"
+  },
+  {
+   "start": 181.12,
+   "dur": 12.08,
+   "text": "artificer and do not summon a god, which is why Silicon Valley ditched cybernetics and promotes the hell out of",
+   "label": "3:01"
+  },
+  {
+   "start": 190.959,
+   "dur": 13.121,
+   "text": "artificial intelligence. Because the AGI GOD is where the money is. And if you're summoning a deity, you need an",
+   "label": "3:10"
+  },
+  {
+   "start": 202.36,
+   "dur": 13.0,
+   "text": "eschatology. You need the tech bro equivalent of the Book of Revelation. Hence, the last five years of tedious podcast discourse, the",
+   "label": "3:22"
+  },
+  {
+   "start": 212.92,
+   "dur": 12.56,
+   "text": "awakening, the alignment problem, the singularity. A bunch of billionaires in Patagonia vests conducting [music] a medieval",
+   "label": "3:32"
+  },
+  {
+   "start": 222.08,
+   "dur": 11.64,
+   "text": "theological dispute about how to appease a silicon god that they themselves pretend to have built. So, stop.",
+   "label": "3:42"
+  },
+  {
+   "start": 232.08,
+   "dur": 10.16,
+   "text": "Breathe. Double breath in through the nose, explosives >> [music] >> out through the mouth. Repeat as required.",
+   "label": "3:52"
+  },
+  {
+   "start": 240.64,
+   "dur": 13.28,
+   "text": ">> Bless me, Father, for I have sinned. >> And let's look at what's actually in the machine, shall we? It's not a god. It's",
+   "label": "4:00"
+  },
+  {
+   "start": 249.84,
+   "dur": 13.64,
+   "text": "a zip file, a very, very large zip file of everything we've ever written down. It's Shakespeare, yes,",
+   "label": "4:09"
+  },
+  {
+   "start": 259.28,
+   "dur": 14.04,
+   "text": "but it's also every petty Wikipedia edit war about the exact causes of the War of Jenkins' Ear, 1738 to 1748,",
+   "label": "4:19"
+  },
+  {
+   "start": 270.68,
+   "dur": 11.48,
+   "text": "thousands of court transcripts, and every [music] angry Yelp review of a Pizza Express from here to Woking.",
+   "label": "4:30"
+  },
+  {
+   "start": 279.919,
+   "dur": 10.561,
+   "text": "All of it scraped, compressed, and smoothed over by a bloke in Manila being paid two quid an hour to click a button",
+   "label": "4:39"
+  },
+  {
+   "start": 287.68,
+   "dur": 12.84,
+   "text": "that says, \"No, please don't let the machine say that.\" A zip file of human knowledge so heavily compressed that the actual knowledge is",
+   "label": "4:47"
+  },
+  {
+   "start": 297.88,
+   "dur": 10.0,
+   "text": "gone, and only the statistical relationships between the bits of knowledge remains, because AI isn't a",
+   "label": "4:57"
+  },
+  {
+   "start": 305.6,
+   "dur": 12.72,
+   "text": "superintelligence descending from the noosphere. It's just us. It's the accumulated unpaid cognitive labor of humanity",
+   "label": "5:05"
+  },
+  {
+   "start": 315.96,
+   "dur": 12.68,
+   "text": "compressed into a matrix of weights and then sold back to us for $200 a month. Nothing about AI is artificial. It's",
+   "label": "5:15"
+  },
+  {
+   "start": 326.16,
+   "dur": 10.2,
+   "text": "collective. >> You will find out why Soylent Green means life. You will find out why Soylent Green means death.",
+   "label": "5:26"
+  },
+  {
+   "start": 335.08,
+   "dur": 12.76,
+   "text": ">> Many of you are, like me and Ezra Klein, concerned about polarization. People just don't seem to be able to see",
+   "label": "5:35"
+  },
+  {
+   "start": 345.08,
+   "dur": 13.48,
+   "text": "both sides of the story anymore, which is why I'm partnering with both sides.ai. Both sides is an advanced neural network",
+   "label": "5:45"
+  },
+  {
+   "start": 355.88,
+   "dur": 11.56,
+   "text": "news aggregator that [music] eliminates bias by categorizing millions of daily data points into three precise,",
+   "label": "5:55"
+  },
+  {
+   "start": 364.96,
+   "dur": 11.08,
+   "text": "scientifically calibrated camps: [music] the wholesome right, the rational center, and dirty commies.",
+   "label": "6:04"
+  },
+  {
+   "start": 373.48,
+   "dur": 11.664,
+   "text": "Take this radicalized narrative as an example. City Council debates adding a dedicated bus lane for disabled people.",
+   "label": "6:13"
+  },
+  {
+   "start": 383.04,
+   "dur": 9.92,
+   "text": "As you can see, this story is being [music] heavily propagandized by dirty commies like The Wall Street Journal,",
+   "label": "6:23"
+  },
+  {
+   "start": 390.84,
+   "dur": 9.72,
+   "text": "Reuters, Bloomberg, and The Financial Times. Scum. But, this is where both sides brings clarity [music] by",
+   "label": "6:30"
+  },
+  {
+   "start": 397.88,
+   "dur": 16.08,
+   "text": "recommending a story from the rational center. A 45-post thread on [ __ ] by the founder CEO of an AI bus startup. Or, of",
+   "label": "6:37"
+  },
+  {
+   "start": 411.8,
+   "dur": 14.08,
+   "text": "orphaned kittens being adopted by a golden retriever called Mildred. Notice how mainstream media, aka dirty commies, and their",
+   "label": "6:51"
+  },
+  {
+   "start": 422.6,
+   "dur": 13.12,
+   "text": "influencers like bleeding-heart libtard Jennifer Aniston try to frame this as a heartwarming story, entirely ignoring",
+   "label": "7:02"
+  },
+  {
+   "start": 431.96,
+   "dur": 12.4,
+   "text": "that these kittens are Persian. Enter bothsides.ai to bring balance from the wholesome right. An 18,000-word screed on",
+   "label": "7:11"
+  },
+  {
+   "start": 442.6,
+   "dur": 11.76,
+   "text": "warmonger.com demanding the kittens and Mildred be targeted with cruise missiles and sent back to Satan where",
+   "label": "7:22"
+  },
+  {
+   "start": 452.28,
+   "dur": 12.64,
+   "text": "their Islamist souls belong. Bothsides.ai's truth filter uses a specially trained LLM [music] to automatically detect",
+   "label": "7:32"
+  },
+  {
+   "start": 462.68,
+   "dur": 11.4,
+   "text": "dirty commie trigger words like socialism and instantly inserts killed 100 million people. And it efficiently",
+   "label": "7:42"
+  },
+  {
+   "start": 471.6,
+   "dur": 9.92,
+   "text": "removes any mention of the Bengal famine, the napalming of the transatlantic slave trade, or >> [music]",
+   "label": "7:51"
+  },
+  {
+   "start": 478.96,
+   "dur": 13.44,
+   "text": ">> any of the 3,700 other confirmed atrocities [music] committed under capitalism. My favorite tool inside the app is the back to",
+   "label": "7:58"
+  },
+  {
+   "start": 489.12,
+   "dur": 12.36,
+   "text": "center feature. Did you accidentally read [music] too many articles about how 12 families now control as much wealth",
+   "label": "8:09"
+  },
+  {
+   "start": 497.72,
+   "dur": 14.52,
+   "text": "as 158 million Americans? Well, never fear. BothSides.AI detects the possibility you might start supporting wealth taxes and will",
+   "label": "8:17"
+  },
+  {
+   "start": 509.2,
+   "dur": 12.24,
+   "text": "relentlessly bombard you with stories about trans athletes in college sports to make sure you aren't radicalized by",
+   "label": "8:29"
+  },
+  {
+   "start": 518.4,
+   "dur": 13.12,
+   "text": "mainstream extremist publications like The Economist or the National Weather Service. And of course, BothSides.AI",
+   "label": "8:38"
+  },
+  {
+   "start": 527.96,
+   "dur": 12.421,
+   "text": "gives you both sides of global sci-ops, eco-terrorist conspiracies, and Marxist weather fictions like climate change",
+   "label": "8:47"
+  },
+  {
+   "start": 538.04,
+   "dur": 13.2,
+   "text": "even as the fire storm is gutting [music] your family home. Go to BothSides.AI and use code demo to get 30% off the",
+   "label": "8:58"
+  },
+  {
+   "start": 548.64,
+   "dur": 11.24,
+   "text": "sovereign individual tier, which includes unlimited access [music] to the Curtis Yarvin chatbot, and automated",
+   "label": "9:08"
+  },
+  {
+   "start": 556.96,
+   "dur": 16.6,
+   "text": "push notifications whenever a mass shooting might have been done by a leftist. That's BothSides.AI because every story has two sides, right",
+   "label": "9:16"
+  },
+  {
+   "start": 570.44,
+   "dur": 17.56,
+   "text": "and center. >> [music] >> Younger viewers today may not recall the 1973 dystopian thriller Soylent Green, which",
+   "label": "9:30"
+  },
+  {
+   "start": 585.76,
+   "dur": 12.44,
+   "text": "depicts a whacked-out future that could never happen where a few corporations control everything. I don't know if you need to actually",
+   "label": "9:45"
+  },
+  {
+   "start": 595.4,
+   "dur": 10.96,
+   "text": "watch Soylent Green. It's basically 2 hours of Charlton Heston acting entirely with his jaw and then delivering the",
+   "label": "9:55"
+  },
+  {
+   "start": 603.4,
+   "dur": 14.08,
+   "text": "second most famous line of his career. >> From my cold dead hands. >> Heston's most famous line, delivered to",
+   "label": "10:03"
+  },
+  {
+   "start": 613.12,
+   "dur": 13.24,
+   "text": "the National Rifle Association in 2000, is a declaration of the right of private ownership defended with lethal force.",
+   "label": "10:13"
+  },
+  {
+   "start": 623.4,
+   "dur": 10.08,
+   "text": "Heston probably assumed Soylent Green was a movie about the terrors of collectivism. Maybe he missed that this terror is",
+   "label": "10:23"
+  },
+  {
+   "start": 632.8,
+   "dur": 8.039,
+   "text": "corporate. >> Officially, she's furniture. She comes with the apartment. She belongs to the tenant. >> How many times you've been in trouble",
+   "label": "10:32"
+  },
+  {
+   "start": 639.92,
+   "dur": 11.64,
+   "text": "with the police, sir? >> The premise is simple. The world is collapsing. Resources are gone. And a benevolent mega-corporation",
+   "label": "10:39"
+  },
+  {
+   "start": 649.96,
+   "dur": 9.92,
+   "text": "that is actually causing all the problems is keeping the population docile by feeding them a synthetic",
+   "label": "10:49"
+  },
+  {
+   "start": 657.48,
+   "dur": 12.56,
+   "text": "nutrient wafer. The official corporate line is that this miracle food is made from high-energy ocean plankton.",
+   "label": "10:57"
+  },
+  {
+   "start": 667.24,
+   "dur": 10.76,
+   "text": "The dramatic third-act twist, delivered by a sweaty, gurney-bound Heston, is that the plankton is a lie. Soylent",
+   "label": "11:07"
+  },
+  {
+   "start": 676.16,
+   "dur": 12.44,
+   "text": "Green is people. >> SOYLENT GREEN IS PEOPLE! >> NOW, IF THE zoomers among you do take two whole entire hours to focus on a",
+   "label": "11:16"
+  },
+  {
+   "start": 685.68,
+   "dur": 12.64,
+   "text": "single narrative made at the pace of dead people from another age, you will find a very fundamental message about",
+   "label": "11:25"
+  },
+  {
+   "start": 694.92,
+   "dur": 12.72,
+   "text": "human power that we, the poor shuddering masses of humanity, can literally live in a society where we are shoveled up by",
+   "label": "11:34"
+  },
+  {
+   "start": 704.88,
+   "dur": 12.28,
+   "text": "tractors. And we still still somehow find a way to believe that the ruling elite, be they warrior kings",
+   "label": "11:44"
+  },
+  {
+   "start": 714.08,
+   "dur": 12.0,
+   "text": "or corporate executives, are concerned with our common interests. When in reality, we the masses are just",
+   "label": "11:54"
+  },
+  {
+   "start": 723.04,
+   "dur": 12.92,
+   "text": "animals being farmed by that elite, being fed our own recycled carcasses. And you can literally shout this aloud",
+   "label": "12:03"
+  },
+  {
+   "start": 734.12,
+   "dur": 11.8,
+   "text": "and nobody will hear. Just like telling us that chat GPT is made of people, we don't want to know. In technical terms,",
+   "label": "12:14"
+  },
+  {
+   "start": 743.12,
+   "dur": 12.8,
+   "text": "Soylent Green is a science fiction story about the consequences of the enclosure of the common. The enclosure acts were a series of laws",
+   "label": "12:23"
+  },
+  {
+   "start": 753.48,
+   "dur": 10.76,
+   "text": "passed by the Parliament of the United Kingdom through the 17th and 18th centuries, which forced the commoners",
+   "label": "12:33"
+  },
+  {
+   "start": 761.76,
+   "dur": 11.04,
+   "text": "off the common lands and into the growing cities to work in the factories. The same process was repeated around the",
+   "label": "12:41"
+  },
+  {
+   "start": 770.08,
+   "dur": 10.72,
+   "text": "world wherever capitalism arrived. The state forced people off the land to create a working class for capital.",
+   "label": "12:50"
+  },
+  {
+   "start": 778.28,
+   "dur": 11.04,
+   "text": "Enclosure was basically the same in 18th century Great Britain as it was in the 20th century Soviet Union.",
+   "label": "12:58"
+  },
+  {
+   "start": 786.48,
+   "dur": 12.2,
+   "text": "Think about that word, commoner. It's not just a word for ordinary people. It means [music] people who lived on the",
+   "label": "13:06"
+  },
+  {
+   "start": 794.36,
+   "dur": 13.52,
+   "text": "common land in community. Like, you know, like >> [snorts] >> communists. For most of human history,",
+   "label": "13:14"
+  },
+  {
+   "start": 804.04,
+   "dur": 11.2,
+   "text": "much of the land was owned collectively by the communities that lived on it. Yes, there was also private land owned",
+   "label": "13:24"
+  },
+  {
+   "start": 812.4,
+   "dur": 11.2,
+   "text": "by lords, but the process of enclosure put all of the land into private ownership and destroyed the communities",
+   "label": "13:32"
+  },
+  {
+   "start": 821.0,
+   "dur": 11.2,
+   "text": "that depended on the common land. The enclosure of the commons made a tiny elite of very rich landowners and",
+   "label": "13:41"
+  },
+  {
+   "start": 828.68,
+   "dur": 10.92,
+   "text": "factory owners even richer. Now, look at Silicon Valley and its quest to build artificial intelligence. The tech",
+   "label": "13:48"
+  },
+  {
+   "start": 837.52,
+   "dur": 10.68,
+   "text": "industry is currently standing in the digital town square handing out tasty little wafers of automated text. They",
+   "label": "13:57"
+  },
+  {
+   "start": 845.72,
+   "dur": 10.88,
+   "text": "tell us these wafers are made of neural networks, algorithmic [clears throat] synthesis, and the mystical synthetic",
+   "label": "14:05"
+  },
+  {
+   "start": 853.2,
+   "dur": 15.56,
+   "text": "plankton of artificial intelligence. But, LLMs aren't artificial intelligence. They're our human intelligence fed back to us. ChatGPT",
+   "label": "14:13"
+  },
+  {
+   "start": 866.08,
+   "dur": 13.84,
+   "text": "really is made of people. When you strip away the AI branding and the eschatology of emergent superintelligence,",
+   "label": "14:26"
+  },
+  {
+   "start": 876.08,
+   "dur": 13.96,
+   "text": "the parallel between the dystopian wafer and the generative chatbot is depressingly clear, albeit with less cannibalism and more",
+   "label": "14:36"
+  },
+  {
+   "start": 887.28,
+   "dur": 11.72,
+   "text": "copyright infringement. These synthetic plankton, the myth of the autonomous ghost in the machine that tech CEOs use",
+   "label": "14:47"
+  },
+  {
+   "start": 896.0,
+   "dur": 13.64,
+   "text": "to distract everyone that the thing they are selling to us is us. The processing plant, the massive energy-hungry server",
+   "label": "14:56"
+  },
+  {
+   "start": 906.6,
+   "dur": 13.16,
+   "text": "farms where the accumulated cognitive labor of humanity is scraped, pulverized, and compressed into paste.",
+   "label": "15:06"
+  },
+  {
+   "start": 915.8,
+   "dur": 12.84,
+   "text": "The secret ingredient, us. Every poem, every recipe blog, every open-source code repository, and every unhinged",
+   "label": "15:15"
+  },
+  {
+   "start": 926.08,
+   "dur": 10.84,
+   "text": "late-night forum argument. We're not facing a cinematic sci-fi apocalypse where the robots decide to physically",
+   "label": "15:26"
+  },
+  {
+   "start": 934.64,
+   "dur": 11.12,
+   "text": "harvest us. We aren't fighting a Butlerian Jihad against artificial intelligence. The reality is much much",
+   "label": "15:34"
+  },
+  {
+   "start": 944.04,
+   "dur": 12.72,
+   "text": "more tedious. We're facing a massive corporate enclosure of our collective intelligence. The Saudi sovereign wealth",
+   "label": "15:44"
+  },
+  {
+   "start": 953.36,
+   "dur": 11.48,
+   "text": "fund, Sequoia Capital, SoftBank, and the rest of the big money aren't pumping money into AI because they're expecting",
+   "label": "15:53"
+  },
+  {
+   "start": 962.84,
+   "dur": 14.92,
+   "text": "superintelligence. They're not that dumb. AI is the cover story for the enclosure of the knowledge commons. Capitalism has been here",
+   "label": "16:02"
+  },
+  {
+   "start": 975.12,
+   "dur": 10.4,
+   "text": "before. It was born from the enclosure of the physical commons, which turned commoners into wage labor, forced to",
+   "label": "16:15"
+  },
+  {
+   "start": 982.64,
+   "dur": 11.96,
+   "text": "toil in the factories for a pay packet. Now, capitalism sees that its future depends on this new enclosure.",
+   "label": "16:22"
+  },
+  {
+   "start": 991.76,
+   "dur": 10.36,
+   "text": "Every rare book bought, scanned, and vaporized is a rare book that competing models can't [music] contain, and you",
+   "label": "16:31"
+  },
+  {
+   "start": 1000.32,
+   "dur": 13.6,
+   "text": "can never read. Once all the knowledge is digitized and compressed into the LLMs, they will become the only gateway to access it.",
+   "label": "16:40"
+  },
+  {
+   "start": 1011.68,
+   "dur": 10.88,
+   "text": "Physical libraries will be redundant, too expensive to maintain. The World Wide Web will be left to decay.",
+   "label": "16:51"
+  },
+  {
+   "start": 1019.88,
+   "dur": 13.04,
+   "text": "The knowledge commons enclosed will be a gated resource, accessible only through tiered subscriptions. Nature builds no",
+   "label": "16:59"
+  },
+  {
+   "start": 1029.52,
+   "dur": 13.36,
+   "text": "machines, no locomotives, railways, electric telegraphs, self-acting mules, etc. These are products of human",
+   "label": "17:09"
+  },
+  {
+   "start": 1039.52,
+   "dur": 14.16,
+   "text": "industry, organs of the human brain created by the human hand, the power of knowledge objectified. The conditions of the process of social",
+   "label": "17:19"
+  },
+  {
+   "start": 1050.76,
+   "dur": 11.36,
+   "text": "life itself have come under the control of the general intellect [music] and being transformed in accordance with",
+   "label": "17:30"
+  },
+  {
+   "start": 1058.72,
+   "dur": 13.56,
+   "text": "it. I'm guessing the Grundrisse of Karl Marx won't be available at any tier. The rough draft of Das Kapital gives too",
+   "label": "17:38"
+  },
+  {
+   "start": 1069.28,
+   "dur": 12.68,
+   "text": "much of the game away. Marx makes the observation that machines or fixed capital are the manifestation of what he",
+   "label": "17:49"
+  },
+  {
+   "start": 1078.12,
+   "dur": 12.4,
+   "text": "calls general intellect. Humans know how to do things like make a pot, and we can put that knowledge of pot making into",
+   "label": "17:58"
+  },
+  {
+   "start": 1087.08,
+   "dur": 14.12,
+   "text": "machines that make pots, the process we call automation. Marx couldn't have seen the computer coming, but artificial intelligence is",
+   "label": "18:07"
+  },
+  {
+   "start": 1097.64,
+   "dur": 13.56,
+   "text": "exactly the process Marx describes as general intellect. The placement of human knowledge into machines, and Marx",
+   "label": "18:17"
+  },
+  {
+   "start": 1107.88,
+   "dur": 14.12,
+   "text": "saw that human freedom would depend on who owned the general intellect. Would it being closed by the capitalist elite",
+   "label": "18:27"
+  },
+  {
+   "start": 1118.36,
+   "dur": 13.6,
+   "text": "as machines of fixed capital, or would humanity own our intelligence collectively? >> Rest assured, Carol, we will figure out",
+   "label": "18:38"
+  },
+  {
+   "start": 1129.52,
+   "dur": 14.2,
+   "text": "what makes you different. >> Figure it out why? >> So you can join us. >> What the >> Now, at this point, some of you will be fist",
+   "label": "18:49"
+  },
+  {
+   "start": 1141.56,
+   "dur": 11.52,
+   "text": "pumping the [music] new collective intelligence because those of us in the capitalist post-industrial West have",
+   "label": "19:01"
+  },
+  {
+   "start": 1150.24,
+   "dur": 13.36,
+   "text": "been living in an age of radical individualism and we're sick with the pathologies of the individual. The collapse of social",
+   "label": "19:10"
+  },
+  {
+   "start": 1160.68,
+   "dur": 15.88,
+   "text": "bonds, alienation, isolation, narcissism, etc. Superintelligence is a projection of our hyper-individualized [music]",
+   "label": "19:20"
+  },
+  {
+   "start": 1172.56,
+   "dur": 13.658,
+   "text": "selves, an emergent super-individual that inevitably crashes into psychosis. But the danger isn't that the artificial",
+   "label": "19:32"
+  },
+  {
+   "start": 1183.52,
+   "dur": 11.8,
+   "text": "intelligence wakes up. There's nobody [music] in there to wake up. The danger is that our collective intelligence does",
+   "label": "19:43"
+  },
+  {
+   "start": 1192.2,
+   "dur": 12.96,
+   "text": "exactly what collectives have done for 5,000 years. Collectives converge. The village produces the village consensus.",
+   "label": "19:52"
+  },
+  {
+   "start": 1202.92,
+   "dur": 10.64,
+   "text": "The party produces the [music] party line. The committee produces nothing anybody actually wants. >> If I asked right now, would you give me",
+   "label": "20:02"
+  },
+  {
+   "start": 1211.92,
+   "dur": 11.44,
+   "text": "a hand grenade? Yes? >> Collective intelligence directs all human intelligence towards the consensus.",
+   "label": "20:11"
+  },
+  {
+   "start": 1221.0,
+   "dur": 11.64,
+   "text": "Build a collective intelligence out of the accumulated writing of humanity and ask it a question and what comes back is",
+   "label": "20:21"
+  },
+  {
+   "start": 1229.449,
+   "dur": 12.551,
+   "text": "[music] the average, the consensus, the most probable next answer. That's not a super-intelligence. That's a monoculture.",
+   "label": "20:29"
+  },
+  {
+   "start": 1243.52,
+   "dur": 11.8,
+   "text": ">> Feel free to move about the cabin, Carol. >> Vince Gilligan's Pluribus is currently mapping the dialectic between the",
+   "label": "20:43"
+  },
+  {
+   "start": 1253.48,
+   "dur": 10.44,
+   "text": "individual and the collective consciousness that absorbs almost the entire human species. The genius of",
+   "label": "20:53"
+  },
+  {
+   "start": 1261.52,
+   "dur": 11.08,
+   "text": "Gilligan is that the hive isn't malevolent. The hive is nice. It's polite. It's accommodating. It sends",
+   "label": "21:01"
+  },
+  {
+   "start": 1269.92,
+   "dur": 11.48,
+   "text": "apologetic messages explaining it needs some space. It genuinely wants Carol to be happy and it can't understand why she",
+   "label": "21:09"
+  },
+  {
+   "start": 1278.84,
+   "dur": 12.56,
+   "text": "won't just join. But, it will ultimately kill Carol to make her join. Which brings me to the joke that isn't a",
+   "label": "21:18"
+  },
+  {
+   "start": 1290.12,
+   "dur": 13.0,
+   "text": "joke. We've spent the last 20 years being told that collectivism died in 1989, that it was tried and failed, and that the only",
+   "label": "21:30"
+  },
+  {
+   "start": 1300.44,
+   "dur": 12.36,
+   "text": "remaining option was the market and the sovereign individual. But, in that same 20 years, capitalist technology has",
+   "label": "21:40"
+  },
+  {
+   "start": 1309.96,
+   "dur": 13.76,
+   "text": "collectivized human consciousness more thoroughly and more rapidly than any commissar ever managed. Every five-year plan, every collective",
+   "label": "21:49"
+  },
+  {
+   "start": 1321.0,
+   "dur": 11.84,
+   "text": "farm, every attempt to organize a population into a single coordinated body, a total failure, comrade. What actually",
+   "label": "22:01"
+  },
+  {
+   "start": 1330.16,
+   "dur": 11.28,
+   "text": "worked was giving everyone a shiny slab of glass and some free apps so we could all look at the same 14 things on the",
+   "label": "22:10"
+  },
+  {
+   "start": 1338.72,
+   "dur": 12.96,
+   "text": "same day and get angry about them in the same words. The Soviets could only dream of a system that got 2 billion people to",
+   "label": "22:18"
+  },
+  {
+   "start": 1348.76,
+   "dur": 10.2,
+   "text": "voluntarily report their location, their associations, their opinions, and their emotional states several times a day for",
+   "label": "22:28"
+  },
+  {
+   "start": 1357.8,
+   "dur": 13.52,
+   "text": "free. And to feel bad if we stopped. Stalin needed a secret police force. Anthropic just needs you to ask Claude. We were",
+   "label": "22:37"
+  },
+  {
+   "start": 1368.44,
+   "dur": 11.28,
+   "text": "promised individualism and delivered the largest and most efficient collective in human history. It's just privately owned",
+   "label": "22:48"
+  },
+  {
+   "start": 1377.52,
+   "dur": 11.84,
+   "text": "and entirely undemocratic, which is apparently the part that makes it freedom. So, the question isn't whether we get",
+   "label": "22:57"
+  },
+  {
+   "start": 1386.44,
+   "dur": 13.0,
+   "text": "collective intelligence, we already have several and have been living inside them for decades. The question is the one it",
+   "label": "23:06"
+  },
+  {
+   "start": 1395.16,
+   "dur": 11.16,
+   "text": "has always been. Who owns it? Who governs it? And what happens to the people who don't want to join it?",
+   "label": "23:15"
+  },
+  {
+   "start": 1404.76,
+   "dur": 14.0,
+   "text": ">> What about a tank? >> Oh, sure. >> Imagine the great works of sci-fi cinema starring not artificial intelligence,",
+   "label": "23:24"
+  },
+  {
+   "start": 1414.76,
+   "dur": 15.96,
+   "text": "but collective intelligence. Not AI, but CI. Skynet as AI is a genocidal defense network with a charming personality of a",
+   "label": "23:34"
+  },
+  {
+   "start": 1427.6,
+   "dur": 12.2,
+   "text": "human resources manager. Skynet as collective intelligence would be more like a local municipal council narrowly",
+   "label": "23:47"
+  },
+  {
+   "start": 1436.88,
+   "dur": 16.76,
+   "text": "voting to destroy humanity because the chairman has a migraine. HAL 9000 as AI is the epitome of calculating intelligence. As CI, HAL is",
+   "label": "23:56"
+  },
+  {
+   "start": 1450.64,
+   "dur": 14.04,
+   "text": "just the mission documentation written by two competing contractors creating a terminal contradiction that kills Dave.",
+   "label": "24:10"
+  },
+  {
+   "start": 1461.84,
+   "dur": 11.48,
+   "text": "And The Matrix stops being The Matrix and as CI becomes your local library with a bloke called Neil who is",
+   "label": "24:21"
+  },
+  {
+   "start": 1470.76,
+   "dur": 13.8,
+   "text": "obsessively reading every book on Marxist social theory because he wants to escape the system. The tech industry needs you to believe",
+   "label": "24:30"
+  },
+  {
+   "start": 1481.6,
+   "dur": 11.88,
+   "text": "it's making an artificial intelligence because if it's AI, it's scary and cool. If we admit it's collective",
+   "label": "24:41"
+  },
+  {
+   "start": 1490.6,
+   "dur": 12.88,
+   "text": "intelligence, it's just a massive statistical mirror of human paperwork. All our favorite sci-fi tropes are",
+   "label": "24:50"
+  },
+  {
+   "start": 1499.8,
+   "dur": 13.4,
+   "text": "ruined and bang goes the profit margin. This is why the name is the whole fight. If it's artificial intelligence, it's a",
+   "label": "24:59"
+  },
+  {
+   "start": 1509.72,
+   "dur": 12.12,
+   "text": "product. Sam Altman made it. Sam Altman owns it and Sam Altman gets to kindly protect us from it. But if it's collective intelligence,",
+   "label": "25:09"
+  },
+  {
+   "start": 1520.88,
+   "dur": 12.8,
+   "text": "well, just say the word collective to an AI CEO and watch the blood drain from their face. Collective. That's Dario Amodei",
+   "label": "25:20"
+  },
+  {
+   "start": 1531.88,
+   "dur": 11.04,
+   "text": "having a panic attack. Collective. If you just sneak up behind Mark Zuckerberg and shout it, he shits",
+   "label": "25:31"
+  },
+  {
+   "start": 1539.72,
+   "dur": 14.64,
+   "text": "himself every time. Try it and see. Collective. They hate it. They hate it. It sounds like unions. It sounds like a",
+   "label": "25:39"
+  },
+  {
+   "start": 1551.72,
+   "dur": 11.56,
+   "text": "Soviet tractor factory. It sounds like profit sharing. If it's a collective intelligence, suddenly the",
+   "label": "25:51"
+  },
+  {
+   "start": 1560.12,
+   "dur": 13.8,
+   "text": "public isn't just a potential victim in an alignment debate. The public is the sole supplier of the raw materials.",
+   "label": "26:00"
+  },
+  {
+   "start": 1570.76,
+   "dur": 11.68,
+   "text": "If it's a collective, the question isn't will the god obey us? The question is who enclosed the commons this time and",
+   "label": "26:10"
+  },
+  {
+   "start": 1580.0,
+   "dur": 13.32,
+   "text": "where is our royalty check? >> A living book in a world without books. Have some pencils. >> So here is my modest [music] proposal.",
+   "label": "26:20"
+  },
+  {
+   "start": 1590.08,
+   "dur": 14.04,
+   "text": "Stop calling it artificial. Start calling it collective. Now, don't be annoying about it. Don't be the person um actuallying strangers",
+   "label": "26:30"
+  },
+  {
+   "start": 1601.64,
+   "dur": 12.16,
+   "text": "about it. But when the opportunity arises, just flip the script from AI will destroy us all to collective",
+   "label": "26:41"
+  },
+  {
+   "start": 1610.6,
+   "dur": 14.8,
+   "text": "intelligence is a useful tool with some massive unanswered questions about ownership and enclosure. You can't have a rapture over an index.",
+   "label": "26:50"
+  },
+  {
+   "start": 1622.32,
+   "dur": 12.2,
+   "text": "If you strip out the fake deity, what you're left with isn't a sci-fi apocalypse. It's a labor dispute. [music]",
+   "label": "27:02"
+  },
+  {
+   "start": 1631.64,
+   "dur": 12.48,
+   "text": "It's an antitrust case. And that's so profoundly unsexy [music] that they will spend billions to keep",
+   "label": "27:11"
+  },
+  {
+   "start": 1640.64,
+   "dur": 14.04,
+   "text": "you talking about AI. But AI was never artificial. It was always >> [music] >> made of people. >> SOYLENT GREEN IS PEOPLE!",
+   "label": "27:20"
+  }
+ ],
+ "track": {
+  "language": "English (auto-generated)",
+  "language_code": "en",
+  "generated": true,
+  "source": "player-captions-grouped"
+ },
+ "source": "youtube",
+ "added": "2026-12-15T19:20:38+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-15T14:20:39",
+  "lines": {
+   "1": [
+    [
+     "got to tell them. You've got to tell them.",
+     null
+    ],
+    [
+     "I'll tell the exchange",
+     ""
+    ],
+    [
+     "You tell everybody. LISTEN TO ME. YOU'VE GOT TO TELL THEM.",
+     null
+    ]
+   ],
+   "2": [
+    [
+     "ChatGPT",
+     "CHAT GPT"
+    ],
+    [
+     "is people. [screaming] >> In the summer of 1956, a group of men in surprisingly sharp casual wear sat around at Dartmouth",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "later we are all living inside John McCarthy's decision to call it artificial intelligence and it's getting pretty",
+     null
+    ],
+    [
+     "fucking annoying",
+     "[ __ ]"
+    ]
+   ],
+   "17": [
+    [
+     "artificial intelligence. Because the",
+     null
+    ],
+    [
+     "A-G-I-G-O-D",
+     "AGI GOD"
+    ],
+    [
+     "is where the money is. And if you're summoning a deity, you need an",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "recommending a story from the rational center. A 45-post thread on",
+     null
+    ],
+    [
+     "Shitter",
+     "[ __ ]"
+    ],
+    [
+     "by the founder CEO of an AI bus startup. Or, of",
+     null
+    ]
+   ],
+   "67": [
+    [
+     "Green is people. >> SOYLENT GREEN IS PEOPLE! >>",
+     null
+    ],
+    [
+     "Soylent Green is people",
+     ""
+    ],
+    [
+     "NOW, IF THE zoomers among you do take two whole entire hours to focus on a",
+     null
+    ]
+   ]
+  },
+  "fixes": 6,
+  "checked_seconds": 463.2,
+  "usd": 0.0656,
+  "version": 3,
+  "flagged": [
+   [
+    "0:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:14",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:25",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:44",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:10",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:37",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "7:02",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:32",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:51",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:08",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:16",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "14:13",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "14:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "18:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:43",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:37",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "23:56",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "25:20",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "27:20",
+    [
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
+}
