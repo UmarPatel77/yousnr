@@ -786,5 +786,65 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-15T17:57:52+00:00"
+ "added": "2026-12-15T17:57:52+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-15T12:57:52",
+  "lines": {
+   "59": [
+    [
+     "And uh I was like, \"Oh, I could go to my car right now.\" Uh but I was like, \"Ah,",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "They're just all sitting sitting",
+     null
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 54.1,
+  "usd": 0.0077,
+  "version": 3,
+  "flagged": [
+   [
+    "0:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:58",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "9:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:03",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
