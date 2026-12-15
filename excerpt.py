@@ -287,9 +287,11 @@ def make(vid, quiet=False):
     try:
         picks, cost = ask(d, lines, st)
     except AnswerProblem as e:
+        _clear_paused()                          # Claude answered: whatever paused excerpts is fixed
         _record(e.cost)
         _write(EX_DIR / f"{vid}.json", json.dumps({"made": _now(), "v": VERSION, "fragments": [], "failed": str(e)}))
         raise
+    _clear_paused()                              # Claude answered: whatever paused excerpts is fixed
     _record(cost)
     frags = build(lines, picks)
     out = {"made": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "v": VERSION,
@@ -465,6 +467,63 @@ def _closest(text, lines, near, reach=3):
     return flat[best[1]][:2], flat[best[2]][:2]
 
 
+# ---------------------------------------------------------------- a pause everyone can see
+PAUSE = DATA / "_excerpt_pause.json"   # while new videos get no excerpt: {"since", "why", "kind"} (not published)
+
+
+def paused():
+    """{"since": iso time, "why": what went wrong, "kind": "refused" or "budget"} while the excerpt maker is
+    paused for something that stops every video (Claude refusing the key, the credits or the model; the month's
+    budget used up), else None. Shown by `status` and the header's "What these mean"."""
+    try:
+        return json.loads(PAUSE.read_text(encoding="utf-8")) or None
+    except Exception:
+        return None
+
+
+def _set_paused(kind, why):
+    prev = paused() or {}
+    since = prev.get("since") if prev.get("kind") == kind else None
+    try:
+        _write(PAUSE, json.dumps({"since": since or _now(), "why": why[:200], "kind": kind}))
+    except Exception:
+        pass
+
+
+def _clear_paused():
+    try:
+        PAUSE.unlink()
+    except FileNotFoundError:
+        pass
+    except Exception:
+        pass
+
+
+def _api_message(msg):
+    """The readable part of a Claude API error: 'invalid x-api-key', 'Your credit balance is too low…'."""
+    m = re.search(r'"message"\s*:\s*"((?:[^"\\]|\\.)*)"', msg)
+    if not m:
+        return msg.strip()
+    try:
+        return json.loads(f'"{m.group(1)}"').strip()   # its escapes, like \u0026 for &
+    except Exception:
+        return m.group(1).strip()
+
+
+def key_works(st=None):
+    """True/False when Claude says whether the key is good (a free request), None if it can't be asked."""
+    st = st or settings()
+    if not st["key"]:
+        return None
+    try:
+        import requests
+        r = requests.get("https://api.anthropic.com/v1/models", timeout=15,
+                         headers={"x-api-key": st["key"], "anthropic-version": "2023-06-01"})
+    except Exception:
+        return None
+    return True if r.status_code == 200 else False if r.status_code in (401, 403) else None
+
+
 class Excerpter:
     """Makes excerpts in the background. A new video gets its excerpt the moment its word check is done
     (now(vid), called by the server), so the corrected words are used. Older videos follow, most-viewed
@@ -535,6 +594,9 @@ class Excerpter:
 
     def _loop(self):
         self._sleep(60)                          # let the server settle first
+        p = paused()
+        if p and p.get("kind") == "refused" and key_works():
+            _clear_paused()                      # fixed while the server was off (a new key, say)
         while not self.stop.is_set():
             st = settings()
             if not st["key"] or time.time() < self.paused_until:
@@ -552,6 +614,7 @@ class Excerpter:
                 if "budget" not in self.warned:
                     print(f"  excerpts paused: {e}")
                     self.warned.add("budget")
+                _set_paused("budget", str(e))
                 self.paused_until = time.time() + 3600
                 continue
             except Exception as e:
@@ -563,6 +626,7 @@ class Excerpter:
                     # the key, credits, model or request: the same for every video, so wait instead of
                     # marking them all failed
                     print("  excerpts: pausing an hour (restart YouSNR after fixing the problem above)")
+                    _set_paused("refused", _api_message(msg))
                     self.paused_until = time.time() + 3600
                     continue
             if vid and urgent:

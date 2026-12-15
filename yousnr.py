@@ -3142,6 +3142,16 @@ def meters():
         into.append({"name": name, "text": text, "sub": sub, "note": note,
                      "low": (bool(total) and left / total < 0.15) if low is None else low})
 
+    ep = excerpt.paused()                         # "In their words" stopped for every new video
+    if ep:
+        since = datetime.datetime.fromisoformat(ep["since"]).astimezone().date()
+        details.append({"name": "In their words", "lines": [
+            (f"Paused since {day(since)}: Claude, which writes them, refused YouSNR's requests (\"{ep['why']}\"). "
+             "New videos get none until that's fixed; then YouSNR makes the ones it missed by itself")
+            if ep["kind"] == "refused" else
+            (f"Paused since {day(since)}: this month's budget for writing them is used up. They resume on the 1st "
+             f"({day(first)}), and YouSNR then makes the ones it missed")]})
+
     engines = [e for e in ("elevenlabs", "assemblyai") if (os.environ.get(f"{e.upper()}_API_KEY") or "").strip()]
     if engines and acc is not None:
         cap = acc.settings()["budget"]
@@ -3439,6 +3449,12 @@ def show_status(port=8787, lines=15):
                    and ((excerpt.result(f.stem) or {}).get("fragments")))
         print(f"  In their words: ${excerpt.spent():.2f} of ${est['budget']:.2f} used this month; "
               f"{have} of {sum(1 for f in DATA.glob('*.json') if ID_RE.match(f.stem))} videos have one")
+        ep = excerpt.paused()
+        if ep:
+            t = datetime.datetime.fromisoformat(ep["since"]).astimezone()
+            print(f"  In their words PAUSED since {t:%b} {t.day} {t:%H:%M}: {ep['why']}"
+                  + ("  (fix it, then restart YouSNR)" if ep["kind"] == "refused"
+                     else "  (resumes on the 1st, or raise YOUSNR_EXCERPT_BUDGET)"))
     else:
         print("  In their words: off (no ANTHROPIC_API_KEY)")
     pst = pangram_settings()
