@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-15T19:00:37+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "caffeine is ultimately a contraction drug",
+   "t": 248.3,
+   "line": 32
+  },
+  {
+   "text": "comparing the caffeinated state to withdrawal",
+   "t": 592.0,
+   "line": 72
+  },
+  {
+   "text": "spotlight consciousness",
+   "t": 687.1,
+   "line": 85
+  },
+  {
+   "text": "caffeine is actually a pesticide",
+   "t": 777.6,
+   "line": 96
+  },
+  {
+   "text": "he gave spiders caffeine",
+   "t": 846.4,
+   "line": 105
+  },
+  {
+   "text": "better at doing while worse at thinking",
+   "t": 1388.5,
+   "line": 174
+  },
+  {
+   "text": "cannot see the forest because of the trees",
+   "t": 1437.7,
+   "line": 180
+  },
+  {
+   "text": "the caffeine blues",
+   "t": 1804.4,
+   "line": 228
+  },
+  {
+   "text": "He called it the blur",
+   "t": 2154.5,
+   "line": 272
+  },
+  {
+   "text": "executing someone else's playbook",
+   "t": 2822.4,
+   "line": 356
+  },
+  {
+   "text": "simply a slave to the coffee pot",
+   "t": 3109.4,
+   "line": 393
+  },
+  {
+   "text": "Caffeine is borrowed energy",
+   "t": 3154.9,
+   "line": 399
+  }
+ ],
+ "cost": 0.04169,
+ "dropped": 1
+}
