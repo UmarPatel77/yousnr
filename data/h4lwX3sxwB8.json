@@ -2498,5 +2498,1079 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-15T16:45:52+00:00"
+ "added": "2026-12-15T16:45:52+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-15T11:45:52",
+  "lines": {
+   "18": [
+    [
+     "Visited me in Warsaw",
+     "Warso"
+    ],
+    [
+     "and he had also recently quit caffeine and we had a conversation because Grant told me um he was very much obsessed about the sympathetic and",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "the same time I read the work of",
+     null
+    ],
+    [
+     "Wilhelm",
+     "William"
+    ],
+    [
+     "Reich and",
+     null
+    ],
+    [
+     "Wilhelm",
+     "William"
+    ],
+    [
+     "Reich was an Austrian physician and uh biophysicist.",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "shrink in right and it's kind of the",
+     null
+    ],
+    [
+     "Same.",
+     "Okay."
+    ],
+    [
+     "So, uh expansion and contraction and he connects it directly to the sympathetic and parasympathetic nervous",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "your perception of the world. Uh and one of the books I read uh is the book by Michael",
+     null
+    ],
+    [
+     "Pollan.",
+     "Pollen."
+    ],
+    [
+     "This is your mind on",
+     null
+    ]
+   ],
+   "99": [
+    [
+     "chemical defense, right? So like caffeine like tea, right? The like the cacao uh or like",
+     null
+    ],
+    [
+     "guarana",
+     "guana"
+    ],
+    [
+     "or yerba mate. uh",
+     null
+    ]
+   ],
+   "104": [
+    [
+     "concentration present in plants. Uh and then one of the experiments that's been repeated uh by Peter",
+     null
+    ],
+    [
+     "Witt",
+     "Wit"
+    ],
+    [
+     "in 1948",
+     null
+    ]
+   ],
+   "106": [
+    [
+     "smaller with uneven",
+     null
+    ],
+    [
+     "radii",
+     "radi"
+    ],
+    [
+     "and at 100 micrograms the geometry broke down entirely and the NASA repeated this",
+     null
+    ]
+   ],
+   "107": [
+    [
+     "experiment in 1995 and researcher compared marijuana",
+     null
+    ],
+    [
+     "Benzedrine",
+     "benzadrine"
+    ],
+    [
+     "which is",
+     null
+    ]
+   ],
+   "118": [
+    [
+     "The neurons",
+     "neurals"
+    ],
+    [
+     "keep firing and firing and firing because adenosine also slow the neural activity down. And when I realized this that you know you kind of",
+     null
+    ]
+   ],
+   "122": [
+    [
+     "it kind of occupies the lock so",
+     null
+    ],
+    [
+     "adenosine",
+     "adenosin"
+    ],
+    [
+     "can't be delivered. Um and so you feel less tired uh and uh you kind",
+     null
+    ]
+   ],
+   "126": [
+    [
+     "caffeine. uh when they drank when they took 250",
+     null
+    ],
+    [
+     "milligrams",
+     "milligs"
+    ],
+    [
+     "of caffeine which is equivalent to a little bit less than you",
+     null
+    ]
+   ],
+   "128": [
+    [
+     "like 120 maybe on the depending on the brew like 150",
+     null
+    ],
+    [
+     "milligrams",
+     "milligs"
+    ],
+    [
+     "of caffeine. So two of those mugs would be around like",
+     null
+    ]
+   ],
+   "135": [
+    [
+     "ACTH",
+     "act"
+    ],
+    [
+     "rose by 33% this is the hormone that signals your adrenals to release cortisol and cortisol rose by 30%. Um, and participants just rested, right?",
+     null
+    ]
+   ],
+   "144": [
+    [
+     "does to your brain? Um caffeine repeatedly",
+     null
+    ],
+    [
+     "vasoconstricts",
+     "vasoc constricts"
+    ],
+    [
+     "meaning it narrows the blood vessels to your brain. So, one",
+     null
+    ]
+   ],
+   "145": [
+    [
+     "study 250 milligrams of caffeine reduced",
+     null
+    ],
+    [
+     "whole",
+     "wholeb"
+    ],
+    [
+     "brain blood flow by 30%. Um, another like all the experiments you're",
+     null
+    ]
+   ],
+   "151": [
+    [
+     "he could focus way more um and Daniel",
+     null
+    ],
+    [
+     "Amen",
+     "Ammon"
+    ],
+    [
+     "he's a psychiatrist um says that",
+     null
+    ]
+   ],
+   "156": [
+    [
+     "And uh, like Daniel",
+     null
+    ],
+    [
+     "Amen",
+     "Almond"
+    ],
+    [
+     "has his clinics and he's probably like the person in the world with the most",
+     null
+    ],
+    [
+     "SPECT scans",
+     "speced"
+    ]
+   ],
+   "160": [
+    [
+     "day. Uh and uh Daniel",
+     null
+    ],
+    [
+     "Amen",
+     "Almond"
+    ],
+    [
+     "said that his brain looked terrible and uh afterwards he told him to stop drinking",
+     null
+    ]
+   ],
+   "162": [
+    [
+     "caffeine 5% daily and after he stopped he texted Daniel",
+     null
+    ],
+    [
+     "Amen",
+     "Ammon"
+    ],
+    [
+     "and said like wow I have unbelievable energy unbelievable",
+     null
+    ]
+   ],
+   "173": [
+    [
+     "reduced creativity fluency and also reduced originality and",
+     null
+    ],
+    [
+     "elaboration so.",
+     "obberation."
+    ]
+   ],
+   "175": [
+    [
+     "Um and this week also on X I I found there was a viral post got like",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "1 million views by uh it was like a",
+     null
+    ],
+    [
+     "",
+     "re a"
+    ],
+    [
+     "Reddit repost",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "intensity. So, you don't have this huge peak as you have in caffeine, but it's kind of evened out. And this is what also Alex",
+     null
+    ],
+    [
+     "Becker",
+     "Becca"
+    ],
+    [
+     "talked about that",
+     null
+    ]
+   ],
+   "202": [
+    [
+     "founder. So like who are the other founders like other famous people who don't drink coffee? Like",
+     null
+    ],
+    [
+     "Nikola",
+     "Nicola"
+    ],
+    [
+     "Tesla for example was one of them. He was",
+     null
+    ]
+   ],
+   "203": [
+    [
+     "against coffee. But also Mark",
+     null
+    ],
+    [
+     "",
+     "Zucker"
+    ],
+    [
+     "Zuckerberg um he says that you know his",
+     null
+    ],
+    [
+     "caffeine intake",
+     "caven in tech"
+    ],
+    [
+     "is actually zero. and he",
+     null
+    ]
+   ],
+   "207": [
+    [
+     "Um, also",
+     null
+    ],
+    [
+     "Pavel",
+     "Pavl"
+    ],
+    [
+     "Durov, uh, the founder of Telegram, he, uh, like he was one of the people who avoided caffeine the longest.",
+     null
+    ]
+   ],
+   "215": [
+    [
+     "has an average",
+     null
+    ],
+    [
+     "half-life",
+     "halfife"
+    ],
+    [
+     "of 5 to 6 hours and a quarter life of around 12 hours.",
+     null
+    ]
+   ],
+   "225": [
+    [
+     "realized that my REM sleep increased as well. There are many such anecdotal cases that the deep sleep goes up, the",
+     null
+    ],
+    [
+     "REM",
+     "RAM"
+    ],
+    [
+     "sleep goes up. Um and also like the",
+     null
+    ]
+   ],
+   "229": [
+    [
+     "this book. Like this is like the ultimate",
+     null
+    ],
+    [
+     "anti-caffeine",
+     "anti-affeine"
+    ],
+    [
+     "book. And in this book what he talked about there's like was one experiment in Zurich and um on a",
+     null
+    ]
+   ],
+   "231": [
+    [
+     "clinic and there were nine men who received 200",
+     null
+    ],
+    [
+     "milligrams",
+     "milligs"
+    ],
+    [
+     "of caffeine at 7:10",
+     null
+    ]
+   ],
+   "233": [
+    [
+     "caffeine was gone, but 18% of the caffeine from the morning were still in the system at 11:00 p.m. And then they went to sleep. And then they did like",
+     null
+    ],
+    [
+     "EEG measurements and",
+     "EG"
+    ]
+   ],
+   "250": [
+    [
+     "metabolizers. Um and uh one study in JAMA right uh showed that those slow",
+     null
+    ],
+    [
+     "metabolizers",
+     "metabizers"
+    ],
+    [
+     "that two to three cups a day",
+     null
+    ]
+   ],
+   "261": [
+    [
+     "You get a headache because when you drink coffee, you have the",
+     null
+    ],
+    [
+     "vasoconstriction",
+     "vasela constriction"
+    ],
+    [
+     "going on. And if you stop drinking coffee, the blood vessels dilate again. And this is exactly what causes the headache.",
+     null
+    ]
+   ],
+   "270": [
+    [
+     "Chernishka, he really kind of confirmed this for me.",
+     null
+    ],
+    [
+     "",
+     "U"
+    ],
+    [
+     "because he said you you need at least 3 weeks before assessing",
+     null
+    ]
+   ],
+   "312": [
+    [
+     "you know uh go after the next the next thing and this thing and that thing. Um more like a bird's",
+     null
+    ],
+    [
+     "eye",
+     "eyee"
+    ],
+    [
+     "view I would say. What about conversations?",
+     null
+    ]
+   ],
+   "325": [
+    [
+     "England and Michael",
+     null
+    ],
+    [
+     "Pollan",
+     "Polland"
+    ],
+    [
+     "writes about it in his book that um they noticed that the on caffeine the factory workers uh",
+     null
+    ]
+   ],
+   "332": [
+    [
+     "of a lot of people uh you know he Michael",
+     null
+    ],
+    [
+     "Pollan",
+     "Pollen"
+    ],
+    [
+     "also says that you know kind of caffeine moved us away maybe from this kind of mystical kind of",
+     null
+    ]
+   ],
+   "336": [
+    [
+     "like connecting to the you know to the universe to the",
+     null
+    ],
+    [
+     "Akashic",
+     "accashic"
+    ],
+    [
+     "records um which I found interesting because this",
+     null
+    ]
+   ],
+   "340": [
+    [
+     "correlated with this and that. But if you look at those studies a lot of the benefits actually for instance decaf shows similar associations with low",
+     null
+    ],
+    [
+     "all-cause mortality",
+     "all cost mality"
+    ],
+    [
+     "and type two diabetes risk.",
+     null
+    ]
+   ],
+   "344": [
+    [
+     "of coffee shops everywhere. They sell it like here in",
+     null
+    ],
+    [
+     "Warsaw",
+     "Warso"
+    ],
+    [
+     "like a cup of coffee would cost like 18 zlott which is like five bucks, right? Like one black cup of",
+     null
+    ]
+   ],
+   "362": [
+    [
+     "he going to drink coffee only on",
+     null
+    ],
+    [
+     "Saturdays.",
+     "Saturday."
+    ],
+    [
+     "So one cup of coffee recreationally on Saturday. But on the same Saturday when he drank this one cup",
+     null
+    ]
+   ],
+   "366": [
+    [
+     "go like the full purest mode like",
+     null
+    ],
+    [
+     "Pavel Durov",
+     "palurov"
+    ],
+    [
+     "like no coffee in 20 years no caffeine um nothing that contains",
+     null
+    ]
+   ],
+   "378": [
+    [
+     "Caffeine-free",
+     "free"
+    ],
+    [
+     "and you say well 10 milligrams doesn't matter right but what Roland Griffin showed he's like the foremost researcher on caffeine from John",
+     null
+    ]
+   ],
+   "387": [
+    [
+     "It's in black tea, green tea, energy drinks, and many other products. It's a",
+     null
+    ],
+    [
+     "psychoactive drug",
+     "psychopactic draft"
+    ],
+    [
+     "that changes energy, attention, stress response, sleep, and",
+     null
+    ]
+   ],
+   "389": [
+    [
+     "like. That was the part I wanted to find out for myself. Not whether I could survive without coffee, but who am I",
+     null
+    ],
+    [
+     "",
+     "at"
+    ],
+    [
+     "without it. And Steven Tishka, the",
+     null
+    ]
+   ]
+  },
+  "fixes": 48,
+  "checked_seconds": 702.8,
+  "usd": 0.0996,
+  "version": 3,
+  "flagged": [
+   [
+    "2:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:42",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "21:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:10",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "26:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:46",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "26:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:19",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "27:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "29:19",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "29:35",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "29:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:41",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "31:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:48",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "33:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "39:11",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "41:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:11",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
