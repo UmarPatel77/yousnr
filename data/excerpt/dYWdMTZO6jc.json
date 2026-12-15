@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-15T18:57:33+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "loud kang and then it",
+   "t": 51.8,
+   "line": 5
+  },
+  {
+   "text": "you're just sitting ducks there",
+   "t": 129.9,
+   "line": 15
+  },
+  {
+   "text": "I was like dumb asses",
+   "t": 196.0,
+   "line": 23
+  },
+  {
+   "text": "why are you asking me this?",
+   "t": 307.2,
+   "line": 37
+  },
+  {
+   "text": "we didn't hear anything",
+   "t": 602.1,
+   "line": 74
+  },
+  {
+   "text": "one of the most highly secure malls",
+   "t": 710.7,
+   "line": 89
+  },
+  {
+   "text": "they don't take any action in a panic situation",
+   "t": 821.6,
+   "line": 103
+  },
+  {
+   "text": "the majority of people do nothing",
+   "t": 896.8,
+   "line": 113
+  },
+  {
+   "text": "not trying to paint myself as a hero",
+   "t": 943.6,
+   "line": 118
+  },
+  {
+   "text": "that was a long ass video",
+   "t": 979.7,
+   "line": 123
+  }
+ ],
+ "cost": 0.01511,
+ "dropped": 0
+}
