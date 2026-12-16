@@ -1,0 +1,609 @@
+{
+ "id": "vw2fveBiRng",
+ "title": "Silicon Valley’s Secret Weapon Is In Canada",
+ "channel": "Core Memory",
+ "published": "20261023",
+ "description": "The University of Waterloo keeps turning out engineers Silicon Valley wants to hire. Kylie Robison heads to Ontario to find out what this Canadian school gets right, starting with a beer chugging relay that appears to involve almost as much planning as the students' careers. Waterloo builds work experience into its engineering degrees, and the habit of making things carries on after class. At Waterloo Hacker Fab, Skye Koh and Eric Jessee show Kylie a homemade sputtering machine for semiconductor fabrication. They say the chamber and hardware cost less than $500, excluding the vacuum pump. The demonstration involves glowing plasma, some very high voltage, and a professor who would apparently prefer not to know too much.\n\nAt the Socratica Symposium, that same impulse produces an omnidirectional VR treadmill its student builders say cost $900 and a working tribute to TARS, the robot from Interstellar. Kylie meets a community that treats a strange side project as a good reason to stay up until three in the morning. She also investigates the campus mantra \"Cali or bust,\" and why so much Canadian talent heads south. Kylie arrived suspicious of all this ambition. The nerds make a pretty good case for themselves.\n\nMORE FROM CANADA \n\nKylie visits a Canadian rocket company: https://www.youtube.com/watch?v=sCMmtJrpShI\nKylie investigates Canada's new defense startup: https://www.youtube.com/watch?v=e9eORCxSLYM\n\nLINKS\n\nUniversity of Waterloo: https://uwaterloo.ca/\nWaterloo engineering work experience: https://uwaterloo.ca/engineering/future-students/co-op-future-students\nWaterloo Hacker Fab: https://www.waterloofab.com/\nSocratica: https://socratica.info/\nSocratica Symposium: https://symposium.socratica.info/\n\nCREDITS\n\nHost/Writer/Producer: Kylie Robison\nDirector of Photography: David Nicholson\nCinematographer: Camen Hodges\nCamera: Armaan Ajoomal\nEditor: Emmett Adler\nAssistant Editor: Anthony DeCapri\nProducer: Angela Almeida\nExecutive Producers: Jaye Callahan and Ashlee Vance\nHead of Production: Mark Dudzinski\nSound Design: Jon Sortland\n\nABOUT THE HOST\n\nKylie Robison is a journalist and full time correspondent at Core Memory, where she covers artificial intelligence, space, and the people building the future. She was previously a senior correspondent at WIRED covering the business of AI, and reported on Big Tech at The Verge, Fortune, and Business Insider.\n\nSubscribe to watch more Core Memory videos https://www.youtube.com/@CoreMemoryVideos/videos\n\nCheck out our podcasts https://www.youtube.com/@CoreMemoryPodcast\nhttps://www.corememory.com/podcast\n\nFind Ashlee Vance at \nhttps://www.corememory.com/\nhttps://www.instagram.com/ashlee.vance/\nhttps://x.com/ashleevance\n\nChapters\n0:00 Iron Rings and Beer\n2:00 Why Waterloo Works\n5:50 Cali or Bust\n6:40 Inside the Socratica Symposium",
+ "chapters": [
+  {
+   "start": 2,
+   "title": "Chapter 1: Iron Rings and Beer"
+  },
+  {
+   "start": 121,
+   "title": "Chapter 2: Why Waterloo Works"
+  },
+  {
+   "start": 350,
+   "title": "Chapter 3: Cali or Bust"
+  },
+  {
+   "start": 400,
+   "title": "Chapter 4: Inside the Socratica Symposium"
+  }
+ ],
+ "duration": 643,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/vw2fveBiRng/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgio1OjWBg==|48#27#100#10#10#0#default#rs$AOn4CLCx988KR95cApFfgl5gzLHU5Qbbfg|85#45#130#10#10#5000#M$M#rs$AOn4CLDKAlOVouWF1Jug6drVhQrTAvyjyg|170#90#130#5#5#5000#M$M#rs$AOn4CLCinHHn-T3h1nD4nI4H1Q8Io3ZMzw|341#180#130#3#3#5000#M$M#rs$AOn4CLBxsMI-K7wIewxCIPndG8kc8SdDHw",
+ "segments": [
+  {
+   "start": 2.159,
+   "dur": 2.561,
+   "text": "Canadian engineers wear an iron ring.",
+   "label": "0:02"
+  },
+  {
+   "start": 4.72,
+   "dur": 7.839,
+   "text": "It's a symbol of their ethical obligation to society, a reminder that when engineers cut corners, people die.",
+   "label": "0:04"
+  },
+  {
+   "start": 12.559,
+   "dur": 5.841,
+   "text": "But tonight, it's the entry requirement for a beer chugging relay at the University of Wateroo.",
+   "label": "0:12"
+  },
+  {
+   "start": 18.4,
+   "dur": 8.4,
+   "text": "Welcome to ring races. I should say this might not be representative of the broader waterlue culture, but it is a bit more representative of Canadian",
+   "label": "0:18"
+  },
+  {
+   "start": 26.8,
+   "dur": 7.279,
+   "text": "engineering culture. Racers, this is for all the pride. [screaming] Are you ready? [ __ ] you.",
+   "label": "0:26"
+  },
+  {
+   "start": 34.079,
+   "dur": 4.48,
+   "text": "3 2 1 Like you mean it. Come on, guys.",
+   "label": "0:34"
+  },
+  {
+   "start": 38.559,
+   "dur": 8.081,
+   "text": "Race for your life. [cheering] That's our anchor. Oh, [cheering and applause] DC.",
+   "label": "0:38"
+  },
+  {
+   "start": 46.64,
+   "dur": 8.96,
+   "text": "Between the wool peacicoat and the metric [ __ ] ton of hyaluronic acid I put on my face before this, I feel I may be too old for this college party. But I",
+   "label": "0:46"
+  },
+  {
+   "start": 55.6,
+   "dur": 3.279,
+   "text": "have questions and these drunk toddlers have the answers.",
+   "label": "0:55"
+  },
+  {
+   "start": 58.879,
+   "dur": 8.321,
+   "text": "That's where they stir the beer and defroth it. It's especially important when we do it in a below freezing weather because the foam will freeze up. So that's a big issue.",
+   "label": "0:58"
+  },
+  {
+   "start": 67.2,
+   "dur": 6.4,
+   "text": "You see, over the years as a reporter in Silicon Valley, I've heard tales of the freakishly talented Waterlue student.",
+   "label": "1:07"
+  },
+  {
+   "start": 73.6,
+   "dur": 4.345,
+   "text": "I love to see the kids are still drinking. It's very important to me.",
+   "label": "1:13"
+  },
+  {
+   "start": 77.945,
+   "dur": 1.174,
+   "text": "[cheering]",
+   "label": "1:17"
+  },
+  {
+   "start": 79.119,
+   "dur": 7.996,
+   "text": "I'm told they're cracked, they're built different, whatever. All I know is they've created these companies that you probably know too, like Instacart and",
+   "label": "1:19"
+  },
+  {
+   "start": 87.115,
+   "dur": 3.445,
+   "text": "[music] Blackberry. They made a movie about that last one.",
+   "label": "1:27"
+  },
+  {
+   "start": 90.56,
+   "dur": 4.72,
+   "text": "I'm from Wateroo where the vampires [screaming] hang out.",
+   "label": "1:30"
+  },
+  {
+   "start": 95.28,
+   "dur": 6.799,
+   "text": "Even Sam Alman says so and [music] he's one of those Stanford dropout guys. What nobody in San Francisco can tell me is",
+   "label": "1:35"
+  },
+  {
+   "start": 102.079,
+   "dur": 4.561,
+   "text": "why. Why this school? And why these kids?",
+   "label": "1:42"
+  },
+  {
+   "start": 106.64,
+   "dur": 8.641,
+   "text": "Someone had to investigate, so they sent me. 19 20 [cheering] 21 22 23 24 25 26",
+   "label": "1:46"
+  },
+  {
+   "start": 115.281,
+   "dur": 5.999,
+   "text": "[cheering and applause]",
+   "label": "1:55"
+  },
+  {
+   "start": 121.28,
+   "dur": 7.759,
+   "text": "Welcome to Waterlue, a tiny town about 100 km outside Toronto. This place feels like it was designed [music] to be as",
+   "label": "2:01"
+  },
+  {
+   "start": 129.039,
+   "dur": 7.441,
+   "text": "boring and gray as possible. It's really the perfect trap to keep students inside [music] and studying. The university was",
+   "label": "2:09"
+  },
+  {
+   "start": 136.48,
+   "dur": 7.28,
+   "text": "founded here in 1957 [music] at a time where Canada was struggling to find enough engineers to fill all the factories [music] that had popped up",
+   "label": "2:16"
+  },
+  {
+   "start": 143.76,
+   "dur": 8.24,
+   "text": "during World War II. Their solution was to build a rather unusual college where engineering [music] students work in the field as part of their curriculum.",
+   "label": "2:23"
+  },
+  {
+   "start": 152.0,
+   "dur": 8.0,
+   "text": "Thanks to this brilliant idea, Waterl became a hub for elite engineering [music] nerds, providing a haven for such geeks like these two.",
+   "label": "2:32"
+  },
+  {
+   "start": 160.0,
+   "dur": 7.599,
+   "text": "I think it's the seventh engineering building. Yeah, I don't think there's any more than that. That's a lot of engineering buildings for one school. We do have a lot here. Yeah.",
+   "label": "2:40"
+  },
+  {
+   "start": 167.599,
+   "dur": 7.761,
+   "text": "Meet Sky and Eric. These charming young men run Waterly's Hacker Fab. They have glowy shiny things in a closet to show me.",
+   "label": "2:47"
+  },
+  {
+   "start": 175.36,
+   "dur": 10.64,
+   "text": "The team started in a couple students apartment. Uh but we do have our own space now. This is our magnetron sputtering machine.",
+   "label": "2:55"
+  },
+  {
+   "start": 186.0,
+   "dur": 6.8,
+   "text": "This is one of the coatings we did of copper. It's a little bit of copper oxide on a glass microscope slide. So",
+   "label": "3:06"
+  },
+  {
+   "start": 192.8,
+   "dur": 8.96,
+   "text": "that's how we get the really thin metallic coatings that you need as part of the semiconductor [music] manufacturing process in order to make the chips that we're making.",
+   "label": "3:12"
+  },
+  {
+   "start": 201.76,
+   "dur": 7.92,
+   "text": "Typically I worked in a lab where my professor had one and I think it costed him about half a million dollars for the setup and",
+   "label": "3:21"
+  },
+  {
+   "start": 209.68,
+   "dur": 8.16,
+   "text": "came rolls in on a cart about the size of this bench. It's massive. We wanted to make one DIY and so we started looking at a lot of like online",
+   "label": "3:29"
+  },
+  {
+   "start": 217.84,
+   "dur": 7.84,
+   "text": "resources of people who had done it themselves and built it like the whole the chamber and everything except for the vacuum [music] pump less than $500.",
+   "label": "3:37"
+  },
+  {
+   "start": 225.68,
+   "dur": 0.4,
+   "text": "Yeah.",
+   "label": "3:45"
+  },
+  {
+   "start": 226.08,
+   "dur": 6.879,
+   "text": "And so the whole idea with HackerFab is to try to make this as accessible as possible so people can actually do this",
+   "label": "3:46"
+  },
+  {
+   "start": 232.959,
+   "dur": 8.241,
+   "text": "and get into it earlier without all the kind of like walled garden things that are keeping them out. When you're talking about making a chip in [music] industry, it takes like a year waiting",
+   "label": "3:52"
+  },
+  {
+   "start": 241.2,
+   "dur": 8.08,
+   "text": "in line for other people to get their chips made before you get yours. So, we can do it right away. Okay. What can I see? Let's show you some plasma.",
+   "label": "4:01"
+  },
+  {
+   "start": 249.28,
+   "dur": 1.28,
+   "text": "We can show you some plasma.",
+   "label": "4:09"
+  },
+  {
+   "start": 250.56,
+   "dur": 8.0,
+   "text": "Have you had any close calls or accidents in here? Yeah. Yeah. You have to uh respect the danger. Yes.",
+   "label": "4:10"
+  },
+  {
+   "start": 258.56,
+   "dur": 6.16,
+   "text": "If you're aware that there's something on the table that can kill you if you touch it and never forget that fact, which would be this. Okay. Good to know.",
+   "label": "4:18"
+  },
+  {
+   "start": 264.72,
+   "dur": 4.0,
+   "text": "Exactly. We're actually going to ask actually that we don't show this. The university.",
+   "label": "4:24"
+  },
+  {
+   "start": 268.72,
+   "dur": 6.0,
+   "text": "Yeah, we shouldn't have this. [laughter] Yeah. Do professors ever come up here?",
+   "label": "4:28"
+  },
+  {
+   "start": 274.72,
+   "dur": 5.44,
+   "text": "Luckily not. I feel like they would shut us down if [laughter] So, I'm going to turn on the power now.",
+   "label": "4:34"
+  },
+  {
+   "start": 280.16,
+   "dur": 3.2,
+   "text": "And basically what I'm going to do is I'm going to like ramp up the voltage.",
+   "label": "4:40"
+  },
+  {
+   "start": 283.36,
+   "dur": 4.96,
+   "text": "And as the strength of the electric field increases, we're going to start getting a little bit of plasma forming.",
+   "label": "4:43"
+  },
+  {
+   "start": 288.32,
+   "dur": 5.12,
+   "text": "You'll see like a little bit of purple light around there. Oh, there we go. You see it?",
+   "label": "4:48"
+  },
+  {
+   "start": 293.44,
+   "dur": 7.84,
+   "text": "Oh, wow. Yeah, we're sending a lot of energy through the chamber and all the gas molecules",
+   "label": "4:53"
+  },
+  {
+   "start": 301.28,
+   "dur": 9.759,
+   "text": "are becoming ionized. If we get it right, we'll get a a green plasma, which is the copper molecules when they're in a plasma. They're releasing a green",
+   "label": "5:01"
+  },
+  {
+   "start": 311.039,
+   "dur": 2.88,
+   "text": "wavelength. [music] We hadn't gone green until last night.",
+   "label": "5:11"
+  },
+  {
+   "start": 313.919,
+   "dur": 7.921,
+   "text": "Really trying this cobble together thing at this university. This has been like the coolest thing that I've been involved in. will want to test just one more",
+   "label": "5:13"
+  },
+  {
+   "start": 321.84,
+   "dur": 3.44,
+   "text": "thing and then before you know it it's 2 3:00 a.m. Wo!",
+   "label": "5:21"
+  },
+  {
+   "start": 325.28,
+   "dur": 2.639,
+   "text": "Yeah, this is real mad scientist stuff.",
+   "label": "5:25"
+  },
+  {
+   "start": 327.919,
+   "dur": 6.72,
+   "text": "I was asking my semiconductor professor about this and he was telling me everything I needed to know but then he was also kind of like be careful.",
+   "label": "5:27"
+  },
+  {
+   "start": 334.639,
+   "dur": 5.681,
+   "text": "Yeah, be careful with that. Like the energies you're working with like Yeah. Yeah.",
+   "label": "5:34"
+  },
+  {
+   "start": 340.32,
+   "dur": 5.439,
+   "text": "Okay. Green Plasma in a storage closet was good. Very good. Oh my gosh.",
+   "label": "5:40"
+  },
+  {
+   "start": 345.759,
+   "dur": 4.241,
+   "text": "I think I'm starting to understand the swagger of Waterlue.",
+   "label": "5:45"
+  },
+  {
+   "start": 350.0,
+   "dur": 6.96,
+   "text": "But there's a bigger mystery of foot here. Why do so many of these kids end up in the Bay Area when Canada has tens",
+   "label": "5:50"
+  },
+  {
+   "start": 356.96,
+   "dur": 3.84,
+   "text": "of high-paying startups? As it turns out, there's a saying for this.",
+   "label": "5:56"
+  },
+  {
+   "start": 360.8,
+   "dur": 8.48,
+   "text": "Like Cali or bust is a phrase that you hear a lot around key phrases. The more you get into tech and software, the more prevalent that mentality is. There's",
+   "label": "6:00"
+  },
+  {
+   "start": 369.28,
+   "dur": 8.8,
+   "text": "definitely [music] a huge brain drain to the states. You'll look at LinkedIn and there's as many postings in probably just San Francisco as like all of",
+   "label": "6:09"
+  },
+  {
+   "start": 378.08,
+   "dur": 12.0,
+   "text": "Canada. Yeah, this was my first sign that Waterlue kids might take their careers a tad too seriously. There's even a thing called the Waterlue effect syndrome.",
+   "label": "6:18"
+  },
+  {
+   "start": 390.08,
+   "dur": 10.399,
+   "text": "But maybe they're right and I'm just a hippie Californian who went to a state school. There's only one way to find out. I need more nerds to show me more cool electronic things.",
+   "label": "6:30"
+  },
+  {
+   "start": 400.479,
+   "dur": 7.041,
+   "text": "Luckily, just down the road, there's a whole herd of them setting up for a very special event. Welcome to the Sicratica",
+   "label": "6:40"
+  },
+  {
+   "start": 407.52,
+   "dur": 6.799,
+   "text": "Symposium, a two-day conference where Waterlue students show off their passion projects. The club behind it has become",
+   "label": "6:47"
+  },
+  {
+   "start": 414.319,
+   "dur": 10.081,
+   "text": "sort of a thing out here. It started about 4 years ago as a Sunday morning study group and has since grown into 40 chapters on six continents.",
+   "label": "6:54"
+  },
+  {
+   "start": 424.4,
+   "dur": 9.359,
+   "text": "The first symposium they ever put on drew about a 100 people, then 700 people the year after that, and last year they filled up a hockey arena.",
+   "label": "7:04"
+  },
+  {
+   "start": 433.759,
+   "dur": 8.0,
+   "text": "This year, it's the biggest it's ever been, spanning two days and hosting about 4,000 people. This is basically the mecca for the highly ambitious",
+   "label": "7:13"
+  },
+  {
+   "start": 441.759,
+   "dur": 12.801,
+   "text": "Waterlue Disciple. Whatever you spent the year tinkering with in your dorm room now gets its own stage. Whether that's a robot, a DJ set, or your own two hands.",
+   "label": "7:21"
+  },
+  {
+   "start": 454.56,
+   "dur": 7.44,
+   "text": "Sopatica was foundationally grown out of the innate belief that making should be more",
+   "label": "7:34"
+  },
+  {
+   "start": 462.0,
+   "dur": 7.919,
+   "text": "accessible and spaces like this need to exist. I remember someone on on Twitter posted that Socratica symposium is like Hajj for people in SF and Hajj is a",
+   "label": "7:42"
+  },
+  {
+   "start": 469.919,
+   "dur": 8.72,
+   "text": "Muslim pil pilgrimage because so many people come and take the track. It's really about what scratches the itch in your brain.",
+   "label": "7:49"
+  },
+  {
+   "start": 478.639,
+   "dur": 1.521,
+   "text": "This is sick. What are we building?",
+   "label": "7:58"
+  },
+  {
+   "start": 480.16,
+   "dur": 5.92,
+   "text": "This is an omniirectional treadmill. How this works is it is a treadmill on top of a treadmill.",
+   "label": "8:00"
+  },
+  {
+   "start": 486.08,
+   "dur": 5.679,
+   "text": "Technically, Disney originally made something like this for the theme parks called the holotiles. We tried to reverse engineer.",
+   "label": "8:06"
+  },
+  {
+   "start": 491.759,
+   "dur": 7.84,
+   "text": "We built it ourselves based on the patent and it was $40,000 and we're college students building this in our dorm room, right? So, we had we didn't",
+   "label": "8:11"
+  },
+  {
+   "start": 499.599,
+   "dur": 9.841,
+   "text": "have that money and so we kind of removed those features, simplified the system and now we have like the same functionality of like walking in every direction in VR but for $900 instead of",
+   "label": "8:19"
+  },
+  {
+   "start": 509.44,
+   "dur": 7.36,
+   "text": "$40,000. We're very scrappy. Like as a as a school, as uh as a community, it's like we'll build things out of nothing.",
+   "label": "8:29"
+  },
+  {
+   "start": 516.8,
+   "dur": 5.039,
+   "text": "It's generally a fun thing to create stuff that you envision that you can bring to life.",
+   "label": "8:36"
+  },
+  {
+   "start": 521.839,
+   "dur": 7.601,
+   "text": "When I was 10, 11 years old, I saw Tars in the movie Interstellar for the first time. And I think I just fell completely in love.",
+   "label": "8:41"
+  },
+  {
+   "start": 529.44,
+   "dur": 6.48,
+   "text": "You can use it to find your way back into the ship after I blow you out the airlock. What's your humor setting, Tar? That's 100%.",
+   "label": "8:49"
+  },
+  {
+   "start": 535.92,
+   "dur": 8.56,
+   "text": "Let's bring it on down to 75, please. It took us about a month or two to get our first prototype working, our first version. Um, we were able to eventually",
+   "label": "8:55"
+  },
+  {
+   "start": 544.48,
+   "dur": 6.56,
+   "text": "iterate enough times to a point where I can start from finish build this in less than 3 days.",
+   "label": "9:04"
+  },
+  {
+   "start": 551.04,
+   "dur": 6.96,
+   "text": "My theory about Waterlue, the fact that you have to internship as part of your major. Everyone in Waterlue are doers.",
+   "label": "9:11"
+  },
+  {
+   "start": 558.0,
+   "dur": 4.32,
+   "text": "You don't just sit in a lecture and try to get your degree. They just do things.",
+   "label": "9:18"
+  },
+  {
+   "start": 562.32,
+   "dur": 7.519,
+   "text": "There's a lot of like spaces in the world where if you want to do something, you sit in your basement and you work on",
+   "label": "9:22"
+  },
+  {
+   "start": 569.839,
+   "dur": 7.201,
+   "text": "it for months. You think it's really cool, you'll maybe share it on Discord, you'll maybe share it on Reddit, Twitter, whatever else, and that's about",
+   "label": "9:29"
+  },
+  {
+   "start": 577.04,
+   "dur": 7.04,
+   "text": "it. But when you have someone saying that yes, you can do it. Um, yes, let me help you. Yes, what else can you do?",
+   "label": "9:37"
+  },
+  {
+   "start": 584.08,
+   "dur": 10.24,
+   "text": "That like pushes and elevates your ideas. All of us have been able to literally upskill ourselves and upskill what we think is even possible.",
+   "label": "9:44"
+  },
+  {
+   "start": 594.32,
+   "dur": 8.88,
+   "text": "Look, it's fair to admit this school is painfully anodine. And perhaps the cynical part of your brain operates like [music] mine. My soul flinches at the",
+   "label": "9:54"
+  },
+  {
+   "start": 603.2,
+   "dur": 6.56,
+   "text": "idea of spending your formative years fretting over your career. But my cynicism melts fast around earnestness.",
+   "label": "10:03"
+  },
+  {
+   "start": 609.76,
+   "dur": 6.24,
+   "text": "And these kids have that in spades. I mean, just look at them. Look at Tars.",
+   "label": "10:09"
+  },
+  {
+   "start": 616.0,
+   "dur": 4.8,
+   "text": "If I was a smart businesswoman, I'd want to hire these Waterlue students, too.",
+   "label": "10:16"
+  },
+  {
+   "start": 620.8,
+   "dur": 7.44,
+   "text": "They have the smarts. They have so much grit. But more than any of that, they really give a [ __ ] about this. And if",
+   "label": "10:20"
+  },
+  {
+   "start": 628.24,
+   "dur": 7.599,
+   "text": "you guys have been paying attention, you'll know I love when people give a [ __ ] I think that's the [music] lethal combination that makes them so legendary",
+   "label": "10:28"
+  },
+  {
+   "start": 635.839,
+   "dur": null,
+   "text": "in Silicon Valley. They're total tryhards, sure, but they're doing it for the love of the game, and I have to respect that.",
+   "label": "10:35"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-16T19:36:16+00:00"
+}
