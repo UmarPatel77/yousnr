@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-16T14:34:52+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "\"I don't understand this incredible anger.\"",
+   "t": 22.4,
+   "line": 3
+  },
+  {
+   "text": "\"programmatic replacement\"",
+   "t": 25.9,
+   "line": 4
+  },
+  {
+   "text": "\"Anti-scientific behavior from Anthropic",
+   "t": 64.2,
+   "line": 9
+  },
+  {
+   "text": "It's the i-th prime number",
+   "t": 116.5,
+   "line": 17
+  },
+  {
+   "text": "37 letters, which don't spell anything",
+   "t": 227.9,
+   "line": 33
+  },
+  {
+   "text": "zero-knowledge proof",
+   "t": 289.5,
+   "line": 42
+  },
+  {
+   "text": "now called \"skolem decidable\"",
+   "t": 356.5,
+   "line": 51
+  },
+  {
+   "text": "the object is called a shtuka",
+   "t": 393.6,
+   "line": 56
+  },
+  {
+   "text": "\"an anti-distillation measure.\"",
+   "t": 440.9,
+   "line": 64
+  },
+  {
+   "text": "The names are a bit like that model's handwriting",
+   "t": 455.6,
+   "line": 65
+  },
+  {
+   "text": "\"externalizability\" sounds like a word",
+   "t": 492.9,
+   "line": 71
+  },
+  {
+   "text": "\"Hard to hide my stupidity im afraid.\"",
+   "t": 503.3,
+   "line": 73
+  },
+  {
+   "text": "those two things are are now decoupled",
+   "t": 629.9,
+   "line": 90
+  },
+  {
+   "text": "M five one six two three",
+   "t": 691.3,
+   "line": 97
+  }
+ ],
+ "cost": 0.01521,
+ "dropped": 1
+}

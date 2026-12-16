@@ -556,5 +556,375 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-16T14:33:55+00:00"
+ "added": "2026-12-16T14:33:55+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T09:33:56",
+  "lines": {
+   "0": [
+    [
+     "So, I went on",
+     null
+    ],
+    [
+     "Based",
+     "Base"
+    ],
+    [
+     "Academy and talked for almost 2 hours about vibe coding and the Jetsons and Babbage [music] and Ghost Guns. And one idea I keep coming",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "[music] A lot of the gains of the labor movement were won by",
+     null
+    ],
+    [
+     "longshoremen,",
+     "long shoremen,"
+    ],
+    [
+     "right? These are the people loading and unloading the boats and it's because",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "Gulf Coast dock workers walked out for 3 days. JP Morgan projected it would cost the economy 3.8",
+     null
+    ],
+    [
+     "to 4.5",
+     "to4.5"
+    ],
+    [
+     "billion a day. And",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "cog in it. I watch YouTube and write code and there's no way I could affect this. And Mark",
+     null
+    ],
+    [
+     "Fisher",
+     "Fischer"
+    ],
+    [
+     "had a name for this. In capitalist realism, he describes his students as living in",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "reflexive",
+     null
+    ],
+    [
+     "impotence.",
+     "impetence."
+    ],
+    [
+     "Reflexive impotence. They know things are bad and they also know that they can't do",
+     null
+    ]
+   ],
+   "15": [
+    [
+     "anything about it. And believing that is kind of what keeps it true. There's a line",
+     null
+    ],
+    [
+     "Fisher",
+     "Fischer"
+    ],
+    [
+     "credits to Jameson and Ziz",
+     null
+    ]
+   ],
+   "18": [
+    [
+     "[music] So what does that mean? If you write code, you're a",
+     null
+    ],
+    [
+     "longshoreman,",
+     "long shoreman,"
+    ],
+    [
+     "right? You're sitting at the lever that they're using right now to take labor",
+     null
+    ]
+   ],
+   "21": [
+    [
+     "same class as you. And you can already see it in the numbers. Software job postings peaked in early 2022 and fell hard even before",
+     null
+    ],
+    [
+     "ChatGPT",
+     "ChatGBT"
+    ],
+    [
+     "launched.",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "And I'm still not used to being in a conversation where someone's like, \"Oh yeah, I used to work for",
+     null
+    ],
+    [
+     "Palantir.\"",
+     "Palunteer.\""
+    ],
+    [
+     "Like it's just a line on their resume.",
+     null
+    ]
+   ],
+   "45": [
+    [
+     "think what they're saying is they want",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "to be done by Friday, maybe.\" And now I feel like I'm in a similar role between like the AI bros and the normies. And I don't want to be in that role of",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "The CCRU, the",
+     null
+    ],
+    [
+     "Warwick",
+     "Warick"
+    ],
+    [
+     "group that",
+     null
+    ],
+    [
+     "Fisher",
+     "Fischer"
+    ],
+    [
+     "came out of in the",
+     null
+    ],
+    [
+     "90s,",
+     "'9s,"
+    ],
+    [
+     "had a word for fictions that make themselves real. Hyperstition.",
+     null
+    ]
+   ],
+   "61": [
+    [
+     "worth striving for. Um Stafford Beer, an early",
+     null
+    ],
+    [
+     "cybernetician",
+     "cyber"
+    ],
+    [
+     "actually tried this. In 1971, Salvador",
+     null
+    ],
+    [
+     "Allende's",
+     "Aendese's"
+    ],
+    [
+     "government in",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "Chile brought him in to build the project",
+     null
+    ],
+    [
+     "Cybersyn,",
+     "Cybersin,"
+    ],
+    [
+     "a",
+     null
+    ],
+    [
+     "Telex",
+     "TUL"
+    ],
+    [
+     "network linking factories to a futuristic operations room in Santiago so the economy could in",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "was funding tried to strangle the country. The government used",
+     null
+    ],
+    [
+     "Cybersyn's telex",
+     "Cyers's TX"
+    ],
+    [
+     "network to route around it, coordinating a small loyal fleet through their network to keep food and fuel moving.",
+     null
+    ]
+   ]
+  },
+  "fixes": 18,
+  "checked_seconds": 189.2,
+  "usd": 0.0268,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:13",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:48",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:05",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:48",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:05",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }

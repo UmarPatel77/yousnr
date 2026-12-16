@@ -1,0 +1,949 @@
+{
+ "id": "tCnheN_Ki5c",
+ "title": "Claude's abc Proof Passed MIT's Check. Then Experts Saw the Code.",
+ "channel": "Adem B10",
+ "published": "20261215",
+ "description": "Sponsorships: partnerships@ademb10.com\n📬 Free weekly AI × math briefing → https://ademb10.com/?ref=claude-abc-obfuscated\n🎬 Want your paper explained like this? → https://ademb10.com/explainers?ref=claude-abc-obfuscated\n\nOn 14 December 2026 MIT's Andrew Sutherland finished checking 41 proofs that Anthropic's Levent Alpöge found with Claude, the abc conjecture among them, and all 41 passed. Then mathematicians opened the 14.6 million lines of Lean code and found that almost every name the authors wrote had been replaced by a number. Alpöge calls it a \"programmatic replacement\". Daniel Litt, who wants to read the proofs, calls it \"anti-scientific\". We test the three reasons people give, to be first, to hide the idea and to hide the code from rival labs, against the record. The record argues against the first two. The third is a guess that nobody has confirmed. Nothing we found shows that Anthropic ordered the replacement.\nMIT's verification page: https://math.mit.edu/~drew/alpoge-anon-claude/\n\n⏱ Chapters\n0:00 The last two lines of the proof\n0:51 One scrambled definition, decoded\n2:07 Reason 1: to be first\n5:14 Reason 2: to hide the idea\n7:03 Reason 3: to hide the code\n8:58 The whole abc proof, and what it cost\n11:32 Your proof, your rival's post\n\n🔬 The people\nLevent Alpöge, Anthropic, announced the 41 statements on 7 Dec 2026 and sent the proofs on 12 Dec: https://x.com/__alpoge__\nAndrew Sutherland, MIT, ran the checks: https://math.mit.edu/~drew/alpoge-anon-claude/\nDaniel Litt, University of Toronto: https://x.com/littmath/status/2132604778156785948\nElliot Glazer: https://x.com/ElliotGlazer/status/2132599602922881187\nPeter Scholze, Bonn, MathOverflow answer: https://mathoverflow.net/a/519575\nRichard Kelley, renamed project 3: https://richardkelley.io/skolem-problem\nGeoff Penington: https://x.com/quantum_geoff/status/2132623202551787762\n\n🔗 Sources\nMIT checks, last updated 14 Dec 2026, 16:28 UTC: https://math.mit.edu/~drew/alpoge-anon-claude/ (abc is project-11, and the timestamps page is linked there)\nThe abc statement and the proof's last lines: https://github.com/Deicyde/alpoge-dec14 (unofficial mirror of MIT's files, commit e4d4ff2)\nScientific American, 14 Dec 2026, Sutherland's \"I have now verified all 41\" and the times: https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/\nScientific American, 12 Dec 2026, Litt and the OpenAI release: https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/\nAlpöge, 14 Dec 2026, 23:16 UTC: https://x.com/__alpoge__/status/2132615618272886987\nAlpöge's reply \"Hard to hide my stupidity\": https://x.com/__alpoge__/status/2132617464538378471\nLitt's replies: https://x.com/littmath/status/2132617439779475817 and https://x.com/littmath/status/2132614584507023412\nDan Roberts (OpenAI), 12 Dec 2026, 17:29 UTC: https://x.com/danintheory/status/2131803672946630736\nHacker News thread, \"the obvious guess\": https://news.ycombinator.com/item?id=50899093\nGalileo's anagram of 1610: https://www.mathpages.com/home/kmath151/kmath151.htm\nAndrew Sutherland, Pretrained, 25 Nov 2026, at 34:46 and 35:01: https://www.youtube.com/watch?v=DHNFtd0yfds\n\nAbout the details: The 41 proofs pass MIT's checks. MIT's page says whether the statements \"say what is intended is a separate question\". No number theorist has said in public that the abc argument holds. Sutherland's words in the clip are about the Riemann proof he checked earlier. The \"five hours and twelve minutes\" is Scientific American's count, from OpenAI's post to the files. Elliot Glazer's reading, anti-distillation, and Geoff Penington's are their guesses. Neither Alpöge nor Anthropic has given a reason. The model that renamed project 3 is OpenAI's, and the names it chose are its own. The picture of the proof is computed from the import lines of project-11, 2,511 modules: 2,510 dots, and the statement file as the card above the top one. We show only the four names the proof itself pairs with numbers.\n\n🎙 Credits\nSutherland's voice: short excerpt of the Pretrained interview, linked above.\nPhotos, cropped: Levent Alpöge, Marlene Ruf / MFO, CC BY-SA 2.0 de, https://opc.mfo.de/detail?photo_id=26361\nAndrew Sutherland, Ken Richardson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Andrew_Sutherland_at_MIT_in_2016.jpg\nPeter Scholze, George Bergman, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Peter_Scholze_2014_cropped.jpg\nScholze's MathOverflow answer, CC BY-SA. X posts, web pages and code: short excerpts for commentary, linked above.\nMusic: \"Hitman\", \"Volatile Reaction\", \"Wholesome\" by Kevin MacLeod (incompetech.com), CC BY 4.0 http://creativecommons.org/licenses/by/4.0/\n\n#AI #Math #AbcConjecture #Claude #Anthropic",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The last two lines of the proof"
+  },
+  {
+   "start": 51,
+   "title": "Chapter 2: One scrambled definition, decoded"
+  },
+  {
+   "start": 127,
+   "title": "Chapter 3: Reason 1: to be first"
+  },
+  {
+   "start": 317,
+   "title": "Chapter 4: Reason 2: to hide the idea"
+  },
+  {
+   "start": 423,
+   "title": "Chapter 5: Reason 3: to hide the code"
+  },
+  {
+   "start": 540,
+   "title": "Chapter 6: The whole abc proof, and what it cost"
+  },
+  {
+   "start": 692,
+   "title": "Chapter 7: Your proof, your rival's post"
+  }
+ ],
+ "duration": 717,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/tCnheN_Ki5c/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgicjYbZBg==|48#27#100#10#10#0#default#rs$AOn4CLBpflt6-c_U7skBQ1NlJ5LbcA1o-A|80#45#145#10#10#5000#M$M#rs$AOn4CLAhHFFsctVve3X7wq4hW7ZQtrD5rw|160#90#145#5#5#5000#M$M#rs$AOn4CLAS-WMzbWHOd4XNqVTLTLOiNWi2vg|320#180#145#3#3#5000#M$M#rs$AOn4CLCSo3USBLA9LkcpVMH335ZlHrcL6A",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 4.4,
+   "text": "These are the last two lines of Claude's proof of the abc conjecture.",
+   "label": "0:00"
+  },
+  {
+   "start": 4.4,
+   "dur": 8.08,
+   "text": "On Monday it passed M.I.T.'s check, with forty others, and the man who checked them said, \"I have now verified all forty-one.\"",
+   "label": "0:04"
+  },
+  {
+   "start": 12.48,
+   "dur": 6.08,
+   "text": "Then mathematicians opened the files, and almost everything had a number for a name, like these four.",
+   "label": "0:12"
+  },
+  {
+   "start": 18.56,
+   "dur": 6.72,
+   "text": "The man who sent them, Levent Alpöge of Anthropic, wrote, \"I don't understand this incredible anger.\"",
+   "label": "0:18"
+  },
+  {
+   "start": 25.28,
+   "dur": 6.265,
+   "text": "He said a \"programmatic replacement\" got the files out fast, and a model \"will just understand no problem.\"",
+   "label": "0:25"
+  },
+  {
+   "start": 31.545,
+   "dur": 8.16,
+   "text": "Maybe a model will, but a mathematician who opens them gets fourteen and a half million lines of this. Why scramble a proof that passed?",
+   "label": "0:31"
+  },
+  {
+   "start": 39.705,
+   "dur": 7.92,
+   "text": "People have guessed three reasons: to be first, to hide the idea, or to hide the code from a rival lab. Which one would you bet on?",
+   "label": "0:39"
+  },
+  {
+   "start": 47.625,
+   "dur": 3.84,
+   "text": "We'll check each against the record, then scramble the whole proof.",
+   "label": "0:47"
+  },
+  {
+   "start": 51.465,
+   "dur": 6.24,
+   "text": "One of the angry people was Daniel Litt, a mathematician at the University of Toronto who wants to read these proofs.",
+   "label": "0:51"
+  },
+  {
+   "start": 57.705,
+   "dur": 9.42,
+   "text": "Alpöge works at Anthropic, the company that makes Claude, and when Litt heard about the scramble he wrote, \"Anti-scientific behavior from Anthropic, I.M.O.",
+   "label": "0:57"
+  },
+  {
+   "start": 67.125,
+   "dur": 9.92,
+   "text": "Hard for me to believe a mathematician would do this voluntarily, would be good to get an explanation.\" Not long before, he'd written that maths is \"a good test case for our society's",
+   "label": "1:07"
+  },
+  {
+   "start": 77.045,
+   "dur": 10.48,
+   "text": "willingness to hand sovereignty over to the computer.\" So if \"a machine checked it, you don't need to read it\" becomes normal in maths, he expects the same thing to happen across technology.",
+   "label": "1:17"
+  },
+  {
+   "start": 87.525,
+   "dur": 2.0,
+   "text": "But the program didn't rename everything.",
+   "label": "1:27"
+  },
+  {
+   "start": 89.525,
+   "dur": 7.65,
+   "text": "These proofs written in Lean, which is code that a computer can check step by step, and this is one definition from the same files.",
+   "label": "1:29"
+  },
+  {
+   "start": 97.175,
+   "dur": 6.16,
+   "text": "Its name is w six eight two, six seven eight, and that tells you nothing.",
+   "label": "1:37"
+  },
+  {
+   "start": 103.335,
+   "dur": 5.2,
+   "text": "But inside it you can still read the word prime, and nth, and the letter i.",
+   "label": "1:43"
+  },
+  {
+   "start": 108.535,
+   "dur": 7.92,
+   "text": "Those words come from the shared public library that these proofs are built on, and the program didn't touch them. You can probably guess what this thing is.",
+   "label": "1:48"
+  },
+  {
+   "start": 116.455,
+   "dur": 1.92,
+   "text": "It's the i-th prime number.",
+   "label": "1:56"
+  },
+  {
+   "start": 118.375,
+   "dur": 9.23,
+   "text": "You could read that because the library's names weren't touched, only the authors' own. And the checker doesn't care about names at all. It just tracks which piece is built on which.",
+   "label": "1:58"
+  },
+  {
+   "start": 127.605,
+   "dur": 4.0,
+   "text": "Reason number one is to be first, and there really was a race.",
+   "label": "2:07"
+  },
+  {
+   "start": 131.605,
+   "dur": 5.76,
+   "text": "On the seventh of December, Alpöge had posted the statements of his forty-one results with no proofs.",
+   "label": "2:11"
+  },
+  {
+   "start": 137.365,
+   "dur": 6.32,
+   "text": "He and a colleague who's still anonymous had found them, in his words, \"heavily heavily using Claude\".",
+   "label": "2:17"
+  },
+  {
+   "start": 143.685,
+   "dur": 4.32,
+   "text": "Five days later came OpenAI, the lab behind ChatGPT.",
+   "label": "2:23"
+  },
+  {
+   "start": 148.005,
+   "dur": 7.91,
+   "text": "On Saturday at twelve twenty-nine in the afternoon, Eastern time, one of its researchers announced that the company had released results of its own.",
+   "label": "2:28"
+  },
+  {
+   "start": 155.915,
+   "dur": 7.92,
+   "text": "They overlapped with several of Alpöge's claims, and abc was one of them. The abc conjecture is a guess from nineteen eighty-five.",
+   "label": "2:35"
+  },
+  {
+   "start": 163.835,
+   "dur": 8.08,
+   "text": "Roughly, it says that if two whole numbers add up to a third, the three of them can't all be made from just a few small primes.",
+   "label": "2:43"
+  },
+  {
+   "start": 171.915,
+   "dur": 5.52,
+   "text": "A long list of other hard problems would follow from it. Alpöge described that Saturday himself.",
+   "label": "2:51"
+  },
+  {
+   "start": 177.435,
+   "dur": 7.04,
+   "text": "\"Sleep in saturday, wake up in shock, ok, get green light, gotta get to Drew, programmatic replacement",
+   "label": "2:57"
+  },
+  {
+   "start": 184.475,
+   "dur": 11.37,
+   "text": "ensures externalizability asap.\" Drew is Andrew Sutherland, the M.I.T. mathematician who ran the checks, and that last part is all Alpöge has said about why the names were replaced.",
+   "label": "3:04"
+  },
+  {
+   "start": 195.845,
+   "dur": 5.84,
+   "text": "He was supposed to fly across the country that day, and he skipped the flight. Scientific American has the times.",
+   "label": "3:15"
+  },
+  {
+   "start": 201.685,
+   "dur": 8.56,
+   "text": "At one forty-one he wrote to Sutherland, and at five forty-one he sent the files, which is five hours and twelve minutes after OpenAI's post.",
+   "label": "3:21"
+  },
+  {
+   "start": 210.245,
+   "dur": 1.44,
+   "text": "He was clearly in a hurry.",
+   "label": "3:30"
+  },
+  {
+   "start": 211.685,
+   "dur": 10.3,
+   "text": "But people were hiding their work to claim they were first long before computers, and they didn't need a scramble. In July of sixteen ten, Galileo saw something strange about Saturn.",
+   "label": "3:31"
+  },
+  {
+   "start": 221.985,
+   "dur": 8.16,
+   "text": "He wanted the credit, but he wasn't ready to say what he'd found, so he sent the astronomer Kepler these thirty-seven letters, which don't spell anything.",
+   "label": "3:41"
+  },
+  {
+   "start": 230.145,
+   "dur": 3.84,
+   "text": "Kepler tried to unscramble them, but he got a sentence about Mars.",
+   "label": "3:50"
+  },
+  {
+   "start": 233.985,
+   "dur": 8.64,
+   "text": "When Galileo gave the real answer, it was Latin for \"I have observed the highest of the planets three-formed.\" That was the whole idea.",
+   "label": "3:53"
+  },
+  {
+   "start": 242.625,
+   "dur": 9.17,
+   "text": "Nobody could read it, and when he was ready he could prove he'd had it all along. Now you don't need an anagram for this any more. Take the file that ends with those two lines.",
+   "label": "4:02"
+  },
+  {
+   "start": 251.795,
+   "dur": 9.44,
+   "text": "A standard program turns it into a fingerprint that's sixty-four characters long, and if you change a single letter in the file, the fingerprint comes out completely different.",
+   "label": "4:11"
+  },
+  {
+   "start": 261.235,
+   "dur": 6.8,
+   "text": "So you can publish the fingerprint alone and get an outside service to sign it with the date, and you've shown nobody anything.",
+   "label": "4:21"
+  },
+  {
+   "start": 268.035,
+   "dur": 5.28,
+   "text": "Later, when you release the file, anybody can run the same program and see that it matches.",
+   "label": "4:28"
+  },
+  {
+   "start": 273.315,
+   "dur": 5.6,
+   "text": "M.I.T. did exactly that with these files, and its stamps are dated the thirteenth of December.",
+   "label": "4:33"
+  },
+  {
+   "start": 278.915,
+   "dur": 9.39,
+   "text": "And Alpöge says he had a timestamp of his own from Thanksgiving, more than two weeks before OpenAI's post, though he also says there was \"weird garbage in there\".",
+   "label": "4:38"
+  },
+  {
+   "start": 288.305,
+   "dur": 8.24,
+   "text": "He'd even prepared a zero-knowledge proof, which is a way to convince somebody that you hold a secret, like a proof, without showing them any of it.",
+   "label": "4:48"
+  },
+  {
+   "start": 296.545,
+   "dur": 6.4,
+   "text": "He called that \"a fun exercise\" and said it \"would have irritated people\". But none of that needs the names changed.",
+   "label": "4:56"
+  },
+  {
+   "start": 302.945,
+   "dur": 7.12,
+   "text": "A timestamp proves when you had a file, whatever is in it, and these files reached M.I.T. after OpenAI's post anyway.",
+   "label": "5:02"
+  },
+  {
+   "start": 310.065,
+   "dur": 7.25,
+   "text": "So reason number one is out, and the names must have gone for some other reason. Now reason number two, which is to hide the idea.",
+   "label": "5:10"
+  },
+  {
+   "start": 317.315,
+   "dur": 5.04,
+   "text": "On the forum Hacker News, one commenter called this \"the obvious guess\".",
+   "label": "5:17"
+  },
+  {
+   "start": 322.355,
+   "dur": 7.44,
+   "text": "You show the world that your proofs pass, and you give OpenAI nothing that would help it move faster. The files went public on Monday.",
+   "label": "5:22"
+  },
+  {
+   "start": 329.795,
+   "dur": 7.44,
+   "text": "How long would you give it before somebody puts readable names back on one whole project out of the fifteen? It took less than a day.",
+   "label": "5:29"
+  },
+  {
+   "start": 337.235,
+   "dur": 6.32,
+   "text": "Richard Kelley picked project number three, which isn't abc, it's a result about sequences of numbers.",
+   "label": "5:37"
+  },
+  {
+   "start": 343.555,
+   "dur": 8.8,
+   "text": "He gave it to G.P.T. six point three Astra Ultra, and that's OpenAI's model, the rival lab's. Back came the project with names again.",
+   "label": "5:43"
+  },
+  {
+   "start": 352.355,
+   "dur": 6.88,
+   "text": "The theorem that used to be called w six three three, zero zero three is now called \"skolem decidable\".",
+   "label": "5:52"
+  },
+  {
+   "start": 359.235,
+   "dur": 4.4,
+   "text": "Those names were picked by the model, and the ones the authors wrote are still missing.",
+   "label": "5:59"
+  },
+  {
+   "start": 363.635,
+   "dur": 5.84,
+   "text": "But it shows that a rival's machine can make sense of the code, which is what Alpöge had said from the start.",
+   "label": "6:03"
+  },
+  {
+   "start": 369.475,
+   "dur": 11.6,
+   "text": "\"A model run on it will just understand no problem,\" he wrote, and then he asked, \"Do any models have difficulty with the math?\" And one idea that people hoped to find isn't in the files at all.",
+   "label": "6:09"
+  },
+  {
+   "start": 381.075,
+   "dur": 8.72,
+   "text": "Along with his results, Alpöge had claimed that he could construct a new mathematical object, one that Peter Scholze has been working towards since about twenty fourteen.",
+   "label": "6:21"
+  },
+  {
+   "start": 389.795,
+   "dur": 9.04,
+   "text": "Scholze holds the Fields Medal, the top prize in maths, and the object is called a shtuka. On Monday he added a note to his own post about it.",
+   "label": "6:29"
+  },
+  {
+   "start": 398.835,
+   "dur": 5.92,
+   "text": "\"Alpöge told me that the definition of shtukas is not in there.\" That's reason number two gone as well.",
+   "label": "6:38"
+  },
+  {
+   "start": 404.755,
+   "dur": 6.81,
+   "text": "Within a day, at least two people had posted copies of the abc project with the names put back, picked by a model.",
+   "label": "6:44"
+  },
+  {
+   "start": 411.565,
+   "dur": 4.16,
+   "text": "As far as we can find, nobody has checked whether those names are right.",
+   "label": "6:51"
+  },
+  {
+   "start": 415.725,
+   "dur": 7.76,
+   "text": "When somebody does, I'll go through it on this channel, so subscribe if you want to see what's under these numbers, and leave a like if you guessed under a day.",
+   "label": "6:55"
+  },
+  {
+   "start": 423.485,
+   "dur": 4.4,
+   "text": "That leaves reason number three, which is to hide the code itself.",
+   "label": "7:03"
+  },
+  {
+   "start": 427.885,
+   "dur": 5.04,
+   "text": "Somebody asked online whether a public model couldn't just rewrite the files with names.",
+   "label": "7:07"
+  },
+  {
+   "start": 432.925,
+   "dur": 6.08,
+   "text": "The mathematician Elliot Glazer answered that stopping a machine from reading the maths probably isn't the point.",
+   "label": "7:12"
+  },
+  {
+   "start": 439.005,
+   "dur": 11.88,
+   "text": "\"Quite likely\", he wrote, it's \"an anti-distillation measure.\" Distillation is when a lab trains its own model on what another lab's model wrote, so that it picks up what the other model can do.",
+   "label": "7:19"
+  },
+  {
+   "start": 450.885,
+   "dur": 7.44,
+   "text": "These proofs were written with an internal version of Claude that the public can't use. The names are a bit like that model's handwriting.",
+   "label": "7:30"
+  },
+  {
+   "start": 458.325,
+   "dur": 3.12,
+   "text": "They show how it labels things and lays a proof out.",
+   "label": "7:38"
+  },
+  {
+   "start": 461.445,
+   "dur": 5.76,
+   "text": "Swap the names for numbers and the proof still checks, but you can't see how that model writes any more.",
+   "label": "7:41"
+  },
+  {
+   "start": 467.205,
+   "dur": 7.05,
+   "text": "In Glazer's reading, Anthropic \"is ok with us learning the math\", and not with anybody seeing clean code from that model.",
+   "label": "7:47"
+  },
+  {
+   "start": 474.255,
+   "dur": 3.12,
+   "text": "The physicist Geoff Penington offered a simpler version.",
+   "label": "7:54"
+  },
+  {
+   "start": 477.375,
+   "dur": 11.28,
+   "text": "The A.I. that writes the code can see things inside the company, and in his words, \"it might reference the name of an internal model.\" Both readings fit two things in Alpöge's sentence.",
+   "label": "7:57"
+  },
+  {
+   "start": 488.655,
+   "dur": 8.48,
+   "text": "\"Get green light\" sounds like somebody had to approve sending the files, and \"externalizability\" sounds like a word for what's allowed to leave a company.",
+   "label": "8:08"
+  },
+  {
+   "start": 497.135,
+   "dur": 1.28,
+   "text": "He didn't spell it out.",
+   "label": "8:17"
+  },
+  {
+   "start": 498.415,
+   "dur": 10.18,
+   "text": "One reply told him, \"need to de-obfuscate your tweets as well\", and he answered, \"Hard to hide my stupidity im afraid.\" But nobody has shown that Anthropic ordered this.",
+   "label": "8:18"
+  },
+  {
+   "start": 508.595,
+   "dur": 7.6,
+   "text": "Litt blamed Anthropic and marked it as his opinion, and a reply under his post asks, \"Why do you assume this is coming from Anthropic",
+   "label": "8:28"
+  },
+  {
+   "start": 516.195,
+   "dur": 9.12,
+   "text": "and not from Levent directly?\" Litt answered, \"Levent is an Anthropic employee, so even if it was his decision I would argue it is a case of anti-scientific",
+   "label": "8:36"
+  },
+  {
+   "start": 525.315,
+   "dur": 7.45,
+   "text": "behavior from Anthropic.\" And as far as we can find, neither Alpöge nor Anthropic has given either of these as the reason.",
+   "label": "8:45"
+  },
+  {
+   "start": 532.765,
+   "dur": 8.16,
+   "text": "Reason number three is the only one left standing, but it's still a guess that nobody has confirmed. Now look at the whole abc proof.",
+   "label": "8:52"
+  },
+  {
+   "start": 540.925,
+   "dur": 5.84,
+   "text": "We drew this from the files themselves. The statement it proves is fifty-one lines long.",
+   "label": "9:00"
+  },
+  {
+   "start": 546.765,
+   "dur": 10.56,
+   "text": "But the proof under it is more than three hundred and twenty-four thousand lines, spread over two thousand five hundred and eleven files, and each dot here is one file.",
+   "label": "9:06"
+  },
+  {
+   "start": 557.325,
+   "dur": 6.41,
+   "text": "A thread between two dots means that one file is built on the other. At the top is the file with our two lines in it.",
+   "label": "9:17"
+  },
+  {
+   "start": 563.735,
+   "dur": 8.32,
+   "text": "We can only pair four of the numbers with words, because that top file says, four times, that a readable name and a number are the same thing.",
+   "label": "9:23"
+  },
+  {
+   "start": 572.055,
+   "dur": 6.56,
+   "text": "One of the words is \"natural radical\". Those four are where we can show you the swap, word to number.",
+   "label": "9:32"
+  },
+  {
+   "start": 578.615,
+   "dur": 5.84,
+   "text": "Watch the dots and the threads while it happens, because none of them moves. Now turn the picture sideways.",
+   "label": "9:38"
+  },
+  {
+   "start": 584.455,
+   "dur": 8.64,
+   "text": "You can see it's stacked in layers, and every path climbs to that one file at the top, where the proof meets the statement that people can read.",
+   "label": "9:44"
+  },
+  {
+   "start": 593.095,
+   "dur": 3.92,
+   "text": "M.I.T.'s checkers walked those threads and never needed a label.",
+   "label": "9:53"
+  },
+  {
+   "start": 597.015,
+   "dur": 8.0,
+   "text": "But a person who wants to know what a file is for has to work it out from the inside, the way you did with the i-th prime, two thousand five hundred times.",
+   "label": "9:57"
+  },
+  {
+   "start": 605.015,
+   "dur": 6.24,
+   "text": "About three weeks ago, Sutherland gave an interview about an earlier proof that he'd checked for Alpöge and Claude.",
+   "label": "10:05"
+  },
+  {
+   "start": 611.255,
+   "dur": 4.96,
+   "text": "That one was of the Riemann hypothesis, the most famous open problem in maths.",
+   "label": "10:11"
+  },
+  {
+   "start": 616.215,
+   "dur": 6.4,
+   "text": "He was asked where maths is heading, and he said that historically, we proved things for two separate reasons.",
+   "label": "10:16"
+  },
+  {
+   "start": 622.615,
+   "dur": 9.72,
+   "text": "One was to know that something was true, and another was to understand why it was true. In the era of formalization, those two things are now decoupled.",
+   "label": "10:22"
+  },
+  {
+   "start": 632.335,
+   "dur": 7.6,
+   "text": "So the machine has told us that these forty-one are true, and Litt wants the why. On Monday night he asked Alpöge for help.",
+   "label": "10:32"
+  },
+  {
+   "start": 639.935,
+   "dur": 10.8,
+   "text": "He wrote that he'd \"appreciate it if there are things you could do that would make that easier,\" and he asked him to \"refrain from doing things that make it harder.\" And he doesn't think a model can do the reading for him yet.",
+   "label": "10:39"
+  },
+  {
+   "start": 650.735,
+   "dur": 10.3,
+   "text": "In his words, \"The models are currently not capable of giving high-quality explanations of even non-obfuscated proofs.\" Alpöge did put everything out, to be fair.",
+   "label": "10:50"
+  },
+  {
+   "start": 661.035,
+   "dur": 4.16,
+   "text": "All fifteen projects are public, and anybody can run the checks again.",
+   "label": "11:01"
+  },
+  {
+   "start": 665.195,
+   "dur": 8.72,
+   "text": "But OpenAI's release that Saturday came with papers written for people to read, at least for some of its results, and these files came with none.",
+   "label": "11:05"
+  },
+  {
+   "start": 673.915,
+   "dur": 7.6,
+   "text": "And M.I.T.'s page carries a warning of its own. \"These checks show that Lean accepts proofs of the published statements.",
+   "label": "11:13"
+  },
+  {
+   "start": 681.515,
+   "dur": 11.33,
+   "text": "Whether those statements say what is intended is a separate question, not settled here.\" A person has to check that, and good luck when the file you need is called M five one six two three.",
+   "label": "11:21"
+  },
+  {
+   "start": 692.845,
+   "dur": 6.8,
+   "text": "Take those last two lines one more time, and say it was your proof, and your rival had posted theirs that morning.",
+   "label": "11:32"
+  },
+  {
+   "start": 699.645,
+   "dur": null,
+   "text": "Would you send it scrambled the same afternoon, or wait until people could read it? Tell me in the comments.",
+   "label": "11:39"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-16T14:34:21+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T09:34:22",
+  "lines": {
+   "1": [
+    [
+     "On Monday it passed M.I.T.'s check, with forty others, and the man who checked them said, \"I have now verified all",
+     null
+    ],
+    [
+     "41 Then math.\"",
+     "forty-one.\""
+    ]
+   ],
+   "20": [
+    [
+     "On the",
+     null
+    ],
+    [
+     "7th",
+     "seventh"
+    ],
+    [
+     "of December, Alpöge had posted the statements of his",
+     null
+    ],
+    [
+     "41",
+     "forty-one"
+    ],
+    [
+     "results with no proofs.",
+     null
+    ]
+   ],
+   "24": [
+    [
+     "They overlapped with several of Alpöge's claims, and abc was one of them. The abc conjecture is a guess from",
+     null
+    ],
+    [
+     "1985 Roughly.",
+     "nineteen eighty-five."
+    ]
+   ],
+   "30": [
+    [
+     "At",
+     null
+    ],
+    [
+     "1:41",
+     "one forty-one"
+    ],
+    [
+     "he wrote to Sutherland, and at",
+     null
+    ],
+    [
+     "5:41",
+     "five forty-one"
+    ],
+    [
+     "he sent the files, which is five hours and twelve minutes after OpenAI's post.",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "But people were hiding their work to claim they were first long before computers, and they didn't need a scramble. In July of",
+     null
+    ],
+    [
+     "1610,",
+     "sixteen ten,"
+    ],
+    [
+     "Galileo saw something strange about Saturn.",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "He wanted the credit, but he wasn't ready to say what he'd found, so he sent the astronomer Kepler these",
+     null
+    ],
+    [
+     "37",
+     "thirty-seven"
+    ],
+    [
+     "letters, which don't spell anything.",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "He gave it to G.P.T.",
+     null
+    ],
+    [
+     "6.3",
+     "six point three"
+    ],
+    [
+     "Astra Ultra, and that's OpenAI's model, the rival lab's. Back came the project with names again.",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "The theorem that used to be called",
+     null
+    ],
+    [
+     "W633003",
+     "w six three three, zero zero three"
+    ],
+    [
+     "is now called \"skolem decidable\".",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "The A.I. that writes the code can see things inside the company, and in his words, \"it might reference the name of an internal model.\" Both readings fit two things in",
+     null
+    ],
+    [
+     "Alperge's",
+     "Alpöge's"
+    ],
+    [
+     "sentence.",
+     null
+    ]
+   ],
+   "90": [
+    [
+     "One was to know that something was true, and another was to understand why it was true. In the era of formalization, those two things are",
+     null
+    ],
+    [
+     "are",
+     ""
+    ],
+    [
+     "now decoupled.",
+     null
+    ]
+   ]
+  },
+  "fixes": 12,
+  "checked_seconds": 212.4,
+  "usd": 0.0301,
+  "version": 3,
+  "flagged": [
+   [
+    "0:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:57",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:04",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:22",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}
