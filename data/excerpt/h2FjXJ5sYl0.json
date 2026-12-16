@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-16T18:13:18+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I no longer recognize the industry that I'm in",
+   "t": 5.9,
+   "line": 0
+  },
+  {
+   "text": "you couldn't just design",
+   "t": 141.7,
+   "line": 17
+  },
+  {
+   "text": "these are not one job",
+   "t": 151.9,
+   "line": 18
+  },
+  {
+   "text": "fluent in agentic design",
+   "t": 158.6,
+   "line": 19
+  },
+  {
+   "text": "everything that you've worked for is now not really worth anything",
+   "t": 213.7,
+   "line": 26
+  },
+  {
+   "text": "So I guess I'm leaving",
+   "t": 236.0,
+   "line": 30
+  },
+  {
+   "text": "lost my job predominantly to AI",
+   "t": 311.9,
+   "line": 40
+  },
+  {
+   "text": "very akin to the the death of a like a loved one",
+   "t": 456.2,
+   "line": 58
+  },
+  {
+   "text": "full-blown career crisis",
+   "t": 513.1,
+   "line": 64
+  },
+  {
+   "text": "being ghosted by clients",
+   "t": 720.2,
+   "line": 91
+  },
+  {
+   "text": "design work through ChatGPT",
+   "t": 729.8,
+   "line": 92
+  },
+  {
+   "text": "Their experience doesn't dictate what my experience would be.\"",
+   "t": 759.4,
+   "line": 96
+  },
+  {
+   "text": "blindly put up with all the changes",
+   "t": 851.1,
+   "line": 106
+  }
+ ],
+ "cost": 0.01304,
+ "dropped": 0
+}
