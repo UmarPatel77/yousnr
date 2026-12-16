@@ -1,0 +1,560 @@
+{
+ "id": "a6qA68Wehkw",
+ "title": "The Last Humans Writing Code Have One Move Left",
+ "channel": "EJ Fox",
+ "published": "20261214",
+ "description": "In which the author muses about the duty of the people who happen to sit at the levers of power\n\nhttps://www.youtube.com/watch?v=q7te1-oS65s&t=3s\n–––\n\nEJ Fox is a Hacker, Journalist, & Dataviz Specialist based in New York. \n🏡 https://ejfox.com\n\nMastodon: https://mastodon.social/@ejfox\nYouTube: https://www.youtube.com/c/ejfox\nGitHub: https://github.com/ejfox\nContact: ejfox@ejfox.com",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Coders as labor"
+  },
+  {
+   "start": 97,
+   "title": "Chapter 2: Reflexive impotence"
+  },
+  {
+   "start": 145,
+   "title": "Chapter 3: The lever of power"
+  },
+  {
+   "start": 179,
+   "title": "Chapter 4: Class and inequality"
+  },
+  {
+   "start": 231,
+   "title": "Chapter 5: Questioning systems"
+  },
+  {
+   "start": 308,
+   "title": "Chapter 6: The middle ground"
+  },
+  {
+   "start": 348,
+   "title": "Chapter 7: Hyperstition"
+  },
+  {
+   "start": 412,
+   "title": "Chapter 8: Acid communism"
+  },
+  {
+   "start": 468,
+   "title": "Chapter 9: Project Cybersyn"
+  },
+  {
+   "start": 562,
+   "title": "Chapter 10: The power of choice"
+  }
+ ],
+ "duration": 628,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/a6qA68Wehkw/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjYz_DYBg==|48#27#100#10#10#0#default#rs$AOn4CLBgmOIVBmlhNnf3SjJx6DB_K3LS_A|60#45#127#10#10#5000#M$M#rs$AOn4CLCtA3qKqKqJBrwQvJlScBZoJan5UQ|120#90#127#5#5#5000#M$M#rs$AOn4CLARIqThJEh4-zlyk_yVR7BLrYDbUg|240#180#127#3#3#5000#M$M#rs$AOn4CLBino_5a8vt6TifP8hgBIBRt7nvcA",
+ "segments": [
+  {
+   "start": 0.4,
+   "dur": 9.36,
+   "text": "So, I went on Base Academy and talked for almost 2 hours about vibe coding and the Jetsons and Babbage [music] and Ghost Guns. And one idea I keep coming",
+   "label": "0:00"
+  },
+  {
+   "start": 9.76,
+   "dur": 8.08,
+   "text": "back to, I kind of stumbled into remembering halfway through the conversation. It's the duty that we have as coders, as people who can make the",
+   "label": "0:09"
+  },
+  {
+   "start": 17.84,
+   "dur": 6.88,
+   "text": "computers [music] do what we want. A while ago, I was in Manhattan talking to this guy at one of these big AI startups, and I asked him, \"Are you guys",
+   "label": "0:17"
+  },
+  {
+   "start": 24.72,
+   "dur": 8.48,
+   "text": "thinking about forming a union maybe as like the last humans?\" theoretically writing code. And the question hung in",
+   "label": "0:24"
+  },
+  {
+   "start": 33.2,
+   "dur": 8.72,
+   "text": "the air and he just kind of looked at me sideways and said simply no.",
+   "label": "0:33"
+  },
+  {
+   "start": 41.92,
+   "dur": 5.895,
+   "text": "[music]",
+   "label": "0:41"
+  },
+  {
+   "start": 47.815,
+   "dur": 7.064,
+   "text": "[music] A lot of the gains of the labor movement were won by long shoremen, right? These are the people loading and unloading the boats and it's because",
+   "label": "0:47"
+  },
+  {
+   "start": 54.879,
+   "dur": 8.961,
+   "text": "they were at the lever of power and the people who are making these AI tools now are the same. They sit at the lever of power and they need to have solidarity",
+   "label": "0:54"
+  },
+  {
+   "start": 63.84,
+   "dur": 8.16,
+   "text": "with the people losing their work from these things, you know, and it's not like the long-term were the biggest union. They just happen to be standing at the right spot where everything",
+   "label": "1:03"
+  },
+  {
+   "start": 72.0,
+   "dur": 9.439,
+   "text": "passed through and if they stopped loading or unloading the boats, a lot of other stuff stopped happening. In October 2024, about $45,000 East and",
+   "label": "1:12"
+  },
+  {
+   "start": 81.439,
+   "dur": 9.121,
+   "text": "Gulf Coast dock workers walked out for 3 days. JP Morgan projected it would cost the economy 3.8 to4.5 billion a day. And",
+   "label": "1:21"
+  },
+  {
+   "start": 90.56,
+   "dur": 6.8,
+   "text": "when all was said and done, the union came away with a contract reported at a 62% raise over 6 years.",
+   "label": "1:30"
+  },
+  {
+   "start": 97.36,
+   "dur": 8.56,
+   "text": "But the thing that frustrates me most is uh a thought that's super common. And it's that people don't think it's changeable. They think like I'm just a",
+   "label": "1:37"
+  },
+  {
+   "start": 105.92,
+   "dur": 8.64,
+   "text": "cog in it. I watch YouTube and write code and there's no way I could affect this. And Mark Fischer had a name for this. In capitalist realism, he describes his students as living in",
+   "label": "1:45"
+  },
+  {
+   "start": 114.56,
+   "dur": 6.8,
+   "text": "reflexive impetence. Reflexive impotence. They know things are bad and they also know that they can't do",
+   "label": "1:54"
+  },
+  {
+   "start": 121.36,
+   "dur": 7.599,
+   "text": "anything about it. And believing that is kind of what keeps it true. There's a line Fischer credits to Jameson and Ziz",
+   "label": "2:01"
+  },
+  {
+   "start": 128.959,
+   "dur": 4.081,
+   "text": "that it's easier to imagine the end of the world than the end of capitalism.",
+   "label": "2:08"
+  },
+  {
+   "start": 133.04,
+   "dur": 4.511,
+   "text": "And these days, it's honestly easier to imagine AGI than a union at an AI lab.",
+   "label": "2:13"
+  },
+  {
+   "start": 137.551,
+   "dur": 7.569,
+   "text": "[music] So what does that mean? If you write code, you're a long shoreman, right? You're sitting at the lever that they're using right now to take labor",
+   "label": "2:17"
+  },
+  {
+   "start": 145.12,
+   "dur": 7.839,
+   "text": "away. Automation by definition takes labor away. So if you don't build a union or build solidarity [music] with the people you're working with or the",
+   "label": "2:25"
+  },
+  {
+   "start": 152.959,
+   "dur": 7.681,
+   "text": "people whose jobs you're taking away, you're in a very strange position in history to be at a level of power and not have solidarity with people in the",
+   "label": "2:32"
+  },
+  {
+   "start": 160.64,
+   "dur": 10.319,
+   "text": "same class as you. And you can already see it in the numbers. Software job postings peaked in early 2022 and fell hard even before ChatGBT launched.",
+   "label": "2:40"
+  },
+  {
+   "start": 170.959,
+   "dur": 8.401,
+   "text": "Software jobs were going away before the robots were even here. The permanent underclass thing is kind of a fun scop meme. If you want to believe you're on",
+   "label": "2:50"
+  },
+  {
+   "start": 179.36,
+   "dur": 6.64,
+   "text": "the right side of a line that keeps moving. There's upper class and there's lower class. At least in America, right?",
+   "label": "2:59"
+  },
+  {
+   "start": 186.0,
+   "dur": 8.0,
+   "text": "And everyone imagines that they're in the middle. If you chart who owns what in America, the top line just explodes away from everyone else. And the numbers",
+   "label": "3:06"
+  },
+  {
+   "start": 194.0,
+   "dur": 7.2,
+   "text": "don't make sense. There's no way that it holds for another decade or two. That'd be [music] crazy. So, I went and looked, and it's even starker if you go back",
+   "label": "3:14"
+  },
+  {
+   "start": 201.2,
+   "dur": 5.28,
+   "text": "further. The top 10% share of national income was nearly half in 1929.",
+   "label": "3:21"
+  },
+  {
+   "start": 206.48,
+   "dur": 8.56,
+   "text": "Fell to about a third by 1970, and it's back to 47% now. The dip in the middle, roughly 1945 to 1980, is [music] the",
+   "label": "3:26"
+  },
+  {
+   "start": 215.04,
+   "dur": 7.919,
+   "text": "middle class everyone gets nostalgic about. And it lines up pretty well with the years when a quarter to a third of American workers were in a union. So the",
+   "label": "3:35"
+  },
+  {
+   "start": 222.959,
+   "dur": 8.161,
+   "text": "middle class we remember looks a lot less like how things naturally are and a lot more like a few decades [music] that unions bought. And this is kind of the",
+   "label": "3:42"
+  },
+  {
+   "start": 231.12,
+   "dur": 8.8,
+   "text": "penance I'm paying right now as someone who went to Silicon Valley and got convinced myself that was going to change the world. They told us that we were going to save democracy by making",
+   "label": "3:51"
+  },
+  {
+   "start": 239.92,
+   "dur": 7.92,
+   "text": "infographics really easy, by making software that would connect people. Like we're going to make data really understandable and if people understand data, they'll understand the world",
+   "label": "3:59"
+  },
+  {
+   "start": 247.84,
+   "dur": 6.56,
+   "text": "around them and in a democracy they'll make better decisions in their voting, which is a funny concept in retrospect.",
+   "label": "4:07"
+  },
+  {
+   "start": 254.4,
+   "dur": 4.399,
+   "text": "I don't know how I fell for it, but they really sold it. And I was totally in.",
+   "label": "4:14"
+  },
+  {
+   "start": 258.799,
+   "dur": 10.321,
+   "text": "And now I see them doing the same thing with AI where it's like, all right, if we just build enough data centers and we just train the right models, we'll probably cure cancer. We think probably.",
+   "label": "4:18"
+  },
+  {
+   "start": 269.12,
+   "dur": 9.913,
+   "text": "And by the way, curing cancer is awesome. Having a hyper intelligent robot that can play in a society that works better sounds really cool, but the point of a system is what it does.",
+   "label": "4:29"
+  },
+  {
+   "start": 279.033,
+   "dur": 1.527,
+   "text": "[music]",
+   "label": "4:39"
+  },
+  {
+   "start": 280.56,
+   "dur": 7.52,
+   "text": "And what it's doing right now is some of the worst things humanity's ever done to itself. [music] That's what it's actually being used for. That phrase,",
+   "label": "4:40"
+  },
+  {
+   "start": 288.08,
+   "dur": 7.44,
+   "text": "the purpose of a system is what it does, comes from a British cybernetician called Stafford Beer. And his idea was that you judge a system by what comes",
+   "label": "4:48"
+  },
+  {
+   "start": 295.52,
+   "dur": 5.783,
+   "text": "out of it, not by what people say about it or the mission statement or what the people who built it were hoping to do.",
+   "label": "4:55"
+  },
+  {
+   "start": 301.303,
+   "dur": 6.697,
+   "text": "[music] So if a system keeps producing surveillance and layoffs and slop, then that's what it's for. [music]",
+   "label": "5:01"
+  },
+  {
+   "start": 308.0,
+   "dur": 6.08,
+   "text": "And I'm still not used to being in a conversation where someone's like, \"Oh yeah, I used to work for Palunteer.\" Like it's just a line on their resume.",
+   "label": "5:08"
+  },
+  {
+   "start": 314.08,
+   "dur": 8.183,
+   "text": "It shouldn't be that easy to move through the world. [music] You can make decisions that taint you for the rest of your life. You can do things that you'll regret forever if you aren't careful.",
+   "label": "5:14"
+  },
+  {
+   "start": 322.263,
+   "dur": 0.617,
+   "text": "[music]",
+   "label": "5:22"
+  },
+  {
+   "start": 322.88,
+   "dur": 7.68,
+   "text": "My whole career, I've kind of stood in the middle ground. I'd go to the sales and marketing team and figure out what they were saying and then I'd go back to the engineers and be like, \"Well, I",
+   "label": "5:22"
+  },
+  {
+   "start": 330.56,
+   "dur": 8.16,
+   "text": "think what they're saying is they want to be done by Friday, maybe.\" And now I feel like I'm in a similar role between like the AI bros and the normies. And I don't want to be in that role of",
+   "label": "5:30"
+  },
+  {
+   "start": 338.72,
+   "dur": 9.919,
+   "text": "convincing them that it's useful. It's already made my life better and more efficient. I want to be showing people where the lever is. [music]",
+   "label": "5:38"
+  },
+  {
+   "start": 348.639,
+   "dur": 8.081,
+   "text": "The CCRU, the Warick group that Fischer came out of in the '9s, had a word for fictions that make themselves real. Hyperstition.",
+   "label": "5:48"
+  },
+  {
+   "start": 356.72,
+   "dur": 8.4,
+   "text": "Basically, if a story about the future gets told enough and it pulls in enough attention and money, it can end up becoming the future. [music] And a lot",
+   "label": "5:56"
+  },
+  {
+   "start": 365.12,
+   "dur": 5.6,
+   "text": "of the tech industry kind of runs on this idea. AGI is inevitable. There's going to be a permanent underclass.",
+   "label": "6:05"
+  },
+  {
+   "start": 370.72,
+   "dur": 6.88,
+   "text": "Adapt or die. I don't really think they're predictions as much as people were trying to make those things true by saying them. And a lot of them know",
+   "label": "6:10"
+  },
+  {
+   "start": 377.6,
+   "dur": 8.8,
+   "text": "that. But anybody can do it. [music] Anybody can do hyperstition. That's the fun thing about fiction, right? I go back to Neil Stevenson. He had Google",
+   "label": "6:17"
+  },
+  {
+   "start": 386.4,
+   "dur": 7.68,
+   "text": "Maps and Twitch streamers and all the pieces are there. And it's kind of our responsibility as people who make media to predict a future that we want to live",
+   "label": "6:26"
+  },
+  {
+   "start": 394.08,
+   "dur": 10.239,
+   "text": "in. There's so much fear going on now about what it means for AI to exist. And it's our responsibility to show that no, it's editable. you can direct that energy and make it different, I think.",
+   "label": "6:34"
+  },
+  {
+   "start": 404.319,
+   "dur": 8.641,
+   "text": "Right? So, if you describe the future you want loudly and specifically enough, you're kind of doing the same thing that they are. You're doing hyperstition.",
+   "label": "6:44"
+  },
+  {
+   "start": 412.96,
+   "dur": 7.6,
+   "text": "And Fischer spent his last years doing exactly that. He's sketching what he called an acid communism that would reclaim the 60s and '7s counterculture",
+   "label": "6:52"
+  },
+  {
+   "start": 420.56,
+   "dur": 8.24,
+   "text": "sense of consciousness and everyday life. And I don't want to spoil it, but it didn't end very well.",
+   "label": "7:00"
+  },
+  {
+   "start": 428.8,
+   "dur": 8.32,
+   "text": "And I do think there's a reason to be optimistic about all of this. I live in upstate New York and there are Amazon warehouses everywhere. And I can log",
+   "label": "7:08"
+  },
+  {
+   "start": 437.12,
+   "dur": 7.519,
+   "text": "into Amazon and imagine anything that I might need and it'll say, \"Do you want it tomorrow morning at 8:00 a.m. because it's already around here somewhere?\"",
+   "label": "7:17"
+  },
+  {
+   "start": 444.639,
+   "dur": 8.321,
+   "text": "Like, we've solved these logistics problems. except we pointed them at little plastic things from China [music] instead of bringing medicine to people who are sick or food that to people that",
+   "label": "7:24"
+  },
+  {
+   "start": 452.96,
+   "dur": 7.84,
+   "text": "are hungry and putting an end to food waste and homelessness and petty crime and all these things. We just [music] need determination. But these things are",
+   "label": "7:32"
+  },
+  {
+   "start": 460.8,
+   "dur": 7.679,
+   "text": "worth striving for. Um Stafford Beer, an early cyber actually tried this. In 1971, Salvador Aendese's government in",
+   "label": "7:40"
+  },
+  {
+   "start": 468.479,
+   "dur": 8.801,
+   "text": "Chile brought him in to build the project Cybersin, a TUL network linking factories to a futuristic operations room in Santiago so the economy could in",
+   "label": "7:48"
+  },
+  {
+   "start": 477.28,
+   "dur": 7.919,
+   "text": "principle be steered on near real-time data. In October 1972, a trucker strike cheered on by opposition groups the CIA",
+   "label": "7:57"
+  },
+  {
+   "start": 485.199,
+   "dur": 10.321,
+   "text": "was funding tried to strangle the country. The government used Cyers's TX network to route around it, coordinating a small loyal fleet through their network to keep food and fuel moving.",
+   "label": "8:05"
+  },
+  {
+   "start": 495.52,
+   "dur": 8.799,
+   "text": "like a network of mushrooms repairing itself after one of its cohort had been harvested away. [music] It's kind of the long shoreman story from the other side",
+   "label": "8:15"
+  },
+  {
+   "start": 504.319,
+   "dur": 11.171,
+   "text": "with the public holding the lever for once. Information kept people fed. So now we know a data point can keep someone from going hungry.",
+   "label": "8:24"
+  },
+  {
+   "start": 515.49,
+   "dur": 2.109,
+   "text": "[music]",
+   "label": "8:35"
+  },
+  {
+   "start": 517.599,
+   "dur": 5.92,
+   "text": "Then a coup ended the whole thing in 1973. So we never really found out how far it could have gone.",
+   "label": "8:37"
+  },
+  {
+   "start": 523.519,
+   "dur": 8.481,
+   "text": "There are dumpsters full of food in America. And if you tune the system a little bit, we have the methodology to feed everyone and give everyone a house.",
+   "label": "8:43"
+  },
+  {
+   "start": 532.0,
+   "dur": 5.76,
+   "text": "And it sounds like I'm a lunatic radical to say that. Counting only homes actually on the market for renter sale.",
+   "label": "8:52"
+  },
+  {
+   "start": 537.76,
+   "dur": 7.84,
+   "text": "There are nearly five vacant units for every person counted [music] homeless in America. Five empty houses, five empty apartment. It gets a lot tighter in",
+   "label": "8:57"
+  },
+  {
+   "start": 545.6,
+   "dur": 7.919,
+   "text": "places like New York and California where homelessness is the worst. And an empty unit isn't the same as a house, but the buildings are there. Five of",
+   "label": "9:05"
+  },
+  {
+   "start": 553.519,
+   "dur": 8.961,
+   "text": "them, you know what I mean? And during co, we got a glimpse into a different arrangement, too. Empty highways and clear air and dolphins in the harbor.",
+   "label": "9:13"
+  },
+  {
+   "start": 562.48,
+   "dur": 8.88,
+   "text": "And then after a couple years of that, we said, \"All right, that's fun, but we need to get back to work.\" And we all got back in our cars and like just opted back in. And why didn't we ask for",
+   "label": "9:22"
+  },
+  {
+   "start": 571.36,
+   "dur": 7.039,
+   "text": "anything before we went back? We were just like, \"Thank you. We'd love to work again.\" And I don't think we talk enough about",
+   "label": "9:31"
+  },
+  {
+   "start": 578.399,
+   "dur": 8.0,
+   "text": "how much that wears on us, that we saw how it could be different. A society where everyone is taken care of is not",
+   "label": "9:38"
+  },
+  {
+   "start": 586.399,
+   "dur": 10.967,
+   "text": "far off from where we are now. We have everything, all the systems, all the technology, all the infrastructure. And the thing that we lack is determination.",
+   "label": "9:46"
+  },
+  {
+   "start": 597.366,
+   "dur": 0.714,
+   "text": "[music]",
+   "label": "9:57"
+  },
+  {
+   "start": 598.08,
+   "dur": 15.662,
+   "text": "So if you write code, you're about as close to the lever as anybody gets right now. And I'd really like to see us use it. Heat. Heat. [music]",
+   "label": "9:58"
+  },
+  {
+   "start": 613.742,
+   "dur": 4.585,
+   "text": "[music]",
+   "label": "10:13"
+  },
+  {
+   "start": 618.327,
+   "dur": 5.24,
+   "text": "[music]",
+   "label": "10:18"
+  },
+  {
+   "start": 623.567,
+   "dur": null,
+   "text": "[music]",
+   "label": "10:23"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-16T14:33:55+00:00"
+}
