@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-16T14:39:18+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "one-person companies or OPCs",
+   "t": 10.1,
+   "line": 1
+  },
+  {
+   "text": "About 60",
+   "t": 24.7,
+   "line": 2
+  },
+  {
+   "text": "a printer for seniors featuring a frog motif",
+   "t": 46.0,
+   "line": 5
+  },
+  {
+   "text": "monthly profit has already exceeded $12,400",
+   "t": 99.3,
+   "line": 13
+  },
+  {
+   "text": "Office rent is free for the first 3 years",
+   "t": 124.8,
+   "line": 17
+  },
+  {
+   "text": "youth unemployment rate",
+   "t": 130.5,
+   "line": 18
+  },
+  {
+   "text": "Young people don't like the stress of traditional jobs",
+   "t": 153.8,
+   "line": 20
+  },
+  {
+   "text": "More than 800 shared offices",
+   "t": 198.2,
+   "line": 25
+  },
+  {
+   "text": "less than 10% of these",
+   "t": 205.3,
+   "line": 25
+  },
+  {
+   "text": "a sign of the future or just a trend",
+   "t": 213.8,
+   "line": 27
+  }
+ ],
+ "cost": 0.00748,
+ "dropped": 0
+}

@@ -185,5 +185,81 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-16T14:38:33+00:00"
+ "added": "2026-12-16T14:38:33+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T09:38:50",
+  "lines": {
+   "2": [
+    [
+     "This shared office in",
+     null
+    ],
+    [
+     "Hangzhou Zhejiang",
+     "Hanjo Jang"
+    ],
+    [
+     "Province is in an area home to many emerging high-tech companies. About 60",
+     null
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 65.6,
+  "usd": 0.0093,
+  "version": 3,
+  "flagged": [
+   [
+    "0:17",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:05",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:52",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }
