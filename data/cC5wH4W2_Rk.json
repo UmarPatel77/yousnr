@@ -3164,5 +3164,2054 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-16T14:38:06+00:00"
+ "added": "2026-12-16T14:38:06+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T09:38:07",
+  "lines": {
+   "0": [
+    [
+     "interviewed at",
+     null
+    ],
+    [
+     "Optiver,",
+     "October,"
+    ],
+    [
+     "IMC, Citadel, Virtue Financial, not Jane Street though. Why not Jane Street?",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "New grads will get 500 to a million dollars. I think I saw a statistic that said across",
+     null
+    ],
+    [
+     "well-performing",
+     "well performing"
+    ],
+    [
+     "quant firms, the perhead profit is 8 figures. Jane",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "So, you didn't end up going to a target school. You never really did any quant internships. And you never heard about",
+     null
+    ],
+    [
+     "LeetCode.",
+     "leak code."
+    ]
+   ],
+   "7": [
+    [
+     "It confused the",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "out of me. I was like, what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "is this thing?",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "Is",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "a scam, a necessary evil, or actually useful?",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "It's an absolute scam. Like, what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "If I ever meet the founder of",
+     null
+    ],
+    [
+     "LeetCode,",
+     "lead code,"
+    ],
+    [
+     "I will yell at him.",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "You were making literal millions living in this penthouse",
+     null
+    ],
+    [
+     "in",
+     "and"
+    ],
+    [
+     "canary",
+     null
+    ],
+    [
+     "Wharf.",
+     "warf."
+    ],
+    [
+     "Why the hell did you leave quant?",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "in quant. You're in Y",
+     null
+    ],
+    [
+     "Combinator",
+     "Cominator"
+    ],
+    [
+     "and now you're building for Frontier AI Labs, but I want to start right at the beginning. When you were 6 years old,",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "It's literally preparatory classes for",
+     null
+    ],
+    [
+     "Olympiad",
+     "Olympia"
+    ],
+    [
+     "competitions. So in China, you would go to all sorts of classes and",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "some of them are geared towards getting you ready for these",
+     null
+    ],
+    [
+     "Olympiad-style",
+     "Olympia style"
+    ],
+    [
+     "questions like training how to read the questions, how to approach certain",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "limited. So as soon as you graduate high school,",
+     null
+    ],
+    [
+     "you're",
+     "you are"
+    ],
+    [
+     "guaranteed a place somewhere at some university. things are really designed in a way to make",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "didn't have that. Uh but my parents would like invent their own school homework for me to do. And they would like give me a",
+     null
+    ],
+    [
+     "timetable",
+     "timet"
+    ],
+    [
+     "saying, \"You have",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "In what ways did that rebellion manifest",
+     null
+    ],
+    [
+     "",
+     "and"
+    ],
+    [
+     "it was like doing things they didn't like. In the beginning it was very stupid. So they like good grades. So I",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "housing. And my parents were like, \"This is completely insane. Why wouldn't you focus on your studies more?\" Like, \"Well, what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "are you doing?",
+     null
+    ]
+   ],
+   "102": [
+    [
+     "Um, so a lot of tension started from there where sort of um their worldview wasn't accurate anymore, but they still held",
+     null
+    ],
+    [
+     "onto",
+     "on to"
+    ],
+    [
+     "it.",
+     null
+    ]
+   ],
+   "118": [
+    [
+     "Let's talk about university. What was your experience applying to university and where did you want to go?",
+     null
+    ],
+    [
+     "Yeah so,",
+     "Yes,"
+    ],
+    [
+     "I mentioned I wanted to go to Oxbridge",
+     null
+    ]
+   ],
+   "147": [
+    [
+     "Something you mentioned",
+     null
+    ],
+    [
+     "to me",
+     "being"
+    ],
+    [
+     "in our prior conversation is that there were things that you could have invested in to help you with the essays. So tell me like what were those things and yeah,",
+     null
+    ]
+   ],
+   "153": [
+    [
+     "I think it's worth it to try every possible path you can find as to whether you should specifically be paying",
+     null
+    ],
+    [
+     "ex-Stanford",
+     "ex Stanford"
+    ],
+    [
+     "students for that. I'm not",
+     null
+    ]
+   ],
+   "155": [
+    [
+     "There was no ChatGPT",
+     "chat GPG"
+    ],
+    [
+     "whatsoever. So, it was a lot harder.",
+     null
+    ]
+   ],
+   "156": [
+    [
+     "There was a guy at your small German university who did eventually, right, get into Oxford and",
+     null
+    ],
+    [
+     "Columbia.",
+     "Colombia."
+    ],
+    [
+     "When you spoke to him and asked him how, what did he tell you?",
+     null
+    ]
+   ],
+   "160": [
+    [
+     "you shouldn't overly like",
+     null
+    ],
+    [
+     "deify",
+     "difify"
+    ],
+    [
+     "certain things.",
+     null
+    ]
+   ],
+   "162": [
+    [
+     "Well, I guess it's like um you you get some form of",
+     null
+    ],
+    [
+     "imposter",
+     "imposttor"
+    ],
+    [
+     "syndrome or you unnecessarily stress yourself. Oh no, how could I how could I possibly get",
+     null
+    ]
+   ],
+   "168": [
+    [
+     "incredible jobs",
+     null
+    ],
+    [
+     "and",
+     "at"
+    ],
+    [
+     "internships at companies like Google, Amazon, Microsoft, Tesla, Salesforce, Adobe,",
+     null
+    ]
+   ],
+   "170": [
+    [
+     "guarantee the",
+     "guaranteed"
+    ],
+    [
+     "outcome. If you don't get the full-time job or internship you want, you don't pay. So, if you'd like to work directly with me and my team of",
+     null
+    ],
+    [
+     "FAANG recruiters and engineers",
+     "fang"
+    ]
+   ],
+   "173": [
+    [
+     "were almost no Asians. There was definitely no math olympiad, that's for sure. Um and then later, I ended up going to university.",
+     null
+    ],
+    [
+     "",
+     "He"
+    ],
+    [
+     "did a couple of summer camps where these kids from New",
+     null
+    ]
+   ],
+   "174": [
+    [
+     "York, California, the Bay Area, New Jersey, Texas,",
+     null
+    ],
+    [
+     "et cetera.",
+     "etc."
+    ],
+    [
+     "And you know, funny enough, all these kids had done Math",
+     null
+    ],
+    [
+     "Olympiad.",
+     "Olympia."
+    ],
+    [
+     "They were all kind of like",
+     null
+    ]
+   ],
+   "179": [
+    [
+     "maybe a month in to the friendship but maybe I'll check their LinkedIn just to connect. I'm like oh what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "this this guy went to MIT like they don't",
+     null
+    ]
+   ],
+   "183": [
+    [
+     "So, I did my bachelor's in Germany in a town called",
+     null
+    ],
+    [
+     "Ulm",
+     "M"
+    ],
+    [
+     "which is famous for being Albert Einstein's birthplace and then I",
+     null
+    ]
+   ],
+   "184": [
+    [
+     "did my master's studies in",
+     null
+    ],
+    [
+     "ETH Zurich.",
+     "ETHZ."
+    ],
+    [
+     "So I followed the path of Einstein. Nice. Oh, did he also do that? Yeah, he actually also studied in ETH.",
+     null
+    ]
+   ],
+   "185": [
+    [
+     "Oh, really? Yeah. Wow. Was that intentional or like No, no, it",
+     null
+    ],
+    [
+     "was an",
+     "wasn't"
+    ],
+    [
+     "accident. [laughter] It wasn't.",
+     null
+    ]
+   ],
+   "189": [
+    [
+     "Okay.",
+     "Oh, yeah."
+    ],
+    [
+     "Cool. So, you didn't end up going to a target school. You never really did any quant internships and you'd never heard about",
+     null
+    ],
+    [
+     "LeetCode.",
+     "leak code."
+    ],
+    [
+     "So, tell me about how you eventually broke",
+     null
+    ]
+   ],
+   "194": [
+    [
+     "and giving me small hints such as oh you should practice your coding a little bit more and I was super insulted like my",
+     null
+    ],
+    [
+     "coding's",
+     "coding is"
+    ],
+    [
+     "fine. What do you want? And he",
+     null
+    ]
+   ],
+   "197": [
+    [
+     "algorithmic trading. It it doesn't sound that bad on paper. This guy had a lot of good stuff to tell me. So I did",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "I did apply um I had no idea what what these",
+     null
+    ]
+   ],
+   "200": [
+    [
+     "how many",
+     null
+    ],
+    [
+     "lines",
+     "lions"
+    ],
+    [
+     "would there be? And it confused the",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "out of me. I was like what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "is this thing? Same with",
+     null
+    ],
+    [
+     "LeetCode.",
+     "le code."
+    ],
+    [
+     "Like I had never done any",
+     null
+    ],
+    [
+     "LeetCode until",
+     "leak"
+    ]
+   ],
+   "202": [
+    [
+     "them in the",
+     null
+    ],
+    [
+     "LeetCode",
+     "leak code"
+    ],
+    [
+     "format was completely lost in the initial interviews. Yeah, that was really funny in hindsight.",
+     null
+    ]
+   ],
+   "219": [
+    [
+     "American market makers. Yeah, interviewed at",
+     null
+    ],
+    [
+     "Optiver",
+     "Optur"
+    ],
+    [
+     "IMC, Citadel,",
+     null
+    ],
+    [
+     "Virtu",
+     "Virtue"
+    ],
+    [
+     "Financial. Not Jane Street though, funny enough.",
+     null
+    ]
+   ],
+   "222": [
+    [
+     "So what were all of those interviews like? I mean you interviewed at every",
+     null
+    ],
+    [
+     "big name",
+     "bigname"
+    ],
+    [
+     "quant company like what are the kinds of interviews that you get when you interview for a role at one of those companies.",
+     null
+    ]
+   ],
+   "225": [
+    [
+     "bunch of stuff about any research that you did if any. So this usually was related to your",
+     null
+    ],
+    [
+     "Thesis",
+     "Caesar's"
+    ],
+    [
+     "work or",
+     null
+    ],
+    [
+     "semester",
+     "semisure"
+    ],
+    [
+     "projects and then depending on",
+     null
+    ]
+   ],
+   "226": [
+    [
+     "the company it could also be like uh live coding or some sort of take-home assessment. Why do",
+     null
+    ],
+    [
+     "quant",
+     "quan"
+    ],
+    [
+     "companies ask brain teasers?",
+     null
+    ]
+   ],
+   "238": [
+    [
+     "mathematical way to like come to the answer versus I'm sure",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "like really filters people out because I'm sure",
+     null
+    ],
+    [
+     "there's",
+     "there are"
+    ],
+    [
+     "some people who just throw out a number like with no level of thought",
+     null
+    ]
+   ],
+   "244": [
+    [
+     "So definitely a lot of",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "questions. They would range from sort of classic",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "saying that were",
+     null
+    ],
+    [
+     "one-to-one",
+     "one to one"
+    ],
+    [
+     "to be found on",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "and I",
+     null
+    ]
+   ],
+   "247": [
+    [
+     "coding questions as well and then other than",
+     null
+    ],
+    [
+     "LeetCode",
+     "leak code"
+    ],
+    [
+     "other than brain teasers other than standard behavioral was there anything else?",
+     null
+    ]
+   ],
+   "249": [
+    [
+     "Um, so these would or used to be very similar to the questions you would have in calculus one or",
+     null
+    ],
+    [
+     "Stochastics",
+     "stocastics"
+    ],
+    [
+     "one. I do",
+     null
+    ]
+   ],
+   "250": [
+    [
+     "think none of the content ever goes beyond bachelor level undergrad level course material. So it's not like you would be asked to solve",
+     null
+    ],
+    [
+     "stochastic calculus",
+     "stocastic"
+    ]
+   ],
+   "265": [
+    [
+     "solving",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "hard and I was struggling with",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "medium. So, there were quite some differences here.",
+     null
+    ]
+   ],
+   "277": [
+    [
+     "So I had final rounds at G Research. I had um at",
+     null
+    ],
+    [
+     "Virtu",
+     "VU"
+    ],
+    [
+     "and I had them at IMC. And IMC did not turn into an offer. So why",
+     null
+    ]
+   ],
+   "279": [
+    [
+     "Well, see the two firms like",
+     null
+    ],
+    [
+     "Virtu",
+     "Virtue"
+    ],
+    [
+     "and GR are very different in what they do and how they do it. So GR is way more",
+     null
+    ]
+   ],
+   "280": [
+    [
+     "academic. Um it's focused on alpha research whereas",
+     null
+    ],
+    [
+     "Virtu",
+     "virtue"
+    ],
+    [
+     "was more market focused on speed also very different",
+     null
+    ]
+   ],
+   "293": [
+    [
+     "actual",
+     null
+    ],
+    [
+     "quants.",
+     "quans."
+    ],
+    [
+     "And the profit numbers for these firms are just insane. I think I saw a statistic somewhere that said",
+     null
+    ]
+   ],
+   "294": [
+    [
+     "across",
+     null
+    ],
+    [
+     "well-performing quant",
+     "well performing quan"
+    ],
+    [
+     "firms, the per head profit is eight figures.",
+     null
+    ]
+   ],
+   "299": [
+    [
+     "Holy",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "[laughter] How does that make you feel? That's a crazy amount of number.",
+     null
+    ]
+   ],
+   "315": [
+    [
+     "On a scale of",
+     null
+    ],
+    [
+     "Degen",
+     "DGEN"
+    ],
+    [
+     "to autistic,",
+     null
+    ]
+   ],
+   "329": [
+    [
+     "So if you had joined before",
+     null
+    ],
+    [
+     "COVID",
+     "co"
+    ],
+    [
+     "then I think you were automatically promoted to team manager over over co and the hiring",
+     null
+    ]
+   ],
+   "331": [
+    [
+     "firms are now pretty mature. Not every firm is expanding",
+     null
+    ],
+    [
+     "and",
+     "um"
+    ],
+    [
+     "there are newly made team managers and so you you can't",
+     null
+    ]
+   ],
+   "359": [
+    [
+     "Probably more towards enjoying life.",
+     null
+    ],
+    [
+     "Oh really",
+     "I was"
+    ],
+    [
+     "I was not like I was nowhere [laughter] near the extreme though. What would you spend your money on? Like what was that like?",
+     null
+    ]
+   ],
+   "361": [
+    [
+     "In Canary Wharf.",
+     "Warf."
+    ],
+    [
+     "So it was pretty cool and it was very expensive. Um going to the gym, going to restaurants. What was your rent?",
+     null
+    ]
+   ],
+   "366": [
+    [
+     "Okay. That is kind of expensive.",
+     null
+    ],
+    [
+     "Too bad",
+     "Two bed"
+    ],
+    [
+     "for 9K a month. USD. Is it 9K USD? 8 to 9K, right? USD.",
+     null
+    ]
+   ],
+   "375": [
+    [
+     "Nice. Okay. Cool. So you were making literal millions living in this penthouse in Canary",
+     null
+    ],
+    [
+     "Wharf,",
+     "Wararf,"
+    ],
+    [
+     "you know, just enjoying your life, living the",
+     null
+    ]
+   ],
+   "379": [
+    [
+     "And at the same time I I could just see AI was up and coming and I was sort of late to the",
+     null
+    ],
+    [
+     "quant",
+     "quan"
+    ],
+    [
+     "party meaning I came",
+     null
+    ]
+   ],
+   "390": [
+    [
+     "Yeah. So, my friend",
+     null
+    ],
+    [
+     "Anane who",
+     "Anan"
+    ],
+    [
+     "who actually was a guest on your podcast as well, he was telling me how his startup life was and it just sounded really amazing to",
+     null
+    ]
+   ],
+   "393": [
+    [
+     "it now or never.",
+     null
+    ],
+    [
+     "If",
+     "is"
+    ],
+    [
+     "I want to be an early adapter in a new technology. I just had to go this year.",
+     null
+    ]
+   ],
+   "409": [
+    [
+     "discoveries and it just all seemed super exciting and interesting. Whereas in",
+     null
+    ],
+    [
+     "Quant,",
+     "Kwan,"
+    ],
+    [
+     "it was more like well, you were reading other people's papers.",
+     null
+    ],
+    [
+     "",
+     "is"
+    ],
+    [
+     "you",
+     null
+    ]
+   ],
+   "410": [
+    [
+     "were sort of tweaking",
+     null
+    ],
+    [
+     "their",
+     "the"
+    ],
+    [
+     "ideas to make it work for your data set and it just not is not the same as being on the frontier and trying out brand new things that nobody had done before.",
+     null
+    ]
+   ],
+   "420": [
+    [
+     "Maybe",
+     null
+    ],
+    [
+     "ChatGPT",
+     "Chad GPG"
+    ],
+    [
+     "can just do can just manage the portfolio of Ken Griffin.",
+     null
+    ]
+   ],
+   "430": [
+    [
+     "So there's videos like this, there's podcasts like this.",
+     null
+    ],
+    [
+     "Where",
+     "There's"
+    ],
+    [
+     "somebody literally builds a",
+     null
+    ],
+    [
+     "roadmap.",
+     "road map."
+    ],
+    [
+     "Do this, take these classes, do",
+     null
+    ],
+    [
+     "LeetCode,",
+     "le code,"
+    ],
+    [
+     "read the green book, practice, and your",
+     null
+    ]
+   ],
+   "431": [
+    [
+     "interviews and you probably will be able to break into quant in some capacity for good enough. Um, is there a",
+     null
+    ],
+    [
+     "roadmap",
+     "road map"
+    ],
+    [
+     "like that for AI? Yeah, funny question. I don't think so.",
+     null
+    ]
+   ],
+   "438": [
+    [
+     "Well, again, I spoke to Anan who who did his own startup and so I really",
+     null
+    ],
+    [
+     "liked",
+     "like"
+    ],
+    [
+     "the idea of having my own startup as well",
+     null
+    ]
+   ],
+   "441": [
+    [
+     "I did it because it was well again",
+     null
+    ],
+    [
+     "Anane",
+     ""
+    ],
+    [
+     "went through YC. He had a lot of good things to say. And at the time I got the",
+     null
+    ],
+    [
+     "YC acceptance",
+     "EYC"
+    ]
+   ],
+   "448": [
+    [
+     "You know, it's funny you say that that you say it's overrated because I would have thought you would say it's underrated because I think nowadays people like to",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "on YC, but it sounds like both you and",
+     null
+    ],
+    [
+     "Anane",
+     "Ana"
+    ],
+    [
+     "actually had a",
+     null
+    ]
+   ],
+   "458": [
+    [
+     "They [laughter] clearly are are tourist founders out there that just do it for the",
+     null
+    ],
+    [
+     "kick Let's do some rap.",
+     "cake."
+    ]
+   ],
+   "462": [
+    [
+     "Is",
+     null
+    ],
+    [
+     "LeetCode",
+     "lead code"
+    ],
+    [
+     "a scam, a necessary evil, or actually useful?",
+     null
+    ]
+   ],
+   "463": [
+    [
+     "It's an absolute scam. Like, what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "If I ever meet the founder of",
+     null
+    ],
+    [
+     "LeetCode,",
+     "lead code,"
+    ],
+    [
+     "I will so much yell at him and maybe even punch him. [laughter] Nice. Why do you why do you say that?",
+     null
+    ]
+   ],
+   "466": [
+    [
+     "Yeah. My take on this is hate the game not the player meaning [laughter] like yeah I think it is kind of ridiculous that these companies ask",
+     null
+    ],
+    [
+     "LeetCode",
+     "le"
+    ]
+   ],
+   "467": [
+    [
+     "",
+     "code"
+    ],
+    [
+     "but they do so might as well just learn it you know what I mean yeah I feel like especially nowadays with like",
+     null
+    ],
+    [
+     "ChatGPT",
+     "chpd"
+    ],
+    [
+     "and everything is it",
+     null
+    ]
+   ],
+   "469": [
+    [
+     "to have so why should you be testing for that should you pay for",
+     null
+    ],
+    [
+     "coaching/resources",
+     "coaching slashresources"
+    ],
+    [
+     "to get ahead when it comes to university career etc. or should you just try to do",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "yourself?",
+     null
+    ]
+   ],
+   "470": [
+    [
+     "I think in this day and age you shouldn't have to pay anymore or if you do pay pay it to",
+     null
+    ],
+    [
+     "ChatGPT",
+     "CHP"
+    ],
+    [
+     "or",
+     null
+    ],
+    [
+     "Claude",
+     "cla"
+    ],
+    [
+     "because they",
+     null
+    ]
+   ],
+   "479": [
+    [
+     "ideas and so on so be good technically but yeah be do be able to speak what's funny is I",
+     null
+    ],
+    [
+     "was",
+     ""
+    ],
+    [
+     "speaking to Adate",
+     null
+    ]
+   ],
+   "483": [
+    [
+     "The behavioral is their Achilles heel. Like that's the",
+     null
+    ],
+    [
+     "chink",
+     "[ __ ]"
+    ],
+    [
+     "in their armor.",
+     null
+    ]
+   ],
+   "493": [
+    [
+     "Nice. I'm sure people can just DM you if they're interested. Yeah, exactly. Just DM me on Twitter.",
+     null
+    ],
+    [
+     "Nice,",
+     "Les,"
+    ],
+    [
+     "yeah, thanks for doing this. Awesome. Thank you for having me.",
+     null
+    ]
+   ]
+  },
+  "fixes": 104,
+  "checked_seconds": 1009.2,
+  "usd": 0.143,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:16",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:38",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:45",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:50",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:59",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:03",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:10",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:30",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "8:08",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:33",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "10:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:08",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "16:12",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:29",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:32",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "17:03",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "17:11",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "17:54",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:01",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "18:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "18:34",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:42",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:06",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:21",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:56",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:04",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "20:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "20:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "21:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "22:02",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "22:18",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "22:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "24:12",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "24:35",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "25:01",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "25:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "26:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "27:59",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "28:07",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "29:42",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "30:54",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "31:05",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "31:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "31:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "32:44",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "32:51",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "33:14",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "35:03",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "35:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "35:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "36:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "36:35",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "37:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "38:59",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "39:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "40:03",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:24",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "40:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "40:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "41:01",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "41:29",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "42:20",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "42:54",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "43:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "44:37",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "44:45",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "44:49",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "44:57",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "45:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "46:11",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "47:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "47:28",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "48:22",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "48:41",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "49:29",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "50:30",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "51:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "51:09",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "51:37",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "51:45",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "52:03",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "52:14",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "53:25",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "53:45",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:47",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }

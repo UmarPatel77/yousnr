@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-16T14:38:54+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the perhead profit is 8 figures",
+   "t": 23.3,
+   "line": 3
+  },
+  {
+   "text": "kids couldn't count to",
+   "t": 147.2,
+   "line": 22
+  },
+  {
+   "text": "everybody is just equally bad",
+   "t": 322.6,
+   "line": 51
+  },
+  {
+   "text": "Ray is fabulous",
+   "t": 798.0,
+   "line": 123
+  },
+  {
+   "text": "what the fuck is this thing?",
+   "t": 1327.0,
+   "line": 200
+  },
+  {
+   "text": "implement an exchange with order matching in 1 hour",
+   "t": 1658.8,
+   "line": 245
+  },
+  {
+   "text": "Clearly, I should have done better for my Jane Street interview",
+   "t": 2000.9,
+   "line": 300
+  },
+  {
+   "text": "Full autistic. No question",
+   "t": 2110.8,
+   "line": 317
+  },
+  {
+   "text": "answering the wall",
+   "t": 2135.9,
+   "line": 321
+  },
+  {
+   "text": "crab bucket mentality",
+   "t": 2309.0,
+   "line": 347
+  },
+  {
+   "text": "golden handcuffs",
+   "t": 2528.3,
+   "line": 384
+  },
+  {
+   "text": "member of technical staff",
+   "t": 2730.3,
+   "line": 413
+  },
+  {
+   "text": "manage the portfolio of Ken Griffin",
+   "t": 2773.5,
+   "line": 420
+  },
+  {
+   "text": "AI is now a superset",
+   "t": 2801.9,
+   "line": 425
+  },
+  {
+   "text": "tourist founders",
+   "t": 3018.1,
+   "line": 454
+  },
+  {
+   "text": "It's an absolute scam",
+   "t": 3069.4,
+   "line": 463
+  }
+ ],
+ "cost": 0.04619,
+ "dropped": 0
+}
