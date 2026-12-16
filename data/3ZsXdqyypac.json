@@ -496,5 +496,259 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-16T17:49:32+00:00"
+ "added": "2026-12-16T17:49:32+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T12:49:32",
+  "lines": {
+   "3": [
+    [
+     "Good to meet you. Yeah. Are you",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "student here? Yes, I'm a student at PSU. I'm a senior. Yeah. graduating like in 2 months. Yeah. Oh, nice.",
+     null
+    ],
+    [
+     "Yeah",
+     ""
+    ],
+    [
+     "Almost done. Almost [laughter] done. Yes.",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "Yeah",
+     ""
+    ],
+    [
+     "Yeah. Yeah. That's perfect though. I love that. That's like who I work with all day.",
+     null
+    ]
+   ],
+   "24": [
+    [
+     "Show the bag off.",
+     null
+    ],
+    [
+     "Okay Yeah",
+     ""
+    ],
+    [
+     "Yeah, I can talk about the bag forever. So, these are characters from my favorite book series. It is a Chinese",
+     null
+    ],
+    [
+     "danmei",
+     "dome"
+    ],
+    [
+     "series historical fantasy. These are the two",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "bringing your favorite characters around with you um when you go places. So, I'll bring like my merch and stuff to cafes and stuff and take pictures, things like that. This is",
+     null
+    ],
+    [
+     "Xie Lian",
+     "Shilon"
+    ],
+    [
+     "and this is Hua.",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "I've never asked people to smile",
+     null
+    ],
+    [
+     "Yeah",
+     ""
+    ],
+    [
+     "cuz those are the worst smiles and I never use them, you know?",
+     null
+    ]
+   ],
+   "56": [
+    [
+     "music and stuff. So like that's where I started. What's like a good",
+     null
+    ],
+    [
+     "'80s",
+     "'8s"
+    ],
+    [
+     "goth music band.",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "Um I mean it's basic, but I really like",
+     null
+    ],
+    [
+     "Siouxsie",
+     "Suzie"
+    ],
+    [
+     "and the Banshees and like Sisters of Mercy. They're classic for a reason.",
+     null
+    ]
+   ],
+   "59": [
+    [
+     "Yeah, they're like the basics, so it's a good one to start with, you know?",
+     null
+    ],
+    [
+     "Okay",
+     ""
+    ],
+    [
+     "Yeah. I have a lot to research tonight.",
+     null
+    ]
+   ]
+  },
+  "fixes": 10,
+  "checked_seconds": 145.6,
+  "usd": 0.0206,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:25",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:33",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:22",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:39",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:51",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:05",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "5:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:57",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }

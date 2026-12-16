@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-16T17:50:02+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "limestone Buddha head from 560",
+   "t": 71.2,
+   "line": 10
+  },
+  {
+   "text": "Chinese danmei series historical fantasy",
+   "t": 148.4,
+   "line": 24
+  },
+  {
+   "text": "oshiatsu",
+   "t": 155.6,
+   "line": 25
+  },
+  {
+   "text": "Heaven Officials Blessing",
+   "t": 169.3,
+   "line": 27
+  },
+  {
+   "text": "I'm not a very crafty person",
+   "t": 196.9,
+   "line": 32
+  },
+  {
+   "text": "I like rage quit really fast",
+   "t": 260.4,
+   "line": 41
+  },
+  {
+   "text": "encyclopedic knowledge about stuff that doesn't even matter",
+   "t": 278.5,
+   "line": 44
+  },
+  {
+   "text": "those are the worst smiles",
+   "t": 318.7,
+   "line": 51
+  },
+  {
+   "text": "Siouxsie and the Banshees",
+   "t": 359.9,
+   "line": 57
+  },
+  {
+   "text": "good exposure therapy",
+   "t": 391.6,
+   "line": 63
+  },
+  {
+   "text": "I'll talk to like two people in 2 hours.\"",
+   "t": 415.2,
+   "line": 66
+  },
+  {
+   "text": "don't be afraid to admit that you're wrong",
+   "t": 431.6,
+   "line": 68
+  },
+  {
+   "text": "We got a smile",
+   "t": 450.0,
+   "line": 71
+  }
+ ],
+ "cost": 0.01255,
+ "dropped": 0
+}
