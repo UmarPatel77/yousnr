@@ -656,5 +656,217 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-16T19:42:07+00:00"
+ "added": "2026-12-16T19:42:07+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T14:42:07",
+  "lines": {
+   "3": [
+    [
+     "is so much that you need to know and you need to be producing research very quickly in your PhD moving forward to",
+     null
+    ],
+    [
+     "postdocs.",
+     "posttos."
+    ],
+    [
+     "So um definitely things that I",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "tangentially related to research that's being done by a professor or their",
+     null
+    ],
+    [
+     "postdocs",
+     "posttos"
+    ],
+    [
+     "or their group. So if there's a student who's had undergrad research",
+     null
+    ]
+   ],
+   "36": [
+    [
+     "how they're thinking about uh a problem and in IC we have this thing that they actually work with you on a project work for",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "certain duration and before actually",
+     null
+    ]
+   ],
+   "80": [
+    [
+     "So um so it's interesting I mean we were we were discussing this recently with Andy",
+     null
+    ],
+    [
+     "Strominger",
+     "Stringer"
+    ],
+    [
+     "actually when we were visiting Harvard. Um so I find it really",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "scale sort of you know conceptual lenny",
+     null
+    ],
+    [
+     "Susskind",
+     "skuskin"
+    ],
+    [
+     "type you know are they somebody who's drawn you know to different you know to",
+     null
+    ],
+    [
+     "",
+     "grav"
+    ],
+    [
+     "gravity or to quantum field",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "years that we started interviewing",
+     null
+    ],
+    [
+     "postdocs",
+     "postocs"
+    ],
+    [
+     "more. So until you know very recently people would send out their",
+     null
+    ],
+    [
+     "postdoc",
+     "posttock"
+    ],
+    [
+     "applications you know their",
+     null
+    ]
+   ]
+  },
+  "fixes": 8,
+  "checked_seconds": 155.5,
+  "usd": 0.022,
+  "version": 3,
+  "flagged": [
+   [
+    "0:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:41",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:31",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:41",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:12",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:17",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "9:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:07",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:34",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:42",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

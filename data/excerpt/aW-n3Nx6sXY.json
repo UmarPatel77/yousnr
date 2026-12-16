@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-16T19:42:38+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the clock is ticking",
+   "t": 18.1,
+   "line": 2
+  },
+  {
+   "text": "do a 20page calculation on something",
+   "t": 64.2,
+   "line": 8
+  },
+  {
+   "text": "almost sort of taken for granted",
+   "t": 131.4,
+   "line": 16
+  },
+  {
+   "text": "eight papers",
+   "t": 184.9,
+   "line": 23
+  },
+  {
+   "text": "has a student had ownership of a project",
+   "t": 197.5,
+   "line": 25
+  },
+  {
+   "text": "go to the board and just have like a two-hour",
+   "t": 430.8,
+   "line": 54
+  },
+  {
+   "text": "they want this pat on the back",
+   "t": 567.9,
+   "line": 71
+  },
+  {
+   "text": "the teacher gave you a gold star",
+   "t": 579.2,
+   "line": 73
+  },
+  {
+   "text": "lenny Susskind type",
+   "t": 690.0,
+   "line": 87
+  },
+  {
+   "text": "you shouldn't pair up people who absolutely think",
+   "t": 718.0,
+   "line": 90
+  }
+ ],
+ "cost": 0.01421,
+ "dropped": 1
+}
