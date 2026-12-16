@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-16T14:43:35+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Dogs are supposed to be man's best friend",
+   "t": 0.2,
+   "line": 0
+  },
+  {
+   "text": "all of the dogs are good boys",
+   "t": 19.6,
+   "line": 2
+  },
+  {
+   "text": "TPUSA is mass-producing pseudointellectuals",
+   "t": 39.4,
+   "line": 5
+  },
+  {
+   "text": "We are breeding people, smart people, for a life of pain",
+   "t": 49.9,
+   "line": 6
+  },
+  {
+   "text": "molding them into fighting dogs for our entertainment",
+   "t": 67.4,
+   "line": 8
+  },
+  {
+   "text": "Do you guys remember that Jubilee was good once?",
+   "t": 76.9,
+   "line": 9
+  },
+  {
+   "text": "\"Why am I here rage baiting myself?\"",
+   "t": 82.8,
+   "line": 10
+  },
+  {
+   "text": "death drive to rage bait ourselves as viewers",
+   "t": 106.1,
+   "line": 13
+  },
+  {
+   "text": "without the panopticon",
+   "t": 150.5,
+   "line": 19
+  },
+  {
+   "text": "Forums, libraries, dog parks",
+   "t": 155.0,
+   "line": 20
+  },
+  {
+   "text": "I'm trying to anthropomorphize them",
+   "t": 165.5,
+   "line": 21
+  },
+  {
+   "text": "my bandana was crooked that whole time",
+   "t": 171.6,
+   "line": 22
+  }
+ ],
+ "cost": 0.00838,
+ "dropped": 0
+}
