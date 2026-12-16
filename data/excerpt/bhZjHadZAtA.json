@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-16T14:35:22+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "this inaccurate accusation is still being attached to me",
+   "t": 17.4,
+   "line": 2
+  },
+  {
+   "text": "my slobbish behavior, i.e. the state of my old home",
+   "t": 151.0,
+   "line": 19
+  },
+  {
+   "text": "foolishly, I thought it was obvious that I had meant emotional hurt",
+   "t": 158.7,
+   "line": 20
+  },
+  {
+   "text": "always as playful and funny",
+   "t": 304.2,
+   "line": 37
+  },
+  {
+   "text": "not one of them mentioned biting or abuse",
+   "t": 356.1,
+   "line": 44
+  },
+  {
+   "text": "It wasn't really a safe word in any formal sense",
+   "t": 434.1,
+   "line": 54
+  },
+  {
+   "text": "I actually wasn't too sure what financial abuse was",
+   "t": 485.7,
+   "line": 60
+  },
+  {
+   "text": "those people distancing themselves under immense public scrutiny is not evidence",
+   "t": 573.7,
+   "line": 72
+  },
+  {
+   "text": "the very next day after this supposed act of assault",
+   "t": 775.1,
+   "line": 96
+  },
+  {
+   "text": "a brand new Twitter account",
+   "t": 805.6,
+   "line": 99
+  }
+ ],
+ "cost": 0.01802,
+ "dropped": 4
+}

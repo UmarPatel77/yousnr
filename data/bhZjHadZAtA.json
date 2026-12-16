@@ -756,5 +756,264 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-16T14:34:55+00:00"
+ "added": "2026-12-16T14:34:55+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T09:34:55",
+  "lines": {
+   "5": [
+    [
+     "misinterpreted online. Now, I'm not",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "give you some bloated",
+     null
+    ],
+    [
+     "hour-long",
+     "hourong"
+    ],
+    [
+     "video. And I know this is probably quite a lot after such a long time of staying",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "felt bad about it. And I said that my",
+     null
+    ],
+    [
+     "slobbish",
+     "slobish"
+    ],
+    [
+     "behavior, i.e. the state of my old home and not paying for flights, had hurt my ex-girlfriend, and I apologized.",
+     null
+    ]
+   ],
+   "25": [
+    [
+     "main channel. I believed that that was enough and",
+     null
+    ],
+    [
+     "that",
+     "the"
+    ],
+    [
+     "arguing online would only serve to make things worse. Despite this, the label persisted to this day and has progressively gotten worse.",
+     null
+    ]
+   ],
+   "53": [
+    [
+     "when criticizing my reaction to",
+     null
+    ],
+    [
+     "the",
+     "this"
+    ],
+    [
+     "situation. A specific allegation I want to address is that of our safe word. We",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "something once means you agree to it forever. My position is that I have always stayed in the boundaries we established, including when we",
+     null
+    ],
+    [
+     "used",
+     "use"
+    ],
+    [
+     "this",
+     null
+    ]
+   ],
+   "59": [
+    [
+     "England and that I didn't pay for enough of her",
+     null
+    ],
+    [
+     "cat sitter",
+     "catsitter"
+    ],
+    [
+     "fees and that I didn't pay for enough of our food when we ate",
+     null
+    ]
+   ],
+   "85": [
+    [
+     "or ever wanted to do, and that while we were dating, I had ignored her",
+     null
+    ],
+    [
+     "self-harm",
+     "self harm"
+    ],
+    [
+     "marks and made her sit quietly while I",
+     null
+    ]
+   ]
+  },
+  "fixes": 8,
+  "checked_seconds": 227.8,
+  "usd": 0.0323,
+  "version": 3,
+  "flagged": [
+   [
+    "0:40",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:00",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:28",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:02",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:10",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:37",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:54",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "8:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:03",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:26",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:10",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:46",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
