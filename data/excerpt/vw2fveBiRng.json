@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-16T19:36:48+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Canadian engineers wear an iron ring",
+   "t": 2.2,
+   "line": 0
+  },
+  {
+   "text": "beer chugging relay at the University of Waterloo",
+   "t": 15.3,
+   "line": 2
+  },
+  {
+   "text": "metric fuck ton of hyaluronic acid",
+   "t": 48.6,
+   "line": 7
+  },
+  {
+   "text": "they're cracked, they're built different",
+   "t": 79.6,
+   "line": 13
+  },
+  {
+   "text": "less than $500",
+   "t": 224.8,
+   "line": 32
+  },
+  {
+   "text": "something on the table that can kill you",
+   "t": 259.7,
+   "line": 39
+  },
+  {
+   "text": "I feel like they would shut us down",
+   "t": 275.5,
+   "line": 42
+  },
+  {
+   "text": "Cali or bust",
+   "t": 361.1,
+   "line": 58
+  },
+  {
+   "text": "Waterlue effect syndrome",
+   "t": 388.1,
+   "line": 60
+  },
+  {
+   "text": "Hajj for people in SF",
+   "t": 468.1,
+   "line": 69
+  },
+  {
+   "text": "a treadmill on top of a treadmill",
+   "t": 483.9,
+   "line": 72
+  },
+  {
+   "text": "$900 instead of",
+   "t": 508.6,
+   "line": 75
+  },
+  {
+   "text": "we'll build things out of nothing",
+   "t": 514.6,
+   "line": 76
+  },
+  {
+   "text": "they really give a shit about this",
+   "t": 625.5,
+   "line": 92
+  },
+  {
+   "text": "total tryhards, sure",
+   "t": 636.7,
+   "line": 94
+  }
+ ],
+ "cost": 0.01399,
+ "dropped": 0
+}

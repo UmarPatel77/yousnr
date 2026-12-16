@@ -605,5 +605,385 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-16T19:36:16+00:00"
+ "added": "2026-12-16T19:36:16+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T14:36:16",
+  "lines": {
+   "2": [
+    [
+     "But tonight, it's the entry requirement for a beer chugging relay at the University of",
+     null
+    ],
+    [
+     "Waterloo.",
+     "Wateroo."
+    ]
+   ],
+   "3": [
+    [
+     "Welcome to ring races. I should say this might not be representative of the broader",
+     null
+    ],
+    [
+     "Waterloo",
+     "waterlue"
+    ],
+    [
+     "culture, but it is a bit more representative of Canadian",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "engineering culture. Racers, this is for all the pride. [screaming] Are you ready?",
+     null
+    ],
+    [
+     "Fuck",
+     "[ __ ]"
+    ],
+    [
+     "you.",
+     null
+    ]
+   ],
+   "7": [
+    [
+     "Between the wool",
+     null
+    ],
+    [
+     "peacoat",
+     "peacicoat"
+    ],
+    [
+     "and the metric",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "ton of hyaluronic acid I put on my face before this, I feel I may be too old for this college party. But I",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "That's where they stir the beer and defroth it. It's especially important when we do it in a below freezing weather because the foam will freeze up.",
+     null
+    ],
+    [
+     "",
+     "So"
+    ],
+    [
+     "that's a big issue.",
+     null
+    ]
+   ],
+   "16": [
+    [
+     "Even Sam",
+     null
+    ],
+    [
+     "Altman",
+     "Alman"
+    ],
+    [
+     "says so and [music] he's one of those Stanford dropout guys. What nobody in San Francisco can tell me is",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "Meet",
+     null
+    ],
+    [
+     "Skye",
+     "Sky"
+    ],
+    [
+     "and Eric. These charming young men run",
+     null
+    ],
+    [
+     "Waterloo's",
+     "Waterly's"
+    ],
+    [
+     "Hacker Fab. They have glowy shiny things in a closet to show me.",
+     null
+    ]
+   ],
+   "49": [
+    [
+     "Really trying this",
+     null
+    ],
+    [
+     "cobbled-together",
+     "cobble together"
+    ],
+    [
+     "thing at this university. This has been like the coolest thing that I've been involved in.",
+     null
+    ],
+    [
+     "We'll",
+     "will"
+    ],
+    [
+     "want to test just one more",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "thing and then before you know it it's 2 3:00 a.m.",
+     null
+    ],
+    [
+     "Whoa Yeah This is!",
+     "Wo!"
+    ]
+   ],
+   "56": [
+    [
+     "But there's a bigger mystery",
+     null
+    ],
+    [
+     "afoot",
+     "of foot"
+    ],
+    [
+     "here. Why do so many of these kids end up in the Bay Area when Canada has tens",
+     null
+    ]
+   ],
+   "74": [
+    [
+     "We built it ourselves based on",
+     null
+    ],
+    [
+     "what we had",
+     "the patent"
+    ],
+    [
+     "and it was $40,000 and we're college students building this in our dorm room, right?",
+     null
+    ],
+    [
+     "Yeah",
+     ""
+    ],
+    [
+     "So, we had we didn't",
+     null
+    ]
+   ],
+   "76": [
+    [
+     "$40,000. We're very scrappy. Like as a as a school, as",
+     null
+    ],
+    [
+     "a",
+     "uh"
+    ],
+    [
+     "as a community, it's like we'll build things out of nothing.",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "You can use it to find your way back into the ship after I blow you out the airlock. What's your humor setting,",
+     null
+    ],
+    [
+     "TARS?",
+     "Tar?"
+    ],
+    [
+     "That's 100%.",
+     null
+    ]
+   ],
+   "92": [
+    [
+     "They have the smarts. They have so much grit. But more than any of that, they really give a",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "about this. And if",
+     null
+    ]
+   ]
+  },
+  "fixes": 18,
+  "checked_seconds": 197.6,
+  "usd": 0.028,
+  "version": 3,
+  "flagged": [
+   [
+    "0:12",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:18",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:26",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:46",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "0:58",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:35",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:46",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:47",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:37",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:18",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:24",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:42",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:29",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:49",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:20",
+    [
+     "bleeped by YouTube"
+    ]
+   ]
+  ]
+ }
 }
