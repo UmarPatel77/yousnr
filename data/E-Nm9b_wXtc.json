@@ -967,5 +967,327 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-16T18:10:29+00:00"
+ "added": "2026-12-16T18:10:29+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T13:10:29",
+  "lines": {
+   "2": [
+    [
+     "big jet anywhere in the world. Kathy, she's the airline",
+     null
+    ],
+    [
+     "stewardess,",
+     "stewardist,"
+    ],
+    [
+     "filling the traditional woman's role of caring",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "big",
+     null
+    ],
+    [
+     "jetliner.",
+     "jet liner."
+    ],
+    [
+     "For Kathy and Jimmy are mentally",
+     null
+    ]
+   ],
+   "7": [
+    [
+     "retarded",
+     ""
+    ],
+    [
+     "Kathy will return to her doll, and her dreams of",
+     null
+    ],
+    [
+     "faraway",
+     "far away"
+    ],
+    [
+     "places will be realized only through fantasy.",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "They can, for example, learn to read and write. The trainable",
+     null
+    ],
+    [
+     "retarded",
+     ""
+    ],
+    [
+     "with IQ's",
+     null
+    ]
+   ],
+   "31": [
+    [
+     "medical science, more and more of the mentally",
+     null
+    ],
+    [
+     "retarded",
+     ""
+    ],
+    [
+     "are enjoying normal lifespans.",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "The mentally",
+     null
+    ],
+    [
+     "retarded",
+     ""
+    ],
+    [
+     "can also be classified according to the",
+     null
+    ],
+    [
+     "etiology",
+     "ideology"
+    ],
+    [
+     "or the underlying causes of the subnormal",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "Intellectually,",
+     null
+    ],
+    [
+     "hydrocephalics",
+     "hydrophalics"
+    ],
+    [
+     "range all the way from those unable to feed themselves to people of average intelligence, depending on the amount of brain damage.",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "It is important to note that the term",
+     null
+    ],
+    [
+     "hydrocephalus",
+     "hydrophilis"
+    ],
+    [
+     "like other terms applied to the mentally",
+     null
+    ],
+    [
+     "retarded",
+     ""
+    ],
+    [
+     "such words as",
+     null
+    ]
+   ],
+   "52": [
+    [
+     "cretin microcephalic",
+     "microphalic"
+    ],
+    [
+     "cerebral palsy mongaloid and others merely describe a",
+     null
+    ]
+   ],
+   "103": [
+    [
+     "Wholesome play activities are just as important to the mentally",
+     null
+    ],
+    [
+     "retarded",
+     ""
+    ],
+    [
+     "as to anyone else. They help to develop",
+     null
+    ]
+   ]
+  },
+  "fixes": 13,
+  "checked_seconds": 229.9,
+  "usd": 0.0326,
+  "version": 3,
+  "flagged": [
+   [
+    "0:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:41",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

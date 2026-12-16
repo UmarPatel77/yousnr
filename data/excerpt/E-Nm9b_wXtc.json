@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-16T18:10:57+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "filling the traditional woman's role of caring",
+   "t": 22.5,
+   "line": 2
+  },
+  {
+   "text": "a paper airplane can take him",
+   "t": 71.6,
+   "line": 8
+  },
+  {
+   "text": "For their number is legion",
+   "t": 95.8,
+   "line": 11
+  },
+  {
+   "text": "The educable",
+   "t": 126.7,
+   "line": 14
+  },
+  {
+   "text": "the trainable and the custodial",
+   "t": 128.1,
+   "line": 15
+  },
+  {
+   "text": "patience is the",
+   "t": 196.3,
+   "line": 22
+  },
+  {
+   "text": "etiology or the underlying causes",
+   "t": 337.5,
+   "line": 38
+  },
+  {
+   "text": "cretin microcephalic cerebral palsy mongaloid",
+   "t": 459.0,
+   "line": 52
+  },
+  {
+   "text": "rarely seen outside of an institution",
+   "t": 523.0,
+   "line": 59
+  },
+  {
+   "text": "the typical boy or girl next door",
+   "t": 540.6,
+   "line": 61
+  },
+  {
+   "text": "most mentally are cared for in their own homes",
+   "t": 961.9,
+   "line": 111
+  },
+  {
+   "text": "cottage type living",
+   "t": 1043.6,
+   "line": 121
+  },
+  {
+   "text": "success is socialization",
+   "t": 1283.9,
+   "line": 148
+  },
+  {
+   "text": "They are people",
+   "t": 1294.4,
+   "line": 149
+  }
+ ],
+ "cost": 0.01556,
+ "dropped": 1
+}
