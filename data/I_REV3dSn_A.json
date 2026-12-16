@@ -1,0 +1,328 @@
+{
+ "id": "I_REV3dSn_A",
+ "title": "Why I'm Optimistic About AI in Maths | A 1st Year PhD's Perspective",
+ "channel": "Declan McGrath",
+ "published": "20261208",
+ "description": "Some thoughts on mathematics, AI and the future of the field, from a first-year pure maths PhD student.\n\nReferenced: William P. Thurston, \"On Proof and Progress in Mathematics\", Bulletin of the American Mathematical Society 30(2), 161–177 (1994)\nhttps://arxiv.org/abs/math/9404236\n\nPhoto of Grigori Perelman: George M. Bergman, CC BY-SA 4.0, via Wikimedia Commons\nhttps://en.wikipedia.org/wiki/Grigori_Perelman#/media/File:Grigori_Perelman,_1993_(re-scanned)_(cropped).jpg\n\ndeclanmcgrath.com",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Perspective on AI in math"
+  },
+  {
+   "start": 50,
+   "title": "Chapter 2: The nature of mathematics"
+  },
+  {
+   "start": 129,
+   "title": "Chapter 3: Embracing new research tools"
+  },
+  {
+   "start": 181,
+   "title": "Chapter 4: Personal research interests"
+  },
+  {
+   "start": 235,
+   "title": "Chapter 5: Public engagement in math"
+  },
+  {
+   "start": 274,
+   "title": "Chapter 6: The future of the discipline"
+  }
+ ],
+ "duration": 365,
+ "category": "Education",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/I_REV3dSn_A/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiKvd3YBg==|48#27#100#10#10#0#default#rs$AOn4CLAJRApa-__U6f80--gYbwlHkvN8GQ|80#45#75#10#10#5000#M$M#rs$AOn4CLBYRgshOb2m7obQIISstvKYH8PFsA|160#90#75#5#5#5000#M$M#rs$AOn4CLBmLrFnrXTFWKeJytqqxTSDVTg1Ow|320#180#75#3#3#5000#M$M#rs$AOn4CLB8kuvwL0ETwbFUJU7L3SN2i8EsQg",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 9.76,
+   "text": "Hi, my name is Declan. I'm a first-year PhD student in mathematics, and I wanted to offer my perspective on the field and how I see it changing. There's",
+   "label": "0:00"
+  },
+  {
+   "start": 9.76,
+   "dur": 6.88,
+   "text": "been a lot of dooming and worry about the disruption AI is going to cause to my field,",
+   "label": "0:09"
+  },
+  {
+   "start": 16.64,
+   "dur": 5.44,
+   "text": "our field. But much in the style of Thurston's article on proof and progress in mathematics,",
+   "label": "0:16"
+  },
+  {
+   "start": 22.08,
+   "dur": 11.68,
+   "text": "instead of focusing on the counterarguments, I want to lay out what I perceive as the positives and the things that excite me about current developments.",
+   "label": "0:22"
+  },
+  {
+   "start": 33.76,
+   "dur": 4.88,
+   "text": "Recently I've spoken to a number of the undergraduate students I take problem classes for,",
+   "label": "0:33"
+  },
+  {
+   "start": 38.64,
+   "dur": 6.88,
+   "text": "and I think there's a large misconception about what mathematics is. In this vein, I like the",
+   "label": "0:38"
+  },
+  {
+   "start": 45.52,
+   "dur": 5.36,
+   "text": "following analogy. You can imagine the whole field, everything you might call mathematics,",
+   "label": "0:45"
+  },
+  {
+   "start": 50.88,
+   "dur": 9.76,
+   "text": "as some amorphous blob. Any attempt to gain understanding is like shining a flashlight on this",
+   "label": "0:50"
+  },
+  {
+   "start": 60.64,
+   "dur": 6.24,
+   "text": "object from different angles and perceiving the shadow of whatever this thing that mathematics is.",
+   "label": "1:00"
+  },
+  {
+   "start": 66.88,
+   "dur": 6.24,
+   "text": "Not to lean on Thurston too heavily, but he gives this kind of insight in his article,",
+   "label": "1:06"
+  },
+  {
+   "start": 73.12,
+   "dur": 4.96,
+   "text": "where he talks about different notions of a derivative. You can view it symbolically. You",
+   "label": "1:13"
+  },
+  {
+   "start": 78.08,
+   "dur": 9.2,
+   "text": "can view it geometrically, as the slope of a curve at a point, or as something more sophisticated;",
+   "label": "1:18"
+  },
+  {
+   "start": 87.28,
+   "dur": 4.96,
+   "text": "I think he talks about a Lagrangian section of a cotangent bundle. But these are all",
+   "label": "1:27"
+  },
+  {
+   "start": 92.24,
+   "dur": 6.72,
+   "text": "different characterisations of the same underlying object. One does the same thing in mathematics,",
+   "label": "1:32"
+  },
+  {
+   "start": 98.96,
+   "dur": 6.88,
+   "text": "but to varying degrees of specificity. Perhaps you have more sophisticated mathematical training,",
+   "label": "1:38"
+  },
+  {
+   "start": 105.84,
+   "dur": 7.44,
+   "text": "in which case you have more sophisticated tools. You can shine, in some sense, a more powerful flashlight, or view this object from different angles.",
+   "label": "1:45"
+  },
+  {
+   "start": 113.28,
+   "dur": 8.16,
+   "text": "I don't see the job of doing this as really changing all that much. We simply have more",
+   "label": "1:53"
+  },
+  {
+   "start": 121.44,
+   "dur": 8.48,
+   "text": "powerful tools, as it stands at least. I was thinking about the following. If I were to give",
+   "label": "2:01"
+  },
+  {
+   "start": 129.92,
+   "dur": 6.72,
+   "text": "a would-you-rather deal to my 18-year-old self and say: you lose the romantic era of mathematics,",
+   "label": "2:09"
+  },
+  {
+   "start": 136.64,
+   "dur": 9.92,
+   "text": "there are no more heroes, of which there are already vanishingly few, but you get the most powerful tool you could ever dream of for exploring maths, I think that's a fantastic deal.",
+   "label": "2:16"
+  },
+  {
+   "start": 146.56,
+   "dur": 7.6,
+   "text": "I understand why mathematicians are mourning this loss. There is something deeply human about",
+   "label": "2:26"
+  },
+  {
+   "start": 154.16,
+   "dur": 5.44,
+   "text": "pen-and-paper mathematics. At the same time, I think it is incumbent upon mathematicians to",
+   "label": "2:34"
+  },
+  {
+   "start": 159.6,
+   "dur": 9.84,
+   "text": "realise that these tools are here to be used. I'm not saying people have to use them if they don't want to. I think it's important that there's still a community within mathematics that is",
+   "label": "2:39"
+  },
+  {
+   "start": 169.44,
+   "dur": 11.68,
+   "text": "allowed to do maths however it sees fit. But, and I want to be careful with my word choice here, I think it would be odd to completely ignore these tools. Let me put it like that.",
+   "label": "2:49"
+  },
+  {
+   "start": 181.12,
+   "dur": 6.8,
+   "text": "To this end, I'm really excited about the prospect of using these tools to explore maths that I find",
+   "label": "3:01"
+  },
+  {
+   "start": 187.92,
+   "dur": 9.52,
+   "text": "interesting. I think that's the key thing here: you do what you find interesting. I have questions I would love to answer, and until recently they seemed hilariously out of sight.",
+   "label": "3:07"
+  },
+  {
+   "start": 197.44,
+   "dur": 5.52,
+   "text": "I'm happy to put one out there and see if anyone can get more insight. It's vaguely worded, so I'm",
+   "label": "3:17"
+  },
+  {
+   "start": 202.96,
+   "dur": 8.32,
+   "text": "not too worried about someone giving a closed-form proof. To those of you without a maths background,",
+   "label": "3:22"
+  },
+  {
+   "start": 211.28,
+   "dur": 5.04,
+   "text": "please don't worry about what I'm about to say. In dimension 4, there are these things called",
+   "label": "3:31"
+  },
+  {
+   "start": 216.32,
+   "dur": 7.68,
+   "text": "exotic smooth structures on ℝ⁴, and I am deeply convinced this is related to the fact that we live",
+   "label": "3:36"
+  },
+  {
+   "start": 224.0,
+   "dur": 11.52,
+   "text": "in a four-dimensional universe. If anyone could provide more insight into this, I would love to hear it. I just find it strange, and trying to understand that question more would excite me.",
+   "label": "3:44"
+  },
+  {
+   "start": 235.52,
+   "dur": 5.84,
+   "text": "I also think it's important that mathematicians, going forward, try to emphasise to the public what",
+   "label": "3:55"
+  },
+  {
+   "start": 241.36,
+   "dur": 7.76,
+   "text": "we do. In some sense, that's the purpose of me recording myself on this terrace: to shed some",
+   "label": "4:01"
+  },
+  {
+   "start": 249.12,
+   "dur": 5.44,
+   "text": "light on what I believe mathematics is. Not many people get to engage with maths at the",
+   "label": "4:09"
+  },
+  {
+   "start": 254.56,
+   "dur": 8.48,
+   "text": "level where they can really see and understand its beauty. Maths is this deeply interconnected web of",
+   "label": "4:14"
+  },
+  {
+   "start": 263.04,
+   "dur": 6.24,
+   "text": "incredible ideas, and they all seem to be related. It just depends how much time you have, really.",
+   "label": "4:23"
+  },
+  {
+   "start": 269.28,
+   "dur": 5.68,
+   "text": "I don't think I have all that much more to say. I suppose I'm cautiously optimistic",
+   "label": "4:29"
+  },
+  {
+   "start": 274.96,
+   "dur": 5.44,
+   "text": "about the future of the field I'm walking into. I appreciate that it is a time of great change,",
+   "label": "4:34"
+  },
+  {
+   "start": 280.4,
+   "dur": 5.28,
+   "text": "but I think that's also very exciting. For maybe the first time in decades,",
+   "label": "4:40"
+  },
+  {
+   "start": 285.68,
+   "dur": 10.4,
+   "text": "I get the sense that my generation of mathematicians will play a large role in shaping how this subject is practised in the future. That's a good thing.",
+   "label": "4:45"
+  },
+  {
+   "start": 296.08,
+   "dur": 10.24,
+   "text": "Mathematicians will have to come out of their shell more and engage with the public. As heroic as the legends of mathematicians working on problems and then coming out",
+   "label": "4:56"
+  },
+  {
+   "start": 306.32,
+   "dur": 14.08,
+   "text": "with a solution are, I think a more frequent public discourse on what we do and why we do it would be good for the health of the subject, and of communities in general.",
+   "label": "5:06"
+  },
+  {
+   "start": 320.4,
+   "dur": 8.64,
+   "text": "The reason I got into maths, or the reason I justify it now, is that of all the things I could have done, maths felt like the language in which one could understand the universe.",
+   "label": "5:20"
+  },
+  {
+   "start": 329.04,
+   "dur": 6.64,
+   "text": "As silly as it sounds, I think that's something many mathematicians I've met share. It's somehow",
+   "label": "5:29"
+  },
+  {
+   "start": 335.68,
+   "dur": 6.08,
+   "text": "a canonical way to view things. A supervisor of mine once said that an important thing to",
+   "label": "5:35"
+  },
+  {
+   "start": 341.76,
+   "dur": 10.56,
+   "text": "look for in mathematics is these God-given objects, and to study them. In some sense, among all languages, I perceive mathematics to be the God-given one for studying the universe.",
+   "label": "5:41"
+  },
+  {
+   "start": 352.32,
+   "dur": null,
+   "text": "Anyway, this has turned into more of a philosophical talk, so I think I'll end it there. But there are many bright things ahead, and I'm excited to discover them with, hopefully, more people to share in what I do.",
+   "label": "5:52"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-16T18:17:04+00:00"
+}
