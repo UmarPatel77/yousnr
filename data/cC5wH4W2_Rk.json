@@ -1,0 +1,3168 @@
+{
+ "id": "cC5wH4W2_Rk",
+ "title": "I Made Millions in Quant by 26, Here’s Why I Quit",
+ "channel": "Aman Manazir",
+ "published": "20261211",
+ "description": "Want a team of FAANG engineers + recruiters to help you land your dream software engineering job/internship at big tech or quant guaranteed? Click here 👉 https://www.sweaccelerator.com/coaching?utm_source=youtube&utm_medium=video_description&utm_campaign=rui_quant_quit\n\nRui went from doing Olympiad maths at five in China to a seven-figure quant career at G Research, without a target school, quant internships or any LeetCode.\n\nIn this episode she breaks down her 40–50 quant interviews, what quants really earn, and the dark side of the industry. She also explains why she left it all to build an AI startup through Y Combinator.\n\nI'm Aman Manazir, a career coach and software engineer. I interned at companies like Amazon, Shopify, and HP in college, and the day I graduated I landed a $168,000/year* full-time software engineering job. I help you make it as a computer science student and landing your dream job.\n\n🎧 Listen to all episodes of the Software Engineering Accelerator Podcast on Apple Podcasts and Spotify:\nhttps://podcasts.apple.com/za/podcast/swe-accelerator-podcast/id1742843726?i=1000806985033\nhttps://open.spotify.com/episode/6GODtsDa4cAS6aujZuzoW3?si=2e99cfa4c6224c17\n\n📄  Get my free resume template - https://www.amanmanazir.com/resume\n\n💌  Free weekly productivity insights/advice - https://www.amanmanazir.com/newsletter\n\n📷  Instagram - https://www.instagram.com/amanmanazir/\n\n🐦  Twitter - https://www.twitter.com/amanmanazir\n\n👉 Rui's Twitter: https://x.com/RRicefan\n👉 Rui's Company: https://www.ycombinator.com/companies/edotenv\n👉 Rui's Company on Twitter: https://x.com/edotenv?lang=bg\n\n00:00 Introduction\n01:26 Subscribe to the Channel\n01:59 Olympiad Maths at Five, Then Germany\n06:12 Growing Up With Tiger Parents\n08:24 Being Told Girls Don't Do Maths\n09:40 Rebelling Against Her Parents' Expectations\n12:35 Rejected From Oxbridge and London Schools\n16:32 Why Elite Schools Aren't That Special\n17:31 Join the Software Engineering Accelerator\n18:21 Elite School Grads Are Just Normal People\n19:50 From Ulm to ETH Zurich\n20:43 Breaking Into Quant Without LeetCode\n22:55 Boring Finance Jobs and Who Fits Quant\n23:42 50 Quant Interviews, Zero Jane Street\n25:16 Why Quant Firms Ask Brain Teasers\n27:22 LeetCode, Stats, and the Exchange Question\n28:24 How She Prepared (and Over-Prepared)\n29:47 Final Rounds, Offers, and Choosing G Research\n31:28 How Much Quants Really Make\n33:23 Quant Roles and a Day at G Research\n35:44 Top Quant Earners and Career Progression\n36:50 London vs New York Quant Pay\n37:34 Free 7-Day Engineer Course\n38:04 Europe's Crab Bucket Mentality on Money\n38:37 Making Millions in Your Early 20s\n39:46 Her £6.5K Canary Wharf Penthouse\n41:00 Why She Left Quant\n41:48 The Dark Side of Quant\n42:20 Making the Call to Leave\n44:02 Why AI Beat Quant for Her\n45:13 The Quant-to-AI Brain Drain\n46:03 Quant's Future and Advice for 20-Year-Olds\n47:02 Is There a Roadmap Into AI?\n48:14 Starting Up and Joining YC\n49:09 Is YC Overrated?\n50:45 Rapid Fire: Target Schools and LeetCode\n52:06 Paid Coaching, Startups, and Underrated Skills\n54:00 Where to Find Rui",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Introduction"
+  },
+  {
+   "start": 86,
+   "title": "Chapter 2: Subscribe to the Channel"
+  },
+  {
+   "start": 119,
+   "title": "Chapter 3: Olympiad Maths at Five, Then Germany"
+  },
+  {
+   "start": 372,
+   "title": "Chapter 4: Growing Up With Tiger Parents"
+  },
+  {
+   "start": 504,
+   "title": "Chapter 5: Being Told Girls Don't Do Maths"
+  },
+  {
+   "start": 586,
+   "title": "Chapter 6: Rebelling Against Her Parents' Expectations"
+  },
+  {
+   "start": 755,
+   "title": "Chapter 7: Rejected From Oxbridge and London Schools"
+  },
+  {
+   "start": 992,
+   "title": "Chapter 8: Why Elite Schools Aren't That Special"
+  },
+  {
+   "start": 1051,
+   "title": "Chapter 9: Join the Software Engineering Accelerator"
+  },
+  {
+   "start": 1105,
+   "title": "Chapter 10: Elite School Grads Are Just Normal People"
+  },
+  {
+   "start": 1190,
+   "title": "Chapter 11: From Ulm to ETH Zurich"
+  },
+  {
+   "start": 1243,
+   "title": "Chapter 12: Breaking Into Quant Without LeetCode"
+  },
+  {
+   "start": 1380,
+   "title": "Chapter 13: Boring Finance Jobs and Who Fits Quant"
+  },
+  {
+   "start": 1422,
+   "title": "Chapter 14: 50 Quant Interviews, Zero Jane Street"
+  },
+  {
+   "start": 1518,
+   "title": "Chapter 15: Why Quant Firms Ask Brain Teasers"
+  },
+  {
+   "start": 1642,
+   "title": "Chapter 16: LeetCode, Stats, and the Exchange Question"
+  },
+  {
+   "start": 1704,
+   "title": "Chapter 17: How She Prepared (and Over-Prepared)"
+  },
+  {
+   "start": 1787,
+   "title": "Chapter 18: Final Rounds, Offers, and Choosing G Research"
+  },
+  {
+   "start": 1888,
+   "title": "Chapter 19: How Much Quants Really Make"
+  },
+  {
+   "start": 2003,
+   "title": "Chapter 20: Quant Roles and a Day at G Research"
+  },
+  {
+   "start": 2144,
+   "title": "Chapter 21: Top Quant Earners and Career Progression"
+  },
+  {
+   "start": 2210,
+   "title": "Chapter 22: London vs New York Quant Pay"
+  },
+  {
+   "start": 2256,
+   "title": "Chapter 23: Free 7-Day Engineer Course"
+  },
+  {
+   "start": 2287,
+   "title": "Chapter 24: Europe's Crab Bucket Mentality on Money"
+  },
+  {
+   "start": 2317,
+   "title": "Chapter 25: Making Millions in Your Early 20s"
+  },
+  {
+   "start": 2388,
+   "title": "Chapter 26: Her £6.5K Canary Wharf Penthouse"
+  },
+  {
+   "start": 2461,
+   "title": "Chapter 27: Why She Left Quant"
+  },
+  {
+   "start": 2508,
+   "title": "Chapter 28: The Dark Side of Quant"
+  },
+  {
+   "start": 2540,
+   "title": "Chapter 29: Making the Call to Leave"
+  },
+  {
+   "start": 2642,
+   "title": "Chapter 30: Why AI Beat Quant for Her"
+  },
+  {
+   "start": 2713,
+   "title": "Chapter 31: The Quant-to-AI Brain Drain"
+  },
+  {
+   "start": 2763,
+   "title": "Chapter 32: Quant's Future and Advice for 20-Year-Olds"
+  },
+  {
+   "start": 2822,
+   "title": "Chapter 33: Is There a Roadmap Into AI?"
+  },
+  {
+   "start": 2894,
+   "title": "Chapter 34: Starting Up and Joining YC"
+  },
+  {
+   "start": 2950,
+   "title": "Chapter 35: Is YC Overrated?"
+  },
+  {
+   "start": 3045,
+   "title": "Chapter 36: Rapid Fire: Target Schools and LeetCode"
+  },
+  {
+   "start": 3134,
+   "title": "Chapter 37: Paid Coaching, Startups, and Underrated Skills"
+  },
+  {
+   "start": 3242,
+   "title": "Chapter 38: Where to Find Rui"
+  }
+ ],
+ "duration": 3336,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/cC5wH4W2_Rk/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj49OnYBg==|48#27#100#10#10#0#default#rs$AOn4CLAioz1MD6hlPrQoOXdVpYdFgRHKMQ|80#45#335#10#10#10000#M$M#rs$AOn4CLDHZEQhhFaEv34yr9A1WrdRS9TLEA|160#90#335#5#5#10000#M$M#rs$AOn4CLDSEBoyBV6c3qFs64qfTUs7aFAlhg|320#180#335#3#3#10000#M$M#rs$AOn4CLAMUYGL1m9ZZb8VMzXS8UYiXg73PA",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 7.12,
+   "text": "interviewed at October, IMC, Citadel, Virtue Financial, not Jane Street though. Why not Jane Street?",
+   "label": "0:00"
+  },
+  {
+   "start": 7.2,
+   "dur": 7.28,
+   "text": "I think I failed the initial like online assessment and then they just never wanted to talk to me ever again. They probably have some form of blacklist.",
+   "label": "0:07"
+  },
+  {
+   "start": 14.48,
+   "dur": 1.92,
+   "text": "How much do quants make these days?",
+   "label": "0:14"
+  },
+  {
+   "start": 16.4,
+   "dur": 9.119,
+   "text": "New grads will get 500 to a million dollars. I think I saw a statistic that said across well performing quant firms, the perhead profit is 8 figures. Jane",
+   "label": "0:16"
+  },
+  {
+   "start": 25.519,
+   "dur": 4.481,
+   "text": "Street generated a record 39 billion in net trading revenue in 2025.",
+   "label": "0:25"
+  },
+  {
+   "start": 30.0,
+   "dur": 2.8,
+   "text": "Clearly, I should have done better for my Jane Street interview.",
+   "label": "0:30"
+  },
+  {
+   "start": 32.8,
+   "dur": 5.36,
+   "text": "So, you didn't end up going to a target school. You never really did any quant internships. And you never heard about leak code.",
+   "label": "0:32"
+  },
+  {
+   "start": 38.16,
+   "dur": 3.2,
+   "text": "It confused the [ __ ] out of me. I was like, what the [ __ ] is this thing?",
+   "label": "0:38"
+  },
+  {
+   "start": 41.36,
+   "dur": 3.68,
+   "text": "Is lead code a scam, a necessary evil, or actually useful?",
+   "label": "0:41"
+  },
+  {
+   "start": 45.04,
+   "dur": 5.199,
+   "text": "It's an absolute scam. Like, what the [ __ ] If I ever meet the founder of lead code, I will yell at him.",
+   "label": "0:45"
+  },
+  {
+   "start": 50.239,
+   "dur": 4.881,
+   "text": "You were making literal millions living in this penthouse and canary warf. Why the hell did you leave quant?",
+   "label": "0:50"
+  },
+  {
+   "start": 55.12,
+   "dur": 6.959,
+   "text": "I still am so convinced that AI is the place to be now and it's just not quant anymore. I see quant firms rebranding",
+   "label": "0:55"
+  },
+  {
+   "start": 62.079,
+   "dur": 8.961,
+   "text": "their own job names to be member of technical staff which is something traditionally only Frontier Labs have done. I don't think the people in those firms even write code themselves anymore.",
+   "label": "1:02"
+  },
+  {
+   "start": 71.04,
+   "dur": 9.52,
+   "text": "Where is Quant going to be in the next 10 to 20 years? What is the single most underrated skill for getting into quant or AI? If someone is 20 years old right",
+   "label": "1:11"
+  },
+  {
+   "start": 80.56,
+   "dur": 5.919,
+   "text": "now and they're trying to decide between quant or AI, what would you tell them? Probably.",
+   "label": "1:20"
+  },
+  {
+   "start": 86.479,
+   "dur": 7.761,
+   "text": "Before this episode starts, I have a small favor to ask you. 85% of the people who watch this channel are not subscribed. My goal is to interview the",
+   "label": "1:26"
+  },
+  {
+   "start": 94.24,
+   "dur": 7.919,
+   "text": "best engineers, recruiters, and quants in the world from companies like Jane Street, Anthropic, OpenAI, and Google to share their lessons and stories so you",
+   "label": "1:34"
+  },
+  {
+   "start": 102.159,
+   "dur": 8.881,
+   "text": "can use them to land your dream job. So, do me a quick favor. Please hit that subscribe button. That's a vote for me being able to do exactly that because the bigger the platform, the bigger the",
+   "label": "1:42"
+  },
+  {
+   "start": 111.04,
+   "dur": 8.32,
+   "text": "guests and the more I can reinvest in this production and make better free content for you. Thank you and enjoy this episode. Ray, you've made millions",
+   "label": "1:51"
+  },
+  {
+   "start": 119.36,
+   "dur": 7.84,
+   "text": "in quant. You're in Y Cominator and now you're building for Frontier AI Labs, but I want to start right at the beginning. When you were 6 years old,",
+   "label": "1:59"
+  },
+  {
+   "start": 127.2,
+   "dur": 5.039,
+   "text": "you noticed something different about how you compared to the other kids. What did you notice?",
+   "label": "2:07"
+  },
+  {
+   "start": 132.239,
+   "dur": 8.401,
+   "text": "Yeah, it's super funny. Um, when I was six, I moved to Germany from China. And China is full of these stereotypical things. So, as a kid, you learn to speak",
+   "label": "2:12"
+  },
+  {
+   "start": 140.64,
+   "dur": 7.76,
+   "text": "English when you're four. You learn to do math Olympiads when you're five. And then I came to Germany. Um, and I discovered that kids couldn't count to",
+   "label": "2:20"
+  },
+  {
+   "start": 148.4,
+   "dur": 4.64,
+   "text": "20 in their own language. And mind you, I didn't speak a single word of German.",
+   "label": "2:28"
+  },
+  {
+   "start": 153.04,
+   "dur": 5.52,
+   "text": "And I got to the numbers faster than the kids there. It was a complete shock to me. I literally didn't know what to do.",
+   "label": "2:33"
+  },
+  {
+   "start": 158.56,
+   "dur": 7.679,
+   "text": "I was asking teachers, can I do like some competitions or whatever? because I thought that was the normal way of school life and teachers would be like,",
+   "label": "2:38"
+  },
+  {
+   "start": 166.239,
+   "dur": 7.681,
+   "text": "\"Oh no, but you know, we we sort of don't do that here. Um, we encourage everyone to be on the same level and catch up.\" So that was pretty weird. So",
+   "label": "2:46"
+  },
+  {
+   "start": 173.92,
+   "dur": 2.72,
+   "text": "going from ultra competitive to ultra chill.",
+   "label": "2:53"
+  },
+  {
+   "start": 176.64,
+   "dur": 6.48,
+   "text": "Tell me about the kind of maths you were doing at age five in China before you moved to Germany. Like what was that like?",
+   "label": "2:56"
+  },
+  {
+   "start": 183.12,
+   "dur": 7.28,
+   "text": "It's literally preparatory classes for Olympia competitions. So in China, you would go to all sorts of classes and",
+   "label": "3:03"
+  },
+  {
+   "start": 190.4,
+   "dur": 8.4,
+   "text": "some of them are geared towards getting you ready for these Olympia style questions like training how to read the questions, how to approach certain",
+   "label": "3:10"
+  },
+  {
+   "start": 198.8,
+   "dur": 8.0,
+   "text": "patterns, what are common solution formats. It's a bit like maybe cheating for Olympiads, but um it's essentially",
+   "label": "3:18"
+  },
+  {
+   "start": 206.8,
+   "dur": 3.04,
+   "text": "like going through old questions and uh thinking about them.",
+   "label": "3:26"
+  },
+  {
+   "start": 209.84,
+   "dur": 6.312,
+   "text": "So you're doing math olympiad problems at five and then you walk into Germany and these guys can't even speak.",
+   "label": "3:29"
+  },
+  {
+   "start": 216.152,
+   "dur": 0.647,
+   "text": "[laughter]",
+   "label": "3:36"
+  },
+  {
+   "start": 216.799,
+   "dur": 1.761,
+   "text": "counting was tough.",
+   "label": "3:36"
+  },
+  {
+   "start": 218.56,
+   "dur": 8.08,
+   "text": "So, what I mean, what's going through your head mentally when you're like seeing these like drooling six years old who basically can't even count to 10 and you're doing like probability and",
+   "label": "3:38"
+  },
+  {
+   "start": 226.64,
+   "dur": 2.64,
+   "text": "statistics and like number theory and stuff at five.",
+   "label": "3:46"
+  },
+  {
+   "start": 229.28,
+   "dur": 8.959,
+   "text": "Okay. Not that much. [laughter] But it was extremely confusing because it's like you sort of grew up and this is like the way you know the world and",
+   "label": "3:49"
+  },
+  {
+   "start": 238.239,
+   "dur": 7.841,
+   "text": "you know next year there is a new plan, there's a new class, there's a new competition and suddenly you arrive somewhere and people show no sign of",
+   "label": "3:58"
+  },
+  {
+   "start": 246.08,
+   "dur": 4.56,
+   "text": "similarity whatsoever. Um even the teachers don't seem to understand it.",
+   "label": "4:06"
+  },
+  {
+   "start": 250.64,
+   "dur": 7.119,
+   "text": "It's like you're a kid why do you want to do competitions? Like go out and play with I don't know the dolls or go and ride a bicycle and stuff.",
+   "label": "4:10"
+  },
+  {
+   "start": 257.759,
+   "dur": 1.921,
+   "text": "So did you feel isolated at all?",
+   "label": "4:17"
+  },
+  {
+   "start": 259.68,
+   "dur": 6.4,
+   "text": "definitely isolated on a educational level but not necessarily like on an personal level.",
+   "label": "4:19"
+  },
+  {
+   "start": 266.08,
+   "dur": 5.679,
+   "text": "So what did you end up doing? Did you do math competitions growing up? Like how did you deal with that German education?",
+   "label": "4:26"
+  },
+  {
+   "start": 271.759,
+   "dur": 8.241,
+   "text": "Yeah, in the end I dropped it as well just to sort of fit in and also because a bunch of these things have to go through the school. So you cannot just",
+   "label": "4:31"
+  },
+  {
+   "start": 280.0,
+   "dur": 8.16,
+   "text": "go and sign up yourself. It has to be from an organizational level bringing it down and submitting it formally. So there wasn't as much opportunity for me",
+   "label": "4:40"
+  },
+  {
+   "start": 288.16,
+   "dur": 2.88,
+   "text": "in Germany as I probably would have had in China.",
+   "label": "4:48"
+  },
+  {
+   "start": 291.04,
+   "dur": 5.92,
+   "text": "Interesting. So were there any other German kids really competing or it just wasn't in the culture? Like people didn't really care about getting in?",
+   "label": "4:51"
+  },
+  {
+   "start": 296.96,
+   "dur": 9.28,
+   "text": "It was not really in the culture and it's also not really encouraged. Like you have to imagine Germany is a country where university entrances are not",
+   "label": "4:56"
+  },
+  {
+   "start": 306.24,
+   "dur": 8.72,
+   "text": "limited. So as soon as you graduate high school, you are guaranteed a place somewhere at some university. things are really designed in a way to make",
+   "label": "5:06"
+  },
+  {
+   "start": 314.96,
+   "dur": 8.16,
+   "text": "everybody as equal as possible. And I think the original thought behind it is to say everybody is equally good. But what ends up happening is that everybody",
+   "label": "5:14"
+  },
+  {
+   "start": 323.12,
+   "dur": 2.96,
+   "text": "is just equally bad and it just rewards meritocracy.",
+   "label": "5:23"
+  },
+  {
+   "start": 326.08,
+   "dur": 7.52,
+   "text": "Now that you say that, if I think about like countries that are known for academic and mathematical excellence, I feel like Germany is not one of them.",
+   "label": "5:26"
+  },
+  {
+   "start": 333.6,
+   "dur": 3.92,
+   "text": "No, I don't think so. [laughter] Very sorry to say that.",
+   "label": "5:33"
+  },
+  {
+   "start": 337.52,
+   "dur": 7.92,
+   "text": "Yeah. Like if I think countries that are you know on the cutting edge of this stuff like if you I mean if you look at like the international math olympiad right maybe I I don't maybe Germany is",
+   "label": "5:37"
+  },
+  {
+   "start": 345.44,
+   "dur": 8.96,
+   "text": "like crushing it but it sounds like it's usually like US, India, China, Russia like these are the kind of countries maybe France maybe France. Yeah. So do you feel like",
+   "label": "5:45"
+  },
+  {
+   "start": 354.4,
+   "dur": 7.12,
+   "text": "if you if you had moved to a different country let's say Russia, US where you had those opportunities how do you feel like your life would have been",
+   "label": "5:54"
+  },
+  {
+   "start": 361.52,
+   "dur": 8.32,
+   "text": "different? I probably would have had a similar life as in I ended up doing all the things I wanted to do but likely I would have been five years younger uh",
+   "label": "6:01"
+  },
+  {
+   "start": 369.84,
+   "dur": 2.32,
+   "text": "having achieved the same things which is sooner.",
+   "label": "6:09"
+  },
+  {
+   "start": 372.16,
+   "dur": 5.039,
+   "text": "Nice. Tell me about your parents. So what were your parents like and how did they impact you growing up?",
+   "label": "6:12"
+  },
+  {
+   "start": 377.199,
+   "dur": 8.321,
+   "text": "So both my parents are scientists. Uh in fact my mom was the first woman in her village in China to ever go to high school and then go to uni. So that's",
+   "label": "6:17"
+  },
+  {
+   "start": 385.52,
+   "dur": 7.6,
+   "text": "incredibly inspiring. But also both of them their life went from super poor to like I don't know normal really good",
+   "label": "6:25"
+  },
+  {
+   "start": 393.12,
+   "dur": 7.68,
+   "text": "life through academic achievements. So their main focus was always go and get your good grades um focus on school like",
+   "label": "6:33"
+  },
+  {
+   "start": 400.8,
+   "dur": 7.839,
+   "text": "don't get distracted. Um and I think as a teenager you you naturally are opposed to whatever your parents say. And for me",
+   "label": "6:40"
+  },
+  {
+   "start": 408.639,
+   "dur": 7.601,
+   "text": "the opposition comes in the form that I value street smartness a lot more than academic achievements. uh just because I",
+   "label": "6:48"
+  },
+  {
+   "start": 416.24,
+   "dur": 7.6,
+   "text": "have seen so many cases where my parents were doing it the proper way and it was like it was the bad way to do it and",
+   "label": "6:56"
+  },
+  {
+   "start": 423.84,
+   "dur": 8.88,
+   "text": "just because they overfocus on sort of the academic style um way of doing things properly instead of the street smart way of doing things.",
+   "label": "7:03"
+  },
+  {
+   "start": 432.72,
+   "dur": 8.56,
+   "text": "What were some unique or weird rules or habits that your parents had with you growing up around the household?",
+   "label": "7:12"
+  },
+  {
+   "start": 441.28,
+   "dur": 9.199,
+   "text": "Well, a lot from like Chinese education style. So in China, if there are school holidays, you would always get a bunch of homework to do. And in Germany, you",
+   "label": "7:21"
+  },
+  {
+   "start": 450.479,
+   "dur": 7.28,
+   "text": "didn't have that. Uh but my parents would like invent their own school homework for me to do. And they would like give me a timet saying, \"You have",
+   "label": "7:30"
+  },
+  {
+   "start": 457.759,
+   "dur": 3.681,
+   "text": "to do all these studies.\" And I'm like, \"No, but my friends are waiting outside.",
+   "label": "7:37"
+  },
+  {
+   "start": 461.44,
+   "dur": 8.96,
+   "text": "I I don't want to do these studies. It's pointless.\" So there were a bunch of these weird things. Like my parents tried to correct their own weaknesses in",
+   "label": "7:41"
+  },
+  {
+   "start": 470.4,
+   "dur": 7.6,
+   "text": "me. So my dad hated writing essays for example and this meant that I had to write an essay every week from age 12 onwards.",
+   "label": "7:50"
+  },
+  {
+   "start": 478.0,
+   "dur": 2.24,
+   "text": "Whoa. You wrote an essay every week.",
+   "label": "7:58"
+  },
+  {
+   "start": 480.24,
+   "dur": 8.32,
+   "text": "It was like he would find articles from newspapers and tell me to write a summary on them and he would review it with me. Wow. Did you have siblings growing up?",
+   "label": "8:00"
+  },
+  {
+   "start": 488.56,
+   "dur": 1.12,
+   "text": "No siblings. No siblings.",
+   "label": "8:08"
+  },
+  {
+   "start": 489.68,
+   "dur": 4.959,
+   "text": "I really wanted a sibling. [laughter] So it's all on you essentially. It's all on me. Yeah.",
+   "label": "8:09"
+  },
+  {
+   "start": 494.639,
+   "dur": 3.441,
+   "text": "Yeah. Do you feel like you had tiger parents or were your parents more chill?",
+   "label": "8:14"
+  },
+  {
+   "start": 498.08,
+   "dur": 6.88,
+   "text": "They're probably less extreme than the classic tiger parents, but for European standards, they absolutely were tiger parents.",
+   "label": "8:18"
+  },
+  {
+   "start": 504.96,
+   "dur": 9.759,
+   "text": "With the fact that your parents crushed it academically from a tougher background, what did you make of it when people in Germany told you that girls don't do math?",
+   "label": "8:24"
+  },
+  {
+   "start": 514.719,
+   "dur": 8.0,
+   "text": "Yeah, it was super weird. I didn't understand it at all cuz there was no such thing like both in China or at home cuz at home it was really like of course",
+   "label": "8:34"
+  },
+  {
+   "start": 522.719,
+   "dur": 3.68,
+   "text": "you should study mathematics like your mother did the same thing. It's great.",
+   "label": "8:42"
+  },
+  {
+   "start": 526.399,
+   "dur": 4.081,
+   "text": "And then at school people would be like, \"Yeah, there are no girls doing STEM.",
+   "label": "8:46"
+  },
+  {
+   "start": 530.48,
+   "dur": 7.28,
+   "text": "Nobody studies mathematics. Nobody studies engineering. You would get bullied if you do that.\" And it was such",
+   "label": "8:50"
+  },
+  {
+   "start": 537.76,
+   "dur": 9.28,
+   "text": "a contrast. It was really weird because for me there was no question that I would study STEM. But then everybody was telling me how awful it would be for girls to do so. It was super confusing.",
+   "label": "8:57"
+  },
+  {
+   "start": 547.04,
+   "dur": 4.0,
+   "text": "And I don't think I ever bought into the arguments of of why it would be weird.",
+   "label": "9:07"
+  },
+  {
+   "start": 551.04,
+   "dur": 7.84,
+   "text": "Um it's probably more a stereotypical thing. Like there's so much that your parents pass on to you that ingrains in your mind.",
+   "label": "9:11"
+  },
+  {
+   "start": 558.88,
+   "dur": 7.68,
+   "text": "So were you one of the only girls in these advanced math kind of things growing up or were there other girls involved with that as well?",
+   "label": "9:18"
+  },
+  {
+   "start": 566.56,
+   "dur": 1.44,
+   "text": "No, I think I was the only one.",
+   "label": "9:26"
+  },
+  {
+   "start": 568.0,
+   "dur": 5.92,
+   "text": "So what was that like being with a bunch of dudes [laughter] in those kind of experiences there?",
+   "label": "9:28"
+  },
+  {
+   "start": 573.92,
+   "dur": 4.96,
+   "text": "I don't think it was anything special like nothing weird comes to mind.",
+   "label": "9:33"
+  },
+  {
+   "start": 578.88,
+   "dur": 7.2,
+   "text": "Just everybody nerdy. Were you a rebellious kid growing up or did you more so fall in line with your parents' expectations and what they believed in?",
+   "label": "9:38"
+  },
+  {
+   "start": 586.08,
+   "dur": 7.84,
+   "text": "I think initially definitely following expectations and then as I grew older and had more of my own opinion more and more rebellious.",
+   "label": "9:46"
+  },
+  {
+   "start": 593.92,
+   "dur": 8.16,
+   "text": "In what ways did that rebellion manifest and it was like doing things they didn't like. In the beginning it was very stupid. So they like good grades. So I",
+   "label": "9:53"
+  },
+  {
+   "start": 602.08,
+   "dur": 8.879,
+   "text": "started to do not good grades which in hindsight wasn't very smart. But then there are other stuff like uh you apply for positions that they didn't enjoy or",
+   "label": "10:02"
+  },
+  {
+   "start": 610.959,
+   "dur": 4.56,
+   "text": "didn't think were useful. You do stuff that they didn't consider meaningful.",
+   "label": "10:10"
+  },
+  {
+   "start": 615.519,
+   "dur": 3.681,
+   "text": "Yeah. Especially the length to which I went to apply for a foreign university.",
+   "label": "10:15"
+  },
+  {
+   "start": 619.2,
+   "dur": 7.36,
+   "text": "They didn't really understand cuz in Germany again, you just go to uni and that's it. And I wanted to go to Oxbridge. And I found out online that",
+   "label": "10:19"
+  },
+  {
+   "start": 626.56,
+   "dur": 6.88,
+   "text": "they really really liked it if you volunteered in places. So I would go out um and volunteer at the local refugee",
+   "label": "10:26"
+  },
+  {
+   "start": 633.44,
+   "dur": 6.88,
+   "text": "housing. And my parents were like, \"This is completely insane. Why wouldn't you focus on your studies more?\" Like, \"Well, what the [ __ ] are you doing?",
+   "label": "10:33"
+  },
+  {
+   "start": 640.32,
+   "dur": 5.36,
+   "text": "They're wasting your time.\" And I was like, \"No, no, they really value these things.\" Because I had researched it.",
+   "label": "10:40"
+  },
+  {
+   "start": 645.68,
+   "dur": 8.96,
+   "text": "Um, so a lot of tension started from there where sort of um their worldview wasn't accurate anymore, but they still held on to it.",
+   "label": "10:45"
+  },
+  {
+   "start": 654.64,
+   "dur": 8.16,
+   "text": "You mentioned how there was a period of time where you didn't get as good grades as kind of an act of rebellion. Was that intentional or were grades something",
+   "label": "10:54"
+  },
+  {
+   "start": 662.8,
+   "dur": 2.88,
+   "text": "that came super easy to you or not actually as easy to you?",
+   "label": "11:02"
+  },
+  {
+   "start": 665.68,
+   "dur": 4.719,
+   "text": "Yeah, so grades came fairly easy to me at school and it was an active decision.",
+   "label": "11:05"
+  },
+  {
+   "start": 670.399,
+   "dur": 11.201,
+   "text": "So things come came easily to me at school but then you still had to do something like for biology or some subjects you you did have to learn something by heart and then it was like um I would just purposely not do that.",
+   "label": "11:10"
+  },
+  {
+   "start": 681.6,
+   "dur": 5.919,
+   "text": "H So what was an example like you would get the homework or just not do it? Like what did that look like and what was kind of going through your head at that time?",
+   "label": "11:21"
+  },
+  {
+   "start": 687.519,
+   "dur": 8.641,
+   "text": "It was literally like you just don't do it. your friends were also not doing it so that sort of helped. Um, and you just like, you know, the teacher gets angry,",
+   "label": "11:27"
+  },
+  {
+   "start": 696.16,
+   "dur": 4.799,
+   "text": "you get a bad mark on it. Uh, it averages down your final grade of the year.",
+   "label": "11:36"
+  },
+  {
+   "start": 700.959,
+   "dur": 3.201,
+   "text": "Do you remember a time where your parents found out about that? And what was their reaction?",
+   "label": "11:40"
+  },
+  {
+   "start": 704.16,
+   "dur": 8.4,
+   "text": "Well, they were always unhappy with any grade apart from an A, like the equivalent of an A. Um, so it was usually very dramatic. And they had this",
+   "label": "11:44"
+  },
+  {
+   "start": 712.56,
+   "dur": 8.719,
+   "text": "weird thing where they sort of believed every grade up to high school would lead or impact your university which would impact your job which would impact your",
+   "label": "11:52"
+  },
+  {
+   "start": 721.279,
+   "dur": 7.521,
+   "text": "entire life. And so from sixth grade onwards you were like no you must study like in 6 years you're going to graduate high school. Don't you realize how",
+   "label": "12:01"
+  },
+  {
+   "start": 728.8,
+   "dur": 4.8,
+   "text": "important it is? And it is sort of the case like that in China but it it just wasn't like this in Europe.",
+   "label": "12:08"
+  },
+  {
+   "start": 733.6,
+   "dur": 8.479,
+   "text": "So where does that philosophy go wrong looking back? I think they always thought I had no judgment on what was important for life and what wasn't and",
+   "label": "12:13"
+  },
+  {
+   "start": 742.079,
+   "dur": 8.0,
+   "text": "that they knew better. And in many cases they did know better, but in some cases as for example with this uh preparation",
+   "label": "12:22"
+  },
+  {
+   "start": 750.079,
+   "dur": 5.281,
+   "text": "for high school graduation in sixth grade and there are 12 in total. It just didn't make any sense.",
+   "label": "12:30"
+  },
+  {
+   "start": 755.36,
+   "dur": 6.24,
+   "text": "Let's talk about university. What was your experience applying to university and where did you want to go? Yes, I mentioned I wanted to go to Oxbridge",
+   "label": "12:35"
+  },
+  {
+   "start": 761.6,
+   "dur": 7.6,
+   "text": "from Germany. And uh it's really funny because all Anglo-Saxon schools have this thing where you have to apply one",
+   "label": "12:41"
+  },
+  {
+   "start": 769.2,
+   "dur": 7.6,
+   "text": "year in advance. You have to write motivation letters. You have to get letters of recommendation. And again, it was not a thing in Germany. So I would",
+   "label": "12:49"
+  },
+  {
+   "start": 776.8,
+   "dur": 7.76,
+   "text": "go to my teachers and I would be like, \"Hey, can you write me these letters?\" And they were like, \"Yeah, we'd love to write you these letters, but one, I don't know how to write them, and two, I",
+   "label": "12:56"
+  },
+  {
+   "start": 784.56,
+   "dur": 7.279,
+   "text": "don't speak English.\" And it was a complete mess. So at 17 I was sitting there and I was writing myself these letters and I think in hindsight I mean",
+   "label": "13:04"
+  },
+  {
+   "start": 791.839,
+   "dur": 7.841,
+   "text": "obviously it was a bad letter and it would contain stuff like Ray is fabulous. [laughter]",
+   "label": "13:11"
+  },
+  {
+   "start": 799.68,
+   "dur": 2.049,
+   "text": "Needless to say I was rejected",
+   "label": "13:19"
+  },
+  {
+   "start": 801.729,
+   "dur": 1.23,
+   "text": "[laughter]",
+   "label": "13:21"
+  },
+  {
+   "start": 802.959,
+   "dur": 7.201,
+   "text": "but that was pretty sad. I feel like I tried really hard. I probably could have tried more but yeah I didn't I didn't do it at the time.",
+   "label": "13:22"
+  },
+  {
+   "start": 810.16,
+   "dur": 8.16,
+   "text": "Why did you want to go to Oxford or Cambridge? So I always had this thing in mind where I was like okay maybe currently people are not competitive or",
+   "label": "13:30"
+  },
+  {
+   "start": 818.32,
+   "dur": 10.4,
+   "text": "they're not doing a lot of stuff but once I get to the next level and it's a better university people will be doing that. So I was always like okay I have to get to the next best place to see what people are actually doing.",
+   "label": "13:38"
+  },
+  {
+   "start": 828.72,
+   "dur": 2.4,
+   "text": "What do you mean by see what people are actually doing?",
+   "label": "13:48"
+  },
+  {
+   "start": 831.12,
+   "dur": 7.6,
+   "text": "In Germany I was missing that people were ambitious and trying out stuff after school outside of school. And so I thought okay if I come to a famous",
+   "label": "13:51"
+  },
+  {
+   "start": 838.72,
+   "dur": 9.44,
+   "text": "university where people had to put in an effort to go there uh I would meet people that were more willing to go above and beyond what was the normal expectation.",
+   "label": "13:58"
+  },
+  {
+   "start": 848.16,
+   "dur": 9.2,
+   "text": "How did you take that rejection when like go back to the day you realized you got that rejection from Oxford or came back super sad like [laughter]",
+   "label": "14:08"
+  },
+  {
+   "start": 857.36,
+   "dur": 3.76,
+   "text": "it was really bad because I was like so I thought I would get into one of them.",
+   "label": "14:17"
+  },
+  {
+   "start": 861.12,
+   "dur": 8.24,
+   "text": "I [clears throat] also applied to some London schools so it wasn't just Oxbridge and like I calculated like the probabilities of getting into at least one of these universities blah blah and",
+   "label": "14:21"
+  },
+  {
+   "start": 869.36,
+   "dur": 6.479,
+   "text": "then I didn't get into any and so I was left to stay in Germany cuz I hadn't applied anywhere else. That was very sad.",
+   "label": "14:29"
+  },
+  {
+   "start": 875.839,
+   "dur": 3.68,
+   "text": "So you only applied in Germany plus London. You didn't think anywhere else?",
+   "label": "14:35"
+  },
+  {
+   "start": 879.519,
+   "dur": 2.0,
+   "text": "No, I didn't I didn't apply anywhere else.",
+   "label": "14:39"
+  },
+  {
+   "start": 881.519,
+   "dur": 1.921,
+   "text": "And how many London schools did you apply to?",
+   "label": "14:41"
+  },
+  {
+   "start": 883.44,
+   "dur": 5.44,
+   "text": "Just two. Like LSE and Imperial. Oh, and King's College actually. And just none of them worked out. Yeah.",
+   "label": "14:43"
+  },
+  {
+   "start": 888.88,
+   "dur": 8.72,
+   "text": "Oh, wow. So was it was just the essays then you think like what I think it was the essays because at the time there were no [clears throat] grades right because you had to apply one year in advance and I didn't submit",
+   "label": "14:48"
+  },
+  {
+   "start": 897.6,
+   "dur": 7.84,
+   "text": "any grades because there was no thing as estimated grades or whatever they have in the UK and you were applying for what what degree were you applying for",
+   "label": "14:57"
+  },
+  {
+   "start": 905.44,
+   "dur": 3.44,
+   "text": "variations of applied mathematics and financial mathematics.",
+   "label": "15:05"
+  },
+  {
+   "start": 908.88,
+   "dur": 7.199,
+   "text": "So do you think looking back what's interesting is they were only looking at essays for applied mathematics. Yeah there there was nothing else.",
+   "label": "15:08"
+  },
+  {
+   "start": 916.079,
+   "dur": 3.841,
+   "text": "It's a bit weird right? [laughter] Yeah, like there wasn't even an option to submit anything else.",
+   "label": "15:16"
+  },
+  {
+   "start": 919.92,
+   "dur": 4.479,
+   "text": "Did you ever consider other countries like US or anything like that or no? Like mainly UK?",
+   "label": "15:19"
+  },
+  {
+   "start": 924.399,
+   "dur": 2.88,
+   "text": "Not for bachelors. I did consider later on for PhD.",
+   "label": "15:24"
+  },
+  {
+   "start": 927.279,
+   "dur": 8.0,
+   "text": "Something you mentioned being in our prior conversation is that there were things that you could have invested in to help you with the essays. So tell me like what were those things and yeah,",
+   "label": "15:27"
+  },
+  {
+   "start": 935.279,
+   "dur": 7.601,
+   "text": "why didn't you use those? Yeah, there were like websites where people claimed to have gone to Stanford and they would be saying like, \"Hey, we can help you",
+   "label": "15:35"
+  },
+  {
+   "start": 942.88,
+   "dur": 7.36,
+   "text": "write essays that would get you into Stanford if you paid this amount.\" And back then it was a very large sum of",
+   "label": "15:42"
+  },
+  {
+   "start": 950.24,
+   "dur": 8.159,
+   "text": "money for me. And I was like, \"Oh, maybe they're scammers. Like they look like scammers. Surely they nobody would do such a thing.\" And I think in hindsight,",
+   "label": "15:50"
+  },
+  {
+   "start": 958.399,
+   "dur": 9.761,
+   "text": "I should have just tried every possible path to get there. like, okay, even if I had spent $500 on it, like if I had gotten in, it would totally be worth it.",
+   "label": "15:58"
+  },
+  {
+   "start": 968.16,
+   "dur": 4.72,
+   "text": "So, looking back, you think it's actually worth investing these resources early on to try to get ahead?",
+   "label": "16:08"
+  },
+  {
+   "start": 972.88,
+   "dur": 8.0,
+   "text": "I think it's worth it to try every possible path you can find as to whether you should specifically be paying ex Stanford students for that. I'm not",
+   "label": "16:12"
+  },
+  {
+   "start": 980.88,
+   "dur": 8.319,
+   "text": "going to endorse any of that. But, I mean, nowadays there's also so many more ways to get information. Um, back in the days when I was applying, there was no",
+   "label": "16:20"
+  },
+  {
+   "start": 989.199,
+   "dur": 3.041,
+   "text": "chat GPG whatsoever. So, it was a lot harder.",
+   "label": "16:29"
+  },
+  {
+   "start": 992.24,
+   "dur": 8.719,
+   "text": "There was a guy at your small German university who did eventually, right, get into Oxford and Colombia. When you spoke to him and asked him how, what did he tell you?",
+   "label": "16:32"
+  },
+  {
+   "start": 1000.959,
+   "dur": 8.56,
+   "text": "He was telling me that there was nothing special about the people there. And that was also sad because in my mind it was like if I go to these places, I will meet these people that are doing",
+   "label": "16:40"
+  },
+  {
+   "start": 1009.519,
+   "dur": 5.921,
+   "text": "incredible things and it will be incredibly motivating. And then he came and he was like, \"Yeah, I went there.",
+   "label": "16:49"
+  },
+  {
+   "start": 1015.44,
+   "dur": 7.92,
+   "text": "They're smart, but they're still like normal humans. Nothing special about them. And that took away a bit of the magic, which which I guess is good. Like",
+   "label": "16:55"
+  },
+  {
+   "start": 1023.36,
+   "dur": 4.4,
+   "text": "you shouldn't overly like difify certain things.",
+   "label": "17:03"
+  },
+  {
+   "start": 1027.76,
+   "dur": 4.159,
+   "text": "What is the downside of putting these people on a pedestal?",
+   "label": "17:07"
+  },
+  {
+   "start": 1031.919,
+   "dur": 8.481,
+   "text": "Well, I guess it's like um you you get some form of imposttor syndrome or you unnecessarily stress yourself. Oh no, how could I how could I possibly get",
+   "label": "17:11"
+  },
+  {
+   "start": 1040.4,
+   "dur": 6.88,
+   "text": "there? You must be truly amazing to go there. And I think in the end, none of that is is ever true. Like neither in",
+   "label": "17:20"
+  },
+  {
+   "start": 1047.28,
+   "dur": 3.92,
+   "text": "universities nor in jobs, nor in like whatever accelerator programs.",
+   "label": "17:27"
+  },
+  {
+   "start": 1051.2,
+   "dur": 7.92,
+   "text": "Listen up. If you're struggling to land an amazing software engineering full-time job or internship, or if you submitted dozens of applications and you",
+   "label": "17:31"
+  },
+  {
+   "start": 1059.12,
+   "dur": 7.36,
+   "text": "feel like nothing is working, or if you failed multiple online assessments and interviews, or you just feel like you don't understand the process to land a",
+   "label": "17:39"
+  },
+  {
+   "start": 1066.48,
+   "dur": 8.24,
+   "text": "great offer in the market of today, I actually run a school for people like you called a software engineering accelerator. Now, over the past year, we've helped dozens of people land",
+   "label": "17:46"
+  },
+  {
+   "start": 1074.72,
+   "dur": 7.12,
+   "text": "incredible jobs at internships at companies like Google, Amazon, Microsoft, Tesla, Salesforce, Adobe,",
+   "label": "17:54"
+  },
+  {
+   "start": 1081.84,
+   "dur": 7.52,
+   "text": "LinkedIn, Capital 1, MongoDB, JP Morgan, and the list goes on. And the best part about our program is that we actually",
+   "label": "18:01"
+  },
+  {
+   "start": 1089.36,
+   "dur": 7.439,
+   "text": "guaranteed outcome. If you don't get the full-time job or internship you want, you don't pay. So, if you'd like to work directly with me and my team of fang",
+   "label": "18:09"
+  },
+  {
+   "start": 1096.799,
+   "dur": 8.88,
+   "text": "recruiters and engineers to land an incredible job in tech guaranteed, click the top link in the description and submit an application to join us. Yeah, I do find this interesting because um",
+   "label": "18:16"
+  },
+  {
+   "start": 1105.679,
+   "dur": 8.721,
+   "text": "for context, I grew up in Iowa, which is like a small Midwestern countryside state in the US, right? And in this school, it was like 95% white. There",
+   "label": "18:25"
+  },
+  {
+   "start": 1114.4,
+   "dur": 8.32,
+   "text": "were almost no Asians. There was definitely no math olympiad, that's for sure. Um and then later, I ended up going to university. He did a couple of summer camps where these kids from New",
+   "label": "18:34"
+  },
+  {
+   "start": 1122.72,
+   "dur": 7.44,
+   "text": "York, California, the Bay Area, New Jersey, Texas, etc. And you know, funny enough, all these kids had done Math Olympia. They were all kind of like",
+   "label": "18:42"
+  },
+  {
+   "start": 1130.16,
+   "dur": 7.44,
+   "text": "super cracked. Later on, they all went to Ivy League schools and all are in quant now. And being in a city like New York, it's funny. Every day I run into",
+   "label": "18:50"
+  },
+  {
+   "start": 1137.6,
+   "dur": 8.4,
+   "text": "people who went to Ivy League schools like Princeton, Harvard, every sing almost every person I know has at least broken into like a top finance company,",
+   "label": "18:57"
+  },
+  {
+   "start": 1146.0,
+   "dur": 8.559,
+   "text": "went to an Ivy League school, broke into some whatever like prestigious thing like there's someone someone has done one of those things, right? And what's interesting is they're all kind of just",
+   "label": "19:06"
+  },
+  {
+   "start": 1154.559,
+   "dur": 7.281,
+   "text": "normal people, right? And you actually wouldn't know like I I have multiple friends like who went to MIT for undergrad and I only found out like",
+   "label": "19:14"
+  },
+  {
+   "start": 1161.84,
+   "dur": 7.44,
+   "text": "maybe a month in to the friendship but maybe I'll check their LinkedIn just to connect. I'm like oh what the [ __ ] this this guy went to MIT like they don't",
+   "label": "19:21"
+  },
+  {
+   "start": 1169.28,
+   "dur": 9.04,
+   "text": "they don't wear it on and if they do wear it it's kind of annoying right but they don't they don't advertise it. You kind of realize that these people are actually all normal people. So have you had any experiences like that as well?",
+   "label": "19:29"
+  },
+  {
+   "start": 1178.32,
+   "dur": 11.76,
+   "text": "No, definitely. It's like sometimes you speak to people and you're like, \"Man, these guys are sort of stupid.\" And then you look them up on LinkedIn and they went to MIT or Harvard and man, these schools accept such people. It's crazy.",
+   "label": "19:38"
+  },
+  {
+   "start": 1190.08,
+   "dur": 6.8,
+   "text": "So, let's talk about um your university experience. So, where did you eventually end up going to university and then what was that like?",
+   "label": "19:50"
+  },
+  {
+   "start": 1196.88,
+   "dur": 7.44,
+   "text": "So, I did my bachelor's in Germany in a town called M which is famous for being Albert Einstein's birthplace and then I",
+   "label": "19:56"
+  },
+  {
+   "start": 1204.32,
+   "dur": 8.8,
+   "text": "did my master's studies in ETHZ. So I followed the path of Einstein. Nice. Oh, did he also do that? Yeah, he actually also studied in ETH.",
+   "label": "20:04"
+  },
+  {
+   "start": 1213.12,
+   "dur": 5.679,
+   "text": "Oh, really? Yeah. Wow. Was that intentional or like No, no, it wasn't accident. [laughter] It wasn't.",
+   "label": "20:13"
+  },
+  {
+   "start": 1218.799,
+   "dur": 7.921,
+   "text": "Yeah. Actually, this is kind of interesting. I feel like completely side note, like I mean Germany produced Einstein, but like why is Germany not on",
+   "label": "20:18"
+  },
+  {
+   "start": 1226.72,
+   "dur": 7.76,
+   "text": "top right now in terms of like science and math? Like do you have any theories about that? [laughter] I have a lot of hypothesis. They are",
+   "label": "20:26"
+  },
+  {
+   "start": 1234.48,
+   "dur": 8.559,
+   "text": "probably not politically correct. uh some shenanigans in the 1940s, something like that. [laughter] Something might have happened then.",
+   "label": "20:34"
+  },
+  {
+   "start": 1243.039,
+   "dur": 8.321,
+   "text": "Oh, yeah. Cool. So, you didn't end up going to a target school. You never really did any quant internships and you'd never heard about leak code. So, tell me about how you eventually broke",
+   "label": "20:43"
+  },
+  {
+   "start": 1251.36,
+   "dur": 2.48,
+   "text": "into quant and what it took to to break it in.",
+   "label": "20:51"
+  },
+  {
+   "start": 1253.84,
+   "dur": 6.719,
+   "text": "Yeah, it's crazy. Like, I knew I was going to do something in finance and I always thought I would just do investment banking because that was the",
+   "label": "20:53"
+  },
+  {
+   "start": 1260.559,
+   "dur": 7.761,
+   "text": "only trading related financial job I knew of. Um, and then I went to Zurich and I met one single person there that",
+   "label": "21:00"
+  },
+  {
+   "start": 1268.32,
+   "dur": 6.96,
+   "text": "just was totally into algorithmic trading and we became really good friends and he would tell me stuff like",
+   "label": "21:08"
+  },
+  {
+   "start": 1275.28,
+   "dur": 8.0,
+   "text": "and giving me small hints such as oh you should practice your coding a little bit more and I was super insulted like my coding is fine. What do you want? And he",
+   "label": "21:15"
+  },
+  {
+   "start": 1283.28,
+   "dur": 8.639,
+   "text": "would tell me like yeah maybe you should do some big tech internships and I was like no I don't want to become a software engineer. Why should I even apply to Google? It's totally not what I",
+   "label": "21:23"
+  },
+  {
+   "start": 1291.919,
+   "dur": 7.76,
+   "text": "want to do. And essentially I ended up being in the last year of masters thinking about jobs and thinking that okay maybe I could try to apply it to",
+   "label": "21:31"
+  },
+  {
+   "start": 1299.679,
+   "dur": 8.961,
+   "text": "algorithmic trading. It it doesn't sound that bad on paper. This guy had a lot of good stuff to tell me. So I did I did apply um I had no idea what what these",
+   "label": "21:39"
+  },
+  {
+   "start": 1308.64,
+   "dur": 6.88,
+   "text": "brain teasers were. Like I think the first interview I had, they were asking me this classic brain teaser questions",
+   "label": "21:48"
+  },
+  {
+   "start": 1315.52,
+   "dur": 7.44,
+   "text": "about lions and sheep on an island and like you know if they always ate one sheep or otherwise ate each other like",
+   "label": "21:55"
+  },
+  {
+   "start": 1322.96,
+   "dur": 8.719,
+   "text": "how many lions would there be? And it confused the [ __ ] out of me. I was like what the [ __ ] is this thing? Same with le code. Like I had never done any leak",
+   "label": "22:02"
+  },
+  {
+   "start": 1331.679,
+   "dur": 6.961,
+   "text": "code until last year of master. didn't know like I sort of knew the concepts theoretically but I hadn't implemented",
+   "label": "22:11"
+  },
+  {
+   "start": 1338.64,
+   "dur": 6.64,
+   "text": "them in the leak code format was completely lost in the initial interviews. Yeah, that was really funny in hindsight.",
+   "label": "22:18"
+  },
+  {
+   "start": 1345.28,
+   "dur": 2.879,
+   "text": "Why were you drawn to algorithmic trading in the first place?",
+   "label": "22:25"
+  },
+  {
+   "start": 1348.159,
+   "dur": 8.801,
+   "text": "I just really liked trading and I thought the only traders that existed were in investment banking and I had done uh I went to some German banks for",
+   "label": "22:28"
+  },
+  {
+   "start": 1356.96,
+   "dur": 8.0,
+   "text": "internships and like none of that was was cool or interesting. And so this this friend of mine kept telling me like hey but there are people out there doing",
+   "label": "22:36"
+  },
+  {
+   "start": 1364.96,
+   "dur": 7.599,
+   "text": "cool trading they work in these firms but you need to do this and that. So I thought okay I lose nothing if I try to apply there. I did lose something which",
+   "label": "22:44"
+  },
+  {
+   "start": 1372.559,
+   "dur": 7.921,
+   "text": "was a part of sanity during these interviews but still before quant you tried basically every corner of finance right like consulting",
+   "label": "22:52"
+  },
+  {
+   "start": 1380.48,
+   "dur": 3.28,
+   "text": "insurance banking etc. What were all of those experiences like?",
+   "label": "23:00"
+  },
+  {
+   "start": 1383.76,
+   "dur": 8.64,
+   "text": "Extremely boring to be honest. Like it wasn't clear to me at least when I was a student um that most of the big corporations are incredibly boring. Uh",
+   "label": "23:03"
+  },
+  {
+   "start": 1392.4,
+   "dur": 8.32,
+   "text": "not intellectually challenging. Um it wasn't clear to me at all why they were hiring mathematics graduates cuz you you didn't need any of the skills you were",
+   "label": "23:12"
+  },
+  {
+   "start": 1400.72,
+   "dur": 3.76,
+   "text": "learning at uni. Um so it was all extremely disappointing.",
+   "label": "23:20"
+  },
+  {
+   "start": 1404.48,
+   "dur": 8.64,
+   "text": "What kind of person is a good fit for quant versus not a good fit for quant? I think you have to be willing to do intellectually challenging tasks all the",
+   "label": "23:24"
+  },
+  {
+   "start": 1413.12,
+   "dur": 9.52,
+   "text": "time. Like if you just want to have a chill job where after after 5:00 PM you can go home and forget about it, then that's probably not the right industry for you.",
+   "label": "23:33"
+  },
+  {
+   "start": 1422.64,
+   "dur": 5.919,
+   "text": "Let's talk about your interview experience breaking into quant. How many quant interviews do you think you did in total when you recruited?",
+   "label": "23:42"
+  },
+  {
+   "start": 1428.559,
+   "dur": 8.24,
+   "text": "I think I did loads. Like every firm has like close to 10 interviews and I spoke to four five or six firms in total. So",
+   "label": "23:48"
+  },
+  {
+   "start": 1436.799,
+   "dur": 3.921,
+   "text": "you did maybe 40 to 50 interviews in total. Yeah, definitely.",
+   "label": "23:56"
+  },
+  {
+   "start": 1440.72,
+   "dur": 3.839,
+   "text": "Could you actually name some of the companies you interviewed at in the quant industry?",
+   "label": "24:00"
+  },
+  {
+   "start": 1444.559,
+   "dur": 8.161,
+   "text": "Yeah, I mean obviously I interviewed with the firm I I ended up going to G research and also interviewed with both Dutch firms, interviewed with uh some",
+   "label": "24:04"
+  },
+  {
+   "start": 1452.72,
+   "dur": 8.559,
+   "text": "American market makers. Yeah, interviewed at Optur IMC, Citadel, Virtue Financial. Not Jane Street though, funny enough.",
+   "label": "24:12"
+  },
+  {
+   "start": 1461.279,
+   "dur": 7.76,
+   "text": "Why not Jane Street? I think I failed the initial like online assessment and then they just never like wanted to talk to me ever again. They probably have",
+   "label": "24:21"
+  },
+  {
+   "start": 1469.039,
+   "dur": 6.88,
+   "text": "some form of blacklist. [laughter] How many quant interviews do you think you did in total? 40 to 50 interviews in total.",
+   "label": "24:29"
+  },
+  {
+   "start": 1475.919,
+   "dur": 8.88,
+   "text": "So what were all of those interviews like? I mean you interviewed at every bigname quant company like what are the kinds of interviews that you get when you interview for a role at one of those companies.",
+   "label": "24:35"
+  },
+  {
+   "start": 1484.799,
+   "dur": 8.641,
+   "text": "So back then it was a lot of brain teasers and stats questions. Some of the firms I think Optiver and IMC had those games in the beginning where they were",
+   "label": "24:44"
+  },
+  {
+   "start": 1493.44,
+   "dur": 7.599,
+   "text": "testing like it was almost like IQ tests or game questions like which is the next pattern coming after that and then a",
+   "label": "24:53"
+  },
+  {
+   "start": 1501.039,
+   "dur": 8.561,
+   "text": "bunch of stuff about any research that you did if any. So this usually was related to your Caesar's work or semisure projects and then depending on",
+   "label": "25:01"
+  },
+  {
+   "start": 1509.6,
+   "dur": 8.72,
+   "text": "the company it could also be like uh live coding or some sort of take-home assessment. Why do quan companies ask brain teasers?",
+   "label": "25:09"
+  },
+  {
+   "start": 1518.32,
+   "dur": 7.52,
+   "text": "I don't get it either. I don't think I ever got a good answer for that question and it's probably just some form of filter initially. Brain teasers tend to",
+   "label": "25:18"
+  },
+  {
+   "start": 1525.84,
+   "dur": 8.48,
+   "text": "be asked in the first few rounds. So maybe it's an HR call or a really young like new joiner person doing the first filter rounds.",
+   "label": "25:25"
+  },
+  {
+   "start": 1534.32,
+   "dur": 8.479,
+   "text": "How do you prepare for brain teasers in a quant interview setting? So I think there is like a finite set of brain teasers that get asked and they are",
+   "label": "25:34"
+  },
+  {
+   "start": 1542.799,
+   "dur": 6.48,
+   "text": "probably very easily found like online or in in some famous green colored books.",
+   "label": "25:42"
+  },
+  {
+   "start": 1549.279,
+   "dur": 7.921,
+   "text": "M is there a is there a certain thing or mindset or just what are they looking for with the brain teasers? Like when",
+   "label": "25:49"
+  },
+  {
+   "start": 1557.2,
+   "dur": 7.599,
+   "text": "they ask you a brain teaser and they're watching how you react or answer that question, what are they looking for? I think how well you communicate and how",
+   "label": "25:57"
+  },
+  {
+   "start": 1564.799,
+   "dur": 8.0,
+   "text": "well you can explain like what are the assumptions behind your calculation. You have to walk them through your calculation very often. Um it's quite",
+   "label": "26:04"
+  },
+  {
+   "start": 1572.799,
+   "dur": 8.641,
+   "text": "hard to like walk people through virtually like through multiple calculation steps. So you have to be clear about the way you communicate um",
+   "label": "26:12"
+  },
+  {
+   "start": 1581.44,
+   "dur": 8.4,
+   "text": "like not make mistakes or not make too many mistakes. Yeah. Just be clear and complete about everything you're thinking. Um share your thought process",
+   "label": "26:21"
+  },
+  {
+   "start": 1589.84,
+   "dur": 10.319,
+   "text": "with them. Be communicative. My gut says that they're kind of looking for like how rigorously you think. Meaning like if the way you reason through a brain teaser is almost like a proof, right?",
+   "label": "26:29"
+  },
+  {
+   "start": 1600.159,
+   "dur": 8.64,
+   "text": "Like you like really dive in and you like like you said you like look at multiple assumptions like you like try to come up with some sort of like",
+   "label": "26:40"
+  },
+  {
+   "start": 1608.799,
+   "dur": 8.721,
+   "text": "mathematical way to like come to the answer versus I'm sure like really filters people out because I'm sure there are some people who just throw out a number like with no level of thought",
+   "label": "26:48"
+  },
+  {
+   "start": 1617.52,
+   "dur": 7.36,
+   "text": "or you know thinking whatsoever. Is that something that you've noticed? Yeah, that's probably true. And it's like usually the brain teaser is not a",
+   "label": "26:57"
+  },
+  {
+   "start": 1624.88,
+   "dur": 4.56,
+   "text": "complex mathematical problem, but it's just packaged in a really weird format.",
+   "label": "27:04"
+  },
+  {
+   "start": 1629.44,
+   "dur": 9.119,
+   "text": "So you have to like break down the format and understand what is the underlying problem. And that's probably another skill that I forgot to mention, which is just like how to turn a messy",
+   "label": "27:09"
+  },
+  {
+   "start": 1638.559,
+   "dur": 3.921,
+   "text": "real world problem into something clean and abstract that you can actually solve for.",
+   "label": "27:18"
+  },
+  {
+   "start": 1642.48,
+   "dur": 4.88,
+   "text": "What are some other kinds of interviews these companies have asked you across your 40 to 50 rounds?",
+   "label": "27:22"
+  },
+  {
+   "start": 1647.36,
+   "dur": 8.72,
+   "text": "So definitely a lot of lead code questions. They would range from sort of classic lead code saying that were one to one to be found on lead code and I",
+   "label": "27:27"
+  },
+  {
+   "start": 1656.08,
+   "dur": 7.199,
+   "text": "think the hardest coding question I got was implement an exchange with order matching in 1 hour and needless to say I",
+   "label": "27:36"
+  },
+  {
+   "start": 1663.279,
+   "dur": 7.28,
+   "text": "feel that I feel that but that was pretty pretty tough. So there were some real real life like real interview",
+   "label": "27:43"
+  },
+  {
+   "start": 1670.559,
+   "dur": 7.201,
+   "text": "coding questions as well and then other than leak code other than brain teasers other than standard behavioral was there anything else?",
+   "label": "27:50"
+  },
+  {
+   "start": 1677.76,
+   "dur": 1.76,
+   "text": "Yeah, definitely like stats questions.",
+   "label": "27:57"
+  },
+  {
+   "start": 1679.52,
+   "dur": 7.519,
+   "text": "Um, so these would or used to be very similar to the questions you would have in calculus one or stocastics one. I do",
+   "label": "27:59"
+  },
+  {
+   "start": 1687.039,
+   "dur": 8.721,
+   "text": "think none of the content ever goes beyond bachelor level undergrad level course material. So it's not like you would be asked to solve stocastic",
+   "label": "28:07"
+  },
+  {
+   "start": 1695.76,
+   "dur": 8.799,
+   "text": "calculus unless you had happened to tell them you were doing a PhD in that. But otherwise it was really like basic calculus, basic probability theory.",
+   "label": "28:15"
+  },
+  {
+   "start": 1704.559,
+   "dur": 6.161,
+   "text": "How did you actually prepare for those interviews? I just redid those homework sheets we had from those courses.",
+   "label": "28:24"
+  },
+  {
+   "start": 1710.72,
+   "dur": 3.199,
+   "text": "How many hours of preparation did you put in across the recruiting season?",
+   "label": "28:30"
+  },
+  {
+   "start": 1713.919,
+   "dur": 9.601,
+   "text": "Oh, probably way too much. Like I probably started a month before and then I would like do these questions, work through different courses and then try to do it twice.",
+   "label": "28:33"
+  },
+  {
+   "start": 1723.52,
+   "dur": 2.48,
+   "text": "Looking back, was there a more efficient way to prepare?",
+   "label": "28:43"
+  },
+  {
+   "start": 1726.0,
+   "dur": 7.52,
+   "text": "Oh yeah, definitely. like I was way too anxious and nervous about these interviews and it wasn't clear to me that you know the content doesn't go",
+   "label": "28:46"
+  },
+  {
+   "start": 1733.52,
+   "dur": 8.56,
+   "text": "beyond undergrad or that all these questions had sort of a simple core problem and I would panic super much",
+   "label": "28:53"
+  },
+  {
+   "start": 1742.08,
+   "dur": 6.88,
+   "text": "about weird formulations of the phrasing and whether I would get every detail right. So definitely like being way too",
+   "label": "29:02"
+  },
+  {
+   "start": 1748.96,
+   "dur": 4.56,
+   "text": "anxious made me overprepare or overwork at least massively.",
+   "label": "29:08"
+  },
+  {
+   "start": 1753.52,
+   "dur": 8.32,
+   "text": "Did you have friends who were preparing and interviewing as well around the same time? Yeah, I had some friends like among those the one that was in my degree and told me about the field.",
+   "label": "29:13"
+  },
+  {
+   "start": 1761.84,
+   "dur": 0.48,
+   "text": "Yeah.",
+   "label": "29:21"
+  },
+  {
+   "start": 1762.32,
+   "dur": 3.68,
+   "text": "Did you prepare with them or was this more of like a solo effort?",
+   "label": "29:22"
+  },
+  {
+   "start": 1766.0,
+   "dur": 7.84,
+   "text": "I sometimes prepared with them but it was mainly solo. It's sort of distracting to like if you have to solve a question and then somebody else keeps",
+   "label": "29:26"
+  },
+  {
+   "start": 1773.84,
+   "dur": 8.559,
+   "text": "talking to you and also we were on very different levels like that guy had gone through successful interviews already had done internships already and he was",
+   "label": "29:33"
+  },
+  {
+   "start": 1782.399,
+   "dur": 5.121,
+   "text": "solving lead code hard and I was struggling with lead code medium. So, there were quite some differences here.",
+   "label": "29:42"
+  },
+  {
+   "start": 1787.52,
+   "dur": 7.84,
+   "text": "Across those 40 or 50 interviews, what was the worst interview you went through and what was the best interview you went through performance-wise?",
+   "label": "29:47"
+  },
+  {
+   "start": 1795.36,
+   "dur": 4.559,
+   "text": "I think the worst one was definitely the write the code for a working exchange.",
+   "label": "29:55"
+  },
+  {
+   "start": 1799.919,
+   "dur": 6.321,
+   "text": "That was so bad. I think I just spent the first 15 minutes being like, \"Oh my god, I have no idea what I'm doing.",
+   "label": "29:59"
+  },
+  {
+   "start": 1806.24,
+   "dur": 7.2,
+   "text": "Like, I don't even know what I should do, even if I had 5 hours of time.\" Um, that was pretty pretty bad.",
+   "label": "30:06"
+  },
+  {
+   "start": 1813.44,
+   "dur": 7.28,
+   "text": "And then some other like stats questions went went much better like probability questions and stuff where I knew what to",
+   "label": "30:13"
+  },
+  {
+   "start": 1820.72,
+   "dur": 4.64,
+   "text": "do where I uh could sort of clearly write down the steps and solve it.",
+   "label": "30:20"
+  },
+  {
+   "start": 1825.36,
+   "dur": 7.199,
+   "text": "What do you think your pass rate was on the interviews? So across those 40 or 50 interviews, how many do you think you successfully passed?",
+   "label": "30:25"
+  },
+  {
+   "start": 1832.559,
+   "dur": 7.84,
+   "text": "So I usually get quite far in the rounds. So more than 60% pass rate like just based on the fact that I would get",
+   "label": "30:32"
+  },
+  {
+   "start": 1840.399,
+   "dur": 4.721,
+   "text": "to the final rounds across these different firms and then fail at some point I guess.",
+   "label": "30:40"
+  },
+  {
+   "start": 1845.12,
+   "dur": 5.919,
+   "text": "Yeah. And then I guess how many final rounds did you have? I had three final rounds. And then how many turn into offers? Two.",
+   "label": "30:45"
+  },
+  {
+   "start": 1851.039,
+   "dur": 3.36,
+   "text": "Oh wow. Okay. So what were the three final rounds? What were the two offers?",
+   "label": "30:51"
+  },
+  {
+   "start": 1854.399,
+   "dur": 7.921,
+   "text": "So I had final rounds at G Research. I had um at VU and I had them at IMC. And IMC did not turn into an offer. So why",
+   "label": "30:54"
+  },
+  {
+   "start": 1862.32,
+   "dur": 2.959,
+   "text": "did you end up picking the firm you went with across those two opportunities?",
+   "label": "31:02"
+  },
+  {
+   "start": 1865.279,
+   "dur": 6.64,
+   "text": "Well, see the two firms like Virtue and GR are very different in what they do and how they do it. So GR is way more",
+   "label": "31:05"
+  },
+  {
+   "start": 1871.919,
+   "dur": 8.721,
+   "text": "academic. Um it's focused on alpha research whereas virtue was more market focused on speed also very different",
+   "label": "31:11"
+  },
+  {
+   "start": 1880.64,
+   "dur": 7.759,
+   "text": "cultures like virtue was was not was not academic at all and at the time I I thought academic environments would be nicer.",
+   "label": "31:20"
+  },
+  {
+   "start": 1888.399,
+   "dur": 3.681,
+   "text": "So you have multiple offers in quant. How much do quants make these days?",
+   "label": "31:28"
+  },
+  {
+   "start": 1892.08,
+   "dur": 6.079,
+   "text": "So I think there is a range like for sure new grads will get $500 to a million dollars these days.",
+   "label": "31:32"
+  },
+  {
+   "start": 1898.159,
+   "dur": 6.4,
+   "text": "So there are new grads out there who are making a million plus per year at 22 and definitely. Yeah. Wow.",
+   "label": "31:38"
+  },
+  {
+   "start": 1904.559,
+   "dur": 10.24,
+   "text": "Could you kind of break down how the salary changes across firm and across a role? Like what are the higher paying roles and firms versus the lower paying roles and firms relatively in quant?",
+   "label": "31:44"
+  },
+  {
+   "start": 1914.799,
+   "dur": 7.521,
+   "text": "Well, I think it's important to think about how the total compensation is made up of. So, initially in the first year,",
+   "label": "31:54"
+  },
+  {
+   "start": 1922.32,
+   "dur": 7.44,
+   "text": "you would have um you would have base, you have you would have a guaranteed bonus and a sign on bonus. And obviously, the sign on bonus is is only",
+   "label": "32:02"
+  },
+  {
+   "start": 1929.76,
+   "dur": 7.44,
+   "text": "one time for for the first joining a year and then afterwards it's really all about profit sharing. um whether you are",
+   "label": "32:09"
+  },
+  {
+   "start": 1937.2,
+   "dur": 7.199,
+   "text": "directly linked to P&L, whether you are uh how much you are generating and then the percentage cut of what you generate.",
+   "label": "32:17"
+  },
+  {
+   "start": 1944.399,
+   "dur": 4.801,
+   "text": "Why do quant firms pay so much compared to other companies or industries like big tech?",
+   "label": "32:24"
+  },
+  {
+   "start": 1949.2,
+   "dur": 7.199,
+   "text": "Oh, I think the per head profit generated is just way higher in quant industry. Like these firms are super small in the grand scheme of things.",
+   "label": "32:29"
+  },
+  {
+   "start": 1956.399,
+   "dur": 8.4,
+   "text": "Like I think GR and HRT are probably around 1,000 people. um a small percentage of which are researchers,",
+   "label": "32:36"
+  },
+  {
+   "start": 1964.799,
+   "dur": 7.041,
+   "text": "actual quans. And the profit numbers for these firms are just insane. I think I saw a statistic somewhere that said",
+   "label": "32:44"
+  },
+  {
+   "start": 1971.84,
+   "dur": 4.079,
+   "text": "across well performing quan firms, the per head profit is eight figures.",
+   "label": "32:51"
+  },
+  {
+   "start": 1975.919,
+   "dur": 7.281,
+   "text": "Wow. I also think Jane Street made like $40 billion or something. 40 million. 40 billion. No way.",
+   "label": "32:55"
+  },
+  {
+   "start": 1983.2,
+   "dur": 2.079,
+   "text": "Yeah. Let me fact check myself.",
+   "label": "33:03"
+  },
+  {
+   "start": 1985.279,
+   "dur": 4.721,
+   "text": "No, it actually 40 billion is probably true. Yeah. Yeah. Oh, let's see. Jane Street. Yes.",
+   "label": "33:05"
+  },
+  {
+   "start": 1990.0,
+   "dur": 4.96,
+   "text": "Jane Tree generated a record 39 billion in net trading revenue in 2025.",
+   "label": "33:10"
+  },
+  {
+   "start": 1994.96,
+   "dur": 5.92,
+   "text": "Holy [ __ ] [laughter] How does that make you feel? That's a crazy amount of number.",
+   "label": "33:14"
+  },
+  {
+   "start": 2000.88,
+   "dur": 2.799,
+   "text": "Clearly, I should have done better for my Jane Street interview.",
+   "label": "33:20"
+  },
+  {
+   "start": 2003.679,
+   "dur": 7.441,
+   "text": "What was your specific role? So, you worked at G Research. What was the title of the role? Was it trading dev research? What was the role?",
+   "label": "33:23"
+  },
+  {
+   "start": 2011.12,
+   "dur": 7.84,
+   "text": "My title was quan analyst. So, I was uh inside research and I worked across different teams. Um first I worked uh in",
+   "label": "33:31"
+  },
+  {
+   "start": 2018.96,
+   "dur": 5.36,
+   "text": "monetization and later in alpha research. Can you explain the differences between dev trading and research in quant?",
+   "label": "33:38"
+  },
+  {
+   "start": 2024.32,
+   "dur": 6.719,
+   "text": "So the researcher is the is the nerdy guy that sits there and produces like signals, produces models, fits models.",
+   "label": "33:44"
+  },
+  {
+   "start": 2031.039,
+   "dur": 8.961,
+   "text": "Um the dev is usually a supporting role which I don't agree with to be fair but it seems to be the standard across the firms where uh sort of they would be",
+   "label": "33:51"
+  },
+  {
+   "start": 2040.0,
+   "dur": 7.6,
+   "text": "responsible for keeping the production pipeline, the modeling pipeline intact and the trader is ultimately the one who would monitor the strategies.",
+   "label": "34:00"
+  },
+  {
+   "start": 2047.6,
+   "dur": 3.2,
+   "text": "What was it like working in your first quan role? could you give me a day in the life?",
+   "label": "34:07"
+  },
+  {
+   "start": 2050.8,
+   "dur": 8.16,
+   "text": "So, it was very academic. Um, so my my gut feeling from the interviews was correct. You would come in, there would be like it's always a lot of data. There",
+   "label": "34:10"
+  },
+  {
+   "start": 2058.96,
+   "dur": 7.52,
+   "text": "was some sort of problem. You'd had to do a lot of analysis and research understanding the data trying to solve your problem. The problem could be",
+   "label": "34:18"
+  },
+  {
+   "start": 2066.48,
+   "dur": 6.72,
+   "text": "anything from especially in my first uh in my first team it could be anything from oh the P&L didn't behave as",
+   "label": "34:26"
+  },
+  {
+   "start": 2073.2,
+   "dur": 7.439,
+   "text": "expected or this term looks sort of weird or we have an idea to research this this thing and this new thing could",
+   "label": "34:33"
+  },
+  {
+   "start": 2080.639,
+   "dur": 7.44,
+   "text": "be making a lot of money so you should have a think on how you would approach it very open-ended questions usually did you make a lot of friends working at that company",
+   "label": "34:40"
+  },
+  {
+   "start": 2088.079,
+   "dur": 8.32,
+   "text": "I think so like I mean I am in touch with a lot of people and like most people there were young graduates. So",
+   "label": "34:48"
+  },
+  {
+   "start": 2096.399,
+   "dur": 7.521,
+   "text": "people were of a similar age, had studied similar subjects, had a similar sense of humor. So it it was quite easy to find friends.",
+   "label": "34:56"
+  },
+  {
+   "start": 2103.92,
+   "dur": 3.239,
+   "text": "On a scale of DGEN to autistic,",
+   "label": "35:03"
+  },
+  {
+   "start": 2107.159,
+   "dur": 1.561,
+   "text": "[laughter]",
+   "label": "35:07"
+  },
+  {
+   "start": 2108.72,
+   "dur": 4.24,
+   "text": "where did your firm fall? Full autistic. No question.",
+   "label": "35:08"
+  },
+  {
+   "start": 2112.96,
+   "dur": 6.32,
+   "text": "So what was it like working with a firm that was low-key autistic? It wasn't even low-key autistic. It was more autistic.",
+   "label": "35:12"
+  },
+  {
+   "start": 2119.28,
+   "dur": 8.319,
+   "text": "It was just pure autism. [laughter] No, it was pretty funny. Like it was 99% male, fully autistic as I said. And",
+   "label": "35:19"
+  },
+  {
+   "start": 2127.599,
+   "dur": 7.921,
+   "text": "there would be funny scenarios where I would speak to someone and they would answer me but not look at me and instead they would be looking at the wall beside",
+   "label": "35:27"
+  },
+  {
+   "start": 2135.52,
+   "dur": 8.96,
+   "text": "me and answering the wall which was very weird but you got used to it and I don't think they meant it in a bad way. It was just just how they were operating.",
+   "label": "35:35"
+  },
+  {
+   "start": 2144.48,
+   "dur": 3.92,
+   "text": "So what's the most amount of money you've ever heard of someone making in quant?",
+   "label": "35:44"
+  },
+  {
+   "start": 2148.4,
+   "dur": 4.24,
+   "text": "Definitely multiple millions. like more than 5 million.",
+   "label": "35:48"
+  },
+  {
+   "start": 2152.64,
+   "dur": 4.24,
+   "text": "At what position in their career? Like super advanced or like within the first few years?",
+   "label": "35:52"
+  },
+  {
+   "start": 2156.88,
+   "dur": 2.88,
+   "text": "Like less than less than 10 years of tenure. Wow.",
+   "label": "35:56"
+  },
+  {
+   "start": 2159.76,
+   "dur": 8.0,
+   "text": "Yeah. So if you if you make a lot of alpha and you are in a good firm with a good P&L cut then yeah there is a lot of upside.",
+   "label": "35:59"
+  },
+  {
+   "start": 2167.76,
+   "dur": 8.88,
+   "text": "What is the quant career trajectory like? Like I feel like more people know about the early career side but what does it what goes down in quant later career as you ascend?",
+   "label": "36:07"
+  },
+  {
+   "start": 2176.64,
+   "dur": 2.4,
+   "text": "I think it has changed a lot over time.",
+   "label": "36:16"
+  },
+  {
+   "start": 2179.04,
+   "dur": 8.319,
+   "text": "So if you had joined before co then I think you were automatically promoted to team manager over over co and the hiring",
+   "label": "36:19"
+  },
+  {
+   "start": 2187.359,
+   "dur": 7.76,
+   "text": "uh frenzy. I think for those of us that joined later it has become very unclear what what is the way forward because the",
+   "label": "36:27"
+  },
+  {
+   "start": 2195.119,
+   "dur": 8.081,
+   "text": "firms are now pretty mature. Not every firm is expanding um there are newly made team managers and so you you can't",
+   "label": "36:35"
+  },
+  {
+   "start": 2203.2,
+   "dur": 7.52,
+   "text": "really move upwards in a career ladder sense but of course you can still make more and more money. So it sort of depends on what you want.",
+   "label": "36:43"
+  },
+  {
+   "start": 2210.72,
+   "dur": 3.76,
+   "text": "How do the salaries vary for quant between London and New York?",
+   "label": "36:50"
+  },
+  {
+   "start": 2214.48,
+   "dur": 7.359,
+   "text": "Yeah, I think in London they they probably tend to be lower from what I hear. There are firms that are sort of competing with American firms and that",
+   "label": "36:54"
+  },
+  {
+   "start": 2221.839,
+   "dur": 7.121,
+   "text": "would pay similar. So GR was putting a special effort into that. There are firms that have global pay uh so where",
+   "label": "37:01"
+  },
+  {
+   "start": 2228.96,
+   "dur": 9.6,
+   "text": "they explicitly say we pay you the same no matter where you're located. But probably if you look at smaller European shops, they would tend to pay less than than the American counterparts.",
+   "label": "37:08"
+  },
+  {
+   "start": 2238.56,
+   "dur": 1.84,
+   "text": "Why is that the case? Why do they pay less?",
+   "label": "37:18"
+  },
+  {
+   "start": 2240.4,
+   "dur": 8.0,
+   "text": "It's probably a combination of in general salaries are lower in Europe. So you have this entire ecosystem where people don't earn as much and where it's",
+   "label": "37:20"
+  },
+  {
+   "start": 2248.4,
+   "dur": 8.4,
+   "text": "sort of frowned upon almost to earn too much and maybe their profits are also not not as big. Really quick, guys, I've personally worked with hundreds of",
+   "label": "37:28"
+  },
+  {
+   "start": 2256.8,
+   "dur": 8.319,
+   "text": "computer science students and software engineers to help them land incredible, high-paying jobs in tech over the past few years. And from that experience, I",
+   "label": "37:36"
+  },
+  {
+   "start": 2265.119,
+   "dur": 8.24,
+   "text": "put together a resource breaking down the top five lessons I learned throughout that process. We'll go through the biggest mistakes people make when trying to land a job or internship",
+   "label": "37:45"
+  },
+  {
+   "start": 2273.359,
+   "dur": 8.24,
+   "text": "in tech and everything you need to kickstart your software engineering career. It's available completely for free at ammanazer.com/7day",
+   "label": "37:53"
+  },
+  {
+   "start": 2281.599,
+   "dur": 5.52,
+   "text": "engineer or check the link in the description. You mentioned how it's frowned upon to earn a lot in Europe.",
+   "label": "38:01"
+  },
+  {
+   "start": 2287.119,
+   "dur": 3.361,
+   "text": "Did you ever experience that? Earning a lot in Europe.",
+   "label": "38:07"
+  },
+  {
+   "start": 2290.48,
+   "dur": 7.44,
+   "text": "Yeah, every day. Like look at the tax rates you have to pay in Europe. It's completely insane. Look at the politicians talking about tax as a",
+   "label": "38:10"
+  },
+  {
+   "start": 2297.92,
+   "dur": 7.84,
+   "text": "revenue as if it is something they have a right to and that they should work harder to get. It's just completely opposite of it. there in many countries,",
+   "label": "38:17"
+  },
+  {
+   "start": 2305.76,
+   "dur": 9.12,
+   "text": "especially in the UK, which I've noticed is you have this crab bucket mentality where you don't want others to do better than you. And so every source of higher",
+   "label": "38:25"
+  },
+  {
+   "start": 2314.88,
+   "dur": 2.32,
+   "text": "income is is essentially a source of jealousy.",
+   "label": "38:34"
+  },
+  {
+   "start": 2317.2,
+   "dur": 4.879,
+   "text": "What was it like making millions in total in your early 20s?",
+   "label": "38:37"
+  },
+  {
+   "start": 2322.079,
+   "dur": 8.801,
+   "text": "It's like very weird because you're all your friends are making this amount of money and you're very young. You don't have families to take care of and yet",
+   "label": "38:42"
+  },
+  {
+   "start": 2330.88,
+   "dur": 8.56,
+   "text": "you have like you seemingly never run out of money. people were renting insanely nice apartments, going to really nice holidays. Um, there were",
+   "label": "38:50"
+  },
+  {
+   "start": 2339.44,
+   "dur": 8.32,
+   "text": "people that came from more socially disadvantaged backgrounds and for them it was a it was a complete shock. Like you could really see in the way how",
+   "label": "38:59"
+  },
+  {
+   "start": 2347.76,
+   "dur": 7.04,
+   "text": "people were spending their money. You could see or you could deduce the social background of their of their parents which was pretty interesting.",
+   "label": "39:07"
+  },
+  {
+   "start": 2354.8,
+   "dur": 2.88,
+   "text": "Oh, interesting. So tell me more about that. What was that difference there?",
+   "label": "39:14"
+  },
+  {
+   "start": 2357.68,
+   "dur": 7.6,
+   "text": "Like there were people that would be saving every single penny despite earning literal millions. Um whereas others were just spending everything",
+   "label": "39:17"
+  },
+  {
+   "start": 2365.28,
+   "dur": 2.079,
+   "text": "because they were so used to having money.",
+   "label": "39:25"
+  },
+  {
+   "start": 2367.359,
+   "dur": 5.521,
+   "text": "Oh, interesting. So you feel like the people who made who grew up in wealth would just blow all their money or like a lot more.",
+   "label": "39:27"
+  },
+  {
+   "start": 2372.88,
+   "dur": 8.08,
+   "text": "Yeah. They were just like very open-handed with it. Like they they knew how to enjoy life. They were very comfortable enjoying life. Where did you fall on that spectrum?",
+   "label": "39:32"
+  },
+  {
+   "start": 2380.96,
+   "dur": 7.92,
+   "text": "Probably more towards enjoying life. I was I was not like I was nowhere [laughter] near the extreme though. What would you spend your money on? Like what was that like?",
+   "label": "39:40"
+  },
+  {
+   "start": 2388.88,
+   "dur": 7.84,
+   "text": "So I was living in London and I spent a lot on rent. I was living on the highest floor of a very tall building in Canary",
+   "label": "39:48"
+  },
+  {
+   "start": 2396.72,
+   "dur": 6.72,
+   "text": "Warf. So it was pretty cool and it was very expensive. Um going to the gym, going to restaurants. What was your rent?",
+   "label": "39:56"
+  },
+  {
+   "start": 2403.44,
+   "dur": 3.04,
+   "text": "It was 6.5K. Yeah.",
+   "label": "40:03"
+  },
+  {
+   "start": 2406.48,
+   "dur": 5.68,
+   "text": "Okay. Wow. You know what? That that is objectively very high, but in a city like New York. Fair enough.",
+   "label": "40:06"
+  },
+  {
+   "start": 2412.16,
+   "dur": 8.48,
+   "text": "The average, [laughter] you have your own bathroom. You're in a closet for 9K a month. Yeah. Did you have roommates or was just you?",
+   "label": "40:12"
+  },
+  {
+   "start": 2420.64,
+   "dur": 3.439,
+   "text": "No. No. No room. Just you? How many bedrooms in that? Two bedrooms.",
+   "label": "40:20"
+  },
+  {
+   "start": 2424.079,
+   "dur": 6.0,
+   "text": "Okay. That is kind of expensive. Two bed for 9K a month. USD. Is it 9K USD? 8 to 9K, right? USD.",
+   "label": "40:24"
+  },
+  {
+   "start": 2430.079,
+   "dur": 8.401,
+   "text": "Oh my god. Since when did the dollar become so cheap? Whoa. Fact [laughter] check. 8.7K. Oh my god. USD per said. Okay.",
+   "label": "40:30"
+  },
+  {
+   "start": 2438.48,
+   "dur": 1.2,
+   "text": "Wow. Wow.",
+   "label": "40:38"
+  },
+  {
+   "start": 2439.68,
+   "dur": 7.679,
+   "text": "Nice. Were most of your friends in quant making similar or did you also have friends across multiple socioeconomic and career backgrounds?",
+   "label": "40:39"
+  },
+  {
+   "start": 2447.359,
+   "dur": 2.401,
+   "text": "No, most of them were in quant or big tech.",
+   "label": "40:47"
+  },
+  {
+   "start": 2449.76,
+   "dur": 2.48,
+   "text": "So all of you guys are balling basically or what?",
+   "label": "40:49"
+  },
+  {
+   "start": 2452.24,
+   "dur": 1.52,
+   "text": "Balling meaning they have a lot of money.",
+   "label": "40:52"
+  },
+  {
+   "start": 2453.76,
+   "dur": 4.079,
+   "text": "A lot. [laughter] That's a American word I guess.",
+   "label": "40:53"
+  },
+  {
+   "start": 2457.839,
+   "dur": 3.201,
+   "text": "Yeah. I think they were above average above average incomes. Yeah.",
+   "label": "40:57"
+  },
+  {
+   "start": 2461.04,
+   "dur": 8.64,
+   "text": "Nice. Okay. Cool. So you were making literal millions living in this penthouse in Canary Wararf, you know, just enjoying your life, living the",
+   "label": "41:01"
+  },
+  {
+   "start": 2469.68,
+   "dur": 2.72,
+   "text": "dream, as they say. Why the hell did you leave Quant?",
+   "label": "41:09"
+  },
+  {
+   "start": 2472.4,
+   "dur": 7.12,
+   "text": "Well, it's like it is a dream for some people, but not not for all. And for me specifically, I just didn't enjoy how",
+   "label": "41:12"
+  },
+  {
+   "start": 2479.52,
+   "dur": 10.319,
+   "text": "siloed I was. It sort of depends on the firm, but I felt like I didn't really have the freedom to pursue all the ideas I had or get full ownership of my ideas.",
+   "label": "41:19"
+  },
+  {
+   "start": 2489.839,
+   "dur": 5.921,
+   "text": "And at the same time I I could just see AI was up and coming and I was sort of late to the quan party meaning I came",
+   "label": "41:29"
+  },
+  {
+   "start": 2495.76,
+   "dur": 8.24,
+   "text": "after co and I thought that with AI being a new technology that I understood and where I could see a useful future",
+   "label": "41:35"
+  },
+  {
+   "start": 2504.0,
+   "dur": 4.64,
+   "text": "for it's just much better to be involved there from the start and be be an early adopter.",
+   "label": "41:44"
+  },
+  {
+   "start": 2508.64,
+   "dur": 7.6,
+   "text": "Before we talk about what you did next and what you left for, what's the dark side of Quant that most people don't like to talk about? I think like you",
+   "label": "41:48"
+  },
+  {
+   "start": 2516.24,
+   "dur": 8.079,
+   "text": "it's very easy to become very comfortable there. Like you're you're earning well. It's not as stressful as as it could be. I see a lot of my",
+   "label": "41:56"
+  },
+  {
+   "start": 2524.319,
+   "dur": 7.04,
+   "text": "friends, they're sort of semi unhappy, but then they have these golden handcuffs. Um it's not that easy to find",
+   "label": "42:04"
+  },
+  {
+   "start": 2531.359,
+   "dur": 8.881,
+   "text": "a similarly paying role or with a similar intellectual level. So that they you you sort of almost become stuck in the industry.",
+   "label": "42:11"
+  },
+  {
+   "start": 2540.24,
+   "dur": 8.8,
+   "text": "Was it a tough decision to leave your job? Like how long did you contemplate that choice? So I spent half a year thinking about startupy things like in",
+   "label": "42:20"
+  },
+  {
+   "start": 2549.04,
+   "dur": 8.799,
+   "text": "to various extents. It was quite tough because nobody around me was doing it. I knew like one person that went and did their own startup. And they seemed to be",
+   "label": "42:29"
+  },
+  {
+   "start": 2557.839,
+   "dur": 7.361,
+   "text": "having fun. But the majority of people I knew were like, \"No, I'm going to stick to my job. Like I'm going to save up for the next mortgage, whatever.\" It was quite weird.",
+   "label": "42:37"
+  },
+  {
+   "start": 2565.2,
+   "dur": 8.879,
+   "text": "Was there a moment where you remember finally making that decision? Like a straw that broke the camel's back. You were like, \"I'm done. I'm definitely leaving Juan.",
+   "label": "42:45"
+  },
+  {
+   "start": 2574.079,
+   "dur": 8.641,
+   "text": "Yeah. So, my friend Anan who actually was a guest on your podcast as well, he was telling me how his startup life was and it just sounded really amazing to",
+   "label": "42:54"
+  },
+  {
+   "start": 2582.72,
+   "dur": 8.639,
+   "text": "me. And at the time when I left, he had already been doing his startup for slightly more than a year. So, I knew he wasn't just bullshitting me or, you",
+   "label": "43:02"
+  },
+  {
+   "start": 2591.359,
+   "dur": 7.841,
+   "text": "know, having the first few months of um honeymoon view. And it was it was just legit. And I I figured that I either do",
+   "label": "43:11"
+  },
+  {
+   "start": 2599.2,
+   "dur": 4.639,
+   "text": "it now or never. is I want to be an early adapter in a new technology. I just had to go this year.",
+   "label": "43:19"
+  },
+  {
+   "start": 2603.839,
+   "dur": 6.721,
+   "text": "Was part of the calculation in your head that you could always go back to quant if you needed to? Was that part of the decision or not? Really?",
+   "label": "43:23"
+  },
+  {
+   "start": 2610.56,
+   "dur": 7.759,
+   "text": "Probably. I was just so convinced and I still am so convinced that AI is the place to be now and it's just not quant anymore.",
+   "label": "43:30"
+  },
+  {
+   "start": 2618.319,
+   "dur": 5.441,
+   "text": "What did your parents say when you told them you're leaving your multi-million dollar quant career to pursue a dream?",
+   "label": "43:38"
+  },
+  {
+   "start": 2623.76,
+   "dur": 7.44,
+   "text": "Yeah, it was sort of complicated. They were like, \"Oh, but you're you're not being paid poorly. like you're not having that much stress right now. Why",
+   "label": "43:43"
+  },
+  {
+   "start": 2631.2,
+   "dur": 7.68,
+   "text": "wouldn't you stay a few more years, get your mortgage and whatever? And I was telling them that there was no way I was",
+   "label": "43:51"
+  },
+  {
+   "start": 2638.88,
+   "dur": 3.84,
+   "text": "going to miss out on the AI wave. And ultimately, they they accepted it.",
+   "label": "43:58"
+  },
+  {
+   "start": 2642.72,
+   "dur": 3.68,
+   "text": "So, let's talk about that AI wave. What what really enticed you about that?",
+   "label": "44:02"
+  },
+  {
+   "start": 2646.4,
+   "dur": 3.36,
+   "text": "Like, what was going through your head when you decided I have to leave Quant for AI?",
+   "label": "44:06"
+  },
+  {
+   "start": 2649.76,
+   "dur": 3.52,
+   "text": "It's really the fact that I could see how useful and powerful it was becoming.",
+   "label": "44:09"
+  },
+  {
+   "start": 2653.28,
+   "dur": 7.92,
+   "text": "Like we had started to use AI at work mainly for coding because they're still not very good at research. And I mean it",
+   "label": "44:13"
+  },
+  {
+   "start": 2661.2,
+   "dur": 8.72,
+   "text": "it could write better code than me. It could write it faster than me. It could do way more things than I could in in less amount of time. And it just seemed",
+   "label": "44:21"
+  },
+  {
+   "start": 2669.92,
+   "dur": 7.76,
+   "text": "so obvious that there would be more people working on this technology. It would become better at research and other areas where I still had an human",
+   "label": "44:29"
+  },
+  {
+   "start": 2677.68,
+   "dur": 8.24,
+   "text": "edge. Um, and it just didn't make sense to wait for the wait for the technology to to arrive while I was just sitting there and doing nothing.",
+   "label": "44:37"
+  },
+  {
+   "start": 2685.92,
+   "dur": 3.52,
+   "text": "Did you feel any kind of AI FOMO like fear of missing out?",
+   "label": "44:45"
+  },
+  {
+   "start": 2689.44,
+   "dur": 7.6,
+   "text": "Absolutely. No, definitely. I was feeling so much FOMO like I would read online about what people in the labs are doing. I would read like the newest",
+   "label": "44:49"
+  },
+  {
+   "start": 2697.04,
+   "dur": 7.52,
+   "text": "discoveries and it just all seemed super exciting and interesting. Whereas in Kwan, it was more like well, you were reading other people's papers. is you",
+   "label": "44:57"
+  },
+  {
+   "start": 2704.56,
+   "dur": 9.12,
+   "text": "were sort of tweaking the ideas to make it work for your data set and it just not is not the same as being on the frontier and trying out brand new things that nobody had done before.",
+   "label": "45:04"
+  },
+  {
+   "start": 2713.68,
+   "dur": 2.88,
+   "text": "Is there a brain drain from quant to AI right now?",
+   "label": "45:13"
+  },
+  {
+   "start": 2716.56,
+   "dur": 8.64,
+   "text": "I would definitely say so like I know a bunch of people that have left the quan space to go to AI. I know a bunch that are thinking about it and to make it",
+   "label": "45:16"
+  },
+  {
+   "start": 2725.2,
+   "dur": 7.36,
+   "text": "also very objective like I see quant firms rebranding their own job names to be member of technical staff which is",
+   "label": "45:25"
+  },
+  {
+   "start": 2732.56,
+   "dur": 7.519,
+   "text": "something traditionally only frontier labs have done and I mean I don't see the opposite like no frontier lab is calling their member of technical staffs",
+   "label": "45:32"
+  },
+  {
+   "start": 2740.079,
+   "dur": 6.881,
+   "text": "quant researchers because it is not an appealing title and similarly if you go to any of these AI conferences it's just",
+   "label": "45:40"
+  },
+  {
+   "start": 2746.96,
+   "dur": 9.04,
+   "text": "full of quant firms like fighting between each other to get the biggest booth to like have the most attractive like whatever merch or activities",
+   "label": "45:46"
+  },
+  {
+   "start": 2756.0,
+   "dur": 5.52,
+   "text": "whereas Frontier Labs wouldn't even bother to show up. It's like everybody knows who they are, how cool they are.",
+   "label": "45:56"
+  },
+  {
+   "start": 2761.52,
+   "dur": 2.16,
+   "text": "They don't have to do advertisement for themselves.",
+   "label": "46:01"
+  },
+  {
+   "start": 2763.68,
+   "dur": 7.439,
+   "text": "If all these quant firms are losing talent to AI, where's Quant going to be in the next 10 to 20 years? Maybe it's going to be fully automated.",
+   "label": "46:03"
+  },
+  {
+   "start": 2771.119,
+   "dur": 4.801,
+   "text": "Maybe Chad GPG can just do can just manage the portfolio of Ken Griffin.",
+   "label": "46:11"
+  },
+  {
+   "start": 2775.92,
+   "dur": 2.72,
+   "text": "Let's go. [laughter] Do you expect that to be the future?",
+   "label": "46:15"
+  },
+  {
+   "start": 2778.64,
+   "dur": 8.24,
+   "text": "Like is that a prediction you would make? I I do think there will be fewer fewer hires in Quant, but I I don't think it will be fully automated yet.",
+   "label": "46:18"
+  },
+  {
+   "start": 2786.88,
+   "dur": 2.959,
+   "text": "Like probably you would still have human overseers.",
+   "label": "46:26"
+  },
+  {
+   "start": 2789.839,
+   "dur": 6.48,
+   "text": "If someone is 20 years old right now and they're trying to decide between quant or AI, what would you tell them?",
+   "label": "46:29"
+  },
+  {
+   "start": 2796.319,
+   "dur": 7.76,
+   "text": "I would tell them to well obviously do whatever you're most interested in, but I think AI is now a superset of what you",
+   "label": "46:36"
+  },
+  {
+   "start": 2804.079,
+   "dur": 8.721,
+   "text": "could do in quant. So unless you have a very specific reason to hate part of what AI does, like I don't know, you",
+   "label": "46:44"
+  },
+  {
+   "start": 2812.8,
+   "dur": 9.36,
+   "text": "just hate AI alignment or whatever, then I don't think it makes sense to go to an industry where you can strictly do less than what you could do in another one.",
+   "label": "46:52"
+  },
+  {
+   "start": 2822.16,
+   "dur": 8.08,
+   "text": "I feel like one part of it is that quant may almost feel like it's more of a given nowadays. Meaning like there's more of an established career path or at",
+   "label": "47:02"
+  },
+  {
+   "start": 2830.24,
+   "dur": 9.839,
+   "text": "least I think there is in quant compared to AI, right? Like in quant you kind of the playbook is starting is basically out there now right you and a lot of people going into college know about it.",
+   "label": "47:10"
+  },
+  {
+   "start": 2840.079,
+   "dur": 8.721,
+   "text": "So there's videos like this, there's podcasts like this. There's somebody literally builds a road map. Do this, take these classes, do le code, read the green book, practice, and your",
+   "label": "47:20"
+  },
+  {
+   "start": 2848.8,
+   "dur": 8.08,
+   "text": "interviews and you probably will be able to break into quant in some capacity for good enough. Um, is there a road map like that for AI? Yeah, funny question. I don't think so.",
+   "label": "47:28"
+  },
+  {
+   "start": 2856.88,
+   "dur": 8.88,
+   "text": "And I think it's because the labs themselves don't know what is going to be the state of AI in in two weeks or two months. Um, so they hire for for",
+   "label": "47:36"
+  },
+  {
+   "start": 2865.76,
+   "dur": 8.8,
+   "text": "people who in general know about AI and have done some work there. uh but you see them every now and then pop up with random jobs like uh hiring biologists,",
+   "label": "47:45"
+  },
+  {
+   "start": 2874.56,
+   "dur": 7.84,
+   "text": "hiring legal people or investment bankers to help them make the make the LLM better in those fields. So I'm not",
+   "label": "47:54"
+  },
+  {
+   "start": 2882.4,
+   "dur": 7.28,
+   "text": "sure there is a good good way to break into it. Probably studying some fundamental stuff like mathematics is still going to be useful. So that's",
+   "label": "48:02"
+  },
+  {
+   "start": 2889.68,
+   "dur": 5.12,
+   "text": "probably why there is there is no fixed playbook out there because the labs themselves are changing so much.",
+   "label": "48:09"
+  },
+  {
+   "start": 2894.8,
+   "dur": 7.2,
+   "text": "How did you decide what flavor of AI you wanted to go into? There's a startup route, there's a research route, like how did you decide what to do?",
+   "label": "48:14"
+  },
+  {
+   "start": 2902.0,
+   "dur": 6.88,
+   "text": "Well, again, I spoke to Anan who who did his own startup and so I really like the idea of having my own startup as well",
+   "label": "48:22"
+  },
+  {
+   "start": 2908.88,
+   "dur": 7.439,
+   "text": "doing it in the AI space because it was up and coming. I saw a missing capability of LLMs and I had an idea for",
+   "label": "48:28"
+  },
+  {
+   "start": 2916.319,
+   "dur": 5.601,
+   "text": "how to fill this missing gap and I just took the chance. Why did you end up deciding to do YC?",
+   "label": "48:36"
+  },
+  {
+   "start": 2921.92,
+   "dur": 7.6,
+   "text": "I did it because it was well again went through YC. He had a lot of good things to say. And at the time I got the EYC",
+   "label": "48:41"
+  },
+  {
+   "start": 2929.52,
+   "dur": 8.0,
+   "text": "acceptance, we got the YC acceptance. Uh we were actually not very sure we would take it. And we spoke to a bunch of founders that had or had not gone",
+   "label": "48:49"
+  },
+  {
+   "start": 2937.52,
+   "dur": 7.76,
+   "text": "through YC. And every single one was like you guys have no idea what it takes to do a startup. Like you should just go to YC and take some of that advice with",
+   "label": "48:57"
+  },
+  {
+   "start": 2945.28,
+   "dur": 5.039,
+   "text": "you. It doesn't harm at all. And they were true. YC was has been an incredible experience.",
+   "label": "49:05"
+  },
+  {
+   "start": 2950.319,
+   "dur": 7.121,
+   "text": "Do you think YC is overrated or underrated nowadays? [laughter] It's probably a little bit overrated uh",
+   "label": "49:10"
+  },
+  {
+   "start": 2957.44,
+   "dur": 7.84,
+   "text": "just based on how large the batch sizes are every year, but you definitely get the same amount of value from it that",
+   "label": "49:17"
+  },
+  {
+   "start": 2965.28,
+   "dur": 4.4,
+   "text": "like they have always been offering the same value and you can still get that when you go there.",
+   "label": "49:25"
+  },
+  {
+   "start": 2969.68,
+   "dur": 8.639,
+   "text": "You know, it's funny you say that that you say it's overrated because I would have thought you would say it's underrated because I think nowadays people like to [ __ ] on YC, but it sounds like both you and Ana actually had a",
+   "label": "49:29"
+  },
+  {
+   "start": 2978.319,
+   "dur": 8.641,
+   "text": "great experience. It is great, but I think like people sometimes overplay the name a bit and I get the impression a",
+   "label": "49:38"
+  },
+  {
+   "start": 2986.96,
+   "dur": 7.44,
+   "text": "lot of especially younger people out there think if you get into YC then you are guaranteed to become a unicorn and this is just not the case. Like YC never",
+   "label": "49:46"
+  },
+  {
+   "start": 2994.4,
+   "dur": 6.48,
+   "text": "says that and it is simply not true. So in this sense I would say it's a bit overrated but the value is definitely still there.",
+   "label": "49:54"
+  },
+  {
+   "start": 3000.88,
+   "dur": 7.76,
+   "text": "Would you agree that people will sometimes use YC as a bit of like a signal? It's like, oh, I got into Harvard. I got into YC and that's why",
+   "label": "50:00"
+  },
+  {
+   "start": 3008.64,
+   "dur": 7.439,
+   "text": "they want to do it versus the actual value that you get from the organization and the the the accelerator itself.",
+   "label": "50:08"
+  },
+  {
+   "start": 3016.079,
+   "dur": 7.52,
+   "text": "Yeah, they definitely are like tourist founders. Um I think in my batch one of the partners said they had two former",
+   "label": "50:16"
+  },
+  {
+   "start": 3023.599,
+   "dur": 6.48,
+   "text": "quants ironically that went through her batch and then when fundraising came they only wanted to speak to Sequoia or",
+   "label": "50:23"
+  },
+  {
+   "start": 3030.079,
+   "dur": 7.441,
+   "text": "A6NZ or whoever else is famous and all these firms passed on them and then these two guys just said okay like they",
+   "label": "50:30"
+  },
+  {
+   "start": 3037.52,
+   "dur": 3.68,
+   "text": "just threw the towel closed down the startup and went back into quant. Nice.",
+   "label": "50:37"
+  },
+  {
+   "start": 3041.2,
+   "dur": 4.0,
+   "text": "They [laughter] clearly are are tourist founders out there that just do it for the cake.",
+   "label": "50:41"
+  },
+  {
+   "start": 3045.2,
+   "dur": 7.119,
+   "text": "Let's do some rapid fire questions. Does where you went to university matter for quant? Sadly, I think so. Yeah. In what way?",
+   "label": "50:45"
+  },
+  {
+   "start": 3052.319,
+   "dur": 7.361,
+   "text": "In the prefiltering way. So, there's so many applicants to quant. They have to invent some form of filter. And sadly, I",
+   "label": "50:52"
+  },
+  {
+   "start": 3059.68,
+   "dur": 5.84,
+   "text": "think one of the filters is still university name even though they are working on broadening that list.",
+   "label": "50:59"
+  },
+  {
+   "start": 3065.52,
+   "dur": 3.839,
+   "text": "Is lead code a scam, a necessary evil, or actually useful?",
+   "label": "51:05"
+  },
+  {
+   "start": 3069.359,
+   "dur": 10.641,
+   "text": "It's an absolute scam. Like, what the [ __ ] If I ever meet the founder of lead code, I will so much yell at him and maybe even punch him. [laughter] Nice. Why do you why do you say that?",
+   "label": "51:09"
+  },
+  {
+   "start": 3080.0,
+   "dur": 8.16,
+   "text": "I think it just became such an perverse form of showing how well you know algorithms and data science. I get that",
+   "label": "51:20"
+  },
+  {
+   "start": 3088.16,
+   "dur": 9.6,
+   "text": "you should have some form of testing it, but the fact that there is like a fixed list of questions that everybody just like learns by heart makes the entire field completely abnormal.",
+   "label": "51:28"
+  },
+  {
+   "start": 3097.76,
+   "dur": 7.92,
+   "text": "Yeah. My take on this is hate the game not the player meaning [laughter] like yeah I think it is kind of ridiculous that these companies ask le",
+   "label": "51:37"
+  },
+  {
+   "start": 3105.68,
+   "dur": 8.879,
+   "text": "code but they do so might as well just learn it you know what I mean yeah I feel like especially nowadays with like chpd and everything is it",
+   "label": "51:45"
+  },
+  {
+   "start": 3114.559,
+   "dur": 9.201,
+   "text": "still worthwhile to ask code like I don't think the people in those firms even write code themselves anymore it is just not a necessary skill that you need",
+   "label": "51:54"
+  },
+  {
+   "start": 3123.76,
+   "dur": 10.48,
+   "text": "to have so why should you be testing for that should you pay for coaching slashresources to get ahead when it comes to university career etc. or should you just try to do yourself?",
+   "label": "52:03"
+  },
+  {
+   "start": 3134.24,
+   "dur": 7.04,
+   "text": "I think in this day and age you shouldn't have to pay anymore or if you do pay pay it to CHP or cla because they",
+   "label": "52:14"
+  },
+  {
+   "start": 3141.28,
+   "dur": 9.039,
+   "text": "just know everything already. For myself if I could go back in time I would have told myself like yeah just pay these weird Stanford graduates and have them write your letters.",
+   "label": "52:21"
+  },
+  {
+   "start": 3150.319,
+   "dur": 8.8,
+   "text": "Should a 20-year-old today take the job or start a company? I think there has never been a better time to start your own company. Obviously, I'm a bit biased",
+   "label": "52:30"
+  },
+  {
+   "start": 3159.119,
+   "dur": 8.641,
+   "text": "here, but I have been to SF. I see the reality of VC mindsets. It is still very much active. People don't seem to",
+   "label": "52:39"
+  },
+  {
+   "start": 3167.76,
+   "dur": 8.64,
+   "text": "believe in the concept of like sticking to one job for your life and this is like the job to do and yeah, I say do a startup.",
+   "label": "52:47"
+  },
+  {
+   "start": 3176.4,
+   "dur": 4.64,
+   "text": "What is the single most underrated skill for getting into quant or AI?",
+   "label": "52:56"
+  },
+  {
+   "start": 3181.04,
+   "dur": 9.12,
+   "text": "Oh, that's interesting. probably some form of communication like you have this stereotype of everybody being an artist and whatsoever at least at GR the last",
+   "label": "53:01"
+  },
+  {
+   "start": 3190.16,
+   "dur": 7.919,
+   "text": "round is an actual conversational interview where you speak to the head of head of research and it's like there is",
+   "label": "53:10"
+  },
+  {
+   "start": 3198.079,
+   "dur": 7.841,
+   "text": "some talk about your research but it's not like you you usually don't go and write down a proof or something and you have to show that you can communicate",
+   "label": "53:18"
+  },
+  {
+   "start": 3205.92,
+   "dur": 6.8,
+   "text": "ideas and so on so be good technically but yeah be do be able to speak what's funny is I speaking to Adate",
+   "label": "53:25"
+  },
+  {
+   "start": 3212.72,
+   "dur": 8.56,
+   "text": "about this in one of our videos and he was describing that at least to me behavioralss and speaking seems like the easiest part. Like that must be the",
+   "label": "53:32"
+  },
+  {
+   "start": 3221.28,
+   "dur": 3.977,
+   "text": "easiest part. But because most of these people are like autist, right?",
+   "label": "53:41"
+  },
+  {
+   "start": 3225.257,
+   "dur": 0.582,
+   "text": "[laughter]",
+   "label": "53:45"
+  },
+  {
+   "start": 3225.839,
+   "dur": 3.121,
+   "text": "The behavioral is their Achilles heel. Like that's the [ __ ] in their armor.",
+   "label": "53:45"
+  },
+  {
+   "start": 3228.96,
+   "dur": 5.76,
+   "text": "And like he was telling me about the number of friends that just get knocked out of the game because of the behavioral interview is kind of insane.",
+   "label": "53:48"
+  },
+  {
+   "start": 3234.72,
+   "dur": 7.44,
+   "text": "Yeah. No, I totally agree. Like my very own co-founder got knocked out in the behavioral interviews. [laughter] Well, right. Thanks for doing this uh",
+   "label": "53:54"
+  },
+  {
+   "start": 3242.16,
+   "dur": 4.159,
+   "text": "podcast. I had a great time. Uh where should people find you if they want to connect with you further?",
+   "label": "54:02"
+  },
+  {
+   "start": 3246.319,
+   "dur": 7.04,
+   "text": "No, thanks for having me. Um I am on Twitter so follow me there. Um I have my personal account rise is the handle. I",
+   "label": "54:06"
+  },
+  {
+   "start": 3253.359,
+   "dur": 7.041,
+   "text": "have my company account e.n follow us there if you want to see research or teaching LLMs how to do research. We",
+   "label": "54:13"
+  },
+  {
+   "start": 3260.4,
+   "dur": 7.28,
+   "text": "actually have one open position now. So uh we is me and my co-founder that was an LLM inference research uh researcher",
+   "label": "54:20"
+  },
+  {
+   "start": 3267.68,
+   "dur": 8.0,
+   "text": "at Etched and we're looking for someone to help us build out our post-raining pipeline from scratch. So this person will work directly with us own the",
+   "label": "54:27"
+  },
+  {
+   "start": 3275.68,
+   "dur": 8.72,
+   "text": "complete post-training pipeline design it in exactly the same way he would imagine. Um so come join us if you if you're interested in in having idea",
+   "label": "54:35"
+  },
+  {
+   "start": 3284.4,
+   "dur": 2.959,
+   "text": "ownership and building something really new at the frontier.",
+   "label": "54:44"
+  },
+  {
+   "start": 3287.359,
+   "dur": 7.121,
+   "text": "Nice. I'm sure people can just DM you if they're interested. Yeah, exactly. Just DM me on Twitter. Les, yeah, thanks for doing this. Awesome. Thank you for having me.",
+   "label": "54:47"
+  },
+  {
+   "start": 3294.48,
+   "dur": 7.68,
+   "text": "That's today's episode of the Software Engineering Accelerator podcast. Thank you so much for watching. Now, if you want early access to every single one of",
+   "label": "54:54"
+  },
+  {
+   "start": 3302.16,
+   "dur": 8.0,
+   "text": "these episodes, head over to Apple Podcast or Spotify or any other podcast app and follow the Software Engineering Accelerator podcast. That's right. You",
+   "label": "55:02"
+  },
+  {
+   "start": 3310.16,
+   "dur": 8.399,
+   "text": "can listen to every episode early on the podcast apps before they get released on YouTube. So, make sure to go over and follow on Apple Podcast or Spotify and",
+   "label": "55:10"
+  },
+  {
+   "start": 3318.559,
+   "dur": 7.601,
+   "text": "turn on notifications or check the links in the description. And finally, always remember, help will always be given to those who ask for it. So, click the top",
+   "label": "55:18"
+  },
+  {
+   "start": 3326.16,
+   "dur": null,
+   "text": "link in the description if you want our help to accelerate your software engineering career [music] and land your dream job or internship.",
+   "label": "55:26"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-16T14:38:06+00:00"
+}

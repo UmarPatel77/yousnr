@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-16T14:38:08+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "only place in the country where psilocybin is legal",
+   "t": 43.8,
+   "line": 7
+  },
+  {
+   "text": "I even saw a dude that looked like the techno Viking",
+   "t": 110.1,
+   "line": 18
+  },
+  {
+   "text": "A dog on top of a horse",
+   "t": 133.9,
+   "line": 22
+  },
+  {
+   "text": "Does it make the boat go faster?",
+   "t": 327.9,
+   "line": 54
+  },
+  {
+   "text": "their debauchery and their death",
+   "t": 389.0,
+   "line": 65
+  },
+  {
+   "text": "artists who keep showing up",
+   "t": 446.6,
+   "line": 75
+  },
+  {
+   "text": "She didn't even try to be polite",
+   "t": 593.8,
+   "line": 100
+  },
+  {
+   "text": "If it was magnetic enough, it would be undeniable",
+   "t": 660.2,
+   "line": 111
+  },
+  {
+   "text": "Stay external",
+   "t": 718.3,
+   "line": 120
+  },
+  {
+   "text": "Every time I talk to a stranger, a door opens up",
+   "t": 719.3,
+   "line": 120
+  },
+  {
+   "text": "it really just does feel like a life hack",
+   "t": 768.1,
+   "line": 126
+  }
+ ],
+ "cost": 0.0148,
+ "dropped": 1
+}
