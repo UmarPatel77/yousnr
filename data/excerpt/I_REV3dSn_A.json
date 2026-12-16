@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-16T18:17:39+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Thurston's article on the beauty and progress of mathematics",
+   "t": 18.8,
+   "line": 2
+  },
+  {
+   "text": "shining a flashlight on this",
+   "t": 57.7,
+   "line": 7
+  },
+  {
+   "text": "a more powerful flashlight",
+   "t": 109.8,
+   "line": 15
+  },
+  {
+   "text": "you lose the romantic era of mathematics",
+   "t": 133.8,
+   "line": 18
+  },
+  {
+   "text": "there are no more heroes, of which there are already vanishingly few",
+   "t": 136.6,
+   "line": 19
+  },
+  {
+   "text": "I think it would be odd to completely ignore these tools",
+   "t": 175.7,
+   "line": 23
+  },
+  {
+   "text": "hilariously out of sight",
+   "t": 196.1,
+   "line": 25
+  },
+  {
+   "text": "exotic smooth structures on On R4",
+   "t": 216.3,
+   "line": 29
+  },
+  {
+   "text": "we live in a four-dimensional universe",
+   "t": 223.4,
+   "line": 29
+  },
+  {
+   "text": "deeply interconnected web of incredible ideas",
+   "t": 260.6,
+   "line": 34
+  },
+  {
+   "text": "It just depends how much time you have, really",
+   "t": 266.3,
+   "line": 35
+  },
+  {
+   "text": "Mathematicians will have to come out of their shell more",
+   "t": 296.1,
+   "line": 40
+  }
+ ],
+ "cost": 0.01028,
+ "dropped": 1
+}

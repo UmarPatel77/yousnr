@@ -324,5 +324,244 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-16T18:17:04+00:00"
+ "added": "2026-12-16T18:17:04+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-16T13:17:22",
+  "lines": {
+   "1": [
+    [
+     "been a lot of dooming and worry about the disruption",
+     null
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "AI is going to cause to my field,",
+     null
+    ]
+   ],
+   "2": [
+    [
+     "and",
+     ""
+    ],
+    [
+     "our field. But much in the style of Thurston's article on",
+     null
+    ],
+    [
+     "the beauty",
+     "proof"
+    ],
+    [
+     "and progress",
+     null
+    ],
+    [
+     "of",
+     "in"
+    ],
+    [
+     "mathematics,",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "instead of focusing on the counterarguments, I want to lay",
+     null
+    ],
+    [
+     "forward",
+     "out"
+    ],
+    [
+     "what I perceive as the positives and the things that excite me",
+     null
+    ],
+    [
+     "in terms of",
+     "about"
+    ],
+    [
+     "current developments.",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "can view it",
+     null
+    ],
+    [
+     "",
+     "geometrically,"
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "a geometric object in terms of",
+     ""
+    ],
+    [
+     "the slope of a curve at",
+     null
+    ],
+    [
+     "that",
+     "a"
+    ],
+    [
+     "point, or",
+     null
+    ],
+    [
+     "",
+     "as"
+    ],
+    [
+     "something more sophisticated;",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "different",
+     null
+    ],
+    [
+     "characterizations",
+     "characterisations"
+    ],
+    [
+     "of the same underlying object.",
+     null
+    ],
+    [
+     "And",
+     ""
+    ],
+    [
+     "One does the same thing in mathematics,",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "there are no more heroes, of which there are already vanishingly few, but you get the most powerful tool you could ever dream of",
+     null
+    ],
+    [
+     "to do",
+     "for exploring"
+    ],
+    [
+     "maths,",
+     null
+    ],
+    [
+     "exploration",
+     ""
+    ],
+    [
+     "I think",
+     null
+    ],
+    [
+     "this is",
+     "that's"
+    ],
+    [
+     "a fantastic deal.",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "exotic smooth structures on",
+     null
+    ],
+    [
+     "On R4,",
+     "ℝ⁴,"
+    ],
+    [
+     "and I am deeply convinced",
+     null
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "this is related to the fact that we live",
+     null
+    ]
+   ]
+  },
+  "fixes": 17,
+  "checked_seconds": 71.3,
+  "usd": 0.0101,
+  "version": 3,
+  "flagged": [
+   [
+    "0:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:27",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:36",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
