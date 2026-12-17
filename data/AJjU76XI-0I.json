@@ -1,0 +1,428 @@
+{
+ "id": "AJjU76XI-0I",
+ "title": "Raycast is a dying business model in 2026",
+ "channel": "neovimothee",
+ "published": "20261205",
+ "description": "I built a more performant less featureful version of raycast and then compare it side by side with raymarch. \n\nhttps://github.com/SylvanFranklin/raymarch\n\nsubstack: https://substack.com/@vimothee\nmain:  https://www.youtube.com/@sylvanfranklin/videos\nvestibule: https://www.youtube.com/@neo_Okay.vimotheé\nbased.academy: https://www.based.academy/\ncomplaints: satan@protonmail.com\n\n#vestibule #vimothee #based #speakmachine #alexsokol #sylvanfranklin #sylvan #programming #swe",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Building Raymarch"
+  },
+  {
+   "start": 112,
+   "title": "Chapter 2: Feature deep dive"
+  },
+  {
+   "start": 273,
+   "title": "Chapter 3: Philosophy of vibe coding"
+  },
+  {
+   "start": 415,
+   "title": "Chapter 4: Self-modification and agents"
+  }
+ ],
+ "duration": 519,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/AJjU76XI-0I/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjzldPYBg==|48#27#100#10#10#0#default#rs$AOn4CLC5HRZtGl5RulBIUFC35_i8fZvedw|80#45#105#10#10#5000#M$M#rs$AOn4CLB2dnK0Bi9Ru_6vV0fnLGhDucibng|160#90#105#5#5#5000#M$M#rs$AOn4CLDgLF3f83Q0TCRtgSS4XKmNW6T5rw|320#180#105#3#3#5000#M$M#rs$AOn4CLCPjO0WbOMJSguKHIvGQOIglIuiSA",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 7.199,
+   "text": "It's pretty fast. It's pretty extensible. But it does have some kind of proprietary stuff which I'm really starting to dislike. First of all, the",
+   "label": "0:00"
+  },
+  {
+   "start": 7.279,
+   "dur": 7.52,
+   "text": "AI stuff like you can see ask an down here is requiring the pro subscription which is fine, right? It's like AI, it's",
+   "label": "0:07"
+  },
+  {
+   "start": 14.799,
+   "dur": 6.721,
+   "text": "cloud hosted. But then if you look at like the themes which took too long to search up. I guess I am kind of at high",
+   "label": "0:14"
+  },
+  {
+   "start": 21.52,
+   "dur": 8.32,
+   "text": "CPU load but the theme studio is a pro feature which is like really you're charging me to change like front-end CSS",
+   "label": "0:21"
+  },
+  {
+   "start": 29.84,
+   "dur": 7.84,
+   "text": "and uh I can't edit that myself because it's a closed sourced app. So I was like I'll build my own. I called it ray march because that's a cooler algorithm. You",
+   "label": "0:29"
+  },
+  {
+   "start": 37.68,
+   "dur": 6.48,
+   "text": "should look it up. And it's just raycast light essentially. It's fully written in swift. There's no react no Typescript.",
+   "label": "0:37"
+  },
+  {
+   "start": 44.16,
+   "dur": 8.48,
+   "text": "Uh the configuration is all in TOML and I can show you real quick actually. Um oh I have an agent finish. All right",
+   "label": "0:44"
+  },
+  {
+   "start": 52.64,
+   "dur": 8.079,
+   "text": "I'll deal with that later. So it's just a TOML file. Uh eventually yeah Lewis scripting would be nice but you can see it's quite short. Uh there aren't too",
+   "label": "0:52"
+  },
+  {
+   "start": 60.719,
+   "dur": 8.161,
+   "text": "many options yet and that's because I actually found that I don't need that many options but there are a good amount of them. So got clipboard history.",
+   "label": "1:00"
+  },
+  {
+   "start": 68.88,
+   "dur": 7.2,
+   "text": "Obviously you can see images on it. You can repaste them. I've got the ability to screenshot to clipboard. And I also added transcription. I know that's a",
+   "label": "1:08"
+  },
+  {
+   "start": 76.08,
+   "dur": 9.679,
+   "text": "little controversial. Like another thing I don't really like about Raycast is that it's turning into an everything app. Like it's a window manager. It's a transcription. It's like an AI launcher.",
+   "label": "1:16"
+  },
+  {
+   "start": 85.759,
+   "dur": 9.04,
+   "text": "It's just like make up your mind. And also like who the hell is using botm center 6? Like I get I can turn it off, but like really the approach I took is I",
+   "label": "1:25"
+  },
+  {
+   "start": 94.799,
+   "dur": 9.28,
+   "text": "just read the keybinds from your window manager. So if I go to like herder here, you can see it shows an aerospace icon",
+   "label": "1:34"
+  },
+  {
+   "start": 104.079,
+   "dur": 8.32,
+   "text": "because it's reading off that. It's not actually defined in my DOML. Anyway, transcription. So my transcription I made my own. Uh it's a little fancy. It",
+   "label": "1:44"
+  },
+  {
+   "start": 112.399,
+   "dur": 8.72,
+   "text": "basically like allows you to talk like normal, but you can also hold a second key, which is a second command, and that upgrades it into autofiring",
+   "label": "1:52"
+  },
+  {
+   "start": 121.119,
+   "dur": 4.96,
+   "text": "transcription, which will send a carriage return after you finish transcribing.",
+   "label": "2:01"
+  },
+  {
+   "start": 126.079,
+   "dur": 7.361,
+   "text": "And that's not that useful right here, but if you're talking to agents or you're sending messages to people, it is pretty nice. Uh because you have to",
+   "label": "2:06"
+  },
+  {
+   "start": 133.44,
+   "dur": 8.879,
+   "text": "reach over, hit another key with your pinky. It's just super suboptimal. Like 20 minutes a day are probably wasted on that. Building your own transcription is very very easy. I kind of tried them all",
+   "label": "2:13"
+  },
+  {
+   "start": 142.319,
+   "dur": 8.241,
+   "text": "looking for a good user experience. Like I tried Whisper Flow, I tried Fluid Voice, I tried Hex and a bunch of other ones. And then I realized like this is",
+   "label": "2:22"
+  },
+  {
+   "start": 150.56,
+   "dur": 7.6,
+   "text": "all just Nvidia parakeet with like some Swift written around it. I can like make my own by prompting like so easily. And",
+   "label": "2:30"
+  },
+  {
+   "start": 158.16,
+   "dur": 8.64,
+   "text": "that's how I arrived on this iteration of it. There's two commands. There's like transcribe record and transcribe record send. And then you can also paste",
+   "label": "2:38"
+  },
+  {
+   "start": 166.8,
+   "dur": 7.36,
+   "text": "the last sent thing, but it doesn't like nuke your clipboard cuz that's really annoying. So that's my little transcription thing. You'll notice",
+   "label": "2:46"
+  },
+  {
+   "start": 174.16,
+   "dur": 7.92,
+   "text": "everything has a colon in front of it, which means it's scoped. So like you can turn off anything by just disabling the scope and all commands will follow with",
+   "label": "2:54"
+  },
+  {
+   "start": 182.08,
+   "dur": 8.799,
+   "text": "it. Eventually, it might be cool to even have like another level of nesting and modularity, you know, like the clipboard is kind of a module you can pipe things",
+   "label": "3:02"
+  },
+  {
+   "start": 190.879,
+   "dur": 7.44,
+   "text": "into, but like at that point, like we're getting away from like actually doing work in real life, you know, and like [laughter] just trying to build a",
+   "label": "3:10"
+  },
+  {
+   "start": 198.319,
+   "dur": 5.441,
+   "text": "scripting language within this just for the fun of it, which is fine. I mean, uh, but I have other things to work on.",
+   "label": "3:18"
+  },
+  {
+   "start": 203.76,
+   "dur": 7.6,
+   "text": "I have Spotify play pause. I don't know how Raycast did theirs, but there's always a second of latency and this one is like instant. I can tailrop my",
+   "label": "3:23"
+  },
+  {
+   "start": 211.36,
+   "dur": 7.68,
+   "text": "clipboard, interact with it like that basic system restart and stuff. So, there's a lot of stuff in Raycast that I don't have, like for instance, the",
+   "label": "3:31"
+  },
+  {
+   "start": 219.04,
+   "dur": 7.839,
+   "text": "store, uh, which is wicked slow. But my problem with this has always been, who the hell is using these extensions? Like",
+   "label": "3:39"
+  },
+  {
+   "start": 226.879,
+   "dur": 8.241,
+   "text": "maybe you're one of the people who does and I just never got it. But like Linear, Visual Studio Code, Slack, it's like why would you want to use such a",
+   "label": "3:46"
+  },
+  {
+   "start": 235.12,
+   "dur": 8.64,
+   "text": "miserable little interface when you could just have a hotkey to the the service itself and then search around in there on a big screen. It just never made sense to me. And then you have to",
+   "label": "3:55"
+  },
+  {
+   "start": 243.76,
+   "dur": 7.6,
+   "text": "like bring in React to render all their things and it just like makes everything glitchy. And I mean, look at the scrolling speed on this. Like it's",
+   "label": "4:03"
+  },
+  {
+   "start": 251.36,
+   "dur": 4.4,
+   "text": "really struggling. That's probably like a network blocking thing, but it sucks.",
+   "label": "4:11"
+  },
+  {
+   "start": 255.76,
+   "dur": 9.04,
+   "text": "Oh, and then OCR. That reminded me they uh Wow, Rick has lagged everything out. Uh, I have OCR, too. So, I can select an",
+   "label": "4:15"
+  },
+  {
+   "start": 264.8,
+   "dur": 8.64,
+   "text": "area and then it should be copied to clipboard. All right, so on the philosophy side of things, which if you're new to the channel is something I unfortunately talk about sometimes. A",
+   "label": "4:24"
+  },
+  {
+   "start": 273.44,
+   "dur": 8.88,
+   "text": "lot of people in this community are like hardcore Vimill. They don't like to touch agentic development at all. Um, and so I was kind of one of those",
+   "label": "4:33"
+  },
+  {
+   "start": 282.32,
+   "dur": 8.319,
+   "text": "people. I kind of still am. I'm very ambivalent on agentic engineering, but for me, like this experience of being",
+   "label": "4:42"
+  },
+  {
+   "start": 290.639,
+   "dur": 7.041,
+   "text": "able to throw this thing together and have it be actually good. Um, I don't know, it was kind of eye opening in",
+   "label": "4:50"
+  },
+  {
+   "start": 297.68,
+   "dur": 9.2,
+   "text": "terms of like a product like Raycast Assass that I could basically like throw together in I don't know like 2 days,",
+   "label": "4:57"
+  },
+  {
+   "start": 306.88,
+   "dur": 8.879,
+   "text": "you know, probably 4 hours in total of iterating on it. You would think this would be really shitty and like I haven't read any of the code, but it's",
+   "label": "5:06"
+  },
+  {
+   "start": 315.759,
+   "dur": 9.361,
+   "text": "really fast and as dumb as this is, I basically wrote all the features and then I used the max model I could find",
+   "label": "5:15"
+  },
+  {
+   "start": 325.12,
+   "dur": 8.799,
+   "text": "which is like Fable 5.2 on my friend's plan and they're giving away so much usage like we both of us on the same plan can't use it. And I said like",
+   "label": "5:25"
+  },
+  {
+   "start": 333.919,
+   "dur": 8.161,
+   "text": "optimize this, do whatever it takes. and it came back with just like ridiculous like redrawing super low-level things.",
+   "label": "5:33"
+  },
+  {
+   "start": 342.08,
+   "dur": 8.559,
+   "text": "Like I I can't get into the technicals of it because I didn't understand it, but it's very very fast. So, am I proud of this? No, not really. I'm also like",
+   "label": "5:42"
+  },
+  {
+   "start": 350.639,
+   "dur": 7.201,
+   "text": "not trying to gain clout or like rip off Raycast's business model. They do offer like a lot that I don't offer. It's just",
+   "label": "5:50"
+  },
+  {
+   "start": 357.84,
+   "dur": 8.079,
+   "text": "easy to kind of make something like this now fully custom for yourself. And for the people that make the argument like",
+   "label": "5:57"
+  },
+  {
+   "start": 365.919,
+   "dur": 8.801,
+   "text": "that vibe coding is kind of ruining your coding ability, which I agree with. I'm on your side for that. Uh this is kind of a case where like I wouldn't have",
+   "label": "6:05"
+  },
+  {
+   "start": 374.72,
+   "dur": 8.4,
+   "text": "done this anyway just because as a project like it's not exactly something that I'm learning a lot from",
+   "label": "6:14"
+  },
+  {
+   "start": 383.12,
+   "dur": 7.84,
+   "text": "by doing by hand. Um because if you think about it at its core, it's like a fuzzy search. Okay, like maybe learn like a a fundamental fuzzy search",
+   "label": "6:23"
+  },
+  {
+   "start": 390.96,
+   "dur": 7.6,
+   "text": "algorithm. That's really cool. But beyond that, what we're doing is just integrating with like a ton of random system APIs that have like very specific",
+   "label": "6:30"
+  },
+  {
+   "start": 398.56,
+   "dur": 8.16,
+   "text": "documentation, which is like perfect for an LLM to just hose. Like I don't want to be reading exactly how you know the",
+   "label": "6:38"
+  },
+  {
+   "start": 406.72,
+   "dur": 8.56,
+   "text": "tailrop CLI hands off things and then like load that into I just don't really care about specific implementation. Oh,",
+   "label": "6:46"
+  },
+  {
+   "start": 415.28,
+   "dur": 8.72,
+   "text": "and one more feature I forgot to mention is self modification. Uh, so if I hit command S, which is my binding for it, I can send an agent that has the context",
+   "label": "6:55"
+  },
+  {
+   "start": 424.0,
+   "dur": 9.28,
+   "text": "of this app and it's fully configurable what agent it is. Like you could use a local model if you had enough RAM. I have 8 GB and uh I'm struggling right",
+   "label": "7:04"
+  },
+  {
+   "start": 433.28,
+   "dur": 7.52,
+   "text": "now. [gasps] So you can send an agent to uh Rex in the background, which is like a terminal",
+   "label": "7:13"
+  },
+  {
+   "start": 440.8,
+   "dur": 9.76,
+   "text": "multiplexer. you're chronically online enough to be watching like a raycast comparison video, you probably know what Rex is. But if you don't, it's like Mitchell Hashimoto who wrote Ghosty.",
+   "label": "7:20"
+  },
+  {
+   "start": 450.56,
+   "dur": 4.32,
+   "text": "It's his terminal multiplexer, but it has like native agent protocols in it.",
+   "label": "7:30"
+  },
+  {
+   "start": 454.88,
+   "dur": 8.4,
+   "text": "And it's really nice for launching agents in the background or like across different devices. And what you can do is say something like change the accent",
+   "label": "7:34"
+  },
+  {
+   "start": 463.28,
+   "dur": 10.08,
+   "text": "color in the app to green. And then this will auto enter. I'm at uh 99% CPU load,",
+   "label": "7:43"
+  },
+  {
+   "start": 473.36,
+   "dur": 7.44,
+   "text": "so things are a little slow. It's normally not this bad. Um it's OBS. Yeah, I The reason I made this",
+   "label": "7:53"
+  },
+  {
+   "start": 480.8,
+   "dur": 7.6,
+   "text": "is just because it has context of your app. It's much easier. Like you can very easily modify it from outside, but um",
+   "label": "8:00"
+  },
+  {
+   "start": 488.4,
+   "dur": 8.72,
+   "text": "having the context autoload is pretty nice. And you can add like more complex new features, too. Like I added transcription just by asking in here.",
+   "label": "8:08"
+  },
+  {
+   "start": 497.12,
+   "dur": 9.12,
+   "text": "And then when we have the agent, we can actually look at its output and then either open it or I'm just going to close it. I don't really care. And yeah,",
+   "label": "8:17"
+  },
+  {
+   "start": 506.24,
+   "dur": 8.239,
+   "text": "that's about it. Those are the features I've implemented. It's super easy to implement new features. I add one or two every day as I need them and then delete old ones that I thought were a good",
+   "label": "8:26"
+  },
+  {
+   "start": 514.479,
+   "dur": null,
+   "text": "idea. But yeah, it's cheap, shitty software. Oh, I got hit by the storm.",
+   "label": "8:34"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T05:11:41+00:00"
+}

@@ -1,0 +1,943 @@
+{
+ "id": "6N5_UEVMuvs",
+ "title": "Behavior is the assembly of psychology + where I've been.",
+ "channel": "neovimothee",
+ "published": "20261008",
+ "description": "My views on the science of behavior. \n\nsubstack: https://substack.com/@vimothee\nmain:  https://www.youtube.com/@sylvanfranklin/videos\nvestibule: https://www.youtube.com/@neo_Okay.vimotheé\nbased.academy: https://www.based.academy/\ncomplaints: satan@protonmail.com\n\n#vestibule #vimothee #based #speakmachine #alexsokol #sylvanfranklin #sylvan #programming #swe #behavior",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Behaviorism as assembly"
+  },
+  {
+   "start": 160,
+   "title": "Chapter 2: Layers of psychology"
+  },
+  {
+   "start": 333,
+   "title": "Chapter 3: Observing behavioral lenses"
+  },
+  {
+   "start": 568,
+   "title": "Chapter 4: The cost of digital engagement"
+  },
+  {
+   "start": 677,
+   "title": "Chapter 5: Career choices and politics"
+  }
+ ],
+ "duration": 753,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/6N5_UEVMuvs/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi9uJ7WBg==|48#27#100#10#10#0#default#rs$AOn4CLDGvmDzrUGkSSo6dwc0aRKhc9Himw|80#45#152#10#10#5000#M$M#rs$AOn4CLBjExC8TcrKaTCLrMhHGCvGPqmjKg|160#90#152#5#5#5000#M$M#rs$AOn4CLBkPUcOst95kepXCu-7RRbSAWSPkw|320#180#152#3#3#5000#M$M#rs$AOn4CLAEupVlUUwx90SIdvaIgQFIothRPQ",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 10.4,
+   "text": "All right, fully a disclaimer. I'm not a behavior professional whatsoever. I've read probably 10 research papers and three of the core books all by Skinner.",
+   "label": "0:00"
+  },
+  {
+   "start": 10.4,
+   "dur": 8.56,
+   "text": "And Skinner is kind of the beginning of the field, but I just wanted to draw a really loose comparison that I think is somewhat interesting. Uh so my friend",
+   "label": "0:10"
+  },
+  {
+   "start": 18.96,
+   "dur": 8.88,
+   "text": "Eric and I were always talking about kind of emotional well-being. uh because it's really important to how you function, especially if you're trying to",
+   "label": "0:18"
+  },
+  {
+   "start": 27.84,
+   "dur": 7.52,
+   "text": "make long-term progress on a project and stay motivated. Uh and that stuff like emotions and thoughts",
+   "label": "0:27"
+  },
+  {
+   "start": 35.36,
+   "dur": 7.039,
+   "text": "is kind of far away from behavior. There are behavioral explanations of a lot of those things. Like in about behaviorism,",
+   "label": "0:35"
+  },
+  {
+   "start": 42.399,
+   "dur": 9.601,
+   "text": "Skinner says that emotions are kind of collateral effects of uh behavioral stuff happening kind of under the hood.",
+   "label": "0:42"
+  },
+  {
+   "start": 52.0,
+   "dur": 6.96,
+   "text": "I'm sure there's been a lot more research since Skinner on that I'm not aware of. Uh but the basic mental model",
+   "label": "0:52"
+  },
+  {
+   "start": 58.96,
+   "dur": 6.96,
+   "text": "I have of behavior and of the other kinds of psychology are like uh behavior",
+   "label": "0:58"
+  },
+  {
+   "start": 65.92,
+   "dur": 8.4,
+   "text": "is a assembly layer kind of underneath everything. Maybe you have two flavors you know like respondent conditioning",
+   "label": "1:05"
+  },
+  {
+   "start": 74.32,
+   "dur": 7.36,
+   "text": "operant conditioning uh x86 and uh arm assembly. they like are kind of the",
+   "label": "1:14"
+  },
+  {
+   "start": 81.68,
+   "dur": 8.64,
+   "text": "lowest level explanation we have uh from like a mechanical standpoint.",
+   "label": "1:21"
+  },
+  {
+   "start": 90.32,
+   "dur": 8.32,
+   "text": "But the problem is assembly is really unwieldy for building stuff unless you're like just a god at it and you",
+   "label": "1:30"
+  },
+  {
+   "start": 98.64,
+   "dur": 5.36,
+   "text": "have spend like all your time uh in front of a computer.",
+   "label": "1:38"
+  },
+  {
+   "start": 104.0,
+   "dur": 8.72,
+   "text": "It's very difficult uh from my perspective I guess as someone who's read a bit of behavior like you can",
+   "label": "1:44"
+  },
+  {
+   "start": 112.72,
+   "dur": 7.999,
+   "text": "explain kind of individual things but trying to explain everything going on around you all the behaviors all the thoughts all the emotions of all these different people interacting in all",
+   "label": "1:52"
+  },
+  {
+   "start": 120.719,
+   "dur": 6.72,
+   "text": "these different ways especially once you introduce verbal behavior it's like kind of like keeping track of a very",
+   "label": "2:00"
+  },
+  {
+   "start": 127.439,
+   "dur": 7.921,
+   "text": "complicated or even somewhat simple I guess program uh in assembly like it's super hard to keep all these registers",
+   "label": "2:07"
+  },
+  {
+   "start": 135.36,
+   "dur": 7.12,
+   "text": "in your head and what they all store and then you've got like environmental histories of everyone to account for and how they will respond to things",
+   "label": "2:15"
+  },
+  {
+   "start": 142.48,
+   "dur": 8.88,
+   "text": "differently. Like the predictions you can make, at least I can make are just not very good because uh the tools are",
+   "label": "2:22"
+  },
+  {
+   "start": 151.36,
+   "dur": 9.44,
+   "text": "too detailed. They're too lowlevel. Uh so it's not not actually incredibly useful. But it's interesting like there",
+   "label": "2:31"
+  },
+  {
+   "start": 160.8,
+   "dur": 8.64,
+   "text": "are kind of to continue the programming analogy like things built on top of behavior like cognitive behavioral",
+   "label": "2:40"
+  },
+  {
+   "start": 169.44,
+   "dur": 10.24,
+   "text": "therapy um and I guess animal training um behavior modification that are almost",
+   "label": "2:49"
+  },
+  {
+   "start": 179.68,
+   "dur": 7.6,
+   "text": "like assembly libraries you know like you don't really have to you can kind of import other people's work and like save",
+   "label": "2:59"
+  },
+  {
+   "start": 187.28,
+   "dur": 6.72,
+   "text": "a bunch U and it it's a really interesting thing too like all the psychology on top of",
+   "label": "3:07"
+  },
+  {
+   "start": 194.0,
+   "dur": 8.159,
+   "text": "behavior that's like kind of difficult to explain like uh memory and love and",
+   "label": "3:14"
+  },
+  {
+   "start": 202.159,
+   "dur": 5.921,
+   "text": "uh I don't know how we have unc unconscious encounters with things.",
+   "label": "3:22"
+  },
+  {
+   "start": 208.08,
+   "dur": 8.079,
+   "text": "There's like primordial imagery like Young pointed out. All that stuff is kind of like uh how in your operating system you see all these like fancy",
+   "label": "3:28"
+  },
+  {
+   "start": 216.159,
+   "dur": 6.881,
+   "text": "gooies with these cool visual effects and like they're using all these shaders and stuff and deep down it's all",
+   "label": "3:36"
+  },
+  {
+   "start": 223.04,
+   "dur": 8.559,
+   "text": "assembly but like nobody could explain it all like that. It's just too much unless you're like an ultra gray beard",
+   "label": "3:43"
+  },
+  {
+   "start": 231.599,
+   "dur": 7.041,
+   "text": "like Carl Young or something. Uh he probably didn't even really think that much in behavior though. I don't know. I",
+   "label": "3:51"
+  },
+  {
+   "start": 238.64,
+   "dur": 9.12,
+   "text": "I but I I really wonder if that's like actually how it is. You know, it's like uh very materialist kind of worldview to",
+   "label": "3:58"
+  },
+  {
+   "start": 247.76,
+   "dur": 9.36,
+   "text": "say that like everything underneath all of that stuff is just uh behavior and it's just too complicated to explain it all.",
+   "label": "4:07"
+  },
+  {
+   "start": 257.12,
+   "dur": 7.2,
+   "text": "Like I I've gotten push back from audience members who are I think more spiritual and are like you can't really",
+   "label": "4:17"
+  },
+  {
+   "start": 264.32,
+   "dur": 10.64,
+   "text": "ever uh explain things like that. just kind of an element of the unknown. And I'm not like opposed to that fully.",
+   "label": "4:24"
+  },
+  {
+   "start": 274.96,
+   "dur": 5.76,
+   "text": "Skinner says in Beyond Freedom and Dignity, like behavior is just ridiculously ridiculously complicated.",
+   "label": "4:34"
+  },
+  {
+   "start": 280.72,
+   "dur": 7.12,
+   "text": "That's why it's hard to kind of push it forward. It's it's very easy to",
+   "label": "4:40"
+  },
+  {
+   "start": 287.84,
+   "dur": 7.2,
+   "text": "manipulate like cells or chemicals uh compared to like uh creating the",
+   "label": "4:47"
+  },
+  {
+   "start": 295.04,
+   "dur": 8.08,
+   "text": "experimental conditions to conduct uh research in behavior because people are like kind of in motion all the time.",
+   "label": "4:55"
+  },
+  {
+   "start": 303.12,
+   "dur": 6.24,
+   "text": "Behavior is like an inotion science whereas those other natural sciences you can kind of isolate things a little bit",
+   "label": "5:03"
+  },
+  {
+   "start": 309.36,
+   "dur": 9.119,
+   "text": "better. Uh but I also I don't know I wonder just because like those other",
+   "label": "5:09"
+  },
+  {
+   "start": 318.479,
+   "dur": 6.881,
+   "text": "fields have made a lot of progress. It it makes sense that a science of behavior could eventually make a ton",
+   "label": "5:18"
+  },
+  {
+   "start": 325.36,
+   "dur": 8.399,
+   "text": "more progress than it has. Um especially with the machines we're starting to have. Another thing I guess I wanted to",
+   "label": "5:25"
+  },
+  {
+   "start": 333.759,
+   "dur": 8.641,
+   "text": "talk about is like I often find it interesting that there are like levels of detail to the world uh that are all",
+   "label": "5:33"
+  },
+  {
+   "start": 342.4,
+   "dur": 8.88,
+   "text": "around us obviously but you can only kind of start to see them once you have studied that that particular discipline",
+   "label": "5:42"
+  },
+  {
+   "start": 351.28,
+   "dur": 8.479,
+   "text": "uh like before I I knew about behavior like uh I don't know I I just had a different view like now I kind of see",
+   "label": "5:51"
+  },
+  {
+   "start": 359.759,
+   "dur": 8.355,
+   "text": "these like contingencies around everyone on and it it doesn't give me a lot of predictive power because it's still super complicated,",
+   "label": "5:59"
+  },
+  {
+   "start": 368.114,
+   "dur": 0.606,
+   "text": "[clears throat]",
+   "label": "6:08"
+  },
+  {
+   "start": 368.72,
+   "dur": 7.36,
+   "text": "but you know, uh I'll hear someone say something in like a group setting and like no one laughs at them and I'm like,",
+   "label": "6:08"
+  },
+  {
+   "start": 376.08,
+   "dur": 7.52,
+   "text": "\"Oh, they they may have been like reinforced by that in the past, but they weren't reinforced by it this time by",
+   "label": "6:16"
+  },
+  {
+   "start": 383.6,
+   "dur": 6.64,
+   "text": "that mand is like a threads the needle between like a command and a demand.",
+   "label": "6:23"
+  },
+  {
+   "start": 390.24,
+   "dur": 8.799,
+   "text": "It's just like basically a request that uh is controlled by uh contingencies of reinforcement like by another person",
+   "label": "6:30"
+  },
+  {
+   "start": 399.039,
+   "dur": 8.081,
+   "text": "like hey open the door. If they open the door boom you're reinforced. You'll probably do that again. Uh but yeah I don't know. So, I kind of zone in and",
+   "label": "6:39"
+  },
+  {
+   "start": 407.12,
+   "dur": 6.96,
+   "text": "out of seeing this everywhere, like in this conversation. Like, if I if I think about it through a behavioral lens, it's like, whoa, all these verbal behaviors",
+   "label": "6:47"
+  },
+  {
+   "start": 414.08,
+   "dur": 7.76,
+   "text": "flying back and forth uh with kind of different levels of reinforcement and punishment to everyone who's saying",
+   "label": "6:54"
+  },
+  {
+   "start": 421.84,
+   "dur": 10.32,
+   "text": "them. Like, everyone's uh what people say, their their conversational habits, their verbal behavior, there we go, is being shaped.",
+   "label": "7:01"
+  },
+  {
+   "start": 432.16,
+   "dur": 8.56,
+   "text": "But at the same time, it's like, yeah, well, I can't. This is way too complicated for me to keep track of in my head. And I guess it's kind of the",
+   "label": "7:12"
+  },
+  {
+   "start": 440.72,
+   "dur": 7.68,
+   "text": "same thing. Like, I'm not a physics background, but you could, if if you had a physics background, you could be like, \"Oh, yeah, you know, that car, it's got",
+   "label": "7:20"
+  },
+  {
+   "start": 448.4,
+   "dur": 8.639,
+   "text": "uh all these uh things happening to it right now, like it's uh force and work.\" See, I I really don't know physics very",
+   "label": "7:28"
+  },
+  {
+   "start": 457.039,
+   "dur": 7.201,
+   "text": "well. like you kind of you kind of tune into that frequency though or like uh biology, you know, you could be like,",
+   "label": "7:37"
+  },
+  {
+   "start": 464.24,
+   "dur": 9.04,
+   "text": "\"Oh yeah, that that plant over there is growing out of uh like that kind of soil and it's got all these uh",
+   "label": "7:44"
+  },
+  {
+   "start": 473.28,
+   "dur": 8.56,
+   "text": "nutrients in it that are being absorbed and it's used in this way and you know like uh sugar and light is getting turned into or light is getting turned",
+   "label": "7:53"
+  },
+  {
+   "start": 481.84,
+   "dur": 9.039,
+   "text": "into sugar you know uh you get kind of a a zoomed in view on something. And it's it's interesting. There's kind of like a",
+   "label": "8:01"
+  },
+  {
+   "start": 490.879,
+   "dur": 7.281,
+   "text": "a Zoom hierarchy. Uh like chemistry is like really small stuff. Biology is like",
+   "label": "8:10"
+  },
+  {
+   "start": 498.16,
+   "dur": 7.36,
+   "text": "a bit smaller. Physiology is like biology but big on organisms.",
+   "label": "8:18"
+  },
+  {
+   "start": 505.52,
+   "dur": 9.999,
+   "text": "Uh I guess behaviors maybe upstairs of physiology. I don't know. And then you you have things like between the layers like biochemistry.",
+   "label": "8:25"
+  },
+  {
+   "start": 515.519,
+   "dur": 7.921,
+   "text": "Uh, and yeah, I don't know. It's just interesting like and you can kind of",
+   "label": "8:35"
+  },
+  {
+   "start": 523.44,
+   "dur": 7.36,
+   "text": "spend a little bit of time uh understanding all these things outside",
+   "label": "8:43"
+  },
+  {
+   "start": 530.8,
+   "dur": 8.479,
+   "text": "of class and get like pretty good level of detail on them. And I think it's just kind of good to do uh to be overall",
+   "label": "8:50"
+  },
+  {
+   "start": 539.279,
+   "dur": 7.521,
+   "text": "educated. And I I I wonder why sometimes like I'm really not going to use this",
+   "label": "8:59"
+  },
+  {
+   "start": 546.8,
+   "dur": 3.039,
+   "text": "behavioral knowledge to do anything extraordinary.",
+   "label": "9:06"
+  },
+  {
+   "start": 549.839,
+   "dur": 8.481,
+   "text": "But then I think like if you ever have to like teach a kid stuff, this is like how parents come to know all these things. Like just in college they were",
+   "label": "9:09"
+  },
+  {
+   "start": 558.32,
+   "dur": 10.639,
+   "text": "like, \"Yeah, I'll just read a book on behavior, I guess.\" And uh then they can kind of explain things at a slightly deeper level there. Yeah. I don't know.",
+   "label": "9:18"
+  },
+  {
+   "start": 568.959,
+   "dur": 6.801,
+   "text": "I don't really know what the thesis of this video is. Um, I've been kind of MIA from both channels. Main channel got",
+   "label": "9:28"
+  },
+  {
+   "start": 575.76,
+   "dur": 8.16,
+   "text": "hacked. Uh, and this channel I'm just like I don't know, spending a lot less time on the internet, I guess. Uh, because",
+   "label": "9:35"
+  },
+  {
+   "start": 583.92,
+   "dur": 7.44,
+   "text": "I'm studying a lot senior year, so my classes are kind of hard. And also like",
+   "label": "9:43"
+  },
+  {
+   "start": 591.36,
+   "dur": 7.039,
+   "text": "yeah, I don't know. Spending a ton of time on the vestibule just destroyed my focus. like the amount of context",
+   "label": "9:51"
+  },
+  {
+   "start": 598.399,
+   "dur": 7.361,
+   "text": "switching. Um, you also if if anyone from kind of in and around this uh YouTube community is watching like EJ",
+   "label": "9:58"
+  },
+  {
+   "start": 605.76,
+   "dur": 6.639,
+   "text": "Fox or Boomer and Ananding in the Woods uh you guys or other YouTubers um I",
+   "label": "10:05"
+  },
+  {
+   "start": 612.399,
+   "dur": 5.601,
+   "text": "guess Solar uh has a C++ channel now. I saw that a while ago which is awesome.",
+   "label": "10:12"
+  },
+  {
+   "start": 618.0,
+   "dur": 8.56,
+   "text": "or anyone else starting a YouTube channel. You know, there's like a kind of large uh attention cost to",
+   "label": "10:18"
+  },
+  {
+   "start": 626.56,
+   "dur": 8.719,
+   "text": "running a channel. Not just the time it takes to like upload a video. That's actually the least amount of time. It's like you tend to want to interact with",
+   "label": "10:26"
+  },
+  {
+   "start": 635.279,
+   "dur": 6.161,
+   "text": "your audience. It's just kind of fun to read feedback on your work. And I've talked about this in the past, like uh",
+   "label": "10:35"
+  },
+  {
+   "start": 641.44,
+   "dur": 12.0,
+   "text": "behaviorally that is super addictive and it uses up a bunch of time, but more importantly, it uses a bunch of context switching and it's kind of training you.",
+   "label": "10:41"
+  },
+  {
+   "start": 653.44,
+   "dur": 2.72,
+   "text": "Uh it's it's conditioning you, I guess.",
+   "label": "10:53"
+  },
+  {
+   "start": 656.16,
+   "dur": 8.08,
+   "text": "Like I I'll start salivating when I see the YouTube app. You know, the Pavlovian conditioning is ridiculous. Uh",
+   "label": "10:56"
+  },
+  {
+   "start": 664.24,
+   "dur": 7.68,
+   "text": "it's just it actually is quite a big time sync uh because of that. And yeah,",
+   "label": "11:04"
+  },
+  {
+   "start": 671.92,
+   "dur": 5.12,
+   "text": "I' I'd rather not deal with that for the time being.",
+   "label": "11:11"
+  },
+  {
+   "start": 677.04,
+   "dur": 8.56,
+   "text": "Uh yeah, in other news, like just to politically split my audience",
+   "label": "11:17"
+  },
+  {
+   "start": 685.6,
+   "dur": 6.4,
+   "text": "completely down the middle right now, I'm trying to decide between um",
+   "label": "11:25"
+  },
+  {
+   "start": 692.0,
+   "dur": 8.959,
+   "text": "working at Bernie Sanders's office as a video editor cuz I'm in Burlington. Like the guy is literally he's he's literally",
+   "label": "11:32"
+  },
+  {
+   "start": 700.959,
+   "dur": 7.521,
+   "text": "right over there. I can see him right now. like the actual guy and Palunteer because uh my roommate Euan is",
+   "label": "11:40"
+  },
+  {
+   "start": 708.48,
+   "dur": 7.68,
+   "text": "a Palunteer poster and plus they pay $12,000 a month compared to Bernie's $18 an hour. It's not really a fair",
+   "label": "11:48"
+  },
+  {
+   "start": 716.16,
+   "dur": 8.64,
+   "text": "comparison. Also kind of shows you like well it's a sample size of one but like the private sector has a lot more",
+   "label": "11:56"
+  },
+  {
+   "start": 724.8,
+   "dur": 7.76,
+   "text": "funding than Bernie Sanders. I guess I guess that's what you get for being a socialist. Uh or basically a socialist.",
+   "label": "12:04"
+  },
+  {
+   "start": 732.56,
+   "dur": 9.12,
+   "text": "And it's interesting like Teal and Sanders hate each other, but uh you know I I could do either. I'm not",
+   "label": "12:12"
+  },
+  {
+   "start": 741.68,
+   "dur": null,
+   "text": "really exactly tied to either one, which sounds really evil. I hope I hope neither of them see this.",
+   "label": "12:21"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T05:11:15+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T00:11:15",
+  "lines": {
+   "23": [
+    [
+     "a bunch",
+     null
+    ],
+    [
+     "",
+     "U"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "",
+     "it"
+    ],
+    [
+     "it's a really interesting thing too like all the psychology on top of",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "assembly but like nobody could explain it all like that. It's just too much unless you're like an ultra",
+     null
+    ],
+    [
+     "graybeard like Carl Jung",
+     "gray beard"
+    ]
+   ],
+   "32": [
+    [
+     "Like I I've gotten",
+     null
+    ],
+    [
+     "pushback",
+     "push back"
+    ],
+    [
+     "from audience members who are I think more spiritual and are like you can't really",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "Behavior is like an",
+     null
+    ],
+    [
+     "in-motion",
+     "inotion"
+    ],
+    [
+     "science whereas those other natural sciences you can kind of isolate things a little bit",
+     null
+    ]
+   ],
+   "74": [
+    [
+     "I'm studying a lot",
+     null
+    ],
+    [
+     "It's",
+     ""
+    ],
+    [
+     "senior year, so my classes are kind of hard. And also like",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "Fox or Boomer",
+     null
+    ],
+    [
+     "or anything",
+     "and Ananding"
+    ],
+    [
+     "in the Woods uh you guys or other YouTubers um I",
+     null
+    ]
+   ],
+   "85": [
+    [
+     "it's just it actually is quite a big time",
+     null
+    ],
+    [
+     "sink",
+     "sync"
+    ],
+    [
+     "uh because of that. And yeah,",
+     null
+    ]
+   ],
+   "90": [
+    [
+     "right over there. I can see him right now. like the actual guy and",
+     null
+    ],
+    [
+     "Palantir",
+     "Palunteer"
+    ],
+    [
+     "because uh my roommate",
+     null
+    ],
+    [
+     "Ewan",
+     "Euan"
+    ],
+    [
+     "is",
+     null
+    ]
+   ],
+   "91": [
+    [
+     "a",
+     null
+    ],
+    [
+     "Palantir",
+     "Palunteer"
+    ],
+    [
+     "poster and plus they pay $12,000 a month compared to Bernie's $18 an hour. It's not really a fair",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "And it's interesting like",
+     null
+    ],
+    [
+     "Thiel",
+     "Teal"
+    ],
+    [
+     "and Sanders hate each other, but uh you know I I could do either. I'm not",
+     null
+    ]
+   ]
+  },
+  "fixes": 12,
+  "checked_seconds": 228.7,
+  "usd": 0.0324,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:40",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:36",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:03",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "6:23",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "7:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:12",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:28",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "9:43",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:05",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "10:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "11:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:32",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:40",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "11:48",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:12",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
+}

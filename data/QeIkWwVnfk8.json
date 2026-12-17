@@ -478,5 +478,115 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-17T05:10:48+00:00"
+ "added": "2026-12-17T05:10:48+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T00:10:49",
+  "lines": {
+   "44": [
+    [
+     "we're in is language is really kind of bad. And",
+     null
+    ],
+    [
+     "Wittgenstein",
+     "Wickenstein"
+    ],
+    [
+     "said this, he was actually famously really depressed his",
+     null
+    ]
+   ],
+   "71": [
+    [
+     "Slowly day by day. There's like a Zen saying",
+     null
+    ],
+    [
+     "that's",
+     "it's"
+    ],
+    [
+     "like uh if you go out in a mist, you'll get",
+     null
+    ]
+   ]
+  },
+  "fixes": 2,
+  "checked_seconds": 109.6,
+  "usd": 0.0155,
+  "version": 3,
+  "flagged": [
+   [
+    "0:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:22",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }

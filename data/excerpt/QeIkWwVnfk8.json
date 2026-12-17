@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-17T05:11:14+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the little sandbox that you get to live in",
+   "t": 1.0,
+   "line": 0
+  },
+  {
+   "text": "triple integrals from calc 3",
+   "t": 32.0,
+   "line": 4
+  },
+  {
+   "text": "behavior rewarded is behavior repeated",
+   "t": 147.8,
+   "line": 19
+  },
+  {
+   "text": "I think it's all kind of placebo",
+   "t": 216.6,
+   "line": 28
+  },
+  {
+   "text": "rare that someone becomes a Zen master",
+   "t": 282.4,
+   "line": 36
+  },
+  {
+   "text": "when I become like more schizophrenic, I might try that one",
+   "t": 298.6,
+   "line": 38
+  },
+  {
+   "text": "Wittgenstein said this",
+   "t": 337.7,
+   "line": 44
+  },
+  {
+   "text": "words are just these floating pointers to meanings",
+   "t": 393.6,
+   "line": 51
+  },
+  {
+   "text": "point to like slightly different areas in memory",
+   "t": 434.0,
+   "line": 55
+  },
+  {
+   "text": "I have a reservoir here",
+   "t": 531.5,
+   "line": 67
+  },
+  {
+   "text": "things are getting very dystopian anyway",
+   "t": 559.4,
+   "line": 70
+  },
+  {
+   "text": "easing into the surveillance state",
+   "t": 578.1,
+   "line": 72
+  }
+ ],
+ "cost": 0.01214,
+ "dropped": 1
+}

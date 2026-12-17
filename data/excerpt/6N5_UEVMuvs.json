@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-17T05:11:39+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "behavior is a assembly layer kind of underneath everything",
+   "t": 65.1,
+   "line": 7
+  },
+  {
+   "text": "x86 and uh arm assembly",
+   "t": 76.7,
+   "line": 9
+  },
+  {
+   "text": "almost like assembly libraries",
+   "t": 178.8,
+   "line": 21
+  },
+  {
+   "text": "ultra graybeard like Carl Jung",
+   "t": 229.5,
+   "line": 28
+  },
+  {
+   "text": "Beyond Freedom and Dignity",
+   "t": 275.8,
+   "line": 34
+  },
+  {
+   "text": "Behavior is like an in-motion science",
+   "t": 303.1,
+   "line": 38
+  },
+  {
+   "text": "Spending a ton of time on the vestibule just destroyed my focus",
+   "t": 592.6,
+   "line": 75
+  },
+  {
+   "text": "I'll start salivating when I see the YouTube app",
+   "t": 656.7,
+   "line": 84
+  },
+  {
+   "text": "working at Bernie Sanders's office as a video editor",
+   "t": 692.0,
+   "line": 89
+  },
+  {
+   "text": "$12,000 a month compared to Bernie's $18 an hour",
+   "t": 711.0,
+   "line": 91
+  },
+  {
+   "text": "that's what you get for being a socialist",
+   "t": 727.8,
+   "line": 93
+  }
+ ],
+ "cost": 0.01375,
+ "dropped": 1
+}
