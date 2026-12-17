@@ -1,0 +1,872 @@
+{
+ "id": "Y_C9RxpffQ0",
+ "title": "Stream Fusion: How Functional programming wins",
+ "channel": "James Faure",
+ "published": "20261213",
+ "description": "Stream fusion offers some pristine techniques to optimise functional programs:\nWe can write pure composable programs and have it compile to optimal assembly!\n\nThe key is factoring out recursion so a robust optimiser can go after case-of-label and case-of-case fusion by looking through function calls and specialising on partial applications.\n\nhttps://www.cs.tufts.edu/~nr/cs257/archive/duncan-coutts/stream-fusion.pdf\n\n0:00 Functional & optimal\n0:42 Stream fusion\n1:54 Stream type\n3:10 Case of label\n3:31 Case-of-case\n4:46 compiler\n5:26 Fusion example\n6:11 Specialisation\n8:17 Nested stream\n9:49 Static argument (bonus technique)\n13:00 GHC 2007 practical results\n13:25 Foldr fusion\n16:02 Conclusion",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Functional & optimal"
+  },
+  {
+   "start": 42,
+   "title": "Chapter 2: Stream fusion"
+  },
+  {
+   "start": 114,
+   "title": "Chapter 3: Stream type"
+  },
+  {
+   "start": 190,
+   "title": "Chapter 4: Case of label"
+  },
+  {
+   "start": 211,
+   "title": "Chapter 5: Case-of-case"
+  },
+  {
+   "start": 293,
+   "title": "Chapter 6: compiler"
+  },
+  {
+   "start": 326,
+   "title": "Chapter 7: Fusion example"
+  },
+  {
+   "start": 371,
+   "title": "Chapter 8: Specialisation"
+  },
+  {
+   "start": 497,
+   "title": "Chapter 9: Nested stream"
+  },
+  {
+   "start": 589,
+   "title": "Chapter 10: Static argument (bonus technique)"
+  },
+  {
+   "start": 784,
+   "title": "Chapter 11: GHC 2007 practical results"
+  },
+  {
+   "start": 807,
+   "title": "Chapter 12: Foldr fusion"
+  },
+  {
+   "start": 962,
+   "title": "Chapter 13: Conclusion"
+  }
+ ],
+ "duration": 985,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/Y_C9RxpffQ0/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgijnfvYBg==|48#27#100#10#10#0#default#rs$AOn4CLCwRiVBtUken7edMsURo3M5g4hw7Q|80#45#100#10#10#10000#M$M#rs$AOn4CLDq4muc-n6fEaBluN9yNuZ6w6TLsg|160#90#100#5#5#10000#M$M#rs$AOn4CLAS7wEKRMPkiEhOfqyIe2KkMaEl6Q|320#180#100#3#3#10000#M$M#rs$AOn4CLBhSkM10L9r0zTZ1v2nxMk4a50S7A",
+ "segments": [
+  {
+   "start": 0.32,
+   "dur": 7.439,
+   "text": "Can functional programs compile to optimal code? Historically, the answer has been no. And that is the greatest",
+   "label": "0:00"
+  },
+  {
+   "start": 7.759,
+   "dur": 9.041,
+   "text": "tragedy in all of computer science. As long as Haskell remains the poster child for functional programming, its reputation seems compromised.",
+   "label": "0:07"
+  },
+  {
+   "start": 16.8,
+   "dur": 5.84,
+   "text": "This deal where you must pay with performance in exchange for purity is only due to technical shortcomings.",
+   "label": "0:16"
+  },
+  {
+   "start": 22.64,
+   "dur": 7.2,
+   "text": "It's difficult to express how frustrating it is to see the outline of a perfect language just barely out of reach.",
+   "label": "0:22"
+  },
+  {
+   "start": 29.84,
+   "dur": 7.28,
+   "text": "I want to program using equations. Pure functions are composable, more correct, and ultimately more maintainable. It",
+   "label": "0:29"
+  },
+  {
+   "start": 37.12,
+   "dur": 5.439,
+   "text": "remains to show how they can be consistently compiled to optimal code.",
+   "label": "0:37"
+  },
+  {
+   "start": 42.559,
+   "dur": 8.48,
+   "text": "This paper on stream fusion shaped my thinking on programming, especially compiler and library design. I was already convinced FP can be just as",
+   "label": "0:42"
+  },
+  {
+   "start": 51.039,
+   "dur": 9.2,
+   "text": "optimal, even more optimal than what you can realistically maintain in C. And this paper provides some concrete proof.",
+   "label": "0:51"
+  },
+  {
+   "start": 60.239,
+   "dur": 9.121,
+   "text": "stream fusion over lists or how to optimize a standard library of list functions to optimal assembly. These techniques all work on trees as well.",
+   "label": "1:00"
+  },
+  {
+   "start": 69.36,
+   "dur": 5.28,
+   "text": "And if you know recussion schemes, you'll recognize the shape of an anamorphism here.",
+   "label": "1:09"
+  },
+  {
+   "start": 74.64,
+   "dur": 8.24,
+   "text": "Streams are a bit more flexible since they're designed to fuse rather than build a physical data structure in memory, but the idea is identical.",
+   "label": "1:14"
+  },
+  {
+   "start": 82.88,
+   "dur": 4.4,
+   "text": "Streams, as it turns out, are the way to program lists.",
+   "label": "1:22"
+  },
+  {
+   "start": 87.28,
+   "dur": 7.6,
+   "text": "For full disclosure, co-induction is the ideal tool. Induction and co-induction are duels where induction is about constructors whereas co-induction is",
+   "label": "1:27"
+  },
+  {
+   "start": 94.88,
+   "dur": 4.96,
+   "text": "about eliminators. Initial algebra versus final co-algebra.",
+   "label": "1:34"
+  },
+  {
+   "start": 99.84,
+   "dur": 8.4,
+   "text": "Co-induction is available in Agda and and unfortunately in precious few other languages, notably lean Microsoft's proof assistant that is",
+   "label": "1:39"
+  },
+  {
+   "start": 108.24,
+   "dur": 6.48,
+   "text": "currently being tortured with mountains of AI slop inexplicably doesn't have it.",
+   "label": "1:48"
+  },
+  {
+   "start": 114.72,
+   "dur": 7.759,
+   "text": "Since this paper targets Haskell, we'll make do with an inductive stream data type. Compared to co-induction, this definition and the fusion step are",
+   "label": "1:54"
+  },
+  {
+   "start": 122.479,
+   "dur": 6.721,
+   "text": "jankier, but ideas are otherwise identical. A stream is a pair of seed and function.",
+   "label": "2:02"
+  },
+  {
+   "start": 129.2,
+   "dur": 5.92,
+   "text": "The seed type is existentially quantified and thus not part of the interface.",
+   "label": "2:09"
+  },
+  {
+   "start": 135.12,
+   "dur": 6.8,
+   "text": "Importantly, we expect both stream and step to be completely eliminated by the time the program reaches assembly.",
+   "label": "2:15"
+  },
+  {
+   "start": 141.92,
+   "dur": 7.28,
+   "text": "These equations are for the library and compiler's eyes only. In fact, I'd like a guarantee that they are all eliminated.",
+   "label": "2:21"
+  },
+  {
+   "start": 149.2,
+   "dur": 7.92,
+   "text": "They are not that difficult to eliminate, but working in Haskell, we have to trust that they are, and that is uncomfortable.",
+   "label": "2:29"
+  },
+  {
+   "start": 157.12,
+   "dur": 11.199,
+   "text": "These are the familiar list functions written as streams. They're notably without any recursion. The skip node makes this possible always, even for a filter and concat map.",
+   "label": "2:37"
+  },
+  {
+   "start": 168.319,
+   "dur": 7.041,
+   "text": "This setup is key for predictable fusion since random recursion makes equal reasoning much more difficult.",
+   "label": "2:48"
+  },
+  {
+   "start": 175.36,
+   "dur": 7.44,
+   "text": "Maybe an intelligent enough optimizer could automatically factor out the recursion. But we may as well do it ourselves since for human eyes also",
+   "label": "2:55"
+  },
+  {
+   "start": 182.8,
+   "dur": 3.12,
+   "text": "recursive functions can be harder to understand.",
+   "label": "3:02"
+  },
+  {
+   "start": 185.92,
+   "dur": 4.239,
+   "text": "This way everyone can clearly see the fusion opportunities.",
+   "label": "3:05"
+  },
+  {
+   "start": 190.159,
+   "dur": 5.681,
+   "text": "There is one optimization that stands out. The case of label.",
+   "label": "3:10"
+  },
+  {
+   "start": 195.84,
+   "dur": 6.88,
+   "text": "Here we get to eliminate both a label and a case by jumping straight to the appropriate branch.",
+   "label": "3:15"
+  },
+  {
+   "start": 202.72,
+   "dur": 9.12,
+   "text": "Needless to say, this is so valuable that we should aggressively go after such opportunities, even if it requires looking through function calls.",
+   "label": "3:22"
+  },
+  {
+   "start": 211.84,
+   "dur": 8.56,
+   "text": "Case of case is next. This example arose after catenating two streams. Briefly, the left node unfolds the enum stream",
+   "label": "3:31"
+  },
+  {
+   "start": 220.4,
+   "dur": 6.16,
+   "text": "and once that finishes, it switches into the right mode which unfolds the next stream.",
+   "label": "3:40"
+  },
+  {
+   "start": 226.56,
+   "dur": 6.64,
+   "text": "After inlining combinators, we get a case of case like so. To compute this normally, we'd evaluate the inner case",
+   "label": "3:46"
+  },
+  {
+   "start": 233.2,
+   "dur": 6.8,
+   "text": "to a label and then the outer one. Here though, the inner case is stuck waiting on I.",
+   "label": "3:53"
+  },
+  {
+   "start": 240.0,
+   "dur": 4.799,
+   "text": "No matter, we in fact already have enough structure to eliminate the outer case.",
+   "label": "4:00"
+  },
+  {
+   "start": 244.799,
+   "dur": 10.241,
+   "text": "We're allowed to push the outer case into each branch of the inner one, aka duplicate it to each branch. That leads to two case of labels that readily reduce.",
+   "label": "4:04"
+  },
+  {
+   "start": 255.04,
+   "dur": 9.28,
+   "text": "So the outer case got eliminated by each branch of the inner one. Since you know I'm a fan of subtyping, there's another interesting observation. The skip node",
+   "label": "4:15"
+  },
+  {
+   "start": 264.32,
+   "dur": 6.879,
+   "text": "is never produced by the inner case. So it isn't in the output type either. That means the outer case receives a subtype",
+   "label": "4:24"
+  },
+  {
+   "start": 271.199,
+   "dur": 7.44,
+   "text": "of the labels it knows how to handle and via subtyping can forget how to handle skip nodes. That may or may not be",
+   "label": "4:31"
+  },
+  {
+   "start": 278.639,
+   "dur": 5.361,
+   "text": "useful, but in any case, I appreciate having the most precise type possible at all times.",
+   "label": "4:38"
+  },
+  {
+   "start": 284.0,
+   "dur": 9.36,
+   "text": "So far so easy. You can see here how I implemented case of label and case in a now free years defunct compiler. The a",
+   "label": "4:44"
+  },
+  {
+   "start": 293.36,
+   "dur": 7.279,
+   "text": "layout used here was a stock standard divine index algebraic data type. Since then I've realized that is pretty slow,",
+   "label": "4:53"
+  },
+  {
+   "start": 300.639,
+   "dur": 7.681,
+   "text": "inefficient and inflexible especially at handling names and substitution and partial beta reduction.",
+   "label": "5:00"
+  },
+  {
+   "start": 308.32,
+   "dur": 7.04,
+   "text": "Now I favor a flat array in memory of 64-bit integers. Lambda arguments can be direct relative links to the binding",
+   "label": "5:08"
+  },
+  {
+   "start": 315.36,
+   "dur": 5.279,
+   "text": "locations and one never needs to double traverse expressions from the root.",
+   "label": "5:15"
+  },
+  {
+   "start": 320.639,
+   "dur": 6.241,
+   "text": "You also can partially reduce optimally without waiting around for saturated expressions.",
+   "label": "5:20"
+  },
+  {
+   "start": 326.88,
+   "dur": 5.12,
+   "text": "All right, it is time to indulge in a full example of fusing a flat stream.",
+   "label": "5:26"
+  },
+  {
+   "start": 332.0,
+   "dur": 5.6,
+   "text": "This function takes two unknown integer streams, appends and then sums them.",
+   "label": "5:32"
+  },
+  {
+   "start": 337.6,
+   "dur": 5.76,
+   "text": "After expanding definitions, we see three stepper functions linking together like so.",
+   "label": "5:37"
+  },
+  {
+   "start": 343.36,
+   "dur": 11.44,
+   "text": "Next for the left stream, next for the right stream, and go is from fold. So that's the only recursive stepper function involved when it's time to fully eliminate the stream.",
+   "label": "5:43"
+  },
+  {
+   "start": 354.8,
+   "dur": 10.0,
+   "text": "First, we must inline all of these functions. Here again, we see the theoretical intermediate step that justifies case of case.",
+   "label": "5:54"
+  },
+  {
+   "start": 364.8,
+   "dur": 6.48,
+   "text": "case of case produces this next append function and same for the second stream.",
+   "label": "6:04"
+  },
+  {
+   "start": 371.28,
+   "dur": 7.28,
+   "text": "Now the final step to eliminate the left and right labels is trickier since it requires seeing through a recursive function.",
+   "label": "6:11"
+  },
+  {
+   "start": 378.56,
+   "dur": 3.44,
+   "text": "Inlining is now out of the question.",
+   "label": "6:18"
+  },
+  {
+   "start": 382.0,
+   "dur": 6.56,
+   "text": "Instead, we must specialize go such that if we statically know the label, we can bypass the case.",
+   "label": "6:22"
+  },
+  {
+   "start": 388.56,
+   "dur": 4.639,
+   "text": "Thus, go one and go two are specializations of go.",
+   "label": "6:28"
+  },
+  {
+   "start": 393.199,
+   "dur": 8.56,
+   "text": "The compiler engineering notes on this are as follows. If the first thing a function does is case matrix on some linearly consumed arguments, then",
+   "label": "6:33"
+  },
+  {
+   "start": 401.759,
+   "dur": 7.041,
+   "text": "specialization is free. You need only name each case branch as an independent function.",
+   "label": "6:41"
+  },
+  {
+   "start": 408.8,
+   "dur": 7.36,
+   "text": "If the case is found deeper within the function or if an argument is case split multiple times, then it is less",
+   "label": "6:48"
+  },
+  {
+   "start": 416.16,
+   "dur": 7.439,
+   "text": "pleasant. You can keep a map of argument shapes and produce your specializations after partial beta reduction.",
+   "label": "6:56"
+  },
+  {
+   "start": 423.599,
+   "dur": 5.841,
+   "text": "But that spawns in more code. So this is no longer free.",
+   "label": "7:03"
+  },
+  {
+   "start": 429.44,
+   "dur": 6.0,
+   "text": "The good news is that these stream fusion step functions all have the trivial form.",
+   "label": "7:09"
+  },
+  {
+   "start": 435.44,
+   "dur": 9.92,
+   "text": "My older compiler also solved the harder problem. Let's not pretend like it is insanely difficult either. It's mainly unpleasant because it's a trade-off.",
+   "label": "7:15"
+  },
+  {
+   "start": 445.36,
+   "dur": 13.04,
+   "text": "Importantly, this justifies the need for multi-entry functions in the low-level code. We really want go one and go two to live inside of go but remain available to jump to opportunistically.",
+   "label": "7:25"
+  },
+  {
+   "start": 458.4,
+   "dur": 9.6,
+   "text": "C doesn't support multi- entry functions. It's a rare hole and a decent disappointment for a language whose whole philosophy is low-level control.",
+   "label": "7:38"
+  },
+  {
+   "start": 468.0,
+   "dur": 8.479,
+   "text": "Anyway, in this particular case, it doesn't matter because using these specializations for go, we get this situation where go is no longer needed.",
+   "label": "7:48"
+  },
+  {
+   "start": 476.479,
+   "dur": 5.521,
+   "text": "So we can delete it along with any trace of the left and right constructors.",
+   "label": "7:56"
+  },
+  {
+   "start": 482.0,
+   "dur": 8.4,
+   "text": "This program is now ideal. Go one handles the first stream. Then it hands over control to go two. And uh good luck trying to maintain something this",
+   "label": "8:02"
+  },
+  {
+   "start": 490.4,
+   "dur": 6.88,
+   "text": "optimal in C. Nothing you can come up with will be as readable as these list combinators.",
+   "label": "8:10"
+  },
+  {
+   "start": 497.28,
+   "dur": 4.88,
+   "text": "Now then it would be remiss not to examine an example with a nested stream.",
+   "label": "8:17"
+  },
+  {
+   "start": 502.16,
+   "dur": 12.16,
+   "text": "It's only a little bit more complicated but extremely important in justifying some of our grander ambitions. Besides, concat map arises pretty often. It is what makes the list a monad.",
+   "label": "8:22"
+  },
+  {
+   "start": 514.32,
+   "dur": 8.719,
+   "text": "This is the sum of square numbers from 1 to n as a list comprehension and as a normal function.",
+   "label": "8:34"
+  },
+  {
+   "start": 523.039,
+   "dur": 7.36,
+   "text": "After inlining in case of case, we arrive here. Progress now requires specialization.",
+   "label": "8:43"
+  },
+  {
+   "start": 530.399,
+   "dur": 7.521,
+   "text": "The inputs to go have some statically known structure. So we can specialize to go one and a go to",
+   "label": "8:50"
+  },
+  {
+   "start": 537.92,
+   "dur": 4.8,
+   "text": "go one is the nothing specialization and go to the just specialization.",
+   "label": "8:57"
+  },
+  {
+   "start": 542.72,
+   "dur": 5.52,
+   "text": "That stuff comes from concat mapap. It's the maybe nested stream.",
+   "label": "9:02"
+  },
+  {
+   "start": 548.24,
+   "dur": 5.599,
+   "text": "Go one and go two simplify to mutually recursive functions.",
+   "label": "9:08"
+  },
+  {
+   "start": 553.839,
+   "dur": 8.401,
+   "text": "There remains now one case to get rid of. The labels come from next ret a function into goto.",
+   "label": "9:13"
+  },
+  {
+   "start": 562.24,
+   "dur": 8.719,
+   "text": "So we need to see through this function application to simplify it. And there are now two different strategies to achieve this.",
+   "label": "9:22"
+  },
+  {
+   "start": 570.959,
+   "dur": 6.32,
+   "text": "As before specializing goto on next red is possible. And it's also my preferred solution.",
+   "label": "9:30"
+  },
+  {
+   "start": 577.279,
+   "dur": 6.881,
+   "text": "This time specializing on a function instead of a label. Actually any static structure can be specialized on be it",
+   "label": "9:37"
+  },
+  {
+   "start": 584.16,
+   "dur": 4.96,
+   "text": "constant label function or even partial application.",
+   "label": "9:44"
+  },
+  {
+   "start": 589.12,
+   "dur": 11.2,
+   "text": "The paper points out an interesting alternative solution though since go to is a local function. We know all of its use sites. Thus we know that next is always next.",
+   "label": "9:49"
+  },
+  {
+   "start": 600.32,
+   "dur": 5.04,
+   "text": "This justifies a partial reduction substituting next with next rat.",
+   "label": "10:00"
+  },
+  {
+   "start": 605.36,
+   "dur": 7.919,
+   "text": "Conceptually this is simpler than specializing. But the problem is how to test for this static argument condition.",
+   "label": "10:05"
+  },
+  {
+   "start": 613.279,
+   "dur": 8.641,
+   "text": "I suppose the compiler could conceivably keep a reference go to function call and then a bit set to track any argument changes.",
+   "label": "10:13"
+  },
+  {
+   "start": 621.92,
+   "dur": 2.96,
+   "text": "That sounds doable but awkward.",
+   "label": "10:21"
+  },
+  {
+   "start": 624.88,
+   "dur": 6.959,
+   "text": "In my opinion fatal point though is that this only works for local functions.",
+   "label": "10:24"
+  },
+  {
+   "start": 631.839,
+   "dur": 10.081,
+   "text": "Anyway, for the sake of illustrating the idea, suppose you've confirmed next rat as a static argument. Then go to's case confuse leading to this situation.",
+   "label": "10:31"
+  },
+  {
+   "start": 641.92,
+   "dur": 7.12,
+   "text": "They write easily rewritten to the optimal loop. Please don't write such sentences in your papers.",
+   "label": "10:41"
+  },
+  {
+   "start": 649.04,
+   "dur": 5.039,
+   "text": "What happened is go to was inlined twice and then deleted.",
+   "label": "10:49"
+  },
+  {
+   "start": 654.079,
+   "dur": 6.801,
+   "text": "Things like go to uh that shuffle arguments to another function can be judged always inline.",
+   "label": "10:54"
+  },
+  {
+   "start": 660.88,
+   "dur": 3.6,
+   "text": "So that was the static argument transformation.",
+   "label": "11:00"
+  },
+  {
+   "start": 664.48,
+   "dur": 8.08,
+   "text": "Apparently when concat maps function is recursive the technique will produce nested loops like so.",
+   "label": "11:04"
+  },
+  {
+   "start": 672.56,
+   "dur": 11.279,
+   "text": "Alternatively then specialization I think this is far more conveniently detected. You need only check whether an argument has some statically useful structure to specialize on.",
+   "label": "11:12"
+  },
+  {
+   "start": 683.839,
+   "dur": 7.361,
+   "text": "They talk here about lifting next out of go and making all captured arguments explicit as a separate step.",
+   "label": "11:23"
+  },
+  {
+   "start": 691.2,
+   "dur": 5.36,
+   "text": "In my compiler at least this is not a separate step because I need explicit captures.",
+   "label": "11:31"
+  },
+  {
+   "start": 696.56,
+   "dur": 8.16,
+   "text": "First of all because they affect type inference where you cannot generalize free type variables and secondly in the back end all abstractions must be lifted",
+   "label": "11:36"
+  },
+  {
+   "start": 704.72,
+   "dur": 6.64,
+   "text": "to the top level because assembly and also C cannot handle local functions.",
+   "label": "11:44"
+  },
+  {
+   "start": 711.36,
+   "dur": 9.84,
+   "text": "More importantly if the first thing a function does is case on a linearly used argument then we may as well make each branch available as specializations.",
+   "label": "11:51"
+  },
+  {
+   "start": 721.2,
+   "dur": 5.28,
+   "text": "So go free is go to specialized on next and true.",
+   "label": "12:01"
+  },
+  {
+   "start": 726.48,
+   "dur": 7.52,
+   "text": "This is the naive definition. And after inlining next to fuse a case label, we get this go free.",
+   "label": "12:06"
+  },
+  {
+   "start": 734.0,
+   "dur": 11.76,
+   "text": "This time go to is applied to false instead of true. Calling this specialization go for we have successfully eliminated all intermediate labels.",
+   "label": "12:14"
+  },
+  {
+   "start": 745.76,
+   "dur": 8.8,
+   "text": "As before, argument shuffling functions should be inlined and deleted, leading to the same result as the static argument transformation.",
+   "label": "12:25"
+  },
+  {
+   "start": 754.56,
+   "dur": 8.079,
+   "text": "They point out that for the introductory example of summing the lower triangle of a multiplication table, this strategy produces two mutually recursive",
+   "label": "12:34"
+  },
+  {
+   "start": 762.639,
+   "dur": 7.041,
+   "text": "functions. So different to the nested recursion obtained by static argument transformation.",
+   "label": "12:42"
+  },
+  {
+   "start": 769.68,
+   "dur": 7.839,
+   "text": "In any event, the assembler will later lower these tail recursive calls to probably identical loops.",
+   "label": "12:49"
+  },
+  {
+   "start": 777.519,
+   "dur": 7.361,
+   "text": "That covers the important points. This paper also came with a Haskell library and some benchmarks which confirmed that",
+   "label": "12:57"
+  },
+  {
+   "start": 784.88,
+   "dur": 4.88,
+   "text": "the easier fold build fusion misses some optimization opportunities.",
+   "label": "13:04"
+  },
+  {
+   "start": 789.76,
+   "dur": 9.68,
+   "text": "It also confirms that GHC at least in 2007 disappointed by sometimes failing to simplify away all our stream combinators.",
+   "label": "13:09"
+  },
+  {
+   "start": 799.44,
+   "dur": 8.0,
+   "text": "Most likely, it sometimes decides not to inline something that should have been inlined.",
+   "label": "13:19"
+  },
+  {
+   "start": 807.44,
+   "dur": 7.199,
+   "text": "Compared to traditional fold build, aka catamorphism oriented fusion, stream fusion requires more complicated",
+   "label": "13:27"
+  },
+  {
+   "start": 814.639,
+   "dur": 5.76,
+   "text": "generalpurpose optimization techniques, but the payoff is considerable.",
+   "label": "13:34"
+  },
+  {
+   "start": 820.399,
+   "dur": 11.921,
+   "text": "Fold build fusion notoriously cannot fuse zips and left folds since that requires all functions to be written using fold r such that direct constructor replacement is possible.",
+   "label": "13:40"
+  },
+  {
+   "start": 832.32,
+   "dur": 8.4,
+   "text": "Another point is strict catamorphisms like fold r evaluate by doing a double traversal. First they stack function calls as they traverse the structure to",
+   "label": "13:52"
+  },
+  {
+   "start": 840.72,
+   "dur": 9.84,
+   "text": "the leaves in order to then reduce it from the leaves to root. That is occasionally what you want but most of the time it is not.",
+   "label": "14:00"
+  },
+  {
+   "start": 850.56,
+   "dur": 7.12,
+   "text": "Stream fusion's fold strategy of always strictly operating from root to leaves is more direct and fuses better. Fold is",
+   "label": "14:10"
+  },
+  {
+   "start": 857.68,
+   "dur": 7.12,
+   "text": "stackless and tail recursive and so ends up as a loop in Haskell. However, the curse of",
+   "label": "14:17"
+  },
+  {
+   "start": 864.8,
+   "dur": 9.839,
+   "text": "pervasive laziness makes things less intuitive and less predictable since unshared computations can get delayed for a surprisingly long time.",
+   "label": "14:24"
+  },
+  {
+   "start": 874.639,
+   "dur": 7.76,
+   "text": "A lazy fold R actually performs an outside introversal since a lazy list isn't available as memory but is a funk that knows how to produce the first",
+   "label": "14:34"
+  },
+  {
+   "start": 882.399,
+   "dur": 3.921,
+   "text": "element and then also subsequent elements.",
+   "label": "14:42"
+  },
+  {
+   "start": 886.32,
+   "dur": 9.199,
+   "text": "It looks suspiciously like our stream type with a next function and a seed but without any chance of fusing like we have done.",
+   "label": "14:46"
+  },
+  {
+   "start": 895.519,
+   "dur": 9.201,
+   "text": "Here's an example with a lazy ore operator that encodes a shortcircing left fold over an infinite list using fold r.",
+   "label": "14:55"
+  },
+  {
+   "start": 904.72,
+   "dur": 9.6,
+   "text": "Fold build is a much easier fusion framework, but compiler engineers are supposed to be the best of us. Well, probably I'll have to do it myself.",
+   "label": "15:04"
+  },
+  {
+   "start": 914.32,
+   "dur": 5.92,
+   "text": "The fantastic news here is that we can write the highle functions we want without losing performance.",
+   "label": "15:14"
+  },
+  {
+   "start": 920.24,
+   "dur": 6.8,
+   "text": "I doubt I can overstate how huge this is, especially since we can write step functions that know how to do SIMD and",
+   "label": "15:20"
+  },
+  {
+   "start": 927.04,
+   "dur": 7.599,
+   "text": "automatically vectorize our code. We can also introduce more specialized stream types like indexable and reversible ones",
+   "label": "15:27"
+  },
+  {
+   "start": 934.639,
+   "dur": 7.681,
+   "text": "or partially serialized ones and via fusion techniques always recover the most optimal compiled assembly code.",
+   "label": "15:34"
+  },
+  {
+   "start": 942.32,
+   "dur": 9.6,
+   "text": "It's especially awesome that we don't lose any control. you remain free to override or add any stream combinator and step functions.",
+   "label": "15:42"
+  },
+  {
+   "start": 951.92,
+   "dur": 10.96,
+   "text": "This paper was published in 2007, almost 20 years ago. It's always fascinated me how far practical and commercial programming lags behind the theory.",
+   "label": "15:51"
+  },
+  {
+   "start": 962.88,
+   "dur": 4.319,
+   "text": "Practical programming will surely catch up eventually. I will make sure of it.",
+   "label": "16:02"
+  },
+  {
+   "start": 967.199,
+   "dur": 8.241,
+   "text": "Do support me if you can as society plunges face first into a new age of avarice where ethics and humanity is getting optimized out.",
+   "label": "16:07"
+  },
+  {
+   "start": 975.44,
+   "dur": null,
+   "text": "I unfortunately cannot open source my work like I always wanted to. I simply will not allow any greedy clowns to use my work for free.",
+   "label": "16:15"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T05:09:56+00:00"
+}
