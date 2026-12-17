@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-17T05:10:25+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "greatest tragedy in all of computer science",
+   "t": 7.2,
+   "line": 0
+  },
+  {
+   "text": "outline of a perfect language just barely out of reach",
+   "t": 26.3,
+   "line": 3
+  },
+  {
+   "text": "I want to program using equations",
+   "t": 29.8,
+   "line": 4
+  },
+  {
+   "text": "paper on stream fusion shaped my thinking",
+   "t": 42.9,
+   "line": 6
+  },
+  {
+   "text": "Streams, as it turns out, are the way to program lists",
+   "t": 82.9,
+   "line": 11
+  },
+  {
+   "text": "tortured with mountains of AI slop",
+   "t": 109.5,
+   "line": 15
+  },
+  {
+   "text": "The case of label",
+   "t": 194.1,
+   "line": 27
+  },
+  {
+   "text": "Case of case is next",
+   "t": 211.8,
+   "line": 30
+  },
+  {
+   "text": "flat array in memory of 64-bit integers",
+   "t": 309.2,
+   "line": 43
+  },
+  {
+   "text": "C doesn't support multi-entry functions",
+   "t": 458.4,
+   "line": 64
+  },
+  {
+   "text": "Please don't write such sentences in your papers",
+   "t": 645.4,
+   "line": 89
+  },
+  {
+   "text": "curse of pervasive laziness",
+   "t": 864.1,
+   "line": 117
+  },
+  {
+   "text": "Well, probably I'll have to do it myself",
+   "t": 911.6,
+   "line": 123
+  }
+ ],
+ "cost": 0.01635,
+ "dropped": 2
+}

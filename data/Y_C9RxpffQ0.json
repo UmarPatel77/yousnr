@@ -868,5 +868,546 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-17T05:09:56+00:00"
+ "added": "2026-12-17T05:09:56+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T00:09:56",
+  "lines": {
+   "9": [
+    [
+     "And if you know",
+     null
+    ],
+    [
+     "recursion",
+     "recussion"
+    ],
+    [
+     "schemes, you'll recognize the shape of an anamorphism here.",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "For full disclosure, co-induction is the ideal tool. Induction and co-induction are",
+     null
+    ],
+    [
+     "duals",
+     "duels"
+    ],
+    [
+     "where induction is about constructors whereas co-induction is",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "Co-induction is available in Agda and",
+     null
+    ],
+    [
+     "Coq",
+     ""
+    ],
+    [
+     "and unfortunately in precious few other languages, notably lean Microsoft's proof assistant that is",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "These are the familiar list functions written as streams.",
+     null
+    ],
+    [
+     "And",
+     "They're"
+    ],
+    [
+     "notably without any recursion. The skip node makes this possible always, even for",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "filter and",
+     null
+    ],
+    [
+     "concatMap.",
+     "concat map."
+    ]
+   ],
+   "23": [
+    [
+     "This setup is key for predictable fusion since random recursion makes",
+     null
+    ],
+    [
+     "equational",
+     "equal"
+    ],
+    [
+     "reasoning much more difficult.",
+     null
+    ]
+   ],
+   "40": [
+    [
+     "So far so easy. You can see here how I implemented case of label and case",
+     null
+    ],
+    [
+     "case",
+     ""
+    ],
+    [
+     "in a now",
+     null
+    ],
+    [
+     "three",
+     "free"
+    ],
+    [
+     "years defunct compiler. The",
+     null
+    ],
+    [
+     "AST",
+     "a"
+    ]
+   ],
+   "41": [
+    [
+     "layout used here was a stock standard",
+     null
+    ],
+    [
+     "De Bruijn indexed",
+     "divine index"
+    ],
+    [
+     "algebraic data type. Since then I've realized that is pretty slow,",
+     null
+    ]
+   ],
+   "49": [
+    [
+     "Next for the left stream, next for the right stream, and go is from",
+     null
+    ],
+    [
+     "foldl.",
+     "fold."
+    ],
+    [
+     "So that's the only recursive stepper function involved when it's time to fully eliminate the stream.",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "C doesn't support",
+     null
+    ],
+    [
+     "multi-entry",
+     "multi- entry"
+    ],
+    [
+     "functions. It's a rare hole and a decent disappointment for a language whose whole philosophy is low-level control.",
+     null
+    ]
+   ],
+   "71": [
+    [
+     "This is the sum of square numbers from 1 to n as a",
+     null
+    ],
+    [
+     "Haskell",
+     ""
+    ],
+    [
+     "list comprehension and as a normal function.",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "After inlining",
+     null
+    ],
+    [
+     "and",
+     "in"
+    ],
+    [
+     "case of case, we arrive here. Progress now requires specialization.",
+     null
+    ]
+   ],
+   "75": [
+    [
+     "That stuff comes from",
+     null
+    ],
+    [
+     "concatMap.",
+     "concat mapap."
+    ],
+    [
+     "It's the maybe nested stream.",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "There remains now one case to get rid of. The labels come from",
+     null
+    ],
+    [
+     "nextRet",
+     "next ret"
+    ],
+    [
+     "a function into goto.",
+     null
+    ]
+   ],
+   "83": [
+    [
+     "This justifies a partial reduction substituting next with",
+     null
+    ],
+    [
+     "nextRet Conceptually.",
+     "next rat."
+    ]
+   ],
+   "88": [
+    [
+     "Anyway, for the sake of illustrating the idea, suppose you've confirmed next rat as a static argument. Then go to's case",
+     null
+    ],
+    [
+     "can fuse",
+     "confuse"
+    ],
+    [
+     "leading to this situation.",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "So go free is go to specialized on",
+     null
+    ],
+    [
+     "nextRet",
+     "next"
+    ],
+    [
+     "and true.",
+     null
+    ]
+   ],
+   "101": [
+    [
+     "This is the naive definition. And after inlining",
+     null
+    ],
+    [
+     "nextRet",
+     "next"
+    ],
+    [
+     "to fuse a case",
+     null
+    ],
+    [
+     "of",
+     ""
+    ],
+    [
+     "label, we get this go free.",
+     null
+    ]
+   ],
+   "119": [
+    [
+     "A lazy fold R actually performs an",
+     null
+    ],
+    [
+     "outside-in traversal",
+     "outside introversal"
+    ],
+    [
+     "since a lazy list isn't available as memory but",
+     null
+    ],
+    [
+     "as",
+     "is"
+    ],
+    [
+     "a funk that knows how to produce the first",
+     null
+    ]
+   ],
+   "122": [
+    [
+     "Here's an example with a lazy",
+     null
+    ],
+    [
+     "or",
+     "ore"
+    ],
+    [
+     "operator that encodes a",
+     null
+    ],
+    [
+     "short-circuiting",
+     "shortcircing"
+    ],
+    [
+     "left fold over an infinite list using fold r.",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "The fantastic news here is that we can write the",
+     null
+    ],
+    [
+     "high-level",
+     "highle"
+    ],
+    [
+     "functions we want without losing performance.",
+     null
+    ]
+   ]
+  },
+  "fixes": 27,
+  "checked_seconds": 298.5,
+  "usd": 0.0423,
+  "version": 3,
+  "flagged": [
+   [
+    "1:09",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:39",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:54",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:37",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:48",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:31",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:44",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "7:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:43",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "9:02",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "9:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:31",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:23",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:01",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "12:25",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "13:09",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "13:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:10",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "14:34",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "14:55",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "15:14",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

@@ -1,0 +1,924 @@
+{
+ "id": "y_cy_zwFg9Y",
+ "title": "What would a \"technology of behavior\" look like?",
+ "channel": "neovimothee",
+ "published": "20260910",
+ "description": "Discussing a the progress of math and behavioral science. \n\nsubstack: https://substack.com/@vimothee\nmain:  https://www.youtube.com/@sylvanfranklin/videos\nvestibule: https://www.youtube.com/@neo_Okay.vimotheé\nbased.academy: https://www.based.academy/\ncomplaints: satan@protonmail.com\n\n#vestibule #vimothee #based #speakmachine #alexsokol #sylvanfranklin #sylvan #programming #swe",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: AI in mathematics"
+  },
+  {
+   "start": 146,
+   "title": "Chapter 2: The programming debate"
+  },
+  {
+   "start": 252,
+   "title": "Chapter 3: Science of human behavior"
+  },
+  {
+   "start": 467,
+   "title": "Chapter 4: Ethics of mass observation"
+  },
+  {
+   "start": 658,
+   "title": "Chapter 5: Challenges in behavioral science"
+  }
+ ],
+ "duration": 742,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/y_cy_zwFg9Y/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiq_ozVBg==|48#27#100#10#10#0#default#rs$AOn4CLCtwMXsNfh4K4AhQK1hNHPSvpryfQ|80#45#150#10#10#5000#M$M#rs$AOn4CLDc89BelMQBHTgh-X6f2b0dCU__1Q|160#90#150#5#5#5000#M$M#rs$AOn4CLC3dvN93ZqEg1YAaOq64razdltZoQ|320#180#150#3#3#5000#M$M#rs$AOn4CLAv6YZm0kkYg2rpQZt7WkEsu2bvXA",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 8.88,
+   "text": "So AI just solved the reman hypothesis not at the recording time of this video but I'm just going to say it so that it",
+   "label": "0:00"
+  },
+  {
+   "start": 8.96,
+   "dur": 7.52,
+   "text": "will remain accurate far into the future and math is kind of obviously the first frontier to go if you think about it",
+   "label": "0:08"
+  },
+  {
+   "start": 16.48,
+   "dur": 5.92,
+   "text": "like AI is a purely digital being at least until we get robots.",
+   "label": "0:16"
+  },
+  {
+   "start": 22.4,
+   "dur": 7.6,
+   "text": "It can see into the world if you feed it like camera footage, but primarily it it's most efficient uh in a purely",
+   "label": "0:22"
+  },
+  {
+   "start": 30.0,
+   "dur": 7.12,
+   "text": "digital space manipulating tokens and math is a subject of symbols and I guess",
+   "label": "0:30"
+  },
+  {
+   "start": 37.12,
+   "dur": 7.759,
+   "text": "sometimes visual reasoning. It's interesting it was able to solve the reman hypothesis and other really complex",
+   "label": "0:37"
+  },
+  {
+   "start": 44.879,
+   "dur": 6.641,
+   "text": "uh proofs without visual reasoning as just a next token predictor machine.",
+   "label": "0:44"
+  },
+  {
+   "start": 51.52,
+   "dur": 9.12,
+   "text": "Although I guess now it has like reinforcement learning and a harness and it's making all these tool calls and maybe verifying things with lean. Um",
+   "label": "0:51"
+  },
+  {
+   "start": 60.64,
+   "dur": 8.479,
+   "text": "lean is kind of a genius piece of technology. Anyway, that's that's kind of also a slight problem I have with the",
+   "label": "1:00"
+  },
+  {
+   "start": 69.119,
+   "dur": 8.401,
+   "text": "alarmist takes on AI solving things. Um it it like so much is attributed to AI",
+   "label": "1:09"
+  },
+  {
+   "start": 77.52,
+   "dur": 7.84,
+   "text": "and not so much all the thinking all the human thinking that was needed not just",
+   "label": "1:17"
+  },
+  {
+   "start": 85.36,
+   "dur": 6.96,
+   "text": "to make the AI but like to develop lean and like uh to get math to a point in",
+   "label": "1:25"
+  },
+  {
+   "start": 92.32,
+   "dur": 7.28,
+   "text": "computational theory to a point that such a thing was even possible. Like that's not just the transformer. That's just like a tool that that helped",
+   "label": "1:32"
+  },
+  {
+   "start": 99.6,
+   "dur": 7.68,
+   "text": "automate some stuff. And I I think that's another problem with a lot of views of",
+   "label": "1:39"
+  },
+  {
+   "start": 107.28,
+   "dur": 8.96,
+   "text": "uh like the the technological singularity that people claim we're in, which I kind of believe. Um it's not",
+   "label": "1:47"
+  },
+  {
+   "start": 116.24,
+   "dur": 7.6,
+   "text": "it's not the AI that's like the that's the last brick on top of this huge tower that we've built. Like every programming",
+   "label": "1:56"
+  },
+  {
+   "start": 123.84,
+   "dur": 7.92,
+   "text": "language is a big leap in theory. Like you can make fun of JavaScript as much as you want and that's kind of fair but",
+   "label": "2:03"
+  },
+  {
+   "start": 131.76,
+   "dur": 7.36,
+   "text": "um we're really not that like far into [snorts] technology like modern programming languages have not been",
+   "label": "2:11"
+  },
+  {
+   "start": 139.12,
+   "dur": 6.88,
+   "text": "around that long debate. I see I see a big raging debate you know specifically in this little corner of the internet",
+   "label": "2:19"
+  },
+  {
+   "start": 146.0,
+   "dur": 8.64,
+   "text": "like uh speak machine well I guess he changed his name recently. Um, there's a lot of like agent hate. Uh, and I I I",
+   "label": "2:26"
+  },
+  {
+   "start": 154.64,
+   "dur": 9.36,
+   "text": "know some of the best programmers are still holding out like Casey and uh Jonathan Blow and Eric and",
+   "label": "2:34"
+  },
+  {
+   "start": 164.0,
+   "dur": 7.68,
+   "text": "those programmers I think are so I'm not that good at programming. You know, I don't even want to comment on this",
+   "label": "2:44"
+  },
+  {
+   "start": 171.68,
+   "dur": 9.839,
+   "text": "debate because uh I think people are wrong and right for different reasons on both sides and it's really complicated.",
+   "label": "2:51"
+  },
+  {
+   "start": 181.519,
+   "dur": 7.521,
+   "text": "Like I don't know. I I think there's a lot of brilliant tooling",
+   "label": "3:01"
+  },
+  {
+   "start": 189.04,
+   "dur": 8.559,
+   "text": "around the agents that like one really cracked person who actually tried codes and is really good at math will come up",
+   "label": "3:09"
+  },
+  {
+   "start": 197.599,
+   "dur": 8.64,
+   "text": "with you know the constraint system of lean and then release it and because of agents like everyone kind of has access",
+   "label": "3:17"
+  },
+  {
+   "start": 206.239,
+   "dur": 7.761,
+   "text": "to this without having to learn it. It's the same process as like how everyone used to have to learn assembly and then",
+   "label": "3:26"
+  },
+  {
+   "start": 214.0,
+   "dur": 7.28,
+   "text": "someone some genius you know stacked a layer of abstraction on top of it and now everyone is doing the new thing and",
+   "label": "3:34"
+  },
+  {
+   "start": 221.28,
+   "dur": 9.12,
+   "text": "like the the old gens every generation are like you can't do that you're not like you're not you're not cracked you know and they're right but everyone",
+   "label": "3:41"
+  },
+  {
+   "start": 230.4,
+   "dur": 8.16,
+   "text": "still does it anyway uh and there's more it's like what happened with Python there's more slop it's not quite is",
+   "label": "3:50"
+  },
+  {
+   "start": 238.56,
+   "dur": 6.72,
+   "text": "efficient and bare metal. Um, and yeah, anyway, enough enough about like programming. We've all heard this kind",
+   "label": "3:58"
+  },
+  {
+   "start": 245.28,
+   "dur": 6.72,
+   "text": "of debate uh over and over again. What I think is more interesting is how the LLM",
+   "label": "4:05"
+  },
+  {
+   "start": 252.0,
+   "dur": 8.0,
+   "text": "architecture will be applied to the other natural sciences. Is math a natural science? I don't know. Um,",
+   "label": "4:12"
+  },
+  {
+   "start": 260.0,
+   "dur": 6.96,
+   "text": "obviously people are talking about gene sequencing in biology and I don't know whatever in chemistry",
+   "label": "4:20"
+  },
+  {
+   "start": 266.96,
+   "dur": 9.04,
+   "text": "and uh I don't think anyone does physics anymore but to me behavior is the most interesting one. So kind of a lot of",
+   "label": "4:26"
+  },
+  {
+   "start": 276.0,
+   "dur": 8.0,
+   "text": "work that's going to be involved in adapting like the real world into the LLM world I",
+   "label": "4:36"
+  },
+  {
+   "start": 284.0,
+   "dur": 8.32,
+   "text": "think. Uh and this might already be happening. I don't know if if it is someone point me at it. Some behavior enthusiast in the comments. Uh but",
+   "label": "4:44"
+  },
+  {
+   "start": 292.32,
+   "dur": 7.12,
+   "text": "basically I was reading beyond freedom and dignity and Skinner is talking about a technology of behavior being really",
+   "label": "4:52"
+  },
+  {
+   "start": 299.44,
+   "dur": 9.199,
+   "text": "important to the future of humanity. Uh which I guess he means like a mass behavior modification device. Um you",
+   "label": "4:59"
+  },
+  {
+   "start": 308.639,
+   "dur": 8.241,
+   "text": "could argue we kind of already have that with like uh social media is kind of a Skinner box. chat GPT",
+   "label": "5:08"
+  },
+  {
+   "start": 316.88,
+   "dur": 9.599,
+   "text": "almost kind of a Skinner box, but I I don't think that that's exactly what he means. Like those things are modifying",
+   "label": "5:16"
+  },
+  {
+   "start": 326.479,
+   "dur": 6.641,
+   "text": "your behavior, but not really in a super malicious uh well, maybe they are. I don't know.",
+   "label": "5:26"
+  },
+  {
+   "start": 333.12,
+   "dur": 8.48,
+   "text": "They're they're just trying to get you to use the product as long as possible to make money, right? Um and it's for that goal of making money. It's not for",
+   "label": "5:33"
+  },
+  {
+   "start": 341.6,
+   "dur": 8.24,
+   "text": "the goal of explicitly like modifying or training a behavior into you, which I think is the much more interesting and",
+   "label": "5:41"
+  },
+  {
+   "start": 349.84,
+   "dur": 9.6,
+   "text": "promising direction that uh LLMs could take eventually or I don't know the the",
+   "label": "5:49"
+  },
+  {
+   "start": 359.44,
+   "dur": 4.319,
+   "text": "modification of behavior currently is like just get people addicted to media.",
+   "label": "5:59"
+  },
+  {
+   "start": 363.759,
+   "dur": 7.041,
+   "text": "That's kind of cool, I guess. I mean, it it has really changed things. I don't know if for the better. What I would",
+   "label": "6:03"
+  },
+  {
+   "start": 370.8,
+   "dur": 9.04,
+   "text": "like to see is like training people to do all kinds of other behaviors from afar. And that's a problem that's",
+   "label": "6:10"
+  },
+  {
+   "start": 379.84,
+   "dur": 8.639,
+   "text": "enormously difficult. First of all, like behavior as a science is really in its infancy. Skinner also mentions this like",
+   "label": "6:19"
+  },
+  {
+   "start": 388.479,
+   "dur": 7.761,
+   "text": "they still assign like the ancient Greeks philosophy of mind in college courses today. Like I literally had to",
+   "label": "6:28"
+  },
+  {
+   "start": 396.24,
+   "dur": 7.84,
+   "text": "read Vaido. Uh to be fair, that was like the first reading in a series of 20 that roughly",
+   "label": "6:36"
+  },
+  {
+   "start": 404.08,
+   "dur": 8.239,
+   "text": "ended with Skinner. So that's one thing, right? Like it it hasn't made that much progress because it's very difficult to",
+   "label": "6:44"
+  },
+  {
+   "start": 412.319,
+   "dur": 9.121,
+   "text": "make progress in behavior. Like I didn't know this, but Pavlov like took many years to to like verify respondent",
+   "label": "6:52"
+  },
+  {
+   "start": 421.44,
+   "dur": 8.72,
+   "text": "conditioning. like it had been observed before but like rigorizing it scientifically was a huge effort monumental achievement. Uh but we're",
+   "label": "7:01"
+  },
+  {
+   "start": 430.16,
+   "dur": 8.64,
+   "text": "like at the very beginning of of behavior. It's also super complicated and it's like a moving science. Like",
+   "label": "7:10"
+  },
+  {
+   "start": 438.8,
+   "dur": 8.239,
+   "text": "math will just sit there and kind of let you observe it. It doesn't really bend and move around. But people like they go",
+   "label": "7:18"
+  },
+  {
+   "start": 447.039,
+   "dur": 7.921,
+   "text": "all over the place. They talk to each other. They read things. They do different drugs. They eat food, they exercise, they go to different places,",
+   "label": "7:27"
+  },
+  {
+   "start": 454.96,
+   "dur": 7.28,
+   "text": "you know, and those things are all subtly and sometimes uh more substantially modifying their",
+   "label": "7:34"
+  },
+  {
+   "start": 462.24,
+   "dur": 5.04,
+   "text": "behavior. So, it's like really annoying to study.",
+   "label": "7:42"
+  },
+  {
+   "start": 467.28,
+   "dur": 8.8,
+   "text": "Now, if you could like harness uh the models up to humans, I think that would be really interesting. Like, if you",
+   "label": "7:47"
+  },
+  {
+   "start": 476.08,
+   "dur": 8.32,
+   "text": "could film everyone all the time. I mean, I say interesting like not in a good or bad way and kind of a neutral way. Like",
+   "label": "7:56"
+  },
+  {
+   "start": 484.4,
+   "dur": 7.6,
+   "text": "Skinner argues that this is going to be essential in the future and it would solve everything like poverty and war",
+   "label": "8:04"
+  },
+  {
+   "start": 492.0,
+   "dur": 7.12,
+   "text": "and all that bad stuff. Uh but on the other hand, like it's a surveillance state with artificial intelligence",
+   "label": "8:12"
+  },
+  {
+   "start": 499.12,
+   "dur": 8.799,
+   "text": "watching everyone. That that that is a little creepy. If we'll get to a point where everyone is constantly observed through cameras and microphones and",
+   "label": "8:19"
+  },
+  {
+   "start": 507.919,
+   "dur": 7.841,
+   "text": "that's all fed into a research agent that's conducting mass behavior experiments to advance the",
+   "label": "8:27"
+  },
+  {
+   "start": 515.76,
+   "dur": 9.199,
+   "text": "field of behavior. I wonder like how would you modify people from a distance like that? I don't",
+   "label": "8:35"
+  },
+  {
+   "start": 524.959,
+   "dur": 7.921,
+   "text": "really get that yet. I mean, you reward them with different things, but like it would involve wiring up kind of a a mass",
+   "label": "8:44"
+  },
+  {
+   "start": 532.88,
+   "dur": 10.959,
+   "text": "reward system if you wanted to encourage behavior from afar. I'm very very fuzzy on the details of that. Uh, but I think it's a fascinating area.",
+   "label": "8:52"
+  },
+  {
+   "start": 543.839,
+   "dur": 4.321,
+   "text": "You could do this with just verbal behavior with like internet chat rooms.",
+   "label": "9:03"
+  },
+  {
+   "start": 548.16,
+   "dur": 7.84,
+   "text": "Like I have the opportunity to do this in the vestibule. Um, but I think some people are kind of",
+   "label": "9:08"
+  },
+  {
+   "start": 556.0,
+   "dur": 8.16,
+   "text": "anti- AI and wouldn't want to be fed into a massive transformer.",
+   "label": "9:16"
+  },
+  {
+   "start": 564.16,
+   "dur": 2.64,
+   "text": "And then also like I don't really know.",
+   "label": "9:24"
+  },
+  {
+   "start": 566.8,
+   "dur": 8.719,
+   "text": "I think it's kind of cringe to do things like that without like a clear research angle. like if I was actually trying to study uh verbal behavior and I knew",
+   "label": "9:26"
+  },
+  {
+   "start": 575.519,
+   "dur": 7.681,
+   "text": "verbal behavior better, I've read some of it, but uh not nearly enough to warrant conducting",
+   "label": "9:35"
+  },
+  {
+   "start": 583.2,
+   "dur": 6.8,
+   "text": "an experiment like this, but I think it's interesting to",
+   "label": "9:43"
+  },
+  {
+   "start": 590.0,
+   "dur": 6.56,
+   "text": "to like theoretically construct an experiment, you know, not actually go through with it yet, but but like what",
+   "label": "9:50"
+  },
+  {
+   "start": 596.56,
+   "dur": 7.36,
+   "text": "would I be able to get out of could I possibly try to predict people's",
+   "label": "9:56"
+  },
+  {
+   "start": 603.92,
+   "dur": 4.88,
+   "text": "behavior given uh their interactions with other people?",
+   "label": "10:03"
+  },
+  {
+   "start": 608.8,
+   "dur": 5.68,
+   "text": "I don't know. I don't know. Kind of interesting. It's also really interesting to imagine the extreme case",
+   "label": "10:08"
+  },
+  {
+   "start": 614.48,
+   "dur": 8.88,
+   "text": "like we can solve uh behavior as well as we have like math or something. Uh, and",
+   "label": "10:14"
+  },
+  {
+   "start": 623.36,
+   "dur": 6.96,
+   "text": "remember I'm assuming like math is fully solved by the point uh you're watching this.",
+   "label": "10:23"
+  },
+  {
+   "start": 630.32,
+   "dur": 7.44,
+   "text": "Like imagine an artificial super intelligence that could predict your behavior out like an entire month. You",
+   "label": "10:30"
+  },
+  {
+   "start": 637.76,
+   "dur": 9.12,
+   "text": "know, it would take an enormous amount of compute, but that would be really freaky, you know, to to like read an app",
+   "label": "10:37"
+  },
+  {
+   "start": 646.88,
+   "dur": 5.199,
+   "text": "synopsis that would fully tell you what you were going to do for the next month.",
+   "label": "10:46"
+  },
+  {
+   "start": 652.079,
+   "dur": 6.241,
+   "text": "I guess then you'd have like a causality issue, but maybe it would account for that. It would be too smart for you.",
+   "label": "10:52"
+  },
+  {
+   "start": 658.32,
+   "dur": 8.16,
+   "text": "Another thing I want to point out is math has kind of these bells that get rung every once in a while when an achievement is solved. you know, like",
+   "label": "10:58"
+  },
+  {
+   "start": 666.48,
+   "dur": 8.4,
+   "text": "eight years ago when they solved Navier Stokes, uh, everyone freaked out. Like there there are kind of these councils that",
+   "label": "11:06"
+  },
+  {
+   "start": 674.88,
+   "dur": 9.04,
+   "text": "are like, \"All right, these are the hard problems.\" They're occasionally like airish. Someone will come along and say, \"These are a bunch of problems I can't",
+   "label": "11:14"
+  },
+  {
+   "start": 683.92,
+   "dur": 8.8,
+   "text": "solve.\" And then they get kind of achievement badges, you know, when they solve them.",
+   "label": "11:23"
+  },
+  {
+   "start": 692.72,
+   "dur": 6.48,
+   "text": "I'm not aware that there is a similar process for behavior, but I would love",
+   "label": "11:32"
+  },
+  {
+   "start": 699.2,
+   "dur": 7.68,
+   "text": "behavior professional to step up and uh show us that if if there is one. Yeah, I I'm not even sure exactly what that",
+   "label": "11:39"
+  },
+  {
+   "start": 706.88,
+   "dur": 9.04,
+   "text": "would be, you know, like why do people whistle? Uh it's tough because it's like different in different cases. behavior",
+   "label": "11:46"
+  },
+  {
+   "start": 715.92,
+   "dur": 7.039,
+   "text": "is is a very in motion science. Like you you can't think about it in the same way you'd",
+   "label": "11:55"
+  },
+  {
+   "start": 722.959,
+   "dur": 7.841,
+   "text": "think about math. Like the the concept of a contingency, I don't know. It it's kind of",
+   "label": "12:02"
+  },
+  {
+   "start": 730.8,
+   "dur": null,
+   "text": "also I guess it is kind of mathy. It's like very complex systems code and it's it's so interdependent on so many factors.",
+   "label": "12:10"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T05:10:22+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T00:10:22",
+  "lines": {
+   "0": [
+    [
+     "So AI just solved the",
+     null
+    ],
+    [
+     "Riemann",
+     "reman"
+    ],
+    [
+     "hypothesis not at the recording time of this video but I'm just",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "say it so that it",
+     null
+    ]
+   ],
+   "5": [
+    [
+     "sometimes visual reasoning. It's interesting it was able to solve the",
+     null
+    ],
+    [
+     "Riemann",
+     "reman"
+    ],
+    [
+     "hypothesis and other really complex",
+     null
+    ]
+   ],
+   "24": [
+    [
+     "around the agents that like one really cracked person who actually",
+     null
+    ],
+    [
+     "trad",
+     "tried"
+    ],
+    [
+     "codes and is really good at math will come up",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "still does it anyway uh and there's more it's like what happened with Python there's more slop it's not quite",
+     null
+    ],
+    [
+     "as",
+     "is"
+    ]
+   ],
+   "39": [
+    [
+     "could argue we kind of already have that with like uh social media is kind of a Skinner box.",
+     null
+    ],
+    [
+     "ChatGPT almost interesting",
+     "chat GPT"
+    ]
+   ],
+   "60": [
+    [
+     "could film everyone all the time.",
+     null
+    ],
+    [
+     "And,",
+     "I mean,"
+    ],
+    [
+     "I say interesting like not in a good or bad way",
+     null
+    ],
+    [
+     "in",
+     "and"
+    ],
+    [
+     "kind of a neutral way. Like",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "Kind of anti-AI",
+     "anti- AI"
+    ],
+    [
+     "and wouldn't want to be fed into a massive transformer.",
+     null
+    ]
+   ],
+   "86": [
+    [
+     "eight years ago when they solved",
+     null
+    ],
+    [
+     "Navier-Stokes,",
+     "Navier Stokes,"
+    ],
+    [
+     "uh, everyone freaked out. Like there there are kind of these councils that",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "are like, \"All right, these are the hard problems.\"",
+     null
+    ],
+    [
+     "Or",
+     "They're"
+    ],
+    [
+     "occasionally like",
+     null
+    ],
+    [
+     "Erdős.",
+     "airish."
+    ],
+    [
+     "Someone will come along and say, \"These are a bunch of problems I can't",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "also I guess it is kind of mathy. It's like very complex systems",
+     null
+    ],
+    [
+     "coded",
+     "code and"
+    ],
+    [
+     "it's it's so interdependent on so many factors.",
+     null
+    ]
+   ]
+  },
+  "fixes": 13,
+  "checked_seconds": 218.9,
+  "usd": 0.031,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:37",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:32",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:50",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:05",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:52",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:49",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:36",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "7:56",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "9:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "11:06",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:14",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "12:10",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

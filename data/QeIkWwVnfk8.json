@@ -1,0 +1,482 @@
+{
+ "id": "QeIkWwVnfk8",
+ "title": "Limitations of the human",
+ "channel": "neovimothee",
+ "published": "20260914",
+ "description": "",
+ "chapters": [
+  {
+   "start": 1,
+   "title": "Chapter 1: The limits of memory"
+  },
+  {
+   "start": 73,
+   "title": "Chapter 2: Emotional hurdles"
+  },
+  {
+   "start": 214,
+   "title": "Chapter 3: The placebo effect"
+  },
+  {
+   "start": 334,
+   "title": "Chapter 4: The failure of language"
+  }
+ ],
+ "duration": 589,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/QeIkWwVnfk8/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiih6DVBg==|48#27#100#10#10#0#default#rs$AOn4CLDjotUaXfGK4xM9zcOHUrkOkOYDTA|80#45#119#10#10#5000#M$M#rs$AOn4CLCYahEH2psWJMUytiqq3DZiyHXoUg|160#90#119#5#5#5000#M$M#rs$AOn4CLDKYM5375ltPKTqlOpS4WGbtwOYOQ|320#180#119#3#3#5000#M$M#rs$AOn4CLDZfeMxN9aSRg3X1CV0zHW_zvwsHA",
+ "segments": [
+  {
+   "start": 1.04,
+   "dur": 7.28,
+   "text": "the little sandbox that you get to live in for your whole life. By that I just mean like the the body and the mind and the immediate environment and",
+   "label": "0:01"
+  },
+  {
+   "start": 8.32,
+   "dur": 8.799,
+   "text": "opportunities. It has kind of a lot of limits that are imposed mentally and I feel them more and more as I grow up. So",
+   "label": "0:08"
+  },
+  {
+   "start": 17.119,
+   "dur": 6.961,
+   "text": "there's three that I can really think of. One is memory. Like I've realized I've kind of forgotten how to do certain",
+   "label": "0:17"
+  },
+  {
+   "start": 24.08,
+   "dur": 7.039,
+   "text": "things from the beginning of my major. I could relearn them probably, but like I don't know",
+   "label": "0:24"
+  },
+  {
+   "start": 31.119,
+   "dur": 7.361,
+   "text": "how to do triple integrals from calc 3 that use like the patchwork theorem or like I",
+   "label": "0:31"
+  },
+  {
+   "start": 38.48,
+   "dur": 6.0,
+   "text": "don't even know if the patchwork theorem is a thing. You know, I've forgotten it. And you can always rebreak the ground.",
+   "label": "0:38"
+  },
+  {
+   "start": 44.48,
+   "dur": 6.72,
+   "text": "It's easier than the first time for sure. And I'm not saying that to be like, well, you just shouldn't learn anything at all. You'll forget it.",
+   "label": "0:44"
+  },
+  {
+   "start": 51.2,
+   "dur": 8.64,
+   "text": "That's obviously ridiculous. But the amount of books that I've read that I just like haven't really retained. Maybe a small part of them is like deep down",
+   "label": "0:51"
+  },
+  {
+   "start": 59.84,
+   "dur": 3.92,
+   "text": "in my subconscious. I don't know. I always kind of think about that though.",
+   "label": "0:59"
+  },
+  {
+   "start": 63.76,
+   "dur": 9.76,
+   "text": "Like there's a lot of stuff that you just kind of lose to time. And then the next one is like emotions.",
+   "label": "1:03"
+  },
+  {
+   "start": 73.52,
+   "dur": 8.56,
+   "text": "Emotions like really hinder a lot of progress um and just kind of beat you up. And I mean, especially in light of",
+   "label": "1:13"
+  },
+  {
+   "start": 82.08,
+   "dur": 7.44,
+   "text": "like what happened to me over the summer, that's like an extreme example of of emotional dysregulation. Uh, but",
+   "label": "1:22"
+  },
+  {
+   "start": 89.52,
+   "dur": 9.36,
+   "text": "almost everyone I know deals with their emotions to some extent. And especially really smart programmers, like",
+   "label": "1:29"
+  },
+  {
+   "start": 98.88,
+   "dur": 7.36,
+   "text": "you would think you can just like sit down and uh do really difficult work,",
+   "label": "1:38"
+  },
+  {
+   "start": 106.24,
+   "dur": 7.519,
+   "text": "but often like something gets in the way of that. This feeling of I don't wanna um hopefully that's relatable to some of",
+   "label": "1:46"
+  },
+  {
+   "start": 113.759,
+   "dur": 6.801,
+   "text": "you but sometimes it's not relatable sometimes you have no problem whatsoever because for some reason your enjoyment",
+   "label": "1:53"
+  },
+  {
+   "start": 120.56,
+   "dur": 7.04,
+   "text": "with the difficult task is aligned like there have been times when I've been able to do a lots of math no problem",
+   "label": "2:00"
+  },
+  {
+   "start": 127.6,
+   "dur": 8.639,
+   "text": "lots of difficult low-level programming but then there are other times where something like tips in it and like the difficulty becomes more than the reward",
+   "label": "2:07"
+  },
+  {
+   "start": 136.239,
+   "dur": 7.681,
+   "text": "and then you're really like it's an uphill battle You know, at least in my experience, you can't really always",
+   "label": "2:16"
+  },
+  {
+   "start": 143.92,
+   "dur": 7.28,
+   "text": "control yourself. I guess if you look at it like behaviorally, behavior rewarded is behavior repeated. And if it's not",
+   "label": "2:23"
+  },
+  {
+   "start": 151.2,
+   "dur": 8.96,
+   "text": "rewarded, I mean, it's just like the reward isn't strong enough. I guess like usually the reward for those kinds of things is like",
+   "label": "2:31"
+  },
+  {
+   "start": 160.16,
+   "dur": 6.799,
+   "text": "really long term. If you're trying to develop, for instance, like some kind of product and you want to release it to",
+   "label": "2:40"
+  },
+  {
+   "start": 166.959,
+   "dur": 8.241,
+   "text": "the world, it's going to take way way more work than you think. U there's that saying like when you think you're 90% of",
+   "label": "2:46"
+  },
+  {
+   "start": 175.2,
+   "dur": 8.399,
+   "text": "the way there, you have 90% to go. And it's just enormously difficult to like polish a large surface area of a",
+   "label": "2:55"
+  },
+  {
+   "start": 183.599,
+   "dur": 6.881,
+   "text": "product. And often times it's very easy to just like give up and let the uh the",
+   "label": "3:03"
+  },
+  {
+   "start": 190.48,
+   "dur": 8.399,
+   "text": "massive amount of like difficult work ahead overwhelm you. So there's that one. Uh and it's really tough to process",
+   "label": "3:10"
+  },
+  {
+   "start": 198.879,
+   "dur": 8.241,
+   "text": "these emotional things like so I have this theory that Eric yelled at me for but that almost all kind of treatments",
+   "label": "3:18"
+  },
+  {
+   "start": 207.12,
+   "dur": 7.039,
+   "text": "for uh emotional stuff and I'm kind of talking between words here. another",
+   "label": "3:27"
+  },
+  {
+   "start": 214.159,
+   "dur": 7.121,
+   "text": "point I'll get to in a second, but is I I think it's all kind of placebo. So, like if you look at maybe therapy or",
+   "label": "3:34"
+  },
+  {
+   "start": 221.28,
+   "dur": 6.0,
+   "text": "meditation or uh having a mentor who's telling you the secrets of life, that's",
+   "label": "3:41"
+  },
+  {
+   "start": 227.28,
+   "dur": 9.92,
+   "text": "that's kind of my go-to vice. Um or what other treatments? I guess exercise and nutrition are kind of orthogonal.",
+   "label": "3:47"
+  },
+  {
+   "start": 237.2,
+   "dur": 7.679,
+   "text": "They're they're they're not really the same thing. Um but let's take meditation for an example. like I believe that",
+   "label": "3:57"
+  },
+  {
+   "start": 244.879,
+   "dur": 7.761,
+   "text": "works for people because they think it's working. And same thing for uh like YouTube videos that are telling you",
+   "label": "4:04"
+  },
+  {
+   "start": 252.64,
+   "dur": 9.2,
+   "text": "about your emotions or whatever. Like I'm pretty sure those only work because you want them to work and they'll work for the time being and maybe even quite",
+   "label": "4:12"
+  },
+  {
+   "start": 261.84,
+   "dur": 8.72,
+   "text": "well. Uh but the next time like life throws a period of hardship at you, you're going to need something else. Um,",
+   "label": "4:21"
+  },
+  {
+   "start": 270.56,
+   "dur": 7.28,
+   "text": "which is kind of why you see people go through like everyone kind of goes through a phase of trying meditation and we'll once in a while kind of bring it",
+   "label": "4:30"
+  },
+  {
+   "start": 277.84,
+   "dur": 6.88,
+   "text": "back as needed. Uh, but we'll also try like all these other things. Like it's rare that someone becomes a Zen master",
+   "label": "4:37"
+  },
+  {
+   "start": 284.72,
+   "dur": 8.56,
+   "text": "after like having difficulty focusing one time. You know, it it tends not to stick for most people over the course of",
+   "label": "4:44"
+  },
+  {
+   "start": 293.28,
+   "dur": 6.8,
+   "text": "their entire life. I I guess the same thing could be said for like faith or prayer. um when I become like more",
+   "label": "4:53"
+  },
+  {
+   "start": 300.08,
+   "dur": 8.0,
+   "text": "schizophrenic, I might try that one. And it seems like that works pretty well for some people, but it's like because",
+   "label": "5:00"
+  },
+  {
+   "start": 308.08,
+   "dur": 8.48,
+   "text": "you're just placeboing yourself that it does. Um and I mean, in a certain respect, like that is",
+   "label": "5:08"
+  },
+  {
+   "start": 316.56,
+   "dur": 4.16,
+   "text": "working. I'm not like knocking any of these things.",
+   "label": "5:16"
+  },
+  {
+   "start": 320.72,
+   "dur": 6.56,
+   "text": "Um maybe there is like a physiological basis for some of it, but a lot of it seems to me just works because you you",
+   "label": "5:20"
+  },
+  {
+   "start": 327.28,
+   "dur": 7.04,
+   "text": "say it works. Um and then to get back to that point from earlier, another big limitation I've found of the environment",
+   "label": "5:27"
+  },
+  {
+   "start": 334.32,
+   "dur": 8.4,
+   "text": "we're in is language is really kind of bad. And Wickenstein said this, he was actually famously really depressed his",
+   "label": "5:34"
+  },
+  {
+   "start": 342.72,
+   "dur": 8.0,
+   "text": "whole life, but um it's really difficult to talk about certain things like a lot of stuff",
+   "label": "5:42"
+  },
+  {
+   "start": 350.72,
+   "dur": 8.319,
+   "text": "that's acquired environmentally um you can map out with behavior very easily. You know, this is a key and we",
+   "label": "5:50"
+  },
+  {
+   "start": 359.039,
+   "dur": 6.961,
+   "text": "can say that by having a kid pick it up and then say key and the kid says key and you get it. But like when you start",
+   "label": "5:59"
+  },
+  {
+   "start": 366.0,
+   "dur": 8.16,
+   "text": "to get to things like emotions uh or a lot of like anything mentalistic, it's really difficult to",
+   "label": "6:06"
+  },
+  {
+   "start": 374.16,
+   "dur": 9.039,
+   "text": "exactly know what people mean. Like trying to have conversations with Eric about his emotional processing, which he's done a lot of work on. Uh he's",
+   "label": "6:14"
+  },
+  {
+   "start": 383.199,
+   "dur": 8.321,
+   "text": "like, \"Yeah, and then I noticed this.\" And I tunnel down on it. Like I kind of know what that means. like, okay, we we can kind of get it, but we can't really",
+   "label": "6:23"
+  },
+  {
+   "start": 391.52,
+   "dur": 7.519,
+   "text": "fully get it, you know, because words are just these floating pointers to meanings, and the meanings are dependent",
+   "label": "6:31"
+  },
+  {
+   "start": 399.039,
+   "dur": 9.121,
+   "text": "on the person and the history of the stuff they've read and what they understand. Um, and that's also like a huge problem in technical communication.",
+   "label": "6:39"
+  },
+  {
+   "start": 408.16,
+   "dur": 12.479,
+   "text": "Like if you've ever tried to talk seriously uh with another programmer beyond like basic stuff, it gets kind of difficult.",
+   "label": "6:48"
+  },
+  {
+   "start": 420.639,
+   "dur": 8.96,
+   "text": "Uh especially with more abstract mental models unless you're both really on the same page. But the thing is like",
+   "label": "7:00"
+  },
+  {
+   "start": 429.599,
+   "dur": 7.6,
+   "text": "you're essentially throwing out these pointers, but the pointers you're throwing out point to like slightly different areas in memory or slightly",
+   "label": "7:09"
+  },
+  {
+   "start": 437.199,
+   "dur": 9.921,
+   "text": "different things in memory for the other person. And yeah, I'm sure there's like been a philosopher who's tried to solve this. That might be what objectivism is.",
+   "label": "7:17"
+  },
+  {
+   "start": 447.12,
+   "dur": 8.079,
+   "text": "Uh but I really don't know how you would solve it. It seems seems really tough because words are all interconnected to each other.",
+   "label": "7:27"
+  },
+  {
+   "start": 455.199,
+   "dur": 6.56,
+   "text": "Uh but yeah, other limitations I guess are just",
+   "label": "7:35"
+  },
+  {
+   "start": 461.759,
+   "dur": 7.44,
+   "text": "especially like for me depression isn't really that strong. Although again like",
+   "label": "7:41"
+  },
+  {
+   "start": 469.199,
+   "dur": 9.761,
+   "text": "I don't know exactly like it's just a pointer. You know what I mean? It's a pointer to a bunch of observable behavior. Um that's all we we really",
+   "label": "7:49"
+  },
+  {
+   "start": 478.96,
+   "dur": 6.72,
+   "text": "have. I would say like when I'm not doing well, it's a lack of motivation",
+   "label": "7:58"
+  },
+  {
+   "start": 485.68,
+   "dur": 9.44,
+   "text": "more so than like sadness. Uh but at a certain point, you know, it's like you're just uh",
+   "label": "8:05"
+  },
+  {
+   "start": 495.12,
+   "dur": 8.4,
+   "text": "it's all semantics. It's like difficult to really make distinctions. Um I always find that kind of annoying and difficult",
+   "label": "8:15"
+  },
+  {
+   "start": 503.52,
+   "dur": 8.959,
+   "text": "in a medical context as well. It's like how is this precise at all? like like my self-reported data or like oh therapy,",
+   "label": "8:23"
+  },
+  {
+   "start": 512.479,
+   "dur": 7.281,
+   "text": "this is a good example. I I've never found it's easy to communicate things because",
+   "label": "8:32"
+  },
+  {
+   "start": 519.76,
+   "dur": 7.68,
+   "text": "like you you have all these different emotional states and thoughts over the course of like a week and then you're supposed to compress that down into",
+   "label": "8:39"
+  },
+  {
+   "start": 527.44,
+   "dur": 7.92,
+   "text": "something you tell to someone and it's like words are like I I have a reservoir here, you know, and I have a pin prick",
+   "label": "8:47"
+  },
+  {
+   "start": 535.36,
+   "dur": 10.72,
+   "text": "and like two seconds to impart the information in here. Um, yeah, it'll be interesting if we have technology that can bridge the gap more.",
+   "label": "8:55"
+  },
+  {
+   "start": 546.08,
+   "dur": 7.6,
+   "text": "I guess that's what a lot of transhumanists want, like streaming information directly to and from the",
+   "label": "9:06"
+  },
+  {
+   "start": 553.68,
+   "dur": 8.96,
+   "text": "brain. It's kind of cool, but obviously a little dystopian, but hey, like things are getting very dystopian anyway.",
+   "label": "9:13"
+  },
+  {
+   "start": 562.64,
+   "dur": 8.16,
+   "text": "Slowly day by day. There's like a Zen saying it's like uh if you go out in a mist, you'll get",
+   "label": "9:22"
+  },
+  {
+   "start": 570.8,
+   "dur": 8.159,
+   "text": "uh you won't like immediately get wet, but you'll get really you'll get wet to the bone. You know, it's it's like day by day. We're easing into the",
+   "label": "9:30"
+  },
+  {
+   "start": 578.959,
+   "dur": null,
+   "text": "surveillance state. Um but yeah, that's my thoughts on the limitations of the mind. Be interested to hear yours.",
+   "label": "9:38"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T05:10:48+00:00"
+}

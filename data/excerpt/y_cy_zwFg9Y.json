@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-17T05:10:48+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "AI just solved the Riemann hypothesis",
+   "t": 0.3,
+   "line": 0
+  },
+  {
+   "text": "lean is kind of a genius piece of technology",
+   "t": 60.6,
+   "line": 8
+  },
+  {
+   "text": "the last brick on top of this huge tower",
+   "t": 118.7,
+   "line": 15
+  },
+  {
+   "text": "make fun of JavaScript as much as you want",
+   "t": 127.0,
+   "line": 16
+  },
+  {
+   "text": "you're not cracked you know and they're right but everyone",
+   "t": 226.9,
+   "line": 28
+  },
+  {
+   "text": "beyond freedom and dignity",
+   "t": 293.8,
+   "line": 37
+  },
+  {
+   "text": "social media is kind of a Skinner box",
+   "t": 312.3,
+   "line": 39
+  },
+  {
+   "text": "behavior as a science is really in its infancy",
+   "t": 382.8,
+   "line": 48
+  },
+  {
+   "text": "I literally had to read Vaido",
+   "t": 394.9,
+   "line": 49
+  },
+  {
+   "text": "math will just sit there and kind of let you observe it",
+   "t": 438.8,
+   "line": 55
+  },
+  {
+   "text": "surveillance state with artificial intelligence",
+   "t": 496.0,
+   "line": 62
+  }
+ ],
+ "cost": 0.0136,
+ "dropped": 4
+}
