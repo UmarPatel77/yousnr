@@ -1,0 +1,271 @@
+{
+ "id": "ftQeB2wc9eE",
+ "title": "the enshittification of hackathons (the duck's foundation sponsor LT nextgen hack∧case)",
+ "channel": "cuboided",
+ "published": "20261216",
+ "description": "https://the-ducks-foundation.com/",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Introduction to hackathons"
+  },
+  {
+   "start": 62,
+   "title": "Chapter 2: Pre-GPT-3.5 era"
+  },
+  {
+   "start": 166,
+   "title": "Chapter 3: Post-GPT-3.5 era"
+  },
+  {
+   "start": 245,
+   "title": "Chapter 4: Modern trends and conclusion"
+  }
+ ],
+ "duration": 309,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/ftQeB2wc9eE/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiVvY3ZBg==|48#27#100#10#10#0#default#rs$AOn4CLB8xKazvCyodEY1GG_2e9wUmhgsig|80#45#63#10#10#5000#M$M#rs$AOn4CLDY-Lo7lAKPZuNDzMH4nbMX0A7fBw|160#90#63#5#5#5000#M$M#rs$AOn4CLDjKwlKsKD696omrEa1qJz7gazHBg|320#180#63#3#3#5000#M$M#rs$AOn4CLCBWopBilO7e2lLT8RvWJ3WDnblOg",
+ "segments": [
+  {
+   "start": 0.16,
+   "dur": 7.36,
+   "text": "Uh, how about we hear a word or two from our sponsor?",
+   "label": "0:00"
+  },
+  {
+   "start": 7.52,
+   "dur": 8.56,
+   "text": "Hi, I'm I from the Ducks Foundation. So, the Ducks Foundation's motto is this. You can read",
+   "label": "0:07"
+  },
+  {
+   "start": 16.08,
+   "dur": 7.439,
+   "text": "it on our website, but really it's to have fun with computer science. And so, like, raise your hand if this is your first hackathon. Like, a lot of you,",
+   "label": "0:16"
+  },
+  {
+   "start": 23.519,
+   "dur": 8.72,
+   "text": "okay, welcome to your first hackathon. I hope you had fun. Raise your hand if you participated in a hackathon before the 30th of November 2022.",
+   "label": "0:23"
+  },
+  {
+   "start": 32.239,
+   "dur": 6.801,
+   "text": "Only two of you. Okay. So, what's so special about the 30th of November 2022? Like, just shout it out.",
+   "label": "0:32"
+  },
+  {
+   "start": 39.04,
+   "dur": 8.24,
+   "text": "Yeah, you're right. 1500 days ago, chapter 53.5 came out. So, GPC 3.5 came out. And like from the time of the",
+   "label": "0:39"
+  },
+  {
+   "start": 47.28,
+   "dur": 7.2,
+   "text": "universe from the big bang connection packing for now, this is GPC 3.5. But like why why are you here now? and and",
+   "label": "0:47"
+  },
+  {
+   "start": 54.48,
+   "dur": 7.919,
+   "text": "how does GT 3.5 talk to you? Like what happened here? And so let's talk about student hackathon back in the day preach out GPT like before all of you were",
+   "label": "0:54"
+  },
+  {
+   "start": 62.399,
+   "dur": 7.841,
+   "text": "probably born and so having fun preach or similarly to like this one an event we're usually on university campus where students have 24 hours to engineer our",
+   "label": "1:02"
+  },
+  {
+   "start": 70.24,
+   "dur": 6.559,
+   "text": "product. It's usually about software and she set to a panel of human judges for sponsorships kind of like this one.",
+   "label": "1:10"
+  },
+  {
+   "start": 76.799,
+   "dur": 7.68,
+   "text": "So, hackathon's pre-trad 3.5 for like mostly stem people unlike this one because you have to hand code",
+   "label": "1:16"
+  },
+  {
+   "start": 84.479,
+   "dur": 8.64,
+   "text": "your thing because you had no vi coding available and there's no way that any of these sorry people any of these",
+   "label": "1:24"
+  },
+  {
+   "start": 93.119,
+   "dur": 7.601,
+   "text": "there's no way that any of these people knew about cloud code also like right now I don't think any of you spent time debugging like in in a traditional",
+   "label": "1:33"
+  },
+  {
+   "start": 100.72,
+   "dur": 7.039,
+   "text": "hackathon you spent about like most of your time debugging your final product of approach And some hackathon projects back then",
+   "label": "1:40"
+  },
+  {
+   "start": 107.759,
+   "dur": 9.121,
+   "text": "were like stop learning simulator study your binder like recipe book. These are fine projects but you'd see them every hackathon. I knew they get they get old",
+   "label": "1:47"
+  },
+  {
+   "start": 116.88,
+   "dur": 7.76,
+   "text": "once in a while. Really really cool projects back then were like uh what was this one? This looks like they 3D printed they made it available so that",
+   "label": "1:56"
+  },
+  {
+   "start": 124.64,
+   "dur": 9.2,
+   "text": "you could 3D print a sensu and uh oh and they had a website that let you use that 3D democratized medical access",
+   "label": "2:04"
+  },
+  {
+   "start": 133.84,
+   "dur": 8.64,
+   "text": "available and they won the pit challenge 20.1 and they ended up sponsoring next year's hack out of it and another one was doing Stanford tree hacks in 2015",
+   "label": "2:13"
+  },
+  {
+   "start": 142.48,
+   "dur": 8.64,
+   "text": "like 11 years ago where back in the day before cloud code you could draw a website mockup and they would make a website mockup",
+   "label": "2:22"
+  },
+  {
+   "start": 151.12,
+   "dur": 8.399,
+   "text": "and automatically like writes CSS and and so hackathons GP 3.5 can be summarized as like a place where a bunch",
+   "label": "2:31"
+  },
+  {
+   "start": 159.519,
+   "dur": 6.881,
+   "text": "of CS nerds who don't shower makes now now we're back to reality hackathons",
+   "label": "2:39"
+  },
+  {
+   "start": 166.4,
+   "dur": 8.96,
+   "text": "in the postg world and so right now AI models can code really really really well like I'm surprised how well they can code and because of that a lot of",
+   "label": "2:46"
+  },
+  {
+   "start": 175.36,
+   "dur": 6.959,
+   "text": "other people who couldn't code like nonable people could develop software and cool AI companies started sponsoring hackathon like AI AI sponsorships were",
+   "label": "2:55"
+  },
+  {
+   "start": 182.319,
+   "dur": 8.481,
+   "text": "not a thing and because of that it became background excuses like a lot of people do that and it became not 80% and then the CS major like exploded in",
+   "label": "3:02"
+  },
+  {
+   "start": 190.8,
+   "dur": 8.56,
+   "text": "popularity like 2019 2020 when the like software market was cool and you could get a job and then because of that like more",
+   "label": "3:10"
+  },
+  {
+   "start": 199.36,
+   "dur": 7.68,
+   "text": "people came and participants had to make cooler and cooler projects to survive and the really really cool projects now include like a Grammarly for maths where",
+   "label": "3:19"
+  },
+  {
+   "start": 207.04,
+   "dur": 7.04,
+   "text": "they formally verify your math to be true like part of the reason why the rainbow [snorts] and then during staff hacks",
+   "label": "3:27"
+  },
+  {
+   "start": 214.08,
+   "dur": 7.04,
+   "text": "they made a machine and where it's like surgery where any doctor could drag and",
+   "label": "3:34"
+  },
+  {
+   "start": 221.12,
+   "dur": 7.92,
+   "text": "drop surgery kind of like how you code and like these are the cool projects and so hackathons no students have had to",
+   "label": "3:41"
+  },
+  {
+   "start": 229.04,
+   "dur": 7.759,
+   "text": "try harder and harder to win at hackathons like back in the day these projects were cool but they're nowhere near like the project that we have today",
+   "label": "3:49"
+  },
+  {
+   "start": 236.799,
+   "dur": 8.401,
+   "text": "and last up because of all of this it covers like two things that I call a certification of hackathons and polarization type hackathon and CS",
+   "label": "3:56"
+  },
+  {
+   "start": 245.2,
+   "dur": 8.399,
+   "text": "events and so the certification of hackathons became from like a cool place to make CS projects to let's make this chart like kind of like next gen and",
+   "label": "4:05"
+  },
+  {
+   "start": 253.599,
+   "dur": 8.641,
+   "text": "then the polarization of CS events is like super serious one like super silly ones like we're looking for next make the next like uh super starter or we're",
+   "label": "4:13"
+  },
+  {
+   "start": 262.24,
+   "dur": 7.28,
+   "text": "just looking to have fun like the polarization of that and that's where the Ducks Foundation comes in and the Ducks Foundation we want to support you all to make crazy projects and we want",
+   "label": "4:22"
+  },
+  {
+   "start": 269.52,
+   "dur": 7.2,
+   "text": "you to fool around at hackathons. We want you to make 5G le code of multiverse time travel. We want you to make a website that turns any [laughter] website into a dating project. We want",
+   "label": "4:29"
+  },
+  {
+   "start": 276.72,
+   "dur": 7.36,
+   "text": "you to make horse tinder for that. But anyways, like and most importantly, we want your for your heart to be in the work. And so that was the",
+   "label": "4:36"
+  },
+  {
+   "start": 284.08,
+   "dur": 7.2,
+   "text": "Ducks Foundation. Yay. Oh, and also oh and you can visit my booth here. Oh, and also thank you to all the organizers and",
+   "label": "4:44"
+  },
+  {
+   "start": 291.28,
+   "dur": 12.479,
+   "text": "volunteers. Like you really deserve a climate and a vacation. [applause]",
+   "label": "4:51"
+  },
+  {
+   "start": 303.759,
+   "dur": null,
+   "text": "Hello. And that was the document foundation. Thank you for listening.",
+   "label": "5:03"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T07:46:24+00:00"
+}
