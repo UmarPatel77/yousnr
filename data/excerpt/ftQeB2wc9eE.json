@@ -1,0 +1,54 @@
+{
+ "made": "2026-12-17T07:46:44+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "fun with computer science",
+   "t": 18.2,
+   "line": 2
+  },
+  {
+   "text": "1500 days ago, ChatGPT 3.5 came out",
+   "t": 40.6,
+   "line": 5
+  },
+  {
+   "text": "no way that any of these people knew about cloud code",
+   "t": 93.5,
+   "line": 12
+  },
+  {
+   "text": "a bunch of CS nerds who don't shower",
+   "t": 158.9,
+   "line": 19
+  },
+  {
+   "text": "a Grammarly for maths",
+   "t": 205.7,
+   "line": 25
+  },
+  {
+   "text": "certification of hackathons",
+   "t": 241.2,
+   "line": 30
+  },
+  {
+   "text": "polarization of CS events",
+   "t": 254.1,
+   "line": 32
+  },
+  {
+   "text": "5G le code of multiverse time travel",
+   "t": 271.7,
+   "line": 34
+  },
+  {
+   "text": "horse tinder",
+   "t": 277.3,
+   "line": 35
+  }
+ ],
+ "cost": 0.00871,
+ "dropped": 0
+}

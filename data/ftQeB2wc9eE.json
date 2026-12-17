@@ -267,5 +267,169 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-17T07:46:24+00:00"
+ "added": "2026-12-17T07:46:24+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T02:46:24",
+  "lines": {
+   "5": [
+    [
+     "Yeah, you're right. 1500 days ago,",
+     null
+    ],
+    [
+     "ChatGPT 3.5",
+     "chapter 53.5"
+    ],
+    [
+     "came out. So,",
+     null
+    ],
+    [
+     "GPT",
+     "GPC"
+    ],
+    [
+     "3.5 came out. And like from the time of the",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "universe from the big bang connection packing for now, this is",
+     null
+    ],
+    [
+     "GPT",
+     "GPC"
+    ],
+    [
+     "3.5. But like why why are you here now? and and",
+     null
+    ]
+   ],
+   "7": [
+    [
+     "how does GT 3.5 talk to",
+     null
+    ],
+    [
+     "do with it?",
+     "you?"
+    ],
+    [
+     "Like what happened here? And so let's talk about student hackathon back in the day preach out GPT like before all of you were",
+     null
+    ]
+   ],
+   "16": [
+    [
+     "you could 3D print a",
+     null
+    ],
+    [
+     "stethoscope",
+     "sensu"
+    ],
+    [
+     "and uh oh and they had a website that",
+     null
+    ],
+    [
+     "lets",
+     "let"
+    ],
+    [
+     "you use that 3D democratized medical access",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "available and they won the",
+     null
+    ],
+    [
+     "pitch",
+     "pit"
+    ],
+    [
+     "challenge 20.1 and they ended up sponsoring next year's hack out of it and another one was doing Stanford",
+     null
+    ],
+    [
+     "Treehacks",
+     "tree hacks"
+    ],
+    [
+     "in 2015",
+     null
+    ]
+   ]
+  },
+  "fixes": 8,
+  "checked_seconds": 82.8,
+  "usd": 0.0117,
+  "version": 3,
+  "flagged": [
+   [
+    "0:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:39",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:47",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:31",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:39",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:46",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
