@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-17T05:12:29+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I am a high school student with a life",
+   "t": 26.5,
+   "line": 3
+  },
+  {
+   "text": "unbounded growth KV caches",
+   "t": 65.7,
+   "line": 8
+  },
+  {
+   "text": "human memory is not lossless",
+   "t": 83.8,
+   "line": 10
+  },
+  {
+   "text": "catastrophic forgetting",
+   "t": 126.6,
+   "line": 16
+  },
+  {
+   "text": "Google has a experimental architecture called Titans",
+   "t": 138.0,
+   "line": 18
+  },
+  {
+   "text": "updated by a surprise measurement",
+   "t": 146.5,
+   "line": 19
+  },
+  {
+   "text": "Google's sleep paradigm",
+   "t": 181.0,
+   "line": 23
+  },
+  {
+   "text": "knowledge seeding",
+   "t": 187.5,
+   "line": 24
+  },
+  {
+   "text": "hnet",
+   "t": 232.0,
+   "line": 29
+  },
+  {
+   "text": "running a frozen brain and cloning it a thousand times",
+   "t": 275.2,
+   "line": 35
+  },
+  {
+   "text": "every single instance of it should be a unique individual",
+   "t": 285.7,
+   "line": 36
+  },
+  {
+   "text": "more like parenting",
+   "t": 329.7,
+   "line": 41
+  },
+  {
+   "text": "giving it play time?",
+   "t": 332.8,
+   "line": 42
+  },
+  {
+   "text": "AI training becomes more of a psychological problem",
+   "t": 354.8,
+   "line": 44
+  }
+ ],
+ "cost": 0.01099,
+ "dropped": 0
+}

@@ -1,0 +1,577 @@
+{
+ "id": "nh9-oOiwhsM",
+ "title": "Why I'm (still) building RNNs in the age of attention",
+ "channel": "jrz9761code",
+ "published": "20261129",
+ "description": "github repo: https://github.com/jrz97619761/test-model-thing\n(I'd really appreciate contributions!)\n\ncontinual learning has been language models' largest bottleneck. yet, is it really because it's so hard, or have we just been looking at the wrong place? is it simply because the frontier labs are too fixated on existing methods?\n\nI think that we're simply missing the biggest paradigm shift in the AI industry since the llm boom began. here's why.",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The challenge of AI learning"
+  },
+  {
+   "start": 46,
+   "title": "Chapter 2: Limitations of modern memory"
+  },
+  {
+   "start": 112,
+   "title": "Chapter 3: Proposing a new architecture"
+  },
+  {
+   "start": 226,
+   "title": "Chapter 4: Improving tokenization"
+  },
+  {
+   "start": 253,
+   "title": "Chapter 5: The paradigm shift in training"
+  },
+  {
+   "start": 322,
+   "title": "Chapter 6: A new approach to AI society"
+  },
+  {
+   "start": 390,
+   "title": "Chapter 7: Conclusion and next steps"
+  }
+ ],
+ "duration": 424,
+ "category": "People & Blogs",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/nh9-oOiwhsM/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiS1bDYBg==|48#27#100#10#10#0#default#rs$AOn4CLCR0-tPs5y6SkPh4WYtmPqKJBQNKQ|80#45#86#10#10#5000#M$M#rs$AOn4CLC31ZCDrEmB9gdc8xse440CjKPu-A|160#90#86#5#5#5000#M$M#rs$AOn4CLAvLogREZjLRzLe0tO8Tb8-Iwm4zg|320#180#86#3#3#5000#M$M#rs$AOn4CLBNhzdYEqEZhjwuaLYVrtZO7z2iIg",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 7.6,
+   "text": "Continual learning is very much an unsolved problem in AI, but it's also a problem that not very many people have actually paid attention to. Frontier",
+   "label": "0:00"
+  },
+  {
+   "start": 7.6,
+   "dur": 8.079,
+   "text": "labs are building LLMs and scaling them without much thought, and people with more experimental ideas generally can't get enough compute or resources to",
+   "label": "0:07"
+  },
+  {
+   "start": 15.679,
+   "dur": 7.44,
+   "text": "actually test them. I find this problem particularly important, which is why I've been working even for the past few months to try and tackle this issue in",
+   "label": "0:15"
+  },
+  {
+   "start": 23.119,
+   "dur": 5.121,
+   "text": "different ways. Keep in mind while I would love to work on this all the time, I am a high school student with a life.",
+   "label": "0:23"
+  },
+  {
+   "start": 28.24,
+   "dur": 8.56,
+   "text": "So progress has been slower than I would have liked. More fundamentally, however, I think a paradigm shift needs to happen in the way we build AIs before a",
+   "label": "0:28"
+  },
+  {
+   "start": 36.8,
+   "dur": 10.16,
+   "text": "continually learning system really gets built. What is this paradigm shift you may ask? Well, let me explain. First of all, let me use the example of something a lot of labs have been fixated on.",
+   "label": "0:36"
+  },
+  {
+   "start": 46.96,
+   "dur": 9.119,
+   "text": "Exact recall. Many leading labs and AI researchers argue that the transformer and attention architecture is superior over recurrent neural networks because",
+   "label": "0:46"
+  },
+  {
+   "start": 56.079,
+   "dur": 7.201,
+   "text": "over long periods of time recurrent neural networks have lossy memory and fail to recall things past a certain",
+   "label": "0:56"
+  },
+  {
+   "start": 63.28,
+   "dur": 7.519,
+   "text": "point. Rather, modern LLMs rely on unbounded growth KV caches. And while that is a form of lossless memory, it",
+   "label": "1:03"
+  },
+  {
+   "start": 70.799,
+   "dur": 7.68,
+   "text": "suffers from running in quadratic time while also taking up more memory because the KV cache is unbounded and it has to",
+   "label": "1:10"
+  },
+  {
+   "start": 78.479,
+   "dur": 7.68,
+   "text": "be lossless. What I think really settles this debate, however, is the fact that human memory is not lossless. We as",
+   "label": "1:18"
+  },
+  {
+   "start": 86.159,
+   "dur": 4.081,
+   "text": "humans have pretty short working memory and forget things after a quick while.",
+   "label": "1:26"
+  },
+  {
+   "start": 90.24,
+   "dur": 7.6,
+   "text": "As an example, you're not going to be remembering an entirety of a large codebase losslessly, but instead you might remember what the names of the",
+   "label": "1:30"
+  },
+  {
+   "start": 97.84,
+   "dur": 8.16,
+   "text": "files are, what some important code is, etc., and check the details whenever you need to. What separates us from AIs, however, is that we have long-term",
+   "label": "1:37"
+  },
+  {
+   "start": 106.0,
+   "dur": 6.72,
+   "text": "memory. And that is something that AIs don't currently have, and what I think is the missing link to continual memory.",
+   "label": "1:46"
+  },
+  {
+   "start": 112.72,
+   "dur": 8.079,
+   "text": "In my initial video from over two months ago, I tried to remedy this by letting the optimizer run for an unlimited amount of time and attempting to",
+   "label": "1:52"
+  },
+  {
+   "start": 120.799,
+   "dur": 7.361,
+   "text": "eliminate the inference stage. What I learned, however, was that language models suffer from something called catastrophic forgetting where",
+   "label": "2:00"
+  },
+  {
+   "start": 128.16,
+   "dur": 8.159,
+   "text": "essentially the model simply forgets what it learns a while back. From your help and my own research, however, I have found some potential methods to",
+   "label": "2:08"
+  },
+  {
+   "start": 136.319,
+   "dur": 8.401,
+   "text": "remedying that. For instance, Google has a experimental architecture called Titans, which is quite interesting because it relies on a special set of",
+   "label": "2:16"
+  },
+  {
+   "start": 144.72,
+   "dur": 7.28,
+   "text": "weights in the model that is updated by a surprise measurement of how new and interesting this information is to the",
+   "label": "2:24"
+  },
+  {
+   "start": 152.0,
+   "dur": 9.12,
+   "text": "model. The original paper combined this with sliding window attention, which is essentially attention, but constrained to only seeing the last N tokens. But I",
+   "label": "2:32"
+  },
+  {
+   "start": 161.12,
+   "dur": 8.96,
+   "text": "propose putting Titans together with an RNN where the RNN acts as the working memory with its recurrent state and the Titan's module act as the long-term",
+   "label": "2:41"
+  },
+  {
+   "start": 170.08,
+   "dur": 9.2,
+   "text": "memory. Now, while this is a bit better, this model would probably still suffer from a lot of catastrophic forgetting, which is why we need a third component.",
+   "label": "2:50"
+  },
+  {
+   "start": 179.28,
+   "dur": 8.239,
+   "text": "One day, I found out about Google's sleep paradigm. This paradigm is effectively introduced two new mechanisms to a language model.",
+   "label": "2:59"
+  },
+  {
+   "start": 187.519,
+   "dur": 8.241,
+   "text": "knowledge seeding, a sort of memory consolidation/sself distillation process, and dreaming, a synthetic data generation and training process. I'm not",
+   "label": "3:07"
+  },
+  {
+   "start": 195.76,
+   "dur": 7.839,
+   "text": "going to go into too much detail here, but my idea is to combine this two-stage process of knowledge consolidation with",
+   "label": "3:15"
+  },
+  {
+   "start": 203.599,
+   "dur": 7.681,
+   "text": "Titans and an RNN. because this hasn't been tested before. What I think could happen is if we let this three-step",
+   "label": "3:23"
+  },
+  {
+   "start": 211.28,
+   "dur": 7.84,
+   "text": "paradigm of short-term RNN memory, medium-term Titans memory, and long-term weight consolidation, we could see the",
+   "label": "3:31"
+  },
+  {
+   "start": 219.12,
+   "dur": 7.839,
+   "text": "results of it over time. I will also add as a side note that instead of bite level or BPE by parent coding models as",
+   "label": "3:39"
+  },
+  {
+   "start": 226.959,
+   "dur": 7.84,
+   "text": "I've tested before I want to test another new piece of architecture hnet which essentially allows learned",
+   "label": "3:46"
+  },
+  {
+   "start": 234.799,
+   "dur": 9.201,
+   "text": "groupings of bytes recursively as they come into the model. This should significantly reduce the amount of tokens the model is to process in a bite",
+   "label": "3:54"
+  },
+  {
+   "start": 244.0,
+   "dur": 9.04,
+   "text": "level model while not having a fixed vocabulary like a BPE model such that the model can't learn new words, invent new sentences, etc. Now, some of you",
+   "label": "4:04"
+  },
+  {
+   "start": 253.04,
+   "dur": 8.4,
+   "text": "might rightfully ask how are we going to parallelize this? If a model's interaction with every single user changes its weights in different ways,",
+   "label": "4:13"
+  },
+  {
+   "start": 261.44,
+   "dur": 7.28,
+   "text": "we can't really batch the model and process a thousand users at once. But that's not the point of this. I don't",
+   "label": "4:21"
+  },
+  {
+   "start": 268.72,
+   "dur": 6.32,
+   "text": "want parallelization because while it's cheaper and is able to maximize more compute, what you're effectively doing",
+   "label": "4:28"
+  },
+  {
+   "start": 275.04,
+   "dur": 7.52,
+   "text": "is running a frozen brain and cloning it a thousand times to serve a thousand users. not being paralyzable should be",
+   "label": "4:35"
+  },
+  {
+   "start": 282.56,
+   "dur": 8.079,
+   "text": "an inherent quality of this model architecture because every single instance of it should be a unique individual with its own memories, its",
+   "label": "4:42"
+  },
+  {
+   "start": 290.639,
+   "dur": 7.761,
+   "text": "own learned experiences, its own interests, all this sorts of stuff because the data that it accepts from the user that it learns from and the",
+   "label": "4:50"
+  },
+  {
+   "start": 298.4,
+   "dur": 7.44,
+   "text": "world around it is different for every instance. Because each instance of these models would be entirely unique and with",
+   "label": "4:58"
+  },
+  {
+   "start": 305.84,
+   "dur": 8.88,
+   "text": "its own experiences, a swarm of these models would offer different ideas and opinions rather than just being the same few models cloned over and over again.",
+   "label": "5:05"
+  },
+  {
+   "start": 314.72,
+   "dur": 8.16,
+   "text": "Each model would be unique with its own personality. And that's the paradigm shift I was talking about at the beginning of the video. In fact, instead",
+   "label": "5:14"
+  },
+  {
+   "start": 322.88,
+   "dur": 8.08,
+   "text": "of ruthlessly scraping the internet for data and squeezing them all into one model, why don't we try and approach model training more like parenting and",
+   "label": "5:22"
+  },
+  {
+   "start": 330.96,
+   "dur": 8.4,
+   "text": "have it learn step by step while giving it play time? You know, having kid feel things. And maybe instead of one generalist model, we could have a swarm",
+   "label": "5:30"
+  },
+  {
+   "start": 339.36,
+   "dur": 8.96,
+   "text": "of smaller models each specialized in the field like math and coding and physics and other forms of science and them working together to do research and",
+   "label": "5:39"
+  },
+  {
+   "start": 348.32,
+   "dur": 8.08,
+   "text": "create new scientific, medical, and machine learning breakthroughs rather than specifically a generalist model. As such, AI training becomes more of a",
+   "label": "5:48"
+  },
+  {
+   "start": 356.4,
+   "dur": 7.6,
+   "text": "psychological problem. And if we approach it that way from the bottom up instead of the top down, maybe AIS will be aligned from the start. We don't",
+   "label": "5:56"
+  },
+  {
+   "start": 364.0,
+   "dur": 9.12,
+   "text": "know. I'm sure I can poke holes in all my arguments and find problems that we need to fix, and I would absolutely appreciate that, but it would be cool to",
+   "label": "6:04"
+  },
+  {
+   "start": 373.12,
+   "dur": 7.76,
+   "text": "just develop these ideas further and see where we can take them. Feel free to share ideas and criticisms in the comments. And if you have any code to",
+   "label": "6:13"
+  },
+  {
+   "start": 380.88,
+   "dur": 9.12,
+   "text": "contribute, head to my GitHub repo in the description and open an issue, a PR, or just contribute into discussion over there. As a quick summary, continue",
+   "label": "6:20"
+  },
+  {
+   "start": 390.0,
+   "dur": 8.0,
+   "text": "learning is a problem that's being worked on, but not by enough people. And my approach is to incorporate a memory architecture that works differently from",
+   "label": "6:30"
+  },
+  {
+   "start": 398.0,
+   "dur": 7.12,
+   "text": "the traditional transformer attention paradigm and to change the way we train and treat these models in order to",
+   "label": "6:38"
+  },
+  {
+   "start": 405.12,
+   "dur": 9.44,
+   "text": "perhaps make them learn on the fly. I'm really excited to work with you guys on this project, especially because of things like testing various RNNs or",
+   "label": "6:45"
+  },
+  {
+   "start": 414.56,
+   "dur": 6.079,
+   "text": "simply testing and experimenting with some of these ideas and architectures that I've brought up today.",
+   "label": "6:54"
+  },
+  {
+   "start": 420.639,
+   "dur": null,
+   "text": "I hope you enjoyed this video and thank you very much.",
+   "label": "7:00"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-17T05:12:07+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T00:12:07",
+  "lines": {
+   "24": [
+    [
+     "knowledge seeding, a sort of memory",
+     null
+    ],
+    [
+     "consolidation/self-distillation",
+     "consolidation/sself distillation"
+    ],
+    [
+     "process, and dreaming, a synthetic data generation and training process. I'm not",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "results of it over time. I will also add as a side note that instead of",
+     null
+    ],
+    [
+     "byte-level",
+     "bite level"
+    ],
+    [
+     "or BPE by parent coding models as",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "groupings of bytes recursively as they come into the model. This should significantly reduce the amount of tokens the model",
+     null
+    ],
+    [
+     "has",
+     "is"
+    ],
+    [
+     "to process in a",
+     null
+    ],
+    [
+     "byte-level",
+     "bite"
+    ]
+   ],
+   "31": [
+    [
+     "",
+     "level"
+    ],
+    [
+     "model while not having a fixed vocabulary like a BPE model such that the model can't learn new words, invent new sentences, etc. Now, some of you",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "own learned experiences, its own interests, all this sorts of stuff because the data that it accepts from the user",
+     null
+    ],
+    [
+     "and",
+     "that"
+    ],
+    [
+     "it learns from and the",
+     null
+    ]
+   ],
+   "42": [
+    [
+     "have it learn step by step while giving it play time? You know, having",
+     null
+    ],
+    [
+     "it",
+     "kid"
+    ],
+    [
+     "feel things. And maybe instead of one generalist model, we could have a swarm",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "contribute, head to my GitHub repo in the description and open an issue, a PR, or just contribute",
+     null
+    ],
+    [
+     "in the",
+     "into"
+    ],
+    [
+     "discussion over there. As a quick summary, continue",
+     null
+    ]
+   ]
+  },
+  "fixes": 7,
+  "checked_seconds": 130.1,
+  "usd": 0.0184,
+  "version": 3,
+  "flagged": [
+   [
+    "0:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:16",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:41",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:23",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:39",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:54",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:04",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:30",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:20",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
+}

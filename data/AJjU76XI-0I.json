@@ -424,5 +424,272 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-17T05:11:41+00:00"
+ "added": "2026-12-17T05:11:41+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T00:11:41",
+  "lines": {
+   "7": [
+    [
+     "I'll deal with that later. So it's just a TOML file. Uh eventually yeah",
+     null
+    ],
+    [
+     "Lua",
+     "Lewis"
+    ],
+    [
+     "scripting would be nice but you can see it's quite short. Uh there aren't too",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "many options yet and that's because I actually found that I don't need that many options but there are a good amount of them. So",
+     null
+    ],
+    [
+     "I've",
+     ""
+    ],
+    [
+     "got clipboard history.",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "It's just like make up your mind. And also like who the hell is using",
+     null
+    ],
+    [
+     "bottom",
+     "botm"
+    ],
+    [
+     "center",
+     null
+    ],
+    [
+     "sixth?",
+     "6?"
+    ],
+    [
+     "Like I get I can turn it off, but like really the approach I took is I",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "I have Spotify",
+     null
+    ],
+    [
+     "play/pause.",
+     "play pause."
+    ],
+    [
+     "I don't know how Raycast did theirs, but there's always a second of latency and this one is like instant. I can",
+     null
+    ],
+    [
+     "tail drop",
+     "tailrop"
+    ],
+    [
+     "my",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "Oh, and then OCR. That reminded me they uh Wow,",
+     null
+    ],
+    [
+     "Raycast",
+     "Rick has"
+    ],
+    [
+     "lagged everything out. Uh, I have OCR, too. So, I can select an",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "lot of people in this community are like hardcore",
+     null
+    ],
+    [
+     "Vim-pilled.",
+     "Vimill."
+    ],
+    [
+     "They don't like to touch agentic development at all. Um, and so I was kind of one of those",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "able to throw this thing together and have it be actually good. Um, I don't know, it was kind of",
+     null
+    ],
+    [
+     "eye-opening",
+     "eye opening"
+    ],
+    [
+     "in",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "You know the tail drop",
+     "tailrop"
+    ],
+    [
+     "CLI",
+     null
+    ],
+    [
+     "hands-off",
+     "hands off"
+    ],
+    [
+     "things and then like load that into I just don't really care about specific implementation. Oh,",
+     null
+    ]
+   ],
+   "52": [
+    [
+     "and one more feature I forgot to mention is",
+     null
+    ],
+    [
+     "self-modification.",
+     "self modification."
+    ],
+    [
+     "Uh, so if I hit command S, which is my binding for it, I can send an agent that has the context",
+     null
+    ]
+   ]
+  },
+  "fixes": 12,
+  "checked_seconds": 155.2,
+  "usd": 0.022,
+  "version": 3,
+  "flagged": [
+   [
+    "0:21",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:52",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:25",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:52",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:22",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:23",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:03",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:15",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:33",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:50",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:25",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:46",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:20",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

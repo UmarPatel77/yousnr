@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-17T05:12:05+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "you're charging me to change like front-end CSS",
+   "t": 26.4,
+   "line": 3
+  },
+  {
+   "text": "I called it ray march because that's a cooler algorithm",
+   "t": 34.7,
+   "line": 4
+  },
+  {
+   "text": "it's turning into an everything app",
+   "t": 80.2,
+   "line": 10
+  },
+  {
+   "text": "who the hell is using bottom center sixth?",
+   "t": 88.4,
+   "line": 11
+  },
+  {
+   "text": "all just Nvidia parakeet with like some Swift written around it",
+   "t": 150.6,
+   "line": 19
+  },
+  {
+   "text": "who the hell is using these extensions?",
+   "t": 223.9,
+   "line": 28
+  },
+  {
+   "text": "such a miserable little interface",
+   "t": 234.7,
+   "line": 29
+  },
+  {
+   "text": "I haven't read any of the code",
+   "t": 313.3,
+   "line": 39
+  },
+  {
+   "text": "am I proud of this? No, not really",
+   "t": 347.9,
+   "line": 43
+  },
+  {
+   "text": "perfect for an LLM to just hose",
+   "t": 400.5,
+   "line": 50
+  },
+  {
+   "text": "self-modification",
+   "t": 417.7,
+   "line": 52
+  },
+  {
+   "text": "cheap, shitty software",
+   "t": 515.6,
+   "line": 64
+  }
+ ],
+ "cost": 0.01216,
+ "dropped": 0
+}
