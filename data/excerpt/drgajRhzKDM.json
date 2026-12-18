@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-18T01:33:29+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Surely this proves all of this is nonsense, right?",
+   "t": 34.2,
+   "line": 4
+  },
+  {
+   "text": "mathematics which is not currently used in the real",
+   "t": 110.9,
+   "line": 13
+  },
+  {
+   "text": "elliptic curves",
+   "t": 119.1,
+   "line": 14
+  },
+  {
+   "text": "Neal Koblitz and Victor Miller",
+   "t": 129.1,
+   "line": 16
+  },
+  {
+   "text": "only you, YouTube, and the government",
+   "t": 179.3,
+   "line": 21
+  },
+  {
+   "text": "makes you feel like a genius with special powers",
+   "t": 231.4,
+   "line": 28
+  },
+  {
+   "text": "Introducing autism",
+   "t": 238.8,
+   "line": 29
+  },
+  {
+   "text": "None of us can throw a ball",
+   "t": 250.2,
+   "line": 30
+  },
+  {
+   "text": "it's not a bad smell. It's just that it's there",
+   "t": 253.7,
+   "line": 31
+  },
+  {
+   "text": "2 plus two would still be four",
+   "t": 292.5,
+   "line": 36
+  },
+  {
+   "text": "the quality of my statistics were very poor",
+   "t": 309.4,
+   "line": 38
+  },
+  {
+   "text": "ruined by the ambiguity of statistics",
+   "t": 318.6,
+   "line": 40
+  }
+ ],
+ "cost": 0.00993,
+ "dropped": 0
+}

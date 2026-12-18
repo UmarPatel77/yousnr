@@ -293,5 +293,145 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-18T01:33:06+00:00"
+ "added": "2026-12-18T01:33:06+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T20:33:06",
+  "lines": {
+   "16": [
+    [
+     "until 1985 when",
+     null
+    ],
+    [
+     "Neal Koblitz",
+     "Neil Kablitz"
+    ],
+    [
+     "and Victor Miller set about creating an algorithm which could encrypt messages on the",
+     null
+    ]
+   ],
+   "25": [
+    [
+     "in the UK take before they go to university. and statistics makes up",
+     null
+    ],
+    [
+     "one sixth",
+     "one6th"
+    ],
+    [
+     "of the A-level",
+     null
+    ],
+    [
+     "maths",
+     "math"
+    ],
+    [
+     "syllabus, which means it's very likely that he",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "enjoyable because it feels more complicated and intelligent. It's satisfying to be able to write down a bunch of",
+     null
+    ],
+    [
+     "funny-looking",
+     "funnyl looking"
+    ],
+    [
+     "symbols on a",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "Da da da da da",
+     ""
+    ],
+    [
+     "Let's be real for a moment. As a university math student myself, I'm willing to bet that at least 80% of us have some form of autism. We all wear glasses. None of us can throw a ball.",
+     null
+    ]
+   ]
+  },
+  "fixes": 5,
+  "checked_seconds": 91.5,
+  "usd": 0.013,
+  "version": 3,
+  "flagged": [
+   [
+    "1:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:53",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:08",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:15",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:08",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:16",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:42",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:02",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }
