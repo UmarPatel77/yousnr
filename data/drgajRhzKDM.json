@@ -1,0 +1,297 @@
+{
+ "id": "drgajRhzKDM",
+ "title": "Why everyone hates statistics",
+ "channel": "The Unqualified Tutor",
+ "published": "20241003",
+ "description": "Join the free discord to chat: \ndiscord.gg/TFHqFbuYNq\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UC39VnEdRvgJmIKBDdmj0dIQ/join\n\nShout out to the editor: \nhttps://thehalalmedia.carrd.co/\n\nChapters:\n0:00 Intro\n1:05 Useful maths\n1:58 Use of pure maths\n2:25 Elliptic Curve Cryptography\n3:37 Boring Explanation\n3:59 Fun Reason\n4:38 Why pure maths is best",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Intro"
+  },
+  {
+   "start": 74,
+   "title": "Chapter 2: Useful maths"
+  },
+  {
+   "start": 121,
+   "title": "Chapter 3: Use of pure maths"
+  },
+  {
+   "start": 152,
+   "title": "Chapter 4: Elliptic Curve Cryptography"
+  },
+  {
+   "start": 222,
+   "title": "Chapter 5: Boring Explanation"
+  },
+  {
+   "start": 242,
+   "title": "Chapter 6: Fun Reason"
+  },
+  {
+   "start": 282,
+   "title": "Chapter 7: Why pure maths is best"
+  }
+ ],
+ "duration": 323,
+ "category": "Education",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/drgajRhzKDM/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjL8Y_ZBg==|48#27#100#10#10#0#default#rs$AOn4CLCdoBHFPOLzq40gdmici5vtCUocUQ|80#45#66#10#10#5000#M$M#rs$AOn4CLCnlj86hmcX9kAIGyJ3W6YFFfae4w|160#90#66#5#5#5000#M$M#rs$AOn4CLCNCAyTHcNDEIpeA2ZBeoVyZ_16ZQ|320#180#66#3#3#5000#M$M#rs$AOn4CLBWlAW-FFffqt_kqdJ4PMe1laz-JA",
+ "segments": [
+  {
+   "start": 0.24,
+   "dur": 9.04,
+   "text": "Last week, I was sitting in my first ever statistics lecture, and the professor did a survey where he asked 200 mathematics students what their",
+   "label": "0:00"
+  },
+  {
+   "start": 9.28,
+   "dur": 8.88,
+   "text": "thoughts were on statistics. He then plotted the results on a bar chart. What do you think it looked like? Maybe it looked like this or like this? Well, it",
+   "label": "0:09"
+  },
+  {
+   "start": 18.16,
+   "dur": 7.76,
+   "text": "actually looked like this. Now, that might not surprise you, but remember, these are mathematics students who have chosen to study maths for the next 3 or",
+   "label": "0:18"
+  },
+  {
+   "start": 25.92,
+   "dur": 7.2,
+   "text": "4 years of their life. And the majority opinion was it's all right. When I asked my subscribers what they thought, it was",
+   "label": "0:25"
+  },
+  {
+   "start": 33.12,
+   "dur": 7.439,
+   "text": "basically 50/50. Surely this proves all of this is nonsense, right? Cuz only 22% of my subscribers dislike or hate stats.",
+   "label": "0:33"
+  },
+  {
+   "start": 40.559,
+   "dur": 7.52,
+   "text": "But this is a maths channel. Most people here love maths. This shouldn't even be a question. When it comes to the least favorite branch of mathematics,",
+   "label": "0:40"
+  },
+  {
+   "start": 48.079,
+   "dur": 7.841,
+   "text": "according to a poll on Student Room, statistics is the least favorite with mechanics in second and pure is the most favorite. There are some who would even",
+   "label": "0:48"
+  },
+  {
+   "start": 55.92,
+   "dur": 8.959,
+   "text": "go so far as to refuse to do stats altogether. Hey, hey, you forgot your stats homework. What are you doing?",
+   "label": "0:55"
+  },
+  {
+   "start": 64.879,
+   "dur": 9.361,
+   "text": "When I ask people who study maths to rank their modules from favorite to least favorite, they almost always pick pure on top, then mechanics, then stats,",
+   "label": "1:04"
+  },
+  {
+   "start": 74.24,
+   "dur": 7.919,
+   "text": "then they forget that decision even exists. But when it comes to which is most useful, it's actually the opposite way around. In decision, you have",
+   "label": "1:14"
+  },
+  {
+   "start": 82.159,
+   "dur": 9.041,
+   "text": "algorithms, voting systems, finance, military strategy, artificial intelligence. I mean, guys, come on. In stats, you have economics, healthcare,",
+   "label": "1:22"
+  },
+  {
+   "start": 91.2,
+   "dur": 10.32,
+   "text": "data analysis. In mechanics, you've got engineering, robotics, architecture, and in pure you have.",
+   "label": "1:31"
+  },
+  {
+   "start": 101.52,
+   "dur": 3.84,
+   "text": "So, why is it that the more useful something is, the less people enjoy it?",
+   "label": "1:41"
+  },
+  {
+   "start": 105.36,
+   "dur": 8.32,
+   "text": "Well, first you need to understand what we're actually talking about here. Pure mathematics is defined as mathematics which is not currently used in the real",
+   "label": "1:45"
+  },
+  {
+   "start": 113.68,
+   "dur": 7.759,
+   "text": "world. So the lines between pure and applied maths are always changing. For example, for hundreds of years, elliptic curves, which are curves described by",
+   "label": "1:53"
+  },
+  {
+   "start": 121.439,
+   "dur": 6.641,
+   "text": "this equation, used to be studied as a part of pure maths. There was no actual benefit to knowing about these curves",
+   "label": "2:01"
+  },
+  {
+   "start": 128.08,
+   "dur": 7.44,
+   "text": "until 1985 when Neil Kablitz and Victor Miller set about creating an algorithm which could encrypt messages on the",
+   "label": "2:08"
+  },
+  {
+   "start": 135.52,
+   "dur": 8.88,
+   "text": "internet. Kablitz and Miller both independently realized that these elliptic curves from pure maths were the perfect tools for encrypting messages on",
+   "label": "2:15"
+  },
+  {
+   "start": 144.4,
+   "dur": 7.68,
+   "text": "the internet. Basically, an elliptic curve looks like this. And if you draw a line from any given point, it will intersect with the curve. This",
+   "label": "2:24"
+  },
+  {
+   "start": 152.08,
+   "dur": 8.48,
+   "text": "intersection is then reflected in the x-axis and then rejoined to the original point forming a new intersection. Then",
+   "label": "2:32"
+  },
+  {
+   "start": 160.56,
+   "dur": 12.72,
+   "text": "you just repeat this process again and again and again n times where n is the private key and the function is your public key. Take a look at the URL on this page. You see how it says https?",
+   "label": "2:40"
+  },
+  {
+   "start": 173.28,
+   "dur": 8.0,
+   "text": "Well, that s tells you that your connection is encrypted using the same elliptic curve method, which means that only you, YouTube, and the government",
+   "label": "2:53"
+  },
+  {
+   "start": 181.28,
+   "dur": 7.679,
+   "text": "know that you're on here. So pure maths eventually becomes applied maths. Just because we can't find a use for it right now doesn't mean that we won't be able",
+   "label": "3:01"
+  },
+  {
+   "start": 188.959,
+   "dur": 7.521,
+   "text": "to in future. But it isn't so much a liking of pure than it is a disliking of stat. One person I spoke to even said",
+   "label": "3:08"
+  },
+  {
+   "start": 196.48,
+   "dur": 8.8,
+   "text": "that he refused to answer a single statistics question on his A-level maths paper. And if you don't already know, Alevel exams are exams that 18-year-olds",
+   "label": "3:16"
+  },
+  {
+   "start": 205.28,
+   "dur": 8.64,
+   "text": "in the UK take before they go to university. and statistics makes up one6th of the A-level math syllabus, which means it's very likely that he",
+   "label": "3:25"
+  },
+  {
+   "start": 213.92,
+   "dur": 8.399,
+   "text": "dropped one or two grades just because he didn't want to do stats. One explanation is the more abstract and unrealistic the maths is now, the more",
+   "label": "3:33"
+  },
+  {
+   "start": 222.319,
+   "dur": 7.2,
+   "text": "enjoyable because it feels more complicated and intelligent. It's satisfying to be able to write down a bunch of funnyl looking symbols on a",
+   "label": "3:42"
+  },
+  {
+   "start": 229.519,
+   "dur": 9.28,
+   "text": "page and actually understand them. It makes you feel like a genius with special powers that no one else has. But I haven't actually told you the main reason pure maths is most preferred.",
+   "label": "3:49"
+  },
+  {
+   "start": 238.799,
+   "dur": 3.44,
+   "text": "Introducing autism.",
+   "label": "3:58"
+  },
+  {
+   "start": 242.239,
+   "dur": 9.28,
+   "text": "Let's be real for a moment. As a university math student myself, I'm willing to bet that at least 80% of us have some form of autism. We all wear glasses. None of us can throw a ball.",
+   "label": "4:02"
+  },
+  {
+   "start": 251.519,
+   "dur": 7.28,
+   "text": "And we all sort of smell it. Look, it's not a bad smell. It's just that it's there. Sure, in our minds, we might be",
+   "label": "4:11"
+  },
+  {
+   "start": 258.799,
+   "dur": 7.921,
+   "text": "evil geniuses, but in the real world, we're just a bunch of nerds. And what could be more arousing to a mildly autistic nerd than a logical,",
+   "label": "4:18"
+  },
+  {
+   "start": 266.72,
+   "dur": 8.0,
+   "text": "structured, abstract, precise subject called pure mathematics. Mathematics is a beautiful subject. It lays the",
+   "label": "4:26"
+  },
+  {
+   "start": 274.72,
+   "dur": 7.919,
+   "text": "foundation of all knowledge and understanding. It's a language through which we can describe almost any concept independent of science or the real",
+   "label": "4:34"
+  },
+  {
+   "start": 282.639,
+   "dur": 8.241,
+   "text": "world. Maths just is, and nothing can question its authority. It's the only subject independent of all else. The",
+   "label": "4:42"
+  },
+  {
+   "start": 290.88,
+   "dur": 7.2,
+   "text": "world could crumble tomorrow and 2 plus two would still be four. But when you introduce statistics, you have to make measurements which may have",
+   "label": "4:50"
+  },
+  {
+   "start": 298.08,
+   "dur": 8.08,
+   "text": "uncertainties and it makes the whole thing less precise. It makes it entirely dependent on the real world and then people can start to question the quality",
+   "label": "4:58"
+  },
+  {
+   "start": 306.16,
+   "dur": 5.2,
+   "text": "of each statistic. You may have noticed at the start of this video that the quality of my statistics were very poor.",
+   "label": "5:06"
+  },
+  {
+   "start": 311.36,
+   "dur": 6.64,
+   "text": "And this isn't something that's often measured that much. Everything that was once simple, accurate, and perfect about",
+   "label": "5:11"
+  },
+  {
+   "start": 318.0,
+   "dur": null,
+   "text": "pure maths is ruined by the ambiguity of statistics. Hey, you forgot your stats homework.",
+   "label": "5:18"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-18T01:33:06+00:00"
+}
