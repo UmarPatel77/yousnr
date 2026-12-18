@@ -3731,5 +3731,2260 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-18T01:33:45+00:00"
+ "added": "2026-12-18T01:33:45+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-17T20:33:46",
+  "lines": {
+   "6": [
+    [
+     "ideas",
+     null
+    ],
+    [
+     "Claire",
+     "CLA"
+    ],
+    [
+     "Fox as I am I want to introduce you formally uh before we get talking Camille as we know is world",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "she's taught uh since 1984 many books including sexual",
+     null
+    ],
+    [
+     "Personae",
+     "Persona"
+    ],
+    [
+     "sex art and American culture Vamps and tramps",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "don't torture people with my Joan River's",
+     null
+    ],
+    [
+     "stridency",
+     "stency"
+    ],
+    [
+     "okay I hope hope it's comfortable",
+     null
+    ],
+    [
+     "at",
+     "had"
+    ],
+    [
+     "a comfort level um uh yes I do tend to shout when I get",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "children so we were overprotected and I I was",
+     null
+    ],
+    [
+     "in",
+     "an"
+    ],
+    [
+     "absolute open revolt against the code of a kind",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "of simpering femininity that was being forced on us in the in the 1950s the the movies of that period there there was a there was a kind of a chipper",
+     null
+    ],
+    [
+     "chirpy",
+     "chirpie"
+    ]
+   ],
+   "36": [
+    [
+     "the introduction to my new book I describ my the horrors okay of going being",
+     null
+    ],
+    [
+     "at",
+     "a"
+    ],
+    [
+     "Girl Scout camp and and fleeing into the woods okay to avoid the mass",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "singing of Doris Day's",
+     null
+    ],
+    [
+     "Que Sera Sera",
+     "ques s"
+    ],
+    [
+     "okay by everyone else okay so I I and I I was signaling my",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "uh I was Napoleon it was like",
+     null
+    ],
+    [
+     "",
+     "one"
+    ],
+    [
+     "one of my I was like eight okay and I was Napoleon a Roman soldier Okay like in",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "my own at that period in in the 1960 so then so when",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "feminism was reborn with Betty",
+     null
+    ],
+    [
+     "Friedan",
+     "fan"
+    ],
+    [
+     "in the late late 1960s um you",
+     null
+    ]
+   ],
+   "53": [
+    [
+     "Fanatics of of second wave feminism I had already signaled my my Revolt uh by my passion for Amelia",
+     null
+    ],
+    [
+     "Earhart",
+     "aart"
+    ],
+    [
+     "okay when I",
+     null
+    ]
+   ],
+   "55": [
+    [
+     "Eternal mystery of what happened to Amelia aart uh but through my threeyear research project into Amelia",
+     null
+    ],
+    [
+     "Earhart",
+     "aart"
+    ],
+    [
+     "in the early 1960s I learned about that",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "and these women like like Katherine heer Dorothy Parker Dorothy Thompson you know Margaret",
+     null
+    ],
+    [
+     "Bourke-White",
+     "Brook white"
+    ],
+    [
+     "there were",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "like so many and",
+     null
+    ],
+    [
+     "Anne Morrow Lindbergh",
+     "an Marl Lindberg"
+    ],
+    [
+     "there were so many women who were achieving and who",
+     null
+    ],
+    [
+     "had",
+     ""
+    ],
+    [
+     "attained a tremendous celebrity",
+     null
+    ]
+   ],
+   "60": [
+    [
+     "what men had done okay there was no",
+     null
+    ],
+    [
+     "male",
+     "maale"
+    ],
+    [
+     "bashing as became systemic okay to second wave feminism okay is an absolute",
+     null
+    ]
+   ],
+   "61": [
+    [
+     "poison that has spread worldwide okay there a feminism based on denigrating men",
+     null
+    ],
+    [
+     "",
+     "me"
+    ],
+    [
+     "trivializing you know what what",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "men have done defining men as as oppressors and",
+     null
+    ],
+    [
+     "Tyrants",
+     "Tyrant"
+    ],
+    [
+     "through history okay it is an absolute lie I mean there there have been crimes against women",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "support of women and children okay so",
+     null
+    ],
+    [
+     "",
+     "that so"
+    ],
+    [
+     "this is an element in",
+     null
+    ],
+    [
+     "second-wave",
+     "second wave"
+    ],
+    [
+     "feminism that to me is an extrapolation of of neuroticism on the",
+     null
+    ]
+   ],
+   "69": [
+    [
+     "Your second-wave",
+     "wave"
+    ],
+    [
+     "feminism characterization which I recognize but it seems to me that things have gone worse now I mean we had we had um uh Christina",
+     null
+    ],
+    [
+     "Hoff Sommers",
+     "Hoffs suers"
+    ],
+    [
+     "here last",
+     null
+    ]
+   ],
+   "75": [
+    [
+     "It's",
+     "it"
+    ],
+    [
+     "that's what I",
+     null
+    ],
+    [
+     "was",
+     ""
+    ],
+    [
+     "saying I find it upsetting because I like you think isn't the point about women's Liberation to be",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "in 1964 in college and the",
+     null
+    ],
+    [
+     "colleges",
+     "colleg"
+    ],
+    [
+     "still",
+     null
+    ],
+    [
+     "believed",
+     "believe"
+    ],
+    [
+     "they had the right and obligation to act in",
+     null
+    ],
+    [
+     "loco",
+     "local"
+    ],
+    [
+     "parentis in place of the parent uh therefore the",
+     null
+    ]
+   ],
+   "81": [
+    [
+     "our private lives and you know the",
+     null
+    ],
+    [
+     "colleges",
+     "the colist"
+    ],
+    [
+     "said no the world is dangerous we must protect you against rape and what",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "accusation that the young are",
+     null
+    ],
+    [
+     "over-coddled",
+     "over coddled"
+    ],
+    [
+     "mollycoddled and I think that's true I think the the responsibilities My",
+     null
+    ]
+   ],
+   "104": [
+    [
+     "because there wasn't enough women composers on the curriculum so there was",
+     null
+    ],
+    [
+     "this",
+     "a"
+    ],
+    [
+     "sort of like you know we can't you know you why have you got Mozart and",
+     null
+    ]
+   ],
+   "115": [
+    [
+     "belief out there so there was like this like search for the Undiscovered woman Michelangelo and so on",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "so forth well there is no woman Michelangelo instead",
+     null
+    ]
+   ],
+   "116": [
+    [
+     "they like they'll add",
+     null
+    ],
+    [
+     "Artemisia Gentileschi who was",
+     "artmia jeski who's"
+    ],
+    [
+     "a perfectly you know capable competent um painter in the in in a certain",
+     null
+    ]
+   ],
+   "125": [
+    [
+     "sexual activities",
+     "activity"
+    ],
+    [
+     "serial sex crime and so on and that this is this is and I said there is no female Mozart because there is no",
+     null
+    ]
+   ],
+   "126": [
+    [
+     "female Jack the Ripper okay you just do not find women showing up as as serial you murderers okay",
+     null
+    ],
+    [
+     "",
+     "so"
+    ],
+    [
+     "so I think that I",
+     null
+    ]
+   ],
+   "127": [
+    [
+     "think that um idation is one of the products of of the of the male mind and that there's a",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "pattern of projection",
+     null
+    ]
+   ],
+   "138": [
+    [
+     "okay but I do feel I'm between the the genders um and that and that there is a there's a kind of",
+     null
+    ],
+    [
+     "life-deranging",
+     "life deranging"
+    ],
+    [
+     "quality",
+     null
+    ]
+   ],
+   "139": [
+    [
+     "to Artistic achievement okay where it",
+     null
+    ],
+    [
+     "becomes",
+     "become"
+    ],
+    [
+     "where",
+     null
+    ],
+    [
+     "",
+     "you"
+    ],
+    [
+     "it's a Mania an absolute Mania and and it produces uh it produces rapists and and I I believe",
+     null
+    ]
+   ],
+   "142": [
+    [
+     "are psychotics psychotic males who are looking at them as prey who actually see them through primitive eyes they",
+     null
+    ],
+    [
+     "",
+     "they"
+    ],
+    [
+     "don't understand",
+     null
+    ],
+    [
+     "it",
+     "that"
+    ],
+    [
+     "we're very we're",
+     null
+    ]
+   ],
+   "143": [
+    [
+     "we're like decades away from um Alfred",
+     null
+    ],
+    [
+     "Hitchcock's",
+     "Hitchcock"
+    ],
+    [
+     "Psycho 19 1960 which which is about exactly these these things I'm I'm",
+     null
+    ]
+   ],
+   "146": [
+    [
+     "you know maintained as",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "fictive constructs the result of environmental pressures and so on God I dare I dare I disagree but I'm",
+     null
+    ]
+   ],
+   "152": [
+    [
+     "coming from social indoctrination they they believe that that men um you are born to a culture that privileges",
+     null
+    ],
+    [
+     "maleness",
+     "maless"
+    ],
+    [
+     "which is not not at all true for like",
+     null
+    ]
+   ],
+   "158": [
+    [
+     "looking at at um things the way the way men do so theud of the of the male gays first of all Laura",
+     null
+    ],
+    [
+     "Mulvey",
+     "malve"
+    ],
+    [
+     "is a very nice",
+     null
+    ]
+   ],
+   "171": [
+    [
+     "you look away how dare you do not make a remark okay as I as I go with my you know",
+     null
+    ],
+    [
+     "Louboutin",
+     "liut"
+    ],
+    [
+     "like",
+     null
+    ],
+    [
+     "stiletto",
+     "it's dto"
+    ],
+    [
+     "heels down down",
+     null
+    ]
+   ],
+   "185": [
+    [
+     "for equality so if you're a bloke you can't comment at all can you but I mean do you get that a lot and what",
+     null
+    ],
+    [
+     "you've",
+     "you"
+    ],
+    [
+     "just said victim blaming",
+     null
+    ],
+    [
+     "",
+     "AB"
+    ],
+    [
+     "absolutely the",
+     null
+    ]
+   ],
+   "186": [
+    [
+     "most controversial piece I ever wrote was uh my my date rape uh OP ED okay for New York",
+     null
+    ],
+    [
+     "Newsday",
+     "news day"
+    ],
+    [
+     "in um January of 1991",
+     null
+    ]
+   ],
+   "188": [
+    [
+     "Queen Elizabeth Hall stage you know to avoid",
+     null
+    ],
+    [
+     "Fisticuffs",
+     "Fister cuffs"
+    ],
+    [
+     "with a you know a moderate who will not be blame let's not",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "of",
+     null
+    ],
+    [
+     "proper",
+     "for"
+    ],
+    [
+     "feminism okay which which is these are the freedoms that my generation won the freedom for women to go out without a",
+     null
+    ],
+    [
+     "chaperone",
+     "chapon"
+    ],
+    [
+     "or a",
+     null
+    ],
+    [
+     "duenna",
+     "dway"
+    ],
+    [
+     "okay",
+     null
+    ]
+   ],
+   "199": [
+    [
+     "and and and and and being simply a child as defined by Society okay so that so we're in a period now",
+     null
+    ],
+    [
+     "where there's a tremendous",
+     "with this"
+    ],
+    [
+     "mixup I",
+     null
+    ]
+   ],
+   "214": [
+    [
+     "of mixed",
+     null
+    ],
+    [
+     "minds",
+     "mind"
+    ],
+    [
+     "okay about about um uh about one's parents about one's one's lovers and so on also Freud's ideas",
+     null
+    ]
+   ],
+   "225": [
+    [
+     "of their own exitation can a man knows immediately like gets a",
+     null
+    ],
+    [
+     "hard-on",
+     "heart on"
+    ],
+    [
+     "like immediately he knows oh I'm interested okay whether it's a gay man or a",
+     null
+    ]
+   ],
+   "226": [
+    [
+     "straight man okay but women can be in a you absolutely can read",
+     null
+    ],
+    [
+     "they're",
+     "a"
+    ],
+    [
+     "radiating sexual Readiness and then yet oh how",
+     null
+    ]
+   ],
+   "231": [
+    [
+     "it's almost like we're reading a satire okay you you need you need a pope or a swift you to deal to deal with the limited mentalities you of these",
+     null
+    ],
+    [
+     "commissars of government",
+     "com"
+    ]
+   ],
+   "240": [
+    [
+     "is yes and um and and Al and also I mean you know because it really was like you know I went to the bar in",
+     null
+    ],
+    [
+     "Freshers",
+     "Fresh's"
+    ],
+    [
+     "week",
+     null
+    ]
+   ],
+   "242": [
+    [
+     "which was which is totally serious and and and kind of",
+     null
+    ],
+    [
+     "endlessly",
+     "end"
+    ],
+    [
+     "discussed which was",
+     null
+    ],
+    [
+     "Cecil Rhodes",
+     "cesil rhs"
+    ],
+    [
+     "the imperialist um or 19th century",
+     null
+    ]
+   ],
+   "264": [
+    [
+     "mentality and when they get sex okay in their you know within their",
+     null
+    ],
+    [
+     "purview",
+     "perview"
+    ],
+    [
+     "you see what happens okay all the sex goes out of you know sex becomes merely a",
+     null
+    ]
+   ],
+   "267": [
+    [
+     "or interests people as well um so we've",
+     null
+    ],
+    [
+     "had",
+     "add"
+    ],
+    [
+     "you as Robin Hood at eight or even as Napoleon and that's interesting and",
+     null
+    ]
+   ],
+   "278": [
+    [
+     "platformed in this country at University you know German Greer like regardless of what one thinks of",
+     null
+    ],
+    [
+     "Germaine",
+     "German"
+    ],
+    [
+     "Greer the",
+     null
+    ]
+   ],
+   "279": [
+    [
+     "point is you only have to touch on this question Ian",
+     null
+    ],
+    [
+     "McEwan",
+     "mccuan"
+    ],
+    [
+     "who is completely right on",
+     null
+    ],
+    [
+     "Liberal",
+     "Liber"
+    ]
+   ],
+   "297": [
+    [
+     "culturally for many other reasons okay so that in the",
+     null
+    ],
+    [
+     "1950s",
+     "19 uh 50s"
+    ],
+    [
+     "they might have become a",
+     null
+    ],
+    [
+     "beatnik",
+     "beatnick"
+    ],
+    [
+     "in the 1960s they",
+     null
+    ]
+   ],
+   "304": [
+    [
+     "sexual",
+     null
+    ],
+    [
+     "Personae",
+     "personing"
+    ],
+    [
+     "began as a dissertation at Yale graduate school on androgyny I've always been fascinated attracted you know to the subject of androgyny and",
+     null
+    ]
+   ],
+   "305": [
+    [
+     "that's what sexual",
+     null
+    ],
+    [
+     "Personae",
+     "personia"
+    ],
+    [
+     "is I explored it in history but the the more I explored it I realized that um that",
+     null
+    ]
+   ],
+   "310": [
+    [
+     "that the people who who who live in such periods a late phase of culture whether it's",
+     null
+    ],
+    [
+     "",
+     "it's"
+    ],
+    [
+     "the",
+     null
+    ],
+    [
+     "Hellenistic era",
+     "helenistic ER"
+    ],
+    [
+     "whether it's the Roman Empire whether",
+     null
+    ]
+   ],
+   "311": [
+    [
+     "it's it's the",
+     null
+    ],
+    [
+     "mauve",
+     "move"
+    ],
+    [
+     "decade of Oscar",
+     null
+    ],
+    [
+     "Wilde",
+     "wild"
+    ],
+    [
+     "in the 1890s whether it's",
+     null
+    ],
+    [
+     "Weimar",
+     "viar"
+    ],
+    [
+     "Germany people who live in such times okay feel",
+     null
+    ]
+   ],
+   "321": [
+    [
+     "the body from which there is no going back um you know for example Brown University one of the elite Ivy League schools in the United States",
+     null
+    ],
+    [
+     "",
+     "stes"
+    ],
+    [
+     "put uh",
+     null
+    ]
+   ],
+   "329": [
+    [
+     "starting from your last point on transgender and reassignment I was just wondering because the issue of control",
+     null
+    ],
+    [
+     "",
+     "h"
+    ],
+    [
+     "features",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "very much",
+     null
+    ],
+    [
+     "nowadays",
+     "nowaday days"
+    ],
+    [
+     "I mean",
+     null
+    ]
+   ],
+   "330": [
+    [
+     "it featured",
+     null
+    ],
+    [
+     "along",
+     "a long"
+    ],
+    [
+     "in the brexit campaign I'm not going down that route it featured a lot about in politics",
+     null
+    ],
+    [
+     "nowadays",
+     "nowaday"
+    ],
+    [
+     "I was",
+     null
+    ],
+    [
+     "wondering",
+     "wonder"
+    ],
+    [
+     "whether young people are trying to give a sense to",
+     null
+    ]
+   ],
+   "335": [
+    [
+     "you know there tiny little",
+     null
+    ],
+    [
+     "infinitesimal",
+     "infant testal"
+    ],
+    [
+     "gradations of gender and has shrunk to the body itself okay",
+     null
+    ],
+    [
+     "and",
+     "in"
+    ],
+    [
+     "management of the body and that that is a sad",
+     null
+    ]
+   ],
+   "351": [
+    [
+     "who disagrees with you is a victim blamer which is a whole different",
+     null
+    ],
+    [
+     "ballgame",
+     "ball Game"
+    ],
+    [
+     "yes uh by the way right I'm I'm I'm going to because I want to take some",
+     null
+    ]
+   ],
+   "359": [
+    [
+     "need religion they need",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "a religious perspective a cosmic perspective and getting rid of the Orthodox religions because they were they were too conservative has simply led to the new",
+     null
+    ]
+   ],
+   "361": [
+    [
+     "the Spanish Inquisition I'm not kidding okay",
+     null
+    ],
+    [
+     "",
+     "they"
+    ],
+    [
+     "I mean like any anything with that that um any form of dissent even",
+     null
+    ]
+   ],
+   "366": [
+    [
+     "promotion process and so on so I do think that that the independent thinkers have been um have have been driven out of",
+     null
+    ],
+    [
+     "academe",
+     "academ"
+    ],
+    [
+     "I mean there there are plenty",
+     null
+    ]
+   ],
+   "367": [
+    [
+     "of of of men who just gave up okay uh I I remember um um you know being um there's a young woman uh Katie",
+     null
+    ],
+    [
+     "Roiphe",
+     "royy"
+    ],
+    [
+     "for",
+     null
+    ]
+   ],
+   "371": [
+    [
+     "only through",
+     null
+    ],
+    [
+     "Dissident",
+     "ENT"
+    ],
+    [
+     "young freethinkers okay who make their way you know in in the universities uh who who will change the",
+     null
+    ]
+   ],
+   "373": [
+    [
+     "returned to it but every independent thinker okay every every person who's a truly original thinker",
+     null
+    ],
+    [
+     "",
+     "who"
+    ],
+    [
+     "has been driven out of American Academia at least",
+     null
+    ]
+   ],
+   "378": [
+    [
+     "because of course the new style is that you take this deconstructionist View",
+     null
+    ],
+    [
+     "debunking",
+     "bunking"
+    ],
+    [
+     "view of great literature and art",
+     null
+    ]
+   ],
+   "380": [
+    [
+     "this is what's happened is that the universities have increasingly become a place for the time servers for the obedient for the",
+     null
+    ],
+    [
+     "servile",
+     "survi"
+    ],
+    [
+     "right and and the",
+     null
+    ]
+   ],
+   "385": [
+    [
+     "just my Shrine was Yale's Sterling Library I just went in there and I ransacked okay so",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "just floor after floor after floor book after book after",
+     null
+    ]
+   ],
+   "386": [
+    [
+     "book and I discovered all kinds of things forgotten or suppressed voices",
+     null
+    ],
+    [
+     "",
+     "or"
+    ],
+    [
+     "they're out there okay you illumination and Enlightenment are there available",
+     null
+    ]
+   ],
+   "413": [
+    [
+     "denigration of workingclass culture you know going out drinking",
+     null
+    ],
+    [
+     "lager",
+     "logger"
+    ],
+    [
+     "watching sports and you know reading Red Top newspapers and then I think like the",
+     null
+    ]
+   ],
+   "415": [
+    [
+     "campus so like people are saying now your childhood doesn't",
+     null
+    ],
+    [
+     "End till",
+     "ENT"
+    ],
+    [
+     "you're 25",
+     null
+    ],
+    [
+     "We're",
+     "well"
+    ],
+    [
+     "like",
+     null
+    ],
+    [
+     "Fuck",
+     "[ __ ]"
+    ],
+    [
+     "that I'm 25 I've been an adult",
+     null
+    ],
+    [
+     "since I",
+     "until"
+    ],
+    [
+     "was 18 you know so why why",
+     null
+    ]
+   ],
+   "493": [
+    [
+     "breathy Bourgeois voice okay of the girls now you know at the ivy league okay in the in the United States who need all those protections because",
+     null
+    ],
+    [
+     "",
+     "they"
+    ],
+    [
+     "they're not able to deal with men on",
+     null
+    ]
+   ],
+   "496": [
+    [
+     "survive as individuals in this new world okay we have a system now that that is so infantilizing so paternalistic okay and so know CLA and I",
+     null
+    ],
+    [
+     "are",
+     ""
+    ],
+    [
+     "like you know are",
+     null
+    ]
+   ],
+   "506": [
+    [
+     "decorous Bourgeois femininity okay that's what I think is going on here okay I",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "identify much more strongly",
+     null
+    ]
+   ],
+   "514": [
+    [
+     "you know like Sailors and um and talking in a",
+     null
+    ],
+    [
+     "bawdy",
+     "body"
+    ],
+    [
+     "Lusty way and breaking through the speech codes in the same way that that you know that um you have Lenny",
+     null
+    ]
+   ],
+   "522": [
+    [
+     "Different things mollycoddling",
+     "Molly codling"
+    ],
+    [
+     "versus raising genuine concerns about structural gender and racial Injustice in uh college and university campuses um I think what you",
+     null
+    ]
+   ],
+   "538": [
+    [
+     "culture not through this enforced",
+     null
+    ],
+    [
+     "diversity",
+     "divver iversity"
+    ],
+    [
+     "and and uh and",
+     null
+    ]
+   ]
+  },
+  "fixes": 107,
+  "checked_seconds": 1416.6,
+  "usd": 0.2007,
+  "version": 3,
+  "flagged": [
+   [
+    "0:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:58",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:14",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:30",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:45",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:53",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:07",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:23",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:46",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:41",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:12",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:26",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:05",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:40",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "24:49",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "29:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "29:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:32",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "33:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:47",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "35:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "37:19",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "37:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "39:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:33",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "40:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "41:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "41:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "42:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "43:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:52",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "49:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:24",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "49:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "50:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "51:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:16",
+    [
+     "bleeped by YouTube",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:05:49",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:14",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:07:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:09:39",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:11:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:17:13",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }

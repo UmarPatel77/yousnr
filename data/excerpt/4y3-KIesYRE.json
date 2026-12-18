@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-18T01:35:07+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I don't torture people with my Joan River's stridency",
+   "t": 178.3,
+   "line": 21
+  },
+  {
+   "text": "aggressive imperialism of the blondes",
+   "t": 286.2,
+   "line": 35
+  },
+  {
+   "text": "male bashing as became systemic",
+   "t": 484.3,
+   "line": 60
+  },
+  {
+   "text": "give us the freedom to risk rape",
+   "t": 661.2,
+   "line": 82
+  },
+  {
+   "text": "there is no female Mozart because there is no",
+   "t": 1002.1,
+   "line": 125
+  },
+  {
+   "text": "female Jack the Ripper",
+   "t": 1004.5,
+   "line": 126
+  },
+  {
+   "text": "Street Smart Amazon feminism",
+   "t": 1397.5,
+   "line": 174
+  },
+  {
+   "text": "if you advertise be ready to sell",
+   "t": 1415.1,
+   "line": 176
+  },
+  {
+   "text": "sex belongs to the nonverbal realm",
+   "t": 1679.0,
+   "line": 209
+  },
+  {
+   "text": "total failure as a lesbian",
+   "t": 1769.6,
+   "line": 221
+  },
+  {
+   "text": "they're vampires",
+   "t": 1867.3,
+   "line": 233
+  },
+  {
+   "text": "like the Spanish Inquisition",
+   "t": 2885.7,
+   "line": 360
+  },
+  {
+   "text": "breathy Bourgeois voice",
+   "t": 3949.1,
+   "line": 493
+  },
+  {
+   "text": "influenced throughout my life okay by by gay men",
+   "t": 4689.2,
+   "line": 584
+  },
+  {
+   "text": "you will not be human you will not be free",
+   "t": 4815.9,
+   "line": 600
+  }
+ ],
+ "cost": 0.05598,
+ "dropped": 1
+}
