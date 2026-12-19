@@ -1,0 +1,4382 @@
+{
+ "id": "Fse1A1sp88k",
+ "title": "Meet the Journalist Who Got Suspicious of Enron Before It Was Cool",
+ "channel": "Oh My Fraud",
+ "published": "20250530",
+ "description": "Jonathan Weil caught the journalism bug early. But it was his knack for spotting financial reporting sleight-of-hand that set him apart as a young reporter at the Wall Street Journal in the late 1990s and early 2000s. Caleb talks to Jon about the circumstances that led to him writing one of the earliest stories that questioned Enron’s accounting, his time peddling opinions as a columnist at Bloomberg, and his return to journalism after taking a spin through the hedge fund world.\n\nOh My Fraud Episode 86 \n\nJonathan Weil\nLinkedIn: https://www.linkedin.com/in/jonweil\nX: https://x.com/jonathanweil\n\nJoin Caleb and Greg live in New Jersey NJCPA Convention & Expo [NJCPA]\n\nHOW TO EARN FREE CPE\n\nIn less than 10 minutes, you can earn 1 hour of NASBA-approved accounting CPE after listening to this episode. Download our mobile app, sign up, and look for the Oh My Fraud channel. Register for the course, complete a short quiz, and get your CPE certificate.\n\nhttps://www.earmark.app/\n\nDownload the app:\n\nApple: https://apps.apple.com/us/app/earmark-cpe/id1562599728\nAndroid: https://play.google.com/store/apps/details?id=com.earmarkcpe.app\n\nCONNECT WITH CALEB\nLinkedIn: https://www.linkedin.com/in/calebnewquist/\n\nEmail us at ohmyfraud@earmarkcpe.com\n\nSources:\n  Energy Traders Cite Gains, But Some Math Is Missing [WSJ]\n  Dirty Secrets Fester in 50-Year Relationships [Bloomberg]\n  Jonathan Weil [WSJ]",
+ "chapters": [],
+ "duration": 5624,
+ "category": "Entertainment",
+ "storyboard_spec": "https://i.ytimg.com/sb/Fse1A1sp88k/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiJhNXBBg==|48#27#100#10#10#0#default#rs$AOn4CLDiYamxhGhU-N7PEq1sV4gvdjuhgw|80#45#564#10#10#10000#M$M#rs$AOn4CLD4a1MZvOagTSohwkdOFOlyxsR8HA|160#90#564#5#5#10000#M$M#rs$AOn4CLCLdGcsmgP3uTPNuSnYMsoYh-dGDQ|320#180#564#3#3#10000#M$M#rs$AOn4CLDywKaB_75NoE6phkFiP-wOPXmzwg",
+ "segments": [
+  {
+   "start": 0.16,
+   "dur": 8.72,
+   "text": "Are you an accountant with a continuing education requirement? You can earn free NASPA approved CPE for listening to this episode. Just visit earmark.app in your",
+   "label": "0:00"
+  },
+  {
+   "start": 8.88,
+   "dur": 4.07,
+   "text": "web browser, take a short quiz, and get your",
+   "label": "0:08"
+  },
+  {
+   "start": 12.95,
+   "dur": 2.69,
+   "text": "[Music]",
+   "label": "0:12"
+  },
+  {
+   "start": 15.64,
+   "dur": 8.399,
+   "text": "certificate. Hello and welcome to Oh My Fraud, a true crime podcast where the bodies aren't buried in the backyard, they're in the footnotes. I'm Caleb",
+   "label": "0:15"
+  },
+  {
+   "start": 24.039,
+   "dur": 8.961,
+   "text": "Nquist. How's it going? Uh, you're in for a treat today. I am talking to Jonathan While of the Wall Street",
+   "label": "0:24"
+  },
+  {
+   "start": 33.0,
+   "dur": 9.0,
+   "text": "Journal. And that's exciting because I've known John for quite a while. We never worked together directly, but we",
+   "label": "0:33"
+  },
+  {
+   "start": 42.0,
+   "dur": 8.079,
+   "text": "had like lots and lots of off thereord conversations over the years, and you'll you'll hear us talk about our history a",
+   "label": "0:42"
+  },
+  {
+   "start": 50.079,
+   "dur": 6.561,
+   "text": "little bit. But if you're not familiar with John, he currently covers accounting and corporate governance for",
+   "label": "0:50"
+  },
+  {
+   "start": 56.64,
+   "dur": 9.12,
+   "text": "the journal. And I first got to know him when he was still at Bloomberg about so god 10 11 years ago or so. Um he was",
+   "label": "0:56"
+  },
+  {
+   "start": 65.76,
+   "dur": 8.399,
+   "text": "kind of like Bloomberg is known for having this big like very uh deep roster of of opinion columnists like very smart",
+   "label": "1:05"
+  },
+  {
+   "start": 74.159,
+   "dur": 8.241,
+   "text": "people but John was one of the opinion columnists like before all that happened. And um anyway, he he was one",
+   "label": "1:14"
+  },
+  {
+   "start": 82.4,
+   "dur": 7.84,
+   "text": "of the few people who had an opinion column that covered accounting and auditing in kind of this deep and serious way. And I just remember reading",
+   "label": "1:22"
+  },
+  {
+   "start": 90.24,
+   "dur": 9.36,
+   "text": "him um when uh I was still, you know, when I was still uh working uh as an accountant um in New York in the late",
+   "label": "1:30"
+  },
+  {
+   "start": 99.6,
+   "dur": 7.04,
+   "text": "2000s. Um I you know I had become obsessed with reading like financial blogs and there just weren't that many",
+   "label": "1:39"
+  },
+  {
+   "start": 106.64,
+   "dur": 8.08,
+   "text": "people writing about accounting just not on blogs but just in the leg legacy media in general like you know there's",
+   "label": "1:46"
+  },
+  {
+   "start": 114.72,
+   "dur": 9.12,
+   "text": "Francine McKenna who had a blog that was one of the first people I found and Greg and I interviewed her way back on episode 7 um if you want to check that",
+   "label": "1:54"
+  },
+  {
+   "start": 123.84,
+   "dur": 7.199,
+   "text": "out. There's this guy Jim Peterson who also had a blog. Um, but in the mainstream press there was Floyd Norris",
+   "label": "2:03"
+  },
+  {
+   "start": 131.039,
+   "dur": 7.601,
+   "text": "at the New York Times and there was John at Bloomberg and I'm probably forgetting other people and you know John mentions",
+   "label": "2:11"
+  },
+  {
+   "start": 138.64,
+   "dur": 7.12,
+   "text": "it in our chat that there were there were definitely people on the beat but he was he was one of the few people",
+   "label": "2:18"
+  },
+  {
+   "start": 145.76,
+   "dur": 8.88,
+   "text": "doing opinion uh writing back then. But prior to that he did, you know, he just did regular old reporting. Anyway, I I",
+   "label": "2:25"
+  },
+  {
+   "start": 154.64,
+   "dur": 7.04,
+   "text": "got to know him and we like I said exchanged notes a lot a lot and had a lot of good conversations and talk and",
+   "label": "2:34"
+  },
+  {
+   "start": 161.68,
+   "dur": 7.36,
+   "text": "chop and stuff. Anyway, it was fun to talk to him and and so yeah, it's going to be a good episode. So anyway, uh",
+   "label": "2:41"
+  },
+  {
+   "start": 169.04,
+   "dur": 7.839,
+   "text": "thanks to everyone who's rated or reviewed the show on Apple, Spotify, earmark, wherever. And um you know",
+   "label": "2:49"
+  },
+  {
+   "start": 176.879,
+   "dur": 7.44,
+   "text": "especially on Apple, Zach is still complaining about you know that comment that is complaining about the language.",
+   "label": "2:56"
+  },
+  {
+   "start": 184.319,
+   "dur": 8.961,
+   "text": "So if you can you know do him a solid, do him a him a solid, me a solid. I don't know. Just you know, somebody write a review on Apple for Zach's sake.",
+   "label": "3:04"
+  },
+  {
+   "start": 193.28,
+   "dur": 7.12,
+   "text": "Anyway, uh thanks. Uh one other bit of business. This is the second to last",
+   "label": "3:13"
+  },
+  {
+   "start": 200.4,
+   "dur": 9.199,
+   "text": "time that I'm going to say this, but Greg and I will be at the New Jersey Society of CPAs Convention and Expo on June 5th in Atlantic City. That is",
+   "label": "3:20"
+  },
+  {
+   "start": 209.599,
+   "dur": 7.961,
+   "text": "coming up very soon. So, if you're in the neighborhood and you'd like to see us give a little presentation",
+   "label": "3:29"
+  },
+  {
+   "start": 217.56,
+   "dur": 9.319,
+   "text": "IRL, that's how you can do that. There's a link in the show notes if you want to register for that show. Also, uh, if",
+   "label": "3:37"
+  },
+  {
+   "start": 226.879,
+   "dur": 6.561,
+   "text": "your convention, firm, business, organization would like some training or fraud on ethics, let's talk about it.",
+   "label": "3:46"
+  },
+  {
+   "start": 233.44,
+   "dur": 7.32,
+   "text": "Email Oh my fraud atearmarkcpe.com to get more information on pricing and",
+   "label": "3:53"
+  },
+  {
+   "start": 240.76,
+   "dur": 9.559,
+   "text": "availability. All right, that's all the business. And I could go on and on about uh John Wild. He's he's a great guy.",
+   "label": "4:00"
+  },
+  {
+   "start": 250.319,
+   "dur": 8.48,
+   "text": "He's a great reporter. Um, and uh I don't know, we had a good time. So, uh, here's me and Jonathan While, and I hope",
+   "label": "4:10"
+  },
+  {
+   "start": 258.799,
+   "dur": 7.521,
+   "text": "you enjoy it. Well, thanks for coming on. I know",
+   "label": "4:18"
+  },
+  {
+   "start": 266.32,
+   "dur": 9.599,
+   "text": "this probably isn't the journal's like preferred venue for one of their people, but you made I know you, Caleb. Thank you for having me. I know you know me.",
+   "label": "4:26"
+  },
+  {
+   "start": 275.919,
+   "dur": 8.72,
+   "text": "So, yeah, we're going to talk about that. I think the audience will enjoy that bit of it. But we are here to learn about you, John. Um, where'd you grow up? I don't think I have any idea where",
+   "label": "4:35"
+  },
+  {
+   "start": 284.639,
+   "dur": 4.321,
+   "text": "you grew up. Hollywood, Florida. Went to school in Fort Lauderdale. Okay, cool.",
+   "label": "4:44"
+  },
+  {
+   "start": 288.96,
+   "dur": 4.36,
+   "text": "How was growing up in Florida? Probably great. It's warm.",
+   "label": "4:48"
+  },
+  {
+   "start": 293.32,
+   "dur": 7.319,
+   "text": "Yeah. What'd your folks do? My dad's a retired oral surgeon. Uh my mom took care of my brother and me. All right.",
+   "label": "4:53"
+  },
+  {
+   "start": 300.639,
+   "dur": 3.041,
+   "text": "And my dad. Yeah. Yeah. Well, yeah.",
+   "label": "5:00"
+  },
+  {
+   "start": 303.68,
+   "dur": 8.079,
+   "text": "Yeah. Cool. And so in those days like were there did you have any early indications of like what your",
+   "label": "5:03"
+  },
+  {
+   "start": 311.759,
+   "dur": 5.88,
+   "text": "professional future would be as a kid or like what were your interests? Did that that did that emerge early?",
+   "label": "5:11"
+  },
+  {
+   "start": 317.639,
+   "dur": 7.481,
+   "text": "I by the time I was a teenager I uh I knew I wanted to go to law school and be a lawyer. The journalism bug caught me",
+   "label": "5:17"
+  },
+  {
+   "start": 325.12,
+   "dur": 8.96,
+   "text": "when I was in high school. Uh my junior year I got on the school newspaper and had taken a a journalism class that we had. And then the senior year I was an",
+   "label": "5:25"
+  },
+  {
+   "start": 334.08,
+   "dur": 8.399,
+   "text": "editor of the school newspaper and uh the bug stayed with me and I went to college and um got on the campus press",
+   "label": "5:34"
+  },
+  {
+   "start": 342.479,
+   "dur": 7.601,
+   "text": "at the University of Colorado at Boulder and was a journalism major and then uh dropped the bug for a while and went to",
+   "label": "5:42"
+  },
+  {
+   "start": 350.08,
+   "dur": 9.119,
+   "text": "law school but then kick right back with so um so you go to CU what took you to CU what was that how we had why did that",
+   "label": "5:50"
+  },
+  {
+   "start": 359.199,
+   "dur": 7.84,
+   "text": "happen? Um, my parents, we they had always taken us for ski vacations since Okay, cool. A little kid. And uh, I",
+   "label": "5:59"
+  },
+  {
+   "start": 367.039,
+   "dur": 7.921,
+   "text": "wanted to ski. Yeah. It's the only school I applied to. Oh my gosh. And you got in. I knew I was going to get in. I was confident I was going to get in.",
+   "label": "6:07"
+  },
+  {
+   "start": 374.96,
+   "dur": 11.359,
+   "text": "Good. But I didn't gradu. And yeah. Uh, but I I just I just",
+   "label": "6:14"
+  },
+  {
+   "start": 386.319,
+   "dur": 10.961,
+   "text": "wanted to go to Boulder. So, I went to Boulder. I applied and they got in and I I think I found out by October that I was in or something. Oh yeah. Really early and so I just had the rest of the senior year to have fun. Oh cool. Yeah.",
+   "label": "6:26"
+  },
+  {
+   "start": 397.28,
+   "dur": 6.72,
+   "text": "As someone who grew up in Nebraska, you know what Nebraska's helmet stands for, right? Uh knowledge I believe. Yes.",
+   "label": "6:37"
+  },
+  {
+   "start": 404.0,
+   "dur": 7.52,
+   "text": "Did you hear the story about the Nebraska fan who was four days late for the game in Boulder? No. Tell me. He uh got on the highway and uh saw the sign",
+   "label": "6:44"
+  },
+  {
+   "start": 411.52,
+   "dur": 4.239,
+   "text": "that said clean restrooms ahead. So he did.",
+   "label": "6:51"
+  },
+  {
+   "start": 415.759,
+   "dur": 5.121,
+   "text": "How many of these you got? You got like I I could go I could be here all week with this.",
+   "label": "6:55"
+  },
+  {
+   "start": 420.88,
+   "dur": 7.84,
+   "text": "We had t-shirts made up with all of these jokes, too. So, yeah. So, yeah, I grew up in Nebraska. Growing up in Nebraska, you were saying. Yeah. No, I",
+   "label": "7:00"
+  },
+  {
+   "start": 428.72,
+   "dur": 8.24,
+   "text": "Well, so I grew up there. So, of course, in those days, it was the 80s, so I'm a little bit younger than you, but like I was taught or I was raised that the only",
+   "label": "7:08"
+  },
+  {
+   "start": 436.96,
+   "dur": 8.239,
+   "text": "the only rival that Nebraska had growing up was Oklahoma. And we're talking about football here obviously, but for those who are not athletically inclined, we're",
+   "label": "7:16"
+  },
+  {
+   "start": 445.199,
+   "dur": 8.961,
+   "text": "talking about football. And so CU, who we also played every single year, and CU hated Nebraska. It was like one of those things where I just remember CU hated",
+   "label": "7:25"
+  },
+  {
+   "start": 454.16,
+   "dur": 7.68,
+   "text": "us, but we were just kind of like above it. You were indifferent. Yeah. Bill McCartney chose Nebraska as a rival and Nebraska wasn't even aware. Yeah. No,",
+   "label": "7:34"
+  },
+  {
+   "start": 461.84,
+   "dur": 6.4,
+   "text": "Nebraska was But then we got good and suddenly we were beating them and they That's right. You know, it was the late ' 80s. There were concerns. Yeah. It was",
+   "label": "7:41"
+  },
+  {
+   "start": 468.24,
+   "dur": 7.12,
+   "text": "the late 80s, early 90s and you all like beat us like two out of three years or something like that. Like you had this",
+   "label": "7:48"
+  },
+  {
+   "start": 475.36,
+   "dur": 4.239,
+   "text": "like kind of this this kind of two years in a row and then there was a tie. Yeah.",
+   "label": "7:55"
+  },
+  {
+   "start": 479.599,
+   "dur": 7.841,
+   "text": "Right. That's right. I And I remember those games. I remember those games and it was just like and I remember Nebraska losing and it was like devastating",
+   "label": "7:59"
+  },
+  {
+   "start": 487.44,
+   "dur": 7.28,
+   "text": "because of the century. Yeah. It wasn't supposed to happen. And so and then you and so then you were at CU then when",
+   "label": "8:07"
+  },
+  {
+   "start": 494.72,
+   "dur": 4.08,
+   "text": "they won the national title in 90, right? Yep. That must have been great.",
+   "label": "8:14"
+  },
+  {
+   "start": 498.8,
+   "dur": 6.72,
+   "text": "It was I was in the Orange Bowl years because I grew up down there. It was perfect for spring. Yeah. Yeah. Perfect.",
+   "label": "8:18"
+  },
+  {
+   "start": 505.52,
+   "dur": 10.079,
+   "text": "Cool. Yeah. Great time to be at CU. Um it's still it's still a pretty good time to be at CU even today. It's amazing up there. Give CPE credit for this, right?",
+   "label": "8:25"
+  },
+  {
+   "start": 515.599,
+   "dur": 4.961,
+   "text": "Oh yeah, we're getting to the good stuff. Okay, everybody be patient. No worries.",
+   "label": "8:35"
+  },
+  {
+   "start": 520.56,
+   "dur": 7.92,
+   "text": "Not rushing. Okay, so see you see you continuing with the journalism stuff and then law school. And so like so the the",
+   "label": "8:40"
+  },
+  {
+   "start": 528.48,
+   "dur": 9.44,
+   "text": "the journalism stuff didn't dissuade you from the still the kind of the early dream of going to law school becoming a lawyer. No. Uh I knew I need I if I was",
+   "label": "8:48"
+  },
+  {
+   "start": 537.92,
+   "dur": 9.2,
+   "text": "ever going to do it, I should do it soon. Yeah. And most importantly, I wanted some form of graduate level education. Yeah. Okay. And uh I I look",
+   "label": "8:57"
+  },
+  {
+   "start": 547.12,
+   "dur": 8.719,
+   "text": "at but I wouldn't recommend going to law school unless you actually intend to practice law. Mhm. But if you're going to start and get halfway through it and",
+   "label": "9:07"
+  },
+  {
+   "start": 555.839,
+   "dur": 8.241,
+   "text": "decide you don't want to practice law, you should still finish law school and finish what you started and get your license. Yeah. And do it properly, which is that that was the scenario I was in.",
+   "label": "9:15"
+  },
+  {
+   "start": 564.08,
+   "dur": 9.199,
+   "text": "By the second year of law school, I knew uh this was really interesting, but I didn't want to do insurance defense or something like that for the rest of my life. So, um",
+   "label": "9:24"
+  },
+  {
+   "start": 573.279,
+   "dur": 9.041,
+   "text": "I but I was going to finish what I started. Okay. So, in law school, I know all you know most law you went to SMU, right? Yep. Y okay. And how'd you like",
+   "label": "9:33"
+  },
+  {
+   "start": 582.32,
+   "dur": 4.72,
+   "text": "it there? Loved it. Yeah. Cool. Still in touch with the folks there. Oh, nice.",
+   "label": "9:42"
+  },
+  {
+   "start": 587.04,
+   "dur": 7.44,
+   "text": "Nice. Yeah. Um, now I know I didn't go to law school. Um, I but I do know that the virtually every program has an",
+   "label": "9:47"
+  },
+  {
+   "start": 594.48,
+   "dur": 8.479,
+   "text": "accounting course and of course securities law and stuff like that. Did did that kind of stuff is that was that your first introduction to that kind of stuff? And is that how you kind of got",
+   "label": "9:54"
+  },
+  {
+   "start": 602.959,
+   "dur": 4.721,
+   "text": "this new bug um before before graduating?",
+   "label": "10:02"
+  },
+  {
+   "start": 607.68,
+   "dur": 6.399,
+   "text": "Well, when I interned for the journal, well, when I was in college, I I interned for the local papers, the daily camera, and then and the Denver Post.",
+   "label": "10:07"
+  },
+  {
+   "start": 614.079,
+   "dur": 6.961,
+   "text": "And that got me an internship at the Wall Street Journal in the Washington Bureau right after college. Okay, gotcha. And that was turning into a job.",
+   "label": "10:14"
+  },
+  {
+   "start": 621.04,
+   "dur": 7.12,
+   "text": "Uh I I I graduated college a semester early. So, I was had a internship for the first half of 1992 with the Journal",
+   "label": "10:21"
+  },
+  {
+   "start": 628.16,
+   "dur": 8.16,
+   "text": "in DC and I was covering economics. So, it was a little bit of, you know, the uh doing stories with dollar signs in them",
+   "label": "10:28"
+  },
+  {
+   "start": 636.32,
+   "dur": 8.0,
+   "text": "and percentage signs and that type of thing that I really hadn't done very much of when I was in college or or high school. Um, so that got me a little bit.",
+   "label": "10:36"
+  },
+  {
+   "start": 644.32,
+   "dur": 7.759,
+   "text": "But when I after first year of law school, I decided I didn't want to practice law that, you know, in my mind, well, I don't care about grades then",
+   "label": "10:44"
+  },
+  {
+   "start": 652.079,
+   "dur": 8.88,
+   "text": "anymore. So, I'm going to go take all of the hardest possible classes in fields I would have never otherwise uh thought about taking just because there's",
+   "label": "10:52"
+  },
+  {
+   "start": 660.959,
+   "dur": 7.721,
+   "text": "nothing to lose. Uh, you know, this is a chance to get exposed to things that I normally wouldn't. So, I I like looked at",
+   "label": "11:00"
+  },
+  {
+   "start": 668.68,
+   "dur": 8.92,
+   "text": "the I had never taken that much. I took an accounting class when I was in college. One. Yeah. And I uh just for kicks, I had this idea that I should be",
+   "label": "11:08"
+  },
+  {
+   "start": 677.6,
+   "dur": 4.88,
+   "text": "able to read city council budgets or, you know, some vague notion like that.",
+   "label": "11:17"
+  },
+  {
+   "start": 682.48,
+   "dur": 8.4,
+   "text": "But in law school, I took um I took tax, I took corporate tax, I took uh securities regulation, and I'm still in in touch with one of my old professors,",
+   "label": "11:22"
+  },
+  {
+   "start": 690.88,
+   "dur": 4.12,
+   "text": "Mark Steinberg, who who still teaches at SMU.",
+   "label": "11:30"
+  },
+  {
+   "start": 695.0,
+   "dur": 7.8,
+   "text": "Um I took a commercial paper. you you know just every single class that journalists would get you know kind of",
+   "label": "11:35"
+  },
+  {
+   "start": 702.8,
+   "dur": 7.039,
+   "text": "like um they drank their milk too their cold milk too quickly um you know you get all all the types of subject matter",
+   "label": "11:42"
+  },
+  {
+   "start": 709.839,
+   "dur": 8.56,
+   "text": "that give a lot of non-wall street journal reporters brain freeze and um and that's what I did for second",
+   "label": "11:49"
+  },
+  {
+   "start": 718.399,
+   "dur": 9.201,
+   "text": "and third year I took construction law you know just anything that was business and financeoriented that seemed you know um because it was stuff that I didn't",
+   "label": "11:58"
+  },
+  {
+   "start": 727.6,
+   "dur": 7.52,
+   "text": "think I had enough exposure to. And so that's but uh after law school, there",
+   "label": "12:07"
+  },
+  {
+   "start": 735.12,
+   "dur": 7.839,
+   "text": "was one story in particular. I took an internship just to get my toe wet again at the Dallas Morning News just for the summer and I was doing a story about",
+   "label": "12:15"
+  },
+  {
+   "start": 742.959,
+   "dur": 7.68,
+   "text": "this um movie chain called Cinear and I don't know what ever became of it. Yep. But there was a lawsuit going on. Then one",
+   "label": "12:22"
+  },
+  {
+   "start": 750.639,
+   "dur": 8.121,
+   "text": "party was suing the other party and then uh the CE the CEO of or Cinemark which was publicly traded was taking the",
+   "label": "12:30"
+  },
+  {
+   "start": 758.76,
+   "dur": 8.199,
+   "text": "position that the CEO had some secret handshake deal over something or another with the other person they were litigating",
+   "label": "12:38"
+  },
+  {
+   "start": 766.959,
+   "dur": 8.481,
+   "text": "against. And just like my the instruction I had just kicked in immediately. I said, \"Well, okay. Secret",
+   "label": "12:46"
+  },
+  {
+   "start": 775.44,
+   "dur": 8.399,
+   "text": "handshake deal. And this sounds like it was really important.\" Oh yeah, sir. So, where's the 8K? And you know, the guy on the other",
+   "label": "12:55"
+  },
+  {
+   "start": 783.839,
+   "dur": 6.44,
+   "text": "end on the phone was like, you know, he said, \"Well, I'll get back to you on that.\" And there was not an answer, right?",
+   "label": "13:03"
+  },
+  {
+   "start": 790.279,
+   "dur": 6.921,
+   "text": "Um and uh called back later and he said, \"Uh, well, how did you know to ask that question?\" I said, \"Professor",
+   "label": "13:10"
+  },
+  {
+   "start": 797.2,
+   "dur": 8.48,
+   "text": "Steinberg's class.\" I took security regulation for Mark Steinberg. Right. And an investigative",
+   "label": "13:17"
+  },
+  {
+   "start": 805.68,
+   "dur": 6.56,
+   "text": "reporter was born. Well, yeah. I mean, there's um it's nice when you can marry the",
+   "label": "13:25"
+  },
+  {
+   "start": 812.24,
+   "dur": 8.719,
+   "text": "skill sets. Yeah. In ways that uh and I've when you do that, one thing I you know, also learned young is I I always",
+   "label": "13:32"
+  },
+  {
+   "start": 820.959,
+   "dur": 7.281,
+   "text": "like to go after stories where in to use the language of business, there's a high barrier to entry",
+   "label": "13:40"
+  },
+  {
+   "start": 828.24,
+   "dur": 6.96,
+   "text": "because it means you're going to have more time. You're going to have less competition. Yep. and chances are you'll",
+   "label": "13:48"
+  },
+  {
+   "start": 835.2,
+   "dur": 9.28,
+   "text": "have um you'll be able to really make sure you can do it right. So I always gravitated toward um complexity. Yeah.",
+   "label": "13:55"
+  },
+  {
+   "start": 844.48,
+   "dur": 8.64,
+   "text": "And um stuff that other people didn't want to you know invest the time in. And it's funny uh you might remember the name",
+   "label": "14:04"
+  },
+  {
+   "start": 853.12,
+   "dur": 4.519,
+   "text": "Abraham Briloff. Yeah. Uh Baroo guy, right? Yep.",
+   "label": "14:13"
+  },
+  {
+   "start": 857.639,
+   "dur": 8.681,
+   "text": "Uh may rest in peace. May his memory be a blessing. Uh he died about 10 or 12 years ago. Um he was one of my mentors",
+   "label": "14:17"
+  },
+  {
+   "start": 866.32,
+   "dur": 8.879,
+   "text": "when I got to New York. Uh accounting ameritus accounting professor Meredith ARU and um he explained to me that you",
+   "label": "14:26"
+  },
+  {
+   "start": 875.199,
+   "dur": 7.841,
+   "text": "know you're learning one story at a time all these different um tricks about the way financial statements get",
+   "label": "14:35"
+  },
+  {
+   "start": 883.04,
+   "dur": 8.4,
+   "text": "prepared and and the like. He goes, \"That's not much different than the way it's that we teach our accounting students and the case study method,\"",
+   "label": "14:43"
+  },
+  {
+   "start": 891.44,
+   "dur": 4.88,
+   "text": "which isn't really much different than the way you learn uh the law in law school. You know, one case at a time.",
+   "label": "14:51"
+  },
+  {
+   "start": 896.32,
+   "dur": 7.759,
+   "text": "Yeah. Uh you read one case, you read one case study at a time with journalism, you it's one story at a time, every story. And then once you've done enough",
+   "label": "14:56"
+  },
+  {
+   "start": 904.079,
+   "dur": 7.44,
+   "text": "and you've done enough reps, you get to the point where you know you've done enough reps that you know the difference",
+   "label": "15:04"
+  },
+  {
+   "start": 911.519,
+   "dur": 7.601,
+   "text": "between a new trick and something that's not a new trick. and you you know, well, this is a new trick. I've never seen this trick before. And you and you're",
+   "label": "15:11"
+  },
+  {
+   "start": 919.12,
+   "dur": 6.64,
+   "text": "able to spot that just because of u pattern recognition and being able to spot that, oh, this is actually a new",
+   "label": "15:19"
+  },
+  {
+   "start": 925.76,
+   "dur": 6.16,
+   "text": "and creative approach to to uh presenting one's facts or numbers. Yeah.",
+   "label": "15:25"
+  },
+  {
+   "start": 931.92,
+   "dur": 3.88,
+   "text": "Inventory or accounts receivable or whatever it is.",
+   "label": "15:31"
+  },
+  {
+   "start": 935.8,
+   "dur": 8.279,
+   "text": "Yeah. So, okay. So, law school, you got a couple in internships under the belt. I mean, you're already making an impact.",
+   "label": "15:35"
+  },
+  {
+   "start": 944.079,
+   "dur": 8.241,
+   "text": "Like, you know how to you know to ask about 8Ks. So, you go you you you you your first job out of school was in",
+   "label": "15:44"
+  },
+  {
+   "start": 952.32,
+   "dur": 7.84,
+   "text": "Little Rock, right? In the Arkansas Democrat is okay. The journal wouldn't take me back immediately. They said, \"Go cut your teeth.\" All after I graduated",
+   "label": "15:52"
+  },
+  {
+   "start": 960.16,
+   "dur": 7.599,
+   "text": "law school. Yep. Um took the internship at the local paper just to get my toe wet again. Yeah. And uh the folks at the",
+   "label": "16:00"
+  },
+  {
+   "start": 967.759,
+   "dur": 9.121,
+   "text": "journal were saying, \"Ah, show us you're not some kind of a dilotant. you got to go cut your teeth all over again and you know go go somewhere um break some",
+   "label": "16:07"
+  },
+  {
+   "start": 976.88,
+   "dur": 7.12,
+   "text": "stories and uh keep in touch and you know let us know if you stay with this business. Yeah. But it was a it's a",
+   "label": "16:16"
+  },
+  {
+   "start": 984.0,
+   "dur": 7.12,
+   "text": "great paper. I just had a great time there and uh was there for about a couple years and then um the journal",
+   "label": "16:24"
+  },
+  {
+   "start": 991.12,
+   "dur": 5.6,
+   "text": "took me back. Okay. So So you're at the journal in in Texas and about what year",
+   "label": "16:31"
+  },
+  {
+   "start": 996.72,
+   "dur": 9.28,
+   "text": "is this? 97. 97. Okay. So, um, at this point, did you know what Enron was? No.",
+   "label": "16:36"
+  },
+  {
+   "start": 1006.0,
+   "dur": 6.48,
+   "text": "Well, I knew it existed. Okay. It was funny. They hired me to do a regional version of Herd on the Street. Okay.",
+   "label": "16:46"
+  },
+  {
+   "start": 1012.48,
+   "dur": 7.039,
+   "text": "Called Herd in Texas. All right. The stocks column when I had been the last year I was at at the Democrat Gazette, I",
+   "label": "16:52"
+  },
+  {
+   "start": 1019.519,
+   "dur": 7.68,
+   "text": "was a political reporter. Um, having all sorts of fun with Mike Huckabe's U finances. Oh, yeah.",
+   "label": "16:59"
+  },
+  {
+   "start": 1027.199,
+   "dur": 6.72,
+   "text": "It was those stories that got me at the journal. Um he was the governor at the time. Yep.",
+   "label": "17:07"
+  },
+  {
+   "start": 1033.919,
+   "dur": 6.961,
+   "text": "Uh but they hired me to do this her on the to do this regional version of Herd on the street. And there had been a couple of very good herd writers uh who",
+   "label": "17:13"
+  },
+  {
+   "start": 1040.88,
+   "dur": 7.199,
+   "text": "had been doing that before me and had really shown their ability to uh find stories that the markets didn't know",
+   "label": "17:20"
+  },
+  {
+   "start": 1048.079,
+   "dur": 8.48,
+   "text": "about. They move stocks regularly. Um and when they hired me, I didn't know what a PE ratio was. So yeah, I had to",
+   "label": "17:28"
+  },
+  {
+   "start": 1056.559,
+   "dur": 8.161,
+   "text": "figure it out. But um I'd been a reader of the Wall Street Journal when I was a kid and I'd worked for it before. So you know I when I you know talked my way",
+   "label": "17:36"
+  },
+  {
+   "start": 1064.72,
+   "dur": 6.959,
+   "text": "into them hiring me. I remember telling uh Paul Stiger who was the managing editor for the paper. I said, \"Well, you know, I think any good reporter should",
+   "label": "17:44"
+  },
+  {
+   "start": 1071.679,
+   "dur": 8.721,
+   "text": "be able to cover any beat. You know, you should if you if you're good at covering the school board, you probably be good at covering science, probably be good at",
+   "label": "17:51"
+  },
+  {
+   "start": 1080.4,
+   "dur": 8.8,
+   "text": "covering sports. And if you're telling me you want me to write a stocks column, um okay, I'll figure it out. That's what we're supposed to do. We're all jacks of",
+   "label": "18:00"
+  },
+  {
+   "start": 1089.2,
+   "dur": 8.64,
+   "text": "all trades in the end. Yep. And so then, so it's the late 90s and so by this point, you'd heard of Enron, but like it",
+   "label": "18:09"
+  },
+  {
+   "start": 1097.84,
+   "dur": 8.56,
+   "text": "was like it was just this hot notable company at the time, right? Like it was on the upswing back then. Yeah. Yeah.",
+   "label": "18:17"
+  },
+  {
+   "start": 1106.4,
+   "dur": 4.159,
+   "text": "And huge presence in obviously Houston.",
+   "label": "18:26"
+  },
+  {
+   "start": 1110.559,
+   "dur": 7.36,
+   "text": "And so then what's so um so tell us the story about like how does how does all",
+   "label": "18:30"
+  },
+  {
+   "start": 1117.919,
+   "dur": 8.081,
+   "text": "of a sudden the Enron how does how does Enron become a story? How did it become a story for you? Well, I think you're",
+   "label": "18:37"
+  },
+  {
+   "start": 1126.0,
+   "dur": 10.52,
+   "text": "talking about a story I did September 2000. Okay. Uh it was the last story I did for Texas Journal. So I'd already been there for a few years.",
+   "label": "18:46"
+  },
+  {
+   "start": 1136.52,
+   "dur": 6.88,
+   "text": "and the.com just to set the stage some the.com bust uh the peak was March",
+   "label": "18:56"
+  },
+  {
+   "start": 1143.4,
+   "dur": 9.72,
+   "text": "2000 and there is this and then it cracked and by the time you got in the summer people were looking for new themes and um one of the themes that was",
+   "label": "19:03"
+  },
+  {
+   "start": 1153.12,
+   "dur": 8.32,
+   "text": "that served as a tailwind for all the energy traders Enron Dyn Paso Duke Williams you name it was well and this",
+   "label": "19:13"
+  },
+  {
+   "start": 1161.44,
+   "dur": 8.479,
+   "text": "is when people at the Wall Street Journal it's funny I was looking back at old stories and saw in one that we used to capitalize the terms new economy and old economy back in the late 90s. Oh,",
+   "label": "19:21"
+  },
+  {
+   "start": 1169.919,
+   "dur": 7.921,
+   "text": "really? Oh, funny. Yeah. There were old economy companies, old economy stocks, new economy companies, new economy stocks. God, that made it into the style guide, huh? Yeah. Yeah. We don't do that",
+   "label": "19:29"
+  },
+  {
+   "start": 1177.84,
+   "dur": 7.48,
+   "text": "anymore. No. Um I that eventually, you know, had a expiration date on it. Um but",
+   "label": "19:37"
+  },
+  {
+   "start": 1185.32,
+   "dur": 8.2,
+   "text": "the the the bullcase to the extent it hadn't existed already on Enron in particular was that oh it's the perfect",
+   "label": "19:45"
+  },
+  {
+   "start": 1193.52,
+   "dur": 8.64,
+   "text": "marriage of the old economy and the new economy. We just had the bust of the dotcoms. Yeah. And here this, you know, perfect marriage of the old economy and new economy. They're they're energy,",
+   "label": "19:53"
+  },
+  {
+   "start": 1202.16,
+   "dur": 9.759,
+   "text": "they're fast, they're pipes, they're they're going to do they're going to trade bandwidth. And so their stocks were rocketing at that time.",
+   "label": "20:02"
+  },
+  {
+   "start": 1211.919,
+   "dur": 8.401,
+   "text": "And um so how that story came about uh somebody summer of u 2000 I've never",
+   "label": "20:11"
+  },
+  {
+   "start": 1220.32,
+   "dur": 7.2,
+   "text": "said whom I never said who the person's never wanted to be known um someone in the investment management business is",
+   "label": "20:20"
+  },
+  {
+   "start": 1227.52,
+   "dur": 8.48,
+   "text": "the way I described him to u Malcolm Gladwell said to me you really ought to take take a look at Enron and Dynagy and see how they make their numbers and see",
+   "label": "20:27"
+  },
+  {
+   "start": 1236.0,
+   "dur": 8.84,
+   "text": "where their earnings come from and so I did and it took at that time the language to describe what they were",
+   "label": "20:36"
+  },
+  {
+   "start": 1244.84,
+   "dur": 8.04,
+   "text": "doing. The language we have now to describe what they were doing. Y things like level one, level two, level three, assets and liabilities. That language",
+   "label": "20:44"
+  },
+  {
+   "start": 1252.88,
+   "dur": 8.36,
+   "text": "didn't exist then, right? People didn't the term mark to model was not really widely uh",
+   "label": "20:52"
+  },
+  {
+   "start": 1261.24,
+   "dur": 7.64,
+   "text": "understood much less you know um something like Mark to make believe. Yeah. Yeah. That's right.",
+   "label": "21:01"
+  },
+  {
+   "start": 1268.88,
+   "dur": 8.96,
+   "text": "if to explain you know marktomarket accounting was not something that people had great awareness of because I don't think even derivatives were being marked to market yet right uh at least not",
+   "label": "21:08"
+  },
+  {
+   "start": 1277.84,
+   "dur": 8.48,
+   "text": "there wasn't a requirement here they hadn't been an effect something if they hadn't those rules hadn't gone into effect yet but once you figure and then",
+   "label": "21:17"
+  },
+  {
+   "start": 1286.32,
+   "dur": 8.479,
+   "text": "there's another you know factor that u served as a confluence here um the the the accounting beat position had just",
+   "label": "21:26"
+  },
+  {
+   "start": 1294.799,
+   "dur": 7.201,
+   "text": "come open in New York okay at the money investing section for the journal And I really wanted to do that and uh I",
+   "label": "21:34"
+  },
+  {
+   "start": 1302.0,
+   "dur": 7.6,
+   "text": "wanted to come to New York and uh and be the county b reporter for the national paper and the editor at the time, great guy, uh Larry Grass, yeah, we're we're",
+   "label": "21:42"
+  },
+  {
+   "start": 1309.6,
+   "dur": 8.559,
+   "text": "we're still in touch. Great friend. Um, and I don't remember if he remembers a story, but he said, \"Look, I've I've read all I've read your stories uh since",
+   "label": "21:49"
+  },
+  {
+   "start": 1318.159,
+   "dur": 8.081,
+   "text": "you've been, you know, down in Texas and uh you've had a great run on uh exposing a lot of frauds and starting",
+   "label": "21:58"
+  },
+  {
+   "start": 1326.24,
+   "dur": 10.4,
+   "text": "investigations and but I've never heard of any of these companies. How about you tear apart the books of a company I've heard of before and then we'll talk about the accounting beat.\" And I had Enron and Din G on the shelf. So, that kind of gave me extra motivation. Yeah.",
+   "label": "22:06"
+  },
+  {
+   "start": 1336.64,
+   "dur": 8.24,
+   "text": "to uh to start digging on those and um once he could figure out that you",
+   "label": "22:16"
+  },
+  {
+   "start": 1344.88,
+   "dur": 7.279,
+   "text": "know if you want to talk a little geek speak here. Yeah. Uh what the the line on their balance sheet on the current",
+   "label": "22:24"
+  },
+  {
+   "start": 1352.159,
+   "dur": 8.161,
+   "text": "assets, current liabilities, long-term assets, long-term liabilities, riskmanagement activities. That was the name of the asset and the liability.",
+   "label": "22:32"
+  },
+  {
+   "start": 1360.32,
+   "dur": 6.64,
+   "text": "Once you could figure out that all those meant were unrealized losses and unrealized gains. Yeah. Oh, and then if",
+   "label": "22:40"
+  },
+  {
+   "start": 1366.96,
+   "dur": 8.56,
+   "text": "you took the net change in those four numbers every quarter, you could tie it back exactly to a single line item on",
+   "label": "22:46"
+  },
+  {
+   "start": 1375.52,
+   "dur": 7.68,
+   "text": "the operating cash flow statement. I didn't figure all this out myself. My friend in the investment management business had, you know, show me, look,",
+   "label": "22:55"
+  },
+  {
+   "start": 1383.2,
+   "dur": 7.599,
+   "text": "here's the arithmetic, and this is how you can get to the point that um these are their unrealized gains, and you",
+   "label": "23:03"
+  },
+  {
+   "start": 1390.799,
+   "dur": 4.081,
+   "text": "could take that as a percentage of any pretext number you want.",
+   "label": "23:10"
+  },
+  {
+   "start": 1394.88,
+   "dur": 7.56,
+   "text": "And um in their ca you know the particular quarter that I happen to be writing that uh well I wrote about it in September",
+   "label": "23:14"
+  },
+  {
+   "start": 1402.44,
+   "dur": 8.599,
+   "text": "um at Dyn uh their unrealized gains were some massive percentage of their EBIT the earnings before interest in taxes. Yep.",
+   "label": "23:22"
+  },
+  {
+   "start": 1411.039,
+   "dur": 8.64,
+   "text": "At Enron they exceeded EBIT. At El Paso they didn't give you enough numbers to be able to tell. M uh",
+   "label": "23:31"
+  },
+  {
+   "start": 1419.679,
+   "dur": 7.441,
+   "text": "so they actually thought El Paso was um probably you know the the craziest of them all and the funny thing is you",
+   "label": "23:39"
+  },
+  {
+   "start": 1427.12,
+   "dur": 7.84,
+   "text": "could learn more from reading you could learn more about Enron's accounting practices and risks this was true for El",
+   "label": "23:47"
+  },
+  {
+   "start": 1434.96,
+   "dur": 7.92,
+   "text": "Paso too from reading Dynagy's 10K and 10Q. Yeah, because D's disclosures and",
+   "label": "23:54"
+  },
+  {
+   "start": 1442.88,
+   "dur": 7.52,
+   "text": "their footnotes, they cautioned about how much volatility there would be in these numbers that um there was all",
+   "label": "24:02"
+  },
+  {
+   "start": 1450.4,
+   "dur": 9.44,
+   "text": "these different risks. They gave um detailed time horizons for the duration of the contracts could go out 30 years.",
+   "label": "24:10"
+  },
+  {
+   "start": 1459.84,
+   "dur": 6.959,
+   "text": "um Enron would give you an average like two years and but you know then you could kind of but because you knew that",
+   "label": "24:19"
+  },
+  {
+   "start": 1466.799,
+   "dur": 7.76,
+   "text": "Dyn was doing 25 30-year contracts you knew that Enron was doing 25 30-year contracts and then you know you'd have to but you'd have to confirm that with",
+   "label": "24:26"
+  },
+  {
+   "start": 1474.559,
+   "dur": 8.72,
+   "text": "Enron you couldn't just like look up their filings and see that right um D so you know Enron when they would describe their valuation",
+   "label": "24:34"
+  },
+  {
+   "start": 1483.279,
+   "dur": 7.601,
+   "text": "uh methods they would just leave it as management's best estimate dynag two pages explaining like all of",
+   "label": "24:43"
+  },
+  {
+   "start": 1490.88,
+   "dur": 7.679,
+   "text": "the uh all the risks and pitfalls. So anyway, um that's how the",
+   "label": "24:50"
+  },
+  {
+   "start": 1498.559,
+   "dur": 8.881,
+   "text": "story came about. The headline ran uh the headline on it was energy trader site gains but some math is missing, right? September 20th, 2000 coming up on",
+   "label": "24:58"
+  },
+  {
+   "start": 1507.44,
+   "dur": 8.08,
+   "text": "25 years since that ran. Uh it had um it it when that story came out, the stocks",
+   "label": "25:07"
+  },
+  {
+   "start": 1515.52,
+   "dur": 6.519,
+   "text": "got impacted that week. There were sellside notes coming out uh trying to debunk the piece. Yep.",
+   "label": "25:15"
+  },
+  {
+   "start": 1522.039,
+   "dur": 8.76,
+   "text": "Um executives weren't particularly happy about it. Right. Of course, Enron and Dyn ran both flew up, you know, teams of",
+   "label": "25:22"
+  },
+  {
+   "start": 1530.799,
+   "dur": 7.601,
+   "text": "executives to talk to talk to me that day. Uhhuh. I had been asking them questions for, you know, a week or two",
+   "label": "25:30"
+  },
+  {
+   "start": 1538.4,
+   "dur": 8.08,
+   "text": "at that point, but they didn't. We were, you know, it was it wasn't like the Wall Street Journal where you never today where you never know when something's going to come out. Our Texas Journal",
+   "label": "25:38"
+  },
+  {
+   "start": 1546.48,
+   "dur": 7.679,
+   "text": "came out on Wednesdays, so we couldn't necessarily, you know, we couldn't necessarily head fake them. Yeah. Um, it was either coming out soon or not. Uh,",
+   "label": "25:46"
+  },
+  {
+   "start": 1554.159,
+   "dur": 7.921,
+   "text": "but once they realized, no, we're actually going through with a story, uh, yeah, they flew people up and it was th",
+   "label": "25:54"
+  },
+  {
+   "start": 1562.08,
+   "dur": 8.0,
+   "text": "those were some fun conversations, I bet. Yeah. Okay. And so then as I mean, and the the rest is history kind of,",
+   "label": "26:02"
+  },
+  {
+   "start": 1570.08,
+   "dur": 8.479,
+   "text": "right? I mean, that's that that was kind of I mean, it's it's it's it's literally in your bio on the journal. That's like",
+   "label": "26:10"
+  },
+  {
+   "start": 1578.559,
+   "dur": 9.441,
+   "text": "you you were one of the first, if not the first person to just start calling attention to this stuff. And that was that's when things started to unravel.",
+   "label": "26:18"
+  },
+  {
+   "start": 1588.0,
+   "dur": 8.88,
+   "text": "And so then, so then let me correct you on one thing. Yeah. There was a reporter in n there was a reporter in 1992 at Forbes. I'm sorry I don't remember her",
+   "label": "26:28"
+  },
+  {
+   "start": 1596.88,
+   "dur": 8.799,
+   "text": "name offhand. I know she passed away some years ago when Enron first implemented uh what we would call marktomarket accounting because the SEC",
+   "label": "26:36"
+  },
+  {
+   "start": 1605.679,
+   "dur": 8.801,
+   "text": "gave him a gave him permission to who wrote a short essay for Forbes criticizing this. And uh if you read",
+   "label": "26:45"
+  },
+  {
+   "start": 1614.48,
+   "dur": 6.88,
+   "text": "Kurt Iikenwald's book uh Conspiracy of Fools, he chronicled this exchange of letters back and forth between her and",
+   "label": "26:54"
+  },
+  {
+   "start": 1621.36,
+   "dur": 9.04,
+   "text": "Ken Lei after that came out. As far as I know, she never she neither she nor anyone else until 2000",
+   "label": "27:01"
+  },
+  {
+   "start": 1630.4,
+   "dur": 7.6,
+   "text": "wrote anything about Enron's mark tomarket accounting. Oh wow. And the funny part is uh so you know the first",
+   "label": "27:10"
+  },
+  {
+   "start": 1638.0,
+   "dur": 8.32,
+   "text": "you know the the language on that site is I was the first to challenge their um accounting practices during during the",
+   "label": "27:18"
+  },
+  {
+   "start": 1646.32,
+   "dur": 9.44,
+   "text": "com bubble. That's it is somewhat narrowed. Uh yeah, there there is uh but you know that that's an that's a nod to",
+   "label": "27:26"
+  },
+  {
+   "start": 1655.76,
+   "dur": 6.44,
+   "text": "the Forbes reporter in 1992 that was based in Houston as I recall who who did that story.",
+   "label": "27:35"
+  },
+  {
+   "start": 1662.2,
+   "dur": 7.52,
+   "text": "Um but that story did it was there was a chain of reaction about a month after that story and I didn't know him at the",
+   "label": "27:42"
+  },
+  {
+   "start": 1669.72,
+   "dur": 5.48,
+   "text": "time named Jim Chenos someone uh faxed him the story.",
+   "label": "27:49"
+  },
+  {
+   "start": 1675.2,
+   "dur": 8.32,
+   "text": "Yep. and he read it and did his work and then got short as I recall uh Enron Dyn and Williams and then he told another",
+   "label": "27:55"
+  },
+  {
+   "start": 1683.52,
+   "dur": 6.879,
+   "text": "reporter about it at Fortune and she wrote a report about it Bethany Mlan right y in I think February or March of",
+   "label": "28:03"
+  },
+  {
+   "start": 1690.399,
+   "dur": 6.88,
+   "text": "2001 the stock was already I think down to 60 it was it was close to I don't remember what Enron what Dyn shares were",
+   "label": "28:10"
+  },
+  {
+   "start": 1697.279,
+   "dur": 4.88,
+   "text": "at I think Enron was just above 85 and the all-time high was around 90. Yep.",
+   "label": "28:17"
+  },
+  {
+   "start": 1702.159,
+   "dur": 7.441,
+   "text": "when she wrote her piece, I think it was around the 60s, maybe low 60s. Um, it had an impact. Yeah. And then Peter E",
+   "label": "28:22"
+  },
+  {
+   "start": 1709.6,
+   "dur": 8.799,
+   "text": "and then, um, but before that, Jim had given the name, as I recall, uh, learning later, uh, Jim had given the name at his, uh, at a conference he has",
+   "label": "28:29"
+  },
+  {
+   "start": 1718.399,
+   "dur": 7.921,
+   "text": "for his friends, uh, in the shortselling community, maybe a month or so before Bethany had uh, done her piece. So he'd",
+   "label": "28:38"
+  },
+  {
+   "start": 1726.32,
+   "dur": 8.0,
+   "text": "kind of wasn't I wouldn't call it public, but he had gone, you know, on the record with a a group of friends, you know, in a in a semi-public in a I",
+   "label": "28:46"
+  },
+  {
+   "start": 1734.32,
+   "dur": 8.64,
+   "text": "wouldn't call it a public forum, but in a small forum, right? Getting, you know, getting his marker down. Um, and he was kind enough years later, uh, 2002 when",
+   "label": "28:54"
+  },
+  {
+   "start": 1742.96,
+   "dur": 8.24,
+   "text": "he got called under oath by the House Energy and Commerce Committee, they asked him to come testify, uh, you know, postmortem about, you know, about Enron",
+   "label": "29:02"
+  },
+  {
+   "start": 1751.2,
+   "dur": 7.199,
+   "text": "and what he saw that others didn't. He was very kind and uh his testimony to site and we can look that up on the web",
+   "label": "29:11"
+  },
+  {
+   "start": 1758.399,
+   "dur": 8.801,
+   "text": "to cite that story said that this is where we got the idea reading Wall Street Journal, Texas Journal, Jonathan While um Energy Trader Gains but some",
+   "label": "29:18"
+  },
+  {
+   "start": 1767.2,
+   "dur": 8.88,
+   "text": "math is missing. Um but there was as I recall there was somebody at that conference who was writing a newsletter named Mark Roberts",
+   "label": "29:27"
+  },
+  {
+   "start": 1776.08,
+   "dur": 8.64,
+   "text": "um off Wall Street Consulting who after that conference wrote his own very long form report and he was the first one to",
+   "label": "29:36"
+  },
+  {
+   "start": 1784.72,
+   "dur": 7.76,
+   "text": "identify the related party transactions in his publication. I completely missed the related party transactions that were disclosed in the uh proxy in part",
+   "label": "29:44"
+  },
+  {
+   "start": 1792.48,
+   "dur": 8.559,
+   "text": "because I just missed the fact when they referred um to uh Andrew Fast I was a senior Enron you know executive I I mean",
+   "label": "29:52"
+  },
+  {
+   "start": 1801.039,
+   "dur": 8.401,
+   "text": "I just I completely I missed it I should today I would never miss that right and I'll tell you a story about Lehman uh where that that was a lesson learned",
+   "label": "30:01"
+  },
+  {
+   "start": 1809.44,
+   "dur": 7.359,
+   "text": "that came in handy but with anyway after the point being that you know just keeping the chronology",
+   "label": "30:09"
+  },
+  {
+   "start": 1816.799,
+   "dur": 7.441,
+   "text": "going after Mark's piece and I don't uh I don't know if I don't remember if he quoted Mark but Peter Evvis when he was",
+   "label": "30:16"
+  },
+  {
+   "start": 1824.24,
+   "dur": 7.84,
+   "text": "at street.com writing a column um getting in the summer now he's at the times nowadays uh he wrote a piece about",
+   "label": "30:24"
+  },
+  {
+   "start": 1832.08,
+   "dur": 7.28,
+   "text": "the related party transactions and that was the first piece that anybody ever written about the related party transactions but then also that spring",
+   "label": "30:32"
+  },
+  {
+   "start": 1839.36,
+   "dur": 7.439,
+   "text": "you know with hindsight we know these things. Yeah. As I recall, uh, the regulators in California were trying were finally figuring out how the",
+   "label": "30:39"
+  },
+  {
+   "start": 1846.799,
+   "dur": 7.041,
+   "text": "rolling brown how the rolling brownouts were happening and they were getting a stop to them and electricity prices were cracking and people didn't necessarily",
+   "label": "30:46"
+  },
+  {
+   "start": 1853.84,
+   "dur": 8.24,
+   "text": "know uh how these opaque numbers at Enron worked, but they knew that earnings went up and the stock went up when electricity prices and natural gas",
+   "label": "30:53"
+  },
+  {
+   "start": 1862.08,
+   "dur": 8.199,
+   "text": "prices were soaring. And when they cracked and they could see electricity prices were cracking, then the stock went",
+   "label": "31:02"
+  },
+  {
+   "start": 1870.279,
+   "dur": 8.201,
+   "text": "down. By the time spring 2000 was happen, you know, was uh excuse me, by the time we got into spring 2001, I",
+   "label": "31:10"
+  },
+  {
+   "start": 1878.48,
+   "dur": 10.079,
+   "text": "should say, uh people could see electricity practices are cracking. The rolling brownouts seem to have uh they seem to have figured those out or at least cutting back the number of them.",
+   "label": "31:18"
+  },
+  {
+   "start": 1888.559,
+   "dur": 8.24,
+   "text": "And um what we didn't know until or I wasn't aware of it until later at the Arthur Anderson trial uh after Enron and Anderson had both",
+   "label": "31:28"
+  },
+  {
+   "start": 1896.799,
+   "dur": 7.72,
+   "text": "failed um that there were these things called the Raptors. And if",
+   "label": "31:36"
+  },
+  {
+   "start": 1904.519,
+   "dur": 4.76,
+   "text": "you making I'll just try to boil this down at the risk of being simplistic.",
+   "label": "31:44"
+  },
+  {
+   "start": 1909.279,
+   "dur": 8.161,
+   "text": "Once Enron stock price fell below 60 bucks, they were going to be in a death spiral. Yeah. And so once they f because they had and what we couldn't see, you know, what I didn't know, what nobody",
+   "label": "31:49"
+  },
+  {
+   "start": 1917.44,
+   "dur": 7.599,
+   "text": "knew until after the bankruptcy filing was that they had taken on all this offbalance sheet debt 10 billion doesn't sound a lot today when you're talking",
+   "label": "31:57"
+  },
+  {
+   "start": 1925.039,
+   "dur": 8.161,
+   "text": "about, you know, market caps in the trillions of tech stocks, but 10 billion of offbalance sheet debt. Uh and Enron, I think the peak market there, market",
+   "label": "32:05"
+  },
+  {
+   "start": 1933.2,
+   "dur": 4.76,
+   "text": "cap there was $80 billion, but still the Babe Ruth of accounting scandals, right? Right.",
+   "label": "32:13"
+  },
+  {
+   "start": 1937.96,
+   "dur": 7.8,
+   "text": "Uh once anyway once that stock fell below 60 bucks, it was going to be a death spiral because in part they were pledging their own common unissued",
+   "label": "32:17"
+  },
+  {
+   "start": 1945.76,
+   "dur": 7.519,
+   "text": "common shares, right, as collateral for off-balance sheet debt through these crazy um offbalance sheet transactions",
+   "label": "32:25"
+  },
+  {
+   "start": 1953.279,
+   "dur": 6.64,
+   "text": "with their own senior executive officers who had stakes in those offbalance sheet partnerships that Enron was doing deals",
+   "label": "32:33"
+  },
+  {
+   "start": 1959.919,
+   "dur": 7.441,
+   "text": "with. We you know we didn't but once you put it all together it's like why do the marktomarket numbers matter? We really",
+   "label": "32:39"
+  },
+  {
+   "start": 1967.36,
+   "dur": 2.88,
+   "text": "we really didn't even know the full scope of it until after the bankruptcy.",
+   "label": "32:47"
+  },
+  {
+   "start": 1970.24,
+   "dur": 8.159,
+   "text": "Why do they needed the off-balance sheet debt? Because they weren't generating cash. They had to borrow. They couldn't show people what they were borrowing.",
+   "label": "32:50"
+  },
+  {
+   "start": 1978.399,
+   "dur": 8.481,
+   "text": "That that's how that they were funding themselves. Anyway, Skilling resigns in uh 2001 after is after being CEO for",
+   "label": "32:58"
+  },
+  {
+   "start": 1986.88,
+   "dur": 8.48,
+   "text": "just like six months or so. He went on the record telling um I can't remember if it was our reporters or somebody else he cited the stock price. I mean, who",
+   "label": "33:06"
+  },
+  {
+   "start": 1995.36,
+   "dur": 7.679,
+   "text": "does that? Yeah, Kenlay has come back as CEO. And then one of the things I don't think people appreciate is the impact",
+   "label": "33:15"
+  },
+  {
+   "start": 2003.039,
+   "dur": 7.201,
+   "text": "that 911 had on the whole chronology. But people were becoming aware, you know, especially after the do",
+   "label": "33:23"
+  },
+  {
+   "start": 2010.24,
+   "dur": 7.679,
+   "text": "bust that there were problems throughout the books of corporate America. Yeah. Uh there have been plenty of scandals already. Waste management, you know,",
+   "label": "33:30"
+  },
+  {
+   "start": 2017.919,
+   "dur": 7.321,
+   "text": "just to name one. When 911 happened, it was like and then earning season started the next",
+   "label": "33:37"
+  },
+  {
+   "start": 2025.24,
+   "dur": 8.439,
+   "text": "month and it was like one of the first stages of normality back in the capital markets again, you know, okay, we well, it's time for, you know, 3Q earnings",
+   "label": "33:45"
+  },
+  {
+   "start": 2033.679,
+   "dur": 8.801,
+   "text": "calls and earnings calls were kind of a new thing because regulation FD regulation fair disclosure had just come into play. Yeah. Um, so there were",
+   "label": "33:53"
+  },
+  {
+   "start": 2042.48,
+   "dur": 7.679,
+   "text": "earnings calls and you could tell on the tone of of the calls with some of these companies where the numbers were really",
+   "label": "34:02"
+  },
+  {
+   "start": 2050.159,
+   "dur": 7.041,
+   "text": "controversial or becoming controversial that uh on the buy side in particular and even on the sell side to some degree",
+   "label": "34:10"
+  },
+  {
+   "start": 2057.2,
+   "dur": 8.879,
+   "text": "there was just a new impatience with anybody blowing smoke at them. M uh if for at least a brief moment in time the",
+   "label": "34:17"
+  },
+  {
+   "start": 2066.079,
+   "dur": 8.84,
+   "text": "relationship between the street and management was please don't sugarcoat anything tell me what's actually",
+   "label": "34:26"
+  },
+  {
+   "start": 2074.919,
+   "dur": 8.121,
+   "text": "happening and the moment that people were you know caught or known to be playing games there just was no patience",
+   "label": "34:34"
+  },
+  {
+   "start": 2083.04,
+   "dur": 7.68,
+   "text": "for it at that moment that contributed a lot to Enron's failure especially in October 2001 when my colleagues uh John",
+   "label": "34:43"
+  },
+  {
+   "start": 2090.72,
+   "dur": 8.16,
+   "text": "Mweiler and late Rebecca Smith were doing they had a series of stories, the three in particular uh in 2001 where",
+   "label": "34:50"
+  },
+  {
+   "start": 2098.88,
+   "dur": 8.479,
+   "text": "they really put a spotlight on those related party transactions, what we now know as like LJM or the the partnerships named after the Star Wars characters.",
+   "label": "34:58"
+  },
+  {
+   "start": 2107.359,
+   "dur": 7.521,
+   "text": "They had gotten some of the actual documents and the and then there was this mysterious $1.2 $2 billion shareholder equity reduction that turned",
+   "label": "35:07"
+  },
+  {
+   "start": 2114.88,
+   "dur": 7.52,
+   "text": "out it was just an error, but um people really fixated on it because the company couldn't give an good explanation for what it was about other",
+   "label": "35:14"
+  },
+  {
+   "start": 2122.4,
+   "dur": 9.04,
+   "text": "than uh it had to do with Fast and his crazy partnerships, right? So, but that for a young reporter, uh, I was 31 at",
+   "label": "35:22"
+  },
+  {
+   "start": 2131.44,
+   "dur": 8.08,
+   "text": "the time when Enron collapsed, it was a very good lesson um, in watching how with what ultimately was a financial",
+   "label": "35:31"
+  },
+  {
+   "start": 2139.52,
+   "dur": 8.4,
+   "text": "services company, Enron, uh, confidence can disappear in a moment. And when that can when that",
+   "label": "35:39"
+  },
+  {
+   "start": 2147.92,
+   "dur": 9.199,
+   "text": "happens, there's a run. Yeah. And those and that was not a too big to fail company, right? Um there were some who",
+   "label": "35:47"
+  },
+  {
+   "start": 2157.119,
+   "dur": 8.081,
+   "text": "tried to make it too big to fail but it didn't work. Yeah. And um you know once once that confidence is destroyed gone.",
+   "label": "35:57"
+  },
+  {
+   "start": 2165.2,
+   "dur": 3.32,
+   "text": "Yeah. Let me ask you this and then we'll move on.",
+   "label": "36:05"
+  },
+  {
+   "start": 2168.52,
+   "dur": 8.2,
+   "text": "Um looking back on it now do you think those guys Lei you know",
+   "label": "36:08"
+  },
+  {
+   "start": 2176.72,
+   "dur": 6.8,
+   "text": "the other people that were involved were they victims? Were they kind of just victims of their own success and they",
+   "label": "36:16"
+  },
+  {
+   "start": 2183.52,
+   "dur": 7.52,
+   "text": "just believe the hype machine or were they were they were they greedy bad dudes? Like do you do you have a sense",
+   "label": "36:23"
+  },
+  {
+   "start": 2191.04,
+   "dur": 7.36,
+   "text": "of that or do you have an opinion about that? I don't want to give opinions on it but let me just give observations of what the observations. Yep. Mhm.",
+   "label": "36:31"
+  },
+  {
+   "start": 2198.4,
+   "dur": 9.12,
+   "text": "I think people viewed skilling and Fastau and Lei and others who went to jail through the same prism that they",
+   "label": "36:38"
+  },
+  {
+   "start": 2207.52,
+   "dur": 11.92,
+   "text": "viewed Michael Milin and the Dennis Lavine, Ivan Bo, Ivan Boowki and the characters of the Wall Street scandals of the late 80s.",
+   "label": "36:47"
+  },
+  {
+   "start": 2219.44,
+   "dur": 7.919,
+   "text": "It's like uh these are corporate crooks. They make things worse for everybody.",
+   "label": "36:59"
+  },
+  {
+   "start": 2227.359,
+   "dur": 2.641,
+   "text": "They and they don't get caught often.",
+   "label": "37:07"
+  },
+  {
+   "start": 2230.0,
+   "dur": 12.32,
+   "text": "They don't get convicted often, but when they do, they go to jail. And that's the way it's supposed to work. Okay. That was the culture. The culture changed after 08.",
+   "label": "37:10"
+  },
+  {
+   "start": 2242.32,
+   "dur": 9.2,
+   "text": "Yeah. After ' 08, nobody went to jail or no senior executive from any company that failed or got bailed out went to",
+   "label": "37:22"
+  },
+  {
+   "start": 2251.52,
+   "dur": 7.04,
+   "text": "jail. At least I think there was one trader from Credit Swiss. Yeah. Um who mismarked his book so he could get a",
+   "label": "37:31"
+  },
+  {
+   "start": 2258.56,
+   "dur": 3.68,
+   "text": "higher bonus, right? But nobody knows who Taylor Bean and Whitaker were.",
+   "label": "37:38"
+  },
+  {
+   "start": 2262.24,
+   "dur": 7.2,
+   "text": "Right. I remember you remember. Well, no, I do. But like regular people had never heard of TBW, right? And whatever",
+   "label": "37:42"
+  },
+  {
+   "start": 2269.44,
+   "dur": 4.32,
+   "text": "bank that was that that you know that it took down based in Montgomery, Alabama.",
+   "label": "37:49"
+  },
+  {
+   "start": 2273.76,
+   "dur": 3.599,
+   "text": "Nobody from Colonial or whoever. Nobody from there went to jail either, right?",
+   "label": "37:53"
+  },
+  {
+   "start": 2277.359,
+   "dur": 8.48,
+   "text": "Even though it actually failed and the FDI sued the auditor for and got, you know, a half billion dollar settlement, right? U so Okay. So when nobody goes to",
+   "label": "37:57"
+  },
+  {
+   "start": 2285.839,
+   "dur": 7.0,
+   "text": "jail after a much bigger scandals occurred, you know, seven, eight years later. Yeah.",
+   "label": "38:05"
+  },
+  {
+   "start": 2292.839,
+   "dur": 8.28,
+   "text": "Um then people start to ask questions like, well, is it fair that uh that Jeff",
+   "label": "38:12"
+  },
+  {
+   "start": 2301.119,
+   "dur": 4.161,
+   "text": "Skielling went to jail and nobody from Lehman Brothers did, right?",
+   "label": "38:21"
+  },
+  {
+   "start": 2305.28,
+   "dur": 8.48,
+   "text": "And I'll leave it to others to decide whether it's fair. Yeah. Um it's inconsistent, right?",
+   "label": "38:25"
+  },
+  {
+   "start": 2313.76,
+   "dur": 7.68,
+   "text": "because with the likes of and again I'm just trying to be observational and just trying to be analytical here. I don't want to be engaging in opinion",
+   "label": "38:33"
+  },
+  {
+   "start": 2321.44,
+   "dur": 7.76,
+   "text": "mongering. I that's not my current job title. That's right. Um but when you look at the likes of Fanny and Freddy or",
+   "label": "38:41"
+  },
+  {
+   "start": 2329.2,
+   "dur": 8.639,
+   "text": "Lehman Brothers Yep. or any financial institution that fails. Um, usually it's because people",
+   "label": "38:49"
+  },
+  {
+   "start": 2337.839,
+   "dur": 9.361,
+   "text": "look at the numbers on the balance sheet and realize these aren't the right numbers. Not only that, even even dumb",
+   "label": "38:57"
+  },
+  {
+   "start": 2347.2,
+   "dur": 8.399,
+   "text": "old me can look at these numbers and see these numbers are not right. If I know that these numbers are not right, everybody else knows these numbers are",
+   "label": "39:07"
+  },
+  {
+   "start": 2355.599,
+   "dur": 4.801,
+   "text": "not right. I have to get out and confidence goes.",
+   "label": "39:15"
+  },
+  {
+   "start": 2360.4,
+   "dur": 8.16,
+   "text": "Yeah. And the way confidence might stay is that you look at say, \"Well, I know these numbers aren't right.\" And every I know everybody else must know that these",
+   "label": "39:20"
+  },
+  {
+   "start": 2368.56,
+   "dur": 9.16,
+   "text": "numbers aren't right. Well, I'm a bond holder, so the government's got my back if the bank is or insurance company is big enough, right? But I'm an equity",
+   "label": "39:28"
+  },
+  {
+   "start": 2377.72,
+   "dur": 9.08,
+   "text": "holder now. Now I own basically a uh you know, a call option or some or something. But you know, the bailouts",
+   "label": "39:37"
+  },
+  {
+   "start": 2386.8,
+   "dur": 7.6,
+   "text": "are not there for equity holders generally speaking. Sometimes it works that way. Yeah. Um but what was so uh I",
+   "label": "39:46"
+  },
+  {
+   "start": 2394.4,
+   "dur": 8.08,
+   "text": "think frustrating to a lot of people who thought they knew what the rules were post ' 08 is that that's why Fanny and",
+   "label": "39:54"
+  },
+  {
+   "start": 2402.48,
+   "dur": 7.76,
+   "text": "Freddy in Lehman and others after them failed. It's why Indie failed before them. Uh people could look at the",
+   "label": "40:02"
+  },
+  {
+   "start": 2410.24,
+   "dur": 8.879,
+   "text": "numbers and say there's no way that the management could be believing these numbers. So they run them and then they wonder, well, I know that they put out",
+   "label": "40:10"
+  },
+  {
+   "start": 2419.119,
+   "dur": 4.881,
+   "text": "numbers that were no that were no good, why didn't anybody go to jail? People used to go to jail for accounting fraud.",
+   "label": "40:19"
+  },
+  {
+   "start": 2424.0,
+   "dur": 7.76,
+   "text": "Mhm. If they put down numbers they didn't believe, you know, we're supposed to have these certifications and all these different Yeah. This is in the post socks world. Yeah. We we're",
+   "label": "40:24"
+  },
+  {
+   "start": 2431.76,
+   "dur": 9.2,
+   "text": "supposed to have all of these uh checks and balances and processes and and they still put numbers down that nobody believed and they couldn't have believed and so why didn't anybody go to jail?",
+   "label": "40:31"
+  },
+  {
+   "start": 2440.96,
+   "dur": 6.44,
+   "text": "And I think that's, you know, I'm not going to say whether anything's fair, but there's a there's a",
+   "label": "40:40"
+  },
+  {
+   "start": 2447.4,
+   "dur": 7.48,
+   "text": "consistency question, right? And just from a policy standpoint, um it looked",
+   "label": "40:47"
+  },
+  {
+   "start": 2454.88,
+   "dur": 8.8,
+   "text": "like after 08 that there was a policy decision that um we don't want to it could cut a couple different ways. We",
+   "label": "40:54"
+  },
+  {
+   "start": 2463.68,
+   "dur": 7.6,
+   "text": "don't want to do anything that would uh risk undermining confidence in the economy or America's financial institutions any worse than it already",
+   "label": "41:03"
+  },
+  {
+   "start": 2471.28,
+   "dur": 6.64,
+   "text": "has. Yeah, there are costs to that like rule of law and we'll eat those. Another",
+   "label": "41:11"
+  },
+  {
+   "start": 2477.92,
+   "dur": 8.56,
+   "text": "view might be that um especially if any for anybody who ever read Hank Pollson, the former Treasury Secretary, his memoir that came out shortly after the",
+   "label": "41:17"
+  },
+  {
+   "start": 2486.48,
+   "dur": 6.72,
+   "text": "financial crisis, it was pretty clear from reading his book that the senior management of Leman was on the phone",
+   "label": "41:26"
+  },
+  {
+   "start": 2493.2,
+   "dur": 7.879,
+   "text": "with him every day. Mhm. So if you were going to go and I'm sure it was the same thing at all the major banks, uh just deducing had to have been a Fanny and",
+   "label": "41:33"
+  },
+  {
+   "start": 2501.079,
+   "dur": 8.28,
+   "text": "Freddy. So one might take the approach that well if they ever took a senior manager for um Leman Brothers and you know had a trial and put him on the",
+   "label": "41:41"
+  },
+  {
+   "start": 2509.359,
+   "dur": 8.321,
+   "text": "stand first thing that would happen is well before he put me on the stand let's call Hank Pollson and uh ask Hank Pollson did you",
+   "label": "41:49"
+  },
+  {
+   "start": 2517.68,
+   "dur": 7.6,
+   "text": "know did this senior executive or board member at uh Lehman tell you uh every day you know what their financial position was like you're on the phone",
+   "label": "41:57"
+  },
+  {
+   "start": 2525.28,
+   "dur": 9.12,
+   "text": "with them every day he said you know we in this book as I recall you know they were getting regular updates of what was happening So the defense pretty good one",
+   "label": "42:05"
+  },
+  {
+   "start": 2534.4,
+   "dur": 6.8,
+   "text": "uh is that well our regulator and they're and higher up in the government they knew everything that was going on.",
+   "label": "42:14"
+  },
+  {
+   "start": 2541.2,
+   "dur": 5.879,
+   "text": "It was as it was happening. We were candid with them because we had to be they demanded it. Yep.",
+   "label": "42:21"
+  },
+  {
+   "start": 2547.079,
+   "dur": 8.28,
+   "text": "Um there were anecdotes that came out about how the government uh whether from the Fed or other you know agencies would",
+   "label": "42:27"
+  },
+  {
+   "start": 2555.359,
+   "dur": 8.24,
+   "text": "call up bank CEOs and say we don't want this disclosure coming out on this day or we don't want this disclosure coming out on that day. So you know there were",
+   "label": "42:35"
+  },
+  {
+   "start": 2563.599,
+   "dur": 12.24,
+   "text": "a lot of complicating factors for why there were uh inconsistencies in the approach toward law enforcement uh from one era to another. Yeah.",
+   "label": "42:43"
+  },
+  {
+   "start": 2575.839,
+   "dur": 8.161,
+   "text": "So, let's level set a little bit. By this time, because we're talking 07, 08, 09, you've you're not at the journal",
+   "label": "42:55"
+  },
+  {
+   "start": 2584.0,
+   "dur": 7.599,
+   "text": "anymore. And we're I know we're jumping over a lot. We're jumping over. So, I left the journal socks, but like but yeah. So, you get to So, you end up out",
+   "label": "43:04"
+  },
+  {
+   "start": 2591.599,
+   "dur": 8.961,
+   "text": "of all places, you end up at Bloomberg and then you do get to pedal some opinions for a while, right? Yes. I was I was an opinion columnist for seven years for Bloomberg News and that was",
+   "label": "43:11"
+  },
+  {
+   "start": 2600.56,
+   "dur": 6.12,
+   "text": "that must have been fun. A lot of fun, especially the first two years. Well, I got there I started doing that in 2007.",
+   "label": "43:20"
+  },
+  {
+   "start": 2606.68,
+   "dur": 8.439,
+   "text": "Right. So, great timing. Yeah. Bit of luck. I mean, yeah. Part of it luck, right? You just It so happened like current events happened when they",
+   "label": "43:26"
+  },
+  {
+   "start": 2615.119,
+   "dur": 8.761,
+   "text": "happened and and you had you you had the platform. Well, to inform your perspective more about my perspective, uh with the exception of Bear",
+   "label": "43:35"
+  },
+  {
+   "start": 2623.88,
+   "dur": 8.439,
+   "text": "Sterns, I had written about just about the accounting practices and questionable ones. Yep. of",
+   "label": "43:43"
+  },
+  {
+   "start": 2632.319,
+   "dur": 7.681,
+   "text": "just about every financial institution, you know, that all the majors that and Fanny and Freddy and",
+   "label": "43:52"
+  },
+  {
+   "start": 2640.0,
+   "dur": 6.96,
+   "text": "others uh brokers that um that went bust or needed a bailout or got, you know, had to get, you know, taken out in a",
+   "label": "44:00"
+  },
+  {
+   "start": 2646.96,
+   "dur": 8.159,
+   "text": "takeunder, uh with the exception of Bear Sterns, I pretty much had hit them all on their accounting. So, it wasn't look like you",
+   "label": "44:06"
+  },
+  {
+   "start": 2655.119,
+   "dur": 7.2,
+   "text": "couldn't say that. Well, it's only with hindsight bias that might someone might question their accounting. You you had those issues then too, right?",
+   "label": "44:15"
+  },
+  {
+   "start": 2662.319,
+   "dur": 2.721,
+   "text": "Particularly at Fanny and Freddy. Yeah.",
+   "label": "44:22"
+  },
+  {
+   "start": 2665.04,
+   "dur": 6.96,
+   "text": "Um I remember in Freddy the issue there was the same issue that uh Fanny and Freddy had had",
+   "label": "44:25"
+  },
+  {
+   "start": 2672.0,
+   "dur": 7.599,
+   "text": "years earlier during earlier scandals with uh cash flow hedges. I I know that I'm uh really getting at your audience's",
+   "label": "44:32"
+  },
+  {
+   "start": 2679.599,
+   "dur": 8.401,
+   "text": "hearts when I start to talk about cash flow hedges. Yeah. Um Freddy Mack was so cash flow hedges you basically are doing",
+   "label": "44:39"
+  },
+  {
+   "start": 2688.0,
+   "dur": 5.04,
+   "text": "derivatives contracts and the thing you're hedging hasn't happened yet.",
+   "label": "44:48"
+  },
+  {
+   "start": 2693.04,
+   "dur": 10.24,
+   "text": "You're hedging uh future transactions. In Freddy's case, they were hedging transactions that they were forecasting out 30 years.",
+   "label": "44:53"
+  },
+  {
+   "start": 2703.28,
+   "dur": 8.559,
+   "text": "Yeah. And they they told you this in the disclosures and it reminded me of the conversations I had had with Enron. Um,",
+   "label": "45:03"
+  },
+  {
+   "start": 2711.839,
+   "dur": 8.48,
+   "text": "and I framed the column this way too at that conversa at that conversation uh with Richard Cosy, the chief accounting officer and six or",
+   "label": "45:11"
+  },
+  {
+   "start": 2720.319,
+   "dur": 7.681,
+   "text": "seven other people that Enron flew up before that story in 2000 ran. I let them do the have their say for like a few hours and didn't really ask that",
+   "label": "45:20"
+  },
+  {
+   "start": 2728.0,
+   "dur": 5.44,
+   "text": "many questions except the most important because we we agreed about the numbers.",
+   "label": "45:28"
+  },
+  {
+   "start": 2733.44,
+   "dur": 7.84,
+   "text": "They looked at my numbers. They said your numbers are fine. It's all about how you interpret them. So, I didn't really ask that many questions. That's all I really needed to know at that",
+   "label": "45:33"
+  },
+  {
+   "start": 2741.28,
+   "dur": 6.96,
+   "text": "point. But I let them have their say and let them I wanted to hear them out. And then we got to the end and I said, \"I got some questions and it very simple.\"",
+   "label": "45:41"
+  },
+  {
+   "start": 2748.24,
+   "dur": 8.119,
+   "text": "I said, \"Okay, so you and this will tie back to Freddy in a second, I swear. But you have a long podcast, so I'm Yeah, we do. I'm going to veil myself of that.",
+   "label": "45:48"
+  },
+  {
+   "start": 2756.359,
+   "dur": 7.401,
+   "text": "Um, so here here are some questions I've got. Uh, you've been So Enron's been doing the energy trading for how long?\"",
+   "label": "45:56"
+  },
+  {
+   "start": 2763.76,
+   "dur": 4.559,
+   "text": "Well, we were the pioneers. I know. For how long? Uh, nine years. 1991 we started. Okay. We were the pioneers.",
+   "label": "46:03"
+  },
+  {
+   "start": 2768.319,
+   "dur": 8.641,
+   "text": "Yeah, I get that. Okay. And you're forecasting transactions or excuse me, you're doing contracts and marking to model, marking to market, your contracts",
+   "label": "46:08"
+  },
+  {
+   "start": 2776.96,
+   "dur": 8.72,
+   "text": "out 20, 25, 30 years. Yes, that's correct. And your experience in this business, which you're the pioneer, is nine is nine years. Nine. Nine years.",
+   "label": "46:16"
+  },
+  {
+   "start": 2785.68,
+   "dur": 10.0,
+   "text": "Yes. Okay. So, based upon your nine years of data in which you're a pioneer, um your your marking to model future cash flow is going out 20 25 30 years.",
+   "label": "46:25"
+  },
+  {
+   "start": 2795.68,
+   "dur": 7.28,
+   "text": "Yes. But you know the average contract is two years. Okay. But some go out 20, 25, 30. Yeah. Okay. Um, were your models",
+   "label": "46:35"
+  },
+  {
+   "start": 2802.96,
+   "dur": 8.96,
+   "text": "telling you last year that California uh electricity prices would be going berserk this year and we'd be having rolling brownouts? Well, you know, this is once one of those on a 100red-year",
+   "label": "46:42"
+  },
+  {
+   "start": 2811.92,
+   "dur": 7.84,
+   "text": "flood events. You know, who could have possibly foreseen that? There's, you know, no, of course not. They weren't telling us that the electricity prices will be going berserk. Okay, fair",
+   "label": "46:51"
+  },
+  {
+   "start": 2819.76,
+   "dur": 8.559,
+   "text": "enough. Um, who do you think is going to win? Uh, this is September 2000, six weeks before election day. Who do you think is going to win, Bush or Gore? Oh, you know, the brace is really tight.",
+   "label": "46:59"
+  },
+  {
+   "start": 2828.319,
+   "dur": 7.0,
+   "text": "It's poles are close. Uh, it's kind of hard to tell. Don't you think it matters a lot to your mathematical models? And they're telling me, by the way, their",
+   "label": "47:08"
+  },
+  {
+   "start": 2835.319,
+   "dur": 8.441,
+   "text": "mathematical models for the valuations, these were all like Caltech, MIT, Stanford, Harvard, Wizards, you know, physics, you know, you name it. Rocket",
+   "label": "47:15"
+  },
+  {
+   "start": 2843.76,
+   "dur": 7.839,
+   "text": "scientists. Um, were your mathematical Wait, don't you think it would matter to your mathematical models if uh a if a Democrat environmentalist wins or if a",
+   "label": "47:23"
+  },
+  {
+   "start": 2851.599,
+   "dur": 6.401,
+   "text": "Texas oil man wins? Well, yeah, I see your point. So the point being that I I left the room that day just based upon",
+   "label": "47:31"
+  },
+  {
+   "start": 2858.0,
+   "dur": 8.0,
+   "text": "those questions. It's like if I think that they are doing the numbers in good faith, I don't know what basis they",
+   "label": "47:38"
+  },
+  {
+   "start": 2866.0,
+   "dur": 7.079,
+   "text": "would have to do them, right? Fast forward to 2008 um when I'm calling",
+   "label": "47:46"
+  },
+  {
+   "start": 2873.079,
+   "dur": 7.561,
+   "text": "Freddy. How can you forecast transactions 30 years into the future, right? And then have hedges on them.",
+   "label": "47:53"
+  },
+  {
+   "start": 2880.64,
+   "dur": 8.32,
+   "text": "Yeah. and then lose money on the hedges hand or fist and use the cash flow designation to keep those losses out of",
+   "label": "48:00"
+  },
+  {
+   "start": 2888.96,
+   "dur": 7.28,
+   "text": "net income and thus out of core capital which is regulatory defined or actually in their case it was",
+   "label": "48:08"
+  },
+  {
+   "start": 2896.24,
+   "dur": 7.599,
+   "text": "congressionally defined and they say well we know we're going to have to do the transactions we know we're going to have to issue debt I say but you don't",
+   "label": "48:16"
+  },
+  {
+   "start": 2903.839,
+   "dur": 8.041,
+   "text": "know the terms and I'm reading right here in the standard it says you have to know the terms of the transactions before you can designate something as a hedge for that",
+   "label": "48:23"
+  },
+  {
+   "start": 2911.88,
+   "dur": 5.08,
+   "text": "transaction. Well, we stand by our accounting. Great. I stand by my column.",
+   "label": "48:31"
+  },
+  {
+   "start": 2916.96,
+   "dur": 9.2,
+   "text": "Yeah. Right. So, I want to The other thing that I think that's important here is that you pointed out over many years",
+   "label": "48:36"
+  },
+  {
+   "start": 2926.16,
+   "dur": 8.8,
+   "text": "over many columns that auditors were complicit in this accounting the whole time. And you had seen complicit is your",
+   "label": "48:46"
+  },
+  {
+   "start": 2934.96,
+   "dur": 5.76,
+   "text": "word. You know, I I'm not in the opinion mongering. Okay. Fine. But like but you they certified the financial statements.",
+   "label": "48:54"
+  },
+  {
+   "start": 2940.72,
+   "dur": 3.68,
+   "text": "Yes. Right. They number they signed off on it. They signed off on it. Right.",
+   "label": "49:00"
+  },
+  {
+   "start": 2944.4,
+   "dur": 7.6,
+   "text": "Saying complicit was maybe a little bit loaded. I apologize. Um I'm just trying to keep out of trouble, Caleb. No, I know. I know. No. And I am acknowledging",
+   "label": "49:04"
+  },
+  {
+   "start": 2952.0,
+   "dur": 8.559,
+   "text": "that John is staying out of trouble and I am using the language that is maybe not Wall Street Journal approved. Um,",
+   "label": "49:12"
+  },
+  {
+   "start": 2960.559,
+   "dur": 7.201,
+   "text": "but you had you had the experience of seeing what had happened with Enron and Anderson and not",
+   "label": "49:20"
+  },
+  {
+   "start": 2967.76,
+   "dur": 6.92,
+   "text": "just Anderson and Enron, but Anderson and Waste Management and Anderson and WorldCom like you had seen",
+   "label": "49:27"
+  },
+  {
+   "start": 2974.68,
+   "dur": 9.679,
+   "text": "how the role of auditors almost a decade before kind of essentially repeating itself in",
+   "label": "49:34"
+  },
+  {
+   "start": 2984.359,
+   "dur": 7.72,
+   "text": "070809 and you had written you at you know at that time you had you you didn't They I mean you you had choice words for",
+   "label": "49:44"
+  },
+  {
+   "start": 2992.079,
+   "dur": 6.561,
+   "text": "the audit firms during that time as well. It wasn't just it wasn't just the accounting. There was there were there",
+   "label": "49:52"
+  },
+  {
+   "start": 2998.64,
+   "dur": 8.8,
+   "text": "were big prominent uh firms with uh you know reputations that were saying no this is fine. And so when you would",
+   "label": "49:58"
+  },
+  {
+   "start": 3007.44,
+   "dur": 6.639,
+   "text": "write about them like what what were those conversations like?",
+   "label": "50:07"
+  },
+  {
+   "start": 3014.079,
+   "dur": 8.721,
+   "text": "Well the auditors generally don't talk about their clients. Right. There weren't many conversations. I'd call I'd always seek comment. Yeah. Right. Uh but",
+   "label": "50:14"
+  },
+  {
+   "start": 3022.8,
+   "dur": 6.08,
+   "text": "two observations that I think are handy here. Before Enron, you know, fortuitously about a",
+   "label": "50:22"
+  },
+  {
+   "start": 3028.88,
+   "dur": 7.84,
+   "text": "year before Enron, uh the SEC when u my old friend Lynn Turner was a chief accountant. Yep. Came came out with new",
+   "label": "50:28"
+  },
+  {
+   "start": 3036.72,
+   "dur": 8.08,
+   "text": "rules that said you have to disclose auditor fees. And so we got all starting in early first half of 2001, the proxy",
+   "label": "50:36"
+  },
+  {
+   "start": 3044.8,
+   "dur": 8.559,
+   "text": "statements came out. And we started seeing all these different fees for audit fees and for non- audit fees. And I can remember really extreme examples",
+   "label": "50:44"
+  },
+  {
+   "start": 3053.359,
+   "dur": 5.921,
+   "text": "like Rathon where uh Dennis Kuzlowski was the chairman of the audit committee. You might remember him from Tao. Yep.",
+   "label": "50:53"
+  },
+  {
+   "start": 3059.28,
+   "dur": 8.799,
+   "text": "Tao. Great. Ta Rathon at the time was paying like I'm ballparking here. A million dollars for the audit and $60 million for information technology",
+   "label": "50:59"
+  },
+  {
+   "start": 3068.079,
+   "dur": 7.28,
+   "text": "consulting. Right. Right. So, and there was a scandal for a couple years at that point. Well, look, the auditor's",
+   "label": "51:08"
+  },
+  {
+   "start": 3075.359,
+   "dur": 6.72,
+   "text": "independence is compromised because look how much more they're getting paid for non- audit work versus audit work. And that's a good storyline that, you know,",
+   "label": "51:15"
+  },
+  {
+   "start": 3082.079,
+   "dur": 7.921,
+   "text": "that's reasonable. Yep. After I sat through the Anderson trial for two months in Houston, they got indicted on",
+   "label": "51:22"
+  },
+  {
+   "start": 3090.0,
+   "dur": 8.64,
+   "text": "a single count of obstruction of justice, convicted, thrown out an appeal at the Supreme Court, but the firm was dead by then. Um, the brand name has",
+   "label": "51:30"
+  },
+  {
+   "start": 3098.64,
+   "dur": 7.679,
+   "text": "been revived since. There might even be an IPO in the works with the tax advisors like but sitting through the two months of the Arthur Anderson trial",
+   "label": "51:38"
+  },
+  {
+   "start": 3106.319,
+   "dur": 7.04,
+   "text": "and I still remember I think the audit fee was like ballpark numbers again $25 million a year and the non- audit fee",
+   "label": "51:46"
+  },
+  {
+   "start": 3113.359,
+   "dur": 9.441,
+   "text": "was $27 million. So based upon you know based upon well the not if he was more that's you know escandal uh",
+   "label": "51:53"
+  },
+  {
+   "start": 3122.8,
+   "dur": 8.08,
+   "text": "but when you anybody who sat through the two months of that Arthur Anderson trial I think I'll just speak for myself came",
+   "label": "52:02"
+  },
+  {
+   "start": 3130.88,
+   "dur": 6.4,
+   "text": "away with the view you know we had it wrong uh in that stereotype um at least",
+   "label": "52:10"
+  },
+  {
+   "start": 3137.28,
+   "dur": 8.4,
+   "text": "in the case of Anderson and Enron it wasn't just non- audit fees that corrupted Anderson it was any fees,",
+   "label": "52:17"
+  },
+  {
+   "start": 3145.68,
+   "dur": 7.76,
+   "text": "right? It was the sheer size, $52 million fee per year. Yep. Uh it was a sheer size of the dollars. And",
+   "label": "52:25"
+  },
+  {
+   "start": 3153.44,
+   "dur": 7.119,
+   "text": "we saw that with uh there were emails that came out about like the engagement the the senior leaders and the",
+   "label": "52:33"
+  },
+  {
+   "start": 3160.559,
+   "dur": 8.52,
+   "text": "engagement team and top folks would get together and have calls about um and they would they do this with every client. We just saw what they had for",
+   "label": "52:40"
+  },
+  {
+   "start": 3169.079,
+   "dur": 7.601,
+   "text": "Enron. Um all right. Do we want to continue to retain Enron as a client this year? Here are the positives. Here are the negatives. This is nothing",
+   "label": "52:49"
+  },
+  {
+   "start": 3176.68,
+   "dur": 9.0,
+   "text": "particularly there was nothing particularly distinct in that respect about Enron except one of the things I noticed. Well, they sure pay a lot in fees is one of the things I remember.",
+   "label": "52:56"
+  },
+  {
+   "start": 3185.68,
+   "dur": 1.32,
+   "text": "Right.",
+   "label": "53:05"
+  },
+  {
+   "start": 3187.0,
+   "dur": 6.64,
+   "text": "So anyway, that kind of informed my thinking about",
+   "label": "53:07"
+  },
+  {
+   "start": 3193.64,
+   "dur": 7.959,
+   "text": "um you know, eight years later that now I'm not just looking for you know it really doesn't matter if it was in that instance at least if it was non- audit",
+   "label": "53:13"
+  },
+  {
+   "start": 3201.599,
+   "dur": 6.48,
+   "text": "fees or audit fees. I mean there's a u the notion of auditor independence.",
+   "label": "53:21"
+  },
+  {
+   "start": 3208.079,
+   "dur": 8.161,
+   "text": "You know, there's a there's a construct that the law requires investors to buy into. And that is that to believe that",
+   "label": "53:28"
+  },
+  {
+   "start": 3216.24,
+   "dur": 10.0,
+   "text": "the audit firm is independent, you have to believe that uh audit fees have no impact. Have no impact.",
+   "label": "53:36"
+  },
+  {
+   "start": 3226.24,
+   "dur": 8.0,
+   "text": "Yeah. Or not a factor at all. Yeah. So and and for a while that was a you know I I think there are still people who can",
+   "label": "53:46"
+  },
+  {
+   "start": 3234.24,
+   "dur": 4.92,
+   "text": "say well you know it beats all the other systems.",
+   "label": "53:54"
+  },
+  {
+   "start": 3239.16,
+   "dur": 9.159,
+   "text": "Um but you know I that was that was revealing to me sitting through that trial. And then a couple other another point for any you knowbody who was doing",
+   "label": "53:59"
+  },
+  {
+   "start": 3248.319,
+   "dur": 7.841,
+   "text": "journalism or investing through that time period or was in the profession. Um when the",
+   "label": "54:08"
+  },
+  {
+   "start": 3256.16,
+   "dur": 8.8,
+   "text": "uh government bailed out the largest audit clients of the big four accounting firms that also functioned practically",
+   "label": "54:16"
+  },
+  {
+   "start": 3264.96,
+   "dur": 8.32,
+   "text": "speaking as a rescue of the accounting firms themselves. Yeah. especially when the government refrained from bringing",
+   "label": "54:24"
+  },
+  {
+   "start": 3273.28,
+   "dur": 8.559,
+   "text": "uh claims by the SEC or much less criminal cases where they alleged violations of GAAP.",
+   "label": "54:33"
+  },
+  {
+   "start": 3281.839,
+   "dur": 7.841,
+   "text": "The scarcity of allegations of GAAP violations made it difficult for plaintiffs, law firms and others to be",
+   "label": "54:41"
+  },
+  {
+   "start": 3289.68,
+   "dur": 10.879,
+   "text": "able to prove, you know, scient cases because they couldn't piggyback on the government, right? They couldn't piggyback on government evidence that came out in court proceedings.",
+   "label": "54:49"
+  },
+  {
+   "start": 3300.559,
+   "dur": 8.8,
+   "text": "It's not that, you know, if somebody if if you if one were to think that, oh, somebody printed bogus numbers on a balance sheet of a bank, one might",
+   "label": "55:00"
+  },
+  {
+   "start": 3309.359,
+   "dur": 8.401,
+   "text": "think, well, there's probably some good evidence, you know, that'd be interesting to review, um, you know, that would explain why that happened.",
+   "label": "55:09"
+  },
+  {
+   "start": 3317.76,
+   "dur": 6.799,
+   "text": "But when the government uh decided as a matter of policy that it wasn't going to bring those types of cases, well, uh,",
+   "label": "55:17"
+  },
+  {
+   "start": 3324.559,
+   "dur": 9.52,
+   "text": "there was no greater beneficiary. Just very again being observational. There's no greater beneficiary than the major accounting firms, right?",
+   "label": "55:24"
+  },
+  {
+   "start": 3334.079,
+   "dur": 8.0,
+   "text": "Yeah. Because um you know what are you going to sue over, right? To to get past motion for summary judgement if you're",
+   "label": "55:34"
+  },
+  {
+   "start": 3342.079,
+   "dur": 8.0,
+   "text": "on the civil side, you know, pliff securities firm, you have to um you pretty much already have to have",
+   "label": "55:42"
+  },
+  {
+   "start": 3350.079,
+   "dur": 5.961,
+   "text": "done discovery, but you're not allowed to do discovery until you get past the motion for summary judgement.",
+   "label": "55:50"
+  },
+  {
+   "start": 3356.04,
+   "dur": 7.96,
+   "text": "So, so, so there you go. So, one other thing I think before we move on, another fun thing, and this is this is kind of",
+   "label": "55:56"
+  },
+  {
+   "start": 3364.0,
+   "dur": 8.64,
+   "text": "how you and I well, I don't I don't remember how we first got acquainted, but one of the fun things Well, I will I I'm going to probably talk about this in",
+   "label": "56:04"
+  },
+  {
+   "start": 3372.64,
+   "dur": 7.439,
+   "text": "my introduction a little bit, but like you were one of the few people, the reason that you even got on my radar, you know, late 2000s was you were one of",
+   "label": "56:12"
+  },
+  {
+   "start": 3380.079,
+   "dur": 7.76,
+   "text": "the few people that were writing about the accounting profession. You were writing about accounting, but you were also writing about accounting firms. You",
+   "label": "56:20"
+  },
+  {
+   "start": 3387.839,
+   "dur": 8.48,
+   "text": "were one of the few people that were doing it with any kind of regularity and that's how you got on my radar. It was like you and Floyd Norris. Like that was basically it, right? Like or was there",
+   "label": "56:27"
+  },
+  {
+   "start": 3396.319,
+   "dur": 7.04,
+   "text": "is am I forgetting somebody? There are others. Gretch Morgensson would write periodically and we had other people at the journal who were covering the beat.",
+   "label": "56:36"
+  },
+  {
+   "start": 3403.359,
+   "dur": 7.281,
+   "text": "Yep. Y uh but I Yeah. For from 2000 to 2000 through the end of 2005, I was I was the accounting beat reporter for the",
+   "label": "56:43"
+  },
+  {
+   "start": 3410.64,
+   "dur": 9.199,
+   "text": "journal. I was a senior. We had more than one for a while. During the Enron, I think we during the after post collapse of Enron, we had like 50 people covering accounting stuff at any given",
+   "label": "56:50"
+  },
+  {
+   "start": 3419.839,
+   "dur": 8.401,
+   "text": "time. Every I mean 80% of telecom like went bankrupt. 80% of energy trading went bankrupt. Uh Arthur Anderson had",
+   "label": "56:59"
+  },
+  {
+   "start": 3428.24,
+   "dur": 6.879,
+   "text": "concentrations in both of those. So all of our telecom reporters became accounting reporters and all our energy reporters came became accounting",
+   "label": "57:08"
+  },
+  {
+   "start": 3435.119,
+   "dur": 8.801,
+   "text": "reporters and other sectors too. So but yeah, that was my job. That was that was my beat. And uh it Yeah. But from like a",
+   "label": "57:15"
+  },
+  {
+   "start": 3443.92,
+   "dur": 7.439,
+   "text": "from a as a columnist, you and Floyd Norris were like the two people I just remember reading in the late 2000s more than anybody else. And",
+   "label": "57:23"
+  },
+  {
+   "start": 3451.359,
+   "dur": 8.161,
+   "text": "then you know Francine had like the blog world has been emerging by that point a little bit. And so that's when kind of Francine started writing more. Um",
+   "label": "57:31"
+  },
+  {
+   "start": 3459.52,
+   "dur": 7.52,
+   "text": "although that was you know the blog the the the legacy the legacy kind of writing and then the blog writing there was definitely a distinct world and I",
+   "label": "57:39"
+  },
+  {
+   "start": 3467.04,
+   "dur": 8.16,
+   "text": "was definitely in the blog world and um but uh she's terrific and she's still at it. Oh yeah she is. Oh yeah. Yeah. And",
+   "label": "57:47"
+  },
+  {
+   "start": 3475.2,
+   "dur": 9.52,
+   "text": "um well so are you. So like, so but you had this you had this the what the other thing that I wanted to mention before we move on is that you had the and you just",
+   "label": "57:55"
+  },
+  {
+   "start": 3484.72,
+   "dur": 8.32,
+   "text": "you you you sent me an old column just a couple days ago, but you did this fun little thing. I don't you probably I mean it comes through in your writing",
+   "label": "58:04"
+  },
+  {
+   "start": 3493.04,
+   "dur": 4.4,
+   "text": "because also if you have never read John's stuff, John is a good writer.",
+   "label": "58:13"
+  },
+  {
+   "start": 3497.44,
+   "dur": 7.44,
+   "text": "He's fun to read and I think that's part of the reason I liked that I took to you back in those days. Um, and yes, I'm buttering you up, but I'm actually being",
+   "label": "58:17"
+  },
+  {
+   "start": 3504.88,
+   "dur": 9.479,
+   "text": "truthful. Like John's a great writer, but you kind of CERN was the greatest publication ever. Oh, now now we",
+   "label": "58:24"
+  },
+  {
+   "start": 3514.359,
+   "dur": 4.041,
+   "text": "know. I don't think anyone at the journal signed off on that statement.",
+   "label": "58:34"
+  },
+  {
+   "start": 3518.4,
+   "dur": 8.32,
+   "text": "So, in terms of like I I'm sorry. I expressed an opinion. I Yeah, it was strictly an opinion about a journalistic enterprise. I should say it's next second best to the Wall Street. Second",
+   "label": "58:38"
+  },
+  {
+   "start": 3526.72,
+   "dur": 8.44,
+   "text": "best. Right. Right. That you're very kind. I didn't want to engage in puffery there too much. That's right. You're very kind. But I um one thing",
+   "label": "58:46"
+  },
+  {
+   "start": 3535.16,
+   "dur": 7.56,
+   "text": "uh is that I I have to mention I want to hear you talk about a little bit was in in in the late uh I guess it would be",
+   "label": "58:55"
+  },
+  {
+   "start": 3542.72,
+   "dur": 8.639,
+   "text": "the late 2000s early 2010s you started kind of gleefully because at this point let's I'll just level set for the",
+   "label": "59:02"
+  },
+  {
+   "start": 3551.359,
+   "dur": 6.96,
+   "text": "audience it's it's po it's a post Sarbines Sarbain Oxley world we have the PCAOB which is the auditor of the",
+   "label": "59:11"
+  },
+  {
+   "start": 3558.319,
+   "dur": 8.641,
+   "text": "auditors to keep it very simple and they would issue these reports of the they would they would select audits that were",
+   "label": "59:18"
+  },
+  {
+   "start": 3566.96,
+   "dur": 8.08,
+   "text": "done by the big audit firms and they would uh give essentially give them grades except they didn't give them grades. They wrote these longass reports",
+   "label": "59:26"
+  },
+  {
+   "start": 3575.04,
+   "dur": 11.92,
+   "text": "and um and but they never named they never they never said who the the the businesses being audited were by the audit firm and you uh didn't like that.",
+   "label": "59:35"
+  },
+  {
+   "start": 3586.96,
+   "dur": 8.08,
+   "text": "you didn't like it one bit and on a number of occasions you puzzle you were able to puzzle together who the",
+   "label": "59:46"
+  },
+  {
+   "start": 3595.04,
+   "dur": 6.88,
+   "text": "businesses were and the one that you sent me was specifically for Motorola the auditor was KPMG and Motorola was",
+   "label": "59:55"
+  },
+  {
+   "start": 3601.92,
+   "dur": 8.08,
+   "text": "the client and through not only filings but I think public statements and a couple other couple other puzzle pieces",
+   "label": "1:00:01"
+  },
+  {
+   "start": 3610.0,
+   "dur": 6.88,
+   "text": "essentially by the process of elimination you were be able to figure out who it was and you did that a number of times and I'm just curious guess",
+   "label": "1:00:10"
+  },
+  {
+   "start": 3616.88,
+   "dur": 7.6,
+   "text": "where how did that how did that first I the the idea to first do that? How did that like germinate? Did someone suggest",
+   "label": "1:00:16"
+  },
+  {
+   "start": 3624.48,
+   "dur": 8.079,
+   "text": "to you like is there a way that you could puzzle this out or did you just was it happen stance? I'm just curious how you stumbled onto that idea and how",
+   "label": "1:00:24"
+  },
+  {
+   "start": 3632.559,
+   "dur": 4.081,
+   "text": "you kind of got to run with it. I'll give you the medium length version.",
+   "label": "1:00:32"
+  },
+  {
+   "start": 3636.64,
+   "dur": 8.64,
+   "text": "Yeah, medium length is great. Yeah. the very first time that the PCOB put out inspection reports on the on the major",
+   "label": "1:00:36"
+  },
+  {
+   "start": 3645.28,
+   "dur": 7.519,
+   "text": "accounting firms. I couldn't tell you offhand if it was 2002, 2003, but there was some little teeny",
+   "label": "1:00:45"
+  },
+  {
+   "start": 3652.799,
+   "dur": 8.241,
+   "text": "tiny issue. Doug Carmichael was a chief auditor at the time. Mhm. And it was some violation about lease accounting",
+   "label": "1:00:52"
+  },
+  {
+   "start": 3661.04,
+   "dur": 3.559,
+   "text": "and maybe there was an EITF pronouncement involved.",
+   "label": "1:01:01"
+  },
+  {
+   "start": 3664.599,
+   "dur": 7.601,
+   "text": "But uh at that time they used to note in a footnote on the inspection report for any firm that where they looked at the",
+   "label": "1:01:04"
+  },
+  {
+   "start": 3672.2,
+   "dur": 8.52,
+   "text": "inspection. If they found a violation of GAP they would give in the details of what the violation was. They would give",
+   "label": "1:01:12"
+  },
+  {
+   "start": 3680.72,
+   "dur": 6.96,
+   "text": "the time period of what the violation was. And then often, if not regularly,",
+   "label": "1:01:20"
+  },
+  {
+   "start": 3687.68,
+   "dur": 8.24,
+   "text": "in the footnote, they would say that this reg, this company restated its financial statements as a result of this",
+   "label": "1:01:27"
+  },
+  {
+   "start": 3695.92,
+   "dur": 8.08,
+   "text": "finding. And so, the very first time they did an release of inspections, some inspection reports on the big four, there was this one issue that they just",
+   "label": "1:01:35"
+  },
+  {
+   "start": 3704.0,
+   "dur": 7.2,
+   "text": "hammered on. And then we let uh my colleague who was covering the accounting beat at the time, she and I",
+   "label": "1:01:44"
+  },
+  {
+   "start": 3711.2,
+   "dur": 7.52,
+   "text": "went and pulled every restatement we could for that particular issue and we had in the story these are the first inspection reports they've done. The",
+   "label": "1:01:51"
+  },
+  {
+   "start": 3718.72,
+   "dur": 7.839,
+   "text": "whole idea is to inform and protect investors. Here's what they found. And we were able to go back and look and see, well, here are the two dozen",
+   "label": "1:01:58"
+  },
+  {
+   "start": 3726.559,
+   "dur": 8.641,
+   "text": "companies or whatever it were, and we listed them who restated uh on this one little issue, and there's no way that they would have ever restated all at the same time if it",
+   "label": "1:02:06"
+  },
+  {
+   "start": 3735.2,
+   "dur": 8.48,
+   "text": "hadn't been for the PCAOB and its inspection reports, right? And we could piece that together. And the PCOB was indifferent to whether we could piece",
+   "label": "1:02:15"
+  },
+  {
+   "start": 3743.68,
+   "dur": 9.119,
+   "text": "that together. They're like, you know, great, use public information to go play detective and figure out who the companies were. It wasn't hard, right? We're all we're all, you know, for that.",
+   "label": "1:02:23"
+  },
+  {
+   "start": 3752.799,
+   "dur": 9.841,
+   "text": "They had made a policy decision early on that they were not going to release the names of the companies where they found accounting errors doing their inspections.",
+   "label": "1:02:32"
+  },
+  {
+   "start": 3762.64,
+   "dur": 7.679,
+   "text": "the law on my view, my read of it, and I think you've seen me quote the language enough times. Yeah, it is within the",
+   "label": "1:02:42"
+  },
+  {
+   "start": 3770.319,
+   "dur": 6.76,
+   "text": "discretion of the board to put whatever uh detail about a given inspection is",
+   "label": "1:02:50"
+  },
+  {
+   "start": 3777.079,
+   "dur": 7.0,
+   "text": "necessary, you know, in their judgment for the public to be able to understand what the findings were.",
+   "label": "1:02:57"
+  },
+  {
+   "start": 3784.079,
+   "dur": 8.24,
+   "text": "Now they took the position that uh initially they actually put this in in writing that uh stat sarbain Oxley",
+   "label": "1:03:04"
+  },
+  {
+   "start": 3792.319,
+   "dur": 6.841,
+   "text": "expressly forbade them from naming names. And I would just in those columns just keep quoting the language of the",
+   "label": "1:03:12"
+  },
+  {
+   "start": 3799.16,
+   "dur": 8.12,
+   "text": "statute that I think a plain reading being observational here right is uh a plain reading uh would say that no it",
+   "label": "1:03:19"
+  },
+  {
+   "start": 3807.28,
+   "dur": 4.64,
+   "text": "says it's in your discretion. So that means it's in your discretion. It means that there's not a prohibition. Right.",
+   "label": "1:03:27"
+  },
+  {
+   "start": 3811.92,
+   "dur": 6.8,
+   "text": "Now, of course, the accounting firms and their clients would be very upset if they put the names in the",
+   "label": "1:03:31"
+  },
+  {
+   "start": 3818.72,
+   "dur": 9.48,
+   "text": "inspection reports from the standpoint of um imagine if you uh live in New York City and you uh where there's a very",
+   "label": "1:03:38"
+  },
+  {
+   "start": 3828.2,
+   "dur": 7.24,
+   "text": "aggressive uh restaurant inspection team. They'll go into every sushi and they every time you get a restaurant",
+   "label": "1:03:48"
+  },
+  {
+   "start": 3835.44,
+   "dur": 8.0,
+   "text": "inspection in in New York City, you can go look up the names of the restaurants and what they found. Yep. Y and if there are rats in the kitchen at the sushi bar",
+   "label": "1:03:55"
+  },
+  {
+   "start": 3843.44,
+   "dur": 9.599,
+   "text": "on 58th and 4th or you know whatever um you can put the name you know with with the findings. Yep.",
+   "label": "1:04:03"
+  },
+  {
+   "start": 3853.039,
+   "dur": 7.28,
+   "text": "So my view on this uh and then over time uh they continued to put in well we",
+   "label": "1:04:13"
+  },
+  {
+   "start": 3860.319,
+   "dur": 7.441,
+   "text": "found this had to do with this issue at this issuer a issuer a uh during this time frame and here was the issue and",
+   "label": "1:04:20"
+  },
+  {
+   "start": 3867.76,
+   "dur": 7.68,
+   "text": "there'd be a footnote that uh well the issuer restated the financial statements and I would and sometimes if it was a if it was a company worth caring about I'd",
+   "label": "1:04:27"
+  },
+  {
+   "start": 3875.44,
+   "dur": 7.679,
+   "text": "do a column about it and uh and then ask the PCOB why don't you just put in the names of the companies Because from the standpoint of",
+   "label": "1:04:35"
+  },
+  {
+   "start": 3883.119,
+   "dur": 8.0,
+   "text": "that, you know, a journalistic judgment here. Investors, the public would be interested in knowing that information because it's material. Yes, that's",
+   "label": "1:04:43"
+  },
+  {
+   "start": 3891.119,
+   "dur": 7.361,
+   "text": "right. The you have you have uh a defac you know a quasi government agency government for constitutional purposes",
+   "label": "1:04:51"
+  },
+  {
+   "start": 3898.48,
+   "dur": 7.119,
+   "text": "going in. They know about audit violation, accounting violations and thus audit violations that are material",
+   "label": "1:04:58"
+  },
+  {
+   "start": 3905.599,
+   "dur": 7.881,
+   "text": "in nature. It hundreds of companies and they don't tell anybody what they",
+   "label": "1:05:05"
+  },
+  {
+   "start": 3913.48,
+   "dur": 7.96,
+   "text": "were. I think uh just like any just like any journalist covering the Pentagon or branch any other branch of government,",
+   "label": "1:05:13"
+  },
+  {
+   "start": 3921.44,
+   "dur": 8.639,
+   "text": "you want to try to find out what government secrets are, right? because the public is interested in knowing what that what those are, especially if it's in with the government's discretion to",
+   "label": "1:05:21"
+  },
+  {
+   "start": 3930.079,
+   "dur": 7.76,
+   "text": "disclose that information. That's just journalism 101. So that's why I kept on doing those columns. Yeah. Um the Motorola example and I flagged it to you because I think it's just newly",
+   "label": "1:05:30"
+  },
+  {
+   "start": 3937.839,
+   "dur": 8.881,
+   "text": "relevant. Yeah. Um given what's happening with Congress and the PCOB right now. Um that was like the most the",
+   "label": "1:05:37"
+  },
+  {
+   "start": 3946.72,
+   "dur": 8.24,
+   "text": "facts there were the the the wildest of any of the examples that I ever turned up. But I think I ended up getting like seven or",
+   "label": "1:05:46"
+  },
+  {
+   "start": 3954.96,
+   "dur": 8.0,
+   "text": "eight columns along these lines over there. And sometimes they would come up because well they did the inspection of the uh Japanese audit of XYZ big four",
+   "label": "1:05:54"
+  },
+  {
+   "start": 3962.96,
+   "dur": 7.2,
+   "text": "accounting firm and uh they found um violations of GAAP uh or IFRS or",
+   "label": "1:06:02"
+  },
+  {
+   "start": 3970.16,
+   "dur": 7.919,
+   "text": "whatever at uh at two issuers. Well, they only had two issuers as audit clients. So you know exactly who they were. Yeah. Right. Right. Um, there were",
+   "label": "1:06:10"
+  },
+  {
+   "start": 3978.079,
+   "dur": 8.641,
+   "text": "a few like that in Bermuda, Japan, some of these other it was often other countries where I'd find be able to to piece together examples like that. But the Motorola one stood out because it",
+   "label": "1:06:18"
+  },
+  {
+   "start": 3986.72,
+   "dur": 8.079,
+   "text": "was such a big It was a micro strategy type situation. I mean, I'm going I'm dating myself. I'm going back to like Michael Sailor Micro Strategy late 90s.",
+   "label": "1:06:26"
+  },
+  {
+   "start": 3994.799,
+   "dur": 7.361,
+   "text": "Yep. Where they had, you know, end of the quarter, they book a contract, they book a revenue for a sale that happened",
+   "label": "1:06:34"
+  },
+  {
+   "start": 4002.16,
+   "dur": 6.879,
+   "text": "like a few hours after the stroke of midnight at the end of the quarter. they put in the prior quarter and if they hadn't you know dated it the way they",
+   "label": "1:06:42"
+  },
+  {
+   "start": 4009.039,
+   "dur": 7.52,
+   "text": "did they would have missed the number and that's what u and the way this came out with Motorola and this was all in the public record and for for the record",
+   "label": "1:06:49"
+  },
+  {
+   "start": 4016.559,
+   "dur": 7.76,
+   "text": "Motorola at the time uh said their accounting was fine and I don't remember if KPMG had a comment uh but they I just read the column and they did not",
+   "label": "1:06:56"
+  },
+  {
+   "start": 4024.319,
+   "dur": 7.201,
+   "text": "comment. Okay. Yeah. Uh so you know in Motorola's uh self-defense Motorola said everything was fine. the PCOB had said",
+   "label": "1:07:04"
+  },
+  {
+   "start": 4031.52,
+   "dur": 8.799,
+   "text": "um that there was a contract that didn't get inked until after the quarter closed by a few hours and if there hadn't been and then this came about because there",
+   "label": "1:07:11"
+  },
+  {
+   "start": 4040.319,
+   "dur": 7.841,
+   "text": "was a class action lawsuit brought by investors against I Motorola KPMG just all the",
+   "label": "1:07:20"
+  },
+  {
+   "start": 4048.16,
+   "dur": 7.84,
+   "text": "usual uh defendants and I I don't even know how it turned out but what was important to me was that there was a deposition that came out in Discovery",
+   "label": "1:07:28"
+  },
+  {
+   "start": 4056.0,
+   "dur": 8.24,
+   "text": "where um the engagement partner on back on for Motorola confirmed that, you know, issuer X or whatever one it was",
+   "label": "1:07:36"
+  },
+  {
+   "start": 4064.24,
+   "dur": 7.28,
+   "text": "was indeed Motorola. Yeah. Okay. We no longer can dis have disputes about, you know, we no longer have a mystery about",
+   "label": "1:07:44"
+  },
+  {
+   "start": 4071.52,
+   "dur": 7.76,
+   "text": "who the mystery client was. Now we can go back and what was happening in that queue, you know, in that quarter? What was happening, you know, in that 10K?",
+   "label": "1:07:51"
+  },
+  {
+   "start": 4079.28,
+   "dur": 8.0,
+   "text": "What can we look back on? How important was this? Did the S did the PCOB know about this? And just as luck would have it, the chairman of the PCOB at the",
+   "label": "1:07:59"
+  },
+  {
+   "start": 4087.28,
+   "dur": 8.079,
+   "text": "time, I think it was Jim Dodie, had just given a speech anonymously describing how horrific this fact pattern was at",
+   "label": "1:08:07"
+  },
+  {
+   "start": 4095.359,
+   "dur": 7.681,
+   "text": "this um, you know, at this company that had had the same auditor for 50 years, which matched the number of years that",
+   "label": "1:08:15"
+  },
+  {
+   "start": 4103.04,
+   "dur": 8.0,
+   "text": "Motorola had been the auditor, had been audited by KPMG. And you know just again I I I",
+   "label": "1:08:23"
+  },
+  {
+   "start": 4111.04,
+   "dur": 8.319,
+   "text": "don't want I don't want us to get comical but just being observational here and trying to um lay the groundwork for what's you know the there was just a house",
+   "label": "1:08:31"
+  },
+  {
+   "start": 4119.359,
+   "dur": 8.201,
+   "text": "committee that voted uh by majority vote to uh to eliminate the public account public company accounting oversight",
+   "label": "1:08:39"
+  },
+  {
+   "start": 4127.56,
+   "dur": 9.159,
+   "text": "board. And I do think um I have a hunch that if the board had been um",
+   "label": "1:08:47"
+  },
+  {
+   "start": 4136.719,
+   "dur": 8.161,
+   "text": "identifying the names of issuers all of these years Yeah. that more investors would have come to",
+   "label": "1:08:56"
+  },
+  {
+   "start": 4144.88,
+   "dur": 6.56,
+   "text": "appreciate what they do. Yeah. and rely upon them and not want them to go away",
+   "label": "1:09:04"
+  },
+  {
+   "start": 4151.44,
+   "dur": 7.359,
+   "text": "because they consistently told investors valuable information about the financial",
+   "label": "1:09:11"
+  },
+  {
+   "start": 4158.799,
+   "dur": 5.92,
+   "text": "reporting practices at the companies whose audits the board inspected. Yeah.",
+   "label": "1:09:18"
+  },
+  {
+   "start": 4164.719,
+   "dur": 7.6,
+   "text": "And uh you know that's that's a policy decision they chose a long time ago. It was like it's like the one place. We don't get a a look at their enforcement",
+   "label": "1:09:24"
+  },
+  {
+   "start": 4172.319,
+   "dur": 7.601,
+   "text": "activities because unlike enforcement activities of the SEC, all the proceedings are closed door until",
+   "label": "1:09:32"
+  },
+  {
+   "start": 4179.92,
+   "dur": 8.799,
+   "text": "they're over with, which is a little unusual in American juristprudence, right? Uh the auditing standards, they really haven't written very many over",
+   "label": "1:09:39"
+  },
+  {
+   "start": 4188.719,
+   "dur": 10.44,
+   "text": "the years. They just took the AICPA standards and they've add, you know, they've kind of stapled a couple here on, you know, every now and then, but they really haven't done much.",
+   "label": "1:09:48"
+  },
+  {
+   "start": 4199.159,
+   "dur": 13.08,
+   "text": "Uh, they've done some. I don't want to completely dismiss it. Yeah. But that that that's one area where I think if they had been a reliable, consistent source, just like restaurant inspectors.",
+   "label": "1:09:59"
+  },
+  {
+   "start": 4212.239,
+   "dur": 6.881,
+   "text": "Yep. that there might be more people just mom and pop everyday people who had",
+   "label": "1:10:12"
+  },
+  {
+   "start": 4219.12,
+   "dur": 8.64,
+   "text": "heard of them before. Yeah. Uh and if not mom and pop people, institutional investors who would say, you know, this is a valuable source of information for",
+   "label": "1:10:19"
+  },
+  {
+   "start": 4227.76,
+   "dur": 7.2,
+   "text": "us, right? Is a valuable check on them just like, you know, restaurant inspectors. That's right. The grades",
+   "label": "1:10:27"
+  },
+  {
+   "start": 4234.96,
+   "dur": 8.32,
+   "text": "hanging in the windows. Yeah, that's right. Yeah. Um, we're gonna come back to that in just we'll come back to current events in just a minute, but",
+   "label": "1:10:34"
+  },
+  {
+   "start": 4243.28,
+   "dur": 5.32,
+   "text": "like so I want to just quickly, you know, you took a break from journalism.",
+   "label": "1:10:43"
+  },
+  {
+   "start": 4248.6,
+   "dur": 8.76,
+   "text": "Um, starting in about 2014, is that right? Yes. Yeah. And you went and worked I went to work for Jim Chenos, the worked for Jim Chainos. That's",
+   "label": "1:10:48"
+  },
+  {
+   "start": 4257.36,
+   "dur": 7.76,
+   "text": "right. Pinnacos Associates, right? As an analyst. So, I know you know we we talked off the record uh a little bit,",
+   "label": "1:10:57"
+  },
+  {
+   "start": 4265.12,
+   "dur": 8.4,
+   "text": "but you can't go into details about your work there, but like broadly speaking, like what this phase of your career like We didn't talk off the record about",
+   "label": "1:11:05"
+  },
+  {
+   "start": 4273.52,
+   "dur": 2.48,
+   "text": "that. I just told you I couldn't get We didn't Oh, you just Yeah, you're right.",
+   "label": "1:11:13"
+  },
+  {
+   "start": 4276.0,
+   "dur": 8.28,
+   "text": "You just you just told me, but I know you can't I know I know you can't go into detail about it, but like broadly speaking, like that phase of your career, like were you just kind of",
+   "label": "1:11:16"
+  },
+  {
+   "start": 4284.28,
+   "dur": 8.84,
+   "text": "applying all this all this expertise and and and stuff that you were good at just kind of in a it was it was a different application of that kind of work, right?",
+   "label": "1:11:24"
+  },
+  {
+   "start": 4293.12,
+   "dur": 8.44,
+   "text": "Well, yeah. I mean, I came in with one set of skills. Yep. And I left with more skills. Okay, good.",
+   "label": "1:11:33"
+  },
+  {
+   "start": 4301.56,
+   "dur": 6.76,
+   "text": "I they um I can talk very a little bit very broad strokes. Yeah, of course.",
+   "label": "1:11:41"
+  },
+  {
+   "start": 4308.32,
+   "dur": 7.68,
+   "text": "Whatever you're comfortable with. When I got there, uh Jim and the partners took the approach that um you know, you",
+   "label": "1:11:48"
+  },
+  {
+   "start": 4316.0,
+   "dur": 8.0,
+   "text": "you've been a you were a journalist a long time. We're now we're going to teach you to be a proper analyst and so you're going to have to learn how to do everything all the other analysts do",
+   "label": "1:11:56"
+  },
+  {
+   "start": 4324.0,
+   "dur": 9.28,
+   "text": "whether it's you know building models or whatever. Okay. And so, you know, it wasn't just, you know, playing journalism at a hedge fund. Okay. Yeah.",
+   "label": "1:12:04"
+  },
+  {
+   "start": 4333.28,
+   "dur": 6.399,
+   "text": "Yeah. Yeah. Yeah. And then there was another fund I was at for uh a year after that, uh, Cardinal Investments,",
+   "label": "1:12:13"
+  },
+  {
+   "start": 4339.679,
+   "dur": 8.241,
+   "text": "CPMG is also a name. Um, based in Dallas, but I stayed in Hoboken for that. And then, um, and I was there for a little while.",
+   "label": "1:12:19"
+  },
+  {
+   "start": 4347.92,
+   "dur": 8.72,
+   "text": "And then, uh, journalism came calling back. Yeah. Or I came calling back to journalism. So then so then so your experience so your experience in the",
+   "label": "1:12:27"
+  },
+  {
+   "start": 4356.64,
+   "dur": 7.44,
+   "text": "hedge fund world like you say you became a proper analyst looking back on that like what when you",
+   "label": "1:12:36"
+  },
+  {
+   "start": 4364.08,
+   "dur": 7.28,
+   "text": "when you come back to journalism like what kind of tools or what kind of what what do you what do you what what made",
+   "label": "1:12:44"
+  },
+  {
+   "start": 4371.36,
+   "dur": 8.799,
+   "text": "what makes looking at this stuff fresh like what what how do you look at things differently than you did before that experience",
+   "label": "1:12:51"
+  },
+  {
+   "start": 4380.159,
+   "dur": 9.0,
+   "text": "I don't know that I look at things differently it is every experience that you have just, you know, adds to your perspective and to your and to your toolkit.",
+   "label": "1:13:00"
+  },
+  {
+   "start": 4389.159,
+   "dur": 9.481,
+   "text": "Um I every year that goes by, you know, you kind of can spot what's new and what's not. Yeah. Uh the very first",
+   "label": "1:13:09"
+  },
+  {
+   "start": 4398.64,
+   "dur": 3.84,
+   "text": "story, I don't know if you were going to bring this up, but I'll just an example.",
+   "label": "1:13:18"
+  },
+  {
+   "start": 4402.48,
+   "dur": 9.199,
+   "text": "Um the very first story that I did when I came back was about UN, it was uh November 22. I came back from my brief 17-year",
+   "label": "1:13:22"
+  },
+  {
+   "start": 4411.679,
+   "dur": 8.881,
+   "text": "absence from the journal. Yeah. Um it was November 22 and I had already had my eye on uh unrealized losses on bond",
+   "label": "1:13:31"
+  },
+  {
+   "start": 4420.56,
+   "dur": 7.92,
+   "text": "holdings at all of the largest banks and regional banks in the country. And so the first first week or two of November",
+   "label": "1:13:40"
+  },
+  {
+   "start": 4428.48,
+   "dur": 7.92,
+   "text": "as the uh 10K as a 10Q data was rolling in, I would already been looking at the fair value footnotes for these companies",
+   "label": "1:13:48"
+  },
+  {
+   "start": 4436.4,
+   "dur": 7.44,
+   "text": "and uh ended up doing a story that three of them uh the poster children we picked were Silicon Valley Bank, BFA, and Wells",
+   "label": "1:13:56"
+  },
+  {
+   "start": 4443.84,
+   "dur": 3.359,
+   "text": "Fargo. And Silicon Valley Bank was the worst of all.",
+   "label": "1:14:03"
+  },
+  {
+   "start": 4447.199,
+   "dur": 7.921,
+   "text": "um their unrealized losses on their um debt securities, which in their case were mostly agency mortgage bonds. Uh",
+   "label": "1:14:07"
+  },
+  {
+   "start": 4455.12,
+   "dur": 6.079,
+   "text": "the fair losses on that exceeded their equity. Was anybody going to care?",
+   "label": "1:14:15"
+  },
+  {
+   "start": 4461.199,
+   "dur": 10.48,
+   "text": "Not good. Yeah. And it was one of those things where, you know, we didn't know there's we hadn't seen bank runs in so long. Uh we didn't know there was going to be a bank run four months later.",
+   "label": "1:14:21"
+  },
+  {
+   "start": 4471.679,
+   "dur": 8.641,
+   "text": "Right. Sometimes investors uh you know can remain you know willfully oblivious for",
+   "label": "1:14:31"
+  },
+  {
+   "start": 4480.32,
+   "dur": 6.76,
+   "text": "a long time and the stocks were down. Um but any so",
+   "label": "1:14:40"
+  },
+  {
+   "start": 4487.08,
+   "dur": 11.72,
+   "text": "um it kind of like with the Enron story in um 2000 where again I was talking about we didn't have the language to describe then what we do that we do now.",
+   "label": "1:14:47"
+  },
+  {
+   "start": 4498.8,
+   "dur": 8.64,
+   "text": "Um that story took me three months to do because two two or three months. Two month call it two months. It took two",
+   "label": "1:14:58"
+  },
+  {
+   "start": 4507.44,
+   "dur": 8.239,
+   "text": "months to do because I was learning stuff from scratch. I was learning stuff about accounting like oh well that when you change this liability or this asset this is where it shows up in the cash",
+   "label": "1:15:07"
+  },
+  {
+   "start": 4515.679,
+   "dur": 8.0,
+   "text": "flow statement if it's non-cash, you know, basic basic stuff. I was young. I wasn't I was five years out of law school, right? I was still a lot of",
+   "label": "1:15:15"
+  },
+  {
+   "start": 4523.679,
+   "dur": 5.04,
+   "text": "basics. You could ask the quote unquote dumb questions and it was fine. Well, I can still ask those. Oh, good. Uh oh.",
+   "label": "1:15:23"
+  },
+  {
+   "start": 4528.719,
+   "dur": 8.361,
+   "text": "People Oh, people don't say, \"John, you should know. You should know that there's nothing to see here.\" I imagine you've heard that a lot over your over the years. Two times. Yeah.",
+   "label": "1:15:28"
+  },
+  {
+   "start": 4537.08,
+   "dur": 7.48,
+   "text": "Uh but so the difference between now and then is that story that I did then, I think I could probably knocked it out in",
+   "label": "1:15:37"
+  },
+  {
+   "start": 4544.56,
+   "dur": 6.96,
+   "text": "two days. Yeah. Because there's just the foundation is there. Yep. the analysis",
+   "label": "1:15:44"
+  },
+  {
+   "start": 4551.52,
+   "dur": 7.679,
+   "text": "once once I saw for the first time and you kicking myself still that in that first story uh in November 22 that we",
+   "label": "1:15:51"
+  },
+  {
+   "start": 4559.199,
+   "dur": 7.52,
+   "text": "didn't put First Republican because I had the numbers on First Republic. I knew they were bad. Yeah. But you know when you're writing for a broad audience, you start thinking in terms of",
+   "label": "1:15:59"
+  },
+  {
+   "start": 4566.719,
+   "dur": 7.041,
+   "text": "well we're writing about you know if First Republic there the unrealized losses were on loans",
+   "label": "1:16:06"
+  },
+  {
+   "start": 4573.76,
+   "dur": 8.32,
+   "text": "and not bonds not bonds. Do I want to bring them in here? Because really, I'm trying to make the broad macro point using the best examples. If I start",
+   "label": "1:16:13"
+  },
+  {
+   "start": 4582.08,
+   "dur": 8.88,
+   "text": "talking about this one really great example, but it's about loans, am I going to muck things up, right? So, I left it out. Silly me. Should have done a completely separate story just about",
+   "label": "1:16:22"
+  },
+  {
+   "start": 4590.96,
+   "dur": 7.44,
+   "text": "them. Sure. Right. Um or completely separate story just about SVB and First Republic because they popped",
+   "label": "1:16:30"
+  },
+  {
+   "start": 4598.4,
+   "dur": 7.52,
+   "text": "like nobody else. Right. Um but instead, you know, First Republic became I mean, excuse me, uh Silicon Valley Bank or SVB",
+   "label": "1:16:38"
+  },
+  {
+   "start": 4605.92,
+   "dur": 7.68,
+   "text": "uh became one of the three poster children and it was a BFA in Wells Fargo. The numbers were bad, but I mean",
+   "label": "1:16:45"
+  },
+  {
+   "start": 4613.6,
+   "dur": 4.4,
+   "text": "they're too big to fail. So, completely different an analysis than SVB was.",
+   "label": "1:16:53"
+  },
+  {
+   "start": 4618.0,
+   "dur": 10.8,
+   "text": "Yeah. Um and I probably did at that time didn't weigh I knew their deposits had shrunk a lot. I didn't I wasn't framing it in terms of deposit flight. Yeah.",
+   "label": "1:16:58"
+  },
+  {
+   "start": 4628.8,
+   "dur": 7.919,
+   "text": "Because as a journalist, you know, we're very conscious about the impact that our stories can have. We don't want to describe it as flight unless we really",
+   "label": "1:17:08"
+  },
+  {
+   "start": 4636.719,
+   "dur": 7.201,
+   "text": "know it's flight. Yeah. In hindsight, we know it was flight. Um, but the point being that when I was doing the initial",
+   "label": "1:17:16"
+  },
+  {
+   "start": 4643.92,
+   "dur": 7.319,
+   "text": "analysis, the first time I saw the Silicon Valley uh footnotes for the 2Q",
+   "label": "1:17:23"
+  },
+  {
+   "start": 4651.239,
+   "dur": 7.401,
+   "text": "number, I didn't I didn't need two months to get up to speed, right, to know how to do that story. Yeah. and I",
+   "label": "1:17:31"
+  },
+  {
+   "start": 4658.64,
+   "dur": 6.48,
+   "text": "had had enough reps that I knew how to write that story simply. Yep.",
+   "label": "1:17:38"
+  },
+  {
+   "start": 4665.12,
+   "dur": 7.44,
+   "text": "Without needing to hand ring about it a long time. So, you know, that's where the getting old part comes in. Yeah. It",
+   "label": "1:17:45"
+  },
+  {
+   "start": 4672.56,
+   "dur": 7.04,
+   "text": "it's there there are upsides to it for sure. Yeah. So, let me ask you this and I mean this has been fun and and great",
+   "label": "1:17:52"
+  },
+  {
+   "start": 4679.6,
+   "dur": 6.84,
+   "text": "and uh I love talking to you. What um what do you think just a couple things to wrap up",
+   "label": "1:17:59"
+  },
+  {
+   "start": 4686.44,
+   "dur": 7.92,
+   "text": "like what is it about oh well one first thing",
+   "label": "1:18:06"
+  },
+  {
+   "start": 4694.36,
+   "dur": 7.08,
+   "text": "what when it comes to like corporate malfeasants I don't I'm not going to make you say fraud but",
+   "label": "1:18:14"
+  },
+  {
+   "start": 4701.44,
+   "dur": 9.759,
+   "text": "sometimes it's fraud sometimes it's just what's the name of the show again oh my fraud uh the you know the the interpretation of I wish you hadn't told me that oh man sorry Sorry. Sorry.",
+   "label": "1:18:21"
+  },
+  {
+   "start": 4711.199,
+   "dur": 7.441,
+   "text": "Anyway, um, got to do your diligence, John. Like, my bad. You don't cover the media. You don't cover the media. Uh,",
+   "label": "1:18:31"
+  },
+  {
+   "start": 4718.64,
+   "dur": 7.28,
+   "text": "you're not on the media beat, but anyway, I did write about Warner Brothers Discovery a few months ago. Oh,",
+   "label": "1:18:38"
+  },
+  {
+   "start": 4725.92,
+   "dur": 3.44,
+   "text": "yeah. Really? Oh, man. They have a lot of goodwill.",
+   "label": "1:18:45"
+  },
+  {
+   "start": 4729.36,
+   "dur": 8.799,
+   "text": "I I cracked a joke in the story that uh they also used to be the broadcaster of the Goodwill Games. Oh my gosh. So, there is there are really good I I love",
+   "label": "1:18:49"
+  },
+  {
+   "start": 4738.159,
+   "dur": 8.641,
+   "text": "a good accounting joke. Yeah. And I I got to make that accounting joke in an accounting story. So, it's Nebraska jokes and accounting jokes. I haven't",
+   "label": "1:18:58"
+  },
+  {
+   "start": 4746.8,
+   "dur": 8.56,
+   "text": "read I haven't, you know, I I don't think your Nebraska jokes make it into your stories, but that's okay. Um, time. Yeah. Yeah.",
+   "label": "1:19:06"
+  },
+  {
+   "start": 4755.36,
+   "dur": 8.799,
+   "text": "Someday. Someday. What? Maybe I'll get a Lincoln. Yeah. There you go. How is that for a pun? Hey, um, man, God, you're on",
+   "label": "1:19:15"
+  },
+  {
+   "start": 4764.159,
+   "dur": 8.241,
+   "text": "fire. Smooth. Okay. What what is it about corporate malfeasants, financial reporting, fraud, what however you want",
+   "label": "1:19:24"
+  },
+  {
+   "start": 4772.4,
+   "dur": 7.759,
+   "text": "to like you know all this stuff what ha you know what hasn't changed what are what are people what",
+   "label": "1:19:32"
+  },
+  {
+   "start": 4780.159,
+   "dur": 7.681,
+   "text": "what what are the lessons we haven't learned John that are still coming up",
+   "label": "1:19:40"
+  },
+  {
+   "start": 4787.84,
+   "dur": 7.28,
+   "text": "I don't know there are lessons unlearned uh there are no new stories there only new investors right there are new or you",
+   "label": "1:19:47"
+  },
+  {
+   "start": 4795.12,
+   "dur": 8.96,
+   "text": "know In the newsroom joke, it's there are no new reporters. There are no new stories, only new reporters. Yeah. Um there's human nature. Yeah. And you can",
+   "label": "1:19:55"
+  },
+  {
+   "start": 4804.08,
+   "dur": 8.88,
+   "text": "put her on any number of different guard rails or systems or uh controls, you know, fancy language like",
+   "label": "1:20:04"
+  },
+  {
+   "start": 4812.96,
+   "dur": 9.279,
+   "text": "controls. Yep. Um and dress it up. But in the end, you know, we have uh we have cycles of business even if the even if",
+   "label": "1:20:12"
+  },
+  {
+   "start": 4822.239,
+   "dur": 7.361,
+   "text": "governments want to try to occasionally outlaw them. Uh we have booms and busts. Yep.",
+   "label": "1:20:22"
+  },
+  {
+   "start": 4829.6,
+   "dur": 7.76,
+   "text": "Things come and go. Yep. Human nature generally doesn't change. Um we hope the world's leaders",
+   "label": "1:20:29"
+  },
+  {
+   "start": 4837.36,
+   "dur": 8.72,
+   "text": "don't blow us up, right? And before they do, uh things come and go and but people generally stay the same. And so you all",
+   "label": "1:20:37"
+  },
+  {
+   "start": 4846.08,
+   "dur": 7.2,
+   "text": "are you can't you know there's there's the story is there are people who do good things and there are people who do bad good things and there are good",
+   "label": "1:20:46"
+  },
+  {
+   "start": 4853.28,
+   "dur": 8.24,
+   "text": "people who do bad things. Yep. And get caught. There are good people who do bad things and don't. There are bad people who do good things. And there are",
+   "label": "1:20:53"
+  },
+  {
+   "start": 4861.52,
+   "dur": 7.92,
+   "text": "sometimes bad people who do good things and want everybody to know about the good things so that they won't look at the bad things. That's uh from uh Miran",
+   "label": "1:21:01"
+  },
+  {
+   "start": 4869.44,
+   "dur": 8.6,
+   "text": "Jennings. Uh seven signs of ethical collapse. Yeah. I was going to say that sounds like Sam. That sounds like Sam Antar. Well, what? Yeah. Well,",
+   "label": "1:21:09"
+  },
+  {
+   "start": 4878.04,
+   "dur": 9.639,
+   "text": "you or Sam Bankman Freed. Uh or Sam Bankman Freed. That's right. Yeah. You know, putting u FTX's uh name on the Miami Heats",
+   "label": "1:21:18"
+  },
+  {
+   "start": 4887.679,
+   "dur": 7.52,
+   "text": "arena. That That's right. Yeah. Um you to there. By the way, I would highly recommend to anybody that if you want to",
+   "label": "1:21:27"
+  },
+  {
+   "start": 4895.199,
+   "dur": 9.281,
+   "text": "understand more about the way I look at these things, read Marian Jennings, Seven Signs of Ethical Collapse. Oh, it is a wonderful it's one of many fraud",
+   "label": "1:21:35"
+  },
+  {
+   "start": 4904.48,
+   "dur": 10.48,
+   "text": "frameworks that I've read over the years, but it is a terrific one and it's very simple and you don't even need to read the book. You just need to read the seven signs, then you want to read the book.",
+   "label": "1:21:44"
+  },
+  {
+   "start": 4914.96,
+   "dur": 10.16,
+   "text": "I am I am I'm I'm jotting this down. You should have her on your show if you haven't already. Oh my god. I've never spoken to her. I just am an admirer.",
+   "label": "1:21:54"
+  },
+  {
+   "start": 4925.12,
+   "dur": 9.119,
+   "text": "Um I mean, but let's just read them aloud. Uh pressure to maintain numbers. There you go. Fear and silence. Culture of fear",
+   "label": "1:22:05"
+  },
+  {
+   "start": 4934.239,
+   "dur": 9.121,
+   "text": "and silence. Culture of fear. Yeah. This is this seems to be uh shortened version. A shortened version, but youngans and bigger than life CEO.",
+   "label": "1:22:14"
+  },
+  {
+   "start": 4943.36,
+   "dur": 7.2,
+   "text": "Weak board of directors. Conflicts of interest overlooked or unadressed. Innovation like no other",
+   "label": "1:22:23"
+  },
+  {
+   "start": 4950.56,
+   "dur": 11.56,
+   "text": "company. Enron. Goodness in some areas atones for evil in others. stadium curse charitable donations.",
+   "label": "1:22:30"
+  },
+  {
+   "start": 4962.12,
+   "dur": 7.4,
+   "text": "Yeah. So, yeah, look for things like that. If you've got all of those things,",
+   "label": "1:22:42"
+  },
+  {
+   "start": 4969.52,
+   "dur": 4.6,
+   "text": "I want to read your footnotes. Yeah, no kidding. Okay.",
+   "label": "1:22:49"
+  },
+  {
+   "start": 4974.12,
+   "dur": 8.119,
+   "text": "Um I guess then my final question is uh are you so with all that you know the",
+   "label": "1:22:54"
+  },
+  {
+   "start": 4982.239,
+   "dur": 7.44,
+   "text": "cycles and and you know uh you know just different different",
+   "label": "1:23:02"
+  },
+  {
+   "start": 4989.679,
+   "dur": 7.801,
+   "text": "flavors of the same story like does anything surprise you these days?",
+   "label": "1:23:09"
+  },
+  {
+   "start": 4997.48,
+   "dur": 4.8,
+   "text": "Um yes and no. I'm surprised every day by things. Yeah.",
+   "label": "1:23:17"
+  },
+  {
+   "start": 5002.28,
+   "dur": 8.48,
+   "text": "But I think we've I think we've seen a lot in our lifetimes. Yeah. So",
+   "label": "1:23:22"
+  },
+  {
+   "start": 5010.76,
+   "dur": 5.56,
+   "text": "it does anything get my dander up anymore?",
+   "label": "1:23:30"
+  },
+  {
+   "start": 5016.32,
+   "dur": 8.24,
+   "text": "Uh I I try to just be a spectator and enjoy chronicling the spectacle. Yeah,",
+   "label": "1:23:36"
+  },
+  {
+   "start": 5024.56,
+   "dur": 6.96,
+   "text": "that's a nice place to end. It's uh you know maybe Yeah. Imagine if you're a journalist and you're assigned to go,",
+   "label": "1:23:44"
+  },
+  {
+   "start": 5031.52,
+   "dur": 7.76,
+   "text": "you know, cover the circus. Yeah. Go write about the circus. You know, I've um I guess you",
+   "label": "1:23:51"
+  },
+  {
+   "start": 5039.28,
+   "dur": 8.16,
+   "text": "could say that uh for a while for a while I joined the circus. Yeah. But then but then I jumped back out and uh",
+   "label": "1:23:59"
+  },
+  {
+   "start": 5047.44,
+   "dur": 6.199,
+   "text": "started covering it again. Um is it more is it more fun being on the outside?",
+   "label": "1:24:07"
+  },
+  {
+   "start": 5053.639,
+   "dur": 6.921,
+   "text": "Um I think they're both fun. I I I enjoyed doing what I was doing as an analyst. I mean, it's a quiet life.",
+   "label": "1:24:13"
+  },
+  {
+   "start": 5060.56,
+   "dur": 11.2,
+   "text": "You're under uh fluorescent lights all day reading 10Ks and 10 Q's and Y um you know, staring at your screens. I mean, we do travel and talk to people also.",
+   "label": "1:24:20"
+  },
+  {
+   "start": 5071.76,
+   "dur": 7.2,
+   "text": "Yeah. Uh but you know, you're really tied. Um you're not on deadline. Well, depends. Yeah, it depends. Okay, fair.",
+   "label": "1:24:31"
+  },
+  {
+   "start": 5078.96,
+   "dur": 7.6,
+   "text": "depends what's happening in, you know, in the markets or Yeah. Um or how you're positioned. But, you know, you're there",
+   "label": "1:24:38"
+  },
+  {
+   "start": 5086.56,
+   "dur": 8.4,
+   "text": "are a lot of things you can do as a journalist you can't do if you're, you know, working for an institutional investor. Yeah. Or if you're working,",
+   "label": "1:24:46"
+  },
+  {
+   "start": 5094.96,
+   "dur": 6.8,
+   "text": "you know, if if you're if you're actively managing anything. Yeah. Uh there's there people you can't talk to.",
+   "label": "1:24:54"
+  },
+  {
+   "start": 5101.76,
+   "dur": 5.439,
+   "text": "There are conversations you can't have with people even that you can talk to.",
+   "label": "1:25:01"
+  },
+  {
+   "start": 5107.199,
+   "dur": 6.641,
+   "text": "you you trying to stay the journalist you can call anybody anytime go anywhere as long as you know they'll let you in.",
+   "label": "1:25:07"
+  },
+  {
+   "start": 5113.84,
+   "dur": 9.52,
+   "text": "Yeah. Right. Uh there's we don't you know we just gather facts and print them. Ask questions. Yeah. Yeah. Um I",
+   "label": "1:25:13"
+  },
+  {
+   "start": 5123.36,
+   "dur": 6.44,
+   "text": "would have never been able to come on your show when I was, you know, working for one of those other places. Right.",
+   "label": "1:25:23"
+  },
+  {
+   "start": 5129.8,
+   "dur": 8.52,
+   "text": "Right. Let me ask Oh, so I just thought I I love doing all of it. Yeah. Let me ask you this. Um, do we need more people",
+   "label": "1:25:29"
+  },
+  {
+   "start": 5138.32,
+   "dur": 10.24,
+   "text": "to do the kind of work that you do or do you like? No, we we I I want no competition. That's right. You want you like tell them to stay away. Yeah. Yeah.",
+   "label": "1:25:38"
+  },
+  {
+   "start": 5148.56,
+   "dur": 2.92,
+   "text": "Yeah. Go find other lives. Right. Right.",
+   "label": "1:25:48"
+  },
+  {
+   "start": 5151.48,
+   "dur": 7.4,
+   "text": "Um I don't um or maybe maybe I'll phrase it differently. Like is it is accounting",
+   "label": "1:25:51"
+  },
+  {
+   "start": 5158.88,
+   "dur": 7.839,
+   "text": "still kind of this overlooked area where there are just oodles and oodles of stories to be told? Well, interest and again I don't just write about",
+   "label": "1:25:58"
+  },
+  {
+   "start": 5166.719,
+   "dur": 11.881,
+   "text": "accounting. They're about right. Of course. Of course. Uh I think I think every journalist no matter what their beat should take some time to learn the language of business. Yeah.",
+   "label": "1:26:06"
+  },
+  {
+   "start": 5178.6,
+   "dur": 6.599,
+   "text": "Um I think any journalist in covering business should be able to read",
+   "label": "1:26:18"
+  },
+  {
+   "start": 5185.199,
+   "dur": 8.721,
+   "text": "financial statements. Yep. I don't think there's a shortage of that at the Wall Street Journal. Right. Um, there are other news organizations, uh, and I'm",
+   "label": "1:26:25"
+  },
+  {
+   "start": 5193.92,
+   "dur": 10.319,
+   "text": "not going to tout their horns, but there are other news organizations, too, where I don't think there's a shortage of those types of people, right? At most news organizations, I think there is a shortage of those types of people. Yeah.",
+   "label": "1:26:33"
+  },
+  {
+   "start": 5204.239,
+   "dur": 7.521,
+   "text": "So, um, but I would encourage and, you know, anytime we have uh, anytime that I've gotten to know any",
+   "label": "1:26:44"
+  },
+  {
+   "start": 5211.76,
+   "dur": 8.24,
+   "text": "of the young people here who come as fellows or interns, I always uh, in some cases I gave them copies of the book. I always tell them to go get a copy of",
+   "label": "1:26:51"
+  },
+  {
+   "start": 5220.0,
+   "dur": 8.48,
+   "text": "Howard Schill's Financial Shenanigans just as an intro to appreciate that this stuff can be fun. You know, if you like covering car wrecks, if you like",
+   "label": "1:27:00"
+  },
+  {
+   "start": 5228.48,
+   "dur": 7.52,
+   "text": "covering the police water, you'll love accounting. Yeah. Um it's just if you like watching American Greed, you'll",
+   "label": "1:27:08"
+  },
+  {
+   "start": 5236.0,
+   "dur": 8.239,
+   "text": "like, you know, you'll like watching Yeah. If you like watching professional wrestling, you'll love, you know, learning about accounting. Yeah. you",
+   "label": "1:27:16"
+  },
+  {
+   "start": 5244.239,
+   "dur": 8.48,
+   "text": "know, how did they uh how did they manage to, you know, well, so another let me give you one other story. Um, and",
+   "label": "1:27:24"
+  },
+  {
+   "start": 5252.719,
+   "dur": 9.201,
+   "text": "there's another story that I tell people all the time, young reporters and and old reporters, too. Have you ever heard of a company called Max Internet Communications?",
+   "label": "1:27:32"
+  },
+  {
+   "start": 5261.92,
+   "dur": 6.88,
+   "text": "I don't think I have. It was a Dallas based company. Uh, the SEC called it a fraud. I wrote about it, I think",
+   "label": "1:27:41"
+  },
+  {
+   "start": 5268.8,
+   "dur": 8.399,
+   "text": "February 2000. One of my favorite accounting anecdotes. Uh it in the.com bubble, I think the market cap might",
+   "label": "1:27:48"
+  },
+  {
+   "start": 5277.199,
+   "dur": 7.281,
+   "text": "have gone up to 800 million or so. It was big for the time for a little Dallas company that just had little like uh",
+   "label": "1:27:57"
+  },
+  {
+   "start": 5284.48,
+   "dur": 8.48,
+   "text": "add-on cards that they would stick into computers to help with the sound system or something. Yeah. And um their revenue",
+   "label": "1:28:04"
+  },
+  {
+   "start": 5292.96,
+   "dur": 6.0,
+   "text": "over three quarters went from like $100,000 to a million to 10 million.",
+   "label": "1:28:12"
+  },
+  {
+   "start": 5298.96,
+   "dur": 8.0,
+   "text": "And the accounts receivable went from $100,000 to a million to10 million. And the cash went from 10 million to1",
+   "label": "1:28:18"
+  },
+  {
+   "start": 5306.96,
+   "dur": 7.88,
+   "text": "million to $100,000. And 99% of the revenue was to this company that was a former Brazilian",
+   "label": "1:28:26"
+  },
+  {
+   "start": 5314.84,
+   "dur": 7.879,
+   "text": "subsidiary. That's who the revenue was coming from. And you would ask the guy uh I asked the guy you I let him give a dog and pony show about their product",
+   "label": "1:28:34"
+  },
+  {
+   "start": 5322.719,
+   "dur": 7.361,
+   "text": "for a couple hours. Mhm. And uh patient man. Yep. And you know he they had a it was a great stereo system that they had",
+   "label": "1:28:42"
+  },
+  {
+   "start": 5330.08,
+   "dur": 8.4,
+   "text": "that they you know played for me. There was some Schwarzenegger movie they put on. I camera went and I I said so where's the cash? And he and his",
+   "label": "1:28:50"
+  },
+  {
+   "start": 5338.48,
+   "dur": 8.239,
+   "text": "Australian guy I won't try to imitate his accent but uh he said well it's a source subject. It's in Brazil. We're trying to get it. Oh okay that's your on",
+   "label": "1:28:58"
+  },
+  {
+   "start": 5346.719,
+   "dur": 7.041,
+   "text": "the record comment. The SEC pounced within a couple months after the story came out. that",
+   "label": "1:29:06"
+  },
+  {
+   "start": 5353.76,
+   "dur": 7.68,
+   "text": "didn't trade for very long after the story came out as a heard in Texas column went to zero. One of those columns that my friend Larry Gracia,",
+   "label": "1:29:13"
+  },
+  {
+   "start": 5361.44,
+   "dur": 5.12,
+   "text": "I've never heard of this company. Nice story, but I've never heard of this company. Show me. Show me you can write a story about a company I've heard of.",
+   "label": "1:29:21"
+  },
+  {
+   "start": 5366.56,
+   "dur": 9.04,
+   "text": "Well, again, I've never said who my friend in the investment management business was who uh gave me uh the idea to go, you know, suggested I go look at",
+   "label": "1:29:26"
+  },
+  {
+   "start": 5375.6,
+   "dur": 7.039,
+   "text": "Enron and Dynagy's financials and see how they make the earnings. But um I got the idea for Max Internet Communication.",
+   "label": "1:29:35"
+  },
+  {
+   "start": 5382.639,
+   "dur": 8.401,
+   "text": "And I got the idea to go look at the energy company's earnings from the same person who suggested I go look at the at max internet communications. Yeah. So",
+   "label": "1:29:42"
+  },
+  {
+   "start": 5391.04,
+   "dur": 7.639,
+   "text": "the point being that um when you get a good idea from a good",
+   "label": "1:29:51"
+  },
+  {
+   "start": 5398.679,
+   "dur": 8.921,
+   "text": "source whether that source is an insider, an outsider just making observations, uh you you should probably do it. Yeah.",
+   "label": "1:29:58"
+  },
+  {
+   "start": 5407.6,
+   "dur": 9.44,
+   "text": "Even if it's even if the company as long as it's a good story, even if it's not the biggest story in the world, you should probably go do that story because you never know what it'll lead to.",
+   "label": "1:30:07"
+  },
+  {
+   "start": 5417.04,
+   "dur": 8.8,
+   "text": "That's right. If I hadn't done the story about Max Internet Communications, which you never heard of before, that person probably would have have said, \"Oh, you",
+   "label": "1:30:17"
+  },
+  {
+   "start": 5425.84,
+   "dur": 11.6,
+   "text": "know how to have fun with this type of stuff. Let me tell you about this other story over here that, you know, turned out to uh be pretty epic.\" Yeah, big story.",
+   "label": "1:30:25"
+  },
+  {
+   "start": 5437.44,
+   "dur": 2.719,
+   "text": "Well, thanks, John. I hope you had fun.",
+   "label": "1:30:37"
+  },
+  {
+   "start": 5440.159,
+   "dur": 7.431,
+   "text": "I had a lot of fun. Thank you for having me on. Oh, yeah. It's an honor. It's I appreciate it.",
+   "label": "1:30:40"
+  },
+  {
+   "start": 5447.59,
+   "dur": 2.25,
+   "text": "[Music]",
+   "label": "1:30:47"
+  },
+  {
+   "start": 5449.84,
+   "dur": 7.52,
+   "text": "There you go. Jonathan While, check out John's reporting in the Wall Street Journal. If you are a subscriber, their",
+   "label": "1:30:49"
+  },
+  {
+   "start": 5457.36,
+   "dur": 7.279,
+   "text": "payw wall is very rigid. It is impossible to get around. So, if you're not a subscriber,",
+   "label": "1:30:57"
+  },
+  {
+   "start": 5464.639,
+   "dur": 6.721,
+   "text": "you probably can't read John. Uh, but if you are, go read John. He's he's doing great work over there. Um, you can still",
+   "label": "1:31:04"
+  },
+  {
+   "start": 5471.36,
+   "dur": 7.68,
+   "text": "read his original report on Enron from September 20th, 2000 if you have a subscription. That link to that article",
+   "label": "1:31:11"
+  },
+  {
+   "start": 5479.04,
+   "dur": 7.44,
+   "text": "is in the show notes if you would like to read that. Um, and also the column that he and I discussed, uh, identifying",
+   "label": "1:31:19"
+  },
+  {
+   "start": 5486.48,
+   "dur": 7.6,
+   "text": "Motorola as one of the anonymous companies in that PCAOB inspection of KPMG. That column, he was in Bloomberg",
+   "label": "1:31:26"
+  },
+  {
+   "start": 5494.08,
+   "dur": 3.76,
+   "text": "when he wrote that, but that's also in the show notes if you care to read that.",
+   "label": "1:31:34"
+  },
+  {
+   "start": 5497.84,
+   "dur": 7.92,
+   "text": "And anyway, usually we talk about lessons learned here, but I think, you know, we learned a lot listening to John, I think. But the one thing that I",
+   "label": "1:31:37"
+  },
+  {
+   "start": 5505.76,
+   "dur": 8.64,
+   "text": "think that's been sticking in my brain since I talked to him was that the the the the analogy or the comparison to like restaurant, you know, health",
+   "label": "1:31:45"
+  },
+  {
+   "start": 5514.4,
+   "dur": 7.44,
+   "text": "inspections where if you go if like if you're if you're in New York or if you're in Los Angeles, and there's other places that do this, but every",
+   "label": "1:31:54"
+  },
+  {
+   "start": 5521.84,
+   "dur": 9.44,
+   "text": "restaurant you go by, the the their their health inspection grade is like right by the door. like it has to be prominently displayed so that you know",
+   "label": "1:32:01"
+  },
+  {
+   "start": 5531.28,
+   "dur": 8.0,
+   "text": "whether they you know what grade they got on their health inspection. Um that is you know the fact that you can do",
+   "label": "1:32:11"
+  },
+  {
+   "start": 5539.28,
+   "dur": 7.439,
+   "text": "that for a restaurant makes a lot of sense. It doesn't make much sense if",
+   "label": "1:32:19"
+  },
+  {
+   "start": 5546.719,
+   "dur": 7.201,
+   "text": "uh you can't do that for the audits that companies people invest in. if you can't",
+   "label": "1:32:26"
+  },
+  {
+   "start": 5553.92,
+   "dur": 7.56,
+   "text": "get a grade on their audit, that seems kind of weird. I don't know. But that's what I've been thinking about. And um",
+   "label": "1:32:33"
+  },
+  {
+   "start": 5561.48,
+   "dur": 7.08,
+   "text": "anyway, that's it for this episode. And remember, you wouldn't like it if restaurant health inspections were on a",
+   "label": "1:32:41"
+  },
+  {
+   "start": 5568.56,
+   "dur": 7.119,
+   "text": "pass fail grading scale. So, you shouldn't settle for audit inspections being pass fail. If you want to drop us",
+   "label": "1:32:48"
+  },
+  {
+   "start": 5575.679,
+   "dur": 6.801,
+   "text": "a line, send us an email at omfraudyearcp.com or hit me up on LinkedIn. If you've got comments,",
+   "label": "1:32:55"
+  },
+  {
+   "start": 5582.48,
+   "dur": 8.159,
+   "text": "questions, suggestions for a show, whatever. Oh, My Fraud is created, written, produced, and hosted by me, Caleb Nquest. Zach Frank is my",
+   "label": "1:33:02"
+  },
+  {
+   "start": 5590.639,
+   "dur": 7.681,
+   "text": "co-producer, audio engineer, and music supervisor. Laura Hobbs designed our logo. Rate, review, and subscribe to the show wherever you listen to podcasts. If",
+   "label": "1:33:10"
+  },
+  {
+   "start": 5598.32,
+   "dur": 10.8,
+   "text": "you listen on your mark, you can get CPE there. You can get a little CPE or you get a lot. If you want a lot, you got to pay for it. Just know that, okay? Okay.",
+   "label": "1:33:18"
+  },
+  {
+   "start": 5609.12,
+   "dur": 4.56,
+   "text": "Join us next time for more averse swindlers and scams from stories that will make you say, \"Oh, my fraud.",
+   "label": "1:33:29"
+  },
+  {
+   "start": 5613.68,
+   "dur": null,
+   "text": "[Music]",
+   "label": "1:33:33"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-19T06:43:56+00:00"
+}
