@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-19T04:07:34+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "drug addiction homeless industrial",
+   "t": 34.7,
+   "line": 5
+  },
+  {
+   "text": "Everyone has a disorder now",
+   "t": 179.9,
+   "line": 30
+  },
+  {
+   "text": "They literally give you alcohol to fix your problem with alcohol",
+   "t": 204.9,
+   "line": 34
+  },
+  {
+   "text": "$5 for 2 Liters of wine",
+   "t": 302.2,
+   "line": 49
+  },
+  {
+   "text": "a literal drive-thru window, no questions asked",
+   "t": 686.5,
+   "line": 113
+  },
+  {
+   "text": "They were charging $10 a pack",
+   "t": 828.2,
+   "line": 136
+  },
+  {
+   "text": "supplies to kill yourself",
+   "t": 1276.6,
+   "line": 196
+  },
+  {
+   "text": "they'll give you and me a parking ticket",
+   "t": 1437.3,
+   "line": 222
+  },
+  {
+   "text": "$3 million that's been disappeared",
+   "t": 1472.4,
+   "line": 227
+  },
+  {
+   "text": "There's no need for it",
+   "t": 1570.6,
+   "line": 244
+  },
+  {
+   "text": "Look at this full-on machete",
+   "t": 1765.0,
+   "line": 275
+  },
+  {
+   "text": "like giving a gun to a 10-year-old",
+   "t": 1983.6,
+   "line": 311
+  },
+  {
+   "text": "It's like Men in Black though",
+   "t": 2027.7,
+   "line": 319
+  },
+  {
+   "text": "the police have no control over anything down here",
+   "t": 2231.4,
+   "line": 352
+  }
+ ],
+ "cost": 0.03235,
+ "dropped": 0
+}
