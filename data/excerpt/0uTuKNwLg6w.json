@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-19T03:53:03+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Basically commented out",
+   "t": 7.1,
+   "line": 0
+  },
+  {
+   "text": "It still validates it",
+   "t": 32.6,
+   "line": 4
+  },
+  {
+   "text": "temporarily commenting out",
+   "t": 39.2,
+   "line": 4
+  },
+  {
+   "text": "This is so goddamn useful",
+   "t": 57.8,
+   "line": 7
+  },
+  {
+   "text": "should have been maybe implemented on a level of a shell",
+   "t": 66.9,
+   "line": 8
+  },
+  {
+   "text": "Please steal this idea",
+   "t": 83.8,
+   "line": 10
+  },
+  {
+   "text": "I want it everywhere",
+   "t": 91.7,
+   "line": 11
+  },
+  {
+   "text": "starting a movement",
+   "t": 114.3,
+   "line": 14
+  }
+ ],
+ "cost": 0.00645,
+ "dropped": 1
+}
