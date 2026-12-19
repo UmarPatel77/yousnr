@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-19T21:53:14+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "most of the paper here is not actually inside of a notebook",
+   "t": 36.8,
+   "line": 4
+  },
+  {
+   "text": "I'd feel like I'd spoiled the notebook",
+   "t": 105.8,
+   "line": 11
+  },
+  {
+   "text": "when I started bullet journaling",
+   "t": 127.6,
+   "line": 14
+  },
+  {
+   "text": "it irked me no end",
+   "t": 151.2,
+   "line": 17
+  },
+  {
+   "text": "I need to be able to remove the pages",
+   "t": 168.1,
+   "line": 20
+  },
+  {
+   "text": "a signature or a liature",
+   "t": 191.8,
+   "line": 23
+  },
+  {
+   "text": "removed some of that intimidation factor",
+   "t": 215.0,
+   "line": 26
+  },
+  {
+   "text": "And you know what the funny thing is? I never do",
+   "t": 228.1,
+   "line": 27
+  },
+  {
+   "text": "rehabilitated my relationship with perfectionism",
+   "t": 233.8,
+   "line": 28
+  },
+  {
+   "text": "infinitely expandable",
+   "t": 255.6,
+   "line": 31
+  },
+  {
+   "text": "tell you something odd about my psychology",
+   "t": 298.6,
+   "line": 36
+  }
+ ],
+ "cost": 0.00912,
+ "dropped": 0
+}

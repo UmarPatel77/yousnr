@@ -258,5 +258,156 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-19T21:52:50+00:00"
+ "added": "2026-12-19T21:52:50+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T16:52:50",
+  "lines": {
+   "1": [
+    [
+     "I've got a notebook here. This is a",
+     null
+    ],
+    [
+     "Moleskine",
+     "Moleskin"
+    ],
+    [
+     "notebook. And uh yeah, I have some issues with the paper quality in",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "stationery here. Love that one. Got a good good old",
+     null
+    ],
+    [
+     "Clairefontaine Notemaker",
+     "Clair Fontaine note maker"
+    ],
+    [
+     "notebook there. a",
+     null
+    ],
+    [
+     "Midori",
+     "Madori"
+    ],
+    [
+     "notebook and uh",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "the",
+     null
+    ],
+    [
+     "Kokuyo",
+     "Cookoyo"
+    ],
+    [
+     "campus. Love the paper in that one. Great for writing on. But most of the paper here is not actually inside of a notebook. These are not notebooks.",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "show you what I do. I take my mainly use",
+     null
+    ],
+    [
+     "Rhodia.",
+     "rodia."
+    ],
+    [
+     "This is a",
+     null
+    ],
+    [
+     "Rhodia",
+     "roodia"
+    ],
+    [
+     "pad. I'm using dot pad at the minute.",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "mistake in a new notebook. Now I'm able to do this with my",
+     null
+    ],
+    [
+     "Clairefontaine",
+     "Clair Fontaine"
+    ],
+    [
+     "notebook and I'm okay with it. I'm happy",
+     null
+    ]
+   ]
+  },
+  "fixes": 7,
+  "checked_seconds": 83.9,
+  "usd": 0.0119,
+  "version": 3,
+  "flagged": [
+   [
+    "0:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:22",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "0:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:43",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
