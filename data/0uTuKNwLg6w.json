@@ -1,0 +1,111 @@
+{
+ "id": "0uTuKNwLg6w",
+ "title": "STEAL this idea if you're making a CLI app",
+ "channel": "absolute_bajoding",
+ "published": "20261217",
+ "description": "Clip from \"My approach to Parsing Command Line Arguments\"\nhttps://youtu.be/DMuahT5Ae08\n\nTwitch: https://www.twitch.tv/tsoding\nYouTube: \n@TsodingDaily \n@Tsoding",
+ "chapters": [],
+ "duration": 118,
+ "category": "Entertainment",
+ "storyboard_spec": "https://i.ytimg.com/sb/0uTuKNwLg6w/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi1p4XZBg==|48#27#100#10#10#0#default#rs$AOn4CLCOfbJqrlir0iR_ZGSckTfta4Ohnw|80#45#119#10#10#1000#M$M#rs$AOn4CLClI-i4F9eNY20SwNe_pkLYJO2N3w|160#90#119#5#5#1000#M$M#rs$AOn4CLAV413fH0R36V_DiymqR60EjRaorw|320#180#119#3#3#1000#M$M#rs$AOn4CLAr84i_yUthgds4HH7JAHuAwwNv9g",
+ "segments": [
+  {
+   "start": 0.64,
+   "dur": 8.08,
+   "text": "Yeah, help prints help. This won't print help. It acts like if the flag wasn't passed at all. Basically commented out",
+   "label": "0:00"
+  },
+  {
+   "start": 8.72,
+   "dur": 6.56,
+   "text": "that is not entirely true. It will still validate that if you up the syntax",
+   "label": "0:08"
+  },
+  {
+   "start": 15.28,
+   "dur": 8.8,
+   "text": "of the flag, uh it will fail. For example, again, so here's the measure, right? And I can disable it and it shows",
+   "label": "0:15"
+  },
+  {
+   "start": 24.08,
+   "dur": 7.519,
+   "text": "the different value. But now while it is disabled, I just provide something like this. It still crashes.",
+   "label": "0:24"
+  },
+  {
+   "start": 31.599,
+   "dur": 8.401,
+   "text": "It's just dis. It still validates it. It still checks that the flag is valid. It just doesn't use it. It's a temporarily",
+   "label": "0:31"
+  },
+  {
+   "start": 40.0,
+   "dur": 7.6,
+   "text": "commenting out. So, this is very cool in my opinion, right? This is something that I really need like you start",
+   "label": "0:40"
+  },
+  {
+   "start": 47.6,
+   "dur": 10.16,
+   "text": "appreciating this feature when you have a huge command line, right? And you experimenting with different things, disabling, enabling different stuff.",
+   "label": "0:47"
+  },
+  {
+   "start": 57.76,
+   "dur": 8.48,
+   "text": "This is so goddamn useful. You won't believe, right? It's just so nice. Um, and this is kind of",
+   "label": "0:57"
+  },
+  {
+   "start": 66.24,
+   "dur": 8.72,
+   "text": "stuff that should have been maybe implemented on a level of a shell, right? A shell is literally designed to manage command lines things, but it",
+   "label": "1:06"
+  },
+  {
+   "start": 74.96,
+   "dur": 4.479,
+   "text": "doesn't allow you to easily do this kind of things.",
+   "label": "1:14"
+  },
+  {
+   "start": 79.439,
+   "dur": 8.72,
+   "text": "I've wanted something like this for years. Feel free to steal that. Please steal this idea. If you're maintaining uh like a command line",
+   "label": "1:19"
+  },
+  {
+   "start": 88.159,
+   "dur": 11.441,
+   "text": "parsing library, steal that idea, implement it in there. I want it everywhere. I want every software to have a variant of that, please. Like, I don't care if you not grading me or not.",
+   "label": "1:28"
+  },
+  {
+   "start": 99.6,
+   "dur": 3.76,
+   "text": "I just want software that just supports this feature.",
+   "label": "1:39"
+  },
+  {
+   "start": 103.36,
+   "dur": 8.16,
+   "text": "That's it. I want to live in a world where I can do that everywhere. Uh and I don't care if I'm not credited or whatever. It's just like, yeah, this is",
+   "label": "1:43"
+  },
+  {
+   "start": 111.52,
+   "dur": null,
+   "text": "it's a very nice feature and this is like I want to have that uh starting a movement. Yeah. [laughter]",
+   "label": "1:51"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-19T03:52:59+00:00"
+}
