@@ -467,5 +467,71 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-19T04:15:06+00:00"
+ "added": "2026-12-19T04:15:06+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-18T23:15:06",
+  "lines": {
+   "56": [
+    [
+     "another ten examples of how you've done that in the past and and I can enumerate more of them if you'd like and so it doesn't that's actually what you like and I tried fixing you and",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "didn't work",
+     null
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 59.9,
+  "usd": 0.0085,
+  "version": 3,
+  "flagged": [
+   [
+    "1:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:19",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
