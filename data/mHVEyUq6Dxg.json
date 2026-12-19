@@ -1,0 +1,413 @@
+{
+ "id": "mHVEyUq6Dxg",
+ "title": "Unseen, Unsung, Unnoticed | How do \"Public Utilities\" Work?",
+ "channel": "Everyday Engineer",
+ "published": "20200917",
+ "description": "What even is a Power Company anyway? Private or Public? Well, it's complicated...",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Defining public utilities"
+  },
+  {
+   "start": 80,
+   "title": "Chapter 2: The natural monopoly concept"
+  },
+  {
+   "start": 137,
+   "title": "Chapter 3: Historical roots of utilities"
+  },
+  {
+   "start": 207,
+   "title": "Chapter 4: Industrial shift and power"
+  },
+  {
+   "start": 362,
+   "title": "Chapter 5: Internet as a modern utility"
+  }
+ ],
+ "duration": 536,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/mHVEyUq6Dxg/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgigq4_7BQ==|48#27#100#10#10#0#default#rs$AOn4CLDO5ODmB15BmvFmNfaIhCJAmx-Cow|80#45#109#10#10#5000#M$M#rs$AOn4CLDTm8Z3d-skZTSARu1GU8rlflcr5A|160#90#109#5#5#5000#M$M#rs$AOn4CLC0PVbR_Ojj6IfLIS4ptfP5omSbag",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 7.6,
+   "text": "a public utility company usually just utility is an organization that maintains the infrastructure for a public service",
+   "label": "0:00"
+  },
+  {
+   "start": 7.68,
+   "dur": 7.28,
+   "text": "often also providing a service using that infrastructure public utilities are subject to forms of public control",
+   "label": "0:07"
+  },
+  {
+   "start": 14.96,
+   "dur": 8.079,
+   "text": "and a regulation ranging from local community-based groups to statewide government monopolies the term utilities",
+   "label": "0:14"
+  },
+  {
+   "start": 23.039,
+   "dur": 8.0,
+   "text": "can also refer to the set of services provided by these organizations consumed by the public coal electricity natural gas",
+   "label": "0:23"
+  },
+  {
+   "start": 31.039,
+   "dur": 6.641,
+   "text": "water sewage telephone and transportation have all been considered utilities broadband",
+   "label": "0:31"
+  },
+  {
+   "start": 37.68,
+   "dur": 7.84,
+   "text": "internet services both fixed line and mobile are increasingly being included within the definition in our modern lives we",
+   "label": "0:37"
+  },
+  {
+   "start": 45.52,
+   "dur": 8.559,
+   "text": "use public utilities all the time without even noticing the power that dependably keeps us connected the running water that we can clean ourselves with and the sewer systems",
+   "label": "0:45"
+  },
+  {
+   "start": 54.079,
+   "dur": 7.841,
+   "text": "that keep our cities clean we can scarcely imagine what life would be like without them but it certainly wasn't always like this",
+   "label": "0:54"
+  },
+  {
+   "start": 61.92,
+   "dur": 6.64,
+   "text": "today i want to talk about utilities what they are how they came to be created and how they might change",
+   "label": "1:01"
+  },
+  {
+   "start": 68.56,
+   "dur": 11.44,
+   "text": "in the future",
+   "label": "1:08"
+  },
+  {
+   "start": 80.0,
+   "dur": 8.32,
+   "text": "when most people think of utilities in the modern day two things immediately come to mind water and power these are the things that almost everyone utilizes",
+   "label": "1:20"
+  },
+  {
+   "start": 88.32,
+   "dur": 7.68,
+   "text": "on a daily basis and in some cases they're necessities for survival it's a bit of a problem if you lose heating in the middle of winter most",
+   "label": "1:28"
+  },
+  {
+   "start": 96.0,
+   "dur": 6.88,
+   "text": "utilities are known as something called a natural monopoly because it's so expensive to get started on a project like an 800",
+   "label": "1:36"
+  },
+  {
+   "start": 102.88,
+   "dur": 8.559,
+   "text": "000 ton bridge or a generator that can power in an entire city the cost of building such a massive entity often forms a natural barrier for",
+   "label": "1:42"
+  },
+  {
+   "start": 111.439,
+   "dur": 8.0,
+   "text": "competition hence the name natural monopolies were recognized as potential sources of market failure as early as the 19th century",
+   "label": "1:51"
+  },
+  {
+   "start": 119.439,
+   "dur": 8.641,
+   "text": "john stuart mill advocated government regulation to make them serve the public good our modern utilities usually come in the form of water and",
+   "label": "1:59"
+  },
+  {
+   "start": 128.08,
+   "dur": 9.04,
+   "text": "power and perhaps natural gas or propane if you live in a place with cold winters looking into the subject of utilities though i found some pretty interesting",
+   "label": "2:08"
+  },
+  {
+   "start": 137.12,
+   "dur": 8.0,
+   "text": "historical examples as well the concept of a common resource used by everyone has been around since",
+   "label": "2:17"
+  },
+  {
+   "start": 145.12,
+   "dur": 7.119,
+   "text": "basically the stone age the first public utility in the united states was a grist mill in dedham",
+   "label": "2:25"
+  },
+  {
+   "start": 152.239,
+   "dur": 8.08,
+   "text": "massachusetts in 1640 using the current of the mother brook the mill was used by local farmers for grinding corn",
+   "label": "2:32"
+  },
+  {
+   "start": 160.319,
+   "dur": 7.361,
+   "text": "grinding by hand is very labor intensive so the town offered incentives to build a mill to serve the local population",
+   "label": "2:40"
+  },
+  {
+   "start": 167.68,
+   "dur": 7.52,
+   "text": "going further back in time mills were effectively one of the first utilities even going into the middle ages and beyond local farmers would often work",
+   "label": "2:47"
+  },
+  {
+   "start": 175.2,
+   "dur": 7.84,
+   "text": "together to build a mill so they could use it to grind their grain and make flour much easier than doing it by hand some of the first government regulation",
+   "label": "2:55"
+  },
+  {
+   "start": 183.04,
+   "dur": 9.119,
+   "text": "of these valuable machines could arguably be the roman empire creating massive water mills to feed their people such as the barbigal water mill complex",
+   "label": "3:03"
+  },
+  {
+   "start": 192.159,
+   "dur": 6.961,
+   "text": "with 16 water wheels which has been estimated to be able to produce four and a half tons of flour per day not bad for bronze",
+   "label": "3:12"
+  },
+  {
+   "start": 199.12,
+   "dur": 8.72,
+   "text": "age engineering as times changed and technology advanced the resources that would become most important to the public would begin to shift the industrial revolution beginning in",
+   "label": "3:19"
+  },
+  {
+   "start": 207.84,
+   "dur": 7.92,
+   "text": "the 17th century would see a massive increase in the demand for coal coal was vital for all industrial machinery at this point in history the world was",
+   "label": "3:27"
+  },
+  {
+   "start": 215.76,
+   "dur": 7.28,
+   "text": "seeing a massive shift because of the invention of the steam engine the steam engine and the eventual development of the locomotive",
+   "label": "3:35"
+  },
+  {
+   "start": 223.04,
+   "dur": 7.6,
+   "text": "made it possible to transport massive amounts of goods over land with trains and produce massive amounts of goods in factories",
+   "label": "3:43"
+  },
+  {
+   "start": 230.64,
+   "dur": 8.72,
+   "text": "thanks to the power of steam the steam engine uses a piston and the technology of using the energy of hydrocarbons to move machines would become a central",
+   "label": "3:50"
+  },
+  {
+   "start": 239.36,
+   "dur": 8.4,
+   "text": "part of the new industrialized world the steam train was only the first use of an engine for mobility the invention of the combustion engine which had enough power to move a",
+   "label": "3:59"
+  },
+  {
+   "start": 247.76,
+   "dur": 7.199,
+   "text": "carriage without a horse was another pivotal invention of human history and as with any change this one wouldn't go unopposed either",
+   "label": "4:07"
+  },
+  {
+   "start": 254.959,
+   "dur": 8.081,
+   "text": "maybe just salty horse farmers or something i don't know the first combustion engines ran on coal gas or even liquefied coal but it was only natural",
+   "label": "4:14"
+  },
+  {
+   "start": 263.04,
+   "dur": 8.48,
+   "text": "that people would want a higher yield fuel performance can always be improved and rather than limit themselves to only using coal some intrepid entrepreneurs wanted to",
+   "label": "4:23"
+  },
+  {
+   "start": 271.52,
+   "dur": 7.84,
+   "text": "make use of this black liquid that they were finding as well the technique of burning hydrocarbons would evolve as new methods and compounds were discovered coal shifted",
+   "label": "4:31"
+  },
+  {
+   "start": 279.36,
+   "dur": 8.72,
+   "text": "to oil and steam engines shifted to combustion engines the regulation of coal and oil has always been a subject of fierce debate and the formation of monopolies",
+   "label": "4:39"
+  },
+  {
+   "start": 288.08,
+   "dur": 9.04,
+   "text": "is a problem that has forced the government to intervene in the past to make sure that the market is functioning properly essentially to prevent massive companies",
+   "label": "4:48"
+  },
+  {
+   "start": 297.12,
+   "dur": 7.6,
+   "text": "from cornering the market and keeping out competition with a variety of dirty tricks the result is the products and services",
+   "label": "4:57"
+  },
+  {
+   "start": 304.72,
+   "dur": 8.16,
+   "text": "do not actually improve because there's not enough competition a monopoly can charge basically whatever it wants and people have no choice",
+   "label": "5:04"
+  },
+  {
+   "start": 312.88,
+   "dur": 8.319,
+   "text": "but to pay the price or go without coal for their machines a bit of a problem if you're a farmer that uses a steam tractor",
+   "label": "5:12"
+  },
+  {
+   "start": 321.199,
+   "dur": 8.72,
+   "text": "there's also a bit of an overlap with coal and electricity the first generators were all steam engines all coal powered as a result a conversation about",
+   "label": "5:21"
+  },
+  {
+   "start": 329.919,
+   "dur": 8.481,
+   "text": "utilities has a bit of an indirect connection with coal even to this very day",
+   "label": "5:29"
+  },
+  {
+   "start": 338.4,
+   "dur": 8.48,
+   "text": "as technology has evolved we've seen many different interactions between government industry and a variety of different laws surrounding the world of mass production",
+   "label": "5:38"
+  },
+  {
+   "start": 346.88,
+   "dur": 8.08,
+   "text": "and how massive technical projects can impact a society roads sewers and power lines are ubiquitous parts of the modern landscape",
+   "label": "5:46"
+  },
+  {
+   "start": 354.96,
+   "dur": 7.6,
+   "text": "and vital for all our modern methods of transportation sanitation and illumination another aspect of modern life that has seen",
+   "label": "5:54"
+  },
+  {
+   "start": 362.56,
+   "dur": 8.8,
+   "text": "quite the radical shift is communication the internet telecommunications and the advanced technologies that drive these systems have all become interwoven with everyday",
+   "label": "6:02"
+  },
+  {
+   "start": 371.36,
+   "dur": 7.679,
+   "text": "life and the trend is not going to slow down anytime soon at least in my opinion the internet has grown over the decades to become",
+   "label": "6:11"
+  },
+  {
+   "start": 379.039,
+   "dur": 6.961,
+   "text": "a foundation of modern life and in light of recent events the importance of having an internet connection has become more apparent than ever",
+   "label": "6:19"
+  },
+  {
+   "start": 386.0,
+   "dur": 8.08,
+   "text": "education and employment have moved online where it is practical to do so the internet is perhaps becoming such a necessity for everyday life",
+   "label": "6:26"
+  },
+  {
+   "start": 394.08,
+   "dur": 7.44,
+   "text": "that it may need to be classified as a utility in the early days an internet connection was more of a luxury but now",
+   "label": "6:34"
+  },
+  {
+   "start": 401.52,
+   "dur": 7.84,
+   "text": "it's almost vital for working basically any kind of job keeping contact by email is almost an everyday task for most people",
+   "label": "6:41"
+  },
+  {
+   "start": 409.36,
+   "dur": 8.64,
+   "text": "internet and telecommunications haven't really been without their controversies especially in the areas of customer service and the quality of that service",
+   "label": "6:49"
+  },
+  {
+   "start": 418.0,
+   "dur": 8.88,
+   "text": "sometimes telecommunications companies can gain a reputation for some questionable behavior in their local markets comcast has an entire wikipedia article written",
+   "label": "6:58"
+  },
+  {
+   "start": 426.88,
+   "dur": 8.0,
+   "text": "about their controversy and the idea of net neutrality the idea that all traffic on the internet is to be treated equally has been basically scrapped by",
+   "label": "7:06"
+  },
+  {
+   "start": 434.88,
+   "dur": 8.08,
+   "text": "the fcc in the u.s the issue had quite a bit of controversy surrounding it but it appears that it's basically gone from american websites at least",
+   "label": "7:14"
+  },
+  {
+   "start": 442.96,
+   "dur": 8.88,
+   "text": "meaning that large companies can pay for fast lanes for their websites now i'm not really sure what utility regulation for something like the internet would actually look like in practice but",
+   "label": "7:22"
+  },
+  {
+   "start": 451.84,
+   "dur": 8.799,
+   "text": "i do think that internet access should be available to the general public as we move into the 21st century i think it is becoming more and more of",
+   "label": "7:31"
+  },
+  {
+   "start": 460.639,
+   "dur": 8.24,
+   "text": "a necessity and remember we've had monopolies form in the past as well whether natural or unnatural and there have been times",
+   "label": "7:40"
+  },
+  {
+   "start": 468.879,
+   "dur": 7.361,
+   "text": "that the government has had to intervene in the interest of the consumer what do you think let me know in the comments below this has been your everyday engineer",
+   "label": "7:48"
+  },
+  {
+   "start": 476.24,
+   "dur": 18.78,
+   "text": "signing off",
+   "label": "7:56"
+  },
+  {
+   "start": 495.02,
+   "dur": 40.74,
+   "text": "[Music]",
+   "label": "8:15"
+  },
+  {
+   "start": 535.76,
+   "dur": null,
+   "text": "you",
+   "label": "8:55"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-19T07:10:50+00:00"
+}
