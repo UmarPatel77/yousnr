@@ -4378,5 +4378,2343 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-19T06:43:56+00:00"
+ "added": "2026-12-19T06:43:56+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T01:43:57",
+  "lines": {
+   "0": [
+    [
+     "Are you an accountant with a continuing education requirement? You can earn free",
+     null
+    ],
+    [
+     "NASBA-approved",
+     "NASPA approved"
+    ],
+    [
+     "CPE for listening to this episode. Just visit earmark.app in your",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "Nquist. How's it going? Uh, you're in for a treat today. I am talking to Jonathan",
+     null
+    ],
+    [
+     "Weil",
+     "While"
+    ],
+    [
+     "of the Wall Street",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "had like lots and lots of",
+     null
+    ],
+    [
+     "off-the-record",
+     "off thereord"
+    ],
+    [
+     "conversations over the years, and you'll you'll hear us talk about our history a",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "law school but then",
+     null
+    ],
+    [
+     "kicked",
+     "kick"
+    ],
+    [
+     "right back with so um so you go to CU what took you to CU what was that how we had",
+     null
+    ],
+    [
+     "been",
+     ""
+    ],
+    [
+     "why did that",
+     null
+    ]
+   ],
+   "49": [
+    [
+     "Good. But I",
+     null
+    ],
+    [
+     "saw lots of friends who were applying to 18 different schools and trying to get early admission here or there.",
+     "didn't gradu."
+    ],
+    [
+     "And yeah. Uh, but I I just I just",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "wanted to go to Boulder. So, I went to Boulder. I applied and",
+     null
+    ],
+    [
+     "I",
+     "they"
+    ],
+    [
+     "got in and I I think I found out by October that I was in or something. Oh yeah. Really early and so I just had the rest of the senior year to have fun. Oh cool. Yeah.",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "this um movie chain called",
+     null
+    ],
+    [
+     "Cinemark",
+     "Cinear and"
+    ],
+    [
+     "I don't know",
+     null
+    ],
+    [
+     "whatever",
+     "what ever"
+    ],
+    [
+     "became of it. Yep. But there was a lawsuit going on. Then one",
+     null
+    ]
+   ],
+   "99": [
+    [
+     "party was suing the other party and then uh the",
+     null
+    ],
+    [
+     "C",
+     "CE"
+    ],
+    [
+     "the CEO of or Cinemark which was publicly traded was taking the",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "Steinberg's class.\" I took",
+     null
+    ],
+    [
+     "securities",
+     "security"
+    ],
+    [
+     "regulation",
+     null
+    ],
+    [
+     "from",
+     "for"
+    ],
+    [
+     "Mark Steinberg. Right. And an investigative",
+     null
+    ]
+   ],
+   "112": [
+    [
+     "Abraham Briloff. Yeah.",
+     null
+    ],
+    [
+     "Baruch",
+     "Uh Baroo"
+    ],
+    [
+     "guy, right? Yep.",
+     null
+    ]
+   ],
+   "128": [
+    [
+     "journal were saying, \"Ah, show us you're not some kind of a",
+     null
+    ],
+    [
+     "dilettante.",
+     "dilotant."
+    ],
+    [
+     "you got to go cut your teeth all over again and you know go go somewhere um break some",
+     null
+    ]
+   ],
+   "133": [
+    [
+     "Well, I knew it existed. Okay. It was funny. They hired me to do a regional version of",
+     null
+    ],
+    [
+     "Heard",
+     "Herd"
+    ],
+    [
+     "on the Street. Okay.",
+     null
+    ]
+   ],
+   "134": [
+    [
+     "Called",
+     null
+    ],
+    [
+     "Heard",
+     "Herd"
+    ],
+    [
+     "in Texas. All right. The stocks column when I had been the last year I was at at the Democrat Gazette, I",
+     null
+    ]
+   ],
+   "135": [
+    [
+     "was a political reporter. Um, having all sorts of fun with Mike",
+     null
+    ],
+    [
+     "Huckabee's",
+     "Huckabe's U"
+    ],
+    [
+     "finances. Oh, yeah.",
+     null
+    ]
+   ],
+   "137": [
+    [
+     "Uh but they hired me to do this her on the to do this regional version of",
+     null
+    ],
+    [
+     "Heard",
+     "Herd"
+    ],
+    [
+     "on the street. And there had been a couple of very good",
+     null
+    ],
+    [
+     "Heard",
+     "herd"
+    ],
+    [
+     "writers uh who",
+     null
+    ]
+   ],
+   "139": [
+    [
+     "about. They",
+     null
+    ],
+    [
+     "moved",
+     "move"
+    ],
+    [
+     "stocks regularly. Um and when they hired me, I didn't know what a PE ratio was. So yeah, I had to",
+     null
+    ]
+   ],
+   "141": [
+    [
+     "into them hiring me. I remember telling uh Paul",
+     null
+    ],
+    [
+     "Steiger",
+     "Stiger"
+    ],
+    [
+     "who was the managing editor for the paper. I said, \"Well, you know, I think any good reporter should",
+     null
+    ]
+   ],
+   "152": [
+    [
+     "that served as a tailwind for all the energy traders Enron",
+     null
+    ],
+    [
+     "Dynegy El",
+     "Dyn"
+    ],
+    [
+     "Paso Duke Williams you name it was well and this",
+     null
+    ]
+   ],
+   "161": [
+    [
+     "the way I described him to",
+     null
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "Malcolm Gladwell said to me you really ought to take take a look at Enron and",
+     null
+    ],
+    [
+     "Dynegy",
+     "Dynagy"
+    ],
+    [
+     "and see how they make their numbers and see",
+     null
+    ]
+   ],
+   "173": [
+    [
+     "investigations and but I've never heard of any of these companies. How about you tear apart the books of a company I've heard of before and then we'll talk about the accounting beat.\" And I had Enron and",
+     null
+    ],
+    [
+     "Dynegy",
+     "Din G"
+    ],
+    [
+     "on the shelf. So, that kind of gave me extra motivation. Yeah.",
+     null
+    ]
+   ],
+   "176": [
+    [
+     "assets, current liabilities, long-term assets, long-term liabilities,",
+     null
+    ],
+    [
+     "risk management",
+     "riskmanagement"
+    ],
+    [
+     "activities. That was the name of the asset and the liability.",
+     null
+    ]
+   ],
+   "183": [
+    [
+     "um at Dyn uh their unrealized gains were some massive percentage of their EBIT",
+     null
+    ],
+    [
+     "their",
+     "the"
+    ],
+    [
+     "earnings before interest",
+     null
+    ],
+    [
+     "and",
+     "in"
+    ],
+    [
+     "taxes. Yep.",
+     null
+    ]
+   ],
+   "187": [
+    [
+     "Paso too from reading",
+     null
+    ],
+    [
+     "Dynegy's",
+     "Dynagy's"
+    ],
+    [
+     "10K and 10Q. Yeah, because",
+     null
+    ],
+    [
+     "Dynegy's",
+     "D's"
+    ],
+    [
+     "disclosures and",
+     null
+    ]
+   ],
+   "191": [
+    [
+     "You knew that Dynegy",
+     "Dyn"
+    ],
+    [
+     "was doing 25 30-year contracts you knew that Enron was doing 25 30-year contracts and then you know you'd have to but you'd have to confirm that with",
+     null
+    ]
+   ],
+   "193": [
+    [
+     "uh methods they would just leave it as management's best estimate",
+     null
+    ],
+    [
+     "Dynegy had like",
+     "dynag"
+    ],
+    [
+     "two pages explaining like all of",
+     null
+    ]
+   ],
+   "201": [
+    [
+     "came out on",
+     null
+    ],
+    [
+     "Wednesday,",
+     "Wednesdays,"
+    ],
+    [
+     "so we couldn't necessarily, you know, we couldn't necessarily head fake them. Yeah. Um, it was either coming out soon or not. Uh,",
+     null
+    ]
+   ],
+   "209": [
+    [
+     "Kurt",
+     null
+    ],
+    [
+     "Eichenwald's",
+     "Iikenwald's"
+    ],
+    [
+     "book uh Conspiracy of Fools, he chronicled this exchange of letters back and forth between her and",
+     null
+    ]
+   ],
+   "210": [
+    [
+     "Ken",
+     null
+    ],
+    [
+     "Lay",
+     "Lei"
+    ],
+    [
+     "after that came out. As far as I know, she never she neither she nor anyone else until 2000",
+     null
+    ]
+   ],
+   "211": [
+    [
+     "wrote anything about Enron's",
+     null
+    ],
+    [
+     "mark-to-market",
+     "mark tomarket"
+    ],
+    [
+     "accounting. Oh wow. And the funny part is uh so you know the first",
+     null
+    ]
+   ],
+   "216": [
+    [
+     "time named Jim",
+     null
+    ],
+    [
+     "Chanos",
+     "Chenos"
+    ],
+    [
+     "someone uh faxed him the story.",
+     null
+    ]
+   ],
+   "218": [
+    [
+     "reporter about it at Fortune and she wrote a report about it Bethany",
+     null
+    ],
+    [
+     "McLean",
+     "Mlan"
+    ],
+    [
+     "right y in I think February or March of",
+     null
+    ]
+   ],
+   "223": [
+    [
+     "for his friends, uh, in the",
+     null
+    ],
+    [
+     "short selling",
+     "shortselling"
+    ],
+    [
+     "community, maybe a month or so before Bethany had uh, done her piece. So he'd",
+     null
+    ]
+   ],
+   "235": [
+    [
+     "going after Mark's piece and I don't uh I don't know if I don't remember if he quoted Mark but Peter",
+     null
+    ],
+    [
+     "Eavis",
+     "Evvis"
+    ],
+    [
+     "when he was",
+     null
+    ]
+   ],
+   "243": [
+    [
+     "should say, uh people could see electricity",
+     null
+    ],
+    [
+     "prices",
+     "practices"
+    ],
+    [
+     "are cracking. The rolling brownouts seem to have uh they seem to have figured those out or at least cutting back the number of them.",
+     null
+    ]
+   ],
+   "259": [
+    [
+     "does that? Yeah, Kenlay has",
+     null
+    ],
+    [
+     "to",
+     ""
+    ],
+    [
+     "come back as CEO. And then one of the things I don't think people appreciate is the impact",
+     null
+    ]
+   ],
+   "271": [
+    [
+     "Mweiler and",
+     null
+    ],
+    [
+     "the",
+     ""
+    ],
+    [
+     "late Rebecca Smith were doing they had a series of stories,",
+     null
+    ],
+    [
+     "",
+     "the"
+    ],
+    [
+     "three in particular uh in 2001 where",
+     null
+    ]
+   ],
+   "281": [
+    [
+     "Um looking back on it now do you think those guys",
+     null
+    ],
+    [
+     "Skilling Lay",
+     "Lei"
+    ],
+    [
+     "you know",
+     null
+    ]
+   ],
+   "285": [
+    [
+     "I think people viewed skilling and",
+     null
+    ],
+    [
+     "Fastow",
+     "Fastau"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "Lay",
+     "Lei"
+    ],
+    [
+     "and others who went to jail through the same prism that they",
+     null
+    ]
+   ],
+   "286": [
+    [
+     "viewed Michael",
+     null
+    ],
+    [
+     "Milken",
+     "Milin"
+    ],
+    [
+     "and the Dennis",
+     null
+    ],
+    [
+     "Levine,",
+     "Lavine,"
+    ],
+    [
+     "Ivan Bo, Ivan Boowki and the characters of the Wall Street scandals of the late 80s.",
+     null
+    ]
+   ],
+   "291": [
+    [
+     "jail. At least I think there was one trader from Credit",
+     null
+    ],
+    [
+     "Suisse.",
+     "Swiss."
+    ],
+    [
+     "Yeah. Um who mismarked his book so he could get a",
+     null
+    ]
+   ],
+   "294": [
+    [
+     "the",
+     ""
+    ],
+    [
+     "bank that was that that you know that it took down based in Montgomery, Alabama.",
+     null
+    ]
+   ],
+   "296": [
+    [
+     "Even though it actually failed and the",
+     null
+    ],
+    [
+     "FDIC",
+     "FDI"
+    ],
+    [
+     "sued the auditor for and got, you know, a half billion dollar settlement, right?",
+     null
+    ],
+    [
+     "",
+     "U"
+    ],
+    [
+     "so Okay. So when nobody goes to",
+     null
+    ]
+   ],
+   "299": [
+    [
+     "That Jeff Skilling",
+     "Skielling"
+    ],
+    [
+     "went to jail and nobody from Lehman Brothers did, right?",
+     null
+    ]
+   ],
+   "302": [
+    [
+     "mongering. I that's not my current job title. That's right. Um but when you look at the likes of",
+     null
+    ],
+    [
+     "Fannie",
+     "Fanny"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "Freddie",
+     "Freddy"
+    ],
+    [
+     "or",
+     null
+    ]
+   ],
+   "311": [
+    [
+     "think frustrating to a lot of people who thought they knew what the rules were post ' 08 is that that's why",
+     null
+    ],
+    [
+     "Fannie",
+     "Fanny"
+    ],
+    [
+     "and",
+     null
+    ]
+   ],
+   "312": [
+    [
+     "Freddie and",
+     "Freddy in"
+    ],
+    [
+     "Lehman and others after them failed. It's why",
+     null
+    ],
+    [
+     "IndyMac",
+     "Indie"
+    ],
+    [
+     "failed before them. Uh people could look at the",
+     null
+    ]
+   ],
+   "322": [
+    [
+     "view might be that um especially if any for anybody who ever read Hank",
+     null
+    ],
+    [
+     "Paulson,",
+     "Pollson,"
+    ],
+    [
+     "the former Treasury Secretary, his memoir that came out shortly after the",
+     null
+    ]
+   ],
+   "324": [
+    [
+     "with him every day. Mhm. So if you were going to go and I'm sure it was the same thing at all the major banks, uh just deducing",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "had to have been",
+     null
+    ],
+    [
+     "at Fannie",
+     "a Fanny"
+    ],
+    [
+     "and",
+     null
+    ]
+   ],
+   "325": [
+    [
+     "Freddie.",
+     "Freddy."
+    ],
+    [
+     "So one might take the approach that well if they ever took a senior manager for um Leman Brothers and you know had a trial and put him on the",
+     null
+    ]
+   ],
+   "326": [
+    [
+     "stand first thing that would happen is well before",
+     null
+    ],
+    [
+     "you",
+     "he"
+    ],
+    [
+     "put me on the stand let's call Hank",
+     null
+    ],
+    [
+     "Paulson",
+     "Pollson"
+    ],
+    [
+     "and uh ask Hank",
+     null
+    ],
+    [
+     "Paulson",
+     "Pollson"
+    ],
+    [
+     "did you",
+     null
+    ]
+   ],
+   "343": [
+    [
+     "takeunder, uh with the exception of Bear",
+     null
+    ],
+    [
+     "Stearns,",
+     "Sterns,"
+    ],
+    [
+     "I pretty much had hit them all on their accounting. So, it wasn't look like you",
+     null
+    ]
+   ],
+   "350": [
+    [
+     "You're hedging uh future transactions. In",
+     null
+    ],
+    [
+     "Freddie's",
+     "Freddy's"
+    ],
+    [
+     "case, they were hedging transactions that they were forecasting out 30 years.",
+     null
+    ]
+   ],
+   "352": [
+    [
+     "and I framed the column this way too at that conversa at that conversation uh with Richard",
+     null
+    ],
+    [
+     "Causey,",
+     "Cosy,"
+    ],
+    [
+     "the chief accounting officer and six or",
+     null
+    ]
+   ],
+   "366": [
+    [
+     "enough. Um, who do you think is going to win? Uh, this is September 2000, six weeks before election day. Who do you think is going to win, Bush or Gore? Oh, you know, the",
+     null
+    ],
+    [
+     "race",
+     "brace"
+    ],
+    [
+     "is really tight.",
+     null
+    ]
+   ],
+   "386": [
+    [
+     "just",
+     null
+    ],
+    [
+     "Andersen",
+     "Anderson"
+    ],
+    [
+     "and Enron, but",
+     null
+    ],
+    [
+     "Andersen",
+     "Anderson"
+    ],
+    [
+     "and Waste Management and",
+     null
+    ],
+    [
+     "Andersen",
+     "Anderson"
+    ],
+    [
+     "and WorldCom like you had seen",
+     null
+    ]
+   ],
+   "394": [
+    [
+     "year before Enron, uh the SEC when",
+     null
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "my old friend Lynn Turner was a chief accountant. Yep. Came came out with new",
+     null
+    ]
+   ],
+   "397": [
+    [
+     "like",
+     null
+    ],
+    [
+     "Raytheon",
+     "Rathon"
+    ],
+    [
+     "where uh Dennis",
+     null
+    ],
+    [
+     "Kozlowski",
+     "Kuzlowski"
+    ],
+    [
+     "was the chairman of the audit committee. You might remember him from",
+     null
+    ],
+    [
+     "Tyco.",
+     "Tao."
+    ],
+    [
+     "Yep.",
+     null
+    ]
+   ],
+   "403": [
+    [
+     "been revived since. There might even be an IPO in the works with the tax advisors",
+     null
+    ],
+    [
+     "and the",
+     ""
+    ],
+    [
+     "like but sitting through the two months of the Arthur",
+     null
+    ],
+    [
+     "Andersen",
+     "Anderson"
+    ],
+    [
+     "trial",
+     null
+    ]
+   ],
+   "405": [
+    [
+     "was $27 million. So based upon you know based upon well the",
+     null
+    ],
+    [
+     "non-audit fee",
+     "not if he"
+    ],
+    [
+     "was more that's you know escandal uh",
+     null
+    ]
+   ],
+   "441": [
+    [
+     "is am I forgetting somebody?",
+     null
+    ],
+    [
+     "No",
+     ""
+    ],
+    [
+     "There are others. Gretch Morgensson would write periodically and we had other people at the journal who were covering the beat.",
+     null
+    ]
+   ],
+   "458": [
+    [
+     "best. Right. Right.",
+     null
+    ],
+    [
+     "",
+     "That"
+    ],
+    [
+     "you're very kind. I didn't want to engage in puffery there too much. That's right. You're very kind. But I um one thing",
+     null
+    ]
+   ],
+   "472": [
+    [
+     "Yeah, medium length is great. Yeah. the very first time that the",
+     null
+    ],
+    [
+     "PCAOB",
+     "PCOB"
+    ],
+    [
+     "put out inspection reports on the on the major",
+     null
+    ]
+   ],
+   "477": [
+    [
+     "inspection. If they found a violation of",
+     null
+    ],
+    [
+     "GAAP",
+     "GAP"
+    ],
+    [
+     "they would give in the details of what the violation was. They would give",
+     null
+    ]
+   ],
+   "485": [
+    [
+     "hadn't been for the PCAOB and its inspection reports, right? And we could piece that together. And the",
+     null
+    ],
+    [
+     "PCAOB",
+     "PCOB"
+    ],
+    [
+     "was indifferent to whether we could piece",
+     null
+    ]
+   ],
+   "503": [
+    [
+     "do a column about it and uh and then ask the",
+     null
+    ],
+    [
+     "PCAOB",
+     "PCOB"
+    ],
+    [
+     "why don't you just put in the names of the companies Because from the standpoint of",
+     null
+    ]
+   ],
+   "505": [
+    [
+     "right. The you have you have uh a defac you know a",
+     null
+    ],
+    [
+     "quasi-government",
+     "quasi government"
+    ],
+    [
+     "agency government for constitutional purposes",
+     null
+    ]
+   ],
+   "517": [
+    [
+     "was such a big It was a micro strategy type situation. I mean, I'm going I'm dating myself. I'm going back to like Michael",
+     null
+    ],
+    [
+     "Saylor MicroStrategy",
+     "Sailor Micro Strategy"
+    ],
+    [
+     "late 90s.",
+     null
+    ]
+   ],
+   "522": [
+    [
+     "comment. Okay. Yeah. Uh so you know in Motorola's uh self-defense Motorola said everything was fine. the",
+     null
+    ],
+    [
+     "PCAOB",
+     "PCOB"
+    ],
+    [
+     "had said",
+     null
+    ]
+   ],
+   "524": [
+    [
+     "was a class action lawsuit brought by investors against",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "Motorola KPMG just all the",
+     null
+    ]
+   ],
+   "550": [
+    [
+     "Um, starting in about 2014, is that right? Yes. Yeah. And you went and worked I went to work for Jim Chenos, the worked for Jim",
+     null
+    ],
+    [
+     "Chanos.",
+     "Chainos."
+    ],
+    [
+     "That's",
+     null
+    ]
+   ],
+   "608": [
+    [
+     "what when it comes to like corporate",
+     null
+    ],
+    [
+     "malfeasance",
+     "malfeasants"
+    ],
+    [
+     "I don't I'm not going to make you say fraud but",
+     null
+    ]
+   ],
+   "617": [
+    [
+     "fire. Smooth. Okay. What what is it about corporate",
+     null
+    ],
+    [
+     "malfeasance,",
+     "malfeasants,"
+    ],
+    [
+     "financial reporting, fraud, what however you want",
+     null
+    ]
+   ],
+   "620": [
+    [
+     "I don't know there are lessons unlearned uh there are no new stories there",
+     null
+    ],
+    [
+     "are",
+     ""
+    ],
+    [
+     "only new investors right there are new or you",
+     null
+    ]
+   ],
+   "631": [
+    [
+     "you or Sam Bankman Freed. Uh or Sam",
+     null
+    ],
+    [
+     "Bankman-Fried.",
+     "Bankman Freed."
+    ],
+    [
+     "That's right. Yeah. You know, putting",
+     null
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "FTX's uh name on the Miami Heats",
+     null
+    ]
+   ],
+   "633": [
+    [
+     "understand more about the way I look at these things, read",
+     null
+    ],
+    [
+     "Marianne",
+     "Marian"
+    ],
+    [
+     "Jennings, Seven Signs of Ethical Collapse. Oh, it is a wonderful it's one of many fraud",
+     null
+    ]
+   ],
+   "674": [
+    [
+     "Howard",
+     null
+    ],
+    [
+     "Schilit's",
+     "Schill's"
+    ],
+    [
+     "Financial Shenanigans just as an intro to appreciate that this stuff can be fun. You know, if you like covering car wrecks, if you like",
+     null
+    ]
+   ]
+  },
+  "fixes": 98,
+  "checked_seconds": 1666.2,
+  "usd": 0.236,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:49",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:20",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:37",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:50",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:25",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:33",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:30",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:30",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "14:26",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:28",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "17:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "19:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:22",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "23:31",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "23:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "23:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "23:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:36",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "26:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:10",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "27:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:03",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "28:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "29:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:16",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "30:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "31:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:53",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "34:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:50",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "34:58",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "36:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "36:47",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "37:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "37:42",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "37:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "37:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "38:21",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "38:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "39:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "40:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "41:17",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "41:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:33",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "41:41",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "41:49",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "42:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "43:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "45:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "46:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "47:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "50:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "50:28",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "50:53",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "50:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:38",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "51:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:33",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "54:41",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "54:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "56:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "57:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "58:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "58:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:24",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "58:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "59:11",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "59:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "59:55",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:00:36",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:00:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01:01",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:01:12",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:01:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:02:15",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:03:04",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:04:35",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:04:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:05:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:05:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:05:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:06:02",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:06:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:06:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:06:56",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:07:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:07:20",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:08:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:09:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:09:48",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:10:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:10:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:12:19",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:13:56",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:14:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:15:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16:30",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:16:38",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:16:45",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:16:53",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:17:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:18:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:18:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:19:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:19:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:09",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:18",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:23:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:25:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:27:00",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }

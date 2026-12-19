@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-19T06:44:58+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Bill McCartney chose Nebraska as a rival and Nebraska wasn't even aware",
+   "t": 457.7,
+   "line": 59
+  },
+  {
+   "text": "give a lot of non-wall street journal reporters brain freeze",
+   "t": 710.2,
+   "line": 94
+  },
+  {
+   "text": "Secret handshake deal",
+   "t": 774.9,
+   "line": 101
+  },
+  {
+   "text": "where's the 8K?",
+   "t": 780.6,
+   "line": 102
+  },
+  {
+   "text": "Mark to make believe",
+   "t": 1265.1,
+   "line": 165
+  },
+  {
+   "text": "energy trader site gains but some math is missing",
+   "t": 1502.1,
+   "line": 195
+  },
+  {
+   "text": "the Babe Ruth of accounting scandals",
+   "t": 1935.2,
+   "line": 250
+  },
+  {
+   "text": "nobody from Lehman Brothers did",
+   "t": 2303.1,
+   "line": 299
+  },
+  {
+   "text": "Don't you think it matters a lot to your mathematical models?",
+   "t": 2830.7,
+   "line": 367
+  },
+  {
+   "text": "restaurant inspection team",
+   "t": 3829.1,
+   "line": 497
+  },
+  {
+   "text": "rats in the kitchen at the sushi bar",
+   "t": 3841.6,
+   "line": 498
+  },
+  {
+   "text": "Goodwill Games",
+   "t": 4734.1,
+   "line": 613
+  },
+  {
+   "text": "Seven Signs of Ethical Collapse",
+   "t": 4899.8,
+   "line": 633
+  },
+  {
+   "text": "enjoy chronicling the spectacle",
+   "t": 5020.4,
+   "line": 648
+  }
+ ],
+ "cost": 0.06779,
+ "dropped": 2
+}
