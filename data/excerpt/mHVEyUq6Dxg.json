@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-19T07:11:06+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "something called a natural monopoly",
+   "t": 97.3,
+   "line": 12
+  },
+  {
+   "text": "john stuart mill advocated government regulation",
+   "t": 119.4,
+   "line": 15
+  },
+  {
+   "text": "first public utility in the united states was a gristmill in dedham",
+   "t": 147.2,
+   "line": 18
+  },
+  {
+   "text": "Barbegal Watermill complex",
+   "t": 190.5,
+   "line": 23
+  },
+  {
+   "text": "not bad for bronze age engineering",
+   "t": 198.1,
+   "line": 24
+  },
+  {
+   "text": "maybe just salty horse farmers or something i don't know",
+   "t": 255.0,
+   "line": 32
+  },
+  {
+   "text": "a variety of dirty tricks",
+   "t": 300.7,
+   "line": 37
+  },
+  {
+   "text": "a farmer that uses a steam tractor",
+   "t": 318.8,
+   "line": 39
+  },
+  {
+   "text": "comcast has an entire wikipedia article",
+   "t": 424.3,
+   "line": 52
+  },
+  {
+   "text": "net neutrality",
+   "t": 429.0,
+   "line": 53
+  },
+  {
+   "text": "large companies can pay for fast lanes",
+   "t": 443.6,
+   "line": 55
+  }
+ ],
+ "cost": 0.01081,
+ "dropped": 0
+}
