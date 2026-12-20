@@ -1480,5 +1480,639 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-20T20:00:02+00:00"
+ "added": "2026-12-20T20:00:02+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-20T15:00:02",
+  "lines": {
+   "12": [
+    [
+     "even if just briefly. The use of",
+     null
+    ],
+    [
+     "coca",
+     "cocoa"
+    ],
+    [
+     "leaves as a stimulant started thousands of years ago in the Andes. Over these",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "passage, a religious ceremony, a purview of the elites, and a daily",
+     null
+    ],
+    [
+     "pick-me-up",
+     "pickme up"
+    ],
+    [
+     "for the working class. But it wasn't until the 1800s that cocaine reached America.",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "to cocaine himself. The drug eventually made its way into everyday consumer products, Coca-Cola, cocaine",
+     null
+    ],
+    [
+     "lozenges,",
+     "lozenes,"
+    ]
+   ],
+   "20": [
+    [
+     "cigarettes, and medicines. It was",
+     null
+    ],
+    [
+     "billed",
+     "buil"
+    ],
+    [
+     "as a remedy for hay fever. By 1900, cocaine had trickled down from doctors",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "Besides legal issues, the cultural",
+     null
+    ],
+    [
+     "timbre",
+     "tamber"
+    ],
+    [
+     "around cocaine had changed. The first wave of true addiction had arrived",
+     null
+    ]
+   ],
+   "40": [
+    [
+     "administration's anti-trafficking campaign in Latin America. Is this a",
+     null
+    ],
+    [
+     "well-targeted",
+     "wellargeted"
+    ],
+    [
+     "effort to stop the flow of",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "be using the service. Go to ground.news/horses.",
+     null
+    ],
+    [
+     "",
+     "news/horses"
+    ],
+    [
+     "by clicking the link in my description or scan my QR code to get a great deal on",
+     null
+    ]
+   ],
+   "60": [
+    [
+     "Still though, cocaine was a non-factor in the American drug scene. Heroin was the narcotic",
+     null
+    ],
+    [
+     "du jour",
+     "duour"
+    ],
+    [
+     "and cocaine's only",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "Compania, a drug syndicate dedicated to raising money to fight communists in Cuba or wherever else they",
+     null
+    ],
+    [
+     "happened",
+     "happen"
+    ],
+    [
+     "to be.",
+     null
+    ]
+   ],
+   "92": [
+    [
+     "years. Easy Rider opened a cultural floodgate in the early 70s. Pop songs by",
+     null
+    ],
+    [
+     "Steppenwolf,",
+     "Stephenwolf,"
+    ],
+    [
+     "The Grateful Dead, and the",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "was a status symbol. Having, doing, or offering cocaine was an indicator of a person's wealth and high rank in the cultural",
+     null
+    ],
+    [
+     "milieu In 1980.",
+     "millu."
+    ]
+   ],
+   "109": [
+    [
+     "The",
+     null
+    ],
+    [
+     "Yuppie",
+     "Yepy"
+    ],
+    [
+     "Market loved cocaine. They were fastworking, on-the-go professionals who were",
+     null
+    ],
+    [
+     "well-financed",
+     "well financed"
+    ],
+    [
+     "enough to afford weekly or even daily bouts of blow.",
+     null
+    ]
+   ],
+   "111": [
+    [
+     "Mail order cataloges and head shops sold golden razor blades, golden straws, and coke spoon pendants, which all helped to galvanize the drug's",
+     null
+    ],
+    [
+     "high-status",
+     "high status"
+    ],
+    [
+     "image.",
+     null
+    ]
+   ],
+   "118": [
+    [
+     "its",
+     null
+    ],
+    [
+     "Spanish-speaking",
+     "Spanish-sp speakaking"
+    ],
+    [
+     "population and partially due to its proximity to Colombia and other",
+     null
+    ],
+    [
+     "cocaine-producing",
+     "cocaine producing"
+    ],
+    [
+     "nations in South America. The state's",
+     null
+    ]
+   ],
+   "132": [
+    [
+     "Andes had been smoking a version of",
+     null
+    ],
+    [
+     "coca",
+     "cocoa"
+    ],
+    [
+     "leaves for generations. In the 1970s, the resurgence of South American",
+     null
+    ]
+   ],
+   "146": [
+    [
+     "In 1977, Pali visited Peru to study the cocaine levels in the blood of",
+     null
+    ],
+    [
+     "coca chewers When he arrived.",
+     "cocaurers."
+    ]
+   ],
+   "152": [
+    [
+     "An American drug trafficker witnessed the",
+     null
+    ],
+    [
+     "paste-making",
+     "paste making"
+    ],
+    [
+     "process in Peru and decided to replicate it back home. He was successful and his product was",
+     null
+    ]
+   ],
+   "158": [
+    [
+     "Freebase on their own. So Ross decided to do it for them and sell it as",
+     null
+    ],
+    [
+     "ready-to-smoke",
+     "ready to smoke"
+    ],
+    [
+     "freebase. He called this",
+     null
+    ]
+   ],
+   "168": [
+    [
+     "President Nixon had made some ineffective and",
+     null
+    ],
+    [
+     "piecemeal",
+     "peacemeal"
+    ],
+    [
+     "attempts at getting a war on drugs started. But when",
+     null
+    ]
+   ]
+  },
+  "fixes": 21,
+  "checked_seconds": 561.5,
+  "usd": 0.0795,
+  "version": 3,
+  "flagged": [
+   [
+    "1:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:25",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:28",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:35",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:17",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "19:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:15",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "21:40",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "21:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:59",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "22:20",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:42",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }

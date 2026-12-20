@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-20T20:00:33+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the all American drug",
+   "t": 54.6,
+   "line": 8
+  },
+  {
+   "text": "The Harrison Act worked in so far as anti-drug",
+   "t": 238.4,
+   "line": 30
+  },
+  {
+   "text": "Castro gained power in Cuba",
+   "t": 552.7,
+   "line": 71
+  },
+  {
+   "text": "La Compania, a drug syndicate",
+   "t": 596.3,
+   "line": 76
+  },
+  {
+   "text": "Easy Rider",
+   "t": 695.0,
+   "line": 89
+  },
+  {
+   "text": "the champagne of drugs",
+   "t": 760.3,
+   "line": 97
+  },
+  {
+   "text": "80 planes were dropping cocaine into Miami",
+   "t": 928.1,
+   "line": 117
+  },
+  {
+   "text": "David Pali",
+   "t": 1156.5,
+   "line": 145
+  },
+  {
+   "text": "Freeway Ricky Ross",
+   "t": 1237.2,
+   "line": 156
+  },
+  {
+   "text": "Ready Rock",
+   "t": 1257.1,
+   "line": 159
+  },
+  {
+   "text": "kill their own mothers",
+   "t": 1324.7,
+   "line": 166
+  },
+  {
+   "text": "They were relocating it",
+   "t": 1501.7,
+   "line": 190
+  },
+  {
+   "text": "the 100 to1 rule",
+   "t": 1720.3,
+   "line": 216
+  },
+  {
+   "text": "Len Bias died of powder cocaine",
+   "t": 1749.5,
+   "line": 220
+  },
+  {
+   "text": "Gary Webb's San Jose Mercury News series, Dark Alliance",
+   "t": 1819.4,
+   "line": 229
+  }
+ ],
+ "cost": 0.02526,
+ "dropped": 0
+}
