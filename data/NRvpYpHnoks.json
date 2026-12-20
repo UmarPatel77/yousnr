@@ -509,5 +509,159 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-20T00:52:51+00:00"
+ "added": "2026-12-20T00:52:51+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T19:52:52",
+  "lines": {
+   "0": [
+    [
+     "I usually try to stay away from",
+     null
+    ],
+    [
+     "TikTok",
+     "Tik Tok"
+    ],
+    [
+     "for my own personal mental stability but recently I came upon this trend of",
+     null
+    ]
+   ],
+   "1": [
+    [
+     "creating a personal curriculum and it's a nice idea a nice idea coming from",
+     null
+    ],
+    [
+     "TikTok",
+     "Tik Tok"
+    ],
+    [
+     "is the world healing it's been",
+     null
+    ]
+   ],
+   "2": [
+    [
+     "everywhere especially in the bookish community and people use it to learn any kind of skills and gain knowledge at their own pace while",
+     null
+    ],
+    [
+     "limiting",
+     "limitating"
+    ],
+    [
+     "time",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "maybe you'll do something else or you'll have breaks with your friends. When you are alone and focused, it's easy to overwork yourself. Remember that",
+     null
+    ],
+    [
+     "studying is not everything",
+     "studing"
+    ]
+   ],
+   "71": [
+    [
+     "Seriously, take revenge on socials for making you",
+     null
+    ],
+    [
+     "doomscroll",
+     "doom scroll"
+    ],
+    [
+     "so much and use it to learn. So go on and make your own",
+     null
+    ]
+   ]
+  },
+  "fixes": 5,
+  "checked_seconds": 116.4,
+  "usd": 0.0165,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:27",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-20T00:53:16+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "a nice idea coming from TikTok is the world healing",
+   "t": 12.1,
+   "line": 1
+  },
+  {
+   "text": "learn stuff by yourself, but be romantic about it",
+   "t": 57.9,
+   "line": 7
+  },
+  {
+   "text": "a course you wish you could buy",
+   "t": 154.4,
+   "line": 18
+  },
+  {
+   "text": "Being broke dishes you this kind of stuff",
+   "t": 165.7,
+   "line": 20
+  },
+  {
+   "text": "not to emulate the toxic annoying stuff in schools",
+   "t": 248.1,
+   "line": 30
+  },
+  {
+   "text": "look at your screen time",
+   "t": 283.1,
+   "line": 34
+  },
+  {
+   "text": "set a pomodoro timer",
+   "t": 358.3,
+   "line": 43
+  },
+  {
+   "text": "romanticize the hell out of it",
+   "t": 396.1,
+   "line": 48
+  },
+  {
+   "text": "I get to feel like an anime character",
+   "t": 421.8,
+   "line": 51
+  },
+  {
+   "text": "an annoying gremlin like me",
+   "t": 555.9,
+   "line": 70
+  },
+  {
+   "text": "take revenge on socials for making you doomscroll",
+   "t": 568.3,
+   "line": 71
+  },
+  {
+   "text": "no PS to impress, and no teacher to yell at you",
+   "t": 600.1,
+   "line": 75
+  }
+ ],
+ "cost": 0.01353,
+ "dropped": 2
+}
