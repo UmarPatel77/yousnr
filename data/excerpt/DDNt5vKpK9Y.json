@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-20T16:27:37+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "intelligence is becoming not a competitive advantage",
+   "t": 18.1,
+   "line": 2
+  },
+  {
+   "text": "Millennial, Citadel, they have all these individual pods",
+   "t": 267.7,
+   "line": 38
+  },
+  {
+   "text": "what Jim Cramer might call a battleground stock",
+   "t": 564.1,
+   "line": 79
+  },
+  {
+   "text": "bought credit protection on investment grade companies",
+   "t": 776.0,
+   "line": 108
+  },
+  {
+   "text": "token maxing",
+   "t": 2147.8,
+   "line": 291
+  },
+  {
+   "text": "skipping to work",
+   "t": 2273.0,
+   "line": 308
+  },
+  {
+   "text": "bondlike cash flows",
+   "t": 2515.2,
+   "line": 338
+  },
+  {
+   "text": "you suffer a bit of uh FOMO",
+   "t": 2722.3,
+   "line": 364
+  },
+  {
+   "text": "5% of revenue royalty on sales of hamburger",
+   "t": 2903.9,
+   "line": 389
+  },
+  {
+   "text": "a cup of coffee for five six dollars",
+   "t": 3055.2,
+   "line": 409
+  },
+  {
+   "text": "The only thing he really got was permanency",
+   "t": 3203.0,
+   "line": 429
+  },
+  {
+   "text": "lost 95% of his assets",
+   "t": 3379.3,
+   "line": 452
+  },
+  {
+   "text": "I'd buy Pershing Square",
+   "t": 3462.1,
+   "line": 464
+  },
+  {
+   "text": "Michael Jordan, Scottie Pippen",
+   "t": 3538.6,
+   "line": 473
+  }
+ ],
+ "cost": 0.04731,
+ "dropped": 0
+}

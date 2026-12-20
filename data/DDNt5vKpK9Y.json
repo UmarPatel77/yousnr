@@ -3072,5 +3072,1379 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-20T16:26:53+00:00"
+ "added": "2026-12-20T16:26:53+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-20T11:26:54",
+  "lines": {
+   "20": [
+    [
+     "World Gold Council,",
+     null
+    ],
+    [
+     "BNY",
+     "BMY"
+    ],
+    [
+     "Investments, and",
+     null
+    ],
+    [
+     "LSEG.",
+     "Elsa."
+    ],
+    [
+     "Please do remember the views expressed in this podcast are for general information purposes only.",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "My guest today is the founder and CEO of",
+     null
+    ],
+    [
+     "Pershing",
+     "Persing"
+    ],
+    [
+     "Square Capital Management, Bill",
+     null
+    ],
+    [
+     "Ackman.",
+     "Aman."
+    ],
+    [
+     "He manages 33 billion uh dollars",
+     null
+    ]
+   ],
+   "23": [
+    [
+     "across his different",
+     null
+    ],
+    [
+     "Pershing",
+     "Persing"
+    ],
+    [
+     "Square funds and Howard Hughes of which 23 billion is",
+     null
+    ],
+    [
+     "fee-paying",
+     "fee paying"
+    ],
+    [
+     "AUM and he does so",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "over the long term and if we look at PSH we'll get into some of the different structures later you know 17%",
+     null
+    ],
+    [
+     "per annum over the last",
+     "peranom"
+    ]
+   ],
+   "35": [
+    [
+     "uh and",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "I think this is due to really the growth of indexation which has been going on for really decades but it's",
+     null
+    ]
+   ],
+   "42": [
+    [
+     "And the NASDAQ you know currently down 15 16% from its October high. We've obviously into a little bit of a",
+     null
+    ],
+    [
+     "drawdown",
+     "draw"
+    ]
+   ],
+   "61": [
+    [
+     "implications of that you know for their business and I think no one likes to be",
+     null
+    ],
+    [
+     "beholden",
+     "beholdened"
+    ],
+    [
+     "to a near monopoly and for",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "negative view on Uber being perhaps the uh what Jim",
+     null
+    ],
+    [
+     "Cramer",
+     "Kremer"
+    ],
+    [
+     "might call a battleground stock, right? Um and at",
+     null
+    ]
+   ],
+   "101": [
+    [
+     "epidemiologists,",
+     null
+    ],
+    [
+     "virologists",
+     "vyologists"
+    ],
+    [
+     "and people like this and I started thinking this could be you know become a global pandemic and then it started to escalate",
+     null
+    ]
+   ],
+   "104": [
+    [
+     "should shut the office and then of course I'm thinking about the economic effects of",
+     null
+    ],
+    [
+     "COVID",
+     "co"
+    ],
+    [
+     "and uh When Wuhan shut",
+     null
+    ]
+   ],
+   "109": [
+    [
+     "took place, uh actually",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "went on CNBC, uh I remember",
+     null
+    ],
+    [
+     "well",
+     ""
+    ],
+    [
+     "because my concern was the administration was doing nothing. And",
+     null
+    ]
+   ],
+   "111": [
+    [
+     "Um because we believe these prices uh will look very cheap as long as we manage the uh COVID intelligently. And that means we got to do what Wuhan",
+     null
+    ],
+    [
+     "did We need.",
+     "done."
+    ]
+   ],
+   "124": [
+    [
+     "This episode of the Master Investor podcast with Wilfred Frost is sponsored by",
+     null
+    ],
+    [
+     "BNY",
+     "BMY"
+    ],
+    [
+     "Investments, a trusted partner",
+     null
+    ]
+   ],
+   "145": [
+    [
+     "outperformance and maybe even have it, you know, some kind of bullish for",
+     null
+    ],
+    [
+     "Pershing",
+     "Persian"
+    ],
+    [
+     "Square on 2027 because our company's earnings are compounding at a very rapid rate. Mh.",
+     null
+    ]
+   ],
+   "151": [
+    [
+     "It's been a less good year for our overall performance. Although you know the biggest negative driver this year is we've got a big position in",
+     null
+    ],
+    [
+     "Fannie Mae",
+     "Fanny May"
+    ],
+    [
+     "and Freddy Mack",
+     null
+    ]
+   ],
+   "177": [
+    [
+     "enormously admire, Christa Hilton,",
+     null
+    ],
+    [
+     "The",
+     "a"
+    ],
+    [
+     "business has continued to perform well and and that was our expectation, but it got to a price where we felt the",
+     null
+    ],
+    [
+     "go-forward return",
+     "go"
+    ]
+   ],
+   "195": [
+    [
+     "You can't share until the next shareholder letter. Well, there we go. I look forward to to reading it and and coming around with that position. Hi guys, it's",
+     null
+    ],
+    [
+     "Wilf.",
+     "Wil."
+    ],
+    [
+     "I hope you're enjoying",
+     null
+    ]
+   ],
+   "204": [
+    [
+     "and",
+     null
+    ],
+    [
+     "they're",
+     "there are"
+    ],
+    [
+     "smaller you don't have to be an anthropic to disrupt a compund billion dollar market cap company because you know the the AI native",
+     null
+    ]
+   ],
+   "216": [
+    [
+     "come up with a creative idea right Einstein came up with E=",
+     null
+    ],
+    [
+     "Equals MC squared",
+     "MC²"
+    ],
+    [
+     "and other you know uh thoughts on relativity and",
+     null
+    ]
+   ],
+   "235": [
+    [
+     "investing as well as public market investing and there might be more of that to come with with new",
+     null
+    ],
+    [
+     "Pershing",
+     "Persing"
+    ],
+    [
+     "Square um funds in the in the future um",
+     null
+    ]
+   ],
+   "255": [
+    [
+     "factor for being a an investor in OpenAI. I think",
+     null
+    ],
+    [
+     "Anthropic",
+     "Enthropic"
+    ],
+    [
+     "was smart to go public first and also to get to a",
+     null
+    ]
+   ],
+   "297": [
+    [
+     "and um if you read the anthropic",
+     null
+    ],
+    [
+     "prospectus",
+     "perspectus"
+    ],
+    [
+     "which I did not but I got a summary from the team approaching half of their revenue come from you know kind",
+     null
+    ]
+   ],
+   "301": [
+    [
+     "open weight",
+     "openweight"
+    ],
+    [
+     "model uh just I think this morning clearly the neoclouds have been the most in the eye of the storm for for obvious",
+     null
+    ]
+   ],
+   "312": [
+    [
+     "gigawatts of data center capacity to meet massive demand from",
+     null
+    ],
+    [
+     "the",
+     "their"
+    ],
+    [
+     "customers is a hugely favorable thing. Now, you",
+     null
+    ]
+   ],
+   "316": [
+    [
+     "But in the same way that the financial crisis kind of helped",
+     null
+    ],
+    [
+     "JPMorgan",
+     "JP Morgan"
+    ],
+    [
+     "long term um the the the struggles of the",
+     null
+    ]
+   ],
+   "331": [
+    [
+     "which Nvidia might have fallen into the same category for you. Great business great",
+     null
+    ],
+    [
+     "Moats et cetera et cetera",
+     "Moes etc etc"
+    ],
+    [
+     "suddenly",
+     null
+    ],
+    [
+     "it's",
+     "has"
+    ],
+    [
+     "fallen",
+     null
+    ]
+   ],
+   "362": [
+    [
+     "could find a better place to put the capital and actually there's some tax advantages to selling a loss and redeploy it in something else. The Google investment did quite well",
+     null
+    ],
+    [
+     "It",
+     ""
+    ],
+    [
+     "was",
+     null
+    ]
+   ],
+   "363": [
+    [
+     "almost a 4x uh over the same uh maybe",
+     null
+    ],
+    [
+     "3.5X",
+     "three and a halfx"
+    ],
+    [
+     "over the same uh period of time. Now Netflix stock did",
+     null
+    ]
+   ],
+   "383": [
+    [
+     "obviously you've you've moved on from that. Brian",
+     null
+    ],
+    [
+     "Niccol",
+     "Nickel"
+    ],
+    [
+     "did a great job there.",
+     null
+    ]
+   ],
+   "405": [
+    [
+     "So we were disappointed when Brian",
+     null
+    ],
+    [
+     "Niccol",
+     "Nickel"
+    ],
+    [
+     "left Chipotle was a surprise and",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "disappointment. We certainly spoke to him afterwards. We took a look at",
+     null
+    ]
+   ],
+   "407": [
+    [
+     "you know, the the price at which you could buy Starbucks the day after Brian",
+     null
+    ],
+    [
+     "Niccol",
+     "Nickel"
+    ],
+    [
+     "joined wasn't so cheap. Uh, because the market sort of immediately",
+     null
+    ]
+   ],
+   "445": [
+    [
+     "I was actually s, you know, quite calm in my uh interactions while he was, you know, pretty ad",
+     null
+    ],
+    [
+     "hominem There's been a lot of.",
+     "homonym."
+    ]
+   ],
+   "450": [
+    [
+     "doesn't bother me that karma uh has kind of I think his last meaningful profitable investment was probably the",
+     null
+    ],
+    [
+     "Herbalife",
+     "urbal life"
+    ],
+    [
+     "short like if you look back",
+     null
+    ]
+   ],
+   "451": [
+    [
+     "in time that was the that was his peak uh probably wealth if you if you follow the",
+     null
+    ],
+    [
+     "Forbes",
+     "Forb"
+    ],
+    [
+     "stuff and u you know so",
+     null
+    ],
+    [
+     "I guess",
+     ""
+    ],
+    [
+     "it I",
+     null
+    ]
+   ],
+   "458": [
+    [
+     "I never liked",
+     null
+    ],
+    [
+     "short selling",
+     "shortselling I"
+    ],
+    [
+     "and it was my mistake for allowing it briefly to creep into the portfolio so I think the",
+     null
+    ]
+   ],
+   "464": [
+    [
+     "I'd buy",
+     null
+    ],
+    [
+     "Pershing",
+     "Persian"
+    ],
+    [
+     "Square. Thought [laughter] you might say that.",
+     null
+    ]
+   ],
+   "465": [
+    [
+     "There are a couple different versions of it, but I'd probably buy",
+     null
+    ],
+    [
+     "Pershing",
+     "Persian"
+    ],
+    [
+     "ticker symbol PS. That's kind of the parent uh",
+     null
+    ]
+   ],
+   "471": [
+    [
+     "Howard Hughes is also just let me spend a minute on it. I mean we really are building what we call a",
+     null
+    ],
+    [
+     "modern-day Berkshire Hathaway We've.",
+     "modern day Bergkshire Hathway."
+    ],
+    [
+     "made huge progress",
+     null
+    ]
+   ],
+   "473": [
+    [
+     "We had one this morning. The amount of progress these guys are making in a short period of time. Um, you know, it's it's the Michael Jordan,",
+     null
+    ],
+    [
+     "Scottie",
+     "Scotty"
+    ],
+    [
+     "Pippen",
+     null
+    ]
+   ],
+   "484": [
+    [
+     "Peretz,",
+     "Parrot's,"
+    ],
+    [
+     "first investor in my first fund, introduced me to my wife, professor of mine at college, and he's sadly kind of near the end. You're given",
+     null
+    ]
+   ],
+   "489": [
+    [
+     "in New York with Jim",
+     null
+    ],
+    [
+     "Cramer",
+     "Kramer"
+    ],
+    [
+     "of CNBC. So, please hit follow or subscribe to get that in the next few days. [music] Uh but for now, thanks so much for",
+     null
+    ]
+   ],
+   "490": [
+    [
+     "watching. The Master Investor podcast is sponsored by Interactive Brokers, the World Gold Council,",
+     null
+    ],
+    [
+     "BNY",
+     "BMY"
+    ],
+    [
+     "Investments, and",
+     null
+    ]
+   ],
+   "493": [
+    [
+     "This podcast is produced by Paradine Productions and Master Investor",
+     null
+    ],
+    [
+     "Ltd",
+     "Limited"
+    ],
+    [
+     "in association with",
+     null
+    ],
+    [
+     "Bird Lime",
+     "Birdline"
+    ],
+    [
+     "Media. If",
+     null
+    ]
+   ]
+  },
+  "fixes": 52,
+  "checked_seconds": 1090.8,
+  "usd": 0.1545,
+  "version": 3,
+  "flagged": [
+   [
+    "1:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:44",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:09",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:29",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:38",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:58",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:39",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:20",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:28",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "10:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "13:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:42",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "15:08",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "17:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:26",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "26:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:39",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "28:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:00",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "36:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "39:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "39:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "39:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "41:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "42:09",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "42:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "45:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:20",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "46:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "52:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:21",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "55:10",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "55:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "57:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "58:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:50",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:01:20",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
