@@ -1,0 +1,499 @@
+{
+ "id": "AOPnG5vXZJI",
+ "title": "SIGBOVIK 2026 the computational complexity of cheating on a significant other (by the duck)",
+ "channel": "cuboided",
+ "published": "20261215",
+ "description": "i stole this .mp4 from SIGBOVIK\nwhere i stole it from: https://www.youtube.com/watch?v=JazxeftHDwY \n\ncontact me! \ninstagram: @quack.my.heart ( https://www.instagram.com/quack.my.heart/ )\nemail: duck@theducks.xyz\ntwitter: @d__quack ( https://x.com/d__quack )",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Defining dating and cheating"
+  },
+  {
+   "start": 89,
+   "title": "Chapter 2: Cheating assumptions"
+  },
+  {
+   "start": 164,
+   "title": "Chapter 3: Complexity of dating"
+  },
+  {
+   "start": 189,
+   "title": "Chapter 4: Scheduling complexity"
+  },
+  {
+   "start": 276,
+   "title": "Chapter 5: Timeline consistency"
+  },
+  {
+   "start": 335,
+   "title": "Chapter 6: Final complexity analysis"
+  },
+  {
+   "start": 394,
+   "title": "Chapter 7: Audience Q&A and conclusion"
+  }
+ ],
+ "duration": 556,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/AOPnG5vXZJI/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjV2IfZBg==|48#27#100#10#10#0#default#rs$AOn4CLD1vzk-bgjhzF5lyeLOh3_qTFzYYA|80#45#113#10#10#5000#M$M#rs$AOn4CLAO-vcacD0dbk9ZaHXrfGq5FK8MFQ|160#90#113#5#5#5000#M$M#rs$AOn4CLDxlLaQd-qzDdIcdo-BInYPL6N-jw|320#180#113#3#3#5000#M$M#rs$AOn4CLApgTg9oxfjsNA_dTUmtpE0mWzoeQ",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 8.8,
+   "text": "If you could put your ducks down for this presentation, I'd greatly appreciate it. I hate the sound of ducks. Anyways, hello everyone. I'm the duck.",
+   "label": "0:00"
+  },
+  {
+   "start": 8.8,
+   "dur": 9.2,
+   "text": "Welcome to my presentation on the computational complexity of cheating on your partner. Now, let's start with how to date. Actually, how to normally date",
+   "label": "0:08"
+  },
+  {
+   "start": 18.0,
+   "dur": 5.84,
+   "text": "everyone. Uh, if you're not in computer science, look back to your first romantic partner.",
+   "label": "0:18"
+  },
+  {
+   "start": 23.84,
+   "dur": 3.67,
+   "text": "If you are in computer science, look forward to your romantic partner.",
+   "label": "0:23"
+  },
+  {
+   "start": 27.51,
+   "dur": 1.29,
+   "text": "[laughter]",
+   "label": "0:27"
+  },
+  {
+   "start": 28.8,
+   "dur": 8.96,
+   "text": "Okay. So, so the basic steps of how you date is first two people meet uh two people go on dates then they ask to",
+   "label": "0:28"
+  },
+  {
+   "start": 37.76,
+   "dur": 7.52,
+   "text": "define the relationship if yes then two people become each other's significant others if no you repeat the process",
+   "label": "0:37"
+  },
+  {
+   "start": 45.28,
+   "dur": 9.04,
+   "text": "situationships are outside the scope of my research at this point now let's go over dating assumptions that we have from this model monogamy",
+   "label": "0:45"
+  },
+  {
+   "start": 54.32,
+   "dur": 7.36,
+   "text": "you have exactly one partner at a time symmetry both parties know that they're in relation relationships with each other.",
+   "label": "0:54"
+  },
+  {
+   "start": 61.68,
+   "dur": 7.439,
+   "text": "Perfect information. Both parties know the relationship status at all times.",
+   "label": "1:01"
+  },
+  {
+   "start": 69.119,
+   "dur": 7.281,
+   "text": "And dating versus cheating. This is what dating looks like where each node is a person and each edge is an assumed",
+   "label": "1:09"
+  },
+  {
+   "start": 76.4,
+   "dur": 7.44,
+   "text": "exclusive relationship. And now cheating without loss of generality [laughter] kind of looks like this uh this and this",
+   "label": "1:16"
+  },
+  {
+   "start": 83.84,
+   "dur": 5.52,
+   "text": "where you have multiple partners that are assumed exclusive.",
+   "label": "1:23"
+  },
+  {
+   "start": 89.36,
+   "dur": 7.04,
+   "text": "And so let's define the cheating problem. So cheating is essentially can be boiled down to convincing more than one person simultaneously they're in",
+   "label": "1:29"
+  },
+  {
+   "start": 96.4,
+   "dur": 8.399,
+   "text": "exclusive relationship with them. More types of cheating outside the scope of my presentation include a side piece, sneaky link, an emotional affair. Uh",
+   "label": "1:36"
+  },
+  {
+   "start": 104.799,
+   "dur": 7.68,
+   "text": "what is that? Oh, micro cheating and multiple concurrent marriages and others.",
+   "label": "1:44"
+  },
+  {
+   "start": 112.479,
+   "dur": 9.761,
+   "text": "Let's go back to cheating and go over our cheating assumptions. So there's an exclusivity illusion where all your partners believe that they're in an exclusive relationship with you.",
+   "label": "1:52"
+  },
+  {
+   "start": 122.24,
+   "dur": 7.519,
+   "text": "Straightness where all your partners cannot date each other but you can date all your partners. A broken perfect",
+   "label": "2:02"
+  },
+  {
+   "start": 129.759,
+   "dur": 11.281,
+   "text": "information where all your partners believe they know the state of the rel relationship at all times but in reality only you know the state of the relationship at all times.",
+   "label": "2:09"
+  },
+  {
+   "start": 141.04,
+   "dur": 8.48,
+   "text": "Let's go back to our problem of cheating, which is convincing at least two people. They're exclusively dating them exclusively. Yeah,",
+   "label": "2:21"
+  },
+  {
+   "start": 149.52,
+   "dur": 8.4,
+   "text": "cheating is bad in our culture uh that we have at Carnegie Melon. Uh so, rule number zero, don't let anyone find out.",
+   "label": "2:29"
+  },
+  {
+   "start": 157.92,
+   "dur": 7.039,
+   "text": "And ignore that most of this room doesn't have the use case for cheating, let alone dating.",
+   "label": "2:37"
+  },
+  {
+   "start": 164.959,
+   "dur": 7.601,
+   "text": "Well, anyways, let's go back to dating without cheating. The algorithm for dating uh that we went over before but a little bit more is have one partner just",
+   "label": "2:44"
+  },
+  {
+   "start": 172.56,
+   "dur": 7.759,
+   "text": "as one be honest with them and maintain a single consistent world state. The runtime analysis of this is",
+   "label": "2:52"
+  },
+  {
+   "start": 180.319,
+   "dur": 9.601,
+   "text": "communication is O of one clearly memory is O of one clearly and scheduling is also O of one.",
+   "label": "3:00"
+  },
+  {
+   "start": 189.92,
+   "dur": 7.599,
+   "text": "Now let's look at the computational complexity of cheating. The state space of cheating if you're just dating one partner is one world state. However, if",
+   "label": "3:09"
+  },
+  {
+   "start": 197.519,
+   "dur": 7.281,
+   "text": "you're cheating, you have K partners, which means of Krolled states. And the states must remain consistent to each other. Uh, which means you have to",
+   "label": "3:17"
+  },
+  {
+   "start": 204.8,
+   "dur": 6.88,
+   "text": "factor in scheduling, what you do, and your timeline, what you say. Okay, let's uh look at an example of scheduling",
+   "label": "3:24"
+  },
+  {
+   "start": 211.68,
+   "dur": 6.479,
+   "text": "consistency. Let's say this is your schedule with partner one and partner two without loss of generality.",
+   "label": "3:31"
+  },
+  {
+   "start": 218.159,
+   "dur": 8.241,
+   "text": "Unfortunately, you have an overlap right here where you're going on a dinner with partner one and movies with partner two simultaneously. Now it's going to expose",
+   "label": "3:38"
+  },
+  {
+   "start": 226.4,
+   "dur": 8.16,
+   "text": "that you're cheating and rule number zero is don't let them find out. Uh therefore we need to change it. So uh we change it to this where you do dinner",
+   "label": "3:46"
+  },
+  {
+   "start": 234.56,
+   "dur": 6.72,
+   "text": "with partner one and then dinner with partner one and movies with partner two and movies partner two. Amazing.",
+   "label": "3:54"
+  },
+  {
+   "start": 241.28,
+   "dur": 8.8,
+   "text": "If we formalize this you have k partners t time slots choice of who gets which slot and order of these events happen which is a permutation and sometimes you",
+   "label": "4:01"
+  },
+  {
+   "start": 250.08,
+   "dur": 8.559,
+   "text": "need to reorder like we had before. That means that we have uh O of K to the^ of T time T factorial. If we look at this",
+   "label": "4:10"
+  },
+  {
+   "start": 258.639,
+   "dur": 8.241,
+   "text": "further, it's K to the power of T because for every slot T, you choose one of K partners. K to the power of T and then T factorial because you need to",
+   "label": "4:18"
+  },
+  {
+   "start": 266.88,
+   "dur": 9.28,
+   "text": "reschedule sometimes like we had in our example. Amazing. Now, let's get time timeline consistency. Let's go back to our example with reorder. And now, uh",
+   "label": "4:26"
+  },
+  {
+   "start": 276.16,
+   "dur": 5.52,
+   "text": "you're going to stay say stuff. And when you have dinner with uh partner one, you said you had dinner with partner one.",
+   "label": "4:36"
+  },
+  {
+   "start": 281.68,
+   "dur": 7.76,
+   "text": "When you have movies with partner two, you say uh you watch the movies with partner two. However, if you say these exact things to partner one and partner",
+   "label": "4:41"
+  },
+  {
+   "start": 289.44,
+   "dur": 9.92,
+   "text": "two, well, there's going to be issues because you're only supposed to have one partner. Rule number zero. Don't let them find out. Therefore, we need to replace them with other things. I replace them with this classic excuses.",
+   "label": "4:49"
+  },
+  {
+   "start": 299.36,
+   "dur": 8.0,
+   "text": "Uh like I was at work while I was seeing partner one. Or I needed to go to sleep early when in reality I need to watch movies with partner two. Now just just",
+   "label": "4:59"
+  },
+  {
+   "start": 307.36,
+   "dur": 7.76,
+   "text": "lie here. And now let's look at the complexity. You have K partners the same t time flops. The order of the events do",
+   "label": "5:07"
+  },
+  {
+   "start": 315.12,
+   "dur": 8.48,
+   "text": "matter. Lying to maintain illusion of exclusivity. One of our assumptions and contradictions must be avoided. Which means our complexity is t the t",
+   "label": "5:15"
+  },
+  {
+   "start": 323.6,
+   "dur": 12.159,
+   "text": "factorial to the power of k. Let's get this further. T factorial because t factorial possible timelines of permutations and the power of k because you need to construct a valid timeline for each partner that you have. Insane.",
+   "label": "5:23"
+  },
+  {
+   "start": 335.759,
+   "dur": 8.401,
+   "text": "Okay. And now lastly, other heristics for cheating. Uh we're going to call these practically uh P of N with some",
+   "label": "5:35"
+  },
+  {
+   "start": 344.16,
+   "dur": 8.72,
+   "text": "value N because we can't really determine them. Wear dark colors, have multiple phones, rename your contacts to Sarah to spam risk, etc., etc. Little",
+   "label": "5:44"
+  },
+  {
+   "start": 352.88,
+   "dur": 7.92,
+   "text": "things you need to be careful of when you have multiple partners. Okay. Now that we've uh gone through all the possible parts of dating and applied",
+   "label": "5:52"
+  },
+  {
+   "start": 360.8,
+   "dur": 7.679,
+   "text": "them to cheating, we have our final computational complexity of cheating, we can simplify out sorry uh that the k to",
+   "label": "6:00"
+  },
+  {
+   "start": 368.479,
+   "dur": 7.361,
+   "text": "the^ of t * t factorial is for schedule consistency. T factorial the power of k is for timeline consistency and p of n",
+   "label": "6:08"
+  },
+  {
+   "start": 375.84,
+   "dur": 6.4,
+   "text": "for other heristics. We can simplify this to this which means it's worse than mplete.",
+   "label": "6:15"
+  },
+  {
+   "start": 382.24,
+   "dur": 12.0,
+   "text": "Yeah, pretty bad. Cheating is bad. Don't do it. Uh Anyways, well, do as I say, not as I do. Don't cheat.",
+   "label": "6:22"
+  },
+  {
+   "start": 394.24,
+   "dur": 9.04,
+   "text": "If one of you have something special,",
+   "label": "6:34"
+  },
+  {
+   "start": 403.28,
+   "dur": 8.72,
+   "text": "um, well, [laughter] if you're watching this online or if you're in the audience and one of your names is this, I'm not your girlfriend anymore. I'm sorry you",
+   "label": "6:43"
+  },
+  {
+   "start": 412.0,
+   "dur": 4.584,
+   "text": "had to find out this way. Your heartbreak is now a part of great research.",
+   "label": "6:52"
+  },
+  {
+   "start": 416.584,
+   "dur": 1.976,
+   "text": "[laughter]",
+   "label": "6:56"
+  },
+  {
+   "start": 418.56,
+   "dur": 9.68,
+   "text": "Anyways, that was the computations complexity of cheating on your significant other. How to cheat effectively? I can't tell you, but I am single now, so feel free to hit on me.",
+   "label": "6:58"
+  },
+  {
+   "start": 428.24,
+   "dur": 6.799,
+   "text": "Any questions? What questions do we have? Oh yes.",
+   "label": "7:08"
+  },
+  {
+   "start": 435.039,
+   "dur": 17.521,
+   "text": "Uh for your word, do you use model uh can you expand this by using model logic on how uh scrip timelines work?",
+   "label": "7:15"
+  },
+  {
+   "start": 452.56,
+   "dur": 2.015,
+   "text": "Oh, so you're a virgin. Okay, got it.",
+   "label": "7:32"
+  },
+  {
+   "start": 454.575,
+   "dur": 1.744,
+   "text": "[laughter]",
+   "label": "7:34"
+  },
+  {
+   "start": 456.319,
+   "dur": 8.081,
+   "text": "Any other questions? Yes.",
+   "label": "7:36"
+  },
+  {
+   "start": 464.4,
+   "dur": 11.519,
+   "text": "The many worlds interpretation in terms of quantum computation. No. Uh I'm going to use that in my next relationship. Was there a question here?",
+   "label": "7:44"
+  },
+  {
+   "start": 475.919,
+   "dur": 8.56,
+   "text": "How quantum computers can solve this faster? I'm not sure. I'll try it next time in the back.",
+   "label": "7:55"
+  },
+  {
+   "start": 484.479,
+   "dur": 5.201,
+   "text": "Pardon? Yes. Oh, an optimization by cutting out chocked partners.",
+   "label": "8:04"
+  },
+  {
+   "start": 489.68,
+   "dur": 8.079,
+   "text": "I don't know. There's I do have a favorite, but I don't want You're gay and poly. Uh why should you care about this? Uh if you're gay and poly, don't",
+   "label": "8:09"
+  },
+  {
+   "start": 497.759,
+   "dur": 3.44,
+   "text": "care about this. Our assumptions was that you're straight and monogous.",
+   "label": "8:17"
+  },
+  {
+   "start": 501.199,
+   "dur": 3.361,
+   "text": "Yes. If you're single now, what do you do later?",
+   "label": "8:21"
+  },
+  {
+   "start": 504.56,
+   "dur": 9.359,
+   "text": "If I'm single now, I don't know if you want to get this. Talk to me after the presentation.",
+   "label": "8:24"
+  },
+  {
+   "start": 513.919,
+   "dur": 3.761,
+   "text": "Any other questions? Yes. How can we turn this into an AI startup?",
+   "label": "8:33"
+  },
+  {
+   "start": 517.68,
+   "dur": 4.239,
+   "text": "How can we turn how can we turn this into an AI startup?",
+   "label": "8:37"
+  },
+  {
+   "start": 521.919,
+   "dur": 8.721,
+   "text": "I visited San Francisco. There was no there were no women there, but in New York there's a lot. So maybe we can make a something quantum exchange.",
+   "label": "8:41"
+  },
+  {
+   "start": 530.64,
+   "dur": 1.04,
+   "text": "Ashley Madison.",
+   "label": "8:50"
+  },
+  {
+   "start": 531.68,
+   "dur": 7.76,
+   "text": "Ashley Madison. Oh, yeah. I got banned off of that. Actually, I'm banned off of every dating app. Yes.",
+   "label": "8:51"
+  },
+  {
+   "start": 539.44,
+   "dur": 5.04,
+   "text": "How do we factor this into a long distance relationship between two models?",
+   "label": "8:59"
+  },
+  {
+   "start": 544.48,
+   "dur": 9.656,
+   "text": "How do we [laughter] How do we factor this in? Oh, okay. I think that's all the time we have for now. Thank you so much.",
+   "label": "9:04"
+  },
+  {
+   "start": 554.136,
+   "dur": null,
+   "text": "[applause]",
+   "label": "9:14"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-20T01:36:32+00:00"
+}
