@@ -1,0 +1,3885 @@
+{
+ "id": "uaxnFUSsA2E",
+ "title": "Human-Machine Relationships: 19th Century Psychology Labs with Julian Chehirian and Henry Kramer",
+ "channel": "Strother School of Radical Attention",
+ "published": "20260630",
+ "description": "Speculative psychotechnics and the laboratory study of attention\n\nIn this installment, SoRA academic dean Henry R. Kramer sits down with Julian Chehirian to chat about his upcoming seminar, SPECULATIVE PSYCHOTECHNICS.\n\nOver the last century, human attention has been re-defined as the ability to sit still, monitor screens, and select for a task. How did this transformation develop in laboratories, and how are attention activists today breaking open the frame? Speculative psychotechnics traces the entanglement of lab and art practices from the late nineteenth century to the present, through test subjects, apparatuses, experimental choreographies, reenactment, and the aesthetics of objectivity. At Julian’s upcoming seminar at SoRA, students will make and think about and reimagine human-machine relationships — their histories, critiques, and afterlives in art.\n\nStarting June 20th, 2026 artist/researcher Julian Chehirian started teaching SPECULATIVE PSYCHOTECHNICS, a studio seminar on the historical study of human attention. Part history of science class, part arts residency, this is a deep dive into the way our attention has been defined and measured — and what has been left out of the picture.\n\nThis is a small capacity course that will meet on six consecutive Saturdays (excluding 4th of July), at both @schoolofattention’s Sanctuary Gallery and a studio space at @PioneerWorks.\n\nJulian Chehirian is a multimedia artist and historian of science and technology. His collaborative installation The Neighbours, on Bulgaria’s Soviet-era labor camps, represented Bulgaria at the 2024 Venice Biennale.\n\nHe is currently a Visual Arts Resident at Pioneer Works, where he is rebuilding late-nineteenth-century scientific instruments to investigate the laboratory origins of psychotechnics. His dissertation (Princeton University, 2026) traces the rise of art therapy and occupational therapy as twentieth-century practices of attentional retraining, on both sides of the Cold War divide #science #pychology #learning #history",
+ "chapters": [],
+ "duration": 3582,
+ "category": "Nonprofits & Activism",
+ "storyboard_spec": "https://i.ytimg.com/sb/uaxnFUSsA2E/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi86ZDSBg==|48#27#100#10#10#0#default#rs$AOn4CLA2DrCun6GRwA-J7-sc36j8_t6IFA|80#45#360#10#10#10000#M$M#rs$AOn4CLChaDhC7InT0KrhTpIUF4ZeYU5SWw|160#90#360#5#5#10000#M$M#rs$AOn4CLCvfUArtsMx_7CtMs37Uaxe_rH0gw|320#180#360#3#3#10000#M$M#rs$AOn4CLCVREo9kyWjJMLy1QOEoRyN_0HuKg",
+ "segments": [
+  {
+   "start": 1.04,
+   "dur": 8.72,
+   "text": "Hello and welcome to office hours. These are conversations with members of our team, our faculty, and our community about attention, the attention crisis, and the unique ecologies of attention",
+   "label": "0:01"
+  },
+  {
+   "start": 9.76,
+   "dur": 8.0,
+   "text": "that we are each growing in our own work. I'm Henry Kramer. I'm the academic dean here at the Strer School of Radical Attention. And I have with me here",
+   "label": "0:09"
+  },
+  {
+   "start": 17.76,
+   "dur": 10.16,
+   "text": "Julian Chihiran, who is going to teach a sixeek studio seminar with us starting next Saturday, June 20th. Uh Julian, welcome and thank you for being here.",
+   "label": "0:17"
+  },
+  {
+   "start": 27.92,
+   "dur": 7.84,
+   "text": "And before I ask you to introduce yourself, what are you experiencing right now?",
+   "label": "0:27"
+  },
+  {
+   "start": 35.76,
+   "dur": 10.72,
+   "text": "Well, I've been taught to go about answering that kind of question in a very specific way.",
+   "label": "0:35"
+  },
+  {
+   "start": 46.48,
+   "dur": 8.719,
+   "text": "So, at the moment, I am hearing",
+   "label": "0:46"
+  },
+  {
+   "start": 55.199,
+   "dur": 8.801,
+   "text": "something. I'm I'm really divided between places. I'm here, but I'm also somewhere else with you. I can hear",
+   "label": "0:55"
+  },
+  {
+   "start": 64.0,
+   "dur": 3.52,
+   "text": "faintly the sound of your air conditioner.",
+   "label": "1:04"
+  },
+  {
+   "start": 67.52,
+   "dur": 6.08,
+   "text": "But I can also hear faintly the sound of a dog barking the floor below me.",
+   "label": "1:07"
+  },
+  {
+   "start": 73.6,
+   "dur": 7.28,
+   "text": "And I can hear the resonance of my own voice",
+   "label": "1:13"
+  },
+  {
+   "start": 80.88,
+   "dur": 8.559,
+   "text": "in this room as I'm sitting in this reconstruction of a late 19th century",
+   "label": "1:20"
+  },
+  {
+   "start": 89.439,
+   "dur": 7.441,
+   "text": "acoustic perimeter or sound cage that was developed",
+   "label": "1:29"
+  },
+  {
+   "start": 96.88,
+   "dur": 5.52,
+   "text": "to systematically divorce individuals.",
+   "label": "1:36"
+  },
+  {
+   "start": 102.4,
+   "dur": 8.88,
+   "text": "from their phenomenological enshment in the world",
+   "label": "1:42"
+  },
+  {
+   "start": 111.28,
+   "dur": 8.0,
+   "text": "and to place them at the center of a coordinate system",
+   "label": "1:51"
+  },
+  {
+   "start": 119.28,
+   "dur": 13.52,
+   "text": "in which it would become possible to measure sound acoustic attention in isolation.",
+   "label": "1:59"
+  },
+  {
+   "start": 132.8,
+   "dur": 6.799,
+   "text": "And I guess I'm feeling at the moment the strange",
+   "label": "2:12"
+  },
+  {
+   "start": 139.599,
+   "dur": 11.052,
+   "text": "separatism of being with you, but also being without you, Henry.",
+   "label": "2:19"
+  },
+  {
+   "start": 150.651,
+   "dur": 1.269,
+   "text": "[laughter]",
+   "label": "2:30"
+  },
+  {
+   "start": 151.92,
+   "dur": 3.971,
+   "text": "I'm tempted to let that silence hang and leave you wondering if I was still here.",
+   "label": "2:31"
+  },
+  {
+   "start": 155.891,
+   "dur": 2.109,
+   "text": "[laughter]",
+   "label": "2:35"
+  },
+  {
+   "start": 158.0,
+   "dur": 6.48,
+   "text": "And just to clarify for anybody watching this, um I am not holding Julian hostage",
+   "label": "2:38"
+  },
+  {
+   "start": 164.48,
+   "dur": 7.52,
+   "text": "in this strange uh mechanism, um this is a device that Julian has built in his residency at Pioneer Works that we'll",
+   "label": "2:44"
+  },
+  {
+   "start": 172.0,
+   "dur": 9.12,
+   "text": "get into and it's very relevant to the course he's going to be teaching um and to the history of the study of attention uh as has already been alluded to. Um",
+   "label": "2:52"
+  },
+  {
+   "start": 181.12,
+   "dur": 5.36,
+   "text": "but Julian, before we get into that, um who are you? Who am I speaking with?",
+   "label": "3:01"
+  },
+  {
+   "start": 186.48,
+   "dur": 7.6,
+   "text": "What what is your background? How did Yeah. How did you come to to this topic and subject?",
+   "label": "3:06"
+  },
+  {
+   "start": 194.08,
+   "dur": 9.12,
+   "text": "Henry, I'm a pure information processing machine. I'm I'm a model. I'm just a model. I'm an I'm a sensory model. And",
+   "label": "3:14"
+  },
+  {
+   "start": 203.2,
+   "dur": 7.36,
+   "text": "my hearing, my vision, my taste, it's just standard issue. And it's not really",
+   "label": "3:23"
+  },
+  {
+   "start": 210.56,
+   "dur": 6.399,
+   "text": "any different from any other person out there. Or at least that's what these psychologists are telling me.",
+   "label": "3:30"
+  },
+  {
+   "start": 216.959,
+   "dur": 6.801,
+   "text": "That's what these psychologists here in the 1890s are are are are constantly telling me. And whenever I tell them,",
+   "label": "3:36"
+  },
+  {
+   "start": 223.76,
+   "dur": 7.119,
+   "text": "well, you know, I'm a person. I'm I'm I'm from New York City originally. I um",
+   "label": "3:43"
+  },
+  {
+   "start": 230.879,
+   "dur": 6.801,
+   "text": "I'm an artist. I work with installation and multimedia and archives and",
+   "label": "3:50"
+  },
+  {
+   "start": 237.68,
+   "dur": 13.36,
+   "text": "ethnography. I'm also a historian of science. uh I who recently finished a dissertation on the history of psychotherapy, attention and psychiatry.",
+   "label": "3:57"
+  },
+  {
+   "start": 251.04,
+   "dur": 7.68,
+   "text": "I they're like we don't care just report on the pure sensation. We don't want to hear your stories.",
+   "label": "4:11"
+  },
+  {
+   "start": 258.72,
+   "dur": 8.96,
+   "text": "So it's it's it's difficult because I do feel like I am a person but at the same time I am participating in these late",
+   "label": "4:18"
+  },
+  {
+   "start": 267.68,
+   "dur": 10.32,
+   "text": "19th century psychotnical experiments that want to turn me into a data set.",
+   "label": "4:27"
+  },
+  {
+   "start": 278.0,
+   "dur": 7.6,
+   "text": "So speak a little more about how this device is turning you into a data set.",
+   "label": "4:38"
+  },
+  {
+   "start": 285.6,
+   "dur": 6.96,
+   "text": "You mentioned being at the center of coordinates being turned into or reduced to just the number, just the s just the",
+   "label": "4:45"
+  },
+  {
+   "start": 292.56,
+   "dur": 8.88,
+   "text": "sensory input, just the information. Um, how is this all working? How is this used in the laboratory or or to the the",
+   "label": "4:52"
+  },
+  {
+   "start": 301.44,
+   "dur": 4.72,
+   "text": "Julian who is in 1890 right now? How is this being used on you?",
+   "label": "5:01"
+  },
+  {
+   "start": 306.16,
+   "dur": 8.8,
+   "text": "Yeah. So, there there are two there are two competing spaces in which this thing was utilized. Is it okay if I take off",
+   "label": "5:06"
+  },
+  {
+   "start": 314.96,
+   "dur": 8.56,
+   "text": "my [laughter] because I think I if I stay in here, I'm bound to the rules of reporting your sensation.",
+   "label": "5:14"
+  },
+  {
+   "start": 323.52,
+   "dur": 6.64,
+   "text": "You asking me if it's all right if you do it just supports this idea that I'm keeping [laughter] you",
+   "label": "5:23"
+  },
+  {
+   "start": 330.16,
+   "dur": 7.599,
+   "text": "in this uh actually the the strap on this slipped underneath my h underneath",
+   "label": "5:30"
+  },
+  {
+   "start": 337.759,
+   "dur": 6.961,
+   "text": "my hat and now I I'm just I'm here. I'm in this wait okay I just I need to tell",
+   "label": "5:37"
+  },
+  {
+   "start": 344.72,
+   "dur": 7.12,
+   "text": "you all so this just arrived today and I'm experiencing at the moment after",
+   "label": "5:44"
+  },
+  {
+   "start": 351.84,
+   "dur": 7.6,
+   "text": "working on this and I'll tell you a bit more about the story of how this came to be as soon as I get out of the",
+   "label": "5:51"
+  },
+  {
+   "start": 359.44,
+   "dur": 8.8,
+   "text": "the psychophysical matrix here because again this is a very particular way of being in the world uh there are silicone",
+   "label": "5:59"
+  },
+  {
+   "start": 368.24,
+   "dur": 10.64,
+   "text": "cups on my eyes and so there's no light so It really is like a a sensory deprivation situation, but okay, I just found the strap.",
+   "label": "6:08"
+  },
+  {
+   "start": 378.88,
+   "dur": 5.28,
+   "text": "Oh my goodness. [laughter] Wow. Welcome back.",
+   "label": "6:18"
+  },
+  {
+   "start": 384.16,
+   "dur": 4.259,
+   "text": "Thank you to 2026. Sorry. Sorry that it's 2026.",
+   "label": "6:24"
+  },
+  {
+   "start": 388.419,
+   "dur": 1.181,
+   "text": "[laughter]",
+   "label": "6:28"
+  },
+  {
+   "start": 389.6,
+   "dur": 3.52,
+   "text": "I [clears throat] want to go back. Put me back.",
+   "label": "6:29"
+  },
+  {
+   "start": 393.12,
+   "dur": 6.4,
+   "text": "Okay. Um, so what happened here?",
+   "label": "6:33"
+  },
+  {
+   "start": 399.52,
+   "dur": 9.119,
+   "text": "I found this archival photograph that I want to show you real quick. I want to show everyone who's on this",
+   "label": "6:39"
+  },
+  {
+   "start": 408.639,
+   "dur": 8.4,
+   "text": "this experience right now. Um, okay.",
+   "label": "6:48"
+  },
+  {
+   "start": 417.039,
+   "dur": 10.401,
+   "text": "Here we are. That's you. That's me right here in a previous incarnation. And these are my colleagues.",
+   "label": "6:57"
+  },
+  {
+   "start": 427.44,
+   "dur": 7.36,
+   "text": "One, two, three. There might be a fourth lurking back there. And this is the sound cage uh at Hugo Monsterberg's",
+   "label": "7:07"
+  },
+  {
+   "start": 434.8,
+   "dur": 9.679,
+   "text": "laboratory in 1892 at the center of a set of experiments on sound localization.",
+   "label": "7:14"
+  },
+  {
+   "start": 444.479,
+   "dur": 7.44,
+   "text": "And they were testing in particular how one's",
+   "label": "7:24"
+  },
+  {
+   "start": 451.919,
+   "dur": 10.56,
+   "text": "degree of dizziness affects one's ability to correctly identify where a sound is coming from in this apparatus.",
+   "label": "7:31"
+  },
+  {
+   "start": 462.479,
+   "dur": 7.041,
+   "text": "And so I saw this in the archives, realized that it was at the epicenter",
+   "label": "7:42"
+  },
+  {
+   "start": 469.52,
+   "dur": 10.399,
+   "text": "and in a certain sense at the at watershed moment of the formation of the psychological laboratory.",
+   "label": "7:49"
+  },
+  {
+   "start": 479.919,
+   "dur": 8.0,
+   "text": "And I showed the photograph to Graham Bernett, who is my collaborator at this",
+   "label": "7:59"
+  },
+  {
+   "start": 487.919,
+   "dur": 6.081,
+   "text": "residency here at Pioneer Works in the studio, which is where we are at the moment.",
+   "label": "8:07"
+  },
+  {
+   "start": 494.0,
+   "dur": 6.72,
+   "text": "And Graham was like, \"Yeah, this is wild.\" And we discussed how it appeared",
+   "label": "8:14"
+  },
+  {
+   "start": 500.72,
+   "dur": 8.24,
+   "text": "almost like an orthopedic brace and h also in some sense like a womb in",
+   "label": "8:20"
+  },
+  {
+   "start": 508.96,
+   "dur": 9.84,
+   "text": "a scene that was also the the birth scene of attention as a category of cognition and",
+   "label": "8:28"
+  },
+  {
+   "start": 518.8,
+   "dur": 8.96,
+   "text": "consciousness that was increasingly detailed and systematized within LA what was called like the brass instrument.",
+   "label": "8:38"
+  },
+  {
+   "start": 527.76,
+   "dur": 4.88,
+   "text": "strument laboratory by some historians of psychology.",
+   "label": "8:47"
+  },
+  {
+   "start": 532.64,
+   "dur": 7.36,
+   "text": "And the next person that I spoke to about it",
+   "label": "8:52"
+  },
+  {
+   "start": 540.0,
+   "dur": 9.6,
+   "text": "was probably Jason Wrestler, who's an artist and a mount maker in Philadelphia. And he is",
+   "label": "9:00"
+  },
+  {
+   "start": 549.6,
+   "dur": 9.6,
+   "text": "the person who is most responsible for the birthing of this actual build.",
+   "label": "9:09"
+  },
+  {
+   "start": 559.2,
+   "dur": 7.84,
+   "text": "I hesitate to say replica because in many senses this is more sophisticated and in a certain sense more technical",
+   "label": "9:19"
+  },
+  {
+   "start": 567.04,
+   "dur": 6.96,
+   "text": "than the original and you don't get that too frequently, right? Because we wanted for this thing to be self-standing.",
+   "label": "9:27"
+  },
+  {
+   "start": 574.0,
+   "dur": 8.72,
+   "text": "Um, and so here we are. And this is also going to be an important phenographic",
+   "label": "9:34"
+  },
+  {
+   "start": 582.72,
+   "dur": 8.799,
+   "text": "zone for this seminar that I am so excited to be teaching here at the Stellar School of Radical Attention this",
+   "label": "9:42"
+  },
+  {
+   "start": 591.519,
+   "dur": 8.0,
+   "text": "summer between the sanctuary and here at Pioneer Works, an incredible arts organization in Red Hook that puts on",
+   "label": "9:51"
+  },
+  {
+   "start": 599.519,
+   "dur": 6.32,
+   "text": "some of just the most boundary exploring programming and",
+   "label": "9:59"
+  },
+  {
+   "start": 605.839,
+   "dur": 7.041,
+   "text": "exhibition work um in the city. And so it's it's a really exciting scenario.",
+   "label": "10:05"
+  },
+  {
+   "start": 612.88,
+   "dur": 8.16,
+   "text": "And I'd love to say maybe in a in a bit kind of what the course will be, but yeah, I'm curious to hear where you're at right now.",
+   "label": "10:12"
+  },
+  {
+   "start": 621.04,
+   "dur": 10.96,
+   "text": "Yeah, I think that would be great to go into like what's what your plan is for the course. I want to contextualize this conversation around attention a little bit and like why it why it might matter.",
+   "label": "10:21"
+  },
+  {
+   "start": 632.0,
+   "dur": 6.56,
+   "text": "Um, and also hear your thoughts on why it matters to look at this, as you say, like the birthplace of attention as a",
+   "label": "10:32"
+  },
+  {
+   "start": 638.56,
+   "dur": 7.279,
+   "text": "cognitive function. Um, at Sora, we're always talking about how the attention crisis isn't just that our attention",
+   "label": "10:38"
+  },
+  {
+   "start": 645.839,
+   "dur": 6.881,
+   "text": "span and our focus is being um hijacked or or or chipped away at or reduced by",
+   "label": "10:45"
+  },
+  {
+   "start": 652.72,
+   "dur": 8.0,
+   "text": "big tech, but that the idea itself that attention is just a span or just a focus, that it's something that can be",
+   "label": "10:52"
+  },
+  {
+   "start": 660.72,
+   "dur": 8.32,
+   "text": "turned into a number. that that itself comes out of a very limited idea of what attention could be as all of the human",
+   "label": "11:00"
+  },
+  {
+   "start": 669.04,
+   "dur": 4.56,
+   "text": "possibilities of our minds and senses engaging in conversation with the world.",
+   "label": "11:09"
+  },
+  {
+   "start": 673.6,
+   "dur": 8.16,
+   "text": "Um, like you said at the beginning when you were in that machine and you were when I when I asked you who you are and you said I am, you know, I I think I'm a",
+   "label": "11:13"
+  },
+  {
+   "start": 681.76,
+   "dur": 7.519,
+   "text": "person, but I I I am told that I am just information. Like that's that's really the the kind of critical",
+   "label": "11:21"
+  },
+  {
+   "start": 689.279,
+   "dur": 8.401,
+   "text": "edge, right? Is like this is attention just what it is you're focusing on and and what information you're taking in or",
+   "label": "11:29"
+  },
+  {
+   "start": 697.68,
+   "dur": 8.0,
+   "text": "is it the entire qualitative dimension of human experience? Um, and so, uh, what feels so important about you",
+   "label": "11:37"
+  },
+  {
+   "start": 705.68,
+   "dur": 8.0,
+   "text": "teaching this course and addressing this topic is that we can really go into the the scientific history of how it became",
+   "label": "11:45"
+  },
+  {
+   "start": 713.68,
+   "dur": 7.279,
+   "text": "the case that we think of attention as a span or as a limited like amount of",
+   "label": "11:53"
+  },
+  {
+   "start": 720.959,
+   "dur": 7.921,
+   "text": "something that we can have an amount of attention that you can have a deficit of attention. Like this is a very specific way of thinking about what attention is",
+   "label": "12:00"
+  },
+  {
+   "start": 728.88,
+   "dur": 7.84,
+   "text": "when really our attention is well we at Sora we talk about ecologies of attention that attention is is so is there is many kinds of",
+   "label": "12:08"
+  },
+  {
+   "start": 736.72,
+   "dur": 7.359,
+   "text": "attentions as there are things to pay attention to. So really broadening and widening and deepening that definition and you're looking at like one of the",
+   "label": "12:16"
+  },
+  {
+   "start": 744.079,
+   "dur": 7.521,
+   "text": "lines in your seminar description is um like the laboratory study of attention and also what escaped the laboratory.",
+   "label": "12:24"
+  },
+  {
+   "start": 751.6,
+   "dur": 8.239,
+   "text": "Um, so yeah, just on this like what what do you see as so important in looking at this scientific history and looking at this moment when attention became",
+   "label": "12:31"
+  },
+  {
+   "start": 759.839,
+   "dur": 7.921,
+   "text": "defined as just a uh a number, an amount of something?",
+   "label": "12:39"
+  },
+  {
+   "start": 767.76,
+   "dur": 8.72,
+   "text": "One of the things that we're going to be thinking about in the seminar is we're going to be immersing ourselves in",
+   "label": "12:47"
+  },
+  {
+   "start": 776.48,
+   "dur": 9.28,
+   "text": "the primary sources from the late 19th century in which this not yet existing thing phenomenon the",
+   "label": "12:56"
+  },
+  {
+   "start": 785.76,
+   "dur": 8.319,
+   "text": "psych the psych lab becomes a",
+   "label": "13:05"
+  },
+  {
+   "start": 794.079,
+   "dur": 10.081,
+   "text": "controlled environment for The investigation of human intentional, perceptual and cognitive phenomena.",
+   "label": "13:14"
+  },
+  {
+   "start": 804.16,
+   "dur": 8.72,
+   "text": "There is this implicit arc that we get",
+   "label": "13:24"
+  },
+  {
+   "start": 812.88,
+   "dur": 6.959,
+   "text": "through which we arrive at the laboratory that we're living in in 2026",
+   "label": "13:32"
+  },
+  {
+   "start": 819.839,
+   "dur": 8.24,
+   "text": "where systems for perceptual stimulation, data",
+   "label": "13:39"
+  },
+  {
+   "start": 828.079,
+   "dur": 4.481,
+   "text": "gathering, and AV testing are living in our pockets.",
+   "label": "13:48"
+  },
+  {
+   "start": 832.56,
+   "dur": 5.839,
+   "text": "and are basically prosthetics of ours.",
+   "label": "13:52"
+  },
+  {
+   "start": 838.399,
+   "dur": 7.041,
+   "text": "And so returning to the",
+   "label": "13:58"
+  },
+  {
+   "start": 845.44,
+   "dur": 9.28,
+   "text": "water, returning in a certain sense to the estuary from which the generalization",
+   "label": "14:05"
+  },
+  {
+   "start": 854.72,
+   "dur": 8.4,
+   "text": "of human subjectivity emerges, I think is going to be really fruitful. And if we look close enough, we actually can begin to see how it",
+   "label": "14:14"
+  },
+  {
+   "start": 863.12,
+   "dur": 7.519,
+   "text": "wasn't always obvious that it w that this field of psychology, the science of the human or the human sciences more",
+   "label": "14:23"
+  },
+  {
+   "start": 870.639,
+   "dur": 8.32,
+   "text": "generally, it wasn't always the case that they were going to develop in the particular way in which they did. For example, this particular sound cage was,",
+   "label": "14:30"
+  },
+  {
+   "start": 878.959,
+   "dur": 8.0,
+   "text": "we believe, first developed as a prototype by the German American psychologist Hugo Monsterberg.",
+   "label": "14:38"
+  },
+  {
+   "start": 886.959,
+   "dur": 14.961,
+   "text": "It was refined and popularized by Edward B. Tikner who also from whom we get the term intensity.",
+   "label": "14:46"
+  },
+  {
+   "start": 901.92,
+   "dur": 7.279,
+   "text": "And between those two, we actually have two competing laboratories at Cornell",
+   "label": "15:01"
+  },
+  {
+   "start": 909.199,
+   "dur": 8.401,
+   "text": "University where where Tickner is based and at Harvard University where William James",
+   "label": "15:09"
+  },
+  {
+   "start": 917.6,
+   "dur": 8.08,
+   "text": "who is basically bored by the drudgery and systematic empirical pursuit of data through the",
+   "label": "15:17"
+  },
+  {
+   "start": 925.68,
+   "dur": 11.04,
+   "text": "human. basically recruits Hugo Munberg from Germany, Prussia at the time to",
+   "label": "15:25"
+  },
+  {
+   "start": 936.72,
+   "dur": 6.88,
+   "text": "essentially to come and run the laboratory at Harvard University. Hugo Munberg is interested",
+   "label": "15:36"
+  },
+  {
+   "start": 943.6,
+   "dur": 7.919,
+   "text": "in the laboratory as a space to develop knowledge about the world outside of the walls of the laboratory.",
+   "label": "15:43"
+  },
+  {
+   "start": 951.519,
+   "dur": 7.12,
+   "text": "In other words, he's thought of as one of the one of the founders of applied psychology.",
+   "label": "15:51"
+  },
+  {
+   "start": 958.639,
+   "dur": 11.12,
+   "text": "Tickner, on the other hand, was deeply committed to this academic psychology, this world of academic psychology that was rather inward-facing.",
+   "label": "15:58"
+  },
+  {
+   "start": 969.759,
+   "dur": 8.561,
+   "text": "He follows this program of introspectionism that he picks up from his mentor for from Wilhham Vunt. This",
+   "label": "16:09"
+  },
+  {
+   "start": 978.32,
+   "dur": 6.8,
+   "text": "idea that you could systematically examine your own experience and perception as a means of giving an",
+   "label": "16:18"
+  },
+  {
+   "start": 985.12,
+   "dur": 5.92,
+   "text": "account of the operations of the human mind.",
+   "label": "16:25"
+  },
+  {
+   "start": 991.04,
+   "dur": 8.96,
+   "text": "Monsterberg is interested less so in the ideal trained test subject that Tickner",
+   "label": "16:31"
+  },
+  {
+   "start": 1000.0,
+   "dur": 11.44,
+   "text": "is obsessed with. And I'll just say that for Tickner, somebody who is really good at being a subject without being a subjectivity was his ideal.",
+   "label": "16:40"
+  },
+  {
+   "start": 1011.44,
+   "dur": 8.88,
+   "text": "Somebody who is disciplined, discerning, and judicious about what to report when they are asked",
+   "label": "16:51"
+  },
+  {
+   "start": 1020.32,
+   "dur": 8.239,
+   "text": "what they're experiencing. Not in, as he would put it, picturesque language. not in the kind of like know-it-all. Oh,",
+   "label": "17:00"
+  },
+  {
+   "start": 1028.559,
+   "dur": 7.28,
+   "text": "well, it's just the nerves of the ear being excited by the vibrations and this telephone receiver you have here. No,",
+   "label": "17:08"
+  },
+  {
+   "start": 1035.839,
+   "dur": 8.24,
+   "text": "Tickner was disinterested in in anatomy, physiology, and philosophy of mind. He wanted to develop a pure science, a",
+   "label": "17:15"
+  },
+  {
+   "start": 1044.079,
+   "dur": 7.84,
+   "text": "basically a phenomenology based on introspection, which was different from how we think of introspection these days.",
+   "label": "17:24"
+  },
+  {
+   "start": 1051.919,
+   "dur": 6.961,
+   "text": "less about sitting looking through the window and just meditating on kind of",
+   "label": "17:31"
+  },
+  {
+   "start": 1058.88,
+   "dur": 7.12,
+   "text": "how you got here and what's coming up for you right now. Introspectionism was this kind of rigorous discipline of",
+   "label": "17:38"
+  },
+  {
+   "start": 1066.0,
+   "dur": 8.48,
+   "text": "reportage of pure sensation against perception as the kind of the stories we tell about what we're experiencing. But",
+   "label": "17:46"
+  },
+  {
+   "start": 1074.48,
+   "dur": 7.28,
+   "text": "Monsterver is someone who is increasingly recruiting the employees of a tobacco company or a",
+   "label": "17:54"
+  },
+  {
+   "start": 1081.76,
+   "dur": 9.279,
+   "text": "railroad company in order to solve industrial issues leading like such as workplace accidents",
+   "label": "18:01"
+  },
+  {
+   "start": 1091.039,
+   "dur": 8.721,
+   "text": "and that the way in which that the laboratory explodes outside of the walls is also in an important sense what attensity is exploring. And so I think",
+   "label": "18:11"
+  },
+  {
+   "start": 1099.76,
+   "dur": 8.72,
+   "text": "over the course of this seminar, we're going to be going back and forth between assembling around primary and secondary",
+   "label": "18:19"
+  },
+  {
+   "start": 1108.48,
+   "dur": 7.84,
+   "text": "texts and then actually working here at Pioneer Works in the studio, recreating the experimental choreographies from",
+   "label": "18:28"
+  },
+  {
+   "start": 1116.32,
+   "dur": 9.76,
+   "text": "Monstraberg and Tikner, these two competing psychologists that had very different ideas about what the point was of examining the human mind.",
+   "label": "18:36"
+  },
+  {
+   "start": 1126.08,
+   "dur": 8.08,
+   "text": "This is fascinating. Yeah, I mean I I the the kind of the pitching of Monsterberg and Tickner as these like um",
+   "label": "18:46"
+  },
+  {
+   "start": 1134.16,
+   "dur": 7.44,
+   "text": "I guess like a kind of protobehaviorism on Monsterberg's side perhaps and then Tekkner being the the continentalist",
+   "label": "18:54"
+  },
+  {
+   "start": 1141.6,
+   "dur": 5.84,
+   "text": "that like falls out of I mean well it's rigorous though, right? I mean it's it's introspective. It's rigor it's rigorous.",
+   "label": "19:01"
+  },
+  {
+   "start": 1147.44,
+   "dur": 8.479,
+   "text": "Um it feels like um Monsterberg's ideal uh or Munberg has",
+   "label": "19:07"
+  },
+  {
+   "start": 1155.919,
+   "dur": 8.801,
+   "text": "shaped a lot of psychology I by that if from as an outgrowth of that or or maybe not him specifically but just I imagine",
+   "label": "19:15"
+  },
+  {
+   "start": 1164.72,
+   "dur": 8.88,
+   "text": "that lineage that way of thinking um because I think about how often you get at the doctor's office like you know circle from 1 to five how depressed you",
+   "label": "19:24"
+  },
+  {
+   "start": 1173.6,
+   "dur": 8.88,
+   "text": "are or a circle from or or you know like where are you on a pain scale of of 1 to 10, like the least poetic language possible. How do you quantify your",
+   "label": "19:33"
+  },
+  {
+   "start": 1182.48,
+   "dur": 6.559,
+   "text": "experience that it can be effectively used by someone who doesn't know you as a person and doesn't and can't attend to",
+   "label": "19:42"
+  },
+  {
+   "start": 1189.039,
+   "dur": 9.441,
+   "text": "you at all in an intuitive or um holistic way, but needs data and information about some some thing in you",
+   "label": "19:49"
+  },
+  {
+   "start": 1198.48,
+   "dur": 8.88,
+   "text": "that they're going to just sort of put through a system to then uh again like minimize workplace accidents, right? are these sort of largecale effective",
+   "label": "19:58"
+  },
+  {
+   "start": 1207.36,
+   "dur": 8.559,
+   "text": "projects which do seem um at least at least occasionally important and and and necessary as a you know to to keep a",
+   "label": "20:07"
+  },
+  {
+   "start": 1215.919,
+   "dur": 6.161,
+   "text": "society running but seem to come at a cost of of valuing that in inner",
+   "label": "20:15"
+  },
+  {
+   "start": 1222.08,
+   "dur": 7.76,
+   "text": "experience. Um, and yeah, I what I'm curious and I mean you and I have spoken about this a little",
+   "label": "20:22"
+  },
+  {
+   "start": 1229.84,
+   "dur": 9.36,
+   "text": "bit. Um, and I was so fascinated by this like uh by the way that you you once described the route that psychology",
+   "label": "20:29"
+  },
+  {
+   "start": 1239.2,
+   "dur": 8.8,
+   "text": "could have taken if it followed Tickner instead of Munberg. um or or maybe that's not quite the right way to frame",
+   "label": "20:39"
+  },
+  {
+   "start": 1248.0,
+   "dur": 8.32,
+   "text": "it, but if it had gone in this direction of of really taking seriously that inner world um the sensations, the the",
+   "label": "20:48"
+  },
+  {
+   "start": 1256.32,
+   "dur": 6.479,
+   "text": "reportage of internal experience um uh and so I' yeah, I'd be curious to",
+   "label": "20:56"
+  },
+  {
+   "start": 1262.799,
+   "dur": 8.561,
+   "text": "hear I guess your thoughts on how Monsterberg and Tickner have both shaped how we think about the mind today and",
+   "label": "21:02"
+  },
+  {
+   "start": 1271.36,
+   "dur": 10.319,
+   "text": "how we think about attention today. And also like yeah like what the alternatives could have been like where could we be um if if it had gone just a",
+   "label": "21:11"
+  },
+  {
+   "start": 1281.679,
+   "dur": 8.721,
+   "text": "slightly different way um you know this attention's version of the Tesla versus Edison kind of thing maybe that's that's so interesting to put it",
+   "label": "21:21"
+  },
+  {
+   "start": 1290.4,
+   "dur": 7.2,
+   "text": "that way I want to show you these two books as a way of kind of getting into this question first a primer of",
+   "label": "21:30"
+  },
+  {
+   "start": 1297.6,
+   "dur": 7.52,
+   "text": "psychology by Edward Bickner which was owned in this case by Stella",
+   "label": "21:37"
+  },
+  {
+   "start": 1305.12,
+   "dur": 8.32,
+   "text": "Sufinski it seemed and we can really wonder who Stella Sufinsky was maybe a psychologist. So",
+   "label": "21:45"
+  },
+  {
+   "start": 1313.44,
+   "dur": 11.84,
+   "text": "this is 1904 a primer of psychology and I want to bring you in for a moment into the mortuary of attention.",
+   "label": "21:53"
+  },
+  {
+   "start": 1325.28,
+   "dur": 6.72,
+   "text": "This is in section emotion. This is in a section that's called emotion",
+   "label": "22:05"
+  },
+  {
+   "start": 1332.0,
+   "dur": 8.64,
+   "text": "questions. Okay. Yes. Feeling, emotion, and mood. Sensations blend together to form perceptions and ideas. Perceptions",
+   "label": "22:12"
+  },
+  {
+   "start": 1340.64,
+   "dur": 5.36,
+   "text": "and ideas unite in their turn to form still more complicated processes.",
+   "label": "22:20"
+  },
+  {
+   "start": 1346.0,
+   "dur": 8.72,
+   "text": "Assimilations held together by simultaneous association and trains of ideas held together by successive association.",
+   "label": "22:26"
+  },
+  {
+   "start": 1354.72,
+   "dur": 13.28,
+   "text": "And then there's an actual equation here. Perception or idea colon feeling equals assimilation colon emotion and then below it train of ideas colon mood.",
+   "label": "22:34"
+  },
+  {
+   "start": 1368.0,
+   "dur": 9.36,
+   "text": "So this might be backwards. I'm not sure if you can see it, but I want to bring you into a couple of pages here because it gets kind of weird.",
+   "label": "22:48"
+  },
+  {
+   "start": 1377.36,
+   "dur": 3.6,
+   "text": "So we have how emotions are formed.",
+   "label": "22:57"
+  },
+  {
+   "start": 1380.96,
+   "dur": 8.56,
+   "text": "And you can kind of imagine for a moment just the self-help 2026 version of this question",
+   "label": "23:00"
+  },
+  {
+   "start": 1389.52,
+   "dur": 7.6,
+   "text": "the kind of declarative conf the charisma of the self-help book as it tells you how your emotions are",
+   "label": "23:09"
+  },
+  {
+   "start": 1397.12,
+   "dur": 6.799,
+   "text": "formed in this case two things happen says Tickner one the situation or event",
+   "label": "23:17"
+  },
+  {
+   "start": 1403.919,
+   "dur": 8.721,
+   "text": "gives rise naturally to a perception and the perception is supplemented as perceptions usually are by ideas and",
+   "label": "23:23"
+  },
+  {
+   "start": 1412.64,
+   "dur": 7.6,
+   "text": "then Two, we have faced the situation by a bodily attitude. The bodily disturbances are running their course",
+   "label": "23:32"
+  },
+  {
+   "start": 1420.24,
+   "dur": 7.6,
+   "text": "and the original feeling strong in itself is reinforced by all manner of sensations from the internal organs.",
+   "label": "23:40"
+  },
+  {
+   "start": 1427.84,
+   "dur": 4.16,
+   "text": "Okay. All right. Then we have trunk and limbs.",
+   "label": "23:47"
+  },
+  {
+   "start": 1432.0,
+   "dur": 6.08,
+   "text": "But all of a sudden we have the bodily expression of emotion face.",
+   "label": "23:52"
+  },
+  {
+   "start": 1438.08,
+   "dur": 11.04,
+   "text": "But after all the principal sign of emotion is is the look of [clears throat] in man is the look of his face. Sometimes it is the eyes that show emotion. We open the eyes widely.",
+   "label": "23:58"
+  },
+  {
+   "start": 1449.12,
+   "dur": 8.48,
+   "text": "Example when we are surprised. Sometimes it is eyes and nostrils together. Think of the frown and the movement of the",
+   "label": "24:09"
+  },
+  {
+   "start": 1457.6,
+   "dur": 8.559,
+   "text": "nostrils in anger. Sometimes again it is the mouth. The injured one seems to be tasting something bitter. The",
+   "label": "24:17"
+  },
+  {
+   "start": 1466.159,
+   "dur": 6.961,
+   "text": "disappointed to be tasting something sour. The flattered to be tasting something sweet. How are we to account",
+   "label": "24:26"
+  },
+  {
+   "start": 1473.12,
+   "dur": 8.0,
+   "text": "for all these looks? And then the look of anger is finally described in King Henry V.",
+   "label": "24:33"
+  },
+  {
+   "start": 1481.12,
+   "dur": 2.559,
+   "text": "This is where we get to Shakespeare.",
+   "label": "24:41"
+  },
+  {
+   "start": 1483.679,
+   "dur": 9.281,
+   "text": "Then lend the eye a terrible aspect. Let it pry through the portage of the head like the brass cannon.",
+   "label": "24:43"
+  },
+  {
+   "start": 1492.96,
+   "dur": 6.719,
+   "text": "Let the brow overwhelm it as fearfully as doth a a gald rock. Overhang and",
+   "label": "24:52"
+  },
+  {
+   "start": 1499.679,
+   "dur": 9.281,
+   "text": "jutty his confounded base. Swilled with the wild and wasteful ocean. Now set the teeth and stretch the nostril wide. Hold",
+   "label": "24:59"
+  },
+  {
+   "start": 1508.96,
+   "dur": 9.199,
+   "text": "hard the breath and bend up every spirit to his full height. So from that I want to bring you into",
+   "label": "25:08"
+  },
+  {
+   "start": 1518.159,
+   "dur": 8.241,
+   "text": "something that feels like I'm the opposite polarity of that kind of sused with humanism moment at least for me",
+   "label": "25:18"
+  },
+  {
+   "start": 1526.4,
+   "dur": 3.042,
+   "text": "which is",
+   "label": "25:26"
+  },
+  {
+   "start": 1529.442,
+   "dur": 2.958,
+   "text": "[laughter]",
+   "label": "25:29"
+  },
+  {
+   "start": 1532.4,
+   "dur": 2.0,
+   "text": "it flipped.",
+   "label": "25:32"
+  },
+  {
+   "start": 1534.4,
+   "dur": 4.8,
+   "text": "Um it might be flipped but I can see I can see it. Oh no no I can read it perfectly.",
+   "label": "25:34"
+  },
+  {
+   "start": 1539.2,
+   "dur": 6.0,
+   "text": "Yeah. Haptic dark room work room. This is the attentional mortuary here.",
+   "label": "25:39"
+  },
+  {
+   "start": 1545.2,
+   "dur": 4.24,
+   "text": "Can you can do you mind because I can't see you just reading out some of what you're seeing?",
+   "label": "25:45"
+  },
+  {
+   "start": 1549.44,
+   "dur": 8.4,
+   "text": "Yeah. So, there's optics and a bunch of tables labeled table and cases labeled case. Uh acoustics, haptics, workroom,",
+   "label": "25:49"
+  },
+  {
+   "start": 1557.84,
+   "dur": 7.6,
+   "text": "dark room. There looks to be a kind of lecture hall and a chart case. A couple of chart cases and a table. Um there's a",
+   "label": "25:57"
+  },
+  {
+   "start": 1565.44,
+   "dur": 13.04,
+   "text": "closet, more tables, a lot of tables, a reaction room. um few bookshelves, a taste and smell room with a table and a case uh and then some unlabeled rooms.",
+   "label": "26:05"
+  },
+  {
+   "start": 1578.48,
+   "dur": 6.64,
+   "text": "So in a certain sense, I think part of the course we could say metaphorically is to ask about what were those",
+   "label": "26:18"
+  },
+  {
+   "start": 1585.12,
+   "dur": 8.0,
+   "text": "unlabeled rooms and if the taste and smell room was commissioned to produce a",
+   "label": "26:25"
+  },
+  {
+   "start": 1593.12,
+   "dur": 6.4,
+   "text": "definitive data set, a generalization of taste and smell.",
+   "label": "26:33"
+  },
+  {
+   "start": 1599.52,
+   "dur": 8.56,
+   "text": "One of the questions that we're going to be investigating in the course is what is the remainder of this pursuit",
+   "label": "26:39"
+  },
+  {
+   "start": 1608.08,
+   "dur": 3.92,
+   "text": "at the end of one century and the beginning of the another of another?",
+   "label": "26:48"
+  },
+  {
+   "start": 1612.0,
+   "dur": 9.12,
+   "text": "What was the remainder? In other words, what was not easily reconciled in the bookkeeping of being human",
+   "label": "26:52"
+  },
+  {
+   "start": 1621.12,
+   "dur": 10.48,
+   "text": "and what what were the imperfections, the interferences, the surpluses, the externalities.",
+   "label": "27:01"
+  },
+  {
+   "start": 1631.6,
+   "dur": 11.199,
+   "text": "So this mortuary where attention and feeling and experience were sliced and diced.",
+   "label": "27:11"
+  },
+  {
+   "start": 1642.799,
+   "dur": 7.281,
+   "text": "This was being done by someone Edward Tickner who was kind of an idealist.",
+   "label": "27:22"
+  },
+  {
+   "start": 1650.08,
+   "dur": 10.959,
+   "text": "He believed that the quantitative study of the human actually had to be paired with a qualitative study. That's why we get into Shakespeare in this book which is fascinating.",
+   "label": "27:30"
+  },
+  {
+   "start": 1661.039,
+   "dur": 9.441,
+   "text": "He also gives us a legacy. However, he gives us a legacy of things like",
+   "label": "27:41"
+  },
+  {
+   "start": 1670.48,
+   "dur": 7.04,
+   "text": "tuning forks and metronomes being used to do these measurements.",
+   "label": "27:50"
+  },
+  {
+   "start": 1677.52,
+   "dur": 7.12,
+   "text": "We have tone chimes. I don't know if you can hear it um with the sound cancellation just like the technics of",
+   "label": "27:57"
+  },
+  {
+   "start": 1684.64,
+   "dur": 7.039,
+   "text": "the AirPod, but basically",
+   "label": "28:04"
+  },
+  {
+   "start": 1691.679,
+   "dur": 7.12,
+   "text": "he's responsible for creating these apparatuses which like the sound cage",
+   "label": "28:11"
+  },
+  {
+   "start": 1698.799,
+   "dur": 7.36,
+   "text": "were eventually centered",
+   "label": "28:18"
+  },
+  {
+   "start": 1706.159,
+   "dur": 8.4,
+   "text": "in the investigations. In other words, uh, Tickner's generation of academic psychologists was pushed aside by a",
+   "label": "28:26"
+  },
+  {
+   "start": 1714.559,
+   "dur": 5.84,
+   "text": "generation that leaned more heavily on brass instruments.",
+   "label": "28:34"
+  },
+  {
+   "start": 1720.399,
+   "dur": 10.16,
+   "text": "And so in an important way, this Jamesian and maybe even Ticarian we",
+   "label": "28:40"
+  },
+  {
+   "start": 1730.559,
+   "dur": 7.041,
+   "text": "might find, let's see, generation, they had a they had a degree of",
+   "label": "28:50"
+  },
+  {
+   "start": 1737.6,
+   "dur": 12.88,
+   "text": "ambivalence about what kind of human you would get in if you put the human as an input into a machine like the one behind me.",
+   "label": "28:57"
+  },
+  {
+   "start": 1750.48,
+   "dur": 6.559,
+   "text": "So that's kind of one of the mysteries and the tensions that the course is going to investigate.",
+   "label": "29:10"
+  },
+  {
+   "start": 1757.039,
+   "dur": 8.24,
+   "text": "There's this beautiful moment in one of the laboratory manuals that came out of the University of Chicago where the",
+   "label": "29:17"
+  },
+  {
+   "start": 1765.279,
+   "dur": 8.081,
+   "text": "psychologist is complaining about the graduate students and their unreliability",
+   "label": "29:25"
+  },
+  {
+   "start": 1773.36,
+   "dur": 6.48,
+   "text": "as reporters. You know, one of them is maybe kind of sucking up to the professor and giving contaminated data.",
+   "label": "29:33"
+  },
+  {
+   "start": 1779.84,
+   "dur": 7.68,
+   "text": "The other person is just obstinate and seems to for some reason always want to show off how much they know and are giving contaminated data. Very few",
+   "label": "29:39"
+  },
+  {
+   "start": 1787.52,
+   "dur": 7.279,
+   "text": "people are reliably giving the kind of information that the psychologist can universalize on the basis of, right?",
+   "label": "29:47"
+  },
+  {
+   "start": 1794.799,
+   "dur": 9.12,
+   "text": "But the thing that really strikes me is this moment in the text where the howling wind coming off of Lake Michigan",
+   "label": "29:54"
+  },
+  {
+   "start": 1803.919,
+   "dur": 5.841,
+   "text": "is interfering with the experiments and rendering the data useless.",
+   "label": "30:03"
+  },
+  {
+   "start": 1809.76,
+   "dur": 3.519,
+   "text": "I want to ask you a question about that, Henry.",
+   "label": "30:09"
+  },
+  {
+   "start": 1813.279,
+   "dur": 7.361,
+   "text": "Well, that I I immediately I I mean I think of one of I think",
+   "label": "30:13"
+  },
+  {
+   "start": 1820.64,
+   "dur": 6.88,
+   "text": "it it's it's to me maybe the strangest word used in scientific literature which",
+   "label": "30:20"
+  },
+  {
+   "start": 1827.52,
+   "dur": 8.24,
+   "text": "is which is externalities. Um right because it's so it it's it basically says everything outside of what we're",
+   "label": "30:27"
+  },
+  {
+   "start": 1835.76,
+   "dur": 8.799,
+   "text": "looking at or everything that is affected by what we're looking at but that isn't the effect that we're looking for um just doesn't count. just it's like pretend it's invisible. Pretend",
+   "label": "30:35"
+  },
+  {
+   "start": 1844.559,
+   "dur": 8.641,
+   "text": "it's it's pretend it's not the world we're living in. Pretend that what we're studying is a closed system that can exist on its own without the wind from",
+   "label": "30:44"
+  },
+  {
+   "start": 1853.2,
+   "dur": 8.959,
+   "text": "Lake Michigan. Um, but it's a fact of being that we are always in a world and",
+   "label": "30:53"
+  },
+  {
+   "start": 1862.159,
+   "dur": 9.441,
+   "text": "we're always in a world in context. And no matter how much we try to separate that objectivity, um there's always like",
+   "label": "31:02"
+  },
+  {
+   "start": 1871.6,
+   "dur": 7.679,
+   "text": "and and you know, separate ourselves out to be able to analyze something with uh uh with no kind of and I'm not just",
+   "label": "31:11"
+  },
+  {
+   "start": 1879.279,
+   "dur": 7.041,
+   "text": "talking about bias that would sway the data, but with no qualitative experience of the data, with no like idea that I am",
+   "label": "31:19"
+  },
+  {
+   "start": 1886.32,
+   "dur": 6.239,
+   "text": "a person experiencing data, that I have subjectivity in my objectivity. Like that's",
+   "label": "31:26"
+  },
+  {
+   "start": 1892.559,
+   "dur": 7.36,
+   "text": "uh I just find it so um yeah I mean I I I wonder about this and this is maybe bringing it in a very",
+   "label": "31:32"
+  },
+  {
+   "start": 1899.919,
+   "dur": 6.64,
+   "text": "different direction uh but because we're talking about the non-human world bringing this in I think about um Robin Wall Kimmer who's a Pawatami",
+   "label": "31:39"
+  },
+  {
+   "start": 1906.559,
+   "dur": 8.881,
+   "text": "ethnobbotonist and writer uh and um she talks about science and what science does and what science struggles to do",
+   "label": "31:46"
+  },
+  {
+   "start": 1915.44,
+   "dur": 9.04,
+   "text": "and the relationship that science has with indigenous knowledge. Um, and she proposes that uh she has this this story",
+   "label": "31:55"
+  },
+  {
+   "start": 1924.48,
+   "dur": 7.039,
+   "text": "where she's um she's talking to her academic adviser when she's going into college in the 70s and she says she",
+   "label": "32:04"
+  },
+  {
+   "start": 1931.519,
+   "dur": 7.121,
+   "text": "wants to be a plant scientist because she wants to uh understand why aers and golden rod look so beautiful together.",
+   "label": "32:11"
+  },
+  {
+   "start": 1938.64,
+   "dur": 6.56,
+   "text": "And her adviser tells her that's not a scientific question. You have to go. So she studied poetry instead or she",
+   "label": "32:18"
+  },
+  {
+   "start": 1945.2,
+   "dur": 8.56,
+   "text": "studied ethno. Yeah. Um she did both. Uh but then comes back around to realizing well actually",
+   "label": "32:25"
+  },
+  {
+   "start": 1953.76,
+   "dur": 8.399,
+   "text": "aers and golden rod are um like purple and yellow which are contrasting colors in such a way that to the eye of a bee",
+   "label": "32:33"
+  },
+  {
+   "start": 1962.159,
+   "dur": 7.52,
+   "text": "you're going to they're really they both really stand out in the environment. So to the bee to the pollinator that's interacting with both of these flowers it matters a lot that they look",
+   "label": "32:42"
+  },
+  {
+   "start": 1969.679,
+   "dur": 9.12,
+   "text": "beautiful together. the explanation for why they are these colors is actually a scientific question and an aesthetic question um and a kind of human",
+   "label": "32:49"
+  },
+  {
+   "start": 1978.799,
+   "dur": 7.12,
+   "text": "qualitative experiential question that has a lot to do with the bee's attention but also with our attention um and I know that's a little bit of a tangent",
+   "label": "32:58"
+  },
+  {
+   "start": 1985.919,
+   "dur": 8.24,
+   "text": "but it seems applicable here because it feels like um that's just the same kind of tension at the core of how we're",
+   "label": "33:05"
+  },
+  {
+   "start": 1994.159,
+   "dur": 7.601,
+   "text": "talking about how we're conceptualizing our own human attention in general like what What could it be like if we ask",
+   "label": "33:14"
+  },
+  {
+   "start": 2001.76,
+   "dur": 8.159,
+   "text": "questions about attention that were more that were more that integrated that human and qualitative element instead of just like how long can you focus on this",
+   "label": "33:21"
+  },
+  {
+   "start": 2009.919,
+   "dur": 8.801,
+   "text": "dot or you know what uh what's your inner experience other than putting a an eight or a nine",
+   "label": "33:29"
+  },
+  {
+   "start": 2018.72,
+   "dur": 9.52,
+   "text": "on the pain scale or oh I heard this um you know this sound in this quadrant of the sound cage. Uh, and yeah, I mean I'm",
+   "label": "33:38"
+  },
+  {
+   "start": 2028.24,
+   "dur": 8.72,
+   "text": "curious like what possibilities do you see for weaving these externalities into",
+   "label": "33:48"
+  },
+  {
+   "start": 2036.96,
+   "dur": 8.8,
+   "text": "the way that we're um Yeah. Like what what could a what could a study of attention and maybe this is what your seminar is approaching, right?",
+   "label": "33:56"
+  },
+  {
+   "start": 2045.76,
+   "dur": 8.56,
+   "text": "Is like is like what is what would it mean to study attention in the way that again like could have been, right? like that it could have",
+   "label": "34:05"
+  },
+  {
+   "start": 2054.32,
+   "dur": 7.12,
+   "text": "been such that or or we could kind of start this new you know that's what intensity is about right like this new",
+   "label": "34:14"
+  },
+  {
+   "start": 2061.44,
+   "dur": 7.52,
+   "text": "revolution and understanding attention that so that we can we can push back on on it being exploited on what is sacred",
+   "label": "34:21"
+  },
+  {
+   "start": 2068.96,
+   "dur": 7.439,
+   "text": "in us being exploited um but first we need that understanding of like that it's that it that it incorporates",
+   "label": "34:28"
+  },
+  {
+   "start": 2076.399,
+   "dur": 12.321,
+   "text": "those externalities and if your consciousness is an is an externality if your experience is an externality Then what are we even talking about if we're talking about attention?",
+   "label": "34:36"
+  },
+  {
+   "start": 2088.72,
+   "dur": 11.2,
+   "text": "I'm very moved by this this word that you this term that you just used or this expression weaving externalities.",
+   "label": "34:48"
+  },
+  {
+   "start": 2099.92,
+   "dur": 7.919,
+   "text": "I want to think with that for not just today but also during the seminar with with with the with with the group as it",
+   "label": "34:59"
+  },
+  {
+   "start": 2107.839,
+   "dur": 6.881,
+   "text": "forms. Um and for for anyone out there who's you know wondering should I take",
+   "label": "35:07"
+  },
+  {
+   "start": 2114.72,
+   "dur": 8.8,
+   "text": "this seminar I want to say that one of the",
+   "label": "35:14"
+  },
+  {
+   "start": 2123.52,
+   "dur": 8.72,
+   "text": "interventions that we're going to make on the legacy of psychotechnical psychophysical apparatus is that we're",
+   "label": "35:23"
+  },
+  {
+   "start": 2132.24,
+   "dur": 7.28,
+   "text": "going to be in an important way prioritizing",
+   "label": "35:32"
+  },
+  {
+   "start": 2139.52,
+   "dur": 7.68,
+   "text": "our own kind of scrutiny of the",
+   "label": "35:39"
+  },
+  {
+   "start": 2147.2,
+   "dur": 8.72,
+   "text": "sanitization and hyper normalization and structuring of",
+   "label": "35:47"
+  },
+  {
+   "start": 2155.92,
+   "dur": 7.6,
+   "text": "experience. So if this re if the history of this late 19th century going into the 20th century research program which",
+   "label": "35:55"
+  },
+  {
+   "start": 2163.52,
+   "dur": 14.319,
+   "text": "continues into our own day and its downstream forms. If the goal of this initial framework was to create a knowledge that is without us.",
+   "label": "36:03"
+  },
+  {
+   "start": 2177.839,
+   "dur": 3.681,
+   "text": "A pure knowledge divorced from experience.",
+   "label": "36:17"
+  },
+  {
+   "start": 2181.52,
+   "dur": 5.68,
+   "text": "a knowledge that relies not on life itself.",
+   "label": "36:21"
+  },
+  {
+   "start": 2187.2,
+   "dur": 10.0,
+   "text": "I think in our gatherings, we're going to be sitting with the unruly, the category of",
+   "label": "36:27"
+  },
+  {
+   "start": 2197.2,
+   "dur": 6.08,
+   "text": "the unruly and the undomemesticable.",
+   "label": "36:37"
+  },
+  {
+   "start": 2203.28,
+   "dur": 7.76,
+   "text": "And I think we're also going to be doing one of these incredibly special things that",
+   "label": "36:43"
+  },
+  {
+   "start": 2211.04,
+   "dur": 8.559,
+   "text": "is increasingly a rarified kind of experience, which is gathering with one another, having read",
+   "label": "36:51"
+  },
+  {
+   "start": 2219.599,
+   "dur": 10.641,
+   "text": "modestly some texts that have been mostly forgotten, too forgotten for how much they govern our lives today.",
+   "label": "36:59"
+  },
+  {
+   "start": 2230.24,
+   "dur": 7.839,
+   "text": "And we're going to be thinking as a group. And there's something that emerges always spontaneously as",
+   "label": "37:10"
+  },
+  {
+   "start": 2238.079,
+   "dur": 7.841,
+   "text": "we're thinking together in real time, not as individuated or hermetically isolated",
+   "label": "37:18"
+  },
+  {
+   "start": 2245.92,
+   "dur": 8.8,
+   "text": "thinking machines or as a a wonderful a fellow teacher who for Sora this summer who's teaching an",
+   "label": "37:25"
+  },
+  {
+   "start": 2254.72,
+   "dur": 8.96,
+   "text": "incredible class on puppetry, which is a that's a seminar that I'm really excited to take,",
+   "label": "37:34"
+  },
+  {
+   "start": 2263.68,
+   "dur": 8.399,
+   "text": "as he said, a meat computer, which is just an incredible term. But we're going to be doing something",
+   "label": "37:43"
+  },
+  {
+   "start": 2272.079,
+   "dur": 8.561,
+   "text": "together where we gather and instead of sort of converging on the common and denominator",
+   "label": "37:52"
+  },
+  {
+   "start": 2280.64,
+   "dur": 7.52,
+   "text": "of what can be said. We're going to be exploring some of these side pools where you might say, for example, you're",
+   "label": "38:00"
+  },
+  {
+   "start": 2288.16,
+   "dur": 5.52,
+   "text": "bringing in ethnobbotany and a history of indigenous epistemologies.",
+   "label": "38:08"
+  },
+  {
+   "start": 2293.68,
+   "dur": 5.84,
+   "text": "And you just mentioned the word weaving externalities, which feels like",
+   "label": "38:13"
+  },
+  {
+   "start": 2299.52,
+   "dur": 6.4,
+   "text": "a for me a star in a night sky",
+   "label": "38:19"
+  },
+  {
+   "start": 2305.92,
+   "dur": 9.76,
+   "text": "in a situation that calls for navigational assistance.",
+   "label": "38:25"
+  },
+  {
+   "start": 2315.68,
+   "dur": 7.28,
+   "text": "So we're going to be doing we're going to be weaving externalities. We're going to be weaving the the dis what has been",
+   "label": "38:35"
+  },
+  {
+   "start": 2322.96,
+   "dur": 8.56,
+   "text": "discarded and thrown on you know into the dust bin of history which we're at the school of radical attention thinking about how we can",
+   "label": "38:42"
+  },
+  {
+   "start": 2331.52,
+   "dur": 9.599,
+   "text": "recover and not just recover but also nourish but there's something I think really important about the seminar as a tradition and as a mode of study",
+   "label": "38:51"
+  },
+  {
+   "start": 2341.119,
+   "dur": 7.201,
+   "text": "and so I think that's what's going to be so exciting is that we can't really know where the project is going to end and",
+   "label": "39:01"
+  },
+  {
+   "start": 2348.32,
+   "dur": 7.12,
+   "text": "we're going to be working on this installation together. So, three of the meetings are going to happen at the sanctuary and three are going to happen",
+   "label": "39:08"
+  },
+  {
+   "start": 2355.44,
+   "dur": 7.6,
+   "text": "here at Pioneer Works. And so, we're going to be wiring apparatuses and we're going to be making sounds,",
+   "label": "39:15"
+  },
+  {
+   "start": 2363.04,
+   "dur": 6.559,
+   "text": "recording them, playing them back. We're going to be alternating here in this in the cage and producing",
+   "label": "39:23"
+  },
+  {
+   "start": 2369.599,
+   "dur": 7.52,
+   "text": "our own kind of we're going to be rewing the data set. Rather than creating a data set, we're going to be creating, I",
+   "label": "39:29"
+  },
+  {
+   "start": 2377.119,
+   "dur": 9.761,
+   "text": "think, an archive of the phenomenology of approaching the early laboratory",
+   "label": "39:37"
+  },
+  {
+   "start": 2386.88,
+   "dur": 4.88,
+   "text": "as a kind of weird archaeological site of ourselves.",
+   "label": "39:46"
+  },
+  {
+   "start": 2391.76,
+   "dur": 7.68,
+   "text": "And I think the ter the reason why the course the seminar is called speculative psychotechnics",
+   "label": "39:51"
+  },
+  {
+   "start": 2399.44,
+   "dur": 8.8,
+   "text": "is that we're taking psychotechnics the systematization of interfacing and modulating",
+   "label": "39:59"
+  },
+  {
+   "start": 2408.24,
+   "dur": 5.599,
+   "text": "human cognition through technical apparatuses and workflows.",
+   "label": "40:08"
+  },
+  {
+   "start": 2413.839,
+   "dur": 7.52,
+   "text": "we're actually going to be subjecting that to a scrutiny",
+   "label": "40:13"
+  },
+  {
+   "start": 2421.359,
+   "dur": 7.361,
+   "text": "whose ends will only emerge through the process. And so there is a kind of I think a negative ability and a negative",
+   "label": "40:21"
+  },
+  {
+   "start": 2428.72,
+   "dur": 6.72,
+   "text": "aspiration which is not just to to kind of you know",
+   "label": "40:28"
+  },
+  {
+   "start": 2435.44,
+   "dur": 9.12,
+   "text": "to mortu to mortuarize the mort the human mortuary but also to think what were the suppressed repressed and",
+   "label": "40:35"
+  },
+  {
+   "start": 2444.56,
+   "dur": 5.36,
+   "text": "marginalized aspirations that led to the creation of this thing.",
+   "label": "40:44"
+  },
+  {
+   "start": 2449.92,
+   "dur": 7.04,
+   "text": "You and I have talked in the past about William James and that really odd book of his on our on vital reserves where he",
+   "label": "40:49"
+  },
+  {
+   "start": 2456.96,
+   "dur": 7.04,
+   "text": "talks about human attentional and energetic capacity",
+   "label": "40:56"
+  },
+  {
+   "start": 2464.0,
+   "dur": 8.079,
+   "text": "at the end of the 19th century as essentially frail fragile and finite reserves.",
+   "label": "41:04"
+  },
+  {
+   "start": 2472.079,
+   "dur": 8.961,
+   "text": "And this is in the moment of the widespread diagnosis of neurostthenia and attent an an attentional disorder of the 19th century if I've ever seen one.",
+   "label": "41:12"
+  },
+  {
+   "start": 2481.04,
+   "dur": 6.96,
+   "text": "And one thing that comes to mind about this and I'm and I'd like to hear your",
+   "label": "41:21"
+  },
+  {
+   "start": 2488.0,
+   "dur": 7.52,
+   "text": "thoughts about this is is it possible to actually reapproach the historical investigation, the laboratory",
+   "label": "41:28"
+  },
+  {
+   "start": 2495.52,
+   "dur": 6.799,
+   "text": "investigation of attention as a",
+   "label": "41:35"
+  },
+  {
+   "start": 2502.319,
+   "dur": 7.441,
+   "text": "almost a kind of an extreme therapeutic project.",
+   "label": "41:42"
+  },
+  {
+   "start": 2509.76,
+   "dur": 7.04,
+   "text": "Therapeutic maybe in the sense in which any epistemology follows",
+   "label": "41:49"
+  },
+  {
+   "start": 2516.8,
+   "dur": 7.6,
+   "text": "a sense of of need to know a need you know that expression it's on a need to know basis. Yeah.",
+   "label": "41:56"
+  },
+  {
+   "start": 2524.4,
+   "dur": 6.64,
+   "text": "I feel like an epistemology is on a need to know basis.",
+   "label": "42:04"
+  },
+  {
+   "start": 2531.04,
+   "dur": 9.84,
+   "text": "It's a good uh philosophy oneliner. Um yeah. Uh I mean that I can immediately",
+   "label": "42:11"
+  },
+  {
+   "start": 2540.88,
+   "dur": 8.32,
+   "text": "feel why why this would be therapeutic because it's not just that the",
+   "label": "42:20"
+  },
+  {
+   "start": 2549.2,
+   "dur": 8.32,
+   "text": "psychological study of attention or the manipulation or modulation of human um attention uh",
+   "label": "42:29"
+  },
+  {
+   "start": 2557.52,
+   "dur": 7.12,
+   "text": "is a is an artifact of these of these laboratories or even that it just affects the worlds or the disciplines of",
+   "label": "42:37"
+  },
+  {
+   "start": 2564.64,
+   "dur": 8.32,
+   "text": "psychology. um or or or uh or technology but that each of us I mean it's it's",
+   "label": "42:44"
+  },
+  {
+   "start": 2572.96,
+   "dur": 8.56,
+   "text": "like what you said at the very beginning you know I am a person but I am told that I am just information and I think",
+   "label": "42:52"
+  },
+  {
+   "start": 2581.52,
+   "dur": 7.44,
+   "text": "that's the like deeper therapy here in in what you're doing is is through imagining these through",
+   "label": "43:01"
+  },
+  {
+   "start": 2588.96,
+   "dur": 6.639,
+   "text": "engaging kind of firsthand with this conversation both the sort of forgotten conversation from the",
+   "label": "43:08"
+  },
+  {
+   "start": 2595.599,
+   "dur": 7.76,
+   "text": "uh 19th early 20th century and also the more contemporary conversation about what our attention is and building and",
+   "label": "43:15"
+  },
+  {
+   "start": 2603.359,
+   "dur": 9.361,
+   "text": "touching tactile like canesthetic relationship to these devices. Um I mean that in itself feels like a radical way",
+   "label": "43:23"
+  },
+  {
+   "start": 2612.72,
+   "dur": 7.359,
+   "text": "to undercut the influence of just having one story about what all this is. is I",
+   "label": "43:32"
+  },
+  {
+   "start": 2620.079,
+   "dur": 8.721,
+   "text": "mean when we don't know context, when we don't know how an idea developed and it's an idea that's in the water that we're swimming in, we just assume that",
+   "label": "43:40"
+  },
+  {
+   "start": 2628.8,
+   "dur": 7.76,
+   "text": "that's how it's always been and that that's how it is as a fact. Only when we look at the nuances of how something",
+   "label": "43:48"
+  },
+  {
+   "start": 2636.56,
+   "dur": 7.44,
+   "text": "came to be and historicize it can we imagine a different possibility and the freedom to imagine that other",
+   "label": "43:56"
+  },
+  {
+   "start": 2644.0,
+   "dur": 7.52,
+   "text": "possibility is I imagine what where that that negative capability that ambiguity that unknown of where your course might",
+   "label": "44:04"
+  },
+  {
+   "start": 2651.52,
+   "dur": 7.839,
+   "text": "lead um or your thinking in general around this might lead um that uh that",
+   "label": "44:11"
+  },
+  {
+   "start": 2659.359,
+   "dur": 7.521,
+   "text": "we don't know what is possible when we challenge that narrative about our attention,",
+   "label": "44:19"
+  },
+  {
+   "start": 2666.88,
+   "dur": 10.8,
+   "text": "but we know that so much more is possible. Uh, and that so that's that's something very exciting to me about what you're doing.",
+   "label": "44:26"
+  },
+  {
+   "start": 2677.68,
+   "dur": 8.48,
+   "text": "And I want to add an an additional layer to what you just said, which is I think that there is a there's a a therapeutic",
+   "label": "44:37"
+  },
+  {
+   "start": 2686.16,
+   "dur": 8.64,
+   "text": "dimension to working and worrying these questions in our own moment. And I also want to",
+   "label": "44:46"
+  },
+  {
+   "start": 2694.8,
+   "dur": 8.559,
+   "text": "raise the question of whether there isn't also a kind of a historical empathy, an empathy towards our",
+   "label": "44:54"
+  },
+  {
+   "start": 2703.359,
+   "dur": 8.801,
+   "text": "ancestors who were creating instruments like this to in a certain sense coers",
+   "label": "45:03"
+  },
+  {
+   "start": 2712.16,
+   "dur": 3.76,
+   "text": "attention and the sensorium into a data set.",
+   "label": "45:12"
+  },
+  {
+   "start": 2715.92,
+   "dur": 9.199,
+   "text": "It's tempting to be like, well, they were evil or they were misguided, their values were off.",
+   "label": "45:15"
+  },
+  {
+   "start": 2725.119,
+   "dur": 8.881,
+   "text": "What if we were to think about these investigators",
+   "label": "45:25"
+  },
+  {
+   "start": 2734.0,
+   "dur": 7.28,
+   "text": "in 1892 surrounded in the United States",
+   "label": "45:34"
+  },
+  {
+   "start": 2741.28,
+   "dur": 7.68,
+   "text": "by a a a newly and recently merciless sensor",
+   "label": "45:41"
+  },
+  {
+   "start": 2748.96,
+   "dur": 8.639,
+   "text": "of carriage wheels, dense urban cohabitation,",
+   "label": "45:48"
+  },
+  {
+   "start": 2757.599,
+   "dur": 7.441,
+   "text": "train tracks, industrialization, smoke stacks, pollution.",
+   "label": "45:57"
+  },
+  {
+   "start": 2765.04,
+   "dur": 9.039,
+   "text": "Thinking about the apartment building, thinking about the kind of the hastening",
+   "label": "46:05"
+  },
+  {
+   "start": 2774.079,
+   "dur": 7.76,
+   "text": "of the tempo of living and the relentless intensification of",
+   "label": "46:14"
+  },
+  {
+   "start": 2781.839,
+   "dur": 4.641,
+   "text": "motor, psychic and motor movements.",
+   "label": "46:21"
+  },
+  {
+   "start": 2786.48,
+   "dur": 8.879,
+   "text": "The way in which each new rung and achievement seemed to open up the possibility for even more",
+   "label": "46:26"
+  },
+  {
+   "start": 2795.359,
+   "dur": 5.201,
+   "text": "extraction, moving even faster.",
+   "label": "46:35"
+  },
+  {
+   "start": 2800.56,
+   "dur": 8.559,
+   "text": "I wonder if we could imagine that perhaps a person like Tickner and maybe even someone like Monsterberg, who I painted in a in a rather negative light",
+   "label": "46:40"
+  },
+  {
+   "start": 2809.119,
+   "dur": 4.881,
+   "text": "earlier, were trying to solve problems.",
+   "label": "46:49"
+  },
+  {
+   "start": 2814.0,
+   "dur": 8.48,
+   "text": "And we know that Tickner kept appealing back to, you know, the the qual the qualitative and and and in certain moments the humanistic, the",
+   "label": "46:54"
+  },
+  {
+   "start": 2822.48,
+   "dur": 7.28,
+   "text": "Shakespearean, the poetic, even if he was, you know, trying to weed out the picturesque and metaphorical and",
+   "label": "47:02"
+  },
+  {
+   "start": 2829.76,
+   "dur": 8.8,
+   "text": "associative from his reports. I think it's possible to imagine how",
+   "label": "47:09"
+  },
+  {
+   "start": 2838.56,
+   "dur": 9.44,
+   "text": "a population that suffers in a newly merciless",
+   "label": "47:18"
+  },
+  {
+   "start": 2848.0,
+   "dur": 7.92,
+   "text": "paradigm of intense speed, intensity, and a constant raising of the stakes seeks answers to",
+   "label": "47:28"
+  },
+  {
+   "start": 2855.92,
+   "dur": 8.72,
+   "text": "certain basic questions. Maybe even seeks something like a deescalatory sensory",
+   "label": "47:35"
+  },
+  {
+   "start": 2864.64,
+   "dur": 9.52,
+   "text": "chamber in which to turn the insomnia inducing roar of the steam engine into a",
+   "label": "47:44"
+  },
+  {
+   "start": 2874.16,
+   "dur": 5.52,
+   "text": "controlled investigation of human audition.",
+   "label": "47:54"
+  },
+  {
+   "start": 2879.68,
+   "dur": 9.52,
+   "text": "investigating the upper and lower limits in order to understand irritation, information receiving, uh,",
+   "label": "47:59"
+  },
+  {
+   "start": 2889.2,
+   "dur": 7.6,
+   "text": "communicative commun communicability and intelligibility. And that this is where I also think we can kind of",
+   "label": "48:09"
+  },
+  {
+   "start": 2896.8,
+   "dur": 8.16,
+   "text": "potentially also cultivate a resistance that is built on an",
+   "label": "48:16"
+  },
+  {
+   "start": 2904.96,
+   "dur": 5.44,
+   "text": "empathic understanding of the past.",
+   "label": "48:24"
+  },
+  {
+   "start": 2910.4,
+   "dur": 8.56,
+   "text": "Yeah. and an empathic approach to even something like a history of extraction or instrument or instrumentalization",
+   "label": "48:30"
+  },
+  {
+   "start": 2918.96,
+   "dur": 6.72,
+   "text": "in which maybe we can raise the question of why did they choose to pursue this path? What were they dealing with when",
+   "label": "48:38"
+  },
+  {
+   "start": 2925.68,
+   "dur": 5.84,
+   "text": "they decided to lean into into the slicing and the dicing of the sensorium?",
+   "label": "48:45"
+  },
+  {
+   "start": 2931.52,
+   "dur": 6.48,
+   "text": "Yeah, this is I mean I love that you're bringing up this this point about empathy because it does it does feel to",
+   "label": "48:51"
+  },
+  {
+   "start": 2938.0,
+   "dur": 8.48,
+   "text": "me that at each of these moments um there's I mean we all have in us the",
+   "label": "48:58"
+  },
+  {
+   "start": 2946.48,
+   "dur": 7.04,
+   "text": "impulse to control something or to understand something more or to to solve a problem",
+   "label": "49:06"
+  },
+  {
+   "start": 2953.52,
+   "dur": 7.039,
+   "text": "with it like we we can understand we have each experienced each of these and we have also each",
+   "label": "49:13"
+  },
+  {
+   "start": 2960.559,
+   "dur": 8.56,
+   "text": "probably done something to change some aspect of our world that we later regret uh",
+   "label": "49:20"
+  },
+  {
+   "start": 2969.119,
+   "dur": 7.281,
+   "text": "because it felt necessary at at the time. Um, and",
+   "label": "49:29"
+  },
+  {
+   "start": 2976.4,
+   "dur": 7.679,
+   "text": "so I I I like that you're, you know, how do we turn this like this this this very disruptive steam engine kind of",
+   "label": "49:36"
+  },
+  {
+   "start": 2984.079,
+   "dur": 7.52,
+   "text": "technology into something that we can that like like there's there's so many ways to imagine um",
+   "label": "49:44"
+  },
+  {
+   "start": 2991.599,
+   "dur": 8.081,
+   "text": "and yeah I mean um I think if we don't imagine with empathy",
+   "label": "49:51"
+  },
+  {
+   "start": 2999.68,
+   "dur": 11.2,
+   "text": "those who have engineered extraction or to unconsciously engaging",
+   "label": "49:59"
+  },
+  {
+   "start": 3010.88,
+   "dur": 8.64,
+   "text": "because we haven't gone through the work necessary to understand uh what it's like to do those things. So",
+   "label": "50:10"
+  },
+  {
+   "start": 3019.52,
+   "dur": 8.96,
+   "text": "then when it is when we do feel it, we don't recognize it. you know what it is like perhaps to feel an urge to do those things",
+   "label": "50:19"
+  },
+  {
+   "start": 3028.48,
+   "dur": 10.56,
+   "text": "or a need to do so which is separate from the assessment of whether it is good or bad or ethical or moral.",
+   "label": "50:28"
+  },
+  {
+   "start": 3039.04,
+   "dur": 10.559,
+   "text": "Yeah, I'm not saying it's separable, but I maybe I'm suggesting that it could be possible to hold those two things distinct for the purposes of trying to understand better.",
+   "label": "50:39"
+  },
+  {
+   "start": 3049.599,
+   "dur": 8.48,
+   "text": "Yeah. And I I think too like um of course we we believe in fighting back against these extractive digital technologies",
+   "label": "50:49"
+  },
+  {
+   "start": 3058.079,
+   "dur": 6.48,
+   "text": "but also every technology every every change in history even the most",
+   "label": "50:58"
+  },
+  {
+   "start": 3064.559,
+   "dur": 7.52,
+   "text": "catastrophic ones have some double-edged impact right so you know um I'm thinking",
+   "label": "51:04"
+  },
+  {
+   "start": 3072.079,
+   "dur": 6.881,
+   "text": "about you know I'm I'm personally very against AI but I imagine that the stareyed entrepreneurs who came up with",
+   "label": "51:12"
+  },
+  {
+   "start": 3078.96,
+   "dur": 6.8,
+   "text": "AI I um the visions for a future that they have first of all are noble within",
+   "label": "51:18"
+  },
+  {
+   "start": 3085.76,
+   "dur": 9.52,
+   "text": "their own worldview and also I can recognize that the product that has emerged from that that noble intention",
+   "label": "51:25"
+  },
+  {
+   "start": 3095.28,
+   "dur": 6.24,
+   "text": "um has been has fulfilled it in something like the medical industry right where it's like the running tons",
+   "label": "51:35"
+  },
+  {
+   "start": 3101.52,
+   "dur": 9.44,
+   "text": "of data to discover uh like to to just like speedrun cancer research and so it's there's always like we can we can",
+   "label": "51:41"
+  },
+  {
+   "start": 3110.96,
+   "dur": 7.92,
+   "text": "understand what we've lost and also see the gains and see what was intended and and and holding that nuance which I think is",
+   "label": "51:50"
+  },
+  {
+   "start": 3118.88,
+   "dur": 6.239,
+   "text": "also related to negative capability which you brought up earlier the capacity that we have to sit in a",
+   "label": "51:58"
+  },
+  {
+   "start": 3125.119,
+   "dur": 7.921,
+   "text": "question without rushing to an answer um yeah it feels I I think it's the project",
+   "label": "52:05"
+  },
+  {
+   "start": 3133.04,
+   "dur": 7.84,
+   "text": "that you're working on with this seminar this this moving just just going into the perspective his like the the history",
+   "label": "52:13"
+  },
+  {
+   "start": 3140.88,
+   "dur": 8.479,
+   "text": "of what it was like to create these environments. I mean earlier you said Tickner created this mortuary um cut it",
+   "label": "52:20"
+  },
+  {
+   "start": 3149.359,
+   "dur": 6.561,
+   "text": "like you know made it a very a very rigid quantifiable uh uh made attention into a very",
+   "label": "52:29"
+  },
+  {
+   "start": 3155.92,
+   "dur": 8.32,
+   "text": "quantifiable reductive faculty um or contributed to making it that way but he was a human doing so. So he was a human",
+   "label": "52:35"
+  },
+  {
+   "start": 3164.24,
+   "dur": 4.16,
+   "text": "subjectivity with a full qualitative experience. Yeah.",
+   "label": "52:44"
+  },
+  {
+   "start": 3168.4,
+   "dur": 8.4,
+   "text": "Making this reductive quantitative. So what was his human what was his human doing? Where was his like how could we put ourselves in that?",
+   "label": "52:48"
+  },
+  {
+   "start": 3176.8,
+   "dur": 7.6,
+   "text": "It's a very uh it's just a really fascinating question to ask um and maybe one to ask today too when we think about",
+   "label": "52:56"
+  },
+  {
+   "start": 3184.4,
+   "dur": 8.959,
+   "text": "uh you know the the people that we tend to um think of as responsible for this extractive uh technology like where",
+   "label": "53:04"
+  },
+  {
+   "start": 3193.359,
+   "dur": 4.96,
+   "text": "where can we locate their humanity and what would it mean to empathize?",
+   "label": "53:13"
+  },
+  {
+   "start": 3198.319,
+   "dur": 7.681,
+   "text": "I love the question of what was Tickner's like what was his qualitative humanness doing and um I'm imagining",
+   "label": "53:18"
+  },
+  {
+   "start": 3206.0,
+   "dur": 7.92,
+   "text": "inviting Dickner into like a an internal family systems [laughter]",
+   "label": "53:26"
+  },
+  {
+   "start": 3213.92,
+   "dur": 7.919,
+   "text": "session he would probably rebel against it right but I I have a part I I have a part that",
+   "label": "53:33"
+  },
+  {
+   "start": 3221.839,
+   "dur": 7.361,
+   "text": "wants to understand [laughter] I have a part that wants",
+   "label": "53:41"
+  },
+  {
+   "start": 3229.2,
+   "dur": 8.72,
+   "text": "I have a part that just wants peace, wants some peace, [laughter] some silence. Um,",
+   "label": "53:49"
+  },
+  {
+   "start": 3237.92,
+   "dur": 9.199,
+   "text": "you know, something that I'm super excited to do with everyone who joins the seminar is work with some of the",
+   "label": "53:57"
+  },
+  {
+   "start": 3247.119,
+   "dur": 9.2,
+   "text": "artifacts that we've been collecting, these historical tuning forks and metronomes, but also media like this",
+   "label": "54:07"
+  },
+  {
+   "start": 3256.319,
+   "dur": 8.961,
+   "text": "shellac 1939 record of the psychologist Carl Seashor's measures of musical talent. And you know, Seashore is",
+   "label": "54:16"
+  },
+  {
+   "start": 3265.28,
+   "dur": 7.6,
+   "text": "somebody who carries for he's part of the next generation of experimental psychologists thinking about sound. And",
+   "label": "54:25"
+  },
+  {
+   "start": 3272.88,
+   "dur": 7.439,
+   "text": "so we're going to be working with this growing archive here in Sora's studio at",
+   "label": "54:32"
+  },
+  {
+   "start": 3280.319,
+   "dur": 9.121,
+   "text": "Pioneer Works and I working within this mode that you so beautifully described Henry just now",
+   "label": "54:40"
+  },
+  {
+   "start": 3289.44,
+   "dur": 6.32,
+   "text": "like as negatively capable. the capacity to sit in a question without rushing into",
+   "label": "54:49"
+  },
+  {
+   "start": 3295.76,
+   "dur": 10.0,
+   "text": "an answer. Sometimes it's possible when",
+   "label": "54:55"
+  },
+  {
+   "start": 3305.76,
+   "dur": 8.559,
+   "text": "when primarily approaching a question textually to be seduced by the",
+   "label": "55:05"
+  },
+  {
+   "start": 3314.319,
+   "dur": 9.28,
+   "text": "possibility of clarity that a certain line of inquiry might offer. There is a different",
+   "label": "55:14"
+  },
+  {
+   "start": 3323.599,
+   "dur": 8.161,
+   "text": "channel or register that we're going to be exploring in parallel that talks back. It pushes back. Objects don't do",
+   "label": "55:23"
+  },
+  {
+   "start": 3331.76,
+   "dur": 3.76,
+   "text": "all the things you might want them to do.",
+   "label": "55:31"
+  },
+  {
+   "start": 3335.52,
+   "dur": 3.2,
+   "text": "They actually do things you didn't know they could.",
+   "label": "55:35"
+  },
+  {
+   "start": 3338.72,
+   "dur": 7.28,
+   "text": "And so when we're going to be working with transducer, resonator speakers, uh we're going to, you know, sometimes",
+   "label": "55:38"
+  },
+  {
+   "start": 3346.0,
+   "dur": 8.48,
+   "text": "we'll be soldering wires. We're going to be working with multi-channel sound and",
+   "label": "55:46"
+  },
+  {
+   "start": 3354.48,
+   "dur": 8.56,
+   "text": "introducing phase differences between the same sound and then different sounds. And we're going to be alternating in and out of this vessel",
+   "label": "55:54"
+  },
+  {
+   "start": 3363.04,
+   "dur": 9.68,
+   "text": "here and then actually talking to one another from it. like in the beginning of our of our encounter here",
+   "label": "56:03"
+  },
+  {
+   "start": 3372.72,
+   "dur": 8.72,
+   "text": "when I was with the the eye covering it's a very different phenomenology and one of the coolest things about being in",
+   "label": "56:12"
+  },
+  {
+   "start": 3381.44,
+   "dur": 8.159,
+   "text": "residence here has been having studio visits where people will come and sit in the cage sit in the sound perimeter and",
+   "label": "56:21"
+  },
+  {
+   "start": 3389.599,
+   "dur": 8.0,
+   "text": "report back oh this makes me think of this or this reminds me of of this of this thing that I read or this actually",
+   "label": "56:29"
+  },
+  {
+   "start": 3397.599,
+   "dur": 7.601,
+   "text": "reminds me of this this sci-fi that I recently read where I'm noticing that this is really",
+   "label": "56:37"
+  },
+  {
+   "start": 3405.2,
+   "dur": 8.399,
+   "text": "bringing me back to this very particular experience I had. That's an example of the exactly the category of thing that",
+   "label": "56:45"
+  },
+  {
+   "start": 3413.599,
+   "dur": 7.361,
+   "text": "the historical experiments would have excised and removed from the data.",
+   "label": "56:53"
+  },
+  {
+   "start": 3420.96,
+   "dur": 7.68,
+   "text": "And it's what we're going to be able to explore together in an imminent and emergent way as we circulate in and out",
+   "label": "57:00"
+  },
+  {
+   "start": 3428.64,
+   "dur": 7.679,
+   "text": "of this contraption. And we're going to be trying things out. And if in the circle somebody says, \"What if we did this?\"",
+   "label": "57:08"
+  },
+  {
+   "start": 3436.319,
+   "dur": 9.201,
+   "text": "We're going to do it. We're going to try it. And actually, we're going to permit ourselves to be informed by the",
+   "label": "57:16"
+  },
+  {
+   "start": 3445.52,
+   "dur": 5.92,
+   "text": "the surplus to what we know without doing the thing.",
+   "label": "57:25"
+  },
+  {
+   "start": 3451.44,
+   "dur": 6.879,
+   "text": "Incredible. Well, I I think it's going to be an absolute blast. Um and I I'm so",
+   "label": "57:31"
+  },
+  {
+   "start": 3458.319,
+   "dur": 6.641,
+   "text": "excited to see what you explore. So, um we should probably wrap up because it's",
+   "label": "57:38"
+  },
+  {
+   "start": 3464.96,
+   "dur": 7.359,
+   "text": "it's 7 now. Um but, uh Julian is teaching a course on speculative",
+   "label": "57:44"
+  },
+  {
+   "start": 3472.319,
+   "dur": 7.681,
+   "text": "psychotnics starting next Saturday, June 20th. And uh it's going to be running for 6 weeks",
+   "label": "57:52"
+  },
+  {
+   "start": 3480.0,
+   "dur": 8.319,
+   "text": "split between um the sanctuary space at the school of radical attention and uh the um the",
+   "label": "58:00"
+  },
+  {
+   "start": 3488.319,
+   "dur": 9.76,
+   "text": "gallery that uh that Julian is sitting in right now, the studio space at Pioneer Works. Um and uh uh yeah, and",
+   "label": "58:08"
+  },
+  {
+   "start": 3498.079,
+   "dur": 7.681,
+   "text": "and you can still register for it. Um and it should be yeah, so much fun. And Julian, this has been an excellent",
+   "label": "58:18"
+  },
+  {
+   "start": 3505.76,
+   "dur": 7.28,
+   "text": "conversation. Um yeah, Henry, I just want to add that yes, no prior knowledge on the subject is needed. And in fact, I",
+   "label": "58:25"
+  },
+  {
+   "start": 3513.04,
+   "dur": 8.64,
+   "text": "think the most exciting thing would be for people who have very different backgrounds and perspectives on this history to be a part of the",
+   "label": "58:33"
+  },
+  {
+   "start": 3521.68,
+   "dur": 9.36,
+   "text": "group because from everyone's frame of reference and associations, we will create something bigger than all of us.",
+   "label": "58:41"
+  },
+  {
+   "start": 3531.04,
+   "dur": 7.68,
+   "text": "Fantastic. All right. Thank you so much, Julian. Uh thank you for this. Yeah, this is this has been absolutely",
+   "label": "58:51"
+  },
+  {
+   "start": 3538.72,
+   "dur": 8.879,
+   "text": "excellent. Um, and yeah, I'm so excited to see what happens with that device and all the other contraptions in there at the end of six weeks.",
+   "label": "58:58"
+  },
+  {
+   "start": 3547.599,
+   "dur": null,
+   "text": "Same. Me, too. Me, too. All right. All right. Take care. Bye, everyone.",
+   "label": "59:07"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-20T00:54:55+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T19:54:56",
+  "lines": {
+   "1": [
+    [
+     "that we are each growing in our own work. I'm Henry Kramer. I'm the academic dean here at the",
+     null
+    ],
+    [
+     "Strother",
+     "Strer"
+    ],
+    [
+     "School of Radical Attention. And I have with me here",
+     null
+    ]
+   ],
+   "2": [
+    [
+     "Julian",
+     null
+    ],
+    [
+     "Chehirian who's",
+     "Chihiran, who is"
+    ],
+    [
+     "going to teach a sixeek studio seminar with us starting next Saturday, June 20th. Uh Julian, welcome and thank you for being here.",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "from their phenomenological",
+     null
+    ],
+    [
+     "enmeshment",
+     "enshment"
+    ],
+    [
+     "in the world",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "19th century",
+     null
+    ],
+    [
+     "psychotechnical",
+     "psychotnical"
+    ],
+    [
+     "experiments that want to turn me into a data set.",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "One, two, three. There might be a",
+     null
+    ],
+    [
+     "4th",
+     "fourth"
+    ],
+    [
+     "lurking back there. And this is the sound cage uh at Hugo",
+     null
+    ],
+    [
+     "Munsterberg's laboratory",
+     "Monsterberg's"
+    ]
+   ],
+   "63": [
+    [
+     "And I showed the photograph to Graham",
+     null
+    ],
+    [
+     "Burnett,",
+     "Bernett,"
+    ],
+    [
+     "who is my collaborator at this",
+     null
+    ]
+   ],
+   "69": [
+    [
+     "",
+     "strument"
+    ],
+    [
+     "laboratory by some historians of psychology.",
+     null
+    ]
+   ],
+   "76": [
+    [
+     "zone for this seminar that I am so excited to be teaching here at the",
+     null
+    ],
+    [
+     "Strother",
+     "Stellar"
+    ],
+    [
+     "School of Radical Attention this",
+     null
+    ]
+   ],
+   "114": [
+    [
+     "we believe, first developed as a prototype by the",
+     null
+    ],
+    [
+     "German-American",
+     "German American"
+    ],
+    [
+     "psychologist Hugo Monsterberg.",
+     null
+    ]
+   ],
+   "115": [
+    [
+     "It was refined and popularized by Edward B.",
+     null
+    ],
+    [
+     "Titchener",
+     "Tikner"
+    ],
+    [
+     "who also from whom we get the term intensity.",
+     null
+    ]
+   ],
+   "123": [
+    [
+     "Titchener,",
+     "Tickner,"
+    ],
+    [
+     "on the other hand, was deeply committed to this academic psychology, this world of academic psychology that was rather inward-facing.",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "He follows this program of introspectionism that he picks up from his mentor for from",
+     null
+    ],
+    [
+     "Wilhelm Wundt.",
+     "Wilhham Vunt."
+    ],
+    [
+     "This",
+     null
+    ]
+   ],
+   "139": [
+    [
+     "and that the way in which that the laboratory explodes outside of the walls is also in an important sense what",
+     null
+    ],
+    [
+     "intensity",
+     "attensity"
+    ],
+    [
+     "is exploring. And so I think",
+     null
+    ]
+   ],
+   "142": [
+    [
+     "Monstraberg and",
+     null
+    ],
+    [
+     "Titchener,",
+     "Tikner,"
+    ],
+    [
+     "these two competing psychologists that had very different ideas about what the point was of examining the human mind.",
+     null
+    ]
+   ],
+   "143": [
+    [
+     "This is fascinating.",
+     null
+    ],
+    [
+     "",
+     "Yeah,"
+    ],
+    [
+     "I mean I I the the kind of the pitching of Monsterberg and",
+     null
+    ],
+    [
+     "Titchener",
+     "Tickner"
+    ],
+    [
+     "as these like um",
+     null
+    ]
+   ],
+   "144": [
+    [
+     "I guess like a kind of protobehaviorism on Monsterberg's side perhaps and then",
+     null
+    ],
+    [
+     "Titchener",
+     "Tekkner"
+    ],
+    [
+     "being the the continentalist",
+     null
+    ]
+   ],
+   "152": [
+    [
+     "that they're going to just sort of put through a system to then uh again like minimize workplace accidents, right?",
+     null
+    ],
+    [
+     "Or",
+     "are"
+    ],
+    [
+     "these sort of",
+     null
+    ],
+    [
+     "large-scale",
+     "largecale"
+    ],
+    [
+     "effective",
+     null
+    ]
+   ],
+   "164": [
+    [
+     "psychology by Edward",
+     null
+    ],
+    [
+     "B Titchener",
+     "Bickner"
+    ],
+    [
+     "which was owned in this case by Stella",
+     null
+    ]
+   ],
+   "165": [
+    [
+     "Sufinski it",
+     null
+    ],
+    [
+     "seems",
+     "seemed"
+    ],
+    [
+     "and we can really wonder who Stella",
+     null
+    ],
+    [
+     "Sufinski",
+     "Sufinsky"
+    ],
+    [
+     "was maybe a psychologist. So",
+     null
+    ]
+   ],
+   "192": [
+    [
+     "something that feels like I'm the opposite polarity of that kind of",
+     null
+    ],
+    [
+     "suffused",
+     "sused"
+    ],
+    [
+     "with humanism moment at least for me",
+     null
+    ]
+   ],
+   "201": [
+    [
+     "closet, more tables, a lot of tables, a reaction room. um",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "few bookshelves, a taste and smell room with a table and a case uh and then some unlabeled rooms.",
+     null
+    ]
+   ],
+   "243": [
+    [
+     "different direction uh but because we're talking about the non-human world bringing this in I think about um Robin Wall",
+     null
+    ],
+    [
+     "Kimmerer",
+     "Kimmer"
+    ],
+    [
+     "who's a",
+     null
+    ],
+    [
+     "Potawatomi",
+     "Pawatami"
+    ]
+   ],
+   "244": [
+    [
+     "ethnobotanist",
+     "ethnobbotonist"
+    ],
+    [
+     "and writer uh and um she talks about science and what science does and what science struggles to do",
+     null
+    ]
+   ],
+   "247": [
+    [
+     "wants to be a plant scientist because she wants to uh understand why",
+     null
+    ],
+    [
+     "asters",
+     "aers"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "goldenrod",
+     "golden rod"
+    ],
+    [
+     "look so beautiful together.",
+     null
+    ]
+   ],
+   "250": [
+    [
+     "Asters",
+     "aers"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "goldenrod",
+     "golden rod"
+    ],
+    [
+     "are um like purple and yellow which are contrasting colors in such a way that to the eye of a bee",
+     null
+    ]
+   ],
+   "251": [
+    [
+     "you're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "they're really they both really stand out in the environment. So to the bee to the pollinator that's interacting with both of these flowers it matters a lot that they look",
+     null
+    ]
+   ],
+   "265": [
+    [
+     "those externalities and if your consciousness is an",
+     null
+    ],
+    [
+     "ex",
+     ""
+    ],
+    [
+     "is an externality if your experience is an externality Then what are we even talking about if we're talking about attention?",
+     null
+    ]
+   ],
+   "273": [
+    [
+     "sanitization and",
+     null
+    ],
+    [
+     "hyper-normalization",
+     "hyper normalization"
+    ],
+    [
+     "and structuring of",
+     null
+    ]
+   ],
+   "279": [
+    [
+     "the unruly and the",
+     null
+    ],
+    [
+     "undomesticatable And.",
+     "undomemesticable."
+    ]
+   ],
+   "281": [
+    [
+     "is increasingly a",
+     null
+    ],
+    [
+     "rarefied",
+     "rarified"
+    ],
+    [
+     "kind of experience, which is gathering with one another, having read",
+     null
+    ]
+   ],
+   "290": [
+    [
+     "bringing in",
+     null
+    ],
+    [
+     "ethnobotany",
+     "ethnobbotany"
+    ],
+    [
+     "and a history of indigenous epistemologies.",
+     null
+    ]
+   ],
+   "301": [
+    [
+     "our own kind of we're going to be",
+     null
+    ],
+    [
+     "rewilding",
+     "rewing"
+    ],
+    [
+     "the data set. Rather than creating a data set, we're going to be creating, I",
+     null
+    ]
+   ],
+   "315": [
+    [
+     "And this is in the moment of the widespread diagnosis of",
+     null
+    ],
+    [
+     "neurasthenia",
+     "neurostthenia"
+    ],
+    [
+     "and attent an an attentional disorder of the 19th century if I've ever seen one.",
+     null
+    ]
+   ],
+   "332": [
+    [
+     "touching tactile like",
+     null
+    ],
+    [
+     "kinesthetic",
+     "canesthetic"
+    ],
+    [
+     "relationship to these devices. Um I mean that in itself feels like a radical way",
+     null
+    ]
+   ],
+   "344": [
+    [
+     "ancestors who were creating instruments like this to in a certain sense",
+     null
+    ],
+    [
+     "coerce",
+     "coers"
+    ]
+   ],
+   "391": [
+    [
+     "about you know I'm I'm personally very against AI but I imagine that the",
+     null
+    ],
+    [
+     "starry-eyed",
+     "stareyed"
+    ],
+    [
+     "entrepreneurs who came up with",
+     null
+    ]
+   ],
+   "415": [
+    [
+     "shellac 1939 record of the psychologist Carl",
+     null
+    ],
+    [
+     "Seashore's",
+     "Seashor's"
+    ],
+    [
+     "measures of musical talent. And you know, Seashore is",
+     null
+    ]
+   ],
+   "443": [
+    [
+     "psychotechnics",
+     "psychotnics"
+    ],
+    [
+     "starting next Saturday, June 20th. And uh it's going to be running for 6 weeks",
+     null
+    ]
+   ]
+  },
+  "fixes": 44,
+  "checked_seconds": 947.8,
+  "usd": 0.1343,
+  "version": 3,
+  "flagged": [
+   [
+    "0:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:08",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "13:48",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "14:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "14:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:25",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:54",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "19:07",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "19:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:37",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "21:45",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "37:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "39:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "39:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "47:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:18",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "53:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "54:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "55:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:58",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

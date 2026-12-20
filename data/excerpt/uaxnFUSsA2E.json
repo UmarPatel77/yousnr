@@ -1,0 +1,89 @@
+{
+ "made": "2026-12-20T00:55:41+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I'm a pure information processing machine",
+   "t": 194.6,
+   "line": 26
+  },
+  {
+   "text": "sound cage uh at Hugo Munsterberg's laboratory",
+   "t": 431.9,
+   "line": 57
+  },
+  {
+   "text": "the brass instrument",
+   "t": 526.0,
+   "line": 68
+  },
+  {
+   "text": "Edward B. Titchener",
+   "t": 892.0,
+   "line": 115
+  },
+  {
+   "text": "a subject without being a subjectivity",
+   "t": 1007.2,
+   "line": 128
+  },
+  {
+   "text": "the mortuary of attention",
+   "t": 1322.3,
+   "line": 166
+  },
+  {
+   "text": "externalities",
+   "t": 1828.4,
+   "line": 234
+  },
+  {
+   "text": "asters and goldenrod look so beautiful together",
+   "t": 1935.7,
+   "line": 247
+  },
+  {
+   "text": "rewilding the data set",
+   "t": 2371.7,
+   "line": 301
+  },
+  {
+   "text": "speculative psychotechnics",
+   "t": 2397.3,
+   "line": 304
+  },
+  {
+   "text": "vital reserves",
+   "t": 2455.6,
+   "line": 312
+  },
+  {
+   "text": "neurasthenia",
+   "t": 2475.5,
+   "line": 315
+  },
+  {
+   "text": "epistemology is on a need to know basis",
+   "t": 2526.2,
+   "line": 322
+  },
+  {
+   "text": "newly and recently merciless",
+   "t": 2742.8,
+   "line": 349
+  },
+  {
+   "text": "internal family systems",
+   "t": 3210.5,
+   "line": 409
+  },
+  {
+   "text": "Carl Seashore's measures of musical talent",
+   "t": 3259.6,
+   "line": 415
+  }
+ ],
+ "cost": 0.03505,
+ "dropped": 0
+}
