@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-20T01:08:14+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "almost 3 pound meatloaf",
+   "t": 57.3,
+   "line": 7
+  },
+  {
+   "text": "an experience simulator",
+   "t": 124.0,
+   "line": 15
+  },
+  {
+   "text": "liver and onion ice cream",
+   "t": 179.4,
+   "line": 23
+  },
+  {
+   "text": "You failed the pop quiz",
+   "t": 240.5,
+   "line": 31
+  },
+  {
+   "text": "lottery winners and paraplegics are equally happy",
+   "t": 251.6,
+   "line": 32
+  },
+  {
+   "text": "a knowledge gap",
+   "t": 268.1,
+   "line": 35
+  },
+  {
+   "text": "impact bias",
+   "t": 282.0,
+   "line": 37
+  },
+  {
+   "text": "happiness can be synthesized",
+   "t": 354.6,
+   "line": 45
+  },
+  {
+   "text": "psychological immune system",
+   "t": 385.6,
+   "line": 48
+  },
+  {
+   "text": "piece by piece",
+   "t": 449.9,
+   "line": 56
+  },
+  {
+   "text": "“the curse of knowledge.”",
+   "t": 522.3,
+   "line": 66
+  }
+ ],
+ "cost": 0.01087,
+ "dropped": 0
+}

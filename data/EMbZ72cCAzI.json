@@ -455,5 +455,115 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-20T01:07:52+00:00"
+ "added": "2026-12-20T01:07:52+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T20:07:52",
+  "lines": {
+   "23": [
+    [
+     "I mean, you know, Ben &",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "Jerry’s doesn’t have liver and onion ice cream, and it’s not because they whipped some up, tried it, and went yuck!",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "I have that in me that can convert poverty to riches, adversity to prosperity, I am more invulnerable than Achilles; fortune hath not one place to hit me.”",
+     null
+    ],
+    [
+     "What",
+     ""
+    ],
+    [
+     "Kind of remarkable machinery does this guy have in his head?",
+     null
+    ]
+   ]
+  },
+  "fixes": 2,
+  "checked_seconds": 123.6,
+  "usd": 0.0175,
+  "version": 3,
+  "flagged": [
+   [
+    "0:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:38",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
