@@ -495,5 +495,169 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-20T01:36:32+00:00"
+ "added": "2026-12-20T01:36:32+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T20:36:32",
+  "lines": {
+   "26": [
+    [
+     "you're cheating, you have K partners, which means",
+     null
+    ],
+    [
+     "you have K rolled",
+     "of Krolled"
+    ],
+    [
+     "states. And the states must remain consistent to each other. Uh, which means you have to",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "need to reorder like we had before. That means that we have uh O of K to the^",
+     null
+    ],
+    [
+     "power",
+     ""
+    ],
+    [
+     "of T",
+     null
+    ],
+    [
+     "times",
+     "time"
+    ],
+    [
+     "T factorial. If we look at this",
+     null
+    ]
+   ],
+   "43": [
+    [
+     "Okay. And now lastly, other",
+     null
+    ],
+    [
+     "heuristics",
+     "heristics"
+    ],
+    [
+     "for cheating. Uh we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "call these practically uh P of N with some",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "for other",
+     null
+    ],
+    [
+     "heuristics.",
+     "heristics."
+    ],
+    [
+     "We can simplify this to this which means it's worse than mplete.",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "care about this. Our assumptions was that you're straight and",
+     null
+    ],
+    [
+     "monogamous Yes.",
+     "monogous."
+    ]
+   ]
+  },
+  "fixes": 7,
+  "checked_seconds": 104.3,
+  "usd": 0.0148,
+  "version": 3,
+  "flagged": [
+   [
+    "0:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:17",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

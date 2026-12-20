@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-20T01:36:53+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "If you are in computer science, look forward",
+   "t": 23.8,
+   "line": 3
+  },
+  {
+   "text": "situationships are outside the scope of my research",
+   "t": 45.3,
+   "line": 7
+  },
+  {
+   "text": "cheating without loss of generality",
+   "t": 78.6,
+   "line": 11
+  },
+  {
+   "text": "rule number zero, don't let anyone find out",
+   "t": 154.7,
+   "line": 20
+  },
+  {
+   "text": "O of K to the^ power of T times T factorial",
+   "t": 254.3,
+   "line": 33
+  },
+  {
+   "text": "rename your contacts to Sarah to spam risk",
+   "t": 349.3,
+   "line": 44
+  },
+  {
+   "text": "it's worse than mplete",
+   "t": 380.5,
+   "line": 48
+  },
+  {
+   "text": "Your heartbreak is now a part of great research",
+   "t": 413.6,
+   "line": 52
+  },
+  {
+   "text": "Oh, so you're a virgin. Okay, got it",
+   "t": 452.6,
+   "line": 57
+  },
+  {
+   "text": "The many worlds interpretation",
+   "t": 464.4,
+   "line": 60
+  },
+  {
+   "text": "How can we turn this into an AI startup?",
+   "t": 515.4,
+   "line": 67
+  },
+  {
+   "text": "I'm banned off of every dating app",
+   "t": 536.4,
+   "line": 71
+  }
+ ],
+ "cost": 0.01265,
+ "dropped": 2
+}
