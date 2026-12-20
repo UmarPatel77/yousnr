@@ -1,0 +1,44 @@
+{
+ "made": "2026-12-20T01:09:53+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "inseparable from human freedom",
+   "t": 11.8,
+   "line": 1
+  },
+  {
+   "text": "just to pad their pockets",
+   "t": 62.1,
+   "line": 8
+  },
+  {
+   "text": "Take the industrial revolution",
+   "t": 64.9,
+   "line": 9
+  },
+  {
+   "text": "more than cogs in a machine",
+   "t": 87.1,
+   "line": 12
+  },
+  {
+   "text": "We don't need to have superhuman personal willpower. We need our friends",
+   "t": 102.4,
+   "line": 14
+  },
+  {
+   "text": "shared exploitation creates the possibility of a shared",
+   "t": 114.2,
+   "line": 15
+  },
+  {
+   "text": "at odds with human flourishing",
+   "t": 132.0,
+   "line": 18
+  }
+ ],
+ "cost": 0.00613,
+ "dropped": 0
+}

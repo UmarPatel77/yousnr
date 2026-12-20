@@ -95,5 +95,61 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-20T01:08:55+00:00"
+ "added": "2026-12-20T01:08:55+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-19T20:08:55",
+  "lines": {
+   "0": [
+    [
+     "My name is Josh",
+     null
+    ],
+    [
+     "Janicek.",
+     "Janisk."
+    ],
+    [
+     "I'm from Idaho. I got started welding in high school.",
+     null
+    ]
+   ],
+   "1": [
+    [
+     "you know, first time you do it, you're like, \"Holy hell.\" You know, it's hot, it's bright, it's like,",
+     null
+    ],
+    [
+     "\"Whoa!\"",
+     "\"Wo!\""
+    ],
+    [
+     "You know, it's very loud and there's just it's kind of like an assault on the senses.",
+     null
+    ]
+   ]
+  },
+  "fixes": 2,
+  "checked_seconds": 20.6,
+  "usd": 0.0029,
+  "version": 3,
+  "flagged": [
+   [
+    "0:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:29",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }

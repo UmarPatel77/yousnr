@@ -1,0 +1,44 @@
+{
+ "made": "2026-12-20T01:09:09+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "an assault on the senses",
+   "t": 38.2,
+   "line": 1
+  },
+  {
+   "text": "you can only see the puddle",
+   "t": 56.7,
+   "line": 4
+  },
+  {
+   "text": "getting sucked into the puddle",
+   "t": 63.0,
+   "line": 5
+  },
+  {
+   "text": "move the puddle around like it's your finger",
+   "t": 92.8,
+   "line": 8
+  },
+  {
+   "text": "\"What does it need?\"",
+   "t": 103.3,
+   "line": 10
+  },
+  {
+   "text": "when something is shouting for your attention",
+   "t": 112.0,
+   "line": 11
+  },
+  {
+   "text": "welding is my practice of attention",
+   "t": 119.4,
+   "line": 12
+  }
+ ],
+ "cost": 0.0059,
+ "dropped": 0
+}
