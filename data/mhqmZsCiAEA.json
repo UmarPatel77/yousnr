@@ -157,41 +157,131 @@
  "source": "youtube",
  "added": "2026-12-07T14:23:23+00:00",
  "corrected": {
-  "mode": "selective",
+  "mode": "full",
   "engines": [
+   "elevenlabs",
    "assemblyai"
   ],
-  "at": "2026-12-07T09:23:23",
-  "lines": {},
-  "fixes": 0,
-  "checked_seconds": 35.6,
-  "usd": 0.0026,
-  "version": 3,
-  "flagged": [
-   [
-    "0:25",
+  "at": "2026-12-19T21:37:57",
+  "lines": {
+   "7": [
     [
-     "name not in the title/description"
+     "I'm Miles Morales. Morales can't even say it right. Morales.",
+     null
+    ],
+    [
+     "It's",
+     ""
+    ],
+    [
+     "Morales. I got to be in Spanish. You",
+     null
+    ],
+    [
+     "gotta roll the R,",
+     "got a really hard,"
+    ],
+    [
+     "dude. Morales.",
+     null
     ]
    ],
-   [
-    "0:46",
+   "9": [
     [
-     "name not in the title/description"
+     "You know, you're pretty",
+     null
+    ],
+    [
+     "mouthy",
+     "mildly"
+    ],
+    [
+     "for a guy chained to a bag.",
+     null
     ]
    ],
-   [
-    "0:55",
+   "14": [
     [
-     "name not in the title/description"
+     "My dad is",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "die. You",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "help me.",
+     null
     ]
    ],
-   [
-    "1:48",
+   "15": [
     [
-     "name not in the title/description"
+     "Why should I care? This is what heroes do, man. What heroes do is die. My dad",
+     null
+    ],
+    [
+     "taught",
+     "told"
+    ],
+    [
+     "me that.",
+     null
+    ]
+   ],
+   "16": [
+    [
+     "See, you always",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "make a choice,",
+     null
+    ],
+    [
+     "Miles.",
+     "Smiles."
+    ],
+    [
+     "or the choice makes you.",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "Turn me into a superhero",
+     ""
+    ],
+    [
+     "I've asked you to be tough. You're not tough. You're strong.",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "I can give you what he took from you if you help me find",
+     null
+    ],
+    [
+     "him.",
+     "them."
     ]
    ]
-  ]
+  },
+  "fixes": 10,
+  "checked_seconds": 164,
+  "usd": 0.0232,
+  "version": 3
  }
 }
