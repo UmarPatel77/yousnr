@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-21T18:55:38+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Snowball beating his dog on the mic",
+   "t": 8.7,
+   "line": 0
+  },
+  {
+   "text": "your boy Demon Hart",
+   "t": 41.9,
+   "line": 4
+  },
+  {
+   "text": "dispatcher for the Red Cross",
+   "t": 73.5,
+   "line": 9
+  },
+  {
+   "text": "I'm going to call one of the customers",
+   "t": 132.9,
+   "line": 20
+  },
+  {
+   "text": "setting off our alarms in the database",
+   "t": 265.7,
+   "line": 42
+  },
+  {
+   "text": "he's blaming it on his wife. That's mad",
+   "t": 444.5,
+   "line": 69
+  },
+  {
+   "text": "Her therapist has told her it's beneficial",
+   "t": 448.3,
+   "line": 70
+  },
+  {
+   "text": "Yeah, he hacked himself",
+   "t": 536.2,
+   "line": 84
+  },
+  {
+   "text": "It's a computer, buddy",
+   "t": 556.0,
+   "line": 86
+  },
+  {
+   "text": "They changed the time on my computer",
+   "t": 666.7,
+   "line": 101
+  },
+  {
+   "text": "like a horror movie right now",
+   "t": 700.5,
+   "line": 106
+  },
+  {
+   "text": "I'm a United States Marine",
+   "t": 768.0,
+   "line": 116
+  },
+  {
+   "text": "he knows the mic is on",
+   "t": 917.8,
+   "line": 138
+  }
+ ],
+ "cost": 0.01375,
+ "dropped": 0
+}

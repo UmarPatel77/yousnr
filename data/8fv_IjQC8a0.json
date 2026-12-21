@@ -880,5 +880,207 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-21T18:55:13+00:00"
+ "added": "2026-12-21T18:55:13+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-21T13:55:14",
+  "lines": {
+   "31": [
+    [
+     "No, I just find that really",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "weird. Who's that?",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "Yeah. [laughter] Oh my god.",
+     null
+    ],
+    [
+     "Fucking",
+     "[ __ ]"
+    ],
+    [
+     "weirdo.",
+     null
+    ]
+   ],
+   "45": [
+    [
+     "Oh my god. Oh my god. [laughter] If I'm correct, there is three cars",
+     null
+    ],
+    [
+     "normally",
+     "notic"
+    ],
+    [
+     "parked outside. Correct.",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "by his name and how do they know your name James I want to report it so",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "bad cuz",
+     null
+    ]
+   ],
+   "61": [
+    [
+     "I handle this shit it's too",
+     "[ __ ]"
+    ]
+   ],
+   "63": [
+    [
+     "He's so unbothered as well.",
+     null
+    ],
+    [
+     "It's",
+     "That's"
+    ],
+    [
+     "so",
+     null
+    ],
+    [
+     "Yeah",
+     ""
+    ],
+    [
+     "crazy.",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "Yeah, [laughter] I'd be freaking out if someone random was like, \"It's telling me about my wife's full name.\" Like, what the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "This dog is constantly",
+     null
+    ]
+   ],
+   "126": [
+    [
+     "Whole situation is",
+     null
+    ],
+    [
+     "fucked And",
+     "[ __ ]"
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 112.8,
+  "usd": 0.016,
+  "version": 3,
+  "flagged": [
+   [
+    "0:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:40",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:13",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "3:31",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "4:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:28",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "6:32",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "6:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:44",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:42",
+    [
+     "bleeped by YouTube"
+    ]
+   ]
+  ]
+ }
 }
