@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-21T19:06:25+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Webcam, IT, and the drug",
+   "t": 6.4,
+   "line": 0
+  },
+  {
+   "text": "1,500 rubles every month",
+   "t": 51.9,
+   "line": 6
+  },
+  {
+   "text": "half of Russians with a university degree don't work in the field",
+   "t": 73.2,
+   "line": 9
+  },
+  {
+   "text": "one street cleaner who did",
+   "t": 96.0,
+   "line": 12
+  },
+  {
+   "text": "we use our diplomas as beer coasters",
+   "t": 107.1,
+   "line": 13
+  },
+  {
+   "text": "Technical information security",
+   "t": 114.0,
+   "line": 14
+  },
+  {
+   "text": "vibrators on windows",
+   "t": 118.2,
+   "line": 15
+  },
+  {
+   "text": "билет, an exam ticket",
+   "t": 168.0,
+   "line": 20
+  },
+  {
+   "text": "Kalava is a beautiful Russian word",
+   "t": 256.2,
+   "line": 32
+  },
+  {
+   "text": "He was just too tired",
+   "t": 308.0,
+   "line": 38
+  },
+  {
+   "text": "I didn't even read the assignment",
+   "t": 381.9,
+   "line": 47
+  },
+  {
+   "text": "something else was standing in our",
+   "t": 414.0,
+   "line": 51
+  },
+  {
+   "text": "\"Показывай код",
+   "t": 536.4,
+   "line": 66
+  },
+  {
+   "text": "why is it four?",
+   "t": 557.2,
+   "line": 68
+  },
+  {
+   "text": "very expensive beer coaster. Oh, wait. It was free",
+   "t": 570.2,
+   "line": 70
+  }
+ ],
+ "cost": 0.01174,
+ "dropped": 0
+}

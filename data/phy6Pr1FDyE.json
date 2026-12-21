@@ -1,0 +1,680 @@
+{
+ "id": "phy6Pr1FDyE",
+ "title": "My Degree from Russia Is Absolutely Useless",
+ "channel": "Ivan from Russia",
+ "published": "20261215",
+ "description": "In Russia, you don't pay for college. College pays you.\n\nHere's how I got my engineering degree",
+ "chapters": [],
+ "duration": 575,
+ "category": "Comedy",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/phy6Pr1FDyE/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjq64XZBg==|48#27#100#10#10#0#default#rs$AOn4CLAQ59ZmKQjQiyQuziKj902ww-gw2w|80#45#116#10#10#5000#M$M#rs$AOn4CLB4Y9Ym2zsc_JmEeRyA3atzooqnCg|160#90#116#5#5#5000#M$M#rs$AOn4CLB_VrZfywlhQOig8DknSKBXEaokPA|320#180#116#3#3#5000#M$M#rs$AOn4CLBefS1HIn2kPeuFHx8ncAje5e8x3Q",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 8.0,
+   "text": "Hi, I'm from Russia and we have a saying here. In Russia, there are three ways to get paid. Webcam, IT, and the drug",
+   "label": "0:00"
+  },
+  {
+   "start": 8.08,
+   "dur": 7.2,
+   "text": "trade. Of course, I choose web programming. So, after high school, I went to university to study programming.",
+   "label": "0:08"
+  },
+  {
+   "start": 15.28,
+   "dur": 8.239,
+   "text": "As a Russian, I find those stories about American student loans pretty scary. You borrow a ton of money to go to",
+   "label": "0:15"
+  },
+  {
+   "start": 23.519,
+   "dur": 8.08,
+   "text": "university and then you spend years paying it back. Here in Russia, if you get good enough scores on your final",
+   "label": "0:23"
+  },
+  {
+   "start": 31.599,
+   "dur": 8.48,
+   "text": "school exams, you can go to university for free. And there's more. If you get good grades at university, the",
+   "label": "0:31"
+  },
+  {
+   "start": 40.079,
+   "dur": 7.841,
+   "text": "government will actually pay you to study. This payment is called a stipendia, but the amount of money is",
+   "label": "0:40"
+  },
+  {
+   "start": 47.92,
+   "dur": 8.799,
+   "text": "often ridiculous. For example, I got 1,500 rubles every month. back then that was",
+   "label": "0:47"
+  },
+  {
+   "start": 56.719,
+   "dur": 7.201,
+   "text": "about $50. And if you don't get one of those free spots, you might as well not",
+   "label": "0:56"
+  },
+  {
+   "start": 63.92,
+   "dur": 7.76,
+   "text": "go to university at all because you will probably end up doing something completely different anyway. According",
+   "label": "1:03"
+  },
+  {
+   "start": 71.68,
+   "dur": 8.24,
+   "text": "to statistics, about half of Russians with a university degree don't work in the field they studied. The only reason",
+   "label": "1:11"
+  },
+  {
+   "start": 79.92,
+   "dur": 8.08,
+   "text": "we go to university is because when we were kids, our parents always told us, \"If you don't go to university, you'll",
+   "label": "1:19"
+  },
+  {
+   "start": 88.0,
+   "dur": 7.68,
+   "text": "be a street cleaner for the rest of your life.\" By the way, I know a bunch of programmers who never went to university",
+   "label": "1:28"
+  },
+  {
+   "start": 95.68,
+   "dur": 8.64,
+   "text": "and one street cleaner who did. So, for us, university is basically four more years of school, four more years of",
+   "label": "1:35"
+  },
+  {
+   "start": 104.32,
+   "dur": 5.839,
+   "text": "being a kid. And when we graduate, we use our diplomas as beer coasters.",
+   "label": "1:44"
+  },
+  {
+   "start": 110.159,
+   "dur": 8.081,
+   "text": "Here's my diploma. By the way, look at this subject. Technical information security. They taught us how to put",
+   "label": "1:50"
+  },
+  {
+   "start": 118.24,
+   "dur": 8.08,
+   "text": "vibrators on windows so that people outside couldn't use a laser to listen to what we were saying inside. And",
+   "label": "1:58"
+  },
+  {
+   "start": 126.32,
+   "dur": 7.999,
+   "text": "during our very first class, the professor told us, \"If you don't miss any classes, I'll only ask you one",
+   "label": "2:06"
+  },
+  {
+   "start": 134.319,
+   "dur": 8.481,
+   "text": "question. during the exam, but if you skip classes, you will have to take the full exam. This was our first class on",
+   "label": "2:14"
+  },
+  {
+   "start": 142.8,
+   "dur": 10.799,
+   "text": "Saturday mornings. I slept through it once, then I did it again, and I thought, well, what's the point of going anymore, so I had to take the full exam.",
+   "label": "2:22"
+  },
+  {
+   "start": 153.599,
+   "dur": 8.241,
+   "text": "There were only three guys like me who had skipped classes and about 30 students who only had to answer one",
+   "label": "2:33"
+  },
+  {
+   "start": 161.84,
+   "dur": 8.399,
+   "text": "question. By the way, when you come to take an exam in Russia, you randomly pick a billet, an exam ticket. It's a",
+   "label": "2:41"
+  },
+  {
+   "start": 170.239,
+   "dur": 7.201,
+   "text": "piece of paper with several big questions on it. And there can be 50 of these tickets, sometimes even a hundred,",
+   "label": "2:50"
+  },
+  {
+   "start": 177.44,
+   "dur": 4.24,
+   "text": "all with different questions. You get the full list of questions in advance.",
+   "label": "2:57"
+  },
+  {
+   "start": 181.68,
+   "dur": 7.68,
+   "text": "So, you can prepare all your answers at home. But when you come to the exam, you are only allowed to bring those answers",
+   "label": "3:01"
+  },
+  {
+   "start": 189.36,
+   "dur": 8.879,
+   "text": "in one place inside your head. That's a lot of information. So in Russia, we have an entire industry built around",
+   "label": "3:09"
+  },
+  {
+   "start": 198.239,
+   "dur": 6.881,
+   "text": "cheating on exams. Everybody hides little pieces of paper with answers under their clothes. In Russia, we call",
+   "label": "3:18"
+  },
+  {
+   "start": 205.12,
+   "dur": 6.399,
+   "text": "them, basically cheat sheets. And if you are willing to spend a little money, you",
+   "label": "3:25"
+  },
+  {
+   "start": 211.519,
+   "dur": 8.881,
+   "text": "can even rent a tiny hiden earpiece. And your friend can sit at home and read [music] you the answers straight into",
+   "label": "3:31"
+  },
+  {
+   "start": 220.4,
+   "dur": 9.04,
+   "text": "your ear. And when it's time to write your final thesis to get your degree, there are actual companies. You can pay to write the whole thing for you. Oh,",
+   "label": "3:40"
+  },
+  {
+   "start": 229.44,
+   "dur": 9.28,
+   "text": "and every student has this little book called Zachka. It's a great book. This is where our professors write down all",
+   "label": "3:49"
+  },
+  {
+   "start": 238.72,
+   "dur": 8.239,
+   "text": "our grades. And the most important part of preparing for an exam, you open your window at night. You hold your great",
+   "label": "3:58"
+  },
+  {
+   "start": 246.959,
+   "dur": 9.28,
+   "text": "book outside and you scream like this.",
+   "label": "4:06"
+  },
+  {
+   "start": 256.239,
+   "dur": 8.001,
+   "text": "Kalava is a beautiful Russian word. It means getting something without paying for it or doing any work. So, I didn't",
+   "label": "4:16"
+  },
+  {
+   "start": 264.24,
+   "dur": 6.239,
+   "text": "prepare at all. I was just hoping I'd be able to cheat using my phone. It took",
+   "label": "4:24"
+  },
+  {
+   "start": 270.479,
+   "dur": 7.521,
+   "text": "our professor 4 hours to ask 30 students one question each because every time",
+   "label": "4:30"
+  },
+  {
+   "start": 278.0,
+   "dur": 9.28,
+   "text": "someone got an answer wrong, he asked them another question. And all of this was happening in the summer, 35° C.",
+   "label": "4:38"
+  },
+  {
+   "start": 287.28,
+   "dur": 8.72,
+   "text": "That's 95° F. And finally, it was our turn. The three guys who skipped classes, our professor was practically",
+   "label": "4:47"
+  },
+  {
+   "start": 296.0,
+   "dur": 10.8,
+   "text": "lying in his chair. His shirt was completely wet from sweat. He undid the top button of his shirt and just asked for our grade books and we all passed.",
+   "label": "4:56"
+  },
+  {
+   "start": 306.8,
+   "dur": 3.04,
+   "text": "Zero questions. He was just too tired.",
+   "label": "5:06"
+  },
+  {
+   "start": 309.84,
+   "dur": 8.639,
+   "text": "Another professor surprised me even more. He taught some class where we had to come in early in the morning, sit in front of a computer for 3 hours and",
+   "label": "5:09"
+  },
+  {
+   "start": 318.479,
+   "dur": 9.361,
+   "text": "write some code. We had to finish eight big assignments over 6 months. Each of these assignments is called a laborator.",
+   "label": "5:18"
+  },
+  {
+   "start": 327.84,
+   "dur": 9.52,
+   "text": "Basically, a little project, in our case, a computer program that does something. So, naturally, I spent all three of those hours sleeping at home.",
+   "label": "5:27"
+  },
+  {
+   "start": 337.36,
+   "dur": 11.44,
+   "text": "And I woke into the classroom 1 minute before the class ends, still wearing my jacket, only three people in the room, our professor and two of my classmates.",
+   "label": "5:37"
+  },
+  {
+   "start": 348.8,
+   "dur": 5.28,
+   "text": "I say hello to the professor and then I walk over to say hi to my friends.",
+   "label": "5:48"
+  },
+  {
+   "start": 354.08,
+   "dur": 7.679,
+   "text": "They're sitting together at one computer and then they call the professor over to show him what they've been working on",
+   "label": "5:54"
+  },
+  {
+   "start": 361.759,
+   "dur": 8.56,
+   "text": "for the last 3 hours. The program works perfectly. So the professor asks my first friend for his last name and puts",
+   "label": "6:01"
+  },
+  {
+   "start": 370.319,
+   "dur": 9.041,
+   "text": "a check mark next to his name. Asks my second friend for his last name. Another check mark. And then he asks me for my",
+   "label": "6:10"
+  },
+  {
+   "start": 379.36,
+   "dur": 9.279,
+   "text": "last name. Another check mark. I didn't even read the assignment. I literally just walked in. I'm still wearing my",
+   "label": "6:19"
+  },
+  {
+   "start": 388.639,
+   "dur": 7.64,
+   "text": "jacket. I wasn't even there. And one of our professors was a really hot woman,",
+   "label": "6:28"
+  },
+  {
+   "start": 396.279,
+   "dur": 3.48,
+   "text": "[clears throat]",
+   "label": "6:36"
+  },
+  {
+   "start": 399.759,
+   "dur": 9.041,
+   "text": "always wearing tight dresses. and she taught us electrical engineering and circuit design, you know, coils,",
+   "label": "6:39"
+  },
+  {
+   "start": 408.8,
+   "dur": 7.679,
+   "text": "capacitors, standing waves. But every time she walked into the classroom, something else was standing in our",
+   "label": "6:48"
+  },
+  {
+   "start": 416.479,
+   "dur": 9.361,
+   "text": "pants. All the girls had zero problems with her assignments and exams. But the boys, no chance. She always ask you a",
+   "label": "6:56"
+  },
+  {
+   "start": 425.84,
+   "dur": 7.68,
+   "text": "ton of questions you had no chance of answering. And then you'd spend weeks chasing her around the university. You",
+   "label": "7:05"
+  },
+  {
+   "start": 433.52,
+   "dur": 9.119,
+   "text": "finally find the answers to her questions and she gives you new questions. And when she finally had enough fun playing with you, she'd write",
+   "label": "7:13"
+  },
+  {
+   "start": 442.639,
+   "dur": 8.481,
+   "text": "a grade in your grade book. But one time I got to mess with her instead. At one point, they made her teach a very",
+   "label": "7:22"
+  },
+  {
+   "start": 451.12,
+   "dur": 8.0,
+   "text": "strange subject for a whole semester. It wasn't even her area. Something like general information technology. So if",
+   "label": "7:31"
+  },
+  {
+   "start": 459.12,
+   "dur": 7.84,
+   "text": "you wanted to skip an assignment, you could just write a couple of articles for some website she was running. Our",
+   "label": "7:39"
+  },
+  {
+   "start": 466.96,
+   "dur": 7.6,
+   "text": "very first assignment was to make a PowerPoint presentation. Then we somehow [music] moved on to using quantum",
+   "label": "7:46"
+  },
+  {
+   "start": 474.56,
+   "dur": 8.96,
+   "text": "computers through the cloud. And then they told us to build our own neural networks. Honestly, this assignment",
+   "label": "7:54"
+  },
+  {
+   "start": 483.52,
+   "dur": 5.44,
+   "text": "turned me on. All my other classmates wrote articles for her website instead.",
+   "label": "8:03"
+  },
+  {
+   "start": 488.96,
+   "dur": 6.959,
+   "text": "But I spent a couple of evenings watching YouTube tutorials and I actually managed to build a little",
+   "label": "8:08"
+  },
+  {
+   "start": 495.919,
+   "dur": 6.4,
+   "text": "neural network. It could recognize any digit. I drew with my mouse. So I came",
+   "label": "8:15"
+  },
+  {
+   "start": 502.319,
+   "dur": 9.361,
+   "text": "to class and announced that I'd built a neural network. Everybody stopped what they were doing. This was in 2017 by the",
+   "label": "8:22"
+  },
+  {
+   "start": 511.68,
+   "dur": 11.919,
+   "text": "way. No chat GPT back then. Neural networks weren't a part of our everyday lives. So, I draw the number three with my mouse and the program says three.",
+   "label": "8:31"
+  },
+  {
+   "start": 523.599,
+   "dur": 11.441,
+   "text": "Complete silence in the classroom. She stares at the screen for about 30 seconds trying to find something wrong with my program, trying to prove to everyone that I didn't make it myself.",
+   "label": "8:43"
+  },
+  {
+   "start": 535.04,
+   "dur": 9.2,
+   "text": "And then she says, \"Pakazot, show me the code.\" She has absolutely no idea what she's looking at. and she points at a",
+   "label": "8:55"
+  },
+  {
+   "start": 544.24,
+   "dur": 7.68,
+   "text": "line of code that uh well, let me explain it in a way that makes sense even if you are not a programmer. She",
+   "label": "9:04"
+  },
+  {
+   "start": 551.92,
+   "dur": 9.039,
+   "text": "basically picks a random line that says 2 + 2 equals 4 and she asks me why is it four? Everybody just burst out laughing.",
+   "label": "9:11"
+  },
+  {
+   "start": 560.959,
+   "dur": 7.921,
+   "text": "She realized up and without even waiting for my answer, she gave me a check mark. So, now I've got an",
+   "label": "9:20"
+  },
+  {
+   "start": 568.88,
+   "dur": null,
+   "text": "engineering degree and a very expensive beer coaster. Oh, wait. It was free.",
+   "label": "9:28"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-21T19:06:03+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-21T14:06:03",
+  "lines": {
+   "8": [
+    [
+     "go to university at all because",
+     null
+    ],
+    [
+     "you'll",
+     "you will"
+    ],
+    [
+     "probably end up doing something completely different anyway. According",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "question. By the way, when you come to take an exam in Russia, you randomly pick a",
+     null
+    ],
+    [
+     "билет,",
+     "billet,"
+    ],
+    [
+     "an exam ticket. It's a",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "them, basically cheat sheets. And if",
+     null
+    ],
+    [
+     "you're",
+     "you are"
+    ],
+    [
+     "willing to spend a little money, you",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "can even rent a tiny",
+     null
+    ],
+    [
+     "hidden",
+     "hiden"
+    ],
+    [
+     "earpiece. And your friend can sit at home and read [music] you the answers straight into",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "and every student has this little book called Zachka. It's a",
+     null
+    ],
+    [
+     "grade",
+     "great"
+    ],
+    [
+     "book. This is where our professors write down all",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "our grades. And the most important part of preparing for an exam, you open your window at night. You hold your",
+     null
+    ],
+    [
+     "grade",
+     "great"
+    ]
+   ],
+   "64": [
+    [
+     "way. No",
+     null
+    ],
+    [
+     "ChatGPT",
+     "chat GPT"
+    ],
+    [
+     "back then. Neural networks weren't a part of our everyday lives. So, I draw the number three with my mouse and the program says three.",
+     null
+    ]
+   ],
+   "66": [
+    [
+     "And then she says,",
+     null
+    ],
+    [
+     "\"Показывай код,",
+     "\"Pakazot,"
+    ],
+    [
+     "show me the code.\" She has absolutely no idea what she's looking at. and she points at a",
+     null
+    ]
+   ]
+  },
+  "fixes": 8,
+  "checked_seconds": 168.6,
+  "usd": 0.0239,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:40",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "1:03",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:58",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:41",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:31",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:49",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:16",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "5:18",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "6:36",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:22",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:31",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:55",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "9:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
+}
