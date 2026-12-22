@@ -1,0 +1,624 @@
+{
+ "id": "x9zWjQV1nYE",
+ "title": "You MUST stop doomscrolling (why creating content is worse for you than consuming content)",
+ "channel": "Dr. Gavin G. Cook",
+ "published": "20261221",
+ "description": "If we can understand why content creation may be worse for you than content consumption, we can stop doom scrolling forever. \n\nPart of the reason for this is that everything involves gambling. \n\n(For context: I posted my first short-form video April 2026 and have almost 700K followers across Instagram, RedNote / 小红书, TikTok, and Facebook; also I used to research how social media works as a PhD student. Those are some of the many reasons I am extremely passionate about this and hope to help recalibrate your relationship with your phone 🥺)\n\nConsuming content is a form of gambling. It is one of the reasons it is so addictive. Creating content is also a form of gambling, but not in the ways that you might think. \n\nBecause I respect your time: the clearest and most effective tactic to stop doomscrolling is to understand how to stop the feedback loops of cheap dopamine. The most effective way I’ve ever found to do this is to set up scheduled blocks with an app like Freedom.to. \n\nI am not paid by them! This is purely for the love of the game! I love the app and highly recommend it. \n\nApps like OneSec, Brick, and Self Control also have their place. You may notice that there is a lot of fighting fire with fire here: using technological solutions to fight a technological problem. There is a lot of room for non-technological solutions, but most of those involve replacing tasks your phone does with analog or lower-tech, lo-fi digital alternatives. That is another story. \n\nAlso, very importantly here, certain types of activities had different types of rewards. That is one of the most important points in this video, and I will be exploring it later because it is a pretty magical concept for unlocking not just productivity but general life joy. \n\nI hope this helps you as much as it has helped me",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The psychology of addiction"
+  },
+  {
+   "start": 60,
+   "title": "Chapter 2: Gambling and digital behavior"
+  },
+  {
+   "start": 362,
+   "title": "Chapter 3: Creation as a gambling loop"
+  },
+  {
+   "start": 522,
+   "title": "Chapter 4: Pleasure types and feedback"
+  },
+  {
+   "start": 671,
+   "title": "Chapter 5: Breaking the feedback loop"
+  }
+ ],
+ "duration": 769,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/x9zWjQV1nYE/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjG46bZBg==|48#27#100#10#10#0#default#rs$AOn4CLBaF8Iua2UVYEuP7pe5azAbyuzISw|80#45#155#10#10#5000#M$M#rs$AOn4CLA7Cr4ZiJhKxunhzPZmotwqWNs4OA|160#90#155#5#5#5000#M$M#rs$AOn4CLB3ys7lCBdB_hCGIqLSZJ9U-zMBdg|320#180#155#3#3#5000#M$M#rs$AOn4CLDlx58LuRy-FPqMdkLmiG99zDuKrA",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 9.04,
+   "text": "Couple things to cover. It's going to be a lot of fun. This is going to sound weird, but please listen closely to this because this has the potential to turn",
+   "label": "0:00"
+  },
+  {
+   "start": 9.04,
+   "dur": 6.719,
+   "text": "your phone from an addictive black box that's ruining your attention span into a tool that you can actually use to",
+   "label": "0:09"
+  },
+  {
+   "start": 15.759,
+   "dur": 9.76,
+   "text": "improve your life. Content creation is more addictive than doom scrolling. It is addictive in a very specific way that I don't think people talk about a lot.",
+   "label": "0:15"
+  },
+  {
+   "start": 25.519,
+   "dur": 7.281,
+   "text": "And understanding how and why this is the case can help you completely quit doom scrolling almost automatically and",
+   "label": "0:25"
+  },
+  {
+   "start": 32.8,
+   "dur": 8.0,
+   "text": "basically fix any other element of your life that might be addictive, which I think is really cool. And also, by the way, help you have a lot more fun in",
+   "label": "0:32"
+  },
+  {
+   "start": 40.8,
+   "dur": 7.439,
+   "text": "every element of your life because you're not going to be stuck in what we're going to call feedback loops of cheap dopamine, but you'll have more",
+   "label": "0:40"
+  },
+  {
+   "start": 48.239,
+   "dur": 11.921,
+   "text": "meaningful, more organic connections with yourself and your mind and also with other people. And I hope this helps you as much as it has helped me. One of the core concepts here is gambling.",
+   "label": "0:48"
+  },
+  {
+   "start": 60.16,
+   "dur": 10.319,
+   "text": "Going to have fun talking about gambling and why we should not bring gambling to everything. And a big part of this is the difference between creation and consumption.",
+   "label": "1:00"
+  },
+  {
+   "start": 70.479,
+   "dur": 8.64,
+   "text": "So people call slot machines the onearmed bandit because slot machines take money from people. They do this",
+   "label": "1:10"
+  },
+  {
+   "start": 79.119,
+   "dur": 8.161,
+   "text": "because they're very addictive and they're addictive for two reasons. One is intermittent reward. The second is",
+   "label": "1:19"
+  },
+  {
+   "start": 87.28,
+   "dur": 7.68,
+   "text": "variable reward. The classic experiment that people have done for intermittent reward is they'll take rats or some",
+   "label": "1:27"
+  },
+  {
+   "start": 94.96,
+   "dur": 8.72,
+   "text": "other animal model and uh when I say some other animal model, that's going to include humans in a second as you'll see. And then they give the rats like",
+   "label": "1:34"
+  },
+  {
+   "start": 103.68,
+   "dur": 8.56,
+   "text": "sort of sugary drink solution from like a bottle and if the rats hit a button, they get a hit of sugar. You might think that it would be more addictive for the",
+   "label": "1:43"
+  },
+  {
+   "start": 112.24,
+   "dur": 6.879,
+   "text": "rats to get one sugar hit for one button press than it would be for the rats to",
+   "label": "1:52"
+  },
+  {
+   "start": 119.119,
+   "dur": 7.921,
+   "text": "get maybe a sugar hit for every couple of button presses. It turns out that it's actually way more addictive for rats if they have to hit the button two",
+   "label": "1:59"
+  },
+  {
+   "start": 127.04,
+   "dur": 7.52,
+   "text": "to three to four to five times to get the sugar hit than if they get the sugar hit every time. There's something about the intermittent reward to not knowing",
+   "label": "2:07"
+  },
+  {
+   "start": 134.56,
+   "dur": 8.16,
+   "text": "when the reward is going to come that makes these rewards a lot more addictive which is kind of wild. The second thing that can make this sort of thing",
+   "label": "2:14"
+  },
+  {
+   "start": 142.72,
+   "dur": 9.2,
+   "text": "addictive is if it there is a variable reward. If the rat doesn't know if it's going to get like two hits of sugar versus three versus four versus one.",
+   "label": "2:22"
+  },
+  {
+   "start": 151.92,
+   "dur": 1.44,
+   "text": "That type of thing is very addictive.",
+   "label": "2:31"
+  },
+  {
+   "start": 153.36,
+   "dur": 7.12,
+   "text": "And one reason for this potentially is that intermittent plus variable reward mirrors a lot of food finding tasks not just for humans but across the animal",
+   "label": "2:33"
+  },
+  {
+   "start": 160.48,
+   "dur": 4.08,
+   "text": "kingdom in evolutionary time. So there are reasons that we like these things.",
+   "label": "2:40"
+  },
+  {
+   "start": 164.56,
+   "dur": 6.88,
+   "text": "Similarly, we like salty food, sugary food, fatty food, all that for very",
+   "label": "2:44"
+  },
+  {
+   "start": 171.44,
+   "dur": 8.079,
+   "text": "clear evolutionary reasons. Our brains and our bodies have evolved to find those things rewarding because they were",
+   "label": "2:51"
+  },
+  {
+   "start": 179.519,
+   "dur": 8.321,
+   "text": "rare in evolutionary time and we kind of need them. they contain nutrients that we need. That's a bit of a simplification, but that helps us understand a bit about why we are wired",
+   "label": "2:59"
+  },
+  {
+   "start": 187.84,
+   "dur": 8.88,
+   "text": "for this. And I want to also clarify this is not just us. This is, as I mentioned earlier, includes all sorts of mammals, includes like non-mamal",
+   "label": "3:07"
+  },
+  {
+   "start": 196.72,
+   "dur": 6.879,
+   "text": "animals, potentially plants in some ways for some of this evolutionary reward-seeking behavior. But we know",
+   "label": "3:16"
+  },
+  {
+   "start": 203.599,
+   "dur": 8.961,
+   "text": "that in gambling this hits humans really hard. And if you think that the analogy of the rat hitting a button and maybe",
+   "label": "3:23"
+  },
+  {
+   "start": 212.56,
+   "dur": 8.319,
+   "text": "getting a sugar dose is strange, um, that is basically what happens with us and our phones. Because I'm sure you've",
+   "label": "3:32"
+  },
+  {
+   "start": 220.879,
+   "dur": 7.121,
+   "text": "heard the phrase mythical real pool. I like it when I'm on Instagram and refresh the reels and then it's boom, I",
+   "label": "3:40"
+  },
+  {
+   "start": 228.0,
+   "dur": 8.159,
+   "text": "see something magical or my friend sends me something that is magical. More on that in a little bit. But this sort of thing on TikTok and YouTube for",
+   "label": "3:48"
+  },
+  {
+   "start": 236.159,
+   "dur": 8.881,
+   "text": "algorithmic media is the clearest example of how gambling based mechanisms have intruded on the consumption of",
+   "label": "3:56"
+  },
+  {
+   "start": 245.04,
+   "dur": 8.559,
+   "text": "various forms of content in media. We also see this a little bit with video games with the loot boxes which are kind of the first major example of mainstream",
+   "label": "4:05"
+  },
+  {
+   "start": 253.599,
+   "dur": 8.001,
+   "text": "gambling based mechanisms in content consumption. People play video games all of a sudden boom they're hit with loot boxes that's gambling. Now there's a lot",
+   "label": "4:13"
+  },
+  {
+   "start": 261.6,
+   "dur": 8.96,
+   "text": "of long form and short form based essentially gambling consumption with content and that is rough because if you",
+   "label": "4:21"
+  },
+  {
+   "start": 270.56,
+   "dur": 7.84,
+   "text": "keep refreshing your main page on YouTube keep going through reels you're essentially caught in these feedback",
+   "label": "4:30"
+  },
+  {
+   "start": 278.4,
+   "dur": 8.32,
+   "text": "loops and these feedback loops can get pretty nasty. I think a people think of smoking kind of like this where there's",
+   "label": "4:38"
+  },
+  {
+   "start": 286.72,
+   "dur": 7.039,
+   "text": "a clear association between a certain action and then a felt reward. Our",
+   "label": "4:46"
+  },
+  {
+   "start": 293.759,
+   "dur": 8.0,
+   "text": "phones are basically like this where we pick up our phone, we get a reward. Pick up the phone, get a reward. And doing",
+   "label": "4:53"
+  },
+  {
+   "start": 301.759,
+   "dur": 7.201,
+   "text": "something like reading has a much longer feedback loop before we get a reward and",
+   "label": "5:01"
+  },
+  {
+   "start": 308.96,
+   "dur": 6.32,
+   "text": "the reward is going to be smaller and subtler. Though I do think a subject we're going to introduce now is the idea",
+   "label": "5:08"
+  },
+  {
+   "start": 315.28,
+   "dur": 8.8,
+   "text": "of reward type because when we think of a rat pressing the button and getting the sugar or a",
+   "label": "5:15"
+  },
+  {
+   "start": 324.08,
+   "dur": 8.8,
+   "text": "monkey or a similar animal model that is kind of a short-term dopamine hit and there's all this conversation about dopamine, serotonin, various",
+   "label": "5:24"
+  },
+  {
+   "start": 332.88,
+   "dur": 7.92,
+   "text": "neurotransmitters and how we generally as humans along with many other animals pursue cheap dopamine. This concept of",
+   "label": "5:32"
+  },
+  {
+   "start": 340.8,
+   "dur": 6.48,
+   "text": "reward type I think is very under discussed. It definitely merits its own video but we can use it to help understand why reading might not give us",
+   "label": "5:40"
+  },
+  {
+   "start": 347.28,
+   "dur": 8.4,
+   "text": "this immediate dopamine hit that we get from say doom scrolling but the types of rewards that we get from reading are",
+   "label": "5:47"
+  },
+  {
+   "start": 355.68,
+   "dur": 6.64,
+   "text": "much more sustainable and actually build us over time. So we're going to come back to that. But I now want to get to content creation because you might think",
+   "label": "5:55"
+  },
+  {
+   "start": 362.32,
+   "dur": 6.64,
+   "text": "okay why does this matter? We've seen gambling and turn on consumption. Okay, but what does this have to do with with",
+   "label": "6:02"
+  },
+  {
+   "start": 368.96,
+   "dur": 8.799,
+   "text": "content creation? And that is unfortunately the reason why content creation is so addictive. Content creation is gambling plus creation. I",
+   "label": "6:08"
+  },
+  {
+   "start": 377.759,
+   "dur": 7.921,
+   "text": "want you to imagine that your film director forger 50 years ago. If you are really on fire, you can bang out maybe a",
+   "label": "6:17"
+  },
+  {
+   "start": 385.68,
+   "dur": 7.359,
+   "text": "couple of movies per year. That's not that many, as they say, shots on [snorts] target. I create content on",
+   "label": "6:25"
+  },
+  {
+   "start": 393.039,
+   "dur": 9.041,
+   "text": "short form platforms. I can do 10 takes, 10 videos per day with no AI, no AI",
+   "label": "6:33"
+  },
+  {
+   "start": 402.08,
+   "dur": 8.559,
+   "text": "scripting, just purely. I've been doing this now for about eight months and I have a large volume of topics to draw upon that I haven't even talked about",
+   "label": "6:42"
+  },
+  {
+   "start": 410.639,
+   "dur": 11.68,
+   "text": "because I've researched them. I'm just obsessed with them outside of work and I can just hit go and I know how to roll up a script pretty quickly. That is very quick compared to four movies a year.",
+   "label": "6:50"
+  },
+  {
+   "start": 422.319,
+   "dur": 10.32,
+   "text": "What's more, somebody releases a movie and they get a little bit of feedback over a couple of months to a year, and it's not super detailed feedback either.",
+   "label": "7:02"
+  },
+  {
+   "start": 432.639,
+   "dur": 9.12,
+   "text": "If I release a piece of short form content, I get all sorts of feedback immediately. I know who watched it, where they're based, I know their",
+   "label": "7:12"
+  },
+  {
+   "start": 441.759,
+   "dur": 8.801,
+   "text": "country of origin, I know, generally speaking, this is inferred, their age, and their gender identity. I get all of that because you get all these metrics.",
+   "label": "7:21"
+  },
+  {
+   "start": 450.56,
+   "dur": 7.68,
+   "text": "I can tell you get these things called retention curves where it shows you exactly where people stopped watching. I",
+   "label": "7:30"
+  },
+  {
+   "start": 458.24,
+   "dur": 9.359,
+   "text": "get all that. That's a lot. That's crazy. There's so much information and you get it so quickly that it essentially feels like gambling with",
+   "label": "7:38"
+  },
+  {
+   "start": 467.599,
+   "dur": 8.16,
+   "text": "creation. And what's more, the same video, you never know when a video is going to hit. This is something content creators say all the time. You never know when a video is going to hit. You",
+   "label": "7:47"
+  },
+  {
+   "start": 475.759,
+   "dur": 8.321,
+   "text": "can kind of predict it and some of the absolute best in the game really have a sense on it. But there is almost always an element of randomness. So what is",
+   "label": "7:55"
+  },
+  {
+   "start": 484.08,
+   "dur": 8.16,
+   "text": "that? That is intermittent reward plus variable reward. And game gambling has been introduced into the creative",
+   "label": "8:04"
+  },
+  {
+   "start": 492.24,
+   "dur": 7.76,
+   "text": "process for the first time in human history. And I don't think we understand enough of what this is actually doing to our brains and how this is affecting us.",
+   "label": "8:12"
+  },
+  {
+   "start": 500.0,
+   "dur": 5.039,
+   "text": "Because previously gambling and creation have been almost totally separate.",
+   "label": "8:20"
+  },
+  {
+   "start": 505.039,
+   "dur": 7.761,
+   "text": "People will say that they are taking a gamble and maybe putting out a really big movie uh or they're taking a risk, but that is not literally one- armbanded",
+   "label": "8:25"
+  },
+  {
+   "start": 512.8,
+   "dur": 9.2,
+   "text": "intermittent plus variable reward style gambling. And so this brings us back to the idea of feedback loops. Now, the reason gamified and gambling based",
+   "label": "8:32"
+  },
+  {
+   "start": 522.0,
+   "dur": 11.04,
+   "text": "creation is so bad is because the reward of creation is not necessarily a quick dopamine hit. Let's just call the quick dopamine hit like pleasure or happiness.",
+   "label": "8:42"
+  },
+  {
+   "start": 533.04,
+   "dur": 10.239,
+   "text": "In Latin, the word for this would be wipas, which is where we get the English word voluuptuous from. And wipas generally refers to when you're hungry, you eat. When you're tired, you sleep.",
+   "label": "8:53"
+  },
+  {
+   "start": 543.279,
+   "dur": 8.801,
+   "text": "It was sort of referred to as a b a lowly bodily pleasure. That's the Latin there. And the higher pleasures, this is",
+   "label": "9:03"
+  },
+  {
+   "start": 552.08,
+   "dur": 8.08,
+   "text": "something that a lot of the medieval Christian types, Catholic types like to write about. A higher pleasure was godium",
+   "label": "9:12"
+  },
+  {
+   "start": 560.16,
+   "dur": 6.72,
+   "text": "which Thomas Aquinus used to refer to connecting to God, communing with one's fellow monks in monasteries all that. In",
+   "label": "9:20"
+  },
+  {
+   "start": 566.88,
+   "dur": 8.88,
+   "text": "other words, wuptas is pleasure that you feel easily but maybe shouldn't pursue and shouldn't feel too much of. And gaudium is pleasure that takes time to",
+   "label": "9:26"
+  },
+  {
+   "start": 575.76,
+   "dur": 4.88,
+   "text": "feel but you should want to feel more of because gaudium builds you over time.",
+   "label": "9:35"
+  },
+  {
+   "start": 580.64,
+   "dur": 8.4,
+   "text": "And generally speaking, wulupas is generally kind of neutral or can pull people downward. Although I think there are ways to make bullet pass kind of build you up a little bit over time. For",
+   "label": "9:40"
+  },
+  {
+   "start": 589.04,
+   "dur": 8.72,
+   "text": "instance, if you go to the the gym enough, you get something kind of in the middle where there's a reward type where the gym begins to feel fun, but it also builds your body. It also builds your mind, keeps you healthy, all that",
+   "label": "9:49"
+  },
+  {
+   "start": 597.76,
+   "dur": 7.519,
+   "text": "amazing. But understanding this, I think, is useful for understanding this idea of reward types. Doom scrolling, because it is consumption based, it is",
+   "label": "9:57"
+  },
+  {
+   "start": 605.279,
+   "dur": 8.401,
+   "text": "generally passive. It's actually hyper passive. It gives you reward that is a quick dopamine hit. Now, I'm not trying to be the moral police here. I'm not trying to say that that's a bad thing",
+   "label": "10:05"
+  },
+  {
+   "start": 613.68,
+   "dur": 7.12,
+   "text": "that nobody should ever doom scroll and nobody should ever use these apps to connect with friends potentially access interesting information but I wish that",
+   "label": "10:13"
+  },
+  {
+   "start": 620.8,
+   "dur": 7.12,
+   "text": "this were better for the brain in a lot of ways in a lot of ways that we could make social media better for the for the brain that's a whole other conversation",
+   "label": "10:20"
+  },
+  {
+   "start": 627.92,
+   "dur": 8.159,
+   "text": "but to have essentially wupas this sort of lowly immediate pleasure come from doom scrolling is one thing when all of",
+   "label": "10:27"
+  },
+  {
+   "start": 636.079,
+   "dur": 7.521,
+   "text": "a sudden the fulfillment not just the pleasure but the fulfillment that comes from creation when all of a sudden that is linked to intermittent and variable",
+   "label": "10:36"
+  },
+  {
+   "start": 643.6,
+   "dur": 7.6,
+   "text": "reward. That's bad. It is not good for the creative process to be tied to those things. People do talk a lot about how there's, you know, the relationship",
+   "label": "10:43"
+  },
+  {
+   "start": 651.2,
+   "dur": 4.48,
+   "text": "between creators and the audiences and how creators are incentivized to say certain things based on the audiences.",
+   "label": "10:51"
+  },
+  {
+   "start": 655.68,
+   "dur": 8.32,
+   "text": "There's something to be said there, but I think the real kind of elephant in the room, the real canary in the coal mine, so to speak, is the fact that the higher",
+   "label": "10:55"
+  },
+  {
+   "start": 664.0,
+   "dur": 7.92,
+   "text": "pleasures of creation are now linked to gambling based mechanisms. So how does this basically have you stop doom",
+   "label": "11:04"
+  },
+  {
+   "start": 671.92,
+   "dur": 7.919,
+   "text": "scrolling immediately? It is very simple. You start let's say the feedback loop is this for doom scrolling. You start interrupting it. It is that",
+   "label": "11:11"
+  },
+  {
+   "start": 679.839,
+   "dur": 7.281,
+   "text": "simple. There are apps that do that. One of them is called one sec. I'll write that on the board. You have another one called freedom.to. There's brick.",
+   "label": "11:19"
+  },
+  {
+   "start": 687.12,
+   "dur": 8.959,
+   "text": "There's self-control. There are many ways to do this that don't require a ton of input from you. But if you learn how to break the feedback loops, you then",
+   "label": "11:27"
+  },
+  {
+   "start": 696.079,
+   "dur": 4.161,
+   "text": "automatically have control over your phone and control over your life. The specifics of this are in the next video.",
+   "label": "11:36"
+  },
+  {
+   "start": 700.24,
+   "dur": 8.32,
+   "text": "I think this the final tip I'm going to leave you with because I love this. I'm not getting paid for this. I just love the app. Freedom.to I think is the",
+   "label": "11:40"
+  },
+  {
+   "start": 708.56,
+   "dur": 7.839,
+   "text": "single best app at doing this because it allows you to do schedule-based blocking. I think certain other things like brick now offer schedule-based blocking, but you basically for",
+   "label": "11:48"
+  },
+  {
+   "start": 716.399,
+   "dur": 7.361,
+   "text": "freedom.to there's not this massive sort of activation energy to climb. You literally go and you schedule your",
+   "label": "11:56"
+  },
+  {
+   "start": 723.76,
+   "dur": 6.96,
+   "text": "blocks for the week once. You press play. You don't have to think about it again. And because doom scrolling is a",
+   "label": "12:03"
+  },
+  {
+   "start": 730.72,
+   "dur": 7.679,
+   "text": "constant temptation, you do this once and you're done. And I think there are a number of blocks that are great. 9:00 a.m. to 6:00 or 7:00 p.m. Um, so you're",
+   "label": "12:10"
+  },
+  {
+   "start": 738.399,
+   "dur": 8.321,
+   "text": "locked in for the entire day. And the way that social media parasidizes your social networks is another video, but that is the gist of it. That is the quickest way to stop doom scrolling. you",
+   "label": "12:18"
+  },
+  {
+   "start": 746.72,
+   "dur": 7.6,
+   "text": "understand that it is about feedback loops and that you understand how this has intruded upon content creation. It will give you freedom to use your phone to read books, to do research, to",
+   "label": "12:26"
+  },
+  {
+   "start": 754.32,
+   "dur": 8.16,
+   "text": "communicate and connect with people that you actually love. I hope this helps you as much as it has helped me. Please send this to a friend who you think would benefit from it because sharing YouTube videos with my friends has really",
+   "label": "12:34"
+  },
+  {
+   "start": 762.48,
+   "dur": null,
+   "text": "enriched my life and I look forward to seeing you in the next one. I want to thank you for all the comments. They've been wonderful to read. I would love to hear more of them because you all have been great. See you soon.",
+   "label": "12:42"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-22T20:36:59+00:00"
+}
