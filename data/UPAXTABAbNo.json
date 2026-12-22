@@ -1614,5 +1614,685 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-22T18:57:42+00:00"
+ "added": "2026-12-22T18:57:42+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T13:57:43",
+  "lines": {
+   "11": [
+    [
+     "So Sam makes it through. Then we have Hannah. She studied luxury management and she's very",
+     null
+    ],
+    [
+     "well-spoken.",
+     "well spoken."
+    ],
+    [
+     "In fact, during her interview, mentor",
+     null
+    ],
+    [
+     "Zheng literally says",
+     "Zen"
+    ]
+   ],
+   "19": [
+    [
+     "love with him at first sight. She tells him,",
+     null
+    ],
+    [
+     "\"Eagle,",
+     "\"Eigle,"
+    ],
+    [
+     "I want you.\" And then she turns to the other mentors.",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "Don't try to take him away from me.",
+     null
+    ],
+    [
+     "Ma'am,",
+     "Me,"
+    ],
+    [
+     "we're hiring interns here. And finally, in room four, we have Fiona, who is probably the best yapper I've ever seen.",
+     null
+    ]
+   ],
+   "21": [
+    [
+     "And then there's Emran. Emran came from a rural province in China and made his way to",
+     null
+    ],
+    [
+     "Peking",
+     "Peing"
+    ],
+    [
+     "University. Unlike most of",
+     null
+    ]
+   ],
+   "31": [
+    [
+     "So, yeah, welcome to the company. But before they can process any of that, mentor",
+     null
+    ],
+    [
+     "Zheng",
+     "Zinc"
+    ],
+    [
+     "tells them we're about to join a",
+     null
+    ],
+    [
+     "cross-border",
+     "crossber"
+    ],
+    [
+     "strategy meeting and your first assignment is taking notes.",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "her way out she nearly knocks over one of the cameras. Not a good",
+     null
+    ],
+    [
+     "sign.",
+     "time."
+    ],
+    [
+     "And finally, we have Amran. His topic is",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "Someone is getting left out. Now, mentor Ching picked Simon and Cherry. Mentor Lil picks Jude and Em. Mentor",
+     null
+    ],
+    [
+     "Zheng",
+     "Zen"
+    ],
+    [
+     "picked",
+     null
+    ]
+   ],
+   "71": [
+    [
+     "Kyle and Fiona. And finally, mentor",
+     null
+    ],
+    [
+     "Yu",
+     "You"
+    ],
+    [
+     "picked Eagle and Sam. And that's it.",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "the interns are basically going to be financial",
+     null
+    ],
+    [
+     "advisors.",
+     "adviserss."
+    ],
+    [
+     "They have to come up with an investment plan and convince",
+     null
+    ],
+    [
+     "their",
+     "your"
+    ],
+    [
+     "client to invest. Except Hannah has",
+     null
+    ]
+   ],
+   "89": [
+    [
+     "agrees to invest. Now, Emran and Jude's client have a different problem. He has about 100,000",
+     null
+    ],
+    [
+     "yuan",
+     "yen"
+    ],
+    [
+     "to invest, but he's",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "to conduct a",
+     null
+    ],
+    [
+     "multifactor",
+     "multiffactor"
+    ],
+    [
+     "model. The clients are confused.\" Mentor Zen is shaking his head, and Fiona looks like",
+     null
+    ]
+   ],
+   "108": [
+    [
+     "just looks at her and then she says, \"Of course you're welcome. The more the",
+     null
+    ],
+    [
+     "merrier.\"",
+     "marrier.\""
+    ],
+    [
+     "She's back in. Hannah finally",
+     null
+    ]
+   ],
+   "116": [
+    [
+     "trading. At one point he turns to Hannah and he's like,",
+     null
+    ],
+    [
+     "\"Ha,",
+     "\"Huh,"
+    ],
+    [
+     "making money is so easy.\" And Hannah's like,",
+     null
+    ],
+    [
+     "\"Ugh,",
+     "\"H,"
+    ],
+    [
+     "you're so",
+     null
+    ]
+   ],
+   "119": [
+    [
+     "Also, he's already traded 200 million",
+     null
+    ],
+    [
+     "yuan.",
+     "yan."
+    ],
+    [
+     "And everyone's like, how is that even possible? And then Eron casually",
+     null
+    ]
+   ],
+   "147": [
+    [
+     "confused. Meanwhile,",
+     null
+    ],
+    [
+     "Cherry's",
+     "Cher's"
+    ],
+    [
+     "team takes a different approach. They're getting the students to play an investing game. And would you look at that? They're all",
+     null
+    ]
+   ],
+   "148": [
+    [
+     "having fun. Even the mentors are into it. So, in the end,",
+     null
+    ],
+    [
+     "Cherry's",
+     "Cher's"
+    ],
+    [
+     "team wins. As for Hannah's team, the mentors are not",
+     null
+    ]
+   ],
+   "160": [
+    [
+     "But mentor",
+     null
+    ],
+    [
+     "Yu",
+     "you"
+    ],
+    [
+     "doesn't say anything. So Hannah asks her, [music] \"So am I the one going home?\" Mentor",
+     null
+    ],
+    [
+     "Yu",
+     "You"
+    ],
+    [
+     "just looks",
+     null
+    ]
+   ],
+   "194": [
+    [
+     "and",
+     null
+    ],
+    [
+     "Emran",
+     "Emer"
+    ],
+    [
+     "have a much friendlier conversation with him. Eventually, the founders start calling the interns.",
+     null
+    ]
+   ],
+   "197": [
+    [
+     "And then someone's phone rings. But it's not Kyle's phone. It's",
+     null
+    ],
+    [
+     "Emran's.",
+     "Em's."
+    ],
+    [
+     "Turns out",
+     null
+    ]
+   ],
+   "199": [
+    [
+     "All that IQ and neither of them saw that coming. Thankfully, Mentor Ching gives",
+     null
+    ],
+    [
+     "them",
+     "him"
+    ],
+    [
+     "a list of companies that they can contact and one of them is an influencer",
+     null
+    ]
+   ],
+   "205": [
+    [
+     "The other presentations go a little more smoothly. When Sam struggles with his Chinese,",
+     null
+    ],
+    [
+     "Emran",
+     "Eron"
+    ],
+    [
+     "jumps in to help him. And for once, Eagle gets to sit back while",
+     null
+    ]
+   ],
+   "216": [
+    [
+     "And at some point, Cherry brings up mentor",
+     null
+    ],
+    [
+     "Zhang.",
+     "Zang."
+    ],
+    [
+     "Mentor",
+     null
+    ],
+    [
+     "Zhang",
+     "Zayn"
+    ],
+    [
+     "is actually so sweet. He wrote me this really nice message after the last challenge. And",
+     null
+    ]
+   ]
+  },
+  "fixes": 28,
+  "checked_seconds": 500.5,
+  "usd": 0.0709,
+  "version": 3,
+  "flagged": [
+   [
+    "0:30",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:02",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:23",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:47",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "14:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:49",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "25:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "28:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:56",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }
