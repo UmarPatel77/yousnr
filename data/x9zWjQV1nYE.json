@@ -620,5 +620,313 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-22T20:36:59+00:00"
+ "added": "2026-12-22T20:36:59+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T15:37:00",
+  "lines": {
+   "30": [
+    [
+     "algorithmic media is the clearest example of how",
+     null
+    ],
+    [
+     "gambling-based",
+     "gambling based"
+    ],
+    [
+     "mechanisms have intruded on the consumption of",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "the reward is going to be smaller and subtler. Though I do think a subject",
+     null
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "we're going to introduce now is the idea",
+     null
+    ]
+   ],
+   "63": [
+    [
+     "People will say that they are taking a gamble and maybe putting out a really big movie uh or they're taking a risk, but that is not literally",
+     null
+    ],
+    [
+     "one-armed bandit",
+     "one- armbanded"
+    ]
+   ],
+   "64": [
+    [
+     "intermittent plus variable reward style gambling. And so this brings us back to the idea of feedback loops. Now, the reason gamified and",
+     null
+    ],
+    [
+     "gambling-based creation is",
+     "gambling based"
+    ]
+   ],
+   "66": [
+    [
+     "In Latin, the word for this would be",
+     null
+    ],
+    [
+     "voluptas,",
+     "wipas,"
+    ],
+    [
+     "which is where we get the English word",
+     null
+    ],
+    [
+     "voluptuous",
+     "voluuptuous"
+    ],
+    [
+     "from. And",
+     null
+    ],
+    [
+     "voluptas",
+     "wipas"
+    ],
+    [
+     "generally refers to when you're hungry, you eat. When you're tired, you sleep.",
+     null
+    ]
+   ],
+   "68": [
+    [
+     "something that a lot of the medieval Christian types, Catholic types",
+     null
+    ],
+    [
+     "liked",
+     "like"
+    ],
+    [
+     "to write about. A higher pleasure was",
+     null
+    ],
+    [
+     "gaudium",
+     "godium"
+    ]
+   ],
+   "69": [
+    [
+     "which Thomas",
+     null
+    ],
+    [
+     "Aquinas",
+     "Aquinus"
+    ],
+    [
+     "used to refer to connecting to God, communing with one's fellow monks in monasteries all that. In",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "other words,",
+     null
+    ],
+    [
+     "voluptas",
+     "wuptas"
+    ],
+    [
+     "is pleasure that you feel easily but maybe shouldn't pursue and shouldn't feel too much of. And gaudium is pleasure that takes time to",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "And generally speaking,",
+     null
+    ],
+    [
+     "voluptas",
+     "wulupas"
+    ],
+    [
+     "is generally kind of neutral or can pull people downward. Although I think there are ways to make",
+     null
+    ],
+    [
+     "voluptas",
+     "bullet pass"
+    ],
+    [
+     "kind of build you up a little bit over time. For",
+     null
+    ]
+   ],
+   "78": [
+    [
+     "but to have essentially wupas this sort of lowly immediate pleasure come from",
+     null
+    ],
+    [
+     "doomscrolling",
+     "doom scrolling"
+    ],
+    [
+     "is one thing when all of",
+     null
+    ]
+   ],
+   "93": [
+    [
+     "locked in for the entire day. And the way that social media",
+     null
+    ],
+    [
+     "parasitizes",
+     "parasidizes"
+    ],
+    [
+     "your social networks is another video, but that is the gist of it. That is the quickest way to stop",
+     null
+    ],
+    [
+     "doomscrolling If.",
+     "doom scrolling."
+    ],
+    [
+     "you",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "understand that it is about feedback loops and",
+     null
+    ],
+    [
+     "then",
+     "that"
+    ],
+    [
+     "you understand how this has intruded upon content creation. It will give you freedom to use your phone to read books, to do research, to",
+     null
+    ]
+   ]
+  },
+  "fixes": 17,
+  "checked_seconds": 144.5,
+  "usd": 0.0205,
+  "version": 3,
+  "flagged": [
+   [
+    "1:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:26",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
