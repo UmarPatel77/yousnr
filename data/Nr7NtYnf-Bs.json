@@ -370,5 +370,187 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-22T21:47:17+00:00"
+ "added": "2026-12-22T21:47:17+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T16:47:17",
+  "lines": {
+   "7": [
+    [
+     "know no hablo",
+     null
+    ],
+    [
+     "español",
+     "espanol"
+    ],
+    [
+     "bro like I don't speak no Spanish bro. But I said that and he continued and then my girl steps in. She's like Andre doesn't speak Spanish. And they both started laughing.",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "I'm like,",
+     null
+    ],
+    [
+     "\"Bruh,",
+     "\"Brah,"
+    ],
+    [
+     "like br I I already got profiled.\" And apparently he says that I was He thought I was some Puerto Rican. I'm like, \"All right, all right, bro.",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "I'm already injured here. Start speaking Spanish.",
+     null
+    ],
+    [
+     "The",
+     "So, a"
+    ],
+    [
+     "language I don't even understand and starts calling me Puerto Rican. All right. Great. Great. Great.",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "right? The guy who dapped me up mad hard and everything. He's just sitting on the the sofas and he's just randomly",
+     null
+    ],
+    [
+     "mouthing",
+     "mouththing"
+    ],
+    [
+     "stuff to himself and I can't",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "already knew when he squeezed my hand and started calling me Puerto Rican and you know the",
+     null
+    ],
+    [
+     "mouthing",
+     "mouththing"
+    ],
+    [
+     "and everything.",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "Hennessy. I'm not",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "lie. But it clearly was, you know, something else.",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "like different, you know, but it doesn't mean use it as an opportunity to like do stuff like this. Like that was that was OD. Like I",
+     null
+    ],
+    [
+     "I",
+     ""
+    ],
+    [
+     "could that was that wasn't",
+     null
+    ]
+   ]
+  },
+  "fixes": 7,
+  "checked_seconds": 102.0,
+  "usd": 0.0144,
+  "version": 3,
+  "flagged": [
+   [
+    "0:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "0:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:18",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:01",
+    [
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }
