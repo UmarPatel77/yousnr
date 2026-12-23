@@ -577,7 +577,8 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     chip('Everyone',1,'');
     sp.people.map(function(p,n){return [p[0],p[2]/total,String(n)]}).sort(function(a,b){return b[1]-a[1]}).slice(0,8)
       .sort(function(a,b){return a[2]-b[2]}).forEach(function(c){chip(c[0],c[1],c[2])});
-    note.className='aibit';note.textContent='AI told the voices apart, so a few words may be on the wrong person.';
+    note.className='aibit';note.textContent=sp.read?'AI worked out who\u2019s talking from the words alone, so a few may be on the wrong person.':
+      'AI told the voices apart, so a few words may be on the wrong person.';
     talk.appendChild(who);talk.appendChild(note);
     buildTalk().forEach(function(p){
       if(p.heading){var h=p.heading.cloneNode(true);h.id='t'+h.id;h.classList.remove('hidden');talk.appendChild(h);return}
