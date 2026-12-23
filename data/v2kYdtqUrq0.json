@@ -1204,5 +1204,458 @@
   "language_code": "vi"
  },
  "source": "youtube",
- "added": "2026-12-23T03:26:13+00:00"
+ "added": "2026-12-23T03:26:13+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T22:26:14",
+  "lines": {
+   "0": [
+    [
+     "Hello các bạn. Trời ơi",
+     null
+    ],
+    [
+     "rét",
+     "sét"
+    ],
+    [
+     "quá.",
+     null
+    ],
+    [
+     "",
+     "Ừ"
+    ],
+    [
+     "hôm trước thì em Trang em mới có kể với mình rằng là em mới nói chuyện với lại một",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "cái hiện tượng đó gọi là hiện tượng thích nghi khoái lạc. Thế xong là bỗng dưng em kia em",
+     null
+    ],
+    [
+     "ý",
+     "ấy"
+    ],
+    [
+     "tỏ ra rất là căng thẳng và em mới bảo là ui chị đừng có dùng từ như thế ở đây người ta đánh giá",
+     null
+    ]
+   ],
+   "5": [
+    [
+     "rồi đấy. Ở đây đông người mà. Thì em Trang em",
+     null
+    ],
+    [
+     "ý",
+     "ấy"
+    ],
+    [
+     "không nói được thêm một cái gì nữa và em ấy về nhà xong em nhắn tin cho mình. Thì như các bạn đã biết thì là",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "việc hành hạ người khác. Cũng như là cái khái niệm khổ dâm và bạo dâm mà Eric From sử dụng trong cái cuốn",
+     null
+    ],
+    [
+     "Trốn",
+     "chốn"
+    ],
+    [
+     "thoát tự do ấy, nó còn được dùng để mô tả",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "những cái từ đấy thì nhiều người dường như chỉ có thể hiểu",
+     null
+    ],
+    [
+     "chúng",
+     "chủng"
+    ],
+    [
+     "theo một cái nghĩa duy nhất thôi. Đó là nghĩa liên quan đến tình dục. Tại sao lại như vậy?",
+     null
+    ]
+   ],
+   "25": [
+    [
+     "tục hay không? Da này, đút này, rút này, ấm này, lạnh này, đều là những cái từ mà chúng ta vẫn dùng để nói chuyện thoải mái hàng ngày đúng không? nói trước bất kỳ ai cũng được,",
+     null
+    ],
+    [
+     "chẳng",
+     "chả"
+    ],
+    [
+     "có gì phải ngại.",
+     null
+    ]
+   ],
+   "31": [
+    [
+     "giày và nó sẽ",
+     null
+    ],
+    [
+     "chẳng",
+     "chả"
+    ],
+    [
+     "hiểu được tại sao mà một đám người lớn nghe cái câu đấu đấy xong lại cứ ngồi cười với nhau hi hi ha ha mà nó chả hiểu gì cả. Có mỗi đôi giày",
+     null
+    ]
+   ],
+   "76": [
+    [
+     "cái điều mà bà mình vẫn nói với mình từ khi còn bé. Gần đây thì mình có biết đến một cái khái niệm được chiết ra người Nhật Lisida Kitaro",
+     null
+    ],
+    [
+     "bàn",
+     "bản"
+    ],
+    [
+     "đến trong cái cuốn sách Cái thiện.",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "đấy là cái khái niệm về kinh nghiệm thuần túy ấy. Để giúp cho người đọc hình dung về cái kinh nghiệm thuần túy thì",
+     null
+    ],
+    [
+     "Nishida",
+     "Nisida"
+    ],
+    [
+     "đã lấy ví dụ về cái khoảnh khắc",
+     null
+    ]
+   ],
+   "155": [
+    [
+     "khi mà Trang Tử nói đến cái chuyện",
+     null
+    ],
+    [
+     "Được",
+     "Đức"
+    ],
+    [
+     "ý quyên lời ờ khi mà bàn về những cái khi mà bàn về một cái phương diện khác của ngôn ngữ thì ông Nguyễn Văn Trung lại",
+     null
+    ]
+   ]
+  },
+  "fixes": 11,
+  "checked_seconds": 429.8,
+  "usd": 0.0609,
+  "version": 3,
+  "flagged": [
+   [
+    "0:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:43",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:52",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:00",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:46",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:28",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:08",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "10:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "21:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:34",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
