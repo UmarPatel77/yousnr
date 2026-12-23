@@ -3751,7 +3751,7 @@ def main():
     sp = sub.add_parser("speakers", help="work out who says what in a conversation, for its Speakers tab")
     sp.add_argument("videos", nargs="+")
     sp.add_argument("--show", action="store_true", help="show what's saved, without asking anyone anything")
-    sp.add_argument("--force", action="store_true", help="listen even if Claude thinks only one person talks")
+    sp.add_argument("--force", action="store_true", help="listen even if Claude thinks only one person talks, and replace what was put right by hand")
     sp.add_argument("--fresh", action="store_true", help="pay to listen again instead of using the saved answer")
     sp.add_argument("--name", action="append", default=[], metavar="N=NAME",
                     help="give speaker number N (as --show counts them) a name by hand; N= takes it away")
@@ -4012,6 +4012,10 @@ def main():
                 elif names:
                     speakers.rename(vid, names)
                 elif not args.show:
+                    now = speakers.result(vid) or {}
+                    if now.get("by") == "hand" and now.get("people") and not args.force:
+                        print(f"  {vid}: its speakers were put right by hand; add --force to work them out again")
+                        continue
                     speakers.make(vid, force=args.force, fresh=args.fresh)
                 d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
                 for line in speakers.show(vid, d):
