@@ -582,6 +582,19 @@ def _is_bot_check(msg):
     return "not a bot" in msg or "Sign in to confirm" in msg
 
 
+KEEP_AUDIO = None        # set by the server: function(video ID) -> True when finding its speakers needs the audio next
+
+
+def drop_audio(vid=None, older_than=0):
+    """Delete a video's downloaded audio (no ID: any left behind for more than older_than seconds)."""
+    for f in (CACHE / "audio").glob(f"{vid}.*" if vid else "*"):
+        try:
+            if time.time() - f.stat().st_mtime >= older_than:
+                f.unlink()
+        except Exception:
+            pass
+
+
 def download_audio(vid):
     """Audio only, via yt-dlp. (yt-dlp works best with Deno installed:  winget install DenoLand.Deno)"""
     import yt_dlp
@@ -703,6 +716,40 @@ def transcribe(engine, path, terms):
     return out
 
 
+def assemblyai(path, body, key=None):
+    """One AssemblyAI transcript of an audio file, with these options: its whole answer."""
+    return assemblyai_answer(assemblyai_ask(path, body, key), key)
+
+
+def assemblyai_ask(path, body, key=None):
+    """Upload an audio file to AssemblyAI and ask for a transcript with these options. Returns the request's ID."""
+    import requests
+    h = {"authorization": key or os.environ.get("ASSEMBLYAI_API_KEY") or ""}
+    with open(path, "rb") as fh:
+        up = requests.post("https://api.assemblyai.com/v2/upload", headers=h, data=fh, timeout=900)
+    if up.status_code != 200:
+        raise RuntimeError(f"AssemblyAI upload HTTP {up.status_code}: {up.text[:200]}")
+    r = requests.post("https://api.assemblyai.com/v2/transcript", headers=h,
+                      json=dict(body, audio_url=up.json()["upload_url"]), timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"AssemblyAI HTTP {r.status_code}: {r.text[:200]}")
+    return r.json()["id"]
+
+
+def assemblyai_answer(tid, key=None):
+    """Wait for a transcript that was asked for (up to half an hour) and return it."""
+    import requests
+    h = {"authorization": key or os.environ.get("ASSEMBLYAI_API_KEY") or ""}
+    for _ in range(600):
+        time.sleep(3)
+        g = requests.get(f"https://api.assemblyai.com/v2/transcript/{tid}", headers=h, timeout=60).json()
+        if g.get("status") == "completed":
+            return g
+        if g.get("status") == "error" or (g.get("error") and not g.get("status")):
+            raise RuntimeError(f"AssemblyAI: {g.get('error')}")
+    raise RuntimeError("AssemblyAI took too long")
+
+
 ELEVENLABS_MODELS = ("scribe_v3", "scribe_v2")   # the newest first; the next one if ElevenLabs refuses a model
 
 
@@ -732,27 +779,11 @@ def _transcribe(engine, path, terms):
         return [(float(w["start"]), w["text"]) for w in r.json().get("words", [])
                 if w.get("type", "word") == "word" and w.get("text", "").strip()]
     if engine == "assemblyai":
-        h = {"authorization": key}
-        with open(path, "rb") as fh:
-            up = requests.post("https://api.assemblyai.com/v2/upload", headers=h, data=fh, timeout=900)
-        if up.status_code != 200:
-            raise RuntimeError(f"AssemblyAI upload HTTP {up.status_code}: {up.text[:200]}")
-        body = {"audio_url": up.json()["upload_url"], "speech_models": ["universal-3-5-pro", "universal-2"],
-                "filter_profanity": False}
+        body = {"speech_models": ["universal-3-5-pro", "universal-2"], "filter_profanity": False}
         if terms:
             body["keyterms_prompt"] = terms
-        r = requests.post("https://api.assemblyai.com/v2/transcript", headers=h, json=body, timeout=60)
-        if r.status_code != 200:
-            raise RuntimeError(f"AssemblyAI HTTP {r.status_code}: {r.text[:200]}")
-        tid = r.json()["id"]
-        for _ in range(600):
-            time.sleep(3)
-            g = requests.get(f"https://api.assemblyai.com/v2/transcript/{tid}", headers=h, timeout=60).json()
-            if g.get("status") == "completed":
-                return [(w["start"] / 1000, w["text"]) for w in g.get("words") or [] if w.get("text", "").strip()]
-            if g.get("status") == "error":
-                raise RuntimeError(f"AssemblyAI: {g.get('error')}")
-        raise RuntimeError("AssemblyAI took too long")
+        return [(w["start"] / 1000, w["text"]) for w in assemblyai(path, body, key).get("words") or []
+                if w.get("text", "").strip()]
     raise ValueError(engine)
 
 
@@ -985,11 +1016,8 @@ def correct(d, mode="selective", engines=None, meta=None, log=print, captions=No
     result["lines"] = pieces_by_line(segs, edits, surf, line_of)
     result["fixes"] = len(edits)
     result["usd"] = round(result["usd"], 4)
-    for f in (CACHE / "audio").glob(f"{vid}.*"):     # audio isn't kept
-        try:
-            f.unlink()
-        except Exception:
-            pass
+    if not (KEEP_AUDIO and KEEP_AUDIO(vid)):
+        drop_audio(vid)                              # audio isn't kept
     d["corrected"] = result
     return result
 

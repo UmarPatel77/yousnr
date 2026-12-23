@@ -10,6 +10,7 @@ YouSNR (yousnr.com) — static YouTube-style transcript pages for GitHub Pages.
   python yousnr.py remove <url-or-id> [more ...]            delete videos from the site
   python yousnr.py signin                                   sign YouSNR's browser in to YouTube (optional)
   python yousnr.py correct <video> [--full]                 fix likely mistakes with speech recognition
+  python yousnr.py speakers <video> [--show]                work out who says what (the Speakers tab)
   python yousnr.py usage | bakeoff <video>                  spending this month | compare the engines
   python yousnr.py upgrade [--dry-run]                      bring older videos up to the current checking rules
   python yousnr.py autostart on|off                         always on: start with Windows, no window
@@ -29,6 +30,7 @@ except Exception:                              # pragma: no cover
 import excerpt                                 # "In their words" (excerpt.py next to this file)
 import frames                                  # video frames for each line (frames.py)
 import card                                    # share cards: link previews show the excerpt (card.py)
+import speakers                                # who says what in a conversation: the Speakers tab (speakers.py)
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -1613,6 +1615,7 @@ def render_page(d):
         track += " (auto-generated)"
 
     tpl = (TEMPLATES / "page.html").read_text(encoding="utf-8")
+    talk = speakers.page_json(vid, d)          # "null" unless it's a conversation whose speakers are worked out
     return (tpl.replace("{{TITLE}}", e(title))
                .replace("{{DESC}}", e(desc))
                .replace("{{ID}}", vid)
@@ -1637,6 +1640,8 @@ def render_page(d):
                .replace("{{METERS_CSS}}", meters_part("css"))
                .replace("{{METERS_JS}}", meters_part("js"))
                .replace("{{FRAMES}}", frames.page_json(vid))
+               .replace("{{SPEAKERS}}", talk)
+               .replace("{{SPCLASS}}", "hidden" if talk == "null" else "")
                .replace("{{ADDED}}", e(d.get("added") or ""))
                .replace("{{PANGRAM}}", json.dumps(pg, ensure_ascii=False).replace("</", "<\\/"))
                .replace("{{ROWS}}", "\n".join(rows)))
@@ -1772,15 +1777,20 @@ def _load_index():
         return {}
 
 
+_page_lock = threading.Lock()   # the word check, the excerpt, the frames and the speakers each rewrite a page when
+                                # they're done, from their own threads: one at a time, so the last has them all
+
+
 def write_page(d):
     out = DOCS / d["id"]
     out.mkdir(parents=True, exist_ok=True)
-    try:                                       # the share card first, so the page can point to it
-        card.ensure(DOCS, d["id"], d.get("title") or d["id"], d.get("channel") or "",
-                    (excerpt.result(d["id"]) or {}).get("fragments") or [])
-    except Exception as ex:
-        print(f"  share card for {d['id']}: {ex}")
-    (out / "index.html").write_text(render_page(d), encoding="utf-8")
+    with _page_lock:
+        try:                                   # the share card first, so the page can point to it
+            card.ensure(DOCS, d["id"], d.get("title") or d["id"], d.get("channel") or "",
+                        (excerpt.result(d["id"]) or {}).get("fragments") or [])
+        except Exception as ex:
+            print(f"  share card for {d['id']}: {ex}")
+        (out / "index.html").write_text(render_page(d), encoding="utf-8")
 
 
 def recent_page(items):
@@ -1906,6 +1916,7 @@ class Corrector:
         self.paused_until = 0.0
         self.stopping, self.busy = False, None
         self.after_check = None    # called with a new video's ID once its first word check is over
+        self.after_any = None      # called with a video's ID after any word check (its audio is still here)
         try:
             self.views = json.loads(self.VIEWS.read_text(encoding="utf-8"))
         except Exception:
@@ -2019,9 +2030,10 @@ class Corrector:
             finally:
                 self.queued.discard((vid, mode))
                 self.busy = None
-                if mode == "selective" and self.after_check:
+                for hook in (self.after_check if mode == "selective" else None, self.after_any):
                     try:
-                        self.after_check(vid)
+                        if hook:
+                            hook(vid)
                     except Exception:
                         pass
 
@@ -2729,6 +2741,15 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 r = excerpt.result(vid)
                 pending = (DATA / f"{vid}.json").exists() and excerpt.enabled() and not (r and r.get("failed"))
                 return self._send(404, "application/json", json.dumps({"pending": bool(pending)}))
+            m = re.fullmatch(r"/api/speakers/([A-Za-z0-9_-]{11})", path)
+            if m:                                    # who says what, for a page that was opened before it was ready
+                vid, data = m.group(1), None
+                if (DATA / f"{vid}.json").exists():
+                    data = speakers.page_data(vid, json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8")))
+                if data:
+                    return self._send(200, "application/json", json.dumps(data, ensure_ascii=False))
+                return self._send(404, "application/json", json.dumps(
+                    {"pending": (DATA / f"{vid}.json").exists() and voices.wants(vid)}))
             m = re.fullmatch(r"/api/page/([A-Za-z0-9_-]{11})", path)
             if m:
                 vid = m.group(1)
@@ -2773,7 +2794,20 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
         if urgent:
             fetcher.push_soon = True
     excerpter = excerpt.Excerpter(excerpt_done, views=lambda: dict(corrector.views)).start()
-    corrector.after_check = fetcher.on_new = excerpter.now
+    corrector.after_check = excerpter.now
+
+    def speakers_done(vid, urgent=False):      # the page has a Speakers tab now: publish it
+        write_page(json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8")))
+        fetcher.pending.append(vid)
+        if urgent:
+            fetcher.push_soon = True
+    voices = speakers.Worker(speakers_done, views=lambda: dict(corrector.views)).start()
+    corrector.after_any = voices.now
+
+    def on_new(vid):                           # a new video, when there's no word check to wait for
+        excerpter.now(vid)
+        voices.now(vid)
+    fetcher.on_new = on_new
 
     def frames_done(vid):                        # put the scored frames on the page and publish it
         write_page(json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8")))
@@ -2793,6 +2827,10 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
     est = excerpt.settings()
     print(f"  In their words: on ({est['model']}); ${excerpt.spent():.2f} of ${est['budget']:.2f} used this month, "
           f"up to {est['per_hour']} an hour" if est["key"] else "  In their words: off (set ANTHROPIC_API_KEY to turn on)")
+    sst = speakers.settings()
+    print(f"  Speakers: on; ${speakers.spent():.2f} of ${sst['budget']:.2f} used this month, up to {sst['per_hour']} "
+          "older conversations an hour" if speakers.enabled() else
+          "  Speakers: off (needs ASSEMBLYAI_API_KEY and ANTHROPIC_API_KEY)")
     pst = pangram_settings()
     print(f"  Pangram checks: on; ${pangram_spent():.2f} of ${pst['budget']:.2f} used this month, first "
           f"{pst['words']} words per video" if pst["key"] else "  Pangram checks: off (set PANGRAM_API_KEY to turn on)")
@@ -3074,7 +3112,8 @@ def _elevenlabs_account():
 
 def _lifetime_spent():
     """Everything YouSNR has spent on each service, from its own records."""
-    out = {"elevenlabs": 0.0, "assemblyai": 0.0, "claude": excerpt.lifetime(), "pangram": pangram_lifetime()}
+    out = {"elevenlabs": 0.0, "assemblyai": speakers.lifetime("assemblyai"), "pangram": pangram_lifetime(),
+           "claude": excerpt.lifetime() + speakers.lifetime("claude")}
     if acc is not None:
         for m in acc._load_usage().values():
             for e, secs in (m.get("seconds") or {}).items():
@@ -3228,6 +3267,9 @@ def meters():
                              "ElevenLabs is out of credits: until it's topped up or renews, only bleeped words get fixed",
                              low=True)
             else:
+                if speakers.enabled():
+                    lines.append(f"It also tells voices apart in conversations, at ${speakers.PRICE:.2f} an hour, under a "
+                                 "cap of its own (see Speakers)")
                 a = _account_left(e, spent[e])
                 if a:
                     a_left, amount, since = a
@@ -3241,6 +3283,18 @@ def meters():
                     tile(name, 0, 0, "out of credits", "rare-word fixes paused",
                          f"{name} is out of credits: until it's topped up, only bleeped words get fixed", low=True)
             details.append({"name": name, "lines": lines, "link": PRICE_PAGES[e]})
+    if speakers.enabled():
+        cap, used = speakers.settings()["budget"], speakers.usage()
+        left = max(0.0, cap - float(used.get("spent", 0)))
+        h = float(used.get("seconds", 0)) / 3600
+        details.append({"name": "Speakers", "lines": [
+            f"YouSNR spends at most {whole(cap)} a month working out who says what in interviews, podcasts and other "
+            f"conversations: {money(left)} left, about {hours(left / speakers.PRICE)} of conversation",
+            f"${speakers.PRICE:.2f} per hour of audio: " + " + ".join(f"${p:.2f} {what}" for what, p in speakers.PRICE_PARTS)
+            + " (AssemblyAI), plus a cent or two a video for Claude to match the voices to names",
+            f"This month: {hours(h)} of conversation, {money(float(used.get('spent', 0)))}",
+            f"Resets on the 1st ({day(first)}). Videos with one person talking aren't sent"],
+            "link": PRICE_PAGES["assemblyai"]})
     pst = pangram_settings()
     if pst["key"]:
         per = -(-pst["words"] // 100) * pst["price"]
@@ -3372,6 +3426,10 @@ def show_balances():
     print(f"  AssemblyAI   account: {acct}{told('assemblyai')}")
     print(f"               YouSNR this month: ${ours['assemblyai']:.2f} ({secs.get('assemblyai', 0) / 60:.0f} min of audio)")
     out_line("assemblyai")
+    if speakers.enabled():
+        su = speakers.usage()
+        print(f"               speakers: ${float(su.get('spent', 0)):.2f} of the ${speakers.settings()['budget']:.2f} monthly "
+              f"cap ({float(su.get('seconds', 0)) / 3600:.1f} h of conversation, Claude's part included)")
     if acc is not None:
         print(f"               word checks together: ${acc.spent_this_month():.2f} of the "
               f"${acc.settings()['budget']:.2f} monthly cap")
@@ -3457,6 +3515,14 @@ def show_status(port=8787, lines=15):
                      else "  (resumes on the 1st, or raise YOUSNR_EXCERPT_BUDGET)"))
     else:
         print("  In their words: off (no ANTHROPIC_API_KEY)")
+    if speakers.enabled():
+        got = [speakers.result(f.stem) or {"new": True} for f in DATA.glob("*.json") if ID_RE.match(f.stem)]
+        n = {k: sum(1 for r in got if r.get(k)) for k in ("people", "one", "new", "failed")}
+        print(f"  Speakers: ${speakers.spent():.2f} of ${speakers.settings()['budget']:.2f} used this month; "
+              f"{n['people']} conversation{'s' * (n['people'] != 1)} done, {n['one']} with one person talking, "
+              f"{n['new']} still to look at" + (f", {n['failed']} failed" if n["failed"] else ""))
+    else:
+        print("  Speakers: off (needs ASSEMBLYAI_API_KEY and ANTHROPIC_API_KEY)")
     pst = pangram_settings()
     print(f"  Pangram checks: ${pangram_spent():.2f} of ${pst['budget']:.2f} used this month" if pst["key"]
           else "  Pangram checks: off (no PANGRAM_API_KEY)")
@@ -3642,6 +3708,14 @@ def main():
     ex = sub.add_parser("excerpt", help="make (or remake) the 'In their words' fragments for videos now")
     ex.add_argument("videos", nargs="+")
     ex.add_argument("--force", action="store_true", help="replace a hand-picked excerpt too")
+    sp = sub.add_parser("speakers", help="work out who says what in a conversation, for its Speakers tab")
+    sp.add_argument("videos", nargs="+")
+    sp.add_argument("--show", action="store_true", help="show what's saved, without asking anyone anything")
+    sp.add_argument("--force", action="store_true", help="listen even if Claude thinks only one person talks")
+    sp.add_argument("--fresh", action="store_true", help="pay to listen again instead of using the saved answer")
+    sp.add_argument("--name", action="append", default=[], metavar="N=NAME",
+                    help="give speaker number N (as --show counts them) a name by hand; N= takes it away")
+    sp.add_argument("--hide", action="store_true", help="no Speakers tab for this video")
     fg = sub.add_parser("forget", help="clear a remembered 'no captions'/'unavailable' result so it's tried again now")
     fg.add_argument("videos", nargs="+")
     au = sub.add_parser("autostart", help="on: turn on by itself whenever you sign in to Windows; off: don't")
@@ -3877,6 +3951,36 @@ def main():
             except Exception as ex_err:
                 print(f"  {vid}: failed: {ex_err.__class__.__name__}: {str(ex_err)[:300]}")
         if made:
+            print("Saved. The server publishes it with the next new page (or run deploy/update.sh).")
+
+    if args.cmd == "speakers":
+        if not (args.show or args.name or args.hide) and not speakers.enabled():
+            sys.exit("Set ASSEMBLYAI_API_KEY and ANTHROPIC_API_KEY first (see README).")
+        names = {}
+        for x in args.name:
+            n, eq, name = x.partition("=")
+            if not eq or not n.strip().isdigit():
+                sys.exit(f'--name needs a number and a name, like --name "2=Alex Spiro" (got {x!r})')
+            names[int(n)] = name
+        changed = 0
+        for v in args.videos:
+            vid = video_id(v)
+            try:
+                if args.hide:
+                    speakers.hide(vid)
+                elif names:
+                    speakers.rename(vid, names)
+                elif not args.show:
+                    speakers.make(vid, force=args.force, fresh=args.fresh)
+                d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
+                for line in speakers.show(vid, d):
+                    print(line)
+                if not args.show:
+                    write_page(d)
+                    changed += 1
+            except Exception as sp_err:
+                print(f"  {vid}: failed: {sp_err.__class__.__name__}: {str(sp_err)[:300]}")
+        if changed:
             print("Saved. The server publishes it with the next new page (or run deploy/update.sh).")
 
     if args.cmd == "forget":

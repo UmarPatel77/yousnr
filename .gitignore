@@ -21,5 +21,6 @@ data/_balances.json
 data/_engines.json
 data/_stt_rates.json
 data/_excerpt_pause.json
+data/_speakers_usage.json
 .hold
 .deploy-failed
