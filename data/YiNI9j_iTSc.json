@@ -70,5 +70,32 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-23T04:21:24+00:00"
+ "added": "2026-12-23T04:21:24+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T23:21:24",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 21.2,
+  "usd": 0.0029,
+  "version": 3,
+  "flagged": [
+   [
+    "0:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:03",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
