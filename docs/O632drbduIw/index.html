@@ -22,12 +22,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--fixbg:rgba(6,95,212,.10);--bg:#fff;--fg:#0f0f0f;--mute:#606060;--chip:#f2f2f2;--chip-on:#0f0f0f;--chip-on-fg:#fff;--hover:#f2f2f2;--line:#e5e5e5;--hit:#fff3a3;--accent:#065fd4}
-@media (prefers-color-scheme:dark){:root{--fixbg:rgba(62,166,255,.18);--bg:#0f0f0f;--fg:#f1f1f1;--mute:#aaa;--chip:#272727;--chip-on:#f1f1f1;--chip-on-fg:#0f0f0f;--hover:#272727;--line:#3f3f3f;--hit:#6b5d00;--accent:#3ea6ff}}
+:root{--p0:#065fd4;--p1:#a8480b;--p2:#0f7a53;--p3:#7b2fc4;--p4:#a8175f;--p5:#5b6169;--fixbg:rgba(6,95,212,.10);--bg:#fff;--fg:#0f0f0f;--mute:#606060;--chip:#f2f2f2;--chip-on:#0f0f0f;--chip-on-fg:#fff;--hover:#f2f2f2;--line:#e5e5e5;--hit:#fff3a3;--now:#dcebff;--accent:#065fd4}
+@media (prefers-color-scheme:dark){:root{--p0:#6db3ff;--p1:#f2a56b;--p2:#6fcf97;--p3:#c59cf7;--p4:#ff8ec4;--p5:#b9bec5;--fixbg:rgba(62,166,255,.18);--bg:#0f0f0f;--fg:#f1f1f1;--mute:#aaa;--chip:#272727;--chip-on:#f1f1f1;--chip-on-fg:#0f0f0f;--hover:#272727;--line:#3f3f3f;--hit:#6b5d00;--now:#173a5e;--accent:#3ea6ff}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:14px/20px Roboto,Arial,sans-serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:760px;margin:0 auto;padding:16px 16px 64px}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 64px;position:relative;left:0;transition:left .25s}
 .top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
 .brand{font-size:20px;letter-spacing:-.3px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
 .tag{color:var(--mute);font-size:12px}
@@ -86,7 +86,24 @@ a{color:inherit;text-decoration:none}
 .seg:hover{background:var(--hover)}
 .hasframes .seg{touch-action:manipulation;cursor:pointer}.seg.open{background:var(--hover)}
 .peek{margin:2px 16px 12px;padding:10px;border:1px solid var(--line);border-radius:12px}
-.peek .big{max-width:100%;border-radius:8px;background-color:var(--chip);background-repeat:no-repeat}
+.peek .slot{max-width:100%}
+.peek .screen{position:relative;width:100%;height:100%;border-radius:8px;overflow:hidden;background:var(--chip)}
+.peek .big{width:100%;height:100%;background-repeat:no-repeat;cursor:pointer}
+.peek .play{position:absolute;left:10px;bottom:10px;border:0;border-radius:20px;padding:8px 14px 8px 12px;background:rgba(0,0,0,.78);color:#fff;font:500 14px/20px Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums;cursor:pointer}
+.peek .screen:hover .play,.peek .play:focus-visible{background:#c00}
+.peek .screen iframe{position:absolute;left:0;top:0;width:100%;height:100%;border:0;z-index:1}
+.peek.live .big,.peek.live .play{cursor:default}.peek.live .screen .play{background:rgba(0,0,0,.78)}.screen.mini .big,.screen.mini .play{display:none}
+.peek .minibar{display:none}
+.screen.mini{position:fixed;right:16px;bottom:16px;z-index:5;width:356px;height:236px;background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.28)}
+.screen.mini iframe{height:200px}
+.screen.mini .minibar{position:absolute;left:0;right:0;bottom:0;display:flex;height:34px;align-items:center;justify-content:space-between;padding:0 4px 0 6px}
+.minibar button,.cap button{border:0;background:none;color:var(--mute);font:500 12px/18px Roboto,Arial,sans-serif;padding:6px 8px;border-radius:14px;cursor:pointer;font-variant-numeric:tabular-nums}
+.minibar button:hover,.cap button:hover{background:var(--hover);color:var(--fg)}
+.cap button{padding:2px 8px;margin:-2px 0}
+/* the page moves left a little so the player in the corner doesn't cover the words */
+@media (min-width:761px) and (max-width:1535px){.cornered .wrap{left:calc(max(0px,100vw - 1148px) - (100vw - 760px)/2)}}
+@media (prefers-reduced-motion:reduce){.wrap{transition:none}}
+.now{background:var(--now)}.ln.now{border-radius:3px;box-shadow:0 0 0 2px var(--now)}
 .peek .strip{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .peek .strip .frame{border-radius:4px;background-color:var(--chip);background-repeat:no-repeat;cursor:pointer;outline-offset:1px}
 .peek .strip .frame.on{outline:2px solid var(--accent)}.peek .strip .frame.star{position:relative}
@@ -104,6 +121,29 @@ a{color:inherit;text-decoration:none}
 .nots .seg .ts{display:none}
 #paras{display:none}.paramode #paras{display:block}.paramode #body>.seg,.paramode #body>.ch{display:none}
 .para{padding:10px 16px}.para .tx{line-height:22px}
+/* Speakers: set like a printed interview. A narrow column (about 64 characters a line; 45 to 75 reads best), the names
+   in the margin, space instead of boxes, and colour on the names alone. */
+#talk{display:none}.talkmode #talk{display:block}
+.talkmode #body>.seg,.talkmode #body>.ch,.talkmode #body>.shots,.talkmode #paras,.talkmode #pg,.talkmode .notalk{display:none}
+#talk{max-width:682px;margin:0 auto;padding:6px 8px 24px}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 4px;margin:8px 0 2px 104px}
+.who button{border:0;background:none;color:var(--mute);font:500 13px/20px Roboto,Arial,sans-serif;padding:3px 9px;border-radius:14px;cursor:pointer;margin-left:-9px;margin-right:9px}
+.who button:hover{background:var(--hover)}.who button[aria-pressed=true]{background:var(--chip)}
+.who button span{color:var(--mute);font-weight:400;font-variant-numeric:tabular-nums}
+.aibit{margin:0 0 10px 104px;color:var(--mute);font-size:12px;line-height:18px;max-width:528px}
+#talk .ch{margin:30px 0 2px 104px}
+.say{display:grid;grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;align-items:baseline;padding:4px 0;margin:0}
+.say.first{margin-top:12px}
+.say .nm{grid-column:1;text-align:right;font:500 13px/18px Roboto,Arial,sans-serif;overflow-wrap:anywhere}
+.say .ts{grid-column:1;text-align:right;margin:0;font-weight:400;font-size:11px;line-height:14px}
+.say .tx{grid-column:2;grid-row:1/span 2;font:400 17px/27px Georgia,'Noto Serif','Times New Roman',serif;text-wrap:pretty;max-width:528px;overflow-wrap:break-word}
+.say:not(.first) .nm{display:none}.searching .say .nm{display:block}
+.say:hover,.say.open{background:none}
+@media (hover:hover){.say .ln:hover{background:var(--hover);border-radius:3px;box-shadow:0 0 0 2px var(--hover)}}
+.p0>.nm,.who .p0 b,.aside.p0 b{color:var(--p0)}.p1>.nm,.who .p1 b,.aside.p1 b{color:var(--p1)}.p2>.nm,.who .p2 b,.aside.p2 b{color:var(--p2)}.p3>.nm,.who .p3 b,.aside.p3 b{color:var(--p3)}.p4>.nm,.who .p4 b,.aside.p4 b{color:var(--p4)}.p5>.nm,.who .p5 b,.aside.p5 b{color:var(--p5)}
+.aside{font:400 13px/20px Roboto,Arial,sans-serif;color:var(--mute);white-space:nowrap}.aside b{font-weight:500}.say .snd{font:400 13px/20px Roboto,Arial,sans-serif;color:var(--mute)}
+.off{display:none!important}.only .aside{display:none}
+#talk .peek{margin:6px 0 14px 104px;width:-moz-fit-content;width:fit-content;max-width:100%}
 .chaps{padding:8px 4px}
 .chap{display:flex;justify-content:space-between;gap:16px;padding:12px;border-radius:8px}
 .chap:hover{background:var(--hover)}
@@ -128,6 +168,19 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 .pg a.go{display:inline-block;text-decoration:none}
 .pgself{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}
 .pg .go{border:0;background:var(--chip-on);color:var(--chip-on-fg);font:500 13px Roboto,Arial,sans-serif;padding:7px 14px;border-radius:18px;cursor:pointer;margin-top:4px}
+@media (max-width:640px){
+#talk{padding:4px 16px 20px}.who,.aibit,#talk .ch{margin-left:0}
+.say{display:block;padding:3px 0}.say.first{margin-top:14px}
+.say .nm,.say .ts,.searching .say .nm{display:inline}.say .ts{margin-left:8px}.say:not(.first) .ts{display:none}
+#talk .peek{margin-left:0}
+.playing .head{position:static}
+.peek.live{margin:2px 0 12px!important}#talk .peek.live{margin:2px -16px 12px!important}
+.peek.live{padding:0 0 10px;border-radius:0;border-width:1px 0;width:auto!important}
+.peek.live .slot{width:100%!important;height:auto!important;aspect-ratio:16/9;min-height:200px}
+.peek.live .screen{border-radius:0}.peek.live .strip,.peek.live .cap{margin-left:16px;margin-right:16px}
+.screen.mini{left:0;right:0;top:0;bottom:auto;width:auto;height:calc(max(200px,56.25vw) + 35px);border-width:0 0 1px;border-radius:0!important}
+.screen.mini iframe{height:max(200px,56.25vw)}
+}
 @media (max-width:520px){.top{flex-wrap:wrap}.top .meterbox{order:3;width:100%;margin:6px 0 0}.vid{flex-direction:column}.vid img{width:100%}.tools{margin-left:0;width:100%}}
 </style>
 </head>
@@ -147,19 +200,20 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 
   <div class="panel" id="panel">
     <div class="head">
-      <div class="title"><h3>In this video</h3><span class="hint" id="framehint">Click any line to see what was on screen · double-click to watch from there</span></div>
+      <div class="title"><h3>In this video</h3><span class="hint" id="framehint">Click any line to see what was on screen, and ▶ to play it from there</span></div>
       <div class="tabs" role="tablist">
         <button class="tab " role="tab" id="tab-ch" aria-selected="false">Chapters</button>
         <button class="tab" role="tab" id="tab-tr" aria-selected="true">Transcript</button>
+        <button class="tab hidden" role="tab" id="tab-sp" aria-selected="false" title="The same words, laid out by who says them">Speakers</button>
         <span class="tools">
           <button class="tool " id="orig" aria-pressed="false" title="Show the exact words YouTube's transcript has">YouTube's original</button>
-          <button class="tool " id="pgbtn" aria-pressed="false" title="Check whether this transcript reads as AI-written, with Pangram">Pangram</button>
-          <button class="tool" id="para" aria-pressed="false" title="Show the transcript as sentence paragraphs">Paragraphs</button>
+          <button class="tool notalk " id="pgbtn" aria-pressed="false" title="Check whether this transcript reads as AI-written, with Pangram">Pangram</button>
+          <button class="tool notalk" id="para" aria-pressed="false" title="Show the transcript as sentence paragraphs">Paragraphs</button>
           <button class="tool" id="tog">Hide timestamps</button>
-          <button class="tool hidden" id="pics" title="Pictures of what's on screen where the video shows something: a slide, a chart, a cutaway">Hide pictures</button>
+          <button class="tool notalk hidden" id="pics" title="Pictures of what's on screen where the video shows something: a slide, a chart, a cutaway">Hide pictures</button>
           <button class="tool" id="copy">Copy</button>
           <button class="tool" id="txt">.txt</button>
-          <button class="tool" id="srt">.srt</button>
+          <button class="tool notalk" id="srt">.srt</button>
         </span>
       </div>
       <div class="search" id="searchbar"><input id="q" type="search" placeholder="Search transcript" autocomplete="off"><span class="count" id="count"></span></div>
@@ -209,6 +263,7 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 <a class="seg" href="https://www.youtube.com/watch?v=O632drbduIw&amp;t=292s" target="_blank" rel="noopener" data-s="292.72" data-d="9.12"><span class="ts">4:52</span><span class="tx">to write out a first couple pages, then have a messy page. And I don&#x27;t know what it is. Maybe it&#x27;ll tell you something odd about my psychology. But just in</span></a>
 <a class="seg" href="https://www.youtube.com/watch?v=O632drbduIw&amp;t=301s" target="_blank" rel="noopener" data-s="301.84" data-d=""><span class="ts">5:01</span><span class="tx">case you&#x27;re somebody who has the same issue as me, perhaps you&#x27;ll get some value from this. That&#x27;s it from me for now. Bye.</span></a>
       <div id="paras"></div>
+      <div id="talk"></div>
     </div>
   </div>
   <div class="foot">Timestamps open the video at that moment on YouTube.<span class="hidden" id="pnote"> ~ means about then: the paragraph starts partway through one of YouTube’s lines.</span></div>
@@ -216,44 +271,83 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 <script type="application/json" id="pgdata">null</script>
 <script type="application/json" id="pgsel">{"text": "I'm using dot pad at the minute. Take an A4 sheet and I fold it over. You might be wondering why I do that. Well, I had this problem for the longest time with notebooks, particularly nice ones, ones that were expensive or somehow felt tactile. I would open them up and they'd be perfect and I would write in them and then I'd mess up and then and then I'd feel like I'd spoiled the notebook. And first of all, it made me procrastinate on using notebooks. I'd store them for ages and not actually get round to using them because I was afraid of making a mess. Or I would be constantly restarting notebooks over and over and over and tearing out the front pages because I'd made a mess of them. This problem became particularly bad when I started bullet journaling, thinking that that was going to be helping my productivity. In fact, this used to be one of my old bullet journals, this moles skin. And uh you can see I tore out a bunch of the old pages because it just wasn't working for me. I'd write down a spread. It would look nice and tidy. I would actually use it in real day-to-day life and then I would spoil it. And that just it irked me no end. And eventually I just went off notebooks completely until I started doing this. I thought if I am afraid of making mistakes in a notebook or if it gets messy, I no longer want to use it, then perhaps I need to be able to remove the pages that I use. So, I did just that. I created for myself these little folders. I'll show you this one. So, I actually made this here, and it's essentially just a folder. And inside of it, I place my folded A4 pages. And I believe they're called a signature or a liature. I'm not quite sure of the book binding terminology. Um I started off with folding over four or three sets of A4 pages. And really now I've just moved to using a single page folded over because every time I finish one, two, three, four pages, it's a new start. And although it may sound a little bit odd, it's really removed some of that intimidation factor of starting a new notebook.", "words": 396, "whole": false, "from": 66.64, "to": 222.959}</script>
 <script type="application/json" id="framesdata">{"url":"https://i.ytimg.com/sb/O632drbduIw/storyboard3_L3/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi_4ePXBg==&sigh=rs$AOn4CLARLRKl1tEasEzbNQg35gq-6vT8pQ","w":320,"h":180,"cols":3,"rows":3,"count":64,"step":4.844,"score":[39,39,42,41,41,38,39,38,38,41,42,42,40,38,32,43,54,99,53,55,56,61,57,61,68,47,51,54,61,51,41,41,48,48,47,53,50,49,62,50,46,39,58,45,70,60,46,48,40,61,37,67,43,42,42,36,39,83,41,66,40,41,41,51],"moments":[[82.3,17],[116.3,24],[213.1,44],[247.0,51],[276.1,57]]}</script>
+<script type="application/json" id="spdata">null</script>
 <script>
 (function(){
   var body=document.getElementById('body'),panel=document.getElementById('panel'),chaps=document.getElementById('chaps');
   var segs=[].slice.call(body.querySelectorAll('.seg'));
   function snap(a){var tx=a.querySelector('.tx');a._h=tx.innerHTML;a._t=tx.textContent.replace(/\s+/g,' ').trim()}
   segs.forEach(snap);
+  // The same words come three ways: YouTube's lines (segs), sentence paragraphs (prow) and, for a conversation, by
+  // speaker (trow, its own tab). rows() is the one on show; view is the reading tab, "tr" or "sp".
+  var talk=document.getElementById('talk'),trow=[],view='tr',sp=null;
+  try{sp=JSON.parse(document.getElementById('spdata').textContent)}catch(e){}
+  function rows(){return panel.classList.contains('talkmode')?trow:panel.classList.contains('paramode')?prow:segs}
 
   // corrected words <-> YouTube's original words
   var orig=document.getElementById('orig');
   if(orig)orig.onclick=function(){
     var on=orig.getAttribute('aria-pressed')!=='true';
     orig.setAttribute('aria-pressed',on);panel.classList.toggle('showorig',on);
-    q.value='';q.dispatchEvent(new Event('input'));
-    body.querySelectorAll('.fix').forEach(function(f){
-      if(on){f.dataset.n=f.textContent;f.textContent=f.dataset.o;f.title='Corrected: '+(f.dataset.n||'(removed)')}
-      else{f.textContent=f.dataset.n;f.title=f.dataset.o?'YouTube: '+f.dataset.o:'YouTube\u2019s transcript leaves this out'}
+    regroup(function(){
+      segs.forEach(function(a){a.querySelectorAll('.fix').forEach(function(f){
+        if(on){f.dataset.n=f.textContent;f.textContent=f.dataset.o;f.title='Corrected: '+(f.dataset.n||'(removed)')}
+        else{f.textContent=f.dataset.n;f.title=f.dataset.o?'YouTube: '+f.dataset.o:'YouTube\u2019s transcript leaves this out'}
+      })});
+      segs.forEach(snap);
+      if(panel.classList.contains('paramode'))renderParas();
+      if(trow.length)renderTalk();
     });
-    segs.forEach(snap);
-    if(panel.classList.contains('paramode'))renderParas();
   };
   try{var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
       navigator.sendBeacon(api+'/api/view/O632drbduIw')}catch(e){}
   document.querySelectorAll('.pub,.trk').forEach(function(s){if(/·\s*$/.test(s.textContent))s.remove()});
 
   // tabs
-  var tabCh=document.getElementById('tab-ch'),tabTr=document.getElementById('tab-tr'),bar=document.getElementById('searchbar'),tools=document.querySelector('.tools');
+  var tabCh=document.getElementById('tab-ch'),tabTr=document.getElementById('tab-tr'),tabSp=document.getElementById('tab-sp');
+  var bar=document.getElementById('searchbar'),tools=document.querySelector('.tools'),head=document.querySelector('.head');
   function show(which){
+    if(which==='sp'&&!sp)which='tr';
     var ch=which==='ch';
-    tabCh.setAttribute('aria-selected',ch);tabTr.setAttribute('aria-selected',!ch);
+    if(!ch&&which!==view)regroup(function(){
+      view=which;
+      if(which==='sp'&&!trow.length)renderTalk();
+      panel.classList.toggle('talkmode',which==='sp');
+    });
+    if(ch&&box&&box.live)pause();                   // no playing where it can't be seen
+    [[tabCh,'ch'],[tabTr,'tr'],[tabSp,'sp']].forEach(function(t){t[0].setAttribute('aria-selected',t[1]===which)});
     chaps.classList.toggle('hidden',!ch);body.classList.toggle('hidden',ch);bar.classList.toggle('hidden',ch);tools.classList.toggle('hidden',ch);
     document.getElementById('framehint').classList.toggle('hidden',ch);
+    tuck();
   }
-  tabCh.onclick=function(){show('ch')};tabTr.onclick=function(){show('tr')};
+  // On a phone "In this video" and the hint scroll away, and only the tabs, tools and search stay on top.
+  function tuck(){
+    var t=head.querySelector('.title'),narrow=window.matchMedia&&matchMedia('(max-width:640px)').matches;
+    head.style.top=narrow?-(t.offsetTop+t.offsetHeight)+'px':'';
+  }
+  function headH(){return head.offsetHeight+(parseFloat(head.style.top)||0)}      // how much of the top it covers
+  window.addEventListener('resize',tuck);
+  function pickTab(which){show(which);try{localStorage.setItem('yousnr.view',which)}catch(e){}}
+  tabCh.onclick=function(){show('ch')};tabTr.onclick=function(){pickTab('tr')};tabSp.onclick=function(){pickTab('sp')};
   chaps.addEventListener('click',function(ev){
     var a=ev.target.closest('.chap');if(!a)return;ev.preventDefault();
-    show('tr');var h=document.getElementById((panel.classList.contains('paramode')?'pch':'ch')+a.dataset.ch);
-    if(h){h.scrollIntoView({block:'start'});window.scrollBy(0,-document.querySelector('.head').offsetHeight)}
+    show(view);var h=document.getElementById((view==='sp'?'tch':panel.classList.contains('paramode')?'pch':'ch')+a.dataset.ch);
+    if(h){h.scrollIntoView({block:'start'});window.scrollBy(0,-headH())}
   });
+  // Changing how the words are laid out (a tab, or Paragraphs) keeps the search, the picture box and your place.
+  function regroup(change){
+    var word=q.value,top=head.getBoundingClientRect().bottom,spot=null,held=box&&{t:box.live?box.live.at:box.from};
+    if(word){q.value='';q.dispatchEvent(new Event('input'))}
+    if(window.pageYOffset>0&&panel.getBoundingClientRect().top<0)phrases().some(function(p){
+      var r=p.el.getBoundingClientRect();
+      if(r.height&&r.bottom>top+4){spot={t:p.t,y:r.top};return true}
+    });
+    if(nowEl){nowEl.classList.remove('now');nowEl=null}
+    change();phr=null;
+    if(held)carryBox(held.t);
+    if(word){q.value=word;q.dispatchEvent(new Event('input'))}
+    if(spot){var e=phraseAt(spot.t+0.1);if(e)window.scrollBy(0,e.el.getBoundingClientRect().top-spot.y)}
+  }
 
   // search
   var q=document.getElementById('q'),count=document.getElementById('count');
@@ -262,7 +356,9 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     var v=q.value.trim().toLowerCase(),n=0;
     panel.classList.toggle('searching',!!v);
     body.querySelectorAll('.ch').forEach(function(h){h.classList.toggle('hidden',!!v)});
-    (panel.classList.contains('paramode')?prow:segs).forEach(function(a){
+    phr=null;
+    rows().forEach(function(a){
+      if(a.classList.contains('off'))return;         // someone else's words, while one speaker is picked
       var tx=a.querySelector('.tx'),t=a._t,i=v?t.toLowerCase().indexOf(v):-1;
       if(!v){tx.innerHTML=a._h;a.classList.remove('hidden');return}
       if(i<0){a.classList.add('hidden');return}
@@ -283,6 +379,7 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   var ABBR=/^(mr|mrs|ms|dr|prof|sr|jr|st|vs|etc|e\.g|i\.e|u\.s|u\.k|a\.m|p\.m|no|inc|ltd|co|approx|dept|fig|vol|mt|ft|[a-z])\.$/i;
   var TAGQ=/\b(right|okay|ok|yeah|huh|eh|correct|you know|no)\?["'”’)\]]*$/i;   // "..., right?" isn't a new speaker
   var TURN=/^["'“‘(]*(so|now|okay|ok|alright|all right|anyway|well|look|listen|yeah|yes|right|exactly|sure|absolutely|first|second|third|finally|next|no,)(\b|$)/i;
+  var SPACE=/[\s\u200b-\u200d\ufeff]+/;
   function clock(t){t=Math.floor(t);var h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;
     return (h?h+':'+(m<10?'0':''):'')+m+':'+(s<10?'0':'')+s}
   function words(){                        // every word with an estimated start time, in order
@@ -292,10 +389,13 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
       if(!el.classList.contains('seg'))return;
       var i=n++,s=+el.dataset.s,nx=segs[i+1]?+segs[i+1].dataset.s:null,d=+el.dataset.d||0;
       var e=nx!==null&&nx>s?(d?Math.min(nx,s+d):nx):s+(d||4),prev=segs[i-1],pd=prev?+prev.dataset.d||0:0;
-      var list=[];
+      var list=[],o=0;                       // o: which of the line's own words (YouTube's) it starts at
       [].forEach.call(el.querySelector('.tx').childNodes,function(c){
-        if(c.nodeType===3)c.nodeValue.split(/[\s\u200b-\u200d\ufeff]+/).forEach(function(w){if(w)list.push({text:w})});
-        else if(c.nodeType===1)list.push({node:c,text:c.textContent.replace(/[\s\u200b-\u200d\ufeff]+/g,' ').trim()});
+        if(c.nodeType===3)c.nodeValue.split(SPACE).forEach(function(w){if(w)list.push({text:w,o:o++})});
+        else if(c.nodeType===1){
+          list.push({node:c,text:c.textContent.split(SPACE).join(' ').trim(),o:o});
+          o+=(c.dataset.o||'').split(SPACE).filter(Boolean).length;
+        }
       });
       var total=0,pos=0;list.forEach(function(u){total+=u.text.length+1});
       list.forEach(function(u,k){
@@ -341,29 +441,156 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     close();
     return out;
   }
+  // Put the words in, with a span around those from the same YouTube line: the part that's marked while it plays.
+  function fill(tx,list){
+    var ln=null,seg=-1,snd=false;                  // snd: inside a sound tag like [laughter], which Speakers sets small
+    function put(u){
+      if(u.node)return u.node.cloneNode(true);
+      snd=snd||u.text.charAt(0)==='[';
+      var t=document.createTextNode(u.text),i=null;
+      if(snd){i=document.createElement('span');i.className='snd';i.appendChild(t)}
+      if(u.text.indexOf(']')>=0)snd=false;
+      return i||t;
+    }
+    list.forEach(function(u,k){
+      var same=ln&&!u.aside&&u.seg===seg;
+      if(k)(same?ln:tx).appendChild(document.createTextNode(' '));
+      if(u.aside){tx.appendChild(u.aside);ln=null;return}
+      if(!same){ln=document.createElement('span');ln.className='ln';ln.dataset.s=Math.round(u.t*10)/10;seg=u.seg;tx.appendChild(ln)}
+      ln.appendChild(put(u));
+    });
+  }
+  function rowEl(cls,t,label,title){           // one paragraph: <a class="seg ..."><span class="ts"><span class="tx">
+    var a=document.createElement('a'),ts=document.createElement('span'),tx=document.createElement('span');
+    a.className='seg '+cls;a.href='https://www.youtube.com/watch?v=O632drbduIw&t='+Math.floor(t)+'s';a.target='_blank';a.rel='noopener';a.dataset.s=t;
+    ts.className='ts';ts.textContent=label;if(title)ts.title=title;
+    tx.className='tx';a.appendChild(ts);a.appendChild(tx);
+    return a;
+  }
   function renderParas(){
+    if(box&&paras.contains(box.el))park();
     paras.innerHTML='';prow=[];
     buildParas().forEach(function(p){
       if(p.heading){var h=p.heading.cloneNode(true);h.id='p'+h.id;paras.appendChild(h);return}
-      var a=document.createElement('a'),ts=document.createElement('span'),tx=document.createElement('span');
       var line=segs[p.seg].querySelector('.ts').textContent;
-      a.className='seg para';a.href='https://www.youtube.com/watch?v=O632drbduIw&t='+Math.floor(p.t)+'s';a.target='_blank';a.rel='noopener';a.dataset.s=p.t;
-      ts.className='ts';ts.textContent=p.exact?line:'~'+clock(p.t);
-      if(!p.exact)ts.title='About '+clock(p.t)+': this paragraph starts partway through YouTube’s '+line+' line';
-      tx.className='tx';
-      p.words.forEach(function(u,k){if(k)tx.appendChild(document.createTextNode(' '));tx.appendChild(u.node?u.node.cloneNode(true):document.createTextNode(u.text))});
-      a.appendChild(ts);a.appendChild(tx);paras.appendChild(a);snap(a);prow.push(a);
+      var a=rowEl('para',p.t,p.exact?line:'~'+clock(p.t),p.exact?'':'About '+clock(p.t)+': this paragraph starts partway through YouTube’s '+line+' line');
+      fill(a.lastChild,p.words);paras.appendChild(a);snap(a);prow.push(a);
     });
     if(shotList&&shotList.length)placeShots(prow);   // (shotList is set further down, once the frames are read)
   }
   function setParas(on,save){
-    if(on)renderParas();
-    panel.classList.toggle('paramode',on);pbtn.setAttribute('aria-pressed',on);pnote.classList.toggle('hidden',!on);
-    q.value='';q.dispatchEvent(new Event('input'));
+    regroup(function(){
+      if(on)renderParas();
+      panel.classList.toggle('paramode',on);pbtn.setAttribute('aria-pressed',on);pnote.classList.toggle('hidden',!on);
+    });
     if(save)try{localStorage.setItem('yousnr.paras',on?'1':'0')}catch(e){}
   }
   pbtn.onclick=function(){setParas(pbtn.getAttribute('aria-pressed')!=='true',true)};
-  try{if(localStorage.getItem('yousnr.paras')==='1')setParas(true,false)}catch(e){}
+
+  // Speakers: the same words again, by who says them. The server worked out where each person starts (speakers.py):
+  // sp.turns is a flat list of person, line, word in that line as YouTube has it, and the second they start.
+  // Nothing is left out: a "Right." or "Yeah." in the middle of someone else's turn is set inside it, in brackets.
+  var T_SOFT=260,T_MAX=460,T_TAIL=90;              // characters: a long turn gets a new paragraph about this often
+  function size(list){return list.reduce(function(n,u){return n+(u.text||'').length+1},0)}
+  // Words of listening ("mm-hm", "right", "oh wow"), up to four of them. Anything else, like "Explain that." or an
+  // answer, is a turn of its own.
+  var NOD=/^(yeah|yes|yep|yup|yea|right|okay|ok|alright|sure|exactly|totally|absolutely|definitely|correct|true|wow|whoa|oh|ooh|ah|aha|ha|haha|huh|hu+h|h+m+|m+|mhm|mmhm+|uhhuh|um|uh|cool|nice|great|good|interesting|amazing|really|gotcha|oui|ouais|voila|voilà|ja|genau|klar|stimmt|si|sí|claro|vale|exacto|да|ага|हाँ)$/;
+  function nods(t){
+    if(/\?/.test(t))return false;
+    var w=t.toLowerCase().replace(/\[[^\]]*\]/g,' ').replace(/[\u2000-\u206f]|[^\w\u00c0-\uffff\s]/g,'').replace(/\b(of course|got it|i see|i know|for sure|thats right|thats true|makes sense|fair enough|oh my god|oh my gosh|no way|all right)\b/g,'yeah').split(SPACE).filter(Boolean);
+    return w.length<=4&&w.every(function(x){return NOD.test(x)});
+  }
+  function spoken(list){return list.filter(function(u){return u.text&&u.text.replace(/[\u2000-\u206f]|[^\w\u00c0-\uffff]/g,'')})}
+  function turnList(){
+    var T=sp.turns,k=0,out=[];
+    words().forEach(function(u){
+      while(T.length>(k+1)*4&&(T[k*4+5]<u.seg||(T[k*4+5]===u.seg&&T[k*4+6]<=u.o)))k++;
+      var cur=out[out.length-1],from=T[k*4+3],to=T[k*4+7];
+      u.text=u.text.replace(/^>>+/,'');            // YouTube's own mark for a new speaker
+      if(!u.text&&!u.node&&!u.heading)return;
+      if(!cur||cur.p!==T[k*4])out.push(cur={p:T[k*4],t:from,words:[]});
+      u.t=cur.words.length?Math.max(from,to===undefined?u.t:Math.min(u.t,to)):cur.t;
+      cur.words.push(u);
+    });
+    for(var i=1;i<out.length-1;){                  // a "Yeah." or "Right." goes inside the turn it interrupts
+      var a=out[i-1],b=out[i],c=out[i+1],last=spoken(a.words).pop();
+      if(a.p===c.p&&nods(b.words.map(function(u){return u.text}).join(' '))&&last&&!/\?["'”’)\]]*$/.test(last.text)
+          &&a.words.length+c.words.length>=15&&!b.words.concat(c.words[0]).some(function(u){return u.heading})){
+        a.words.push({aside:asideEl(b),t:b.t,seg:b.words[0].seg,text:''});
+        a.words=a.words.concat(c.words);out.splice(i,2);
+      }else i++;
+    }
+    return out;
+  }
+  function asideEl(b){
+    var s=document.createElement('span'),n=document.createElement('b');
+    s.className='aside p'+b.p%6;n.textContent=sp.people[b.p][1]+':';
+    s.appendChild(document.createTextNode('['));s.appendChild(n);
+    b.words.forEach(function(u){s.appendChild(document.createTextNode(' '));s.appendChild(u.node?u.node.cloneNode(true):document.createTextNode(u.text))});
+    s.appendChild(document.createTextNode(']'));
+    return s;
+  }
+  function buildTalk(){
+    var out=[],turns=turnList(),n=0,ends=0;
+    turns.forEach(function(t){t.words.forEach(function(u,k){n++;if(k&&!u.aside&&endsSentence(t.words[k-1],u))ends++})});
+    var runon=ends*60>n?1000:P_NOPUNCT;            // where there are sentences, only a very long one gets broken up
+    turns.forEach(function(turn){
+      var cur=null,chars=0,sent=0,left=size(turn.words),named=false,p=null;   // p: the word before
+      function open(u){cur={p:turn.p,t:u.t,words:[],first:!named};named=true;chars=0;sent=0;out.push(cur)}
+      turn.words.forEach(function(u,k){
+        var starts=!p||(!u.aside&&endsSentence(p,u));
+        if(u.heading){                             // a chapter starts here: its heading goes before the whole sentence
+          var tail=cur&&!starts?cur.words.splice(sent):[];
+          if(cur&&!cur.words.length)out.pop();
+          out.push({heading:u.heading});cur=null;named=false;
+          if(tail.length){open(tail[0]);cur.words=tail;chars=size(tail)}
+        }else if(cur&&!u.aside&&left>=T_TAIL){
+          var next=u.text+(turn.words[k+1]?' '+turn.words[k+1].text:'');
+          if(starts?chars>=T_MAX||(chars>=T_SOFT&&(TURN.test(next)||u.gap>=P_PAUSE)):u.first&&chars>=runon)cur=null;
+        }
+        if(!cur)open(u);
+        if(starts)sent=cur.words.length;
+        cur.words.push(u);chars+=u.text.length+1;left-=u.text.length+1;
+        if(!u.aside)p=u;
+      });
+    });
+    return out;
+  }
+  function renderTalk(){
+    if(box&&talk.contains(box.el))park();
+    var only=talk.dataset.only||'',total=sp.people.reduce(function(n,p){return n+p[2]},0)||1;
+    talk.innerHTML='';trow=[];
+    var who=document.createElement('div'),note=document.createElement('p');
+    who.className='who';who.setAttribute('role','group');who.setAttribute('aria-label','Whose words to show');
+    function chip(label,share,n){
+      var b=document.createElement('button'),name=document.createElement('b');b.type='button';b.dataset.p=n;
+      name.textContent=label;b.appendChild(name);
+      if(n!==''){
+        b.className='p'+n%6;var x=document.createElement('span');x.textContent=' '+(Math.round(share*100)||'<1')+'%';b.appendChild(x);
+        b.title=label+' says '+(Math.round(share*100)||'under 1')+'% of the words. Click to read only them.';
+      }
+      b.onclick=function(){showOnly(n===talk.dataset.only?'':n)};who.appendChild(b);
+    }
+    chip('Everyone',1,'');
+    sp.people.map(function(p,n){return [p[0],p[2]/total,String(n)]}).sort(function(a,b){return b[1]-a[1]}).slice(0,8)
+      .sort(function(a,b){return a[2]-b[2]}).forEach(function(c){chip(c[0],c[1],c[2])});
+    note.className='aibit';note.textContent='AI told the voices apart, so a few words may be on the wrong person.';
+    talk.appendChild(who);talk.appendChild(note);
+    buildTalk().forEach(function(p){
+      if(p.heading){var h=p.heading.cloneNode(true);h.id='t'+h.id;h.classList.remove('hidden');talk.appendChild(h);return}
+      var a=rowEl('say p'+p.p%6+(p.first?' first':''),p.t,clock(p.t)),n=document.createElement('span');
+      n.className='nm';n.textContent=sp.people[p.p][1];n.title=sp.people[p.p][0];a.dataset.p=p.p;
+      a.insertBefore(n,a.firstChild);fill(a.lastChild,p.words);
+      talk.appendChild(a);snap(a);trow.push(a);
+    });
+    showOnly(only);
+  }
+  function showOnly(n){                                // one speaker's words, or everyone's (n='')
+    talk.dataset.only=n;talk.classList.toggle('only',n!=='');
+    talk.querySelectorAll('.who button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===n)});
+    trow.forEach(function(a){a.classList.toggle('off',n!==''&&a.dataset.p!==n)});
+    if(q.value)q.dispatchEvent(new Event('input'));
+  }
 
 
   // Pangram: does this transcript read as AI-written? One check per video (on the first ~1,500 words),
@@ -501,14 +728,14 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 })();
   // Video frames: click a line or paragraph to see what the video looked like then (YouTube's own preview
   // frames, a few seconds apart); the big one is the frame that stands out most in that stretch, like a slide
-  // that's only up for a second. Double-click a line to watch it on YouTube.
+  // that's only up for a second. Its ▶ turns the picture into YouTube's player, right there (see play()).
   var fr=null;try{fr=JSON.parse(document.getElementById('framesdata').textContent)}catch(e){}
   if(fr&&fr.url&&fr.count){
     panel.classList.add('hasframes');
     // Phones: double-tap isn't dependable, so the hint just says tap (the frame box has its own Watch link).
-    if(window.matchMedia&&matchMedia('(hover:none)').matches)document.getElementById('framehint').textContent='Tap any line to see what was on screen';
+    if(window.matchMedia&&matchMedia('(hover:none)').matches)document.getElementById('framehint').textContent='Tap any line to see what was on screen, and ▶ to play it from there';
     var foot=document.querySelector('.foot');
-    if(foot)foot.firstChild.textContent='Click a line or paragraph to see the video at that moment; double-click it (or use Watch) to open it on YouTube.';
+    if(foot)foot.firstChild.textContent='Click a line or paragraph to see the video at that moment, and ▶ to play it there. Double-click to start it straight away.';
   }else fr=null;
   // YouTube's sheets of frames, loaded once each. The sheet's real size decides the layout (the last sheet of
   // a video can be shorter than the rest), and the frame is placed in percentages so it scales with its box.
@@ -549,7 +776,7 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 
   // Pictures beside the words: where the video shows something (a slide, a chart, a screenshot, a cutaway),
   // a picture of it sits under the line where it first appears. The server picks them (frames.py); a slide
-  // that builds up is shown complete. Clicking one plays the video from there.
+  // that builds up is shown complete. Clicking one plays the video from there, in the box under its line.
   var shotList=fr&&fr.moments||[],picsBtn=document.getElementById('pics');
   var SHOT_W=fr?Math.min(320,Math.max(240,fr.w)):0;
   var lazy=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
@@ -558,7 +785,7 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   function shotEl(m){
     var t=Math.floor(m[0]),a=document.createElement('a'),pic=sized(document.createElement('span'),SHOT_W),when=document.createElement('span');
     a.className='shot';a.href='https://www.youtube.com/watch?v=O632drbduIw&t='+t+'s';a.target='_blank';a.rel='noopener';
-    a.title='Watch from '+clock(t)+' on YouTube';
+    a.title='Play from '+clock(t);a.dataset.t=t;
     pic.className='pic';pic.setAttribute('role','img');pic.setAttribute('aria-label','What was on screen at '+clock(t));
     when.className='when';when.textContent='▶ '+clock(t);
     a.appendChild(pic);a.appendChild(when);
@@ -590,49 +817,207 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     picsBtn.onclick=function(){setPics(panel.classList.contains('nopics'),true)};
     try{if(localStorage.getItem('yousnr.pics')==='0')setPics(false,false)}catch(e){}
   }
-  function closePeek(){
-    body.querySelectorAll('.peek').forEach(function(p){p.remove()});
-    body.querySelectorAll('.seg.open').forEach(function(a){a.classList.remove('open')});
+  // The picture box: a still from the video, a strip of the stretch's other frames, and ▶. Pressing ▶ (or
+  // double-clicking a line) turns the still into YouTube's player in the same place, and the strip, the box's
+  // caption and the words follow the video. Tapping another line then jumps there. The box itself stays put,
+  // since moving a playing frame would restart it; scrolled out of sight, the player waits in the corner.
+  var box=null;      // the open box: its parts, the line it's under, where ▶ starts (from), and the player (live)
+  var phr=null,nowEl=null;                          // the phrases on show, and the one being said
+  var eye=null,free=0;                              // watches whether the box is in sight; when the reader last scrolled
+  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function rowAt(t){                                // the last line that starts by then
+    var R=rows(),lo=0,hi=R.length-1;
+    while(lo<hi){var m=(lo+hi+1)>>1;if(+R[m].dataset.s<=t+0.05)lo=m;else hi=m-1}
+    return R[lo];
   }
-  function openPeek(row){
-    closePeek();
-    var rows=panel.classList.contains('paramode')?prow:segs,n=rows.indexOf(row),t0=+row.dataset.s;
-    var t1=rows[n+1]?+rows[n+1].dataset.s:t0+(+row.dataset.d||8);
-    var i0=Math.min(fr.count-1,Math.floor(t0/fr.step)),i1=Math.max(i0,Math.min(fr.count-1,Math.ceil(t1/fr.step)-1)),best=i0;
-    var bs=29;                                    // only a frame that clearly stands out beats the first one
-    if(fr.score)for(var i=i0;i<=i1;i++)if((fr.score[i]||0)>bs){best=i;bs=fr.score[i]}
+  function phrases(){                               // what can be marked as being said: a line, or in paragraphs and
+    if(phr)return phr;                              // turns, the words of one line
+    var R=rows(),els=R===segs?segs:[].slice.call((R===trow?talk:paras).querySelectorAll('.ln'));
+    return phr=(els.length?els:R).map(function(e){return {el:e,t:+e.dataset.s}});
+  }
+  function phraseAt(t){
+    var P=phrases(),lo=0,hi=P.length-1;
+    while(lo<hi){var m=(lo+hi+1)>>1;if(P[m].t<=t+0.15)lo=m;else hi=m-1}
+    return P[lo];
+  }
+  function stretch(t){                              // the frames from the line at t to the next one: 12 at most, and the
+    var R=rows(),row=rowAt(t),n=R.indexOf(row),t0=+row.dataset.s;   // one that stands out
+    var t1=R[n+1]?+R[n+1].dataset.s:t0+(+row.dataset.d||8);
+    var i0=Math.min(fr.count-1,Math.floor(t0/fr.step)),i1=Math.max(i0,Math.min(fr.count-1,Math.ceil(t1/fr.step)-1)),best=i0,i;
+    var bs=29;                                      // only a frame that clearly stands out beats the first one
+    if(fr.score)for(i=i0;i<=i1;i++)if((fr.score[i]||0)>bs){best=i;bs=fr.score[i]}
     var pick=[];
     if(i1-i0+1<=12){for(i=i0;i<=i1;i++)pick.push(i)}
     else{for(i=0;i<12;i++)pick.push(i0+Math.round(i*(i1-i0)/11));if(pick.indexOf(best)<0){pick[pick.length-1]=best;pick.sort(function(a,b){return a-b})}}
-    var p=document.createElement('div'),W=Math.min(480,body.clientWidth-56);p.className='peek';
-    var big=frameBox(best,W,function(){p.innerHTML='<div class="cap">YouTube’s preview frames aren’t available for this video right now. <a href="'+row.href+'" target="_blank" rel="noopener">Watch from '+clock(t0)+' ↗</a></div>'});
-    big.className='big';p.appendChild(big);
-    var strip=document.createElement('div');strip.className='strip';
-    if(pick.length>1)pick.forEach(function(i){
-      var f=frameBox(i,Math.min(96,Math.floor((W-66)/6)));f.className='frame'+(i===best?' on':'')+(fr.score&&i===best&&fr.score[i]>=30?' star':'');
-      f.title=clock(i*fr.step);f.onclick=function(ev){ev.stopPropagation();show(i)};strip.appendChild(f);
-    });
-    if(pick.length>1)p.appendChild(strip);
-    var cap=document.createElement('div');cap.className='cap';p.appendChild(cap);
-    function show(i){
-      paint(big,i);
-      strip.querySelectorAll('.frame').forEach(function(f,k){f.classList.toggle('on',pick[k]===i)});
-      var t=Math.floor(i*fr.step);
-      cap.innerHTML='<span>'+clock(t)+(fr.score&&i===best&&fr.score[i]>=30?' · stands out in this stretch':'')+
-        ' · YouTube’s preview frame</span><a href="https://www.youtube.com/watch?v=O632drbduIw&t='+t+'s" target="_blank" rel="noopener">Watch from '+clock(t)+' ↗</a>';
-    }
-    show(best);
-    row.classList.add('open');row.parentNode.insertBefore(p,row.nextSibling);
+    return {i0:i0,i1:i1,best:best,pick:pick,star:!!fr.score&&fr.score[best]>=30};
   }
+  function fillStrip(){
+    var st=box.st,w=Math.min(96,Math.floor((box.W-46)/6));
+    box.strip.innerHTML='';box.strip.classList.toggle('hidden',st.pick.length<2);
+    if(st.pick.length>1)st.pick.forEach(function(i){
+      var f=frameBox(i,w);f.className='frame'+(i===st.best&&st.star?' star':'');f.title=clock(i*fr.step);
+      f.onclick=function(){if(box.live)seek(i*fr.step);else{box.from=Math.max(i*fr.step,+box.row.dataset.s);showFrame(i)}};
+      box.strip.appendChild(f);
+    });
+  }
+  function markFrame(i){                            // ring the frame that's showing (the last one in the strip by then)
+    var k=0;box.st.pick.forEach(function(x,n){if(x<=i)k=n});
+    [].forEach.call(box.strip.children,function(f,n){f.classList.toggle('on',n===k)});
+  }
+  function ytLink(t){return '<a href="https://www.youtube.com/watch?v=O632drbduIw&t='+Math.floor(t)+'s" target="_blank" rel="noopener">Watch on YouTube from '+clock(t)+' ↗</a>'}
+  function showFrame(i){
+    var st=box.st;markFrame(i);
+    box.play.textContent='▶ Play from '+clock(box.from);
+    box.cap.innerHTML='<span>'+clock(Math.max(i*fr.step,+box.row.dataset.s))+(i===st.best&&st.star?' · stands out in this stretch':'')+' · YouTube’s preview frame</span>'+ytLink(box.from);
+    paint(box.big,i,box.nopic);
+  }
+  function closePeek(){
+    if(!box)return;
+    var b=box;box=null;
+    if(b.live){clearInterval(b.live.timer);try{if(b.live.yt)b.live.yt.destroy()}catch(e){}}
+    if(eye){eye.disconnect();eye=null}
+    if(nowEl){nowEl.classList.remove('now');nowEl=null}
+    document.documentElement.classList.remove('cornered');panel.classList.remove('playing');b.el.remove();b.row.classList.remove('open');
+  }
+  function openPeek(row,t){
+    closePeek();
+    var W=Math.min(480,body.clientWidth-56,Math.round(420*fr.w/fr.h)),el=document.createElement('div');
+    el.className='peek';
+    el.innerHTML='<div class="slot"><div class="screen"><div class="big"></div><button type="button" class="play"></button></div></div><div class="strip"></div><div class="cap"></div>';
+    function part(c){return el.querySelector('.'+c)}
+    box={el:el,row:row,W:W,slot:sized(part('slot'),W),screen:part('screen'),big:part('big'),play:part('play'),strip:part('strip'),cap:part('cap'),
+      from:t===undefined?+row.dataset.s:t,st:stretch(t||+row.dataset.s),live:null,
+      nopic:function(){if(box&&box.el===el&&!box.live)box.cap.innerHTML='<span>YouTube’s preview frames aren’t available for this video right now.</span>'+ytLink(box.from)}};
+    fillStrip();showFrame(box.st.best);
+    box.play.onclick=play;box.big.onclick=play;
+    row.classList.add('open');row.parentNode.insertBefore(el,row.nextSibling);
+  }
+  function carryBox(t){                             // the words were laid out another way: the box goes to the same moment
+    var b=box,row=rowAt(t);
+    if(!row)return;
+    if(!b||!b.live||!panel.moveBefore){openPeek(row,t);return}
+    row.parentNode.moveBefore(b.el,row.nextSibling);   // (newer browsers can move a playing frame without restarting it)
+    b.row.classList.remove('open');row.classList.add('open');b.row=row;
+  }
+  function park(){                                  // its lines are about to be laid out again: out of the way until carryBox()
+    if(box.live&&panel.moveBefore)panel.moveBefore(box.el,null);else closePeek();
+  }
+
+  // YouTube's player. The frame goes in at once, inside the click, so the browser lets it start with sound; its
+  // script comes after, and with it the page can follow along. Without the script it still plays.
+  var ytWait=null;
+  function ytApi(ok){
+    if(window.YT&&YT.Player)return ok();
+    if(!ytWait){
+      ytWait=[];
+      window.onYouTubeIframeAPIReady=function(){var w=ytWait||[];ytWait=null;w.forEach(function(f){f()})};
+      var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
+      s.onerror=function(){ytWait=null;s.remove()};
+      document.head.appendChild(s);
+    }
+    ytWait.push(ok);
+  }
+  function ytSrc(t){return 'https://www.youtube-nocookie.com/embed/O632drbduIw?enablejsapi=1&autoplay=1&playsinline=1&rel=0&start='+Math.floor(t)+'&origin='+encodeURIComponent(location.origin)}
+  function play(){
+    if(!box||box.live)return;
+    var b=box,f=document.createElement('iframe'),m=document.createElement('div');
+    f.title='YouTube video player';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+    f.referrerPolicy='strict-origin-when-cross-origin';f.src=ytSrc(b.from);
+    m.className='minibar';m.innerHTML='<button type="button" class="here" title="Go to the words being said"></button><button type="button" class="x">Close ✕</button>';
+    b.play.textContent='Starting…';b.play.onclick=b.big.onclick=null;   // the still stays behind the frame until the video shows
+    b.screen.appendChild(f);b.screen.appendChild(m);
+    b.cap.innerHTML='<span></span><button type="button" class="x">Close ✕</button>'+ytLink(b.from);
+    b.el.querySelectorAll('.x').forEach(function(x){x.onclick=closePeek});
+    m.firstChild.onclick=function(){free=0;var p=nowEl||b.row;p.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+    b.live={frame:f,at:b.from,from:b.from,sec:-1,moved:0,timer:setInterval(tick,200)};
+    b.el.classList.add('live');panel.classList.add('playing');free=0;
+    follow(b.from);
+    if('IntersectionObserver' in window){           // out of sight: into the corner, and back again
+      var narrow=window.matchMedia&&matchMedia('(max-width:640px)').matches;
+      eye=new IntersectionObserver(function(es){corner(es[es.length-1].intersectionRatio<.45)},
+        {threshold:[0,.45,.9],rootMargin:'-'+(narrow?0:headH())+'px 0px 0px 0px'});
+      eye.observe(b.slot);
+    }
+    ytApi(function(){
+      if(box!==b)return;
+      b.live.yt=new YT.Player(f,{host:'https://www.youtube-nocookie.com',events:{
+        onReady:function(){if(box!==b)return;b.live.ready=true;if(b.live.want!==undefined)seek(b.live.want)},
+        onError:function(ev){if(box===b)noPlay(ev&&ev.data)}
+      }});
+    });
+  }
+  function corner(on){box.screen.classList.toggle('mini',on);document.documentElement.classList.toggle('cornered',on)}
+  function noPlay(code){                            // the owner can switch off playing on other sites
+    var t=box.live.at,row=box.row;openPeek(row,t);
+    box.play.classList.add('hidden');box.big.onclick=null;box.big.style.cursor='default';
+    box.cap.innerHTML='<span>'+(code===101||code===150?'This video’s owner only lets it play on YouTube.':'YouTube couldn’t play this video here.')+'</span>'+ytLink(t);
+  }
+  function pause(){try{box.live.yt.pauseVideo()}catch(e){}}
+  function seek(t){
+    var l=box.live;l.at=l.from=t;l.want=undefined;l.moved=0;free=0;
+    if(l.ready){l.yt.seekTo(t,true);l.yt.playVideo()}
+    else if(l.yt||ytWait)l.want=t;                  // still loading: as soon as it's ready
+    else l.frame.src=ytSrc(t);                      // no script to talk to: start the frame over from there
+    follow(t);
+  }
+  function tick(){
+    var l=box&&box.live;if(!l||!l.ready||!l.yt.getPlayerState||l.yt.getPlayerState()!==1)return;
+    var t=l.yt.getCurrentTime();
+    if(typeof t!=='number'||isNaN(t))return;
+    if(t<l.from&&l.from-t<1.1)t=l.from;             // it starts on a whole second, up to one early: not the line before
+    else l.from=0;
+    l.at=t;follow(t);
+  }
+  function speakerAt(t){
+    if(!sp)return '';
+    var T=sp.turns,k=0;while(T[k*4+7]!==undefined&&T[k*4+7]<=t+0.1)k++;
+    return ' · '+sp.people[T[k*4]][0];
+  }
+  function follow(t){                               // the words, the strip and the caption keep up with the video
+    var b=box,p=phraseAt(t),i=Math.min(fr.count-1,Math.floor(t/fr.step)),sec=Math.floor(t);
+    if(p&&p.el!==nowEl){
+      if(nowEl)nowEl.classList.remove('now');
+      nowEl=p.el;nowEl.classList.add('now');
+    }
+    if(i<b.st.i0||i>b.st.i1){b.st=stretch(t);fillStrip()}
+    markFrame(i);
+    if(sec!==b.live.sec){
+      b.live.sec=sec;var who=clock(t)+speakerAt(t);
+      b.screen.querySelector('.here').textContent=who;b.cap.firstChild.textContent=who;
+      var a=b.cap.querySelector('a');a.href='https://www.youtube.com/watch?v=O632drbduIw&t='+sec+'s';a.textContent='Watch on YouTube from '+clock(t)+' ↗';
+    }
+    // Bring the words along, unless the reader is looking somewhere else.
+    if(!nowEl)return;
+    var r=nowEl.getBoundingClientRect(),H=window.innerHeight,hr=head.getBoundingClientRect(),mini=b.screen.classList.contains('mini')&&b.screen.getBoundingClientRect();
+    var top=Math.max(getComputedStyle(head).position==='sticky'?hr.bottom:0,mini&&mini.top<10?mini.bottom:0)+8,low=Math.min(H*.78,mini&&mini.top>=10?mini.top-4:H);
+    if(!r.height)return;                            // hidden by a search or the one-speaker view
+    var seen=r.top>=top&&r.bottom<=low;
+    var ms=Date.now(),l=b.live;
+    if(free&&(ms-free<6000||!seen))return;
+    free=0;
+    if(seen||ms-l.moved<1000)return;                // (a smooth scroll is still on its way)
+    window.scrollBy({top:r.top-(top+(low-top)*.3),behavior:calm||(l.movedTo===nowEl&&ms-l.moved<3000)?'auto':'smooth'});
+    l.moved=ms;l.movedTo=nowEl;                     // (still not there a second later: jump instead)
+  }
+  function looking(){if(box&&box.live)free=Date.now()}
+  window.addEventListener('wheel',looking,{passive:true});window.addEventListener('touchmove',looking,{passive:true});
+  window.addEventListener('mousedown',function(ev){if(ev.clientX>=document.documentElement.clientWidth)looking()});   // the scrollbar
+  window.addEventListener('keydown',function(ev){if(/^(Page(Up|Down)|Arrow(Up|Down)|Home|End| )$/.test(ev.key)&&!/^(INPUT|BUTTON)$/.test(ev.target.tagName))looking()});
   if(fr){
     body.addEventListener('click',function(ev){
-      if(ev.target.closest('.peek'))return;
-      var a=ev.target.closest('a.seg');if(!a||ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.button)return;
+      if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.button||ev.target.closest('.peek'))return;
+      var shot=ev.target.closest('a.shot'),a=shot?rowAt(+shot.dataset.t):ev.target.closest('a.seg');if(!a)return;
       ev.preventDefault();
-      if(a.classList.contains('open'))closePeek();else openPeek(a);
+      var ln=ev.target.closest('.ln'),t=shot?+shot.dataset.t:+(ln||a).dataset.s;
+      if(box&&box.live)seek(t);
+      else if(shot){openPeek(a,t);play()}
+      else if(a.classList.contains('open'))closePeek();
+      else openPeek(a,t);
     });
     body.addEventListener('dblclick',function(ev){
-      var a=ev.target.closest('a.seg');if(!a)return;ev.preventDefault();closePeek();window.open(a.href,'_blank','noopener');
+      var a=ev.target.closest('a.seg');if(!a||ev.target.closest('.peek'))return;ev.preventDefault();
+      if(box&&box.live)return;
+      var ln=ev.target.closest('.ln');openPeek(a,+(ln||a).dataset.s);play();
     });
     document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closePeek()});
   }
@@ -646,22 +1031,30 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   // A video added in the last half hour may not have it yet: it's made right after the word check, so ask
   // the server for it instead of waiting for this page to be republished. When it comes, the check is over,
   // so the note under the title stops saying "double-checking" (the corrected words come with a reload).
+  // The Speakers tab, if two or more people talk, comes the same way a little later.
   (function(){
     var slot=document.getElementById('cutslot'),added=Date.parse('2026-12-19T21:52:50+00:00'),t0=Date.now();
-    if(document.getElementById('cut')||!slot||isNaN(added)||Date.now()-added>30*60000)return;
+    if(isNaN(added)||Date.now()-added>30*60000)return;
     function checked(n){
       var note=document.querySelector('.meta .fixnote');
       if(!note||note.textContent.indexOf('double-checking')<0)return;
       if(n)note.textContent=' · '+n+' word'+(n===1?'':'s')+' corrected; reload to see '+(n===1?'it':'them');
       else note.parentNode.removeChild(note);
     }
-    function ask(){
-      fetch(api+'/api/excerpt/O632drbduIw').then(function(r){return r.json().then(function(j){return [r.ok,j]})}).then(function(x){
-        if(x[0]&&x[1].html){slot.innerHTML=x[1].html;wireCut();if(typeof x[1].fixes==='number')checked(x[1].fixes);return}
-        if(x[1]&&x[1].pending&&Date.now()-t0<8*60000)setTimeout(ask,8000);
-      }).catch(function(){if(Date.now()-t0<8*60000)setTimeout(ask,15000)});
+    function ask(what,every,minutes,got){             // got() returns true when it has what it came for
+      fetch(api+'/api/'+what+'/O632drbduIw').then(function(r){return r.json().then(function(j){return [r.ok,j]})}).then(function(x){
+        if(x[0]&&got(x[1]))return;
+        if(x[1]&&x[1].pending&&Date.now()-t0<minutes*60000)setTimeout(function(){ask(what,every,minutes,got)},every);
+      }).catch(function(){if(Date.now()-t0<minutes*60000)setTimeout(function(){ask(what,every,minutes,got)},every*2)});
     }
-    setTimeout(ask,4000);
+    if(slot&&!document.getElementById('cut'))setTimeout(function(){ask('excerpt',8000,8,function(j){
+      if(!j.html)return false;
+      slot.innerHTML=j.html;wireCut();if(typeof j.fixes==='number')checked(j.fixes);return true;
+    })},4000);
+    if(!sp)setTimeout(function(){ask('speakers',20000,20,function(j){
+      if(!j.turns)return false;
+      sp=j;tabSp.classList.remove('hidden');return true;
+    })},30000);
   })();
   pg.addEventListener('click',function(ev){
     if(ev.target.closest('#pgcopy')){            // copy, then let the link open Pangram in a new tab
@@ -678,12 +1071,15 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
 
   // Copy/.txt: same layout YouTube copies out (chapter / timestamp / line), or plain text with timestamps hidden
   function plain(){
-    var pm=panel.classList.contains('paramode');
-    if(panel.classList.contains('nots'))return (pm?prow:segs).map(function(a){return a._t}).join(pm?'\n\n':' ');
-    var out=[];[].forEach.call((pm?paras:body).children,function(el){
+    var R=rows(),pm=R===prow,tm=R===trow,nots=panel.classList.contains('nots');
+    if(nots&&!tm)return R.map(function(a){return a._t}).join(pm?'\n\n':' ');
+    var out=[];[].forEach.call((tm?talk:pm?paras:body).children,function(el){
       if(el.classList.contains('ch'))out.push(el.textContent);
-      else if(el.classList.contains('seg'))out.push(el.querySelector('.ts').textContent+'\n'+el._t);
-    });return out.join(pm?'\n\n':'\n');
+      else if(el.classList.contains('seg')&&!el.classList.contains('off')){
+        var time=el.querySelector('.ts').textContent,name=tm&&el.classList.contains('first')?sp.people[el.dataset.p][0]:'';
+        out.push(tm?(name?name+(nots?': ':' ('+time+')\n'):'')+el._t:time+'\n'+el._t);
+      }
+    });return out.join(pm||tm?'\n\n':'\n');
   }
   function srtTime(s){var ms=Math.round(s*1000),h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000),r=ms%1000;
     function p(n,w){n=String(n);while(n.length<w)n='0'+n;return n}return p(h,2)+':'+p(m,2)+':'+p(sec,2)+','+p(r,3)}
@@ -695,18 +1091,27 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   document.getElementById('txt').onclick=function(){dl('O632drbduIw.txt',plain())};
   document.getElementById('srt').onclick=function(){dl('O632drbduIw.srt',srt())};
 
+  tuck();
+  // How you like to read is remembered: as paragraphs, and by speaker where there's more than one.
+  try{
+    if(localStorage.getItem('yousnr.paras')==='1')setParas(true,false);
+    if(localStorage.getItem('yousnr.view')==='sp')show('sp');
+  }catch(e){}
+
   // /ID/#t=123 jumps to that line
   function jumpTo(t){
-    var rows=panel.classList.contains('paramode')?prow:segs,hit=rows[0];
-    rows.forEach(function(a){if(+a.dataset.s<=t+0.5)hit=a});
+    show(view);if(talk.dataset.only)showOnly('');
+    var hit=rows()[0];
+    if(view==='sp')hit=phraseAt(t+0.35).el;          // turns can be long: just the words said then
+    else rows().forEach(function(a){if(+a.dataset.s<=t+0.5)hit=a});
     body.querySelectorAll('.flash').forEach(function(f){f.classList.remove('flash')});
-    if(hit){show('tr');hit.classList.add('flash');hit.scrollIntoView({block:'center'})}
+    if(hit){hit.classList.add('flash');hit.scrollIntoView({block:'center'})}
   }
   // A YouTube-style start time also works (?t=90, ?t=90s, ?t=1m30s, ?t=1h2m3s): a yousnr.com/watch?v=ID&t=…
   // link arrives here that way. The address bar is then tidied to the page's own link, #t= and all.
-  var m=location.hash.match(/t=(\d+)/),q=new URLSearchParams(location.search).get('t');
-  if(!m&&q){
-    var p=q.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/i);
+  var m=location.hash.match(/t=(\d+)/),start=new URLSearchParams(location.search).get('t');   // (not q: that's the search box)
+  if(!m&&start){
+    var p=start.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/i);
     if(p&&(p[1]||p[2]||p[3]))m=[0,(+p[1]||0)*3600+(+p[2]||0)*60+(+p[3]||0)];
   }
   if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname+(m?'#t='+m[1]:location.hash));
