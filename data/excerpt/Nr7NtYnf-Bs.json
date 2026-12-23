@@ -1,0 +1,75 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "white elephant Christmas event",
+   "t": 1.8,
+   "line": 0
+  },
+  {
+   "text": "no hablo español bro",
+   "t": 48.6,
+   "line": 7
+  },
+  {
+   "text": "a huge wearable hooded blanket",
+   "t": 197.4,
+   "line": 28
+  },
+  {
+   "text": "How do you think he feels?",
+   "t": 225.9,
+   "line": 31
+  },
+  {
+   "text": "Y'all not laughing with him. Y'all laughing at him",
+   "t": 232.0,
+   "line": 32
+  },
+  {
+   "text": "I thought it was a bottle of Hennessy",
+   "t": 268.5,
+   "line": 36
+  },
+  {
+   "text": "threw the toy at the autistic guy and took his blanket",
+   "t": 296.4,
+   "line": 42
+  },
+  {
+   "text": "the room exploded again with laughter",
+   "t": 300.9,
+   "line": 42
+  },
+  {
+   "text": "keep finding ways to laugh at his expense",
+   "t": 315.7,
+   "line": 44
+  },
+  {
+   "text": "threw the adult toy in the garbage",
+   "t": 343.5,
+   "line": 48
+  },
+  {
+   "text": "took it out of the trash",
+   "t": 348.3,
+   "line": 49
+  },
+  {
+   "text": "maybe I'm being sensitive about it",
+   "t": 381.4,
+   "line": 53
+  },
+  {
+   "text": "He doesn't get the joke",
+   "t": 394.7,
+   "line": 55
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

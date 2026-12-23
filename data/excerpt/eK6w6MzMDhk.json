@@ -1,0 +1,75 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "talk with the plum",
+   "t": 48.1,
+   "line": 5
+  },
+  {
+   "text": "I see you're from Birmingham.\"",
+   "t": 53.3,
+   "line": 6
+  },
+  {
+   "text": "when I open hopefully, you'll be gone",
+   "t": 61.2,
+   "line": 7
+  },
+  {
+   "text": "I was born knowing that I was better than everybody else",
+   "t": 83.1,
+   "line": 12
+  },
+  {
+   "text": "The top lip moved again",
+   "t": 122.3,
+   "line": 19
+  },
+  {
+   "text": "You can't be upper class",
+   "t": 136.1,
+   "line": 23
+  },
+  {
+   "text": "Would you mind saying absolute dribble again?",
+   "t": 156.8,
+   "line": 29
+  },
+  {
+   "text": "you have to wait for the draw",
+   "t": 176.9,
+   "line": 32
+  },
+  {
+   "text": "as cut glass as I can get",
+   "t": 204.8,
+   "line": 38
+  },
+  {
+   "text": "That's because of my Scottish upbringing",
+   "t": 247.5,
+   "line": 47
+  },
+  {
+   "text": "if you run like you do, you must be",
+   "t": 264.5,
+   "line": 50
+  },
+  {
+   "text": "like an upper class twit",
+   "t": 270.1,
+   "line": 51
+  },
+  {
+   "text": "What do you have in mind, sir?",
+   "t": 303.0,
+   "line": 55
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

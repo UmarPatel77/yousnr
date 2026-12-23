@@ -1,0 +1,70 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "I cannot talk to people",
+   "t": 3.5,
+   "line": 0
+  },
+  {
+   "text": "Clap if you're surprised",
+   "t": 9.8,
+   "line": 0
+  },
+  {
+   "text": "my heart is pounding for saying here during attendance",
+   "t": 48.2,
+   "line": 6
+  },
+  {
+   "text": "Stay in my mind and leave my stomach alone",
+   "t": 62.3,
+   "line": 7
+  },
+  {
+   "text": "If there was no self-checkout, I was cooked",
+   "t": 83.8,
+   "line": 10
+  },
+  {
+   "text": "smoked a pack a day at 9 years old",
+   "t": 110.8,
+   "line": 14
+  },
+  {
+   "text": "how life would be if I was a bird",
+   "t": 218.2,
+   "line": 28
+  },
+  {
+   "text": "I'm a ball knower",
+   "t": 238.2,
+   "line": 31
+  },
+  {
+   "text": "I'll reply and then run away",
+   "t": 246.7,
+   "line": 32
+  },
+  {
+   "text": "I failed the quick time event",
+   "t": 304.9,
+   "line": 39
+  },
+  {
+   "text": "the absolute best dialogue option",
+   "t": 341.7,
+   "line": 44
+  },
+  {
+   "text": "maybe when I'm 50, I'll be able to do it",
+   "t": 385.6,
+   "line": 50
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

@@ -1,0 +1,70 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "perpetual state of I'm running out of time",
+   "t": 25.4,
+   "line": 3
+  },
+  {
+   "text": "investing in crypto instead of watching Spongebob in kindergarten",
+   "t": 56.4,
+   "line": 6
+  },
+  {
+   "text": "a few meager pennies in exchange for my soul",
+   "t": 121.6,
+   "line": 15
+  },
+  {
+   "text": "am I gonna die alone?",
+   "t": 132.1,
+   "line": 17
+  },
+  {
+   "text": "should I be taking a pottery class?",
+   "t": 140.2,
+   "line": 17
+  },
+  {
+   "text": "if you can't think about it, it doesn't exist",
+   "t": 153.9,
+   "line": 20
+  },
+  {
+   "text": "I don't know what I'm doing either",
+   "t": 225.4,
+   "line": 29
+  },
+  {
+   "text": "\"Where do you see yourself in 5 years?\"",
+   "t": 243.7,
+   "line": 31
+  },
+  {
+   "text": "You can feel terrible, but do it feeling terribly",
+   "t": 256.8,
+   "line": 33
+  },
+  {
+   "text": "Alpha Male podcast while doing push-ups",
+   "t": 284.5,
+   "line": 36
+  },
+  {
+   "text": "Rock Bottom always has a basement",
+   "t": 303.4,
+   "line": 38
+  },
+  {
+   "text": "keep sight of the stairs",
+   "t": 306.1,
+   "line": 39
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}
