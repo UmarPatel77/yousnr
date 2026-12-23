@@ -4912,5 +4912,2358 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-23T03:01:33+00:00"
+ "added": "2026-12-23T03:01:33+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T22:01:35",
+  "lines": {
+   "3": [
+    [
+     "where",
+     null
+    ],
+    [
+     "intelligence",
+     "in Ence"
+    ],
+    [
+     "fits in the in the trait hierarchy structure and so we've we've looked at this before but you can break",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "at it and high in agreeableness and then conscientiousness breaks down into",
+     null
+    ],
+    [
+     "industriousness",
+     "industrious"
+    ],
+    [
+     "and",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "they're roughly associated with serotonergic function um and the reason",
+     null
+    ],
+    [
+     "the",
+     "that"
+    ],
+    [
+     "latter two Clump together is",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "about a third of a standard deviation higher than men in",
+     null
+    ],
+    [
+     "openness/creativity",
+     "openness SL creativity"
+    ],
+    [
+     "and men are about a third of a standard deviation higher than women",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "on or unconscientious people do worse on and",
+     null
+    ],
+    [
+     "you'd",
+     "you"
+    ],
+    [
+     "think that would be simple because conscientiousness for example is a very good predictor of long-term life",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "resolution representations of people like South",
+     null
+    ],
+    [
+     "Park's",
+     "Park is"
+    ],
+    [
+     "a really good example because the imitate or the animation in South Park's very iconic and and and and",
+     null
+    ]
+   ],
+   "75": [
+    [
+     "Batman which is an abstraction to begin with and then it's made out of Legos is almost irrelevant to following the plot",
+     null
+    ],
+    [
+     "And",
+     ""
+    ],
+    [
+     "so some people have compared our",
+     null
+    ]
+   ],
+   "85": [
+    [
+     "and well I mean we're in we're in a situation now where there are some fairly complicated robots built but they're still really in their",
+     null
+    ],
+    [
+     "nascent",
+     "nent"
+    ],
+    [
+     "form",
+     null
+    ]
+   ],
+   "90": [
+    [
+     "them and so to some degree our brains are evolved to make the world manifest itself to us in a set of",
+     null
+    ],
+    [
+     "discrete",
+     "discret"
+    ],
+    [
+     "usable",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "the things themselves quite the contrary and that's partly of course we know that because with any",
+     null
+    ],
+    [
+     "perceptible",
+     "perceptable"
+    ],
+    [
+     "object like",
+     null
+    ]
+   ],
+   "95": [
+    [
+     "I could",
+     null
+    ],
+    [
+     "conceptualize",
+     "con cize"
+    ],
+    [
+     "you as one thing for all sorts of purposes but if I'm trying to solve a complex problem in",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "her name was Temple",
+     null
+    ],
+    [
+     "Grandin",
+     "grandon"
+    ],
+    [
+     "she's really worth looking up Temple",
+     null
+    ],
+    [
+     "Grandin",
+     "grandon"
+    ],
+    [
+     "is a very interesting person she's very seriously autistic when she was a child",
+     null
+    ]
+   ],
+   "108": [
+    [
+     "it's like to be autistic but also for Designing",
+     null
+    ],
+    [
+     "slaughterhouses",
+     "slaughter houses"
+    ],
+    [
+     "across the United States and the reason she can do that as far as she's concerned is",
+     null
+    ]
+   ],
+   "111": [
+    [
+     "entrancing talk she showed some showed some really interesting pictures of animals so what she's done is she's redesigned",
+     null
+    ],
+    [
+     "slaughterhouses",
+     "slaughter houses"
+    ],
+    [
+     "so that when the animals enter the",
+     null
+    ],
+    [
+     "slaughterhouse",
+     "slaughterous"
+    ],
+    [
+     "they",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "kind of like a",
+     null
+    ],
+    [
+     "hieroglyph",
+     "heroglyph"
+    ],
+    [
+     "because no house looks like that and then you think about how a child will draw a person Circle stick stick stick stick stick and",
+     null
+    ]
+   ],
+   "126": [
+    [
+     "immediately recognize it as a person but it looks nothing like a person well what",
+     null
+    ],
+    [
+     "Grandin",
+     "grandon"
+    ],
+    [
+     "said was that when she thinks of a church she has to think of a church",
+     null
+    ]
+   ],
+   "128": [
+    [
+     "the set of all churches she has she gets fixated on",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "specific Exemplar and she thinks that one of the problems with",
+     null
+    ]
+   ],
+   "149": [
+    [
+     "the front of and then it'll flip to the back have you seen those so this is kind of Necker",
+     null
+    ],
+    [
+     "Cube-like",
+     "Cube like"
+    ],
+    [
+     "or at least it is for me in that when I look at it my",
+     null
+    ]
+   ],
+   "154": [
+    [
+     "out there so you take the comp complex thing you make a",
+     null
+    ],
+    [
+     "low-resolution representation",
+     "low resolution represent ation"
+    ],
+    [
+     "of it so that's its rough that's the rough area that all",
+     null
+    ]
+   ],
+   "173": [
+    [
+     "you abstractly represent the action",
+     null
+    ],
+    [
+     "patterns",
+     "pattern p s"
+    ],
+    [
+     "that you're going to implement in the world so it's how do",
+     null
+    ]
+   ],
+   "196": [
+    [
+     "about them exactly how it is that they're orienting themselves in the world people",
+     null
+    ],
+    [
+     "who",
+     ""
+    ],
+    [
+     "are high",
+     null
+    ],
+    [
+     "in",
+     ""
+    ],
+    [
+     "neuroticism are oriented towards security and safety",
+     null
+    ]
+   ],
+   "199": [
+    [
+     "ideational and in representation and so those are also to some degree you might also think about those",
+     null
+    ],
+    [
+     "as",
+     ""
+    ],
+    [
+     "value systems",
+     null
+    ]
+   ],
+   "202": [
+    [
+     "about this earlier this sort of structure earlier as a",
+     null
+    ],
+    [
+     "micro-personality",
+     "micr personality"
+    ],
+    [
+     "and I mentioned",
+     null
+    ],
+    [
+     "the",
+     "that"
+    ],
+    [
+     "determination of",
+     null
+    ]
+   ],
+   "203": [
+    [
+     "micro-personalities",
+     "micr personalities"
+    ],
+    [
+     "by fundamental underlying biological systems like defensive aggression and sexual ual um",
+     null
+    ]
+   ],
+   "206": [
+    [
+     "the traits seem to be something like",
+     null
+    ],
+    [
+     "higher-order",
+     "higher order"
+    ],
+    [
+     "agglomerations of those more fundamental biological motivations although we don't quite understand the",
+     null
+    ]
+   ],
+   "212": [
+    [
+     "anxiety and that's regulated at least in part by the hippocampus and and generated in part by the",
+     null
+    ],
+    [
+     "amygdala",
+     "amydala"
+    ],
+    [
+     "there's another part of the brain called the per",
+     null
+    ]
+   ],
+   "218": [
+    [
+     "psychophysiological response it's",
+     null
+    ],
+    [
+     "hard",
+     "heart"
+    ],
+    [
+     "you know obviously that's a simplified schemata but there's variability because",
+     null
+    ]
+   ],
+   "272": [
+    [
+     "as this was",
+     null
+    ],
+    [
+     "Karl Popper",
+     "Carl poer"
+    ],
+    [
+     "this is really really worth thinking about why think",
+     null
+    ]
+   ],
+   "314": [
+    [
+     "read you the study imagery in the",
+     null
+    ],
+    [
+     "premotor",
+     "premot"
+    ],
+    [
+     "cortex well studies on healthy subjects have shown a partial overlap between the",
+     null
+    ]
+   ],
+   "331": [
+    [
+     "Insofar",
+     "so far"
+    ],
+    [
+     "as this is a cup because it could be Tinder for lighting a fire for example or something to stomp on to make",
+     null
+    ]
+   ],
+   "338": [
+    [
+     "that makes it those little the neural circuits that instantiated that thrive a little bit and get a little bit more predominant and that's also why you",
+     null
+    ],
+    [
+     "gotta",
+     "got"
+    ]
+   ],
+   "339": [
+    [
+     "",
+     "to"
+    ],
+    [
+     "watch yourself if you're taking psychomotor stimulants like cocaine or alcohol even for that matter because they produce hyperlearning and so you know I'll",
+     null
+    ]
+   ],
+   "340": [
+    [
+     "glance at that and maybe it'll trigger off a bit of thirst but if that was if I was a cocaine addict and that was cocaine",
+     null
+    ],
+    [
+     "paraphernalia",
+     "par parhelia"
+    ],
+    [
+     "and I glanced at it",
+     null
+    ]
+   ],
+   "344": [
+    [
+     "abuser and you've gone to a treatment center for several weeks and got over the worst of the",
+     null
+    ],
+    [
+     "at",
+     ""
+    ],
+    [
+     "least initial parts of of the relearning not to abuse the",
+     null
+    ]
+   ],
+   "346": [
+    [
+     "happens is when one of those perceptual systems comes up you can see this when you're hungry it",
+     null
+    ],
+    [
+     "suppresses",
+     "supresses"
+    ],
+    [
+     "all the other potential perceptual systems you can see",
+     null
+    ]
+   ],
+   "349": [
+    [
+     "just it shows you how those",
+     null
+    ],
+    [
+     "micro-personalities can",
+     "micro personalities cond"
+    ],
+    [
+     "Dominate and suppress that's that's what happens because if they didn't suppress the other",
+     null
+    ],
+    [
+     "micro-personalities",
+     "micr"
+    ]
+   ],
+   "355": [
+    [
+     "examining similarities between motor imagery and execution in a group of stroke patients 11 patients were asked to perform a",
+     null
+    ],
+    [
+     "visuomotor",
+     "visal motor"
+    ],
+    [
+     "tracking task",
+     null
+    ]
+   ],
+   "374": [
+    [
+     "test all of their hypotheses so you end up throwing the baby out with the",
+     null
+    ],
+    [
+     "bathwater",
+     "bathat"
+    ],
+    [
+     "and the IQ people have defined",
+     null
+    ]
+   ],
+   "381": [
+    [
+     "have people have made these distinctions Bob Sternberg for example",
+     null
+    ],
+    [
+     "has",
+     "is"
+    ],
+    [
+     "distinguished between practical versus",
+     null
+    ]
+   ],
+   "405": [
+    [
+     "different form of intelligence would would form a and Form B be completely uncorrelated like extroversion say",
+     null
+    ],
+    [
+     "and",
+     "in"
+    ],
+    [
+     "neuroticism or would they be slightly",
+     null
+    ]
+   ],
+   "413": [
+    [
+     "Target and the regression",
+     null
+    ],
+    [
+     "Age",
+     "AG"
+    ],
+    [
+     "the regression equation tells you how well you can predict that Target if you know",
+     null
+    ]
+   ],
+   "416": [
+    [
+     "multiple predictors and you can",
+     null
+    ],
+    [
+     "weight",
+     "waight"
+    ],
+    [
+     "them so it might be 2 *",
+     null
+    ],
+    [
+     "times",
+     ""
+    ],
+    [
+     "a +",
+     null
+    ],
+    [
+     "plus",
+     ""
+    ],
+    [
+     "1 *",
+     null
+    ],
+    [
+     "times",
+     ""
+    ],
+    [
+     "b equals c and that's all a regression equation",
+     null
+    ]
+   ],
+   "418": [
+    [
+     "both of them simultaneously to predict something of Interest so again it's a",
+     null
+    ],
+    [
+     "tool-like",
+     "tool likee"
+    ],
+    [
+     "approach this is how the psychometricians do it is something real",
+     null
+    ]
+   ],
+   "436": [
+    [
+     "measure them the first thing we'll do is see how highly correlated",
+     null
+    ],
+    [
+     "they",
+     ""
+    ],
+    [
+     "are",
+     null
+    ],
+    [
+     "Because",
+     "CU"
+    ],
+    [
+     "if they're complete two of them are completely correlated then you have one you don't have two",
+     null
+    ],
+    [
+     "Because",
+     "CU"
+    ],
+    [
+     "that's the",
+     null
+    ]
+   ],
+   "447": [
+    [
+     "People are gonna",
+     "to"
+    ],
+    [
+     "debate that because you still have to Define what constitutes a test but the way the psychometricians have managed it",
+     null
+    ]
+   ],
+   "449": [
+    [
+     "extroverted people are more socially fluent are we",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "call that intelligence no we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "call that personality we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "call that extroversion and we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "call",
+     null
+    ]
+   ],
+   "451": [
+    [
+     "Define that as being lower in",
+     null
+    ],
+    [
+     "neuroticism",
+     "aism"
+    ],
+    [
+     "if you're Cooperative you're more intelligent that's emotional intelligence well what you're less",
+     null
+    ]
+   ],
+   "466": [
+    [
+     "right because then I I would have represented the entire set then I give them to a th people",
+     null
+    ],
+    [
+     "agnostically",
+     "agnos"
+    ],
+    [
+     "then I do the factor analysis bang five",
+     null
+    ]
+   ],
+   "479": [
+    [
+     "that's the care system that",
+     null
+    ],
+    [
+     "Jaak Panksepp",
+     "yak PP"
+    ],
+    [
+     "has identified so that's basically that's basically",
+     null
+    ],
+    [
+     "maternality",
+     "maternity"
+    ],
+    [
+     "it's something like",
+     null
+    ]
+   ],
+   "513": [
+    [
+     "radically underestimate the actual magnitude of correlation coefficients because they never studied it empirically well this guy",
+     null
+    ],
+    [
+     "Hemphill",
+     "hhal"
+    ],
+    [
+     "because",
+     null
+    ]
+   ],
+   "517": [
+    [
+     "Hemphill",
+     "Hill"
+    ],
+    [
+     "2003 interpreting the magnitude of Co correlation coefficients now you could say that's a Dopey way to do it",
+     null
+    ]
+   ],
+   "531": [
+    [
+     "it's unbelievably powerful relationship that's a useful thing to keep",
+     null
+    ],
+    [
+     "squirreled",
+     "squired"
+    ],
+    [
+     "away in your imagination poverty does not cause",
+     null
+    ]
+   ],
+   "535": [
+    [
+     "interview the guy who figured that out Martin",
+     null
+    ],
+    [
+     "Daly",
+     "Dy"
+    ],
+    [
+     "I'm",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "interview him for one of my podcasts in the next month or so so you might be interested in tuning in on that if you're interested in this",
+     null
+    ]
+   ],
+   "548": [
+    [
+     "and so we can take a look at what that means this is from this character here",
+     null
+    ],
+    [
+     "Carroll",
+     "Carol"
+    ],
+    [
+     "John",
+     null
+    ],
+    [
+     "Carroll",
+     "Carrol"
+    ],
+    [
+     "if you want to know",
+     null
+    ]
+   ],
+   "554": [
+    [
+     "to 0.3 So",
+     "to3 they're"
+    ],
+    [
+     "really quite distinct um the question is if you fractionate IQ how correlated are the",
+     null
+    ]
+   ],
+   "555": [
+    [
+     "things that you fractionated into and the answer to that is 08 or 0.9 there's one factor",
+     null
+    ],
+    [
+     "in",
+     ""
+    ],
+    [
+     "IQ roughly speaking you if",
+     null
+    ]
+   ],
+   "560": [
+    [
+     "n because there isn't two things that you're measuring even if you break it up that way post",
+     null
+    ],
+    [
+     "Hoc",
+     "Haw"
+    ],
+    [
+     "and say well it's unfair but we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "say because",
+     null
+    ]
+   ],
+   "563": [
+    [
+     "is",
+     null
+    ],
+    [
+     "This is Carroll's",
+     "Carol's"
+    ],
+    [
+     "model basically stratum 3 that's the highest level of abstraction that's fluid intelligence and then you can break it",
+     null
+    ]
+   ],
+   "570": [
+    [
+     "correlation between G and each of these",
+     null
+    ],
+    [
+     "sub-elements",
+     "sub elements"
+    ],
+    [
+     "of G and then what's the correlation between the",
+     null
+    ],
+    [
+     "sub-elements",
+     "sub elements"
+    ],
+    [
+     "of G themselves so if this was PL itic it",
+     null
+    ]
+   ],
+   "572": [
+    [
+     "between openness and extraversion would be about.",
+     null
+    ],
+    [
+     "0.3",
+     "3"
+    ],
+    [
+     "quite a bit of difference but with this there's G there's the sub",
+     null
+    ]
+   ],
+   "575": [
+    [
+     "pretty much",
+     null
+    ],
+    [
+     "0.9",
+     "n"
+    ],
+    [
+     "pretty much well you can fractionate it the best you possibly can doesn't matter it's one thing it's one",
+     null
+    ]
+   ],
+   "619": [
+    [
+     "paranormal phenomena they're not things you get to believe in or not right",
+     null
+    ],
+    [
+     "There are",
+     "they're"
+    ],
+    [
+     "rules",
+     null
+    ],
+    [
+     "",
+     "TOS"
+    ],
+    [
+     "for defining what constitutes something that's real from a",
+     null
+    ]
+   ],
+   "629": [
+    [
+     "to figure out with stress tolerance with agreeableness because you",
+     null
+    ],
+    [
+     "wanna",
+     "want to"
+    ],
+    [
+     "go into a Cooperative environment and not a competitive one if you're agreeable and",
+     null
+    ]
+   ],
+   "633": [
+    [
+     "and and let's say well-being is you",
+     null
+    ],
+    [
+     "wanna",
+     "want to"
+    ],
+    [
+     "find a strata of occupation in which you would have an intelligence that would put you in the upper",
+     null
+    ],
+    [
+     "quartile That's perfect",
+     "cortile"
+    ]
+   ],
+   "659": [
+    [
+     "shape triangle excellent see that's why you're at the",
+     null
+    ],
+    [
+     "U of T",
+     "UFT"
+    ],
+    [
+     "and then okay and then what's it missing for dots two dots",
+     null
+    ]
+   ],
+   "675": [
+    [
+     "go this is from the",
+     null
+    ],
+    [
+     "Wonderlic",
+     "wonderlick"
+    ],
+    [
+     "people they're a commercial company that makes General cognitive ability tests and it's",
+     null
+    ]
+   ],
+   "676": [
+    [
+     "often used by corporations even though it's actually illegal it's actually illegal to use IQ tests but the",
+     null
+    ],
+    [
+     "Wonderlic",
+     "wonderlick"
+    ]
+   ],
+   "678": [
+    [
+     "lsats all of those are IQ tests so now they're more crystallized than fluid",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "we'll get to that in a minute but crystallized knowledge is what you",
+     null
+    ],
+    [
+     "accrue across time",
+     "acre"
+    ]
+   ],
+   "709": [
+    [
+     "worker nurses",
+     null
+    ],
+    [
+     "aide",
+     "aid"
+    ],
+    [
+     "warehouseman custodian janitor material handler Packer now what you're seeing what you're starting to see is that as you move down the",
+     null
+    ]
+   ],
+   "723": [
+    [
+     "peacetime they use it as a way of moving people up",
+     null
+    ],
+    [
+     "the",
+     "to"
+    ],
+    [
+     "socioeconomic ladder and in Wartime well obviously you need as many soldiers as you can get your hands on",
+     null
+    ]
+   ],
+   "724": [
+    [
+     "and so you're not",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "be any pickier than you have to be so when the US Army says it's illegal to induct anybody into the Armed Forces if they",
+     null
+    ]
+   ],
+   "731": [
+    [
+     "complexifying everything so rapidly that you can't find employment unless increasingly unless you're intelligent you guys are really",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "face this",
+     null
+    ]
+   ],
+   "734": [
+    [
+     "various other things it's the low end of the",
+     null
+    ],
+    [
+     "white-collar",
+     "white collar"
+    ],
+    [
+     "class that's coming up next so I'm not saying that low lawyers are in the low end but lowend lawyers",
+     null
+    ]
+   ],
+   "740": [
+    [
+     "Demerol",
+     "demoll"
+    ],
+    [
+     "that's what's happening in the United States yeah it's",
+     null
+    ],
+    [
+     "an opiate",
+     "a no it"
+    ],
+    [
+     "yeah so there's a massive drug problem emerging",
+     null
+    ]
+   ],
+   "742": [
+    [
+     "drugs yeah drugs of abuse fallet well that what H what is",
+     null
+    ],
+    [
+     "happening to a lot",
+     "is"
+    ]
+   ],
+   "768": [
+    [
+     "a bunch of IQ tests and you'd get better it's like no you get better on the IQ test you practice",
+     null
+    ],
+    [
+     "",
+     "ractice"
+    ],
+    [
+     "but you don't get better on IQ tests and you",
+     null
+    ]
+   ],
+   "769": [
+    [
+     "see even fluid you can't move it",
+     null
+    ],
+    [
+     "And",
+     ""
+    ],
+    [
+     "there are people who come up with claims all the time like the Lumosity people it's",
+     null
+    ]
+   ]
+  },
+  "fixes": 98,
+  "checked_seconds": 1819.9,
+  "usd": 0.2578,
+  "version": 3,
+  "flagged": [
+   [
+    "0:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:24",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:55",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:35",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "19:43",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "20:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:18",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "25:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:53",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "35:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "37:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "40:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "43:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:06",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "45:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:02",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "46:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "48:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "50:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "50:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "52:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "53:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:46",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "55:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:53",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "58:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "59:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "59:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "59:54",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:01:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:02:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:02:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:03:38",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:04:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:07:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:10:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:11:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:11:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:11:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:14:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:14:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:14:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:14:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:15:46",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:16:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:17:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:17:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:18:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:19:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:20:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:21:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:22:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:22:19",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:22:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:22:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:23:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:24:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:24:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:25:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:25:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:26:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:26:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:27:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:27:40",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:29:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:30:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:30:10",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:30:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:32:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:33:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:33:58",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:34:14",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:34:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:34:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:35:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:36:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:36:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:37:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:37:29",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:37:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:38:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:38:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:39:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:39:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:40:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:41:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:42:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:42:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:43:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:43:48",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
