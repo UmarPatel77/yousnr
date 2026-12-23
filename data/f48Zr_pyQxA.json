@@ -277,5 +277,49 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-23T03:06:21+00:00"
+ "added": "2026-12-23T03:06:21+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-22T22:06:43",
+  "lines": {
+   "34": [
+    [
+     "Even if it's just a little bit each day, even if you don't even reach the goal, do whatever creates some type of movement instead of standing",
+     null
+    ],
+    [
+     "idly watching all these",
+     "idally"
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 29.4,
+  "usd": 0.0042,
+  "version": 3,
+  "flagged": [
+   [
+    "0:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:23",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
