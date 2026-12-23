@@ -227,14 +227,20 @@ def build(lines, picks, caps=True):
 
 def ask(d, lines, st):
     """One Claude call. Returns (picks, cost)."""
-    import requests
     numbered = "\n".join(f"{n}|{t}" for n, (_, _, _, t) in enumerate(lines, 1))
     user = (f"Title: {d.get('title') or ''}\nChannel: {d.get('channel') or ''}\n\n"
             f"Transcript (line number | words):\n{numbered}")
-    body = {"model": st["model"], "max_tokens": 4000, "system": SYSTEM,
+    answer, cost = claude(SYSTEM, user, SCHEMA, st["model"], st["key"])
+    return answer.get("fragments") or [], cost
+
+
+def claude(system, user, schema, model, key, max_tokens=4000):
+    """One Claude request whose answer is JSON in the shape of `schema`. Returns (answer, cost in dollars)."""
+    import requests
+    body = {"model": model, "max_tokens": max_tokens, "system": system,
             "messages": [{"role": "user", "content": user}],
-            "output_config": {"format": {"type": "json_schema", "schema": SCHEMA}}}
-    headers = {"x-api-key": st["key"], "anthropic-version": "2023-06-01", "content-type": "application/json"}
+            "output_config": {"format": {"type": "json_schema", "schema": schema}}}
+    headers = {"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"}
     for attempt in range(3):
         r = requests.post(API, headers=headers, json=body, timeout=180)
         if r.status_code in (429, 500, 502, 503, 529) and attempt < 2:
@@ -245,16 +251,18 @@ def ask(d, lines, st):
         raise RuntimeError(f"Claude API HTTP {r.status_code}: {r.text[:300]}")
     res = r.json()
     u = res.get("usage") or {}
-    pin, pout = st["price"]
+    pin, pout = PRICES.get(model, PRICES["claude-opus-5-5"])   # unknown model: assume the dearest
     cost = (u.get("input_tokens", 0) * pin + u.get("output_tokens", 0) * pout) / 1e6
     if res.get("stop_reason") in ("refusal", "max_tokens"):
         raise AnswerProblem(f"Claude stopped early ({res.get('stop_reason')})", cost)
     text = "".join(c.get("text", "") for c in res.get("content") or [] if c.get("type") == "text")
     try:
-        picks = json.loads(text).get("fragments") or []
+        answer = json.loads(text)
     except Exception:
+        answer = None
+    if not isinstance(answer, dict):
         raise AnswerProblem(f"Claude's answer wasn't the expected JSON: {text[:120]!r}", cost)
-    return picks, cost
+    return answer, cost
 
 
 class AnswerProblem(RuntimeError):
