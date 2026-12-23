@@ -3293,7 +3293,9 @@ def meters():
             f"${speakers.PRICE:.2f} per hour of audio: " + " + ".join(f"${p:.2f} {what}" for what, p in speakers.PRICE_PARTS)
             + " (AssemblyAI), plus a cent or two a video for Claude to match the voices to names",
             f"This month: {hours(h)} of conversation, {money(float(used.get('spent', 0)))}",
-            f"Resets on the 1st ({day(first)}). Videos with one person talking aren't sent"],
+            f"Resets on the 1st ({day(first)}). Videos with one person talking aren't sent"]
+            + (["New videos wait for Claude here too (see In their words): it reads each one first, to tell whether "
+                "it's a conversation"] if ep and ep["kind"] == "refused" else []),
             "link": PRICE_PAGES["assemblyai"]})
     pst = pangram_settings()
     if pst["key"]:

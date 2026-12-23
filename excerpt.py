@@ -249,6 +249,8 @@ def claude(system, user, schema, model, key, max_tokens=4000):
         break
     if r.status_code >= 400:
         raise RuntimeError(f"Claude API HTTP {r.status_code}: {r.text[:300]}")
+    if (paused() or {}).get("kind") == "refused":
+        _clear_paused()                          # Claude answers again (whoever asked: the Speakers tab uses this too)
     res = r.json()
     u = res.get("usage") or {}
     pin, pout = PRICES.get(model, PRICES["claude-opus-5-5"])   # unknown model: assume the dearest
