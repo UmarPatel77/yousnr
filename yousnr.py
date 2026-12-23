@@ -20,7 +20,7 @@ YouSNR (yousnr.com) — static YouTube-style transcript pages for GitHub Pages.
 Data lives in data/<ID>.json; the site is generated into docs/ (GitHub Pages source).
 Run `add` from your own computer: YouTube blocks most cloud/CI IPs, including GitHub Actions.
 """
-import argparse, datetime, html, json, os, re, subprocess, sys, threading, time, urllib.parse, urllib.request
+import argparse, collections, datetime, html, itertools, json, os, re, subprocess, sys, threading, time, urllib.parse, urllib.request
 from pathlib import Path
 
 try:
@@ -589,6 +589,10 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
                     # server, plain caption downloads are always refused). Don't pause every new video.
                     raise TranscriptNotLoaded("no transcript from the panel, the player or the caption file") from None
     segs, track = ensure_original_language(vid, segs, track)
+    plain = plain_captions(segs)
+    if plain is not segs:
+        print(f"  styled captions: kept each one once ({len(plain)} lines)")
+        segs = plain
     seen = BROWSER_META.pop(vid, None)        # what the browser saw fills gaps a blocked plain request left
     if seen:
         for k, v in seen.items():
@@ -1486,6 +1490,40 @@ def group_cues(raw, min_chars=PANEL_MIN_CHARS):
     for s in segs:
         s["label"] = ts(s["start"])
     return segs
+
+
+# Styled captions (outlined, coloured, moving: MrBeast's, say) are made with YTSubConverter. It writes a caption once
+# for every shadow it has, all at the same moment, and pads each row of words with zero-width spaces. As plain text
+# that's every caption two or more times in a row, and that's how YouTube's own panel shows it.
+_CAPTION_START = "\u200b\u200b\u200b \u200b"
+_PADDING = re.compile(r" *\u200b(?: *\u200b)+ *")
+
+
+def plain_captions(segs):
+    """The lines of styled captions as plain text: every caption once, without the padding. Words said twice, in two
+    captions, stay twice. Any other lines come back untouched."""
+    if not any(_CAPTION_START in s["text"] for s in segs):
+        return segs
+    said = []                                          # (line, caption), every copy
+    for i, s in enumerate(segs):
+        for c in s["text"].split(_CAPTION_START):
+            c = _PADDING.sub(" ", c).replace("\u200b", "").strip()
+            if c:
+                said.append((i, c))
+    runs = [list(g) for _, g in itertools.groupby(said, key=lambda x: x[1])]
+    often = collections.Counter(len(r) for r in runs if len(r) > 1)      # how many copies there usually are
+    copies = often.most_common(1)[0][0] if often and sum(often.values()) * 10 >= len(runs) else 1
+    lines = [[] for _ in segs]
+    for r in runs:
+        for i, c in r[::copies]:
+            lines[i].append(c)
+    out = []
+    for s, words in zip(segs, lines):
+        if words:
+            out.append(dict(s, text=" ".join(words)))
+        elif out and out[-1].get("dur") is not None:   # nothing but copies of what's above: that line runs on
+            out[-1]["dur"] = round(s["start"] + (s.get("dur") or 0) - out[-1]["start"], 3)
+    return out or segs
 
 
 def dump_raw(vid, lang="en"):
@@ -3770,6 +3808,7 @@ def main():
         vid = video_id(args.video)
         text = Path(args.file).read_text(encoding="utf-8") if args.file else read_clipboard()
         segs, chapters = parse_pasted(text)
+        segs = plain_captions(segs)
         if not segs:
             sys.exit("No timestamps found. On YouTube open the transcript, select it all, copy, then run this again."
                      if not args.file else "No timestamps found in that file.")
