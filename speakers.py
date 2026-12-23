@@ -10,6 +10,10 @@ YouTube's transcript is one stream of words, so an interview reads like one pers
   4. Claude says who each voice is. Code keeps a name only if it's written in the title, channel, description,
      chapters or transcript; otherwise the voice stays "Host" or "Speaker 2".
 
+Steps 1 and 4 need credit on the Claude API. A video in data/speakers/who.json doesn't: Claude read its transcript
+beforehand, in the app, and wrote down who talks and a few stretches that are certainly theirs. Each voice is then
+whoever's lines it says, and if the voices don't fit those lines, nothing is shown.
+
 Saved in data/speakers/ID.json. AssemblyAI's full answer is kept on the server only (cache/speakers), so steps 3
 and 4 can be done again, or done better, without paying for the audio twice.
 
@@ -38,6 +42,7 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 SP_DIR = DATA / "speakers"
 HEARD = ROOT / "cache" / "speakers"              # AssemblyAI's full answers (kept on this computer only)
+WHO = SP_DIR / "who.json"                        # who says certain lines, for videos read beforehand: see hint()
 USAGE = DATA / "_speakers_usage.json"            # what this has cost (kept on this computer only)
 PRICE_PARTS = (("STT-3.7", 0.21), ("telling voices apart", 0.02))      # USD per hour of audio, assemblyai.com/pricing
 PRICE = round(sum(p for _, p in PRICE_PARTS), 4)                         # (checked Dec 2026)
@@ -46,8 +51,9 @@ ASK_MODEL = "claude-haiku-5-5"                    # only for "is this a conversa
 VERSION = 1
 MIN_WORDS = 60                                   # shorter than this, there's no conversation to lay out
 MIN_TALK, MIN_SHARE = 25, 0.01                   # a second person really talks: this many words, and this share of them
+MIN_FIT = 0.85                                   # of the lines known to be someone's, how much has to be on them
 RETRY_FAILED = 3 * 86400
-RETRY_NAMES = 3600
+RETRY_NAMES = 3600                                # Claude refused or failed: ask again after this long
 ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
 
 
@@ -496,6 +502,99 @@ def names_for(d, said, key, model):
     return out, cost
 
 
+# ---------------------------------------------------------------- ... or known beforehand
+_who = {"at": None, "all": {}, "fits": {}}
+
+
+def hint(vid):
+    """Who talks in this video, if its transcript was read beforehand (data/speakers/who.json), or None:
+      {"text": fingerprint, "people": [{"name", "role", "from", "why"}, ...],
+       "says": [[person, first line, last line], ...],     everything in these lines is that person's
+       "only": [[first line, last line, person], ...]}     here only people[0] and this person talk
+    Lines count from 0, both ends included. One of the people can have "rest": true: a group ("Audience") that every
+    voice nobody was named for goes to. None too when the transcript was fetched again since: its lines may have
+    moved."""
+    try:
+        at = WHO.stat().st_mtime
+    except OSError:
+        return None
+    if at != _who["at"]:
+        try:
+            _who.update(at=at, all=json.loads(WHO.read_text(encoding="utf-8")), fits={})
+        except Exception as e:
+            print(f"  can't read {WHO.name}: {e}")
+            _who.update(at=at, all={}, fits={})
+    h = _who["all"].get(vid)
+    if not h:
+        return None
+    f = DATA / f"{vid}.json"
+    try:
+        key = (vid, f.stat().st_mtime)
+        if key not in _who["fits"]:
+            _who["fits"][key] = h["text"] == fingerprint(json.loads(f.read_text(encoding="utf-8"))["segments"])
+        return h if _who["fits"][key] else None
+    except Exception:
+        return None
+
+
+def by_hint(d, r, h):
+    """Put the people of a hint in. A voice is whoever's lines it mostly says; where the hint says who's talking, that
+    wins over the voice. Returns how much of those lines the voices alone would have put on the right person."""
+    ws = words_of(d["segments"], d.get("duration"))
+    at = {(w.line, w.word): i for i, w in enumerate(ws)}
+    first, real = {}, collections.Counter(w.line for w in ws if w.norm)
+    for i, w in enumerate(ws):
+        first.setdefault(w.line, i)
+    end = {line: next((first[n] for n in range(line + 1, len(d["segments"])) if n in first), len(ws)) for line in first}
+    whose = {line: p for p, a, b in h["says"] for line in range(a, b + 1)}
+    only = {line: p for a, b, p in h.get("only") or [] for line in range(a, b + 1)}
+    group = next((n for n, p in enumerate(h["people"]) if p.get("rest")), None)      # who everyone else is
+    starts = [at[line, word] for _, line, word, _ in r["turns"]] + [len(ws)]
+    said = [collections.Counter() for _ in r["people"]]
+    for (v, *_), a, b in zip(r["turns"], starts, starts[1:]):
+        said[v].update(whose[w.line] for w in ws[a:b] if w.norm and w.line in whose)
+    voice = []                                    # the person each voice is, or None
+    for c in said:
+        p, n = c.most_common(1)[0] if c else (None, 0)
+        voice.append(p if n >= 8 and n >= 0.6 * sum(c.values()) else None)
+
+    def by_voice(v, line):
+        if line in only:                          # nobody but the first of the people and this one
+            return 0 if voice[v] == 0 else only[line]
+        return voice[v] if voice[v] is not None else group if group is not None else ("voice", v)
+    who, right = [None] * len(ws), 0
+    for (v, line, *_), a, b in zip(r["turns"], starts, starts[1:]):
+        p = by_voice(v, line)
+        right += sum(1 for w in ws[a:b] if w.norm and whose.get(w.line) == by_voice(v, w.line))
+        sure = [n for n in range(line, ws[b - 1].line + 1)      # known lines with all their words in this turn; a few
+                if n in whose and n in first and a <= first[n] and end[n] <= b and (real[n] >= 6 or whose[n] == p)]
+        c = collections.Counter()                 # words may well be someone else's "yeah", which only the voice tells
+        for n in sure:
+            c[whose[n]] += real[n]
+        if c:
+            p = c.most_common(1)[0][0]
+        who[a:b] = [p] * (b - a)
+        for n in sure:
+            who[first[n]:end[n]] = [whose[n]] * (end[n] - first[n])
+    when, turns, people, seat = {i: t for i, (*_, t) in zip(starts, r["turns"])}, [], [], {}
+    heard = [r["people"][v]["voices"] for (v, *_), a, b in zip(r["turns"], starts, starts[1:]) for _ in range(b - a)]
+    for i, p in enumerate(who):
+        if p not in seat:
+            seat[p] = len(people)
+            q = h["people"][p] if isinstance(p, int) else {}
+            people.append({"name": q.get("name", ""), "role": q.get("role") or "other", "from": q.get("from", ""),
+                           "why": q.get("why", ""), "voices": [], "words": 0})
+        people[seat[p]]["voices"] += [x for x in heard[i] if x not in people[seat[p]]["voices"]]
+        if not turns or turns[-1][0] != seat[p]:
+            t = max(when.get(i, ws[i].t), turns[-1][3] if turns else 0.0)
+            turns.append([seat[p], ws[i].line, ws[i].word, round(t, 1)])
+    r.update(people=people, turns=turns)
+    r.pop("names", None)
+    _count(r, ws)
+    known = sum(real[n] for n in whose if n in real)
+    return right / known if known else 0.0
+
+
 # ---------------------------------------------------------------- one video
 def result(vid):
     try:
@@ -622,8 +721,8 @@ def _join_same(d, r, same={}):
 def make(vid, log=print, force=False, fresh=False):
     """Work out one video's speakers and save them. force: don't ask Claude first whether it's a conversation.
     fresh: listen again even if AssemblyAI's answer from last time is still here. Returns what was saved."""
-    st = settings()
-    if not (st["audio"] and st["claude"]):
+    st, h = settings(), hint(vid)
+    if not (st["audio"] and (st["claude"] or h)):
         raise RuntimeError("needs ASSEMBLYAI_API_KEY and ANTHROPIC_API_KEY")
     d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
     if sum(len(split(s["text"])) for s in d["segments"]) < MIN_WORDS:
@@ -634,7 +733,7 @@ def make(vid, log=print, force=False, fresh=False):
         asked = (HEARD / f"{vid}.job").exists()      # already paid for: a restart came in between
         if not asked and spent() >= st["budget"]:
             raise BudgetUsed(f"this month's ${st['budget']:.2f} is used up")
-        if not (force or asked):
+        if not (force or asked or h):
             try:
                 n, why, cost = people_in(d, st["claude"])
             except excerpt.AnswerProblem as e:
@@ -656,7 +755,9 @@ def make(vid, log=print, force=False, fresh=False):
         _charge("assemblyai", seconds / 3600 * PRICE, seconds)
         _keep_heard(vid, got)
     out = lay_out(d, got)
-    if not alone(out):
+    if h:
+        _hinted(d, out, h)
+    elif not alone(out):
         _named(d, out, st)
     if alone(out):
         out = _one(vid, "only one voice really talks", seconds=out["seconds"], model=out["model"])
@@ -665,6 +766,15 @@ def make(vid, log=print, force=False, fresh=False):
     log(f"  {vid}: " + (out["why"] if out.get("one") else describe(out))
         + f"   (${spent():.2f} of ${st['budget']:.2f} this month)")
     return out
+
+
+def _hinted(d, r, h):
+    """by_hint(), but voices that don't fit what's known to be said by whom are worse than no tab at all."""
+    n, fit = len(r["people"]), by_hint(d, r, h)
+    r["fit"] = round(fit, 3)
+    if alone(r) or fit < MIN_FIT:
+        raise ValueError(f"the voices don't fit who's known to say what: {n} heard, {fit:.0%} of those lines on the "
+                         "right person")
 
 
 def _named(d, r, st):
@@ -684,8 +794,11 @@ def names_again(vid, log=print):
     d = json.loads((DATA / f"{vid}.json").read_text(encoding="utf-8"))
     if not r or not r.get("people") or r.get("text") != fingerprint(d["segments"]):
         raise ValueError(f"{vid} has no speakers to name")
-    r["made"] = excerpt._now()
-    _named(d, r, st)
+    r["made"], h = excerpt._now(), hint(vid)
+    if h:
+        _hinted(d, r, h)
+    else:
+        _named(d, r, st)
     _save(vid, r)
     log(f"  {vid}: {describe(r)}")
     return r
@@ -728,7 +841,7 @@ def labels(people):
 
     def first(name):
         ws = name.split()
-        if ws[-1].lower() == "people":           # "Several people", where everyone talks at once
+        if ws[-1][0].islower():                  # not a name but a description: "Several people"
             return name
         while len(ws) > 1 and ws[0].rstrip(".").lower() in _TITLES:
             ws = ws[1:]
@@ -799,12 +912,13 @@ def page_json(vid, d):
 # ---------------------------------------------------------------- in the background
 class Worker:
     """New videos as soon as their word check is over (the audio is still here then); then older ones, the
-    most-viewed first, at most YOUSNR_SPEAKERS_PER_HOUR paid ones an hour."""
+    most-viewed first, at most YOUSNR_SPEAKERS_PER_HOUR paid ones an hour. While Claude refuses to answer (out of
+    credit, say), only the videos that don't need it: see hint()."""
 
     def __init__(self, on_done, views=None):
         self.on_done, self.views = on_done, views or (lambda: {})
         self.wake, self.lock, self.urgent, self.busy = threading.Event(), threading.Lock(), [], None
-        self.paused_until, self.last_paid, self.again = 0.0, 0.0, {}
+        self.paused_until, self.claude_until, self.last_paid, self.again = 0.0, 0.0, 0.0, {}
 
     def start(self):
         correct.KEEP_AUDIO = self.wants
@@ -815,7 +929,10 @@ class Worker:
         """Should the word check leave its audio for this? (Asked when it's done with it.)"""
         if vid == self.busy:
             return True
-        return enabled() and time.time() >= self.paused_until and result(vid) is None
+        return enabled() and time.time() >= self.paused_until and result(vid) is None and self._can_name(vid)
+
+    def _can_name(self, vid):
+        return time.time() >= self.claude_until or hint(vid) is not None
 
     def now(self, vid):
         with self.lock:
@@ -833,13 +950,13 @@ class Worker:
             return False
         r = result(vid)
         if r is None:
-            return True
+            return self._can_name(vid)
         if r.get("by") == "hand":
             return False
         age = time.time() - excerpt._when(r)
         if r.get("failed"):
-            return age > RETRY_FAILED
-        return r.get("names") == "pending" and age > RETRY_NAMES
+            return age > RETRY_FAILED and self._can_name(vid)
+        return r.get("names") == "pending" and (hint(vid) is not None or age > RETRY_NAMES and self._can_name(vid))
 
     def todo(self):
         views, out = self.views(), []
@@ -885,18 +1002,25 @@ class Worker:
             self._sleep(5 if vid else 60)
 
     def one(self, vid, urgent=False):
-        r = names_again(vid) if (result(vid) or {}).get("names") == "pending" else make(vid)
-        if r.get("people"):                      # there's something new to show
+        again = (result(vid) or {}).get("names") == "pending"
+        r = names_again(vid) if again else make(vid)
+        nameless = r.get("names") == "pending"
+        if nameless:                             # Claude couldn't be asked: leave it alone for a while
+            self.claude_until = time.time() + RETRY_NAMES
+        if r.get("people") and not (again and nameless):      # there's something new to show
             self.on_done(vid, urgent)
         return r
 
     def failed(self, vid, e):
         msg, now = str(e), time.time()
         print(f"  speakers for {vid} failed: {e.__class__.__name__}: {msg[:300]}")
-        if correct.OUT_OF_CREDITS.search(msg):
+        if "Claude API HTTP 4" in msg and "HTTP 429" not in msg and "too long" not in msg:
+            self.claude_until = now + RETRY_NAMES          # its key, credit or model: the same for every video that needs it
+            excerpt._set_paused("refused", excerpt._api_message(msg))
+        elif correct.OUT_OF_CREDITS.search(msg):
             self.paused_until = now + correct.RETRY_OUT
-        elif re.search(r"HTTP 40[13]\b", msg) or ("Claude API HTTP 4" in msg and "HTTP 429" not in msg and "too long" not in msg):
-            self.paused_until = now + 3600                 # a key or an account: the same for every video
+        elif re.search(r"HTTP 40[13]\b", msg):
+            self.paused_until = now + 3600                 # AssemblyAI's key: the same for every video
         elif isinstance(e, correct.BotCheck):              # YouTube's bot check: about our address, so all of it waits
             self.paused_until, self.again[vid] = now + 1200, now + 3600
         elif isinstance(e, OSError) or re.search(r"HTTP (429|5\d\d)|timed? ?out|Connection", msg):
