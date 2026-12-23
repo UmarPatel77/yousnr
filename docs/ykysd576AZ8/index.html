@@ -129,6 +129,7 @@ a{color:inherit;text-decoration:none}
 .who{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 4px;margin:8px 0 2px 104px}
 .who button{border:0;background:none;color:var(--mute);font:500 13px/20px Roboto,Arial,sans-serif;padding:3px 9px;border-radius:14px;cursor:pointer;margin-left:-9px;margin-right:9px}
 .who button:hover{background:var(--hover)}.who button[aria-pressed=true]{background:var(--chip)}
+.who .extra,.who.all .more{display:none}.who.all .extra{display:inline-block}
 .who button span{color:var(--mute);font-weight:400;font-variant-numeric:tabular-nums}
 .aibit{margin:0 0 10px 104px;color:var(--mute);font-size:12px;line-height:18px;max-width:528px}
 #talk .ch{margin:30px 0 2px 104px}
@@ -504,9 +505,27 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
     }
     return out;
   }
+  // Six colours. With more people than that, some share one, but never two who talk right after each other, and
+  // whoever talks the most comes first.
+  var hue=[];
+  function hues(){
+    var P=sp.people,T=sp.turns,near=P.map(function(){return {}}),out=[],k,g;
+    if(P.length<=6)return P.map(function(p,n){return n});
+    for(k=0;k<T.length;k+=4)for(g=1;g<=4&&k-4*g>=0;g++){      // how often two people talk one to four turns apart
+      var a=T[k],b=T[k-4*g],w=[0,1000,60,8,1][g];
+      if(a!==b){near[a][b]=(near[a][b]||0)+w;near[b][a]=(near[b][a]||0)+w}
+    }
+    var order=P.map(function(p,n){return n}).sort(function(a,b){return P[b][2]-P[a][2]||a-b});
+    for(k=0;k<4;k++)order.forEach(function(n){                 // the colour with the least clash; then again, knowing the rest
+      var cost=[0,0,0,0,0,0];
+      out.forEach(function(c,m){if(m!==n)cost[c]+=(near[n][m]||0)+.01});
+      out[n]=cost.indexOf(Math.min.apply(null,cost));
+    });
+    return out;
+  }
   function asideEl(b){
     var s=document.createElement('span'),n=document.createElement('b');
-    s.className='aside p'+b.p%6;n.textContent=sp.people[b.p][1]+':';
+    s.className='aside p'+hue[b.p];n.textContent=sp.people[b.p][1]+':';
     s.appendChild(document.createTextNode('['));s.appendChild(n);
     b.words.forEach(function(u){s.appendChild(document.createTextNode(' '));s.appendChild(u.node?u.node.cloneNode(true):document.createTextNode(u.text))});
     s.appendChild(document.createTextNode(']'));
@@ -541,27 +560,32 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   function renderTalk(){
     if(box&&talk.contains(box.el))park();
     var only=talk.dataset.only||'',total=sp.people.reduce(function(n,p){return n+p[2]},0)||1;
-    talk.innerHTML='';trow=[];
+    talk.innerHTML='';trow=[];hue=hues();
     var who=document.createElement('div'),note=document.createElement('p');
     who.className='who';who.setAttribute('role','group');who.setAttribute('aria-label','Whose words to show');
-    function chip(label,share,n){
+    function chip(label,share,n,extra){
       var b=document.createElement('button'),name=document.createElement('b');b.type='button';b.dataset.p=n;
       name.textContent=label;b.appendChild(name);
       if(n!==''){
-        b.className='p'+n%6;var x=document.createElement('span');x.textContent=' '+(Math.round(share*100)||'<1')+'%';b.appendChild(x);
+        b.className='p'+hue[n]+(extra?' extra':'');var x=document.createElement('span');x.textContent=' '+(Math.round(share*100)||'<1')+'%';b.appendChild(x);
         b.title=label+' says '+(Math.round(share*100)||'under 1')+'% of the words. Click to read only them.';
       }
       b.onclick=function(){showOnly(n===talk.dataset.only?'':n)};who.appendChild(b);
     }
     chip('Everyone',1,'');
-    sp.people.map(function(p,n){return [p[0],p[2]/total,String(n)]}).sort(function(a,b){return b[1]-a[1]}).slice(0,8)
-      .sort(function(a,b){return a[2]-b[2]}).forEach(function(c){chip(c[0],c[1],c[2])});
+    var list=sp.people.map(function(p,n){return [p[0],p[2]/total,String(n)]}),few=list.length>9?8:list.length;
+    if(list.length>2)list.sort(function(a,b){return b[1]-a[1]});      // (two people: in the order they first talk)
+    list.forEach(function(c,i){chip(c[0],c[1],c[2],i>=few);if(i>=few&&c[2]===only)who.classList.add('all')});
+    if(few<list.length){
+      var more=document.createElement('button');more.type='button';more.className='more';more.textContent=(list.length-few)+' more';
+      more.onclick=function(){who.classList.add('all');who.querySelector('.extra').focus()};who.appendChild(more);
+    }
     note.className='aibit';note.textContent=sp.read?'AI worked out who\u2019s talking from the words alone, so a few may be on the wrong person.':
       'AI told the voices apart, so a few words may be on the wrong person.';
     talk.appendChild(who);talk.appendChild(note);
     buildTalk().forEach(function(p){
       if(p.heading){var h=p.heading.cloneNode(true);h.id='t'+h.id;h.classList.remove('hidden');talk.appendChild(h);return}
-      var a=rowEl('say p'+p.p%6+(p.first?' first':''),p.t,clock(p.t)),n=document.createElement('span');
+      var a=rowEl('say p'+hue[p.p]+(p.first?' first':''),p.t,clock(p.t)),n=document.createElement('span');
       n.className='nm';n.textContent=sp.people[p.p][1];n.title=sp.people[p.p][0];a.dataset.p=p.p;
       a.insertBefore(n,a.firstChild);fill(a.lastChild,p.words);
       talk.appendChild(a);snap(a);trow.push(a);
@@ -570,7 +594,7 @@ mark{background:var(--hit);color:inherit;border-radius:2px}
   }
   function showOnly(n){                                // one speaker's words, or everyone's (n='')
     talk.dataset.only=n;talk.classList.toggle('only',n!=='');
-    talk.querySelectorAll('.who button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===n)});
+    talk.querySelectorAll('.who button[data-p]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===n)});
     trow.forEach(function(a){a.classList.toggle('off',n!==''&&a.dataset.p!==n)});
     if(q.value)q.dispatchEvent(new Event('input'));
   }
