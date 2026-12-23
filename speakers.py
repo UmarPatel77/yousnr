@@ -728,6 +728,8 @@ def labels(people):
 
     def first(name):
         ws = name.split()
+        if ws[-1].lower() == "people":           # "Several people", where everyone talks at once
+            return name
         while len(ws) > 1 and ws[0].rstrip(".").lower() in _TITLES:
             ws = ws[1:]
         return name if ws[0].endswith(".") or len(ws[0]) < 2 else ws[0]
@@ -776,15 +778,18 @@ def show(vid, d, turns=12):
 
 def page_data(vid, d=None):
     """What the page needs: {"people": [[full name, margin name, words]], "turns": [person, line, word, seconds, ...]}
-    (one flat list), or None when there's nothing to show: one speaker, not worked out yet, or a transcript that was
-    fetched again since."""
+    (one flat list; "read" when nobody listened to the audio for it), or None when there's nothing to show: one
+    speaker, not worked out yet, or a transcript that was fetched again since."""
     r = result(vid)
     if not r or not r.get("people") or len(r["people"]) < 2:
         return None
     if d is not None and r.get("text") != fingerprint(d["segments"]):
         return None
-    return {"people": [[full, short, p["words"]] for (full, short), p in zip(labels(r["people"]), r["people"])],
-            "turns": [x for t in r["turns"] for x in t]}
+    out = {"people": [[full, short, p["words"]] for (full, short), p in zip(labels(r["people"]), r["people"])],
+           "turns": [x for t in r["turns"] for x in t]}
+    if r.get("how") == "read":                   # worked out from the words alone, without the audio: the page says so
+        out["read"] = 1
+    return out
 
 
 def page_json(vid, d):

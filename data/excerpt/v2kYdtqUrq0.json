@@ -1,0 +1,75 @@
+{
+ "made": "2026-12-23T16:39:53+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "hiện tượng thích nghi khoái lạc",
+   "t": 32.6,
+   "line": 4
+  },
+  {
+   "text": "chị đừng có dùng từ như thế ở đây",
+   "t": 37.3,
+   "line": 4
+  },
+  {
+   "text": "nghĩa nó lại là thuốc độc",
+   "t": 127.5,
+   "line": 15
+  },
+  {
+   "text": "Trên bằng da, dưới lại bằng da",
+   "t": 191.9,
+   "line": 23
+  },
+  {
+   "text": "Đáp án là gì? Là đôi giày",
+   "t": 196.1,
+   "line": 24
+  },
+  {
+   "text": "ngôn ngữ là nhà tù, nhà tù của tư duy",
+   "t": 374.8,
+   "line": 47
+  },
+  {
+   "text": "cả thèm chóng chán",
+   "t": 474.4,
+   "line": 59
+  },
+  {
+   "text": "nhìn xuống thì chẳng ai bằng mình đâu con ạ",
+   "t": 579.0,
+   "line": 72
+  },
+  {
+   "text": "ngón tay đấy là mặt trăng",
+   "t": 1063.4,
+   "line": 132
+  },
+  {
+   "text": "theo đuổi một cái ý niệm về hạnh phúc",
+   "t": 1111.3,
+   "line": 138
+  },
+  {
+   "text": "được cá thì quên nơm",
+   "t": 1133.2,
+   "line": 141
+  },
+  {
+   "text": "chỉ muốn khiêu vũ thôi",
+   "t": 1373.6,
+   "line": 172
+  },
+  {
+   "text": "Trời ơi, rét quá",
+   "t": 1514.7,
+   "line": 190
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

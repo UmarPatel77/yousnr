@@ -1,0 +1,40 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "with a social justice mindset",
+   "t": 3.0,
+   "line": 0
+  },
+  {
+   "text": "what it means to be myself in the therapeutic space",
+   "t": 24.7,
+   "line": 3
+  },
+  {
+   "text": "realizing that you don't know much about the world",
+   "t": 43.6,
+   "line": 5
+  },
+  {
+   "text": "embrace the Curiosity",
+   "t": 49.1,
+   "line": 6
+  },
+  {
+   "text": "self-compassion for both my strengths and my weaknesses",
+   "t": 60.5,
+   "line": 7
+  },
+  {
+   "text": "the biggest Boon to my therapeutic process",
+   "t": 64.8,
+   "line": 8
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

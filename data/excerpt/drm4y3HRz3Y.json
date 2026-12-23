@@ -1,0 +1,80 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "They die much more than men",
+   "t": 675.0,
+   "line": 85
+  },
+  {
+   "text": "organs-on-chips, organoids",
+   "t": 881.0,
+   "line": 110
+  },
+  {
+   "text": "bash AI a little bit with your permission",
+   "t": 909.7,
+   "line": 114
+  },
+  {
+   "text": "ordinary AI as opposed to useful AI",
+   "t": 948.8,
+   "line": 118
+  },
+  {
+   "text": "in Karl Marx's days but people remain our infrastructure",
+   "t": 1144.5,
+   "line": 142
+  },
+  {
+   "text": "sort of admit that I'm no salesman",
+   "t": 1500.8,
+   "line": 184
+  },
+  {
+   "text": "rag called the Wall Street Journal",
+   "t": 1641.0,
+   "line": 202
+  },
+  {
+   "text": "that was an academic presentation",
+   "t": 1939.4,
+   "line": 239
+  },
+  {
+   "text": "the company is valued at nothing",
+   "t": 1994.5,
+   "line": 245
+  },
+  {
+   "text": "generously educate me on the valuation process",
+   "t": 2010.8,
+   "line": 248
+  },
+  {
+   "text": "Less is more. Less is absolutely more",
+   "t": 2684.7,
+   "line": 333
+  },
+  {
+   "text": "five billion in one week",
+   "t": 2962.9,
+   "line": 371
+  },
+  {
+   "text": "sales is nothing but storytelling",
+   "t": 3072.5,
+   "line": 384
+  },
+  {
+   "text": "quoting from Karl Marx is very paradoxical",
+   "t": 3100.0,
+   "line": 388
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

@@ -1,0 +1,75 @@
+{
+ "made": "2026-12-23T16:39:53+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "Temple Grandin she's really worth looking up",
+   "t": 830.2,
+   "line": 105
+  },
+  {
+   "text": "dressing in Gray and shutting the hell up",
+   "t": 1900.5,
+   "line": 239
+  },
+  {
+   "text": "our stupid ideas could die instead of us",
+   "t": 2209.9,
+   "line": 278
+  },
+  {
+   "text": "you might as well throw away all the rest of psychology",
+   "t": 2946.6,
+   "line": 371
+  },
+  {
+   "text": "emotional intelligence which does not exist by the way",
+   "t": 3431.6,
+   "line": 430
+  },
+  {
+   "text": "what the hell good is your ruler if it stretches",
+   "t": 3461.8,
+   "line": 434
+  },
+  {
+   "text": "relative poverty causes crime",
+   "t": 4244.4,
+   "line": 532
+  },
+  {
+   "text": "one way of not being very bright",
+   "t": 4534.9,
+   "line": 568
+  },
+  {
+   "text": "the stupidest guy in the room",
+   "t": 5064.6,
+   "line": 634
+  },
+  {
+   "text": "illegal to induct anyone into the US Army",
+   "t": 5750.4,
+   "line": 721
+  },
+  {
+   "text": "less than 83",
+   "t": 5754.9,
+   "line": 721
+  },
+  {
+   "text": "driverless cars no problem",
+   "t": 5977.8,
+   "line": 748
+  },
+  {
+   "text": "the Lumosity people",
+   "t": 6152.6,
+   "line": 769
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

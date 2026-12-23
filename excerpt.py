@@ -603,8 +603,9 @@ class Excerpter:
     def _loop(self):
         self._sleep(60)                          # let the server settle first
         p = paused()
-        if p and p.get("kind") == "refused" and key_works():
-            _clear_paused()                      # fixed while the server was off (a new key, say)
+        if p and p.get("kind") == "refused" and re.search(r"api.?key|authenticat", p.get("why", ""), re.I) and key_works():
+            _clear_paused()                      # a new key was put in while the server was off. (Out of credits is
+                                                 # different: the key still works then, so only an answer clears that.)
         while not self.stop.is_set():
             st = settings()
             if not st["key"] or time.time() < self.paused_until:

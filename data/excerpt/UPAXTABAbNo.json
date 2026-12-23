@@ -1,0 +1,80 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "the Hunger Games for finance interns",
+   "t": 1.8,
+   "line": 0
+  },
+  {
+   "text": "beauty and brains couldn't coexist.\"",
+   "t": 95.3,
+   "line": 12
+  },
+  {
+   "text": "Ma'am, we're hiring interns here",
+   "t": 157.1,
+   "line": 20
+  },
+  {
+   "text": "he types down US reverse",
+   "t": 277.1,
+   "line": 34
+  },
+  {
+   "text": "he's doing the funeral industry",
+   "t": 375.5,
+   "line": 46
+  },
+  {
+   "text": "Kyle, your facial expressions are terrifying",
+   "t": 433.1,
+   "line": 54
+  },
+  {
+   "text": "your debt is also growing",
+   "t": 721.9,
+   "line": 92
+  },
+  {
+   "text": "why did I win? Because I had breakfast",
+   "t": 928.8,
+   "line": 118
+  },
+  {
+   "text": "Dying before you spend all your money",
+   "t": 1122.5,
+   "line": 143
+  },
+  {
+   "text": "stop wasting money on bubble tea",
+   "t": 1138.2,
+   "line": 145
+  },
+  {
+   "text": "he brought up funerals again",
+   "t": 1588.4,
+   "line": 203
+  },
+  {
+   "text": "\"I think I need to become a little more normal.\"",
+   "t": 1839.8,
+   "line": 235
+  },
+  {
+   "text": "she did not end up with Eagle",
+   "t": 1968.6,
+   "line": 253
+  },
+  {
+   "text": "he got a PhD in math from Oxford",
+   "t": 1971.3,
+   "line": 253
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}

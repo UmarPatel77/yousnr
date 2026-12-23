@@ -1,0 +1,65 @@
+{
+ "made": "2026-12-23T16:39:51+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6",
+ "by": "chat",
+ "fragments": [
+  {
+   "text": "Content creation is more addictive than doom scrolling",
+   "t": 16.9,
+   "line": 2
+  },
+  {
+   "text": "slot machines the onearmed bandit",
+   "t": 71.7,
+   "line": 8
+  },
+  {
+   "text": "Content creation is gambling plus creation",
+   "t": 374.8,
+   "line": 47
+  },
+  {
+   "text": "10 takes, 10 videos per day",
+   "t": 396.7,
+   "line": 50
+  },
+  {
+   "text": "compared to four movies a year",
+   "t": 420.4,
+   "line": 52
+  },
+  {
+   "text": "retention curves where it shows you exactly where people stopped watching",
+   "t": 453.1,
+   "line": 56
+  },
+  {
+   "text": "gaudium which Thomas Aquinas used to refer to connecting to God",
+   "t": 559.6,
+   "line": 68
+  },
+  {
+   "text": "voluptas is pleasure that you feel easily but maybe shouldn't pursue",
+   "t": 567.6,
+   "line": 70
+  },
+  {
+   "text": "I'm not trying to be the moral police here",
+   "t": 609.8,
+   "line": 75
+  },
+  {
+   "text": "the real canary in the coal mine, so to speak",
+   "t": 660.1,
+   "line": 82
+  },
+  {
+   "text": "schedule your blocks for the week once",
+   "t": 722.8,
+   "line": 90
+  }
+ ],
+ "cost": 0,
+ "dropped": 0
+}
