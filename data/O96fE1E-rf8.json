@@ -849,5 +849,213 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-24T20:21:26+00:00"
+ "added": "2026-12-24T20:21:26+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-24T15:21:27",
+  "lines": {
+   "38": [
+    [
+     "Through analogy.",
+     null
+    ],
+    [
+     "And",
+     ""
+    ],
+    [
+     "What we're going to use is a pinball machine analogy.",
+     null
+    ],
+    [
+     "And",
+     ""
+    ],
+    [
+     "You all know how pinballs work.",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "You just pull back on",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "plunger, and the ball goes boinking out and bounces around on the rubber bumpers, and that's how you get points.",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "Dali was the very definition of a wild and crazy guy. You can see him there. He's got his pet, Ocelot",
+     null
+    ],
+    [
+     "Babou And.",
+     "Babu."
+    ]
+   ],
+   "61": [
+    [
+     "He'd hold those keys, and he'd relax,",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "kind of",
+     null
+    ],
+    [
+     "let",
+     "letting"
+    ],
+    [
+     "his brain noodling away.",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "So how can I use these ideas?\"",
+     null
+    ],
+    [
+     "Well",
+     ""
+    ],
+    [
+     "If you see this guy right here, he was Thomas Edison, one of the most brilliant inventors in history.",
+     null
+    ]
+   ],
+   "66": [
+    [
+     "And",
+     ""
+    ],
+    [
+     "What Edison used to like to do, at least according to legend, he'd sit in a chair with ball bearings in his hand.",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "or",
+     null
+    ],
+    [
+     "solve",
+     "solved"
+    ],
+    [
+     "the same problems, for you, it's just as creative as it was for famous people like Dali and Edison, and you want to use some of these creative approaches.",
+     null
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 140.0,
+  "usd": 0.0198,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:16",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
