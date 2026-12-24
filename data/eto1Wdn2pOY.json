@@ -1,0 +1,514 @@
+{
+ "id": "eto1Wdn2pOY",
+ "title": "Learn More: Cognitive Load Theory 101",
+ "channel": "Dan Wolczuk",
+ "published": "20240628",
+ "description": "Learn more and become an expert faster using strategies based on cognitive load theory.\n\n00:00 Intro\n00:29 Multi-Store Model of Memory\n02:58 Multi-Store Model Analogy\n03:27 Schemas\n03:59 Novice vs Expert\n07:39 2 Tips\n08:14 Outro",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Intro"
+  },
+  {
+   "start": 29,
+   "title": "Chapter 2: Multi-Store Model of Memory"
+  },
+  {
+   "start": 179,
+   "title": "Chapter 3: Multi-Store Model Analogy"
+  },
+  {
+   "start": 207,
+   "title": "Chapter 4: Schemas"
+  },
+  {
+   "start": 239,
+   "title": "Chapter 5: Novice vs Expert"
+  },
+  {
+   "start": 459,
+   "title": "Chapter 6: 2 Tips"
+  },
+  {
+   "start": 495,
+   "title": "Chapter 7: Outro"
+  }
+ ],
+ "duration": 510,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/eto1Wdn2pOY/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgic-vezBg==|48#27#100#10#10#0#default#rs$AOn4CLDxyjJjuE8d9Ky31juH9aDqSZGGdg|80#45#104#10#10#5000#M$M#rs$AOn4CLCvLIRZ3h_F6Z9eARR-mfr670QixQ|160#90#104#5#5#5000#M$M#rs$AOn4CLAsLrKfAaqCOIwUDXljF_zSKJvIng|320#180#104#3#3#5000#M$M#rs$AOn4CLDLG5jOKHPxKe6VXXqpe_E_VLRDfA",
+ "segments": [
+  {
+   "start": 0.32,
+   "dur": 7.177,
+   "text": "One of the biggest misunderstandings in education is that an expert just `knows more' than a novice.",
+   "label": "0:00"
+  },
+  {
+   "start": 7.497,
+   "dur": 3.381,
+   "text": "However, that isn't the biggest difference.",
+   "label": "0:07"
+  },
+  {
+   "start": 10.878,
+   "dur": 11.932,
+   "text": "In this video, we will use cognitive load theory to look at the actual difference and you will see strategies that you can use to become an expert faster.",
+   "label": "0:10"
+  },
+  {
+   "start": 22.81,
+   "dur": 6.675,
+   "text": "So, stay tuned to see how to 'Learn More' using cognitive load theory.",
+   "label": "0:22"
+  },
+  {
+   "start": 29.485,
+   "dur": 6.659,
+   "text": "Let's begin with the multi-store model of memory. We start with sensory memory.",
+   "label": "0:29"
+  },
+  {
+   "start": 36.144,
+   "dur": 7.189,
+   "text": "Our senses are bombarded with about ten million bits of information every second!",
+   "label": "0:36"
+  },
+  {
+   "start": 43.333,
+   "dur": 5.913,
+   "text": "However, our brains can only process about forty-fifty bits per second.",
+   "label": "0:43"
+  },
+  {
+   "start": 49.246,
+   "dur": 4.359,
+   "text": "So, your brain filters out most of that information.",
+   "label": "0:49"
+  },
+  {
+   "start": 53.605,
+   "dur": 5.901,
+   "text": "Only the parts that are paid attention to make it to working memory!",
+   "label": "0:53"
+  },
+  {
+   "start": 59.506,
+   "dur": 4.544,
+   "text": "Working memory is where we consciously process information.",
+   "label": "0:59"
+  },
+  {
+   "start": 64.05,
+   "dur": 5.9,
+   "text": "It is characterized as having a small capacity and a very short duration.",
+   "label": "1:04"
+  },
+  {
+   "start": 69.95,
+   "dur": 8.744,
+   "text": "Wait! You may be thinking, I can keep something in working memory for a long time by just repeating it over and over.",
+   "label": "1:09"
+  },
+  {
+   "start": 78.694,
+   "dur": 1.176,
+   "text": "You're right!",
+   "label": "1:18"
+  },
+  {
+   "start": 79.87,
+   "dur": 6.67,
+   "text": "By rehearsal or other form of maintenance, we can keep items in working memory for longer.",
+   "label": "1:19"
+  },
+  {
+   "start": 86.54,
+   "dur": 2.766,
+   "text": "You've probably done this with a phone number.",
+   "label": "1:26"
+  },
+  {
+   "start": 89.306,
+   "dur": 7.858,
+   "text": "You recite the number 555-3141, 555-3141, until you get it into your phone.",
+   "label": "1:29"
+  },
+  {
+   "start": 97.164,
+   "dur": 2.849,
+   "text": "But, then it is gone.",
+   "label": "1:37"
+  },
+  {
+   "start": 100.013,
+   "dur": 5.373,
+   "text": "To learn, we cannot just have information running around working memory.",
+   "label": "1:40"
+  },
+  {
+   "start": 105.386,
+   "dur": 3.919,
+   "text": "We need it to make it to long term memory.",
+   "label": "1:45"
+  },
+  {
+   "start": 109.305,
+   "dur": 8.715,
+   "text": "Long term memory is characterized as having a huge capacity and potentially a life-time duration.",
+   "label": "1:49"
+  },
+  {
+   "start": 118.02,
+   "dur": 6.303,
+   "text": "Learning means a change in long term memory. So, how do we do that?",
+   "label": "1:58"
+  },
+  {
+   "start": 124.323,
+   "dur": 6.946,
+   "text": "Through the deep processing of information in working memory. Let me stress that again.",
+   "label": "2:04"
+  },
+  {
+   "start": 131.269,
+   "dur": 6.75,
+   "text": "We need to deeply process information in working memory to get it into long term memory.",
+   "label": "2:11"
+  },
+  {
+   "start": 138.019,
+   "dur": 6.794,
+   "text": "I have seen so many students study for hours and hours but learn little.",
+   "label": "2:18"
+  },
+  {
+   "start": 144.813,
+   "dur": 8.154,
+   "text": "Information is running around their working memory. They output lots of correct answers during this practice.",
+   "label": "2:24"
+  },
+  {
+   "start": 152.967,
+   "dur": 3.103,
+   "text": "But, they are only outputting answers.",
+   "label": "2:32"
+  },
+  {
+   "start": 156.07,
+   "dur": 7.609,
+   "text": "By not processing the information deeply enough, little makes it to long term memory.",
+   "label": "2:36"
+  },
+  {
+   "start": 163.679,
+   "dur": 11.017,
+   "text": "Of course, we also want to ensure that we are storing information in long term memory in a way that makes it easier to retrieve later.",
+   "label": "2:43"
+  },
+  {
+   "start": 174.696,
+   "dur": 4.366,
+   "text": "Let's look at this again using my favourite analogy.",
+   "label": "2:54"
+  },
+  {
+   "start": 179.062,
+   "dur": 9.163,
+   "text": "I think of the multi-store model of memory as my office. First, sensory memory is like my office door.",
+   "label": "2:59"
+  },
+  {
+   "start": 188.225,
+   "dur": 8.399,
+   "text": "It only lets in the information that I pay attention to. Working memory is like my office desk. It is too small.",
+   "label": "3:08"
+  },
+  {
+   "start": 196.624,
+   "dur": 4.532,
+   "text": "And long term memory is like my filing cabinet.",
+   "label": "3:16"
+  },
+  {
+   "start": 201.156,
+   "dur": 6.686,
+   "text": "In the filing cabinet, there are lots of file folders called schemas.",
+   "label": "3:21"
+  },
+  {
+   "start": 207.842,
+   "dur": 6.061,
+   "text": "A schema is a collection of information or knowledge stored in long term memory.",
+   "label": "3:27"
+  },
+  {
+   "start": 213.903,
+   "dur": 6.55,
+   "text": "A schema can contain only a tiny bit of information on a very specific topic.",
+   "label": "3:33"
+  },
+  {
+   "start": 220.453,
+   "dur": 6.537,
+   "text": "Or, it can contain a massive amount of information on a very broad topic.",
+   "label": "3:40"
+  },
+  {
+   "start": 226.99,
+   "dur": 12.828,
+   "text": "However, and this is the key point, no matter how big or how small a schema is, it takes up only one of the four working memory slots.",
+   "label": "3:46"
+  },
+  {
+   "start": 239.818,
+   "dur": 5.578,
+   "text": "Let s go back to the office analogy to see the role that schemas play.",
+   "label": "3:59"
+  },
+  {
+   "start": 245.396,
+   "dur": 7.569,
+   "text": "This will also show us the difference between an expert's brain and a novice's brain.",
+   "label": "4:05"
+  },
+  {
+   "start": 252.965,
+   "dur": 5.719,
+   "text": "Staring with an expert's brain, say they receive a problem through sensory memory.",
+   "label": "4:12"
+  },
+  {
+   "start": 258.684,
+   "dur": 5.442,
+   "text": "The problem will take up one of the four working memory slots.",
+   "label": "4:18"
+  },
+  {
+   "start": 264.126,
+   "dur": 8.296,
+   "text": "Now the brain starts to look through its filing cabinet for what matches the pattern of the problem the best.",
+   "label": "4:24"
+  },
+  {
+   "start": 272.422,
+   "dur": 9.269,
+   "text": "In the expert brain, this is a massive folder. The folder is dropped into another one of the memory slots.",
+   "label": "4:32"
+  },
+  {
+   "start": 281.691,
+   "dur": 10.479,
+   "text": "This folder contains all the information needed to solve the problem including facts, procedures, and problem-solving methods.",
+   "label": "4:41"
+  },
+  {
+   "start": 292.17,
+   "dur": 11.651,
+   "text": "Since this massive folder only takes up one slot, there is still lots of room on the desk for the brain to work on solving the actual problem.",
+   "label": "4:52"
+  },
+  {
+   "start": 303.821,
+   "dur": 7.831,
+   "text": "But, even more importantly, there is still available space to deeply process the information.",
+   "label": "5:03"
+  },
+  {
+   "start": 311.652,
+   "dur": 7.183,
+   "text": "That is, the brain can incorporate the new information into the existing schema.",
+   "label": "5:11"
+  },
+  {
+   "start": 318.835,
+   "dur": 6.636,
+   "text": "That is, there is still mental resources available to devote to learning.",
+   "label": "5:18"
+  },
+  {
+   "start": 325.471,
+   "dur": 9.261,
+   "text": "Okay. Now let's contrast that with a novice's brain. Say, the novice gets the same problem in through sensory memory.",
+   "label": "5:25"
+  },
+  {
+   "start": 334.732,
+   "dur": 4.496,
+   "text": "Once again, their brain will try to find the best match.",
+   "label": "5:34"
+  },
+  {
+   "start": 339.228,
+   "dur": 8.331,
+   "text": "In the novice's brain, they are just able to pull out a thin folder based on the surface features of the problem.",
+   "label": "5:39"
+  },
+  {
+   "start": 347.559,
+   "dur": 11.533,
+   "text": "Using the information in that folder, they can start pulling out other folders that contain information that might be helpful in solving the problem.",
+   "label": "5:47"
+  },
+  {
+   "start": 359.092,
+   "dur": 9.544,
+   "text": "But, now they have no working memory resources left to actually solve the problem, let alone to actual learn anything.",
+   "label": "5:59"
+  },
+  {
+   "start": 368.636,
+   "dur": 3.429,
+   "text": "Now, the brain does have some strategies.",
+   "label": "6:08"
+  },
+  {
+   "start": 372.065,
+   "dur": 7.246,
+   "text": "For example, it can shove one of the folders to the floor to free up some space.",
+   "label": "6:12"
+  },
+  {
+   "start": 379.311,
+   "dur": 7.477,
+   "text": "All those times where you made a silly mistake or suddenly couldn't remember a fact that you knew, this is what happened!",
+   "label": "6:19"
+  },
+  {
+   "start": 386.788,
+   "dur": 7.213,
+   "text": "You had cognitive overload! Throw your best brain freeze moment into the comments below.",
+   "label": "6:26"
+  },
+  {
+   "start": 394.001,
+   "dur": 10.613,
+   "text": "So, the main difference between an expert's brain and a novice's brain, is that the expert has collected and connected all of the information together.",
+   "label": "6:34"
+  },
+  {
+   "start": 404.614,
+   "dur": 5.261,
+   "text": "When they're solving a problem, they have all that they need at their finger tips.",
+   "label": "6:44"
+  },
+  {
+   "start": 409.875,
+   "dur": 8.326,
+   "text": "On the other hand, even if the novice has learned all the concepts, their brain sees them as isolated facts.",
+   "label": "6:49"
+  },
+  {
+   "start": 418.201,
+   "dur": 7.698,
+   "text": "So, due to cognitive overload, they have difficulty using all of the information together.",
+   "label": "6:58"
+  },
+  {
+   "start": 425.899,
+   "dur": 3.505,
+   "text": "This difference has been demonstrated in many studies.",
+   "label": "7:05"
+  },
+  {
+   "start": 429.404,
+   "dur": 6.924,
+   "text": "For example, in one study, novices and experts were asked to classify physics problems.",
+   "label": "7:09"
+  },
+  {
+   "start": 436.328,
+   "dur": 4.27,
+   "text": "Novices categorized them by the surface features.",
+   "label": "7:16"
+  },
+  {
+   "start": 440.598,
+   "dur": 6.423,
+   "text": "That is, they just had a small folder for these specific kinds of problems.",
+   "label": "7:20"
+  },
+  {
+   "start": 447.021,
+   "dur": 5.536,
+   "text": "On the other hand, experts categorized them by physics principles.",
+   "label": "7:27"
+  },
+  {
+   "start": 452.557,
+   "dur": 7.244,
+   "text": "That is, they had one huge physics folder, so they could look at the big picture.",
+   "label": "7:32"
+  },
+  {
+   "start": 459.801,
+   "dur": 6.807,
+   "text": "In conclusion, Cognitive load theory says that you can become an expert faster by",
+   "label": "7:39"
+  },
+  {
+   "start": 466.608,
+   "dur": 6.029,
+   "text": "Number one, always trying to incorporate new information into your existing knowledge.",
+   "label": "7:46"
+  },
+  {
+   "start": 472.637,
+   "dur": 7.814,
+   "text": "Try to think about the big picture and try to form one large schema rather than separate small ones.",
+   "label": "7:52"
+  },
+  {
+   "start": 480.451,
+   "dur": 6.145,
+   "text": "And, number two, by having all the necessary facts well memorized.",
+   "label": "8:00"
+  },
+  {
+   "start": 486.596,
+   "dur": 8.81,
+   "text": "Having to look up information not only takes time, but it takes some of your valuable working memory resources.",
+   "label": "8:06"
+  },
+  {
+   "start": 495.406,
+   "dur": 10.258,
+   "text": "I hope you enjoyed this video and find these strategies as effective as I do. To 'Learn More' see these other informative videos.",
+   "label": "8:15"
+  },
+  {
+   "start": 505.664,
+   "dur": null,
+   "text": "Thanks for watching!",
+   "label": "8:25"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-24T16:07:30+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-24T11:07:30",
+  "lines": {},
+  "fixes": 0,
+  "checked_seconds": 5.3,
+  "usd": 0.0008,
+  "version": 3,
+  "flagged": [
+   [
+    "2:32",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

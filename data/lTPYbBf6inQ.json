@@ -438,5 +438,248 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-24T16:04:43+00:00"
+ "added": "2026-12-24T16:04:43+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-24T11:04:43",
+  "lines": {
+   "6": [
+    [
+     "At the beginning, you",
+     null
+    ],
+    [
+     "",
+     "need to"
+    ],
+    [
+     "need to figure out the controls and game mechanics.",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "For example, if you are learning a",
+     null
+    ],
+    [
+     "brand new",
+     "brand-new"
+    ],
+    [
+     "language, you will start by memorizing words and basic phrases.",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "At this level, you can gain experience points by:",
+     null
+    ],
+    [
+     "number",
+     ""
+    ],
+    [
+     "1. Reading a book or watching a video using an active reading technique like SAM DAC PET.",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "Number",
+     ""
+    ],
+    [
+     "2. Using memory testing techniques like flashcards, brain dumps,",
+     null
+    ],
+    [
+     "fill in the",
+     "fill-in-the"
+    ],
+    [
+     "blanks, and matching questions.",
+     null
+    ]
+   ],
+   "15": [
+    [
+     "And",
+     null
+    ],
+    [
+     "number",
+     ""
+    ],
+    [
+     "3. Creating your own simple examples or summaries of the concepts.",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "If you are learning trigonometry, you will start solving basic problems and slowly progress towards solving",
+     null
+    ],
+    [
+     "multi-step",
+     "multiple-step"
+    ],
+    [
+     "problems like proving",
+     null
+    ],
+    [
+     "trigonometric",
+     "trigonometry"
+    ],
+    [
+     "identities.",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "but you will also need to be:",
+     null
+    ],
+    [
+     "number",
+     ""
+    ],
+    [
+     "1. Evaluating arguments - both of others' and your own.",
+     null
+    ],
+    [
+     "Number",
+     ""
+    ],
+    [
+     "2. Discussing and debating the concepts with others.",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "And,",
+     null
+    ],
+    [
+     "number",
+     ""
+    ],
+    [
+     "3., my",
+     null
+    ],
+    [
+     "favorite,",
+     "favourite,"
+    ],
+    [
+     "Trying to teach the concepts to others.",
+     null
+    ]
+   ]
+  },
+  "fixes": 12,
+  "checked_seconds": 159.1,
+  "usd": 0.0225,
+  "version": 3,
+  "flagged": [
+   [
+    "0:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:39",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:52",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:02",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:55",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:36",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:57",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:58",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:34",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:05",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:21",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }

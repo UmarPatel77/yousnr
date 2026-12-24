@@ -1,0 +1,453 @@
+{
+ "id": "_wlvN523tY4",
+ "title": "Learn More: Effective Practice 101",
+ "channel": "Dan Wolczuk",
+ "published": "20240719",
+ "description": "We all know that improving at anything requires practice. However, not all practice is created equal! In this video, I'll show you how to learn more by avoiding common practice mistakes and demonstrating effective techniques instead.\n\n00:00 Intro\n01:18 Practising Mistake #1\n02:33 Set a learning goal\n03:38 Practising Mistake #2\n04:43 Focus on understanding\n05:37 Practising Mistake #3\n06:27 Interleaving\n07:23 Summary\n07:53 Outro",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Intro"
+  },
+  {
+   "start": 79,
+   "title": "Chapter 2: Practising Mistake #1"
+  },
+  {
+   "start": 160,
+   "title": "Chapter 3: Set a learning goal"
+  },
+  {
+   "start": 223,
+   "title": "Chapter 4: Practising Mistake #2"
+  },
+  {
+   "start": 283,
+   "title": "Chapter 5: Focus on understanding"
+  },
+  {
+   "start": 339,
+   "title": "Chapter 6: Practising Mistake #3"
+  },
+  {
+   "start": 390,
+   "title": "Chapter 7: Interleaving"
+  },
+  {
+   "start": 443,
+   "title": "Chapter 8: Summary"
+  },
+  {
+   "start": 473,
+   "title": "Chapter 9: Outro"
+  }
+ ],
+ "duration": 480,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/_wlvN523tY4/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj-uuS0Bg==|48#27#100#10#10#0#default#rs$AOn4CLBRRUepl8s-LvuE4Jd_dKa6VPsiFA|80#45#98#10#10#5000#M$M#rs$AOn4CLCKUjUhsZJ6J-SQmHIUYmXbgJJHKA|160#90#98#5#5#5000#M$M#rs$AOn4CLBF9F5V1cOdKtbcGfKBJpiUlDOIaQ|320#180#98#3#3#5000#M$M#rs$AOn4CLD0o682-nPcxEdD52QrrVQfs4brMg",
+ "segments": [
+  {
+   "start": 0.285,
+   "dur": 4.202,
+   "text": "Practice is a fundamental component of learning!",
+   "label": "0:00"
+  },
+  {
+   "start": 4.487,
+   "dur": 9.384,
+   "text": "Yet, there are some in education who criticize practice calling it 'drill and kill'. This criticism comes from the fact that,",
+   "label": "0:04"
+  },
+  {
+   "start": 13.871,
+   "dur": 9.286,
+   "text": "when done incorrectly, practice can be boring, frustrating, and lead to little learning However, it doesn't have to be this way!",
+   "label": "0:13"
+  },
+  {
+   "start": 23.157,
+   "dur": 12.17,
+   "text": "In this video, I will show you how to 'drill to skill.' So, stay tuned to find out how to learn more through effective practice.",
+   "label": "0:23"
+  },
+  {
+   "start": 35.327,
+   "dur": 10.98,
+   "text": "Every term I have a couple students who have done every single practice problem and yet fail the test How is that possible?",
+   "label": "0:35"
+  },
+  {
+   "start": 46.307,
+   "dur": 6.956,
+   "text": "As with everything in education, it is more about quality than it is about quantity.",
+   "label": "0:46"
+  },
+  {
+   "start": 53.263,
+   "dur": 10.296,
+   "text": "Now, I'm not saying you shouldn't do a lot of practice we know that the only way to develop expertise is through a lot of practice.",
+   "label": "0:53"
+  },
+  {
+   "start": 63.559,
+   "dur": 8.33,
+   "text": "What I am saying is that you need try to make sure that your practice IS increasing your skill.",
+   "label": "1:03"
+  },
+  {
+   "start": 71.889,
+   "dur": 7.619,
+   "text": "So, let's now look at three common practising mistakes and what you should do instead.",
+   "label": "1:11"
+  },
+  {
+   "start": 79.508,
+   "dur": 4.038,
+   "text": "Number 1: Not setting a learning goal.",
+   "label": "1:19"
+  },
+  {
+   "start": 83.546,
+   "dur": 10.289,
+   "text": "Most students I talk to say that when they go to practice something they just plan to practice for an hour or to solve problems 1 – 20.",
+   "label": "1:23"
+  },
+  {
+   "start": 93.835,
+   "dur": 8.503,
+   "text": "The problem is that they are focused on just doing something as opposed to getting better at something.",
+   "label": "1:33"
+  },
+  {
+   "start": 102.338,
+   "dur": 7.024,
+   "text": "Let me give you a personal example. I would like to cycle from Waterloo to Niagara Falls...",
+   "label": "1:42"
+  },
+  {
+   "start": 109.362,
+   "dur": 8.502,
+   "text": "155 km! I, of course, need to train to be able to cover that distance in one day.",
+   "label": "1:49"
+  },
+  {
+   "start": 117.864,
+   "dur": 8.444,
+   "text": "If I was to just leisurely ride my bike 50 km every day, not only would that get boring quickly,",
+   "label": "1:57"
+  },
+  {
+   "start": 126.308,
+   "dur": 10.089,
+   "text": "but I would never build up the strength I will need. Instead, every day that I ride, I set a goal to challenge myself.",
+   "label": "2:06"
+  },
+  {
+   "start": 136.397,
+   "dur": 10.238,
+   "text": "Some days, I try to beat my previous best time for a given distance. Other days, I try to ride further than I've ever ridden before.",
+   "label": "2:16"
+  },
+  {
+   "start": 146.635,
+   "dur": 5.773,
+   "text": "Such goals force me to work hard and makes easier for me to stay motivated.",
+   "label": "2:26"
+  },
+  {
+   "start": 152.408,
+   "dur": 7.879,
+   "text": "So, when you are preparing to practice, set a specific goal about what you want to accomplish.",
+   "label": "2:32"
+  },
+  {
+   "start": 160.287,
+   "dur": 12.66,
+   "text": "For example, if your focus is on improving your memory of some facts, you can set a goal of beating your record of the percent that you got correct or how fast you went through them.",
+   "label": "2:40"
+  },
+  {
+   "start": 172.947,
+   "dur": 6.032,
+   "text": "Or, you can set a goal about learning a specific concept or procedure.",
+   "label": "2:52"
+  },
+  {
+   "start": 178.979,
+   "dur": 9.653,
+   "text": "When you know what you want to accomplish, you will be able to focus much more on the task and it will be much easier to stay motivated.",
+   "label": "2:58"
+  },
+  {
+   "start": 188.632,
+   "dur": 11.624,
+   "text": "It is important to remember that you do not have to achieve your goal every session. I know that I won't set a new best time every ride.",
+   "label": "3:08"
+  },
+  {
+   "start": 200.256,
+   "dur": 5.993,
+   "text": "Similarly, you do not have to learn that new concept in a single session.",
+   "label": "3:20"
+  },
+  {
+   "start": 206.249,
+   "dur": 5.345,
+   "text": "The point is to challenge yourself and work hard towards your goal.",
+   "label": "3:26"
+  },
+  {
+   "start": 211.594,
+   "dur": 6.288,
+   "text": "If you don't get there in this session, then you continue from where you left off in your next session.",
+   "label": "3:31"
+  },
+  {
+   "start": 217.882,
+   "dur": 5.417,
+   "text": "Mistake # 2. Focusing too much on answers.",
+   "label": "3:37"
+  },
+  {
+   "start": 223.299,
+   "dur": 11.461,
+   "text": "Too often when practising, students focus only on getting correct answers and do not focus enough on learning WHY that is the correct answer.",
+   "label": "3:43"
+  },
+  {
+   "start": 234.76,
+   "dur": 9.436,
+   "text": "I see students who do a practice problem by first looking at a similar example in the textbook and then just mimicking the solution.",
+   "label": "3:54"
+  },
+  {
+   "start": 244.196,
+   "dur": 8.534,
+   "text": "Or, the related case, where if they cannot solve the problem within a few minutes, then they just look up the solution.",
+   "label": "4:04"
+  },
+  {
+   "start": 252.73,
+   "dur": 2.4,
+   "text": "We call this parroting.",
+   "label": "4:12"
+  },
+  {
+   "start": 255.13,
+   "dur": 7.912,
+   "text": "That is, just like a parrot, they are repeating back the information without fully understanding it.",
+   "label": "4:15"
+  },
+  {
+   "start": 263.042,
+   "dur": 7.878,
+   "text": "The real danger here is that it feels like you are learning because you keep getting correct answers.",
+   "label": "4:23"
+  },
+  {
+   "start": 270.92,
+   "dur": 12.63,
+   "text": "However, you need to keep in mind that if you always need help to solve the problem during practice, then you cannot expect to solve it without help on a test.",
+   "label": "4:30"
+  },
+  {
+   "start": 283.55,
+   "dur": 11.641,
+   "text": "So, especially when you are first learning how to solve a type of problem, really focus on understanding the steps and the thought process for solving.",
+   "label": "4:43"
+  },
+  {
+   "start": 295.191,
+   "dur": 8.198,
+   "text": "Writing down an algorithm in your own words, or using a flow chart, will help you remember how to solve the problem.",
+   "label": "4:55"
+  },
+  {
+   "start": 303.389,
+   "dur": 8.057,
+   "text": "When practising, when you do get really stuck, only get help with the particular part that you are stuck on.",
+   "label": "5:03"
+  },
+  {
+   "start": 311.446,
+   "dur": 11.081,
+   "text": "After you learn it, before continuing, take some time to ensure that understand it and think about how you will remember it.",
+   "label": "5:11"
+  },
+  {
+   "start": 322.527,
+   "dur": 7.788,
+   "text": "For example, when learning to play a song on an instrument, one doesn't just start from the beginning whenever they make a mistake.",
+   "label": "5:22"
+  },
+  {
+   "start": 330.315,
+   "dur": 9.179,
+   "text": "No, they figure out the parts of the song they have trouble with and focus on learning those. Finally, mistake #3.",
+   "label": "5:30"
+  },
+  {
+   "start": 339.494,
+   "dur": 4.368,
+   "text": "doing many of the same kind of problem all in a row.",
+   "label": "5:39"
+  },
+  {
+   "start": 343.862,
+   "dur": 8.918,
+   "text": "Not only is doing many of the same kind of problem in a row mind numbing, but, again, it is difficult to distinguish",
+   "label": "5:43"
+  },
+  {
+   "start": 352.78,
+   "dur": 8.682,
+   "text": "between you actually knowing how to solve the problem or whether you are mimicking the solution from the previous one.",
+   "label": "5:52"
+  },
+  {
+   "start": 361.462,
+   "dur": 12.424,
+   "text": "As a simple example, if you repeat something to yourself ten times in a row, then you are probably not going to even remember it for an hour if you don't think about it again.",
+   "label": "6:01"
+  },
+  {
+   "start": 373.886,
+   "dur": 8.261,
+   "text": "But, if you repeat it once a day for 10 days in a row, yes, you might have to review it the first couple of days",
+   "label": "6:13"
+  },
+  {
+   "start": 382.147,
+   "dur": 8.436,
+   "text": "to remember all of it, but after that you won't forget it. So, what should you do instead?",
+   "label": "6:22"
+  },
+  {
+   "start": 390.583,
+   "dur": 7.58,
+   "text": "Mix several types of problems together. Optimally, these different types of problems should be related.",
+   "label": "6:30"
+  },
+  {
+   "start": 398.163,
+   "dur": 12.015,
+   "text": "This method, called interleaving, not only makes practice a lot more interesting, but it helps your brain learn to distinguish between the different kinds of problems.",
+   "label": "6:38"
+  },
+  {
+   "start": 410.178,
+   "dur": 7.498,
+   "text": "For example, say a medical student was learning to diagnose three conditions with similar symptoms.",
+   "label": "6:50"
+  },
+  {
+   "start": 417.676,
+   "dur": 9.3,
+   "text": "Rather than looking at three examples of the first condition, then three examples of the second condition, etc, they would mix up the order.",
+   "label": "6:57"
+  },
+  {
+   "start": 426.976,
+   "dur": 9.495,
+   "text": "This way, they are not only learning how to diagnose the conditions, they are also forcing their brain to learn how to distinguish between them.",
+   "label": "7:06"
+  },
+  {
+   "start": 436.471,
+   "dur": 6.766,
+   "text": "Of course, it is also important that you spread out the practice over many different days.",
+   "label": "7:16"
+  },
+  {
+   "start": 443.237,
+   "dur": 11.343,
+   "text": "In summary, you can `drill to skill’ rather than ‘drill and kill’ by 1. Setting specific learning goals.",
+   "label": "7:23"
+  },
+  {
+   "start": 454.58,
+   "dur": 8.666,
+   "text": "2. By focusing on trying to achieve those goals rather than just producing correct answers.",
+   "label": "7:34"
+  },
+  {
+   "start": 463.246,
+   "dur": 3.963,
+   "text": "And, 3., by interleaving the problems.",
+   "label": "7:43"
+  },
+  {
+   "start": 467.209,
+   "dur": 6.427,
+   "text": "Give these a try and I’m sure that you will find that your practice more interesting and more effective.",
+   "label": "7:47"
+  },
+  {
+   "start": 473.636,
+   "dur": null,
+   "text": "To 'Learn More' see these other informative videos. Thanks for watching!",
+   "label": "7:53"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-24T16:05:48+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-24T11:05:48",
+  "lines": {
+   "7": [
+    [
+     "What I am saying is that you need",
+     null
+    ],
+    [
+     "to",
+     ""
+    ],
+    [
+     "try to make sure that your practice IS increasing your skill.",
+     null
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 38.0,
+  "usd": 0.0054,
+  "version": 3,
+  "flagged": [
+   [
+    "1:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:43",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:12",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

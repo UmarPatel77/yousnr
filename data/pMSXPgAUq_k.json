@@ -1,0 +1,1449 @@
+{
+ "id": "pMSXPgAUq_k",
+ "title": "Chunking 101: The Invisible Bottleneck Killing Enterprise AI Projects",
+ "channel": "AI News & Strategy Daily | Nate B Jones",
+ "published": "20250731",
+ "description": "My site: https://natebjones.com\nMy substack: https://natesnewsletter.substack.com/\n\nTakeaways\n 1. Chunking Failures Cost Money: A fintech chatbot mis-answered an indemnification clause because the contract sentence was split across chunks—proof that bad chunking, not model “intelligence,” drives expensive errors.\n 2. Five Principles for Success: (a) Maintain context coherence, (b) tune boundaries / size / overlap together, (c) let data type dictate the split strategy, (d) aim for Goldilocks-sized chunks, and (e) always include overlap as insurance.\n 3. Chunking Beats Bigger Models: Upgrading to GPT-5 won’t fix retrieval problems; correctly chunked data will.\n 4. Cost & Accuracy Lever: Right-sized chunks cut token loads and double-digit hosting bills while slashing hallucinations.\n 5. RAG vs. Agentic Search: RAG with good chunking delivers fast, predictable, low-cost answers; agentic search is 10× slower and pricier but useful for messy, multi-step reasoning.\n 6. Data Architecture Reality Check: Complex tables, spreadsheets, and tangled code bases force teams to confront their underlying data mess—sometimes demanding refactors before AI can shine.\n 7. Overlap Is Underrated: Small, purposeful overlap between chunks prevents meaning breaks and is critical for high-stakes domains like legal, finance, and code.\n\nQuotes\n“Chunking is one of your first lines of defense against models hallucinating.”\n“Bad chunking poisons everything downstream, whether that’s rag performance or prompt engineering or model upgrades or even a Gentic search.”\n“You either have accurate retrieval and low hallucinations at an economical price, or you pay a lot for agentic search that’s gonna be a lot slower.”\n\nSummary\nI explain why chunking—the way we split documents before embedding—controls AI accuracy and cost. Using a fintech NDA fiasco, I show that splitting a sentence mid-clause led to a wrong indemnification answer and thousands in cleanup. Bigger models can’t rescue bad context; only principled chunking can. I lay out five rules—coherence, boundaries / size / overlap, data-aware strategies, Goldilocks sizing, and deliberate overlap—and contrast speedy, cheap RAG with slower, pricier agentic search. Ultimately, fixing chunking demands grappling with messy contracts, spreadsheets, and code, but it unlocks reliable, low-hallucination AI at scale.\n\nKeywords\nchunking, RAG, retrieval-augmented generation, agentic search, context coherence, embeddings, hallucinations, FinTech, legal contracts, data architecture, vector database, token cost, overlap strategy, AI chatbot, spreadsheet semantics",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Introduction to chunking"
+  },
+  {
+   "start": 63,
+   "title": "Chapter 2: The impact of bad chunking"
+  },
+  {
+   "start": 126,
+   "title": "Chapter 3: Rag and chunking fundamentals"
+  },
+  {
+   "start": 217,
+   "title": "Chapter 4: Agentic search vs RAG"
+  },
+  {
+   "start": 331,
+   "title": "Chapter 5: When to use RAG or Agents"
+  },
+  {
+   "start": 420,
+   "title": "Chapter 6: Principles 1 & 2: Coherence"
+  },
+  {
+   "start": 523,
+   "title": "Chapter 7: Principle 3: Data type strategy"
+  },
+  {
+   "start": 634,
+   "title": "Chapter 8: Chunking source code"
+  },
+  {
+   "start": 758,
+   "title": "Chapter 9: Financial data and Excel"
+  },
+  {
+   "start": 898,
+   "title": "Chapter 10: Principle 4: Goldilocks size"
+  },
+  {
+   "start": 979,
+   "title": "Chapter 11: Principle 5: Using overlap"
+  },
+  {
+   "start": 1060,
+   "title": "Chapter 12: Conclusion and best practices"
+  }
+ ],
+ "duration": 1296,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/pMSXPgAUq_k/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjw96vEBg==|48#27#100#10#10#0#default#rs$AOn4CLA6ZAR2OKdUPswhYTfvGtC_K72VPQ|80#45#131#10#10#10000#M$M#rs$AOn4CLCf7HSuLIik-n32v_Exuwh2livtKg|160#90#131#5#5#10000#M$M#rs$AOn4CLByw-ilIeIPzJlLYfTifbjOxPDeQg|320#180#131#3#3#10000#M$M#rs$AOn4CLBUjJOvP9rah2w_pEw5i5jRkZyawg",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 8.16,
+   "text": "I want to tell you the story of a fintech company that almost lost a major deal because they handled chunking badly. You might think, what is",
+   "label": "0:00"
+  },
+  {
+   "start": 8.24,
+   "dur": 8.32,
+   "text": "chunking? Chunking is the foundation of so much efficient context engineering and data work with AI. It sounds boring.",
+   "label": "0:08"
+  },
+  {
+   "start": 16.56,
+   "dur": 7.68,
+   "text": "I know it sounds boring, but we are going to go through it together. I'm going to lay out the key principles of chunking and embedding and I'm going to",
+   "label": "0:16"
+  },
+  {
+   "start": 24.24,
+   "dur": 8.72,
+   "text": "explain why they matter. This is the number one question I get as soon as people understand that they need to put",
+   "label": "0:24"
+  },
+  {
+   "start": 32.96,
+   "dur": 7.439,
+   "text": "their data into a position where they make it ready for the AI. They're like, \"Okay, so I need something. Oh, it's probably a rag, a retrieval augmented",
+   "label": "0:32"
+  },
+  {
+   "start": 40.399,
+   "dur": 6.64,
+   "text": "generation system. Well, now what?\" And this is where chunking appears. Now what is chunking? And if you can't cut your",
+   "label": "0:40"
+  },
+  {
+   "start": 47.039,
+   "dur": 5.36,
+   "text": "text into the appropriate sized chunks, you're going to get into huge trouble.",
+   "label": "0:47"
+  },
+  {
+   "start": 52.399,
+   "dur": 10.721,
+   "text": "And we're going to get into a lot of specifics on this. Buckle in. Get excited. Grab some coffee. Okay, so this fintech company, their AI chatbot was asked about indemnification for an NDA.",
+   "label": "0:52"
+  },
+  {
+   "start": 63.12,
+   "dur": 7.679,
+   "text": "The contract said party A indemnifies party B in one chunk and accept as provided in section whatever in the next",
+   "label": "1:03"
+  },
+  {
+   "start": 70.799,
+   "dur": 6.96,
+   "text": "chunk. It broke in the middle of the sentence because they were using every so many token chunking. So the AI retrieved only the first chunk and",
+   "label": "1:10"
+  },
+  {
+   "start": 77.759,
+   "dur": 7.68,
+   "text": "confidently said party A fully indemnifies party B. That's the wrong answer and it took a lot of billable hours to clean up. Here's the thing.",
+   "label": "1:17"
+  },
+  {
+   "start": 85.439,
+   "dur": 8.561,
+   "text": "That was not a model intelligence problem. I've seen that happen over and over again. You get an inaccurate response and people assume this will get",
+   "label": "1:25"
+  },
+  {
+   "start": 94.0,
+   "dur": 7.28,
+   "text": "fixed when chat GPT5 comes out. It won't because it's a problem of context engineering. You're not chunking your",
+   "label": "1:34"
+  },
+  {
+   "start": 101.28,
+   "dur": 8.799,
+   "text": "data right and it matters. I've consulted with a lot of companies implementing rack and this is the top question. It's not which embedding",
+   "label": "1:41"
+  },
+  {
+   "start": 110.079,
+   "dur": 9.201,
+   "text": "model. It's it's how should we chunk our data. That's what matters. It's not how do we prevent hallucinations. That is actually also a question of chunking.",
+   "label": "1:50"
+  },
+  {
+   "start": 119.28,
+   "dur": 7.36,
+   "text": "People just don't know how to ask it. So if chunking is the foundation that everything builds on, how do you think about it in the context of your overall",
+   "label": "1:59"
+  },
+  {
+   "start": 126.64,
+   "dur": 8.72,
+   "text": "pipeline? First, let's understand how rag and let's understand how retrieval load generation and how AI works together with chunking to get you",
+   "label": "2:06"
+  },
+  {
+   "start": 135.36,
+   "dur": 7.84,
+   "text": "answers very briefly. So when someone asks a question of AI, you are going to get three to five chunks back and that",
+   "label": "2:15"
+  },
+  {
+   "start": 143.2,
+   "dur": 9.6,
+   "text": "is what the system is going to depend on to formulate an answer. And those chunks are going to be retrieved by their semantic fit to the query. And so if the",
+   "label": "2:23"
+  },
+  {
+   "start": 152.8,
+   "dur": 8.0,
+   "text": "true answer got split across multiple chunks and part of it is missing from that three to five chunk set like I described, you're not going to get the",
+   "label": "2:32"
+  },
+  {
+   "start": 160.8,
+   "dur": 8.719,
+   "text": "right answer. It doesn't matter how smart the model is. Chunking also directly impacts your costs. Bad chunking means retrieving more chunks",
+   "label": "2:40"
+  },
+  {
+   "start": 169.519,
+   "dur": 7.521,
+   "text": "than you need to to get the information you need. Pulling more chunks means pulling more tokens, loading more into the context window, which could",
+   "label": "2:49"
+  },
+  {
+   "start": 177.04,
+   "dur": 7.6,
+   "text": "overwhelm the system and ironically produce less accurate responses because it has so much meaningless context in there.",
+   "label": "2:57"
+  },
+  {
+   "start": 184.64,
+   "dur": 10.72,
+   "text": "Companies can reduce their bills to major model makers significantly, like double-digit percentages, by getting chunking right. And again, I'm just going to say this one more time.",
+   "label": "3:04"
+  },
+  {
+   "start": 195.36,
+   "dur": 6.08,
+   "text": "Chunking is one of your first lines of defense against models hallucinating.",
+   "label": "3:15"
+  },
+  {
+   "start": 201.44,
+   "dur": 8.799,
+   "text": "You think models hallucinate because the model itself is bad. What you don't realize is that what else is the model going to do when you give it bad chunks",
+   "label": "3:21"
+  },
+  {
+   "start": 210.239,
+   "dur": 7.041,
+   "text": "with incomplete information. The AI fills in the gaps. That's where the hallucinations come from. And that's really on you for not chunking well.",
+   "label": "3:30"
+  },
+  {
+   "start": 217.28,
+   "dur": 8.16,
+   "text": "Now, some of you are going to raise your hands at this point and you're going to say, \"Nate, I've heard about this thing called Agentic Search. It uses AI",
+   "label": "3:37"
+  },
+  {
+   "start": 225.44,
+   "dur": 9.04,
+   "text": "agents, so it must be cool. Why would we chunk it all?\" Well, that's a fair question. Aentic Search is a different technology. An AI agent can iteratively",
+   "label": "3:45"
+  },
+  {
+   "start": 234.48,
+   "dur": 8.56,
+   "text": "search and then read and then reason and then search again. And it seems like it could sidestep chunking all the way. Certain certain use cases, that's true.",
+   "label": "3:54"
+  },
+  {
+   "start": 243.04,
+   "dur": 8.559,
+   "text": "If you have a complex use case, you're reasoning across multiple types of data at the same time. Agentic search can be really, really effective. It's great for",
+   "label": "4:03"
+  },
+  {
+   "start": 251.599,
+   "dur": 9.281,
+   "text": "exploratory queries. It's great for answering complex challenges like what is the total impact of our Q3 marketing campaign across all channels, right?",
+   "label": "4:11"
+  },
+  {
+   "start": 260.88,
+   "dur": 7.84,
+   "text": "Like that kind of a query where you're going to have to go and look at multiple tables, you're going to have to reason, you're going to have to sum, etc. Do some math, come back with an answer.",
+   "label": "4:20"
+  },
+  {
+   "start": 268.72,
+   "dur": 7.84,
+   "text": "There's a lot in that one sentence. Rag is more foundational and chunking is more foundational. Rag is good at",
+   "label": "4:28"
+  },
+  {
+   "start": 276.56,
+   "dur": 10.32,
+   "text": "solving the problem of fast economic retrieval and chunking is how you get that retrieval to be accurate. Chunking is it's like eating your vegetables.",
+   "label": "4:36"
+  },
+  {
+   "start": 286.88,
+   "dur": 7.68,
+   "text": "People don't think of it as a super amazing technology that's sexy, but that doesn't matter. You either have accurate",
+   "label": "4:46"
+  },
+  {
+   "start": 294.56,
+   "dur": 7.12,
+   "text": "retrieval and low hallucinations at an economical price or you pay a lot for a gentic search that's going to be a lot",
+   "label": "4:54"
+  },
+  {
+   "start": 301.68,
+   "dur": 7.2,
+   "text": "slower. And those are both step change differences. A gentic search can be 10 or more times slower than a good rag",
+   "label": "5:01"
+  },
+  {
+   "start": 308.88,
+   "dur": 7.28,
+   "text": "retrieval. And it can be 10 or more times more expensive. Do you really want to 10x your expenses just to use aentic",
+   "label": "5:08"
+  },
+  {
+   "start": 316.16,
+   "dur": 6.8,
+   "text": "search and sidestep the hard conversations around embeddings and chunking? most businesses don't when they actually sit down and pencil out",
+   "label": "5:16"
+  },
+  {
+   "start": 322.96,
+   "dur": 8.72,
+   "text": "the math. So the so this is where rag wins. Rag wins when you need consistent responses and you need them fast and they need to be economical and the",
+   "label": "5:22"
+  },
+  {
+   "start": 331.68,
+   "dur": 8.64,
+   "text": "questions relatively cleanly map to specific information. You can retrieve the answers when the cost per query matters at scale. When you need",
+   "label": "5:31"
+  },
+  {
+   "start": 340.32,
+   "dur": 8.24,
+   "text": "predictable behavior when queries are often semantic meaning related lookups those are all cases where good chunking strategy wins and we will go through",
+   "label": "5:40"
+  },
+  {
+   "start": 348.56,
+   "dur": 8.56,
+   "text": "some use cases. There's a lot of them that you can dig into. On the other hand, I will I I recommend a gentic search to some companies. It matters and",
+   "label": "5:48"
+  },
+  {
+   "start": 357.12,
+   "dur": 8.0,
+   "text": "it makes a difference when you're using multi-step reasoning with a query. It matters when information is scattered across a whole lot of documents. So, retrieving the chunks would be very",
+   "label": "5:57"
+  },
+  {
+   "start": 365.12,
+   "dur": 7.359,
+   "text": "difficult. It matters when you need to follow references and you need to follow links. It matters when the path to the answer is really unknown. Agentic search",
+   "label": "6:05"
+  },
+  {
+   "start": 372.479,
+   "dur": 5.121,
+   "text": "can be really helpful. So, the point is agentic searching is helpful is useful.",
+   "label": "6:12"
+  },
+  {
+   "start": 377.6,
+   "dur": 7.68,
+   "text": "But interestingly enough, if you've been watching this far, you'll realize that agentic systems also rely on good",
+   "label": "6:17"
+  },
+  {
+   "start": 385.28,
+   "dur": 4.479,
+   "text": "chunking because they are also involved in picking out semantic information.",
+   "label": "6:25"
+  },
+  {
+   "start": 389.759,
+   "dur": 8.0,
+   "text": "What I said information is scattered across many documents. That gets easier with chunking. Following references and links, it would sure help if the references and links were in the same",
+   "label": "6:29"
+  },
+  {
+   "start": 397.759,
+   "dur": 7.041,
+   "text": "semantic unit of meaning as the original context. Multi-step reasoning is easier when you have clearly labeled chunks",
+   "label": "6:37"
+  },
+  {
+   "start": 404.8,
+   "dur": 7.119,
+   "text": "that actually work as individual units of content. All of this stuff, this boring chunking stuff, turns out to add",
+   "label": "6:44"
+  },
+  {
+   "start": 411.919,
+   "dur": 8.161,
+   "text": "value not just to cheap, efficient rag, but also to a gentic search. So, let's get into chunking a little bit and we'll talk about the five principles of",
+   "label": "6:51"
+  },
+  {
+   "start": 420.08,
+   "dur": 8.08,
+   "text": "effective chunking. When you build a retrieval augmented generation system, you're not just feeding the whole document into AI and saying, \"God bless",
+   "label": "7:00"
+  },
+  {
+   "start": 428.16,
+   "dur": 7.759,
+   "text": "right off you go.\" You have to break it into pieces into chunks that get stored in a vector database. So your AI is",
+   "label": "7:08"
+  },
+  {
+   "start": 435.919,
+   "dur": 7.12,
+   "text": "taking an open book exam, right? And someone has to tear that book page by page into little chunks. And if you tear",
+   "label": "7:15"
+  },
+  {
+   "start": 443.039,
+   "dur": 6.88,
+   "text": "it wrong, your AI is reading half the sentence. That's what you need to have in your head as a picture. You're giving the AI a book, but you're giving it in",
+   "label": "7:23"
+  },
+  {
+   "start": 449.919,
+   "dur": 7.361,
+   "text": "pieces. And you have to have it retrieve the right piece to get the answer. So bad chunking is responsible for a huge",
+   "label": "7:29"
+  },
+  {
+   "start": 457.28,
+   "dur": 8.0,
+   "text": "amount of rag failures and realistic production pipelines and it can take weeks or months. I've had teams spend months working on figuring out chunking",
+   "label": "7:37"
+  },
+  {
+   "start": 465.28,
+   "dur": 8.08,
+   "text": "strategies so that they get all of the meaning in the query and they end up iterating and iterating iterating to get there. I would like to make that easy",
+   "label": "7:45"
+  },
+  {
+   "start": 473.36,
+   "dur": 10.88,
+   "text": "for you. I would like to make you more of an expert on chunking than I was when I got started. So, let me lay out the five principles of effective chunking that I've seen work over and over again.",
+   "label": "7:53"
+  },
+  {
+   "start": 484.24,
+   "dur": 7.44,
+   "text": "Number one, context coherence. You are doing context engineering when you chunk. Never split, meaning your AI can",
+   "label": "8:04"
+  },
+  {
+   "start": 491.68,
+   "dur": 8.16,
+   "text": "only work with what's in the chunk that it retrieves. If you split the defendant shall pay damages into one chunk and unless gross negligence is proven into",
+   "label": "8:11"
+  },
+  {
+   "start": 499.84,
+   "dur": 7.919,
+   "text": "another chunk, you've created a hallucination waiting to happen. Respect natural boundaries. For contracts, that would be sections and subsections. If",
+   "label": "8:19"
+  },
+  {
+   "start": 507.759,
+   "dur": 10.321,
+   "text": "it's code, it might be functions and classes. I'm going to talk a little bit more about code. Code is an interesting case. For conversations, it's usually speaker turns. It might be time windows.",
+   "label": "8:27"
+  },
+  {
+   "start": 518.08,
+   "dur": 5.199,
+   "text": "Every data type has semantic boundaries. Take the time to find them and use them.",
+   "label": "8:38"
+  },
+  {
+   "start": 523.279,
+   "dur": 8.56,
+   "text": "Principle number two, there are three levers that you can control in chunking and know how to use them. Boundaries, size, and overlap. Boundaries are where",
+   "label": "8:43"
+  },
+  {
+   "start": 531.839,
+   "dur": 8.641,
+   "text": "you cut, maybe by sentence, by paragraph, by section, whatever makes semantic sense. Size is how big each chunk gets. It's not an arbitrary token",
+   "label": "8:51"
+  },
+  {
+   "start": 540.48,
+   "dur": 8.56,
+   "text": "count. It should be a complete unit of meaning. And overlap is an insurance policy. It is often the case that you are 10, 15, 20% overlapped on your",
+   "label": "9:00"
+  },
+  {
+   "start": 549.04,
+   "dur": 7.52,
+   "text": "chunks because you don't want to have breaks in your chunks that give you the risks I've described with AI",
+   "label": "9:09"
+  },
+  {
+   "start": 556.56,
+   "dur": 7.52,
+   "text": "hallucinating contracts. Most people only think about size. They'll set it at whatever thousand tokens and call it good. You don't want to live in that",
+   "label": "9:16"
+  },
+  {
+   "start": 564.08,
+   "dur": 8.24,
+   "text": "world because then you're just ripping the pages off and it doesn't matter in this book that we're imagining AI reading and AI is going to be really confused reading the book because it's",
+   "label": "9:24"
+  },
+  {
+   "start": 572.32,
+   "dur": 7.519,
+   "text": "ripped in weird places. It's not ripped at the chapter breaks or the section breaks. Okay, so know your levers. No boundaries, no size, no overlap. Use",
+   "label": "9:32"
+  },
+  {
+   "start": 579.839,
+   "dur": 7.281,
+   "text": "them all and use them in a way that respects principle number one, context coherence. Third principle, data type is",
+   "label": "9:39"
+  },
+  {
+   "start": 587.12,
+   "dur": 7.44,
+   "text": "going to dictate your strategy. This is where we'll get back into the code piece a little bit. A legal contract chunks differently than source code, which",
+   "label": "9:47"
+  },
+  {
+   "start": 594.56,
+   "dur": 8.16,
+   "text": "everyone would envision is true, but so few people think about it that way. You can split on section markers in a legal contract, and that's typically labeled",
+   "label": "9:54"
+  },
+  {
+   "start": 602.72,
+   "dur": 8.239,
+   "text": "really cleanly. You want to be in a place where you include the full hierarchy of contracts in metadata so that it's easy to read and understand.",
+   "label": "10:02"
+  },
+  {
+   "start": 610.959,
+   "dur": 2.481,
+   "text": "Financial tables, this can get complex.",
+   "label": "10:10"
+  },
+  {
+   "start": 613.44,
+   "dur": 3.68,
+   "text": "Tables tend to have orthogonal relationships. Rows relate to columns.",
+   "label": "10:13"
+  },
+  {
+   "start": 617.12,
+   "dur": 8.24,
+   "text": "Cells reference other cells. Formulas depend on ranges. A simple rowbyrow chunk does not work. So, I'm going to get in in a second and explain to you an",
+   "label": "10:17"
+  },
+  {
+   "start": 625.36,
+   "dur": 8.8,
+   "text": "approach that can help a bit with financial tables. And then we'll get into sort of where to use that versus maybe where to use a gentic search. And then let's talk about source code too.",
+   "label": "10:25"
+  },
+  {
+   "start": 634.16,
+   "dur": 8.96,
+   "text": "To me, that is the biggest elephant in the room. Do you use real code and look at all the dependencies and try and build a semantically meaningful rag",
+   "label": "10:34"
+  },
+  {
+   "start": 643.12,
+   "dur": 7.52,
+   "text": "system with good chunking? How do you do it? So in reality, if you have really clean code, which most people don't, and your functions are pure and",
+   "label": "10:43"
+  },
+  {
+   "start": 650.64,
+   "dur": 8.0,
+   "text": "self-contained, it is possible to have very useful semantic chunking with source code that enables you to retrieve bits of code and actually operate",
+   "label": "10:50"
+  },
+  {
+   "start": 658.64,
+   "dur": 7.36,
+   "text": "against them. Often times you need to be in a place where you are retrieving information across a really messy",
+   "label": "10:58"
+  },
+  {
+   "start": 666.0,
+   "dur": 9.92,
+   "text": "dependency tree. So your function might call three other functions. It references class variables that are not local, uses imported modules, whatever it may be. Your code has side effects.",
+   "label": "11:06"
+  },
+  {
+   "start": 675.92,
+   "dur": 8.479,
+   "text": "Everybody's does. So the best way to think about it is if you were going to find use and value out of chunking code,",
+   "label": "11:15"
+  },
+  {
+   "start": 684.399,
+   "dur": 8.241,
+   "text": "take the time to build dependency graphs. Take to the time to include all called functions in your metadata.",
+   "label": "11:24"
+  },
+  {
+   "start": 692.64,
+   "dur": 9.199,
+   "text": "Consider something like neighborhood chunking where you include the function plus everything that it's going to call in one chunk. And if the code is really",
+   "label": "11:32"
+  },
+  {
+   "start": 701.839,
+   "dur": 8.081,
+   "text": "highly coupled together, you might need to chunk like an entire class or an entire module of code together. The best strategy if you really want clean,",
+   "label": "11:41"
+  },
+  {
+   "start": 709.92,
+   "dur": 7.359,
+   "text": "semantically meaningful code is sometimes to refactor it. And by the way, AI is good at that. That's a separate conversation, but AI can be quite good at that. Bad code",
+   "label": "11:49"
+  },
+  {
+   "start": 717.279,
+   "dur": 7.521,
+   "text": "architecture leads to very a huge amount of difficulty with chunks. And that by the way, that is why a lot of",
+   "label": "11:57"
+  },
+  {
+   "start": 724.8,
+   "dur": 8.719,
+   "text": "organizations that are trying to figure out how to get their code into AI are employing Agentic Search. Agentic Search enables them to not have to immediately",
+   "label": "12:04"
+  },
+  {
+   "start": 733.519,
+   "dur": 7.601,
+   "text": "refactor their bad code and instead they're going to burn tokens and have an Agentic Search reason across a large and",
+   "label": "12:13"
+  },
+  {
+   "start": 741.12,
+   "dur": 8.64,
+   "text": "messy codebase. Is it perfect? No. Is it expensive? Yes. Is it something that may be a way for them to go forward because they know that chunking is going to be",
+   "label": "12:21"
+  },
+  {
+   "start": 749.76,
+   "dur": 8.4,
+   "text": "hard here? Also, yes. Now, let's dive a little bit more into Excel. I think this deserves its own section because I see a lot of disasters here. Excel data isn't",
+   "label": "12:29"
+  },
+  {
+   "start": 758.16,
+   "dur": 7.679,
+   "text": "just rows and columns. You're basically preserving a web of relationships. So, the marketing dashboard might have a time series that runs horizontally and",
+   "label": "12:38"
+  },
+  {
+   "start": 765.839,
+   "dur": 8.481,
+   "text": "categories that run vertically and formulas that reference various ranges, etc. You can't chunk it rowby row and expect it to work. So, here's a few ways",
+   "label": "12:45"
+  },
+  {
+   "start": 774.32,
+   "dur": 3.759,
+   "text": "that people approach this. One, again, you can go back to aentic search.",
+   "label": "12:54"
+  },
+  {
+   "start": 778.079,
+   "dur": 7.041,
+   "text": "Sometimes that happens. Or if you really want to get useful semantic meaning, think about the natural semantic chunks.",
+   "label": "12:58"
+  },
+  {
+   "start": 785.12,
+   "dur": 8.719,
+   "text": "And so you could take a particular time window and chunk that and include all categories like Q3 2024, chunk that. Uh for formula heavy sheets, you may want",
+   "label": "13:05"
+  },
+  {
+   "start": 793.839,
+   "dur": 9.761,
+   "text": "to trace dependencies, build a map, and chunk calculable units together. Like if cells A1 to A10 feed to a summary in B15, they would all be the same chunk.",
+   "label": "13:13"
+  },
+  {
+   "start": 803.6,
+   "dur": 7.359,
+   "text": "This also takes work. Again, the AI is norming us and pushing us toward cleaner code and cleaner spreadsheets here. And",
+   "label": "13:23"
+  },
+  {
+   "start": 810.959,
+   "dur": 8.161,
+   "text": "that is absolutely going to be a trend in the workplace. If you're using pivot tables, if you're using summaries, you want to duplicate the summary in each",
+   "label": "13:30"
+  },
+  {
+   "start": 819.12,
+   "dur": 7.279,
+   "text": "chunk or create a very clear hierarchy so that detailed chunks can reference a summary chunk. You want to be again",
+   "label": "13:39"
+  },
+  {
+   "start": 826.399,
+   "dur": 8.801,
+   "text": "clear about what each thing does. And sometimes it is possible if you really want the semantic meaning that you will need to extract and convert the pivot",
+   "label": "13:46"
+  },
+  {
+   "start": 835.2,
+   "dur": 8.639,
+   "text": "table or whatever the Excel sheet is into natural language. I don't see that happen very often. If it gets that bad, most people go back to aentic search",
+   "label": "13:55"
+  },
+  {
+   "start": 843.839,
+   "dur": 6.481,
+   "text": "because at least it works with the messy data a little bit. Even so, if you are dealing with a situation where you have",
+   "label": "14:03"
+  },
+  {
+   "start": 850.32,
+   "dur": 7.04,
+   "text": "a lot of complex financial data, I would recommend that you look at the semantic",
+   "label": "14:10"
+  },
+  {
+   "start": 857.36,
+   "dur": 7.2,
+   "text": "borders and meaning of your financial data because as we discussed at the top, a gentic search isn't a silver bullet.",
+   "label": "14:17"
+  },
+  {
+   "start": 864.56,
+   "dur": 8.959,
+   "text": "It still needs good chunking strategies if you have them to retrieve stuff effectively. In a sense, one of the things I want you to take away here is there's no such thing as a free lunch.",
+   "label": "14:24"
+  },
+  {
+   "start": 873.519,
+   "dur": 7.68,
+   "text": "There is no way to easily and intuitively get away with not chunking well and agentic search is not a get out",
+   "label": "14:33"
+  },
+  {
+   "start": 881.199,
+   "dur": 8.64,
+   "text": "of jail free card on that one. You have to wrestle with the challenge of your own messy data and AI forces you to confront it if you want the benefits of",
+   "label": "14:41"
+  },
+  {
+   "start": 889.839,
+   "dur": 8.881,
+   "text": "reasoning with machine intelligence across your data sets. Let's go to the fourth principle. You want to size for Goldilocks outcomes. If your chunks are",
+   "label": "14:49"
+  },
+  {
+   "start": 898.72,
+   "dur": 7.679,
+   "text": "too small and your chunks lack context, your AI at best will say, \"I don't know a lot.\" If they're too big, you're wasting a lot of tokens. Your answers",
+   "label": "14:58"
+  },
+  {
+   "start": 906.399,
+   "dur": 8.321,
+   "text": "will be really unfocused and you're paying more. So, you want to think about the sweet spot that reflects both the semantic meaning in the data and the",
+   "label": "15:06"
+  },
+  {
+   "start": 914.72,
+   "dur": 8.64,
+   "text": "natural language answer you want. And so, maybe for legal clauses that ends up being 750 tokens, somewhere between 500 and a,000, something like that. Maybe",
+   "label": "15:14"
+  },
+  {
+   "start": 923.36,
+   "dur": 8.88,
+   "text": "for technical documents, it's longer, they're more complex. Uh, I know the irony, right? Technical docs could be more complex than legal docs. So maybe it's closer to a thousand all the time.",
+   "label": "15:23"
+  },
+  {
+   "start": 932.24,
+   "dur": 8.0,
+   "text": "For coupled code, you can have like really large chunks where like entire classes or modules are in there. They can get into the thousands of tokens.",
+   "label": "15:32"
+  },
+  {
+   "start": 940.24,
+   "dur": 8.56,
+   "text": "Uh, time series data. If you're pulling a full period with all contexts, again, that can be a somewhat sizable piece of of context. It could run over a thousand",
+   "label": "15:40"
+  },
+  {
+   "start": 948.8,
+   "dur": 7.52,
+   "text": "tokens. And the key is not Nate said it was going to be X token, so that's what we use. I've been saying the entire video, don't use an arbitrary token",
+   "label": "15:48"
+  },
+  {
+   "start": 956.32,
+   "dur": 7.92,
+   "text": "boundary. Go for semantic meaning. You want to build an evaluation set and you want to test these evaluation questions",
+   "label": "15:56"
+  },
+  {
+   "start": 964.24,
+   "dur": 8.88,
+   "text": "against various chunking strategies until you find one that works. Evals win. Accuracy is going to max if you try",
+   "label": "16:04"
+  },
+  {
+   "start": 973.12,
+   "dur": 6.719,
+   "text": "different chunking strategies against a common evaluation set of questions. All right. Fifth and final principle.",
+   "label": "16:13"
+  },
+  {
+   "start": 979.839,
+   "dur": 7.281,
+   "text": "Remember overlap. Remember, overlap gets underused so much. Overlap means the end of chunk A appears at the beginning of",
+   "label": "16:19"
+  },
+  {
+   "start": 987.12,
+   "dur": 8.719,
+   "text": "chunk B. And this matters because important information can still span boundaries sometimes. No matter how good your semantic splits are, they may not",
+   "label": "16:27"
+  },
+  {
+   "start": 995.839,
+   "dur": 8.161,
+   "text": "be perfect. And if you have a big enough data set, you may not be able to handcheck every split. And so you have to have some overlap as insurance. One",
+   "label": "16:35"
+  },
+  {
+   "start": 1004.0,
+   "dur": 7.6,
+   "text": "of the catches is if you have orthogonal data like spreadsheets, which way do you overlap? For time series, maybe it's a temporal overlap where you include like",
+   "label": "16:44"
+  },
+  {
+   "start": 1011.6,
+   "dur": 8.64,
+   "text": "a summary from the previous period. For categorical data, is it a category overlap? It's one of the things that like gets sort of fraught when you get into the details. And this is why I'm",
+   "label": "16:51"
+  },
+  {
+   "start": 1020.24,
+   "dur": 8.0,
+   "text": "making this video is I want to surface and sunlight these conversations so that everyone knows that we're all having this discussion. It's a big question and",
+   "label": "17:00"
+  },
+  {
+   "start": 1028.24,
+   "dur": 7.36,
+   "text": "it's easier to have it as an AI community so that we can actually review it effectively. I have looked at",
+   "label": "17:08"
+  },
+  {
+   "start": 1035.6,
+   "dur": 8.56,
+   "text": "documentation, blogs, how you get started on chunking from a lot of different sources and for the most part it's people shilling their own solutions. I don't have a solution to",
+   "label": "17:15"
+  },
+  {
+   "start": 1044.16,
+   "dur": 8.879,
+   "text": "show. I'm just trying to build best practices into the community here so that we have an easier job building in effective data sets that we can retrieve",
+   "label": "17:24"
+  },
+  {
+   "start": 1053.039,
+   "dur": 7.201,
+   "text": "against and reason against with machine learning with AI. So your biggest your leverage point in building any kind of",
+   "label": "17:33"
+  },
+  {
+   "start": 1060.24,
+   "dur": 7.28,
+   "text": "retrieval augmented generation system in context engineering is getting the context right. And that comes down to chunking strategies and embedding which",
+   "label": "17:40"
+  },
+  {
+   "start": 1067.52,
+   "dur": 7.2,
+   "text": "is why we're just drilling on this so hard. So if that's you, if you've been struggling with chunking, if you don't know where to get started, I want you to",
+   "label": "17:47"
+  },
+  {
+   "start": 1074.72,
+   "dur": 7.76,
+   "text": "run a little bit of an audit on your current strategy. Are you using flat token and character splits? Are you having no overlap between your chunks?",
+   "label": "17:54"
+  },
+  {
+   "start": 1082.48,
+   "dur": 7.199,
+   "text": "Are you using the same strategy for all your data types? Are you not preserving metadata? Are you splitting in ways that ignore document structure? These are all",
+   "label": "18:02"
+  },
+  {
+   "start": 1089.679,
+   "dur": 6.721,
+   "text": "common issues. Is financial data chunked with no thought for relationship preservation? The fixes aren't simple.",
+   "label": "18:09"
+  },
+  {
+   "start": 1096.4,
+   "dur": 8.48,
+   "text": "You are wrestling with the structure of the data itself and how it expresses semantic meaning. I am not here to pretend it's an easy solve, but it is",
+   "label": "18:16"
+  },
+  {
+   "start": 1104.88,
+   "dur": 8.32,
+   "text": "the way forward toward truly transformative AI retrieval. It is the difference between well the AI kind of makes sense when it looks at our big",
+   "label": "18:24"
+  },
+  {
+   "start": 1113.2,
+   "dur": 7.04,
+   "text": "pile of messy data or wow that is on point that is correct we use it all the time if you want that latter world you",
+   "label": "18:33"
+  },
+  {
+   "start": 1120.24,
+   "dur": 7.52,
+   "text": "cannot treat chunking as an afterthought it's the foundation for AI performance if you have a large data set bad",
+   "label": "18:40"
+  },
+  {
+   "start": 1127.76,
+   "dur": 7.44,
+   "text": "chunking poisons everything downstream whether that's rag performance or prompt engineering or model upgrades or even a",
+   "label": "18:47"
+  },
+  {
+   "start": 1135.2,
+   "dur": 7.28,
+   "text": "gentic search you need to start with your highest value and most problematic data type and just run into that pain,",
+   "label": "18:55"
+  },
+  {
+   "start": 1142.48,
+   "dur": 8.4,
+   "text": "run into the spaghetti nature of that data and map it out and figure out how you're going to deal with the chunking side and fix it. Apply those five",
+   "label": "19:02"
+  },
+  {
+   "start": 1150.88,
+   "dur": 8.159,
+   "text": "principles and fix it. Sometimes what you are really wrestling with is the fact that you made data archite architecture decisions that are very",
+   "label": "19:10"
+  },
+  {
+   "start": 1159.039,
+   "dur": 7.681,
+   "text": "difficult to undo. And so it's possible that you will need to rearchitect your data sets for AI. And I see companies being willing to do it because they see",
+   "label": "19:19"
+  },
+  {
+   "start": 1166.72,
+   "dur": 3.52,
+   "text": "the benefits of AI. They were not willing to do it for the cloud, right?",
+   "label": "19:26"
+  },
+  {
+   "start": 1170.24,
+   "dur": 7.84,
+   "text": "They were not willing to do it for a SAS company and their SAS tool. They will do it for AI and they will do it for AI because they see the benefits. Getting",
+   "label": "19:30"
+  },
+  {
+   "start": 1178.08,
+   "dur": 6.88,
+   "text": "data architecture right matters. If you are in the data architecture space as a specialist, someone who designs good",
+   "label": "19:38"
+  },
+  {
+   "start": 1184.96,
+   "dur": 6.0,
+   "text": "data architectures, you have a sweet job right now. People need your expertise.",
+   "label": "19:44"
+  },
+  {
+   "start": 1190.96,
+   "dur": 8.719,
+   "text": "If you really want to get your data into AI in a way that generates that step change in value that everybody on",
+   "label": "19:50"
+  },
+  {
+   "start": 1199.679,
+   "dur": 8.161,
+   "text": "LinkedIn likes to brag about, not everybody on LinkedIn is actually telling the truth, but we all know that the value is actually there. It's just there when you put the hard work in. And",
+   "label": "19:59"
+  },
+  {
+   "start": 1207.84,
+   "dur": 8.64,
+   "text": "this, by the way, this whole conversation, the fact that I have to make this video is why it is so difficult to just stamp out solutions",
+   "label": "20:07"
+  },
+  {
+   "start": 1216.48,
+   "dur": 7.92,
+   "text": "for companies. Companies all have different flavors of painful data. All have different messes. Every data set is",
+   "label": "20:16"
+  },
+  {
+   "start": 1224.4,
+   "dur": 8.639,
+   "text": "painful in its own way. And so you need to be able to take these principles and figure out in your data environment what chunking strategies make sense. And",
+   "label": "20:24"
+  },
+  {
+   "start": 1233.039,
+   "dur": 8.321,
+   "text": "that's why I've leaned on principles so much because I think that in the end that is the only thing that really scales across really complex corporate",
+   "label": "20:33"
+  },
+  {
+   "start": 1241.36,
+   "dur": 6.0,
+   "text": "data sets. I looked at a bunch and these are the things that keep standing out. You got to maintain context coherence.",
+   "label": "20:41"
+  },
+  {
+   "start": 1247.36,
+   "dur": 3.679,
+   "text": "You have to be aware of boundaries, size, and overlap. Your three levers.",
+   "label": "20:47"
+  },
+  {
+   "start": 1251.039,
+   "dur": 10.321,
+   "text": "Number three, you should recognize that data type is dictating your strategy. We talked about Excel. We talked about code. We talked a little bit about legal. You think about the data type. We talked about conversations a little bit.",
+   "label": "20:51"
+  },
+  {
+   "start": 1261.36,
+   "dur": 8.64,
+   "text": "And then make sure that you are actually getting your size right. So, size for Goldilock outcomes. That's that's",
+   "label": "21:01"
+  },
+  {
+   "start": 1270.0,
+   "dur": 8.559,
+   "text": "principle number four. Don't size them too big or you're going to get vague answers. Don't size them too small or you're going to get unfocused, hallucinated answers. And then the fifth",
+   "label": "21:10"
+  },
+  {
+   "start": 1278.559,
+   "dur": 4.641,
+   "text": "principle, remember overlap. Remember overlap. Remember overlap. There you go.",
+   "label": "21:18"
+  },
+  {
+   "start": 1283.2,
+   "dur": 9.359,
+   "text": "Those are the principles. That is why embeddings matter. I don't want you to walk away from this and think that there is a handy silver bullet alternative.",
+   "label": "21:23"
+  },
+  {
+   "start": 1292.559,
+   "dur": null,
+   "text": "Chunking matters and we don't talk about it enough. Tears.",
+   "label": "21:32"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-24T16:08:47+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-24T11:08:48",
+  "lines": {
+   "8": [
+    [
+     "The contract said party A indemnifies party B in one chunk and",
+     null
+    ],
+    [
+     "except",
+     "accept"
+    ],
+    [
+     "as provided in section whatever in the next",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "fixed when",
+     null
+    ],
+    [
+     "ChatGPT 5",
+     "chat GPT5"
+    ],
+    [
+     "comes out. It won't because it's a problem of context engineering. You're not chunking your",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "agents, so it must be cool. Why would we chunk",
+     null
+    ],
+    [
+     "at",
+     "it"
+    ],
+    [
+     "all?\" Well, that's a fair question.",
+     null
+    ],
+    [
+     "Agentic",
+     "Aentic"
+    ],
+    [
+     "Search is a different technology. An AI agent can iteratively",
+     null
+    ]
+   ],
+   "59": [
+    [
+     "strategies so that they get all of the meaning in the query and they end up iterating and iterating",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "iterating to get there. I would like to make that easy",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "categories that run vertically and formulas that reference various ranges,",
+     null
+    ],
+    [
+     "et cetera.",
+     "etc."
+    ],
+    [
+     "You can't chunk it",
+     null
+    ],
+    [
+     "row by",
+     "rowby"
+    ],
+    [
+     "row and expect it to work. So, here's a few ways",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "that people approach this. One, again, you can go back to",
+     null
+    ],
+    [
+     "agentic",
+     "aentic"
+    ],
+    [
+     "search.",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "And so you could take a particular time window and chunk that and include all categories like Q3 2024, chunk that. Uh for",
+     null
+    ],
+    [
+     "formula-heavy",
+     "formula heavy"
+    ],
+    [
+     "sheets, you may want",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "Remember overlap. Remember, overlap",
+     null
+    ],
+    [
+     "It",
+     ""
+    ],
+    [
+     "gets underused so much. Overlap means the end of chunk A appears at the beginning of",
+     null
+    ]
+   ],
+   "126": [
+    [
+     "be perfect. And if you have a big enough",
+     null
+    ],
+    [
+     "dataset,",
+     "data set,"
+    ],
+    [
+     "you may not be able to handcheck every split. And so you have to have some overlap as insurance. One",
+     null
+    ]
+   ],
+   "147": [
+    [
+     "difficult to undo. And so it's possible that you will need to rearchitect your",
+     null
+    ],
+    [
+     "datasets",
+     "data sets"
+    ],
+    [
+     "for AI. And I see companies being willing to do it because they see",
+     null
+    ]
+   ],
+   "149": [
+    [
+     "They were not willing to do it for a",
+     null
+    ],
+    [
+     "SaaS",
+     "SAS"
+    ],
+    [
+     "company and their",
+     null
+    ],
+    [
+     "SaaS",
+     "SAS"
+    ],
+    [
+     "tool. They will do it for AI and they will do it for AI because they see the benefits. Getting",
+     null
+    ]
+   ],
+   "161": [
+    [
+     "And then make sure that you are actually getting your size right. So, size for",
+     null
+    ],
+    [
+     "Goldilocks",
+     "Goldilock"
+    ],
+    [
+     "outcomes. That's that's",
+     null
+    ]
+   ]
+  },
+  "fixes": 15,
+  "checked_seconds": 284.1,
+  "usd": 0.0403,
+  "version": 3,
+  "flagged": [
+   [
+    "1:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "13:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:30",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "19:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:10",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}
