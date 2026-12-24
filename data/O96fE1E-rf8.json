@@ -1,0 +1,853 @@
+{
+ "id": "O96fE1E-rf8",
+ "title": "Learning how to learn | Barbara Oakley | TEDxOaklandUniversity",
+ "channel": "TEDx Talks",
+ "published": "20140805",
+ "description": "This talk was given at a local TEDx event, produced independently of the TED Conferences. Engineering professor Barbara Oakley is co-teaching one of the world's largest online classes, \"Learning How to Learn\", https://www.coursera.org/course/learning.\r\nShe know  firsthand how it feels to struggle with math. Dr. Oakley flunked her way through high school math and science courses, before enlisting in the U.S. Army immediately after graduation. When she saw how her lack of mathematical and technical savvy severely limited her options—both to rise in the military and to explore other careers—she returned to school with a new found determination to re-tool her brain to master the very subjects that had given her so much trouble throughout her entire life.\n\nBarbara Oakley, PhD, PE is a professor of engineering at Oakland University in Rochester, Michigan. Her research focuses on the complex relationship between neuroscience and social behavior, and has been described as “revolutionary” by the Wall Street Journal. Oakley’s books have been praised by many leading researchers and writers, including Harvard’s Steven Pinker and E. O. Wilson, and National Book Award winner Joyce Carol Oates. Her book A Mind for Numbers: How to Excel in Math and Science (Even If You Flunked Algebra), will be published by Tarcher-Penguin on July 31, 2014.\r\n\r\nPrior to her academic career, Oakley rose from private to captain in the U.S. Army, during which time she was recognized as a Distinguished Military Scholar. She met her husband, Philip, when she was working at the South Pole Station in Antarctica. Her experiences with well-intentioned altruism were shaped by her work as a Russian translator on Soviet trawlers on the Bering Sea during the early 1980s. Oakley was designated as an NSF New Century Scholar—she is also a recipient of the Oakland University Teaching Excellence Award (2013) and the National Science Foundation’s Frontiers in Engineering New Faculty Fellow Award. Oakley is an elected Fellow of the American Institute for Medical and Biological Engineering.\n\nAbout TEDx, x = independently organized event In the spirit of ideas worth spreading, TEDx is a program of local, self-organized events that bring people together to share a TED-like experience. At a TEDx event, TEDTalks video and live speakers combine to spark deep discussion and connection in a small group. These local, self-organized events are branded TEDx, where x = independently organized TED event. The TED Conference provides general guidance for the TEDx program, but individual TEDx events are self-organized.* (*Subject to certain rules and regulations)",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: From linguist to engineer"
+  },
+  {
+   "start": 186,
+   "title": "Chapter 2: Understanding neural modes"
+  },
+  {
+   "start": 266,
+   "title": "Chapter 3: The pinball analogy"
+  },
+  {
+   "start": 450,
+   "title": "Chapter 4: Creative thinking techniques"
+  },
+  {
+   "start": 563,
+   "title": "Chapter 5: Overcoming procrastination"
+  },
+  {
+   "start": 753,
+   "title": "Chapter 6: Leveraging personal traits"
+  },
+  {
+   "start": 865,
+   "title": "Chapter 7: Effective learning strategies"
+  }
+ ],
+ "duration": 1070,
+ "category": "Nonprofits & Activism",
+ "storyboard_spec": "https://i.ytimg.com/sb/O96fE1E-rf8/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiI_qq2Bg==|48#27#100#10#10#0#default#rs$AOn4CLBc-2-LwBurJJQte7ZocXwDT0lMeA|80#45#109#10#10#10000#M$M#rs$AOn4CLBOU3wwuiQTnc0Kl_jSUUf9Dg_1LQ|160#90#109#5#5#10000#M$M#rs$AOn4CLBeIUZcR_SJTbtNzI-zYhC8Tb2yyg|320#180#109#3#3#10000#M$M#rs$AOn4CLCN68-Ui_1jA9UpBGQ5eIP8qPoiUA",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 12.264,
+   "text": "Transcriber: Tijana Mihajlović Reviewer: Mile Živković",
+   "label": "0:00"
+  },
+  {
+   "start": 12.264,
+   "dur": 8.778,
+   "text": "I grew up moving all over the place. By the time I'd hit 10th grade, I'd lived in 10 different places.",
+   "label": "0:12"
+  },
+  {
+   "start": 21.042,
+   "dur": 8.254,
+   "text": "Math is extraordinarily sequential. By the time I'd hit 3rd grade, I'd fallen off the math bandwagon.",
+   "label": "0:21"
+  },
+  {
+   "start": 29.296,
+   "dur": 7.436,
+   "text": "Basically, I flunked my way through elementary, middle, and high school math and science.",
+   "label": "0:29"
+  },
+  {
+   "start": 36.732,
+   "dur": 10.62,
+   "text": "So it's a little strange looking back now because today I am a professor of engineering and I'm passionate about my job.",
+   "label": "0:36"
+  },
+  {
+   "start": 47.352,
+   "dur": 8.389,
+   "text": "One day, one of my students found out about my past, and he asked me, \"How did you do it? How did you change your brain?\"",
+   "label": "0:47"
+  },
+  {
+   "start": 55.741,
+   "dur": 9.894,
+   "text": "And I thought, you know, \"How did I do it?\" I mean, here I was, this little kid, and I just loved language and culture,",
+   "label": "0:55"
+  },
+  {
+   "start": 65.635,
+   "dur": 10.2,
+   "text": "and that's all I wanted to learn when I grew up, but I didn't have the money to go to college, so I enlisted in the army right out of high school to learn a language.",
+   "label": "1:05"
+  },
+  {
+   "start": 75.835,
+   "dur": 4.74,
+   "text": "You can see me there, looking very nervous, about to throw a grenade.",
+   "label": "1:15"
+  },
+  {
+   "start": 80.575,
+   "dur": 4.35,
+   "text": "(Laughter) And I did learn a language.",
+   "label": "1:20"
+  },
+  {
+   "start": 84.925,
+   "dur": 7.825,
+   "text": "I'd learned Russian, and I ended up working out on Soviet trawlers, up on the Bering Sea, as a Russian translator.",
+   "label": "1:24"
+  },
+  {
+   "start": 92.75,
+   "dur": 10.339,
+   "text": "So, I just love adventure and getting new perspectives. So I also ended up in Antarctica, at the South Pole Station.",
+   "label": "1:32"
+  },
+  {
+   "start": 103.089,
+   "dur": 3.41,
+   "text": "That's where I ended up meeting my husband.",
+   "label": "1:43"
+  },
+  {
+   "start": 106.499,
+   "dur": 6.938,
+   "text": "So I always say - (Laughter) I had to go to the end of the Earth to meet that man.",
+   "label": "1:46"
+  },
+  {
+   "start": 113.437,
+   "dur": 5.404,
+   "text": "(Laughter) But I begin to realize something, though.",
+   "label": "1:53"
+  },
+  {
+   "start": 118.841,
+   "dur": 7.26,
+   "text": "I was doing all these adventures and seeing these new perspectives, but somehow they were always external.",
+   "label": "1:58"
+  },
+  {
+   "start": 126.101,
+   "dur": 5.551,
+   "text": "They weren't internal; I wasn't changing inside.",
+   "label": "2:06"
+  },
+  {
+   "start": 131.652,
+   "dur": 10.665,
+   "text": "When I'd worked in the military, I worked with all these West Point engineers, and they had these powerful techniques for problem solving.",
+   "label": "2:11"
+  },
+  {
+   "start": 142.317,
+   "dur": 13.22,
+   "text": "I thought, you know - I'd look sometimes at what they were doing, and they had these calculus and physics books, and it looked like hieroglyphics to me.",
+   "label": "2:22"
+  },
+  {
+   "start": 155.537,
+   "dur": 9.34,
+   "text": "But I thought, \"What if I could get those ideas?\" What if I could learn that language?\" I mean, the world's evolving.",
+   "label": "2:35"
+  },
+  {
+   "start": 164.877,
+   "dur": 6.63,
+   "text": "Language and culture are important, but math, and science, and technology are important, too.",
+   "label": "2:44"
+  },
+  {
+   "start": 171.507,
+   "dur": 6.895,
+   "text": "What if I could learn these new ideas and add them to the ideas I already knew and loved?",
+   "label": "2:51"
+  },
+  {
+   "start": 178.402,
+   "dur": 7.632,
+   "text": "So, when I got out of the military, at age 26, I decided to try and change my brain.",
+   "label": "2:58"
+  },
+  {
+   "start": 186.034,
+   "dur": 2.19,
+   "text": "It wasn't easy.",
+   "label": "3:06"
+  },
+  {
+   "start": 188.224,
+   "dur": 9.545,
+   "text": "But if I knew then what I know now about how to learn, I could have learned much more easily and much more effectively.",
+   "label": "3:08"
+  },
+  {
+   "start": 197.769,
+   "dur": 6.99,
+   "text": "So, several years ago, as I begin trying to answer that student's question, \"How did I change my brain?\",",
+   "label": "3:17"
+  },
+  {
+   "start": 204.759,
+   "dur": 13.18,
+   "text": "I begin reaching out to top professors from around the world, people who not only had knowledge of their difficult areas of expertise, but also who could teach effectively.",
+   "label": "3:24"
+  },
+  {
+   "start": 217.939,
+   "dur": 4.39,
+   "text": "And I asked them. I said, \"How did you learn?",
+   "label": "3:37"
+  },
+  {
+   "start": 222.329,
+   "dur": 11.68,
+   "text": "And how do you teach, so others could learn?\" What I found was the way they learned, and the way they taught was often similar to the way I learned and I taught.",
+   "label": "3:42"
+  },
+  {
+   "start": 234.009,
+   "dur": 9.257,
+   "text": "It was almost like this kind of shared fraternal handshake. But we often didn't know why we did what we did.",
+   "label": "3:54"
+  },
+  {
+   "start": 243.266,
+   "dur": 10.328,
+   "text": "So I begin researching neuroscience and cognitive psychology, and reaching out to talk to top experts of those fields.",
+   "label": "4:03"
+  },
+  {
+   "start": 253.594,
+   "dur": 6.092,
+   "text": "Here is what I found, the keys to learning effectively.",
+   "label": "4:13"
+  },
+  {
+   "start": 259.686,
+   "dur": 6.513,
+   "text": "As we know, the brain is enormously complex.",
+   "label": "4:19"
+  },
+  {
+   "start": 266.199,
+   "dur": 8.651,
+   "text": "But we can simplify its operation into two fundamentally different modes. The first is just what I'll call the focus mode.",
+   "label": "4:26"
+  },
+  {
+   "start": 274.85,
+   "dur": 7.375,
+   "text": "The focus mode is just like it sounds like: you turn your attention to something and boom! It's on.",
+   "label": "4:34"
+  },
+  {
+   "start": 282.225,
+   "dur": 9.211,
+   "text": "But the second mode is a little different. It's a relaxed set of neural states that I'll call the diffuse mode.",
+   "label": "4:42"
+  },
+  {
+   "start": 291.436,
+   "dur": 2.36,
+   "text": "It's a number of resting states.",
+   "label": "4:51"
+  },
+  {
+   "start": 293.796,
+   "dur": 9.668,
+   "text": "So it seems that, when you're learning, you're going back and forth between these two different modes. How can we better understand these modes?",
+   "label": "4:53"
+  },
+  {
+   "start": 303.464,
+   "dur": 7.66,
+   "text": "Through analogy. What we're going to use is a pinball machine analogy. You all know how pinballs work.",
+   "label": "5:03"
+  },
+  {
+   "start": 311.124,
+   "dur": 7.388,
+   "text": "You just pull back on a plunger, and the ball goes boinking out and bounces around on the rubber bumpers, and that's how you get points.",
+   "label": "5:11"
+  },
+  {
+   "start": 318.512,
+   "dur": 8.47,
+   "text": "What we're going to do is we're going to take this pinball and we're going to put it right on your brain. So, there it is.",
+   "label": "5:18"
+  },
+  {
+   "start": 326.982,
+   "dur": 7.552,
+   "text": "There's the pinball machine on your brain. If you look, this is the analogy for the focus mode.",
+   "label": "5:26"
+  },
+  {
+   "start": 334.534,
+   "dur": 5.81,
+   "text": "When you're learning, you're often thinking tightly, as you're focusing on something.",
+   "label": "5:34"
+  },
+  {
+   "start": 340.344,
+   "dur": 9.17,
+   "text": "It involves thoughts you're somewhat familiar with, perhaps historical patterns, or you're familiar with the multiplication table.",
+   "label": "5:40"
+  },
+  {
+   "start": 349.514,
+   "dur": 9.14,
+   "text": "So you think a thought, and it takes off, and moves along smoothly, pretty much along the pathways that you've already laid.",
+   "label": "5:49"
+  },
+  {
+   "start": 358.654,
+   "dur": 9.85,
+   "text": "But what if the thought you're thinking is actually a new thought, a new concept, a new technique that you've never thought of before?",
+   "label": "5:58"
+  },
+  {
+   "start": 368.504,
+   "dur": 6.558,
+   "text": "Well, that's symbolized by this new pattern towards the bottom of the pinball machine metaphor.",
+   "label": "6:08"
+  },
+  {
+   "start": 375.062,
+   "dur": 9.197,
+   "text": "To get to this new place, I mean, at least sort of metaphorically speaking, look at all the rubber bumpers that are in the way. How can you even get there?",
+   "label": "6:15"
+  },
+  {
+   "start": 384.259,
+   "dur": 8.77,
+   "text": "You need a different way of thinking, a new perspective in a sense, and that's provided here by the diffuse mode.",
+   "label": "6:24"
+  },
+  {
+   "start": 393.029,
+   "dur": 4.57,
+   "text": "Look at how far apart those rubber bumpers are from one another.",
+   "label": "6:33"
+  },
+  {
+   "start": 397.599,
+   "dur": 8.95,
+   "text": "When you think a thought, it takes off, and it can range very widely, as you're attempting to come up with some new ideas.",
+   "label": "6:37"
+  },
+  {
+   "start": 406.549,
+   "dur": 12.21,
+   "text": "So, you can't do that careful, focused thinking that you can in the focus mode, but you can, at least, get to the place you need to be in to grapple with these new ideas.",
+   "label": "6:46"
+  },
+  {
+   "start": 418.759,
+   "dur": 7.74,
+   "text": "The bottom line for all of us out of this is this: when you're learning,",
+   "label": "6:58"
+  },
+  {
+   "start": 426.499,
+   "dur": 7.5,
+   "text": "you want to go back and forth between these modes, and if you find yourself, as you're focusing in on something,",
+   "label": "7:06"
+  },
+  {
+   "start": 433.999,
+   "dur": 9.16,
+   "text": "trying to learn a new concept or solve a problem, and you get stuck, you want to turn your attention away from that problem",
+   "label": "7:13"
+  },
+  {
+   "start": 443.159,
+   "dur": 7.688,
+   "text": "and allow the diffuse modes, those resting states, to do their work in the background.",
+   "label": "7:23"
+  },
+  {
+   "start": 450.847,
+   "dur": 4.478,
+   "text": "How can we actually use these ideas in real life?",
+   "label": "7:30"
+  },
+  {
+   "start": 455.325,
+   "dur": 9.319,
+   "text": "If you look at this guy right here, he was Salvador Dali, one of the most brilliant surrealist painters of the 20th century.",
+   "label": "7:35"
+  },
+  {
+   "start": 464.644,
+   "dur": 8.387,
+   "text": "Dali was the very definition of a wild and crazy guy. You can see him there. He's got his pet, Ocelot Babu.",
+   "label": "7:44"
+  },
+  {
+   "start": 473.031,
+   "dur": 7.25,
+   "text": "What Dali used to do when he was kind of stuck as he was solving some problem related to his painting",
+   "label": "7:53"
+  },
+  {
+   "start": 480.281,
+   "dur": 6.03,
+   "text": "was he'd sit down and he'd relax in a chair, and he'd have keys in his hands.",
+   "label": "8:00"
+  },
+  {
+   "start": 486.311,
+   "dur": 5.45,
+   "text": "He'd hold those keys, and he'd relax, kind of letting his brain noodling away.",
+   "label": "8:06"
+  },
+  {
+   "start": 491.761,
+   "dur": 7.42,
+   "text": "Just as he'd relax so much that he'd fall asleep, the keys would fall from his hands, the clatter would wake him up,",
+   "label": "8:11"
+  },
+  {
+   "start": 499.181,
+   "dur": 9.802,
+   "text": "and off you go: he'd take those ideas from the diffuse mode over to the focus mode, where he could work with them, refine them, and use them for his painting.",
+   "label": "8:19"
+  },
+  {
+   "start": 508.983,
+   "dur": 6.31,
+   "text": "You might think, \"That's great! It's good for an artist. But I'm an engineer.",
+   "label": "8:28"
+  },
+  {
+   "start": 515.293,
+   "dur": 10.44,
+   "text": "So how can I use these ideas?\" If you see this guy right here, he was Thomas Edison, one of the most brilliant inventors in history.",
+   "label": "8:35"
+  },
+  {
+   "start": 525.733,
+   "dur": 8.53,
+   "text": "What Edison used to like to do, at least according to legend, he'd sit in a chair with ball bearings in his hand.",
+   "label": "8:45"
+  },
+  {
+   "start": 534.263,
+   "dur": 8.25,
+   "text": "He'd relax away, kind of thinking about the problem, loosely, that he was trying to solve related to his inventions, relaxing.",
+   "label": "8:54"
+  },
+  {
+   "start": 542.513,
+   "dur": 10.32,
+   "text": "Just as he'd fall asleep, the ball bearings would fall from his hands, and off you go: he'd be woken up, and he'd take those ideas from the diffuse mode back into the focus mode.",
+   "label": "9:02"
+  },
+  {
+   "start": 552.833,
+   "dur": 4.46,
+   "text": "He'd use them to refine and finish his inventions.",
+   "label": "9:12"
+  },
+  {
+   "start": 557.293,
+   "dur": 6.0,
+   "text": "The bottom line for all of us out of this is this: whenever you're sitting down",
+   "label": "9:17"
+  },
+  {
+   "start": 563.293,
+   "dur": 7.83,
+   "text": "to solve a new problem or analyze a new idea, even if millions of other people have thought the same thoughts,",
+   "label": "9:23"
+  },
+  {
+   "start": 571.123,
+   "dur": 13.644,
+   "text": "or solved the same problems, for you, it's just as creative as it was for famous people like Dali and Edison, and you want to use some of these creative approaches.",
+   "label": "9:31"
+  },
+  {
+   "start": 584.767,
+   "dur": 8.923,
+   "text": "But you might say to me, \"Yeah, but I've got a problem, though. You know, I just love to procrastinate.",
+   "label": "9:44"
+  },
+  {
+   "start": 593.69,
+   "dur": 3.65,
+   "text": "This back and forth stuff is great, but I don't have time.",
+   "label": "9:53"
+  },
+  {
+   "start": 597.34,
+   "dur": 6.706,
+   "text": "I cram at the last minute. That's just me.\" So, let's talk just a little bit about procrastination.",
+   "label": "9:57"
+  },
+  {
+   "start": 604.046,
+   "dur": 7.52,
+   "text": "What seems to happen when you procrastinate is this: you look at something you'd really rather not do,",
+   "label": "10:04"
+  },
+  {
+   "start": 611.566,
+   "dur": 6.98,
+   "text": "and you actually feel a physical pain in the part of your brain that analyzes pain.",
+   "label": "10:11"
+  },
+  {
+   "start": 618.546,
+   "dur": 8.968,
+   "text": "So, there are two ways that you can handle this. The first way is you can just kind of keep working a way through it.",
+   "label": "10:18"
+  },
+  {
+   "start": 627.514,
+   "dur": 10.7,
+   "text": "And research has shown that within a few minutes it actually will disappear. But the second way is you just turn your attention away, and guess what?",
+   "label": "10:27"
+  },
+  {
+   "start": 638.214,
+   "dur": 2.46,
+   "text": "You feel better, right, right away.",
+   "label": "10:38"
+  },
+  {
+   "start": 640.674,
+   "dur": 7.284,
+   "text": "(Laughter) So, you do this once, you do this twice; it's just not that big a deal.",
+   "label": "10:40"
+  },
+  {
+   "start": 647.958,
+   "dur": 10.264,
+   "text": "But you do this very often, and it's actually like an addiction. It can really cause problems in how you lead your life.",
+   "label": "10:47"
+  },
+  {
+   "start": 658.222,
+   "dur": 7.75,
+   "text": "So, how can you handle it? A very simple way: using the Pomodoro Technique.",
+   "label": "10:58"
+  },
+  {
+   "start": 665.972,
+   "dur": 6.883,
+   "text": "The Pomodoro technique, as it turns out, all you need to do is you get a timer. Any timer will do.",
+   "label": "11:05"
+  },
+  {
+   "start": 672.855,
+   "dur": 6.57,
+   "text": "Then you just take it and set it for 25 minutes, and make sure everything else is turned off",
+   "label": "11:12"
+  },
+  {
+   "start": 679.425,
+   "dur": 7.85,
+   "text": "- so, no instant messengers, nothing like that - and you work with focused attention for 25 minutes.",
+   "label": "11:19"
+  },
+  {
+   "start": 687.275,
+   "dur": 3.72,
+   "text": "Anybody can do 25 minutes, virtually anyone.",
+   "label": "11:27"
+  },
+  {
+   "start": 690.995,
+   "dur": 6.969,
+   "text": "When you're done, you do something fun; just a little bit, a few minutes of relaxed fun.",
+   "label": "11:30"
+  },
+  {
+   "start": 697.964,
+   "dur": 6.4,
+   "text": "What this seems to do is this: you are enhancing, you're practicing in some sense",
+   "label": "11:37"
+  },
+  {
+   "start": 704.364,
+   "dur": 7.65,
+   "text": "your ability to have focused attention, and you're also practicing your ability to relax a little bit.",
+   "label": "11:44"
+  },
+  {
+   "start": 712.014,
+   "dur": 9.55,
+   "text": "Now you understand that relaxation is also an important part of the learning process; there are things going on in the background.",
+   "label": "11:52"
+  },
+  {
+   "start": 721.564,
+   "dur": 8.49,
+   "text": "The only thing is this: when you do the Pomodoro, you want to make sure that you don't sit there",
+   "label": "12:01"
+  },
+  {
+   "start": 730.054,
+   "dur": 4.84,
+   "text": "and say, \"I'm going to do my entire homework set in these 25 minutes.\" No.",
+   "label": "12:10"
+  },
+  {
+   "start": 734.894,
+   "dur": 6.925,
+   "text": "You just sit and say, \"I'm going to work with focused attention for 25 minutes\", and that's the key.",
+   "label": "12:14"
+  },
+  {
+   "start": 741.819,
+   "dur": 11.577,
+   "text": "Students sometimes make the mistake of thinking that some of their absolute best traits are their worst traits.",
+   "label": "12:21"
+  },
+  {
+   "start": 753.396,
+   "dur": 8.408,
+   "text": "What do I mean by this? Let's take the idea of memory. Let's say that you have a poor working memory.",
+   "label": "12:33"
+  },
+  {
+   "start": 761.804,
+   "dur": 4.447,
+   "text": "You can't seem to hold things in mind very well.",
+   "label": "12:41"
+  },
+  {
+   "start": 766.251,
+   "dur": 6.709,
+   "text": "You watch these other students and they're able to grasp all these ideas and kind of manipulate them, but you can't.",
+   "label": "12:46"
+  },
+  {
+   "start": 772.96,
+   "dur": 6.272,
+   "text": "Well, what this means is: surprisingly, you are more creative.",
+   "label": "12:52"
+  },
+  {
+   "start": 779.232,
+   "dur": 7.68,
+   "text": "Because you can't hold these ideas in mind so tightly, other ideas are often creeping in.",
+   "label": "12:59"
+  },
+  {
+   "start": 786.912,
+   "dur": 13.12,
+   "text": "If you have problems with the tension, you're always kind of diverting off into some other idea, it's similar: you are often more creative, because these new ideas are slipping in instead.",
+   "label": "13:06"
+  },
+  {
+   "start": 800.032,
+   "dur": 3.98,
+   "text": "There's another thing, and that's slow thinking.",
+   "label": "13:20"
+  },
+  {
+   "start": 804.012,
+   "dur": 6.11,
+   "text": "Some students compare themselves to other students and say, \"You know, I'm really slow by comparison.",
+   "label": "13:24"
+  },
+  {
+   "start": 810.122,
+   "dur": 11.222,
+   "text": "These other students, they are like race car drivers; they go past me so fast.\" But, think of yourself as a hiker.",
+   "label": "13:30"
+  },
+  {
+   "start": 821.344,
+   "dur": 7.93,
+   "text": "Yes, a race car driver gets there much faster than you ever can, but a hiker has a completely different experience.",
+   "label": "13:41"
+  },
+  {
+   "start": 829.274,
+   "dur": 7.49,
+   "text": "A hiker can smell the pine air, they can reach out, touch the leaves, they see the rabbit trails.",
+   "label": "13:49"
+  },
+  {
+   "start": 836.764,
+   "dur": 8.08,
+   "text": "In many ways, your experiences are deeper and more profound, and you don't jump to conclusions.",
+   "label": "13:56"
+  },
+  {
+   "start": 844.844,
+   "dur": 7.22,
+   "text": "So if you are a slower thinker, yes, you may have to work harder in order to grasp the materials,",
+   "label": "14:04"
+  },
+  {
+   "start": 852.064,
+   "dur": 7.453,
+   "text": "but the trade-offs in many cases are well worth it; you gain solid mastery of what you're studying.",
+   "label": "14:12"
+  },
+  {
+   "start": 859.517,
+   "dur": 5.994,
+   "text": "So, there is something called \"illusions of competence in learning\".",
+   "label": "14:19"
+  },
+  {
+   "start": 865.511,
+   "dur": 10.224,
+   "text": "What this means is you can study all day long and you can be spinning your wheels because you're not using effective study techniques.",
+   "label": "14:25"
+  },
+  {
+   "start": 875.735,
+   "dur": 6.78,
+   "text": "There is such a thing as test anxiety, but in many cases, surprisingly many,",
+   "label": "14:35"
+  },
+  {
+   "start": 882.515,
+   "dur": 13.551,
+   "text": "it arises because you've just come face to face with the scary bear, (Laughter) and that is that you have just learned that you are not a master of the material.",
+   "label": "14:42"
+  },
+  {
+   "start": 896.066,
+   "dur": 8.31,
+   "text": "Researchers, with both critters and people, are finding powerful insights into how we can learn most effectively.",
+   "label": "14:56"
+  },
+  {
+   "start": 904.376,
+   "dur": 4.9,
+   "text": "One of those ways is simply through exercise.",
+   "label": "15:04"
+  },
+  {
+   "start": 909.276,
+   "dur": 7.39,
+   "text": "Exercise within a matter of a few days can increase our ability to both learn and to remember,",
+   "label": "15:09"
+  },
+  {
+   "start": 916.666,
+   "dur": 7.311,
+   "text": "and researchers are beginning to understand the neurophysiological pathways that allow this to occur.",
+   "label": "15:16"
+  },
+  {
+   "start": 923.977,
+   "dur": 6.67,
+   "text": "Tests. Tests are the best. Test yourself all the time. Give yourself little mini tests.",
+   "label": "15:23"
+  },
+  {
+   "start": 930.647,
+   "dur": 9.37,
+   "text": "Make flash cards, even in math and science, mix them up, study them in different places, and this brings me to homework.",
+   "label": "15:30"
+  },
+  {
+   "start": 940.017,
+   "dur": 6.05,
+   "text": "When you do a homework problem, never just work at once and put it away.",
+   "label": "15:40"
+  },
+  {
+   "start": 946.067,
+   "dur": 6.743,
+   "text": "Would you ever sing a song once and think you knew that song? No.",
+   "label": "15:46"
+  },
+  {
+   "start": 952.81,
+   "dur": 9.145,
+   "text": "Test yourself, work that homework problem several times over several days until the solution flows like a song from your mind.",
+   "label": "15:52"
+  },
+  {
+   "start": 961.955,
+   "dur": 1.66,
+   "text": "Recall.",
+   "label": "16:01"
+  },
+  {
+   "start": 963.615,
+   "dur": 8.49,
+   "text": "When you're looking at a page as you're trying to learn something in a book, people's tendency is to highlight, right?",
+   "label": "16:03"
+  },
+  {
+   "start": 972.105,
+   "dur": 9.423,
+   "text": "There's something about the motion of the pen on a page that makes you think that it's actually going into your brain, but it often isn't.",
+   "label": "16:12"
+  },
+  {
+   "start": 981.528,
+   "dur": 6.27,
+   "text": "Often times, people will just reread, but that too is simply spinning your wheels.",
+   "label": "16:21"
+  },
+  {
+   "start": 987.798,
+   "dur": 8.45,
+   "text": "The most effective technique is simply to look at a page, look away, and see what you can recall.",
+   "label": "16:27"
+  },
+  {
+   "start": 996.248,
+   "dur": 10.522,
+   "text": "Doing this, as it seems, helps build profound neural hooks that help enhance your understanding of the material.",
+   "label": "16:36"
+  },
+  {
+   "start": 1006.77,
+   "dur": 10.37,
+   "text": "And finally, don't be fooled by the erroneous idea that understanding alone is enough to build the mastery of the material.",
+   "label": "16:46"
+  },
+  {
+   "start": 1017.14,
+   "dur": 13.985,
+   "text": "Understanding is truly important, but only when combined with practice and repetition in a variety of circumstances can you truly gain mastery over what you're learning.",
+   "label": "16:57"
+  },
+  {
+   "start": 1031.125,
+   "dur": 11.158,
+   "text": "So, in closing, I would like to say that learning how to learn is the most powerful tool you can ever grasp.",
+   "label": "17:11"
+  },
+  {
+   "start": 1042.283,
+   "dur": 9.44,
+   "text": "Don't just follow your passions; broaden your passions, and your life will be enriched beyond measure.",
+   "label": "17:22"
+  },
+  {
+   "start": 1051.723,
+   "dur": null,
+   "text": "(Applause)",
+   "label": "17:31"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-24T20:21:26+00:00"
+}
