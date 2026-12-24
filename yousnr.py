@@ -1122,6 +1122,21 @@ _OPEN_JS = r"""() => {
 }"""
 
 
+# "Show transcript" is in the page even when the description isn't unfolded or something covers it.
+_SHOW_JS = r"""() => {
+  const b = [...document.querySelectorAll('ytd-watch-metadata button, ytd-video-description-transcript-section-renderer button')]
+    .find(b => /show transcript/i.test(b.getAttribute('aria-label') || b.textContent || ''));
+  if (b) b.click();
+  return !!b;
+}"""
+
+
+def why_not(e):
+    """Why a click didn't happen, in a few words, from Playwright's long message."""
+    m = re.search(r"<([\w-]+)[^\n]* intercepts pointer events", str(e))
+    return f"covered by {m[1]}" if m else "hidden" if "resolved to hidden" in str(e) else "not there"
+
+
 def fetch_browser(vid, show=False, offscreen=False, patient=False):
     """The transcript from YouTube's own panel. patient: give the page far longer to settle before touching it."""
     from playwright.sync_api import sync_playwright
@@ -1194,11 +1209,11 @@ def fetch_browser(vid, show=False, offscreen=False, patient=False):
             try:
                 # Not "#description": the first one on YouTube's page is an icon that never shows, and waiting for it
                 # took the full 20 seconds, for every video (until Dec 24, 2026).
-                page.wait_for_selector("ytd-watch-metadata", timeout=20000)
+                page.wait_for_selector("ytd-watch-metadata:visible", timeout=20000)
                 say("video page loaded")
             except Exception:
                 say("video page loaded, but no description box found")
-            page.wait_for_timeout(15000 if patient else 1000)
+            page.wait_for_timeout(15000 if patient else 400)
             step("description")
             page.evaluate("() => { const v = document.querySelector('video'); if (v) v.pause(); }")
             info = info or ask(_PLAYER_INFO_JS)
@@ -1244,34 +1259,48 @@ def fetch_browser(vid, show=False, offscreen=False, patient=False):
                         return True
                 return count() >= base_stamps + 3
 
+            def click(target, secs):
+                """Click it like a person would; if something's in the way, from the page itself. Returns a note."""
+                target.first.wait_for(state="visible", timeout=secs * 1000)
+                try:
+                    target.first.click(timeout=2000)
+                    return ""
+                except Exception as e:
+                    target.first.evaluate("e => e.click()")
+                    return f" ({why_not(e)})"
+
+            def run(js):
+                if not page.evaluate(js):
+                    raise RuntimeError("not there")
+
+            def role(kind, name):
+                return page.get_by_role(kind, name=re.compile(name, re.I))
+
+            unfolded = False
             steps = [
-                ('"...more" (description)', lambda: page.locator(
-                    "tp-yt-paper-button#expand, #description-inline-expander #expand, #expand").first.click(timeout=8000)),
-                ('"Show transcript"', lambda: page.get_by_role(
-                    "button", name=re.compile(r"show transcript", re.I)).first.click(timeout=8000)),
-                ('"Show transcript" again', lambda: page.get_by_role(
-                    "button", name=re.compile(r"show transcript", re.I)).first.click(timeout=1000)),
-                ('"Transcript" tab', lambda: page.get_by_role(
-                    "tab", name=re.compile(r"^transcript$", re.I)).first.click(timeout=3000)),
-                ('"Transcript" button', lambda: page.get_by_role(
-                    "button", name=re.compile(r"^transcript$", re.I)).first.click(timeout=3000)),
-                ("transcript panel (direct)", lambda: page.evaluate(_OPEN_JS)),
+                # ":visible" matters: YouTube keeps hidden copies of these around, often before the real one
+                ('"...more"', lambda: click(page.locator("ytd-watch-metadata #expand:visible"), 5)),
+                ('"Show transcript"', lambda: click(role("button", r"show transcript"), 5 if unfolded else 1)),
+                ('"Show transcript" from the page', lambda: run(_SHOW_JS)),
+                ('"Transcript" tab', lambda: click(role("tab", r"^transcript$"), 2)),
+                ("transcript panel (direct)", lambda: run(_OPEN_JS)),
+                ('"Transcript" button', lambda: click(role("button", r"^transcript$"), 2)),
             ]
             for name, press in steps:
                 if closed or opened():
                     break
                 try:
-                    press()
-                    did = "clicked"
-                except Exception:
-                    did = "no"
-                say(f"{did} {name}" + (" to click" if did == "no" else ""))
-                step(f"{did} {name}")
-                if name.startswith('"...more"'):             # the description itself has timestamps:
-                    page.wait_for_timeout(800)                # don't mistake those for the transcript
+                    did, note = "clicked", press() or ""
+                except Exception as e:
+                    did, note = "no", f" ({why_not(e)})"
+                say(f"{did} {name}{note}")
+                step(f"{did} {name}{note}")
+                if name == '"...more"':                      # the description itself has timestamps:
+                    unfolded = did == "clicked"
+                    page.wait_for_timeout(300)                # don't mistake those for the transcript
                     base_stamps = max(count(), base_stamps)
                     continue
-                for _ in range(24 if did == "clicked" else 4):
+                for _ in range(24 if did == "clicked" else 1):
                     if closed or opened():
                         break
                     page.wait_for_timeout(250)

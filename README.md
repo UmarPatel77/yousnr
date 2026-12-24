@@ -156,7 +156,7 @@ Safety limits (top of the server section in `yousnr.py`):
 - videos with no captions are re-checked after 3 hours (30 minutes for uploads from the last two days, since new videos get captions within hours); `forget <video>` clears it at once
 - a video that doesn't exist, is private or has no captions is answered in seconds, from what YouTube's own page says, and only that video waits for a re-check (6 hours, or as above). Until Dec 24, 2026 the cloud server took a made-up video ID for "too many requests" and paused every new video for 15 minutes
 
-**How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step, also if it was turned away. On the cloud server that's about 12 seconds (Dec 2026).
+**How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step, also if it was turned away. On the cloud server that's about 9 seconds (Dec 2026).
 
 Test locally first: run `serve`, then open http://localhost:8787/watch?v=265-EZJ_aJE.
 
@@ -190,9 +190,12 @@ The Worker only passes the question on. Who gets what is decided in `yousnr.py` 
 **Setting it up** (once, free):
 1. Cloudflare dashboard → **Workers & Pages** → **Create application** → start from *Hello World* → name it `yousnr` → **Deploy**.
 2. **Edit code**, replace everything with `deploy/worker.js`, **Deploy**.
-3. In the Worker's domains settings: **Add → Route**, zone `yousnr.com`, route `yousnr.com/*`, failure mode **Fail open**.
+3. On the Worker's **Domains** tab: **Add Route**, zone `yousnr.com`, route `yousnr.com/*` (on the free plan, also failure mode **Fail open**). Switch off its own `workers.dev` address there: nothing uses it.
 
-- **If it breaks or runs out:** the free plan covers 100,000 requests a day, shared by all the Workers in the account. Past that, *Fail open* means the site works as if the Worker weren't there. To turn it off, delete the route.
+Running since Dec 24, 2026, with its visitor logs off (`"observability": {"enabled": false}`).
+
+- **What it costs:** every request to yousnr.com counts once. The account is on Cloudflare's paid Workers plan, which covers 10 million requests a month for all its Workers together, then $0.30 per million. (The free plan covers 100,000 a day; past that, *Fail open* means the site works as if the Worker weren't there.)
+- **If it breaks,** the site works as if it weren't there. To turn it off, delete the route.
 - **If `worker.js` changes,** step 2 has to be done again: merging doesn't update Cloudflare.
 - **Try it:** `curl -i https://yousnr.com/NEW_ID/` should answer `200` with the transcript after a few seconds.
 
@@ -325,7 +328,7 @@ Videos skipped under older music rules (`MUSIC_RULES`) get looked at again the n
 ### Where the text comes from
 
 **Dubbed videos.** Many videos now have extra audio tracks (YouTube's auto-dubs or the creator's own), and YouTube picks which one to play, and which transcript to show, partly from where it thinks the viewer is. Through a VPN that guess can be wrong (an English video once came back with its Arabic dub's transcript). So YouSNR pins the region (`YOUSNR_YT_REGION`, default `US`) and English interface, switches the player to the **original** audio track, and checks the transcript's language against it. If YouTube still hands over a dubbed-language transcript, it uses the original-language captions instead, and if those can't be fetched it fails rather than publish the wrong language.
-By default YouSNR reads **YouTube's own transcript panel** ("Show transcript" → *In this video* → Transcript). It opens the video in a hidden Chrome window (YouSNR's own profile, see `signin`), clicks *Show transcript*, and keeps YouTube's reply (`youtubei/v1/get_panel`): the same lines, timestamps and chapter headings you see on YouTube. It uses a normal window parked off-screen, tries again giving YouTube's page 15 seconds to settle if that fails, then a fully hidden one. (Until Dec 24, 2026 every video waited 20 seconds here for something on YouTube's page that never shows.)
+By default YouSNR reads **YouTube's own transcript panel** ("Show transcript" → *In this video* → Transcript). It opens the video in a hidden Chrome window (YouSNR's own profile, see `signin`), clicks *Show transcript*, and keeps YouTube's reply (`youtubei/v1/get_panel`): the same lines, timestamps and chapter headings you see on YouTube. If one of YouTube's buttons can't be clicked, it goes on to the next way of opening the transcript, and `last_new` in `/api/health` says why. It uses a normal window parked off-screen, tries again giving YouTube's page 15 seconds to settle if that fails, then a fully hidden one. (Until Dec 24, 2026 every video waited 20 seconds here for something on YouTube's page that never shows.)
 
 One exception to "the same lines": styled captions (outlined, coloured or moving, like MrBeast's) hold every caption two or more times in a row, once for each of its shadows, and YouTube's panel shows all the copies. YouSNR keeps each caption once.
 
