@@ -375,5 +375,214 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-24T03:57:11+00:00"
+ "added": "2026-12-24T03:57:11+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-23T22:57:12",
+  "lines": {
+   "3": [
+    [
+     "never feels like it forces you to be anyone in particular of course you're obviously corporal",
+     null
+    ],
+    [
+     "Adrian Shephard",
+     "Adrienne Shepard"
+    ],
+    [
+     "but if you",
+     null
+    ],
+    [
+     "watched a",
+     "watch the"
+    ]
+   ],
+   "4": [
+    [
+     "previous video of mine one thing that I enjoy about half-life",
+     null
+    ],
+    [
+     "And its",
+     "Linux"
+    ],
+    [
+     "expansions is that it doesn't mean that your version of the character if you will",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "take it into his own hands another thing that makes this even cooler is that of course",
+     null
+    ],
+    [
+     "with OpFor",
+     "we're not for"
+    ],
+    [
+     "being developed by Gearbox",
+     null
+    ],
+    [
+     "Valve",
+     "bulk"
+    ],
+    [
+     "has basically decided that",
+     null
+    ]
+   ],
+   "7": [
+    [
+     "OPFOR doesn't definitively fit into either Canon or",
+     null
+    ],
+    [
+     "non-canon",
+     "non cannon"
+    ],
+    [
+     "it's just not not canon marc laidlaw the lead writer",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "adrian",
+     null
+    ],
+    [
+     "Shepard",
+     "Shepherd"
+    ],
+    [
+     "that is not this guy",
+     null
+    ],
+    [
+     "",
+     "I'm"
+    ],
+    [
+     "sorry I mean this one technically in blue",
+     null
+    ],
+    [
+     "Shift",
+     "ship"
+    ],
+    [
+     "you could be just as much of a",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "average player the grunts may seem like faceless sadists who",
+     null
+    ],
+    [
+     "scoot",
+     "scoop"
+    ],
+    [
+     "from room to room killing whatever or whoever they come into contact with this of course isn't",
+     null
+    ]
+   ]
+  },
+  "fixes": 10,
+  "checked_seconds": 119.5,
+  "usd": 0.0169,
+  "version": 3,
+  "flagged": [
+   [
+    "0:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:56",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:05",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:11",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
