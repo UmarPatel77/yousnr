@@ -367,9 +367,12 @@ BROWSER_META = {}     # filled by fetch_browser: what the real browser saw, for 
 def fetch_metadata(vid):
     """Title, channel, date, chapters. One plain request to the watch page; yt-dlp only if that fails.
     Where YouTube blocks plain requests (cloud servers), the browser fills these in later."""
+    global PLAIN_REFUSED_UNTIL
     meta = {"id": vid, "title": "", "channel": "", "published": "", "description": "", "chapters": []}
-    bot_check = False
+    bot_check, paused = False, time.time() < PLAIN_REFUSED_UNTIL
     try:
+        if paused:                    # the browser fills in the rest, as it would have after another refusal
+            raise RuntimeError("YouTube refuses plain requests from here")
         import requests
         sess = requests.Session()
         sess.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
@@ -386,6 +389,8 @@ def fetch_metadata(vid):
     except Exception:
         pass
     try:
+        if paused:
+            raise RuntimeError("YouTube refuses plain requests from here")
         if bot_check:                 # yt-dlp would get the same "not a bot" page: skip straight to oEmbed
             raise RuntimeError("YouTube asked to confirm we're not a bot")
         import yt_dlp
@@ -403,7 +408,10 @@ def fetch_metadata(vid):
             music_type="MUSIC_VIDEO_TYPE" if info.get("track") and info.get("artist") else "",
         )
     except Exception as e:  # last resort: oEmbed gives title + channel
-        print(f"  metadata via yt-dlp failed ({e.__class__.__name__}); trying oEmbed", file=sys.stderr)
+        if "not a bot" in str(e).replace("’", "'"):
+            PLAIN_REFUSED_UNTIL = time.time() + 3600
+        if not paused:
+            print(f"  metadata via yt-dlp failed ({e.__class__.__name__}); trying oEmbed", file=sys.stderr)
         try:
             import requests
             url = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(
@@ -418,6 +426,7 @@ def fetch_metadata(vid):
 
 
 DIRECT_BLOCKED_UNTIL = 0.0
+PLAIN_REFUSED_UNTIL = 0.0       # YouTube asked a plain request if it's a bot: until then, only ask for the title
 FETCHING = {}         # video ID -> what's known so far while its transcript is being fetched (link previews use it)
 _STEPS = {"t0": 0.0, "now": [], "last": None}     # where a new video's time goes; /api/health shows the last one
 
@@ -2013,7 +2022,7 @@ PER_VISITOR_PER_HOUR = 20     # new (uncached) videos one visitor can trigger pe
 MIN_GAP_SECONDS = 3           # pause between YouTube fetches
 JOB_WAIT = 45                 # a page's request waits this long, then hears "still working" and asks again
                               # (Cloudflare cuts requests at 100 s, which the page would show as "offline")
-USUAL_SECONDS = 10            # what a new video takes, until this run has measured a few
+USUAL_SECONDS = 12            # what a new video takes, until this run has measured a few
 JOB_KEEP = 60                 # keep a finished fetch's answer this long for the page that's waiting on it
 MAX_JOBS = 8                  # new videos waiting their turn at once, at most
 BLOCK_COOLDOWN = 15 * 60      # back off this long if YouTube says "too many requests"
@@ -2298,12 +2307,12 @@ class Fetcher:
                 time.sleep(wait)
             self.last_fetch = time.time()
             _STEPS.update(t0=self.last_fetch, now=[])
+            result = "ok"
             try:
                 d = get_transcript(vid, self.lang, browser=self.browser)
                 self.took = [*self.took[-4:], time.time() - self.last_fetch]
-                _STEPS["last"] = {"secs": round(self.took[-1], 1), "steps": _STEPS["now"]}
             except Exception as e:
-                name = e.__class__.__name__
+                name = result = e.__class__.__name__
                 msg = str(e)
                 if name in BLOCKED or "429" in msg or "Too Many Requests" in msg:
                     self.cooldown_until = time.time() + BLOCK_COOLDOWN
@@ -2331,6 +2340,8 @@ class Fetcher:
                     return 404, "application/json", json.dumps({"error": reason})
                 print(f"  failed: {name}: {msg.splitlines()[0] if msg else ''}")
                 return 502, "application/json", json.dumps({"error": "failed"})
+            finally:
+                _STEPS["last"] = {"secs": round(time.time() - self.last_fetch, 1), "result": result, "steps": _STEPS["now"]}
             self.pending.append(vid)
             c = getattr(self, "corrector", None)
             if c and c.enabled:
@@ -2967,7 +2978,9 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 try:
                     self.send_response(200)
                     self.send_header("Content-Type", HTML)
-                    self.send_header("Cache-Control", "no-store")
+                    # no-transform: Cloudflare would compress it, and keep the blank lines until there's enough to
+                    # compress. The first three (Dec 24, 2026) all arrived at the end.
+                    self.send_header("Cache-Control", "no-store, no-transform")
                     self.end_headers()
                     while code == 202 and time.time() - t0 < OPEN_WAIT:
                         self.wfile.write(b"\n")

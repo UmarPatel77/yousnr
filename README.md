@@ -156,7 +156,7 @@ Safety limits (top of the server section in `yousnr.py`):
 - videos with no captions are re-checked after 3 hours (30 minutes for uploads from the last two days, since new videos get captions within hours); `forget <video>` clears it at once
 - a video that doesn't exist, is private or has no captions is answered in seconds, from what YouTube's own page says, and only that video waits for a re-check (6 hours, or as above). Until Dec 24, 2026 the cloud server took a made-up video ID for "too many requests" and paused every new video for 15 minutes
 
-**How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step.
+**How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step, also if it was turned away. On the cloud server that's about 12 seconds (Dec 2026).
 
 Test locally first: run `serve`, then open http://localhost:8787/watch?v=265-EZJ_aJE.
 
@@ -178,7 +178,7 @@ GitHub Pages can only answer a new video's link with "404" and a waiting screen,
 | Who opens a new video's link | What they get |
 |---|---|
 | a browser | the waiting screen, as before, but not as a "404"; if the transcript was made in the last few minutes, the page itself |
-| an AI tool or script | the page itself. The server holds the line until it's ready (up to 55 s), sending a blank line every 2 s so the other end knows it's still coming |
+| an AI tool or script | the page itself. The server holds the line until it's ready (up to 55 s), sending a blank line every 2 s so the other end knows it's still coming (`no-transform` keeps Cloudflare from collecting those) |
 | ChatGPT and Perplexity, which give up after a few seconds (`HASTY`), or anyone when there's a long queue | after 3 s: "Open this same address again in about 10 seconds" (status 202, `Retry-After`) |
 | a link preview | within 3 s: the video's title, channel and picture |
 | a search engine or AI crawler | 404, until someone has read the video. A crawler alone never makes the server fetch anything |
