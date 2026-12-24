@@ -32,7 +32,7 @@ Pictures load only as you scroll to them. *Hide pictures* turns them off (the pa
 - **Cost:** $0.23 per hour of conversation ($0.21 + $0.02, AssemblyAI) plus a cent or two for Claude. `YOUSNR_SPEAKERS_BUDGET` caps it (dollars a month, default 10, separate from the word checks' cap; 0 turns the feature off). This month's spending is in `data/_speakers_usage.json`, not published. The header's "What these mean" shows what's left.
 - **Without Claude credit:** a video listed in `data/speakers/who.json` needs no Claude at all. Claude read its transcript beforehand, in the app, and wrote down who talks and a few stretches that are certainly theirs. The voices are then matched to those lines, and if they don't fit, there's no tab. Everything else waits until Claude answers again. A tab worked out by reading alone, without the audio, says so on the page.
 - **When:** a new video right after its word check, usually a few minutes after it's added; an open page shows the tab without a reload. Older videos follow in the background, most-viewed first, at most `YOUSNR_SPEAKERS_PER_HOUR` conversations an hour (default 6).
-- **Fixing one:** `yousnr speakers VIDEO --show` lists its people and first turns. `--name "2=Alex Spiro"` names one by hand (the server then leaves that video alone), `--hide` takes the tab away, `--force` listens even if Claude heard one person. Running it again without `--fresh` is free: AssemblyAI's full answer is kept on the server in `cache/speakers/`. Results are in `data/speakers/ID.json`.
+- **Fixing one:** `yousnr speakers VIDEO --show` lists its people and first turns. `--name "2=Alex Spiro"` names one by hand (the server then leaves that video alone), `--hide` takes the tab away, `--force` listens even if Claude heard one person, and replaces speakers that were put right by hand (otherwise those are left alone). Running it again without `--fresh` is free: AssemblyAI's full answer is kept on the server in `cache/speakers/`. Results are in `data/speakers/ID.json`.
 
 **Paragraphs** switches the transcript from YouTube's lines (which break mid-sentence) to sentence paragraphs: each paragraph starts at the start of a sentence and runs a few sentences, breaking earlier after a question or where a new speaker or topic likely starts ("So,", "Yeah,", "Okay"…), and at chapter headings. When a paragraph starts partway through one of YouTube's lines, its time is estimated from where the words sit in that line and shown with a ~ (about then; it links to that second). Search, Copy, .txt and *Hide timestamps* follow the view; .srt stays in YouTube's lines. The page remembers the choice. It's all done in the page, so every video has it, including new ones.
 
@@ -105,7 +105,8 @@ Commands:
 GitHub Pages only serves static files and can't fetch from YouTube. So transcripts are fetched on **your computer**, saved to `data/<ID>.json`, and turned into plain HTML pages in `docs/`. You then push.
 
 - `docs/<ID>/index.html` is one real page per video (fast, and Google can index it).
-- `docs/404.html` doubles as the router. GitHub Pages serves it for any path that doesn't exist, and it reads the URL and redirects to `/<ID>/`. If that ID hasn't been added, it shows "No transcript for this video yet".
+- `docs/404.html` doubles as the router. GitHub Pages serves it for any path that doesn't exist, and it reads the URL and redirects to `/<ID>/`. If that ID hasn't been added, it shows a waiting screen and gets the transcript from the server (see *Any video, on demand*).
+- `deploy/worker.js` does the same for everything that can't run that page's script, like AI tools and link previews (see *At Cloudflare's edge*).
 
 **Recent** (yousnr.com/recent, linked as "Recent" next to the logo on every page) lists every video on the site, newest first.
 - **Each row:** its thumbnail and length, title, channel, how long ago it was added, and its "In their words" line.
@@ -153,6 +154,9 @@ Safety limits (top of the server section in `yousnr.py`):
 - if YouTube says "too many requests", new fetches pause for 15 minutes
 - at most 8 new videos waiting their turn; slow fetches keep going in the background: the page hears "still working" every 45 s and asks again, because Cloudflare cuts any request after 100 s (the page used to show that as "server is offline")
 - videos with no captions are re-checked after 3 hours (30 minutes for uploads from the last two days, since new videos get captions within hours); `forget <video>` clears it at once
+- a video that doesn't exist, is private or has no captions is answered in seconds, from what YouTube's own page says, and only that video waits for a re-check (6 hours, or as above). Until Dec 24, 2026 the cloud server took a made-up video ID for "too many requests" and paused every new video for 15 minutes
+
+**How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step.
 
 Test locally first: run `serve`, then open http://localhost:8787/watch?v=265-EZJ_aJE.
 
@@ -164,6 +168,33 @@ Test locally first: run `serve`, then open http://localhost:8787/watch?v=265-EZJ
 5. Double-click `start-yousnr.bat`. The window shows `tunnel: connected, api.yousnr.com is live`. Check https://api.yousnr.com/api/health.
 
 **On/off:** double-click `start-yousnr.bat` to turn it on, and close its window to turn it off (server and tunnel together). Or run it with no window at all (*Always on*, next). While it's off, everything already on yousnr.com still works; new videos show "the transcript server is offline". `python yousnr.py serve --no-tunnel` runs the server for this computer only.
+
+### At Cloudflare's edge: links that work without a browser
+
+GitHub Pages can only answer a new video's link with "404" and a waiting screen, whose script then gets the transcript. A browser runs that script. AI tools (ChatGPT, Claude, Perplexity, anything built on `curl` or `requests`), link previews (Discord, iMessage, Slack) and old browsers don't, so to them every new video was "page not found", even after someone had opened it, until it was published a few minutes later.
+
+`deploy/worker.js` fixes that. It's a Cloudflare Worker that sits in front of yousnr.com. Published pages go straight through it. When GitHub Pages says 404 for a video's address, it asks the server instead:
+
+| Who opens a new video's link | What they get |
+|---|---|
+| a browser | the waiting screen, as before, but not as a "404"; if the transcript was made in the last few minutes, the page itself |
+| an AI tool or script | the page itself. The server holds the line until it's ready (up to 55 s), sending a blank line every 2 s so the other end knows it's still coming |
+| ChatGPT and Perplexity, which give up after a few seconds (`HASTY`), or anyone when there's a long queue | after 3 s: "Open this same address again in about 10 seconds" (status 202, `Retry-After`) |
+| a link preview | within 3 s: the video's title, channel and picture |
+| a search engine or AI crawler | 404, until someone has read the video. A crawler alone never makes the server fetch anything |
+
+When there's no transcript to give (no captions, music, private, YouTube busy, server off), they get the same words people see, with the right status code (or 200, if the server only found out while holding the line; 404 from then on). Swapped links of every shape (`/shorts/ID`, `/embed/ID`, `/youtu.be/ID`, …) go to `/ID/`. The limits above apply to everyone, per address.
+
+The Worker only passes the question on. Who gets what is decided in `yousnr.py` (*opened without a script*, `/api/open/ID`), so that part updates like everything else. The log names who asked, and who hung up before it was ready.
+
+**Setting it up** (once, free):
+1. Cloudflare dashboard → **Workers & Pages** → **Create application** → start from *Hello World* → name it `yousnr` → **Deploy**.
+2. **Edit code**, replace everything with `deploy/worker.js`, **Deploy**.
+3. In the Worker's domains settings: **Add → Route**, zone `yousnr.com`, route `yousnr.com/*`, failure mode **Fail open**.
+
+- **If it breaks or runs out:** the free plan covers 100,000 requests a day, shared by all the Workers in the account. Past that, *Fail open* means the site works as if the Worker weren't there. To turn it off, delete the route.
+- **If `worker.js` changes,** step 2 has to be done again: merging doesn't update Cloudflare.
+- **Try it:** `curl -i https://yousnr.com/NEW_ID/` should answer `200` with the transcript after a few seconds.
 
 ### Always on (no window)
 
@@ -294,7 +325,7 @@ Videos skipped under older music rules (`MUSIC_RULES`) get looked at again the n
 ### Where the text comes from
 
 **Dubbed videos.** Many videos now have extra audio tracks (YouTube's auto-dubs or the creator's own), and YouTube picks which one to play, and which transcript to show, partly from where it thinks the viewer is. Through a VPN that guess can be wrong (an English video once came back with its Arabic dub's transcript). So YouSNR pins the region (`YOUSNR_YT_REGION`, default `US`) and English interface, switches the player to the **original** audio track, and checks the transcript's language against it. If YouTube still hands over a dubbed-language transcript, it uses the original-language captions instead, and if those can't be fetched it fails rather than publish the wrong language.
-By default YouSNR reads **YouTube's own transcript panel** ("Show transcript" → *In this video* → Transcript). It opens the video in a hidden Chrome window (YouSNR's own profile, see `signin`), clicks *Show transcript*, and keeps YouTube's reply (`youtubei/v1/get_panel`): the same lines, timestamps and chapter headings you see on YouTube. If a hidden window doesn't work, it retries once with a normal window parked off-screen.
+By default YouSNR reads **YouTube's own transcript panel** ("Show transcript" → *In this video* → Transcript). It opens the video in a hidden Chrome window (YouSNR's own profile, see `signin`), clicks *Show transcript*, and keeps YouTube's reply (`youtubei/v1/get_panel`): the same lines, timestamps and chapter headings you see on YouTube. It uses a normal window parked off-screen, tries again giving YouTube's page 15 seconds to settle if that fails, then a fully hidden one. (Until Dec 24, 2026 every video waited 20 seconds here for something on YouTube's page that never shows.)
 
 One exception to "the same lines": styled captions (outlined, coloured or moving, like MrBeast's) hold every caption two or more times in a row, once for each of its shadows, and YouTube's panel shows all the copies. YouSNR keeps each caption once.
 
