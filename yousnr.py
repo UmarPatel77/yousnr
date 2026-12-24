@@ -418,6 +418,12 @@ def fetch_metadata(vid):
 
 
 DIRECT_BLOCKED_UNTIL = 0.0
+FETCHING = {}         # video ID -> what's known so far while its transcript is being fetched (link previews use it)
+_STEPS = {"t0": 0.0, "now": [], "last": None}     # where a new video's time goes; /api/health shows the last one
+
+
+def step(what):
+    _STEPS["now"].append([what, round(time.time() - _STEPS["t0"], 1)])
 
 
 class DirectDownloadPaused(Exception):
@@ -431,6 +437,14 @@ class TranscriptNotLoaded(RuntimeError):
 
 class MusicVideo(Exception):
     pass
+
+
+class TranscriptsDisabled(Exception):
+    """This video has no captions."""
+
+
+class VideoUnavailable(Exception):
+    """YouTube doesn't show this video to someone who isn't signed in: it doesn't exist, it's private..."""
 
 
 # ---- Music: YouSNR is for talking ------------------------------------------------------------------------
@@ -515,7 +529,8 @@ def music_check(meta, segs=None):
 
 def get_transcript(vid, lang="en", browser=True, show=False, player=False, allow_music=False):
     """Fetch one video end to end and save it. Returns the saved record."""
-    meta = fetch_metadata(vid)
+    meta = FETCHING[vid] = fetch_metadata(vid)
+    step("title")
     try:
         return _get_transcript(vid, meta, lang, browser, show, player, allow_music)
     except Exception as e:
@@ -527,6 +542,8 @@ def get_transcript(vid, lang="en", browser=True, show=False, player=False, allow
         BROWSER_META.pop(vid, None)
         LANG_INFO.pop(vid, None)
         raise
+    finally:
+        FETCHING.pop(vid, None)
 
 
 def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
@@ -534,14 +551,17 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
         music_check(meta)                      # official music videos and songs: no need to look further
     chapters, segs, track = [], None, None
     if browser:
-        for attempt in ((False,) if show else (True, False)):
+        # An off-screen window; the same again, giving the page 15 seconds to settle first; then fully hidden.
+        for attempt, patient in ([(False, False)] if show else [(True, False), (True, True), (False, True)]):
             try:
-                segs, chapters, track, how = fetch_browser(vid, show=show, offscreen=attempt)
+                segs, chapters, track, how = fetch_browser(vid, show=show, offscreen=attempt, patient=patient)
                 print(f"  transcript: {how}, {len(segs)} lines (exactly YouTube's transcript panel)")
                 break
             except ImportError:
                 print("  (the transcript-panel method needs:  python -m pip install --user playwright)")
                 break
+            except (TranscriptsDisabled, VideoUnavailable):
+                raise                              # YouTube's own answer: there's nothing else to try
             except Exception as e:
                 print(f"  transcript panel {'(off-screen window) ' if attempt else ''}failed: "
                       f"{e.__class__.__name__}: {str(e).splitlines()[0] if str(e) else ''}")
@@ -572,7 +592,7 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
                 print("  (the player method needs:  python -m pip install --user playwright)")
                 raise e
             except Exception as e2:
-                if e2.__class__.__name__ in NO_TRANSCRIPT:
+                if e2.__class__.__name__ in NO_TRANSCRIPT | UNAVAILABLE:
                     raise
                 why2 = str(e2).splitlines()[0] if str(e2) else ""
                 print(f"  player method failed too: {e2.__class__.__name__}: {why2}")
@@ -612,6 +632,7 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
         pass
     write_page(d)
     write_indexes()
+    step("saved")
     return d
 
 
@@ -910,6 +931,33 @@ _PLAYER_INFO_JS = r"""() => { try {
           sb: ((r.storyboards || {}).playerStoryboardSpecRenderer || {}).spec || ''};
 } catch (e) { return null } }"""
 
+# Can this video be watched, and does it have captions? From the page itself and, once it's loaded, the player.
+_STATE_JS = r"""() => { try {
+  const p = document.getElementById('movie_player'), rs = [window.ytInitialPlayerResponse];
+  try { rs.push(p && p.getPlayerResponse && p.getPlayerResponse()); } catch (e) {}
+  const s = ((rs[0] || rs[1] || {}).playabilityStatus) || {};
+  return {status: s.status || '', reason: s.reason || '', tracks: Math.max(0, ...rs.map(r =>
+    ((((r || {}).captions || {}).playerCaptionsTracklistRenderer || {}).captionTracks || []).length))};
+} catch (e) { return null } }"""
+
+
+def settled(state, known):
+    """The answer YouTube's page already gives, as an exception to raise, or None: go and look for the transcript.
+    known: YouTube gave us this video's title, so it exists."""
+    status, why = (state or {}).get("status") or "", ((state or {}).get("reason") or "").replace("’", "'")
+    if status == "OK":
+        return None if state["tracks"] else TranscriptsDisabled("this video has no captions")
+    if status == "LIVE_STREAM_OFFLINE":
+        return TranscriptsDisabled(why or "it hasn't started yet")
+    # "Confirm you're not a bot" and "try again later" are about us, not the video. So might a bare "Video
+    # unavailable" be, for a video that exists.
+    if not status or re.search(r"not a bot|try again later|unusual traffic", why, re.I):
+        return None
+    if not known or re.search(r"private|your age|members|your country|removed|deleted|terminated|no longer", why, re.I):
+        return VideoUnavailable(why or status)
+    return None
+
+
 # Switch the player to the original audio track. YouTube's audio-track objects aren't documented, so
 # match on any of their values (the track id like "en-US.4" or a name containing "original").
 _ORIGINAL_AUDIO_JS = r"""(want) => {
@@ -1065,9 +1113,10 @@ _OPEN_JS = r"""() => {
 }"""
 
 
-def fetch_browser(vid, show=False, offscreen=False):
+def fetch_browser(vid, show=False, offscreen=False, patient=False):
+    """The transcript from YouTube's own panel. patient: give the page far longer to settle before touching it."""
     from playwright.sync_api import sync_playwright
-    replies, log = [], []
+    replies, parsed, log = [], [], []
 
     def say(msg):
         log.append(msg)
@@ -1077,6 +1126,7 @@ def fetch_browser(vid, show=False, offscreen=False):
         browser = _launch(p, show, offscreen)
         ctx = browser.ctx
         say(f"opened {browser.name}" + ("" if show else " (off-screen window)" if offscreen else " (hidden)"))
+        step("browser open")
         try:
             if BASE.startswith("https://www.youtube.com"):
                 ctx.add_cookies(yt_cookies())
@@ -1113,17 +1163,36 @@ def fetch_browser(vid, show=False, offscreen=False):
 
         best, dom, base_stamps, duration = ([], [], ""), None, 0, 0
         try:
+            def ask(js):
+                try:
+                    return page.evaluate(js) or {}
+                except Exception:
+                    return {}
+
             page.goto(yt_watch_url(vid), wait_until="domcontentloaded", timeout=60000)
+            step("page")
+            info, state = ask(_PLAYER_INFO_JS), ask(_STATE_JS)
+            if state.get("status") == "OK" and not state["tracks"]:
+                page.wait_for_timeout(2500)          # the player may know of captions the page didn't mention
+                state = ask(_STATE_JS)
+            m = meta_from_player(info)
+            if m:
+                BROWSER_META[vid] = m
+            no = settled(state, bool((FETCHING.get(vid) or {}).get("title")))
+            if no:
+                say(f"YouTube says: {state['status']} {state['reason']}".rstrip() + f", {state['tracks']} caption tracks")
+                raise no
             try:
-                page.wait_for_selector("#description, ytd-watch-metadata", timeout=20000)
+                # Not "#description": the first one on YouTube's page is an icon that never shows, and waiting for it
+                # took the full 20 seconds, for every video (until Dec 24, 2026).
+                page.wait_for_selector("ytd-watch-metadata", timeout=20000)
                 say("video page loaded")
             except Exception:
                 say("video page loaded, but no description box found")
+            page.wait_for_timeout(15000 if patient else 1000)
+            step("description")
             page.evaluate("() => { const v = document.querySelector('video'); if (v) v.pause(); }")
-            try:
-                info = page.evaluate(_PLAYER_INFO_JS) or {}
-            except Exception:
-                info = {}
+            info = info or ask(_PLAYER_INFO_JS)
             m = meta_from_player(info)
             if m:
                 BROWSER_META[vid] = m
@@ -1135,7 +1204,12 @@ def fetch_browser(vid, show=False, offscreen=False):
                         f"(original: {orig['name'] if orig else '?'}; region {info.get('gl') or '?'})")
                     if orig and picked and orig["id"] != picked["id"]:
                         try:
-                            say(page.evaluate(_ORIGINAL_AUDIO_JS, orig["id"]))
+                            for _ in range(20):                      # the player takes a moment to be ready
+                                did = page.evaluate(_ORIGINAL_AUDIO_JS, orig["id"])
+                                if did.startswith("switch"):
+                                    break
+                                page.wait_for_timeout(400)
+                            say(did)
                             page.wait_for_timeout(1500)
                         except Exception as e:
                             say(f"couldn't switch the audio ({e.__class__.__name__})")
@@ -1145,43 +1219,59 @@ def fetch_browser(vid, show=False, offscreen=False):
             except Exception:
                 duration = 0
 
+            def heard():                                 # YouTube's reply with the transcript is here
+                while len(parsed) < len(replies):        # (read each reply once: some are big)
+                    parsed.append(_parse_panel(replies[len(parsed)][1]))
+                return any(x[0] for x in parsed)
+
             def opened():
-                if any(_parse_panel(body)[0] for _, body in replies):
+                if heard():
                     return True
+                if count() < base_stamps + 3:
+                    return False
+                for _ in range(12):                      # new timestamps on screen: their reply should be close
+                    page.wait_for_timeout(250)
+                    if heard():
+                        return True
                 return count() >= base_stamps + 3
 
             steps = [
                 ('"...more" (description)', lambda: page.locator(
-                    "tp-yt-paper-button#expand, #description-inline-expander #expand, #expand").first.click(timeout=4000)),
+                    "tp-yt-paper-button#expand, #description-inline-expander #expand, #expand").first.click(timeout=8000)),
                 ('"Show transcript"', lambda: page.get_by_role(
-                    "button", name=re.compile(r"show transcript", re.I)).first.click(timeout=4000)),
+                    "button", name=re.compile(r"show transcript", re.I)).first.click(timeout=8000)),
+                ('"Show transcript" again', lambda: page.get_by_role(
+                    "button", name=re.compile(r"show transcript", re.I)).first.click(timeout=1000)),
                 ('"Transcript" tab', lambda: page.get_by_role(
                     "tab", name=re.compile(r"^transcript$", re.I)).first.click(timeout=3000)),
                 ('"Transcript" button', lambda: page.get_by_role(
                     "button", name=re.compile(r"^transcript$", re.I)).first.click(timeout=3000)),
                 ("transcript panel (direct)", lambda: page.evaluate(_OPEN_JS)),
             ]
-            for name, step in steps:
+            for name, press in steps:
                 if closed or opened():
                     break
                 try:
-                    step()
-                    say(f"clicked {name}")
+                    press()
+                    did = "clicked"
                 except Exception:
-                    say(f"no {name} to click")
+                    did = "no"
+                say(f"{did} {name}" + (" to click" if did == "no" else ""))
+                step(f"{did} {name}")
                 if name.startswith('"...more"'):             # the description itself has timestamps:
                     page.wait_for_timeout(800)                # don't mistake those for the transcript
                     base_stamps = max(count(), base_stamps)
                     continue
-                for _ in range(12):
+                for _ in range(24 if did == "clicked" else 4):
                     if closed or opened():
                         break
-                    page.wait_for_timeout(500)
+                    page.wait_for_timeout(250)
 
             for _ in range(10):
                 if closed or opened():
                     break
                 page.wait_for_timeout(500)
+            step("transcript")
             if not closed:
                 page.wait_for_timeout(800)
                 say(f"timestamps on screen: {count()} (before: {base_stamps}); YouTube replies: "
@@ -1191,9 +1281,12 @@ def fetch_browser(vid, show=False, offscreen=False):
                 for i, (name, body) in enumerate(replies):
                     _dump(f"{vid}.reply{i:02d}.{name}.json", body)
 
-            best = max((_parse_panel(b) for _, b in replies), key=lambda r: len(r[0]), default=([], [], ""))
+            heard()
+            best = max(parsed, key=lambda r: len(r[0]), default=([], [], ""))
             if not best[0] and not closed:
                 dom = page.evaluate(_DOM_JS)
+        except (TranscriptsDisabled, VideoUnavailable):
+            raise
         except Exception as e:
             snapshot(".error")
             if closed or "closed" in str(e).lower():
@@ -1306,10 +1399,6 @@ def _parse_panel(resp):
 # a real browser playing the video (those requests carry the player's own proof-of-origin token).
 # So: open the video in a hidden Chrome/Edge, switch CC on, and keep the caption file the player loads.
 
-class TranscriptsDisabled(Exception):
-    pass
-
-
 def parse_caption_body(body):
     """Caption file (json3, srv3 or srv1) -> [(start_s, dur_s, text)], one entry per cue."""
     body = body.strip()
@@ -1389,6 +1478,9 @@ def fetch_player_captions(vid, show=False, save_raw=False):
                 page.wait_for_selector("#movie_player, .html5-video-player", timeout=20000)
             except Exception:
                 say("no video player on the page")
+            no = settled(page.evaluate(_STATE_JS), bool((FETCHING.get(vid) or {}).get("title")))
+            if no:
+                raise no
             tracks = page.evaluate(_TRACKS_JS)
             if isinstance(tracks, dict):                  # a bot check or error page, not "no captions"
                 raise RuntimeError(f"YouTube didn't play the video for the browser ({tracks.get('blocked', '')[:120]})")
@@ -1864,7 +1956,8 @@ def write_indexes(index=None):
     (DOCS / "index.html").write_text(home, encoding="utf-8")
     (DOCS / "recent").mkdir(exist_ok=True)
     (DOCS / "recent" / "index.html").write_text(recent_page(items), encoding="utf-8")
-    (DOCS / "404.html").write_text((TEMPLATES / "404.html").read_text(encoding="utf-8"), encoding="utf-8")
+    (DOCS / "404.html").write_text((TEMPLATES / "404.html").read_text(encoding="utf-8").replace(
+        "{{REASONS}}", json.dumps(REASONS, ensure_ascii=False)), encoding="utf-8")
     (DOCS / "CNAME").write_text("yousnr.com\n", encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
     (DOCS / "ids.json").write_text(json.dumps([d["id"] for d in items]), encoding="utf-8")
@@ -1920,10 +2013,11 @@ PER_VISITOR_PER_HOUR = 20     # new (uncached) videos one visitor can trigger pe
 MIN_GAP_SECONDS = 3           # pause between YouTube fetches
 JOB_WAIT = 45                 # a page's request waits this long, then hears "still working" and asks again
                               # (Cloudflare cuts requests at 100 s, which the page would show as "offline")
+USUAL_SECONDS = 10            # what a new video takes, until this run has measured a few
 JOB_KEEP = 60                 # keep a finished fetch's answer this long for the page that's waiting on it
 MAX_JOBS = 8                  # new videos waiting their turn at once, at most
 BLOCK_COOLDOWN = 15 * 60      # back off this long if YouTube says "too many requests"
-MISSING_RETRY = 24 * 3600     # re-check unavailable videos after a day
+MISSING_RETRY = 6 * 3600      # re-check unavailable videos after this
 NO_CAPTIONS_RETRY = 3 * 3600  # captions can appear later (new uploads get them within hours): re-check sooner
 NEW_UPLOAD_RETRY = 30 * 60    # ...and much sooner for videos from the last two days
 NOT_LOADED_RETRY = 30 * 60    # YouTube showed the video but not its transcript: try that video again after this
@@ -1931,6 +2025,24 @@ PUSH_EVERY = 5 * 60           # publish new pages to GitHub at most this often
 PUSH_SOON = 60                # ...but a new video's excerpt after just a minute
 PAGES_BUILDS_PER_HOUR = 9     # GitHub Pages: a soft limit of 10 builds an hour
 MISSING = DATA / "_missing.json"
+NOT_VIDEOS = {"wp-includes", "server-info", "credentials"}    # 11 letters like a video ID, but it's someone probing the site
+
+# Why there's no transcript to show. 404.html says it to people; plain_page() writes it out for everything else.
+REASONS = {
+    "no_captions": ("No captions yet", "YouTube didn’t have captions for this video when we checked. New uploads usually "
+                    "get them within a few hours, so try again later."),
+    "music": ("Music videos aren’t on YouSNR", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
+    "unavailable": ("This video isn’t available", "It may be private, removed, age-restricted or region-locked."),
+    "busy": ("Busy right now", "YouTube asked us to slow down. Try again in about {mins}."),
+    "full": ("Busy right now", "Other new videos are ahead of this one. Try again in about {mins}."),
+    "slow_down": ("That’s a lot of new videos", "You’ve opened many new videos in a short time. Try again in a bit."),
+    "not_loaded": ("YouTube didn’t give us this transcript", "YouTube showed the video but its transcript wouldn’t load. "
+                   "Try again in about 30 minutes."),
+    "offline": ("The transcript server is offline", "New videos can’t be fetched right now. Videos already on YouSNR still "
+                "work. Try again later."),
+    "failed": ("Something went wrong", "Couldn’t get this transcript. Try again in a minute."),
+    "not_here": ("Not on YouSNR yet", "A video’s transcript is made the first time someone opens it."),
+}
 
 NO_TRANSCRIPT = {"TranscriptsDisabled", "NoTranscriptFound", "NoTranscriptAvailable"}
 UNAVAILABLE = {"VideoUnavailable", "VideoUnplayable", "AgeRestricted", "InvalidVideoId", "NotTranslatable"}
@@ -2088,6 +2200,7 @@ class Fetcher:
         self.pending = []          # IDs fetched since the last push
         self.push_soon = False     # publish without waiting the usual PUSH_EVERY (a new video's excerpt)
         self.on_new = None         # called with a new video's ID when there's no word check to wait for
+        self.took = []             # how long the last few new videos took, in seconds
         self.missing, self.missing_mtime = {}, 0
         self._reload_missing()
 
@@ -2109,12 +2222,23 @@ class Fetcher:
         hits.append(now)
         return True
 
-    def page(self, vid, ip, poll=False):
+    def ready_in(self, vid):
+        """About how many seconds until a video that's being fetched is ready, going by how long the last few took."""
+        each = sorted(self.took)[len(self.took) // 2] if self.took else USUAL_SECONDS
+        with self.jobs_lock:
+            job = self.jobs.get(vid)
+            ahead = sum(not j["done"].is_set() and j["start"] < job["start"] for j in self.jobs.values()) if job else 0
+        so_far = time.time() - self.last_fetch if self.lock.locked() else 0
+        return max(8, each * (ahead + 1) - so_far)
+
+    def page(self, vid, ip, poll=False, wait=None):
         """Returns (status, content_type, body, seconds). A new video is fetched in the background; with
-        poll=True this answers 202 ("still working") after JOB_WAIT seconds instead of keeping the request
-        open, because Cloudflare cuts any request that takes over 100 s (the page then just asks again).
+        poll=True this answers 202 ("still working") after JOB_WAIT seconds (or `wait`) instead of keeping the
+        request open, because Cloudflare cuts any request that takes over 100 s (the page then just asks again).
         seconds = how long the answer took to make (the whole fetch, for a fetched video)."""
         t0 = time.time()
+        if vid in NOT_VIDEOS:
+            return 404, "application/json", json.dumps({"error": "unavailable"}), 0.0
         f = DATA / f"{vid}.json"
         if f.exists():
             return 200, "text/html; charset=utf-8", render_page(json.loads(f.read_text(encoding="utf-8"))), time.time() - t0
@@ -2141,12 +2265,12 @@ class Fetcher:
                 job = self.jobs.get(vid)                     # someone else may have just started it
                 if job is None:
                     if sum(not j["done"].is_set() for j in self.jobs.values()) >= MAX_JOBS:
-                        return 503, "application/json", json.dumps({"error": "busy", "retry": 60}), time.time() - t0
+                        return 503, "application/json", json.dumps({"error": "full", "retry": 60}), time.time() - t0
                     if not self._visitor_ok(ip):
                         return 429, "application/json", json.dumps({"error": "slow_down"}), time.time() - t0
                     job = self.jobs[vid] = {"done": threading.Event(), "result": None, "start": time.time(), "end": 0}
                     threading.Thread(target=self._run_job, args=(vid, job), daemon=True).start()
-        if job["done"].wait(JOB_WAIT if poll else 15 * 60):
+        if job["done"].wait(wait if wait is not None else JOB_WAIT if poll else 15 * 60):
             return (*job["result"], job["end"] - job["start"])
         return 202, "application/json", json.dumps({"working": True, "secs": int(time.time() - job["start"])}), time.time() - t0
 
@@ -2173,8 +2297,11 @@ class Fetcher:
             if wait > 0:
                 time.sleep(wait)
             self.last_fetch = time.time()
+            _STEPS.update(t0=self.last_fetch, now=[])
             try:
                 d = get_transcript(vid, self.lang, browser=self.browser)
+                self.took = [*self.took[-4:], time.time() - self.last_fetch]
+                _STEPS["last"] = {"secs": round(self.took[-1], 1), "steps": _STEPS["now"]}
             except Exception as e:
                 name = e.__class__.__name__
                 msg = str(e)
@@ -2213,6 +2340,79 @@ class Fetcher:
             return 200, "text/html; charset=utf-8", render_page(d)
         finally:
             self.lock.release()
+
+
+# ---------------------------------------------------------------- opened without a script
+# yousnr.com/ID for a new video is a waiting screen whose script asks the server for the transcript. AI tools, link
+# previews and old browsers don't run it, so Cloudflare sends them to /api/open/ID instead (deploy/worker.js). A new
+# transcript takes around ten seconds, longer in a queue, and some of them give up sooner: hold on for the ones that
+# can wait, and tell the others when to come back.
+HTML = "text/html; charset=utf-8"
+OPEN_FIRST = 3                # an answer that's there within this many seconds goes out as it is
+OPEN_WAIT = 55                # hold on this long for a new transcript (many tools give up after a minute)
+OPEN_BEAT = 2                 # ...sending a blank line this often, so the other end knows it's still coming
+HASTY = {"ChatGPT-User", "Perplexity-User"}      # known to give up after 5-8 seconds, so they're never held
+
+_PREVIEWS = re.compile(r"discord|slack|twitterbot|facebookexternalhit|facebot|telegram|whatsapp|linkedin|reddit|skype|"
+                       r"bluesky|cardyb|mastodon|embedly|iframely|snapchat|viber", re.I)
+_FOR_SOMEONE = re.compile(r"-user\b|duckassist", re.I)       # reading one page because a person asked
+_CRAWLERS = re.compile(r"bot\b|crawl|spider|slurp|externalagent", re.I)
+
+
+def visitor(agent):
+    """(name, kind) from a User-Agent, for something that doesn't run scripts. kind: "preview" (a link was shared),
+    "crawler" (reads the whole web by itself) or "reader" (AI tools, scripts, old browsers)."""
+    a = re.sub(r"\+?https?://\S+|\S+@\S+", " ", agent or "")      # their own links and addresses would confuse it
+    m = (re.search(r"[\w.-]*(?:bot|crawl|spider|slurp|-user|external|assist)[\w.-]*", a, re.I)
+         or re.match(r"\s*(?!Mozilla)[\w.-]+", a))
+    name = m[0].strip()[:40] if m else "a browser" if "Mozilla" in a else "unnamed"
+    kind = ("preview" if _PREVIEWS.search(a) else "reader" if _FOR_SOMEONE.search(a)
+            else "crawler" if _CRAWLERS.search(a) else "reader")
+    return name, kind
+
+
+def about(secs):
+    """25 -> "25 seconds", 130 -> "2 minutes"."""
+    if secs < 55:
+        return f"{max(5, 5 * round(secs / 5))} seconds"
+    n = round(secs / 60) or 1
+    return f"{n} minute" + ("s" if n != 1 else "")
+
+
+def plain_page(vid, why=None, retry=None, secs=None):
+    """What 404.html's script would show, written out: why there's no transcript (a REASONS key), or, with secs,
+    that it's being made and is ready in about that long. That one carries a preview of the video, too."""
+    e = html.escape
+    page = (TEMPLATES / "404.html").read_text(encoding="utf-8")
+    page = re.sub(r"<script>.*?</script>\n?", "", page, flags=re.S)
+    if secs is None:
+        head, text = REASONS.get(why) or REASONS["failed"]
+        text, more = e(text.replace("{mins}", about(retry or 300))), ""
+        title, tags = f"{head} — YouSNR", ""
+    else:
+        seen = {**(FETCHING.get(vid) or {}), **(BROWSER_META.get(vid) or {})}
+        name, by = seen.get("title") or "", seen.get("channel") or ""
+        head = "Getting the transcript…"
+        text = (("“" + e(name) + "”" + (f" by {e(by)}" if by else "") if name else "This video")
+                + " isn’t here yet. This is the first time anyone has opened it on YouSNR, so its transcript is being "
+                  f"made now. Open this same address again in about {about(secs)} to read it.")
+        more = ('<p class="mute">Reading this with a tool, and still getting this message after that? '
+                "It may be showing a saved copy: add ?2 to the end of the address.</p>")
+        title = (f"{name} — Transcript" if name else "YouTube transcript")
+        desc = (f"{by}. " if by else "") + "Read this video as a transcript, with timestamps and chapters."
+        img = f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"
+        tags = "".join(f'\n<meta {k}="{n}" content="{e(v)}">' for k, n, v in (
+            ("name", "description", desc), ("property", "og:site_name", "YouSNR"), ("property", "og:title", title),
+            ("property", "og:description", desc), ("property", "og:type", "article"),
+            ("property", "og:url", f"{SITE}/{vid}/"), ("property", "og:image", img), ("property", "og:image:width", "480"),
+            ("property", "og:image:height", "360"), ("name", "twitter:card", "summary_large_image")))
+        tags += f'\n<meta http-equiv="refresh" content="{int(secs) + 3}">'
+        title += " | YouSNR"
+    body = (f'<a class="brand" href="{SITE}/"><span class="you">You</span><span class="snr">SNR</span></a><h2>{e(head)}</h2>'
+            f'<p>{text}</p>{more}<p><a href="https://www.youtube.com/watch?v={vid}">Watch it on YouTube</a> · '
+            f'<a href="{SITE}/recent/">Browse transcripts</a></p>')
+    page = page.replace("<title>YouSNR</title>", f"<title>{e(title)}</title>" + tags, 1)
+    return re.sub(r'(<div class="wrap" id="msg">).*?(</div>)', lambda m: m[1] + body + m[2], page, count=1, flags=re.S)
 
 
 _publish_lock = threading.Lock()
@@ -2736,18 +2936,60 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 self.send_header("Access-Control-Allow-Origin", origin)
                 self.send_header("Vary", "Origin")
 
-        def _send(self, status, ctype, body):
+        def _send(self, status, ctype, body, retry=None):
             b = body.encode("utf-8")
             self.send_response(status)
             self.send_header("Content-Type", ctype)
             self.send_header("Content-Length", str(len(b)))
             self.send_header("Cache-Control", "no-store")
+            if retry:
+                self.send_header("Retry-After", str(int(retry)))
             self._cors()
             self.end_headers()
             try:
                 self.wfile.write(b)
             except (BrokenPipeError, ConnectionResetError):
                 pass                       # visitor closed the tab before it finished
+
+        def _open(self, vid):
+            """A video's page for anything that doesn't run the site's script (see "opened without a script")."""
+            t0, ip = time.time(), self.headers.get("CF-Connecting-IP") or self.client_address[0]
+            who, kind = visitor(self.headers.get("User-Agent"))
+            if kind == "crawler" and not (DATA / f"{vid}.json").exists():     # a crawler is no reason to make one
+                return self._send(404, HTML, plain_page(vid, "not_here"))
+
+            def note(what):
+                print(f"{time.strftime('%H:%M:%S')}  {vid}  {what}  {time.time() - t0:.1f}s  {ip}  {who}")
+
+            code, _, body, _ = fetcher.page(vid, ip, True, OPEN_FIRST)
+            held = code == 202 and kind == "reader" and who not in HASTY and fetcher.ready_in(vid) < OPEN_WAIT - 5
+            if held:                                 # it'll be ready while they wait
+                try:
+                    self.send_response(200)
+                    self.send_header("Content-Type", HTML)
+                    self.send_header("Cache-Control", "no-store")
+                    self.end_headers()
+                    while code == 202 and time.time() - t0 < OPEN_WAIT:
+                        self.wfile.write(b"\n")
+                        code, _, body, _ = fetcher.page(vid, ip, True, OPEN_BEAT)
+                except (BrokenPipeError, ConnectionResetError):
+                    return note("gave up")
+            retry = None
+            if code == 202:
+                retry = fetcher.ready_in(vid)
+                body = plain_page(vid, secs=retry)
+                code = 200 if kind == "preview" else 202
+            elif code != 200:
+                j = json.loads(body)
+                retry = j.get("retry") or {429: 600, 502: 60}.get(code)
+                body, code = plain_page(vid, j.get("error"), retry), 503 if code == 502 else code
+            note(code)
+            if not held:
+                return self._send(code, HTML, body, retry)
+            try:
+                self.wfile.write(body.encode("utf-8"))
+            except (BrokenPipeError, ConnectionResetError):
+                note("gave up")
 
         def do_OPTIONS(self):
             self.send_response(204)
@@ -2760,7 +3002,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
             if path == "/api/health":
                 return self._send(200, "application/json", json.dumps(
                     {"ok": True, "videos": len(_load_index()), "paused_for": max(0, int(fetcher.cooldown_until - time.time())),
-                     "tunnel": TUNNEL["state"], "up": int(time.time() - started)}))
+                     "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"]}))
             if path == "/api/meters":                # the header's "what's left" tiles
                 return self._send(200, "application/json", json.dumps(meters()))
             m = re.fullmatch(r"/api/excerpt/([A-Za-z0-9_-]{11})", path)
@@ -2792,11 +3034,14 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
             if m:
                 vid = m.group(1)
                 ip = self.headers.get("CF-Connecting-IP") or self.client_address[0]
-                poll = "poll=1" in (urllib.parse.urlparse(self.path).query or "")
-                status, ctype, body, secs = fetcher.page(vid, ip, poll)
+                q = urllib.parse.urlparse(self.path).query or ""
+                status, ctype, body, secs = fetcher.page(vid, ip, "poll=1" in q, 0 if "wait=0" in q else None)
                 if status != 202:                    # "still working" answers would just be noise
                     print(f"{time.strftime('%H:%M:%S')}  {vid}  {status}  {secs:.1f}s  {ip}")
                 return self._send(status, ctype, body)
+            m = re.fullmatch(r"/api/open/([A-Za-z0-9_-]{11})", path)
+            if m:
+                return self._open(m.group(1))
             if path.startswith("/api/"):
                 return self._send(404, "application/json", json.dumps({"error": "not_found"}))
             return super().do_GET()        # local preview of the site, like GitHub Pages
