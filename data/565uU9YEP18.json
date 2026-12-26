@@ -1,0 +1,735 @@
+{
+ "id": "565uU9YEP18",
+ "title": "I'm Sorry for Starting This",
+ "channel": "Marques Brownlee",
+ "published": "20261218",
+ "description": "Should've seen this coming.\n\nProtect your new iPhone Duo with dbrand at http://dbrand.com/iphone-duo\n\nMKBHD Merch: http://shop.MKBHD.com\n\nPlaylist of MKBHD Intro music: https://goo.gl/B3AWV5\n\n~\nhttp://twitter.com/MKBHD\nhttp://instagram.com/MKBHD\nhttp://facebook.com/MKBHD",
+ "chapters": [
+  {
+   "start": 2,
+   "title": "Chapter 1: The early interview days"
+  },
+  {
+   "start": 153,
+   "title": "Chapter 2: The flood of CEO requests"
+  },
+  {
+   "start": 224,
+   "title": "Chapter 3: The shift to PR scripts"
+  },
+  {
+   "start": 399,
+   "title": "Chapter 4: The final straw with Apple"
+  },
+  {
+   "start": 511,
+   "title": "Chapter 5: Reflecting on the format"
+  },
+  {
+   "start": 686,
+   "title": "Chapter 6: Changing the interview focus"
+  },
+  {
+   "start": 736,
+   "title": "Chapter 7: Sponsor and closing"
+  }
+ ],
+ "duration": 820,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/565uU9YEP18/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjvzJfZBg==|48#27#100#10#10#0#default#rs$AOn4CLAFkySjVbJZXG-vQWRqpglJd0h93g|89#45#166#10#10#5000#M$M#rs$AOn4CLA9A3QK5rRL8mjNmiQUplGtTs_xyg|179#90#166#5#5#5000#M$M#rs$AOn4CLBVbt0OgpWEbNlmsX6DEIOZdpEUvA|359#180#166#3#3#5000#M$M#rs$AOn4CLB5KVgGa_grHDCqUwBaGzl-4Q_RPQ",
+ "segments": [
+  {
+   "start": 2.461,
+   "dur": 5.333,
+   "text": "All right, so at the end of the year, I always feel a bit retrospective and sort of look back at the year of videos.",
+   "label": "0:02"
+  },
+  {
+   "start": 7.794,
+   "dur": 9.945,
+   "text": "And one thought that I've had a lot come up lately is tech CEO interview videos used to be kind of interesting and now they're not anymore.",
+   "label": "0:07"
+  },
+  {
+   "start": 17.739,
+   "dur": 7.833,
+   "text": "And so I'd like to at least take my partial responsibility for how that's gone, because I don't think that's gone very well.",
+   "label": "0:17"
+  },
+  {
+   "start": 25.572,
+   "dur": 9.294,
+   "text": "Now, if I rewind for a bit, The first in-person interview I ever did was with Kobe Bryant. The Kobe Bryant in the basement of the Staples Center.",
+   "label": "0:25"
+  },
+  {
+   "start": 34.866,
+   "dur": 2.379,
+   "text": "I remember when that email actually came in.",
+   "label": "0:34"
+  },
+  {
+   "start": 37.245,
+   "dur": 10.326,
+   "text": "Like when I saw the subject line, which was basically just Nike, Kobe Bryant, Marques Brownlee, it didn't seem real, but it was like, okay, yes, obviously, yes, that's like the easiest yes ever.",
+   "label": "0:37"
+  },
+  {
+   "start": 47.571,
+   "dur": 9.366,
+   "text": "I was like 21 years old and so I was thinking about it so much, and then as the days drew closer, I had to think about, okay, what am I actually gonna ask him?",
+   "label": "0:47"
+  },
+  {
+   "start": 56.937,
+   "dur": 12.04,
+   "text": "And again, keep in mind, I've never interviewed anyone ever before I've just been, you know, a tech-obsessed kid making videos about gadgets for years, and Nike thought it would be a good idea to give me this chance.",
+   "label": "0:56"
+  },
+  {
+   "start": 68.977,
+   "dur": 9.754,
+   "text": "So basically what I landed on was as someone who's been in the league for 20-plus years, this guy probably has a pretty unique perspective on tech and like the tech",
+   "label": "1:08"
+  },
+  {
+   "start": 78.731,
+   "dur": 8.731,
+   "text": "landscape and how all of that has changed from tech in media to the broadcasting of the games, to the training, to the shoes, the equipment itself.",
+   "label": "1:18"
+  },
+  {
+   "start": 87.462,
+   "dur": 3.566,
+   "text": "And so that's what I asked about And sure enough, he did.",
+   "label": "1:27"
+  },
+  {
+   "start": 91.028,
+   "dur": 7.373,
+   "text": "He had all kinds of interesting things to say and was very professional and gracious with the kid trying to interview him I will never forget that.",
+   "label": "1:31"
+  },
+  {
+   "start": 98.401,
+   "dur": 10.169,
+   "text": "Turns out, shocker, that opened a lot of doors for me, too. A lot of people found my channel in that time. A lot of you guys probably subscribed for the first time in those couple years.",
+   "label": "1:38"
+  },
+  {
+   "start": 108.57,
+   "dur": 3.55,
+   "text": "And within three or so years of that, I was interviewing Elon Musk.",
+   "label": "1:48"
+  },
+  {
+   "start": 112.12,
+   "dur": 8.341,
+   "text": "So this was 2018. Tesla, SpaceX, renewable energy, Elon Musk. We're literally in the factory.",
+   "label": "1:52"
+  },
+  {
+   "start": 120.461,
+   "dur": 9.594,
+   "text": "And so I'm going into this one thinking, okay, surely this guy will have some interesting perspective as well to share on the tech that makes a good electric car and that makes a good factory.",
+   "label": "2:00"
+  },
+  {
+   "start": 130.055,
+   "dur": 2.373,
+   "text": "And to his credit, he did also deliver on that.",
+   "label": "2:10"
+  },
+  {
+   "start": 132.428,
+   "dur": 9.543,
+   "text": "I actually remember a lot of things I learned about, like what things are best for robots to handle in the factory versus which things are best for humans on an assembly line, stuff like that.",
+   "label": "2:12"
+  },
+  {
+   "start": 141.971,
+   "dur": 7.854,
+   "text": "He actually wanted to keep walking around the factory after, but his entourage basically cut him off to whisk him away to other things he had to go do.",
+   "label": "2:21"
+  },
+  {
+   "start": 149.825,
+   "dur": 3.637,
+   "text": "So those are the first two in-person interviews I literally ever did.",
+   "label": "2:29"
+  },
+  {
+   "start": 153.462,
+   "dur": 11.223,
+   "text": "What you guys didn't see was after that, basically every tech CEO's manager was in my inbox. Like, hey, interview our guy.",
+   "label": "2:33"
+  },
+  {
+   "start": 164.685,
+   "dur": 4.51,
+   "text": "Here's our CEO. You should do this guy too. You should interview this person. It'll be great.",
+   "label": "2:44"
+  },
+  {
+   "start": 169.195,
+   "dur": 2.718,
+   "text": "It like, it opened the floodgates to that specifically.",
+   "label": "2:49"
+  },
+  {
+   "start": 171.913,
+   "dur": 6.665,
+   "text": "Now, most of these I said no to, either because I didn't know enough about them or they weren't that interesting. No offense.",
+   "label": "2:51"
+  },
+  {
+   "start": 178.578,
+   "dur": 5.576,
+   "text": "But a number of them did hit the inbox that felt basically impossible to say no to.",
+   "label": "2:58"
+  },
+  {
+   "start": 184.154,
+   "dur": 9.106,
+   "text": "Again, at the time, I I'm using all these gadgets, reviewing, testing all this stuff, and then the CEO of a major tech company.",
+   "label": "3:04"
+  },
+  {
+   "start": 193.26,
+   "dur": 6.633,
+   "text": "I feel like that's a person that's required to have some vision of the future and I want to hear about it.",
+   "label": "3:13"
+  },
+  {
+   "start": 199.893,
+   "dur": 7.706,
+   "text": "So in 2019, I interviewed Bill Gates, former CEO of Microsoft, of course. Later that year, Satya Nadella, CEO of Microsoft.",
+   "label": "3:19"
+  },
+  {
+   "start": 207.599,
+   "dur": 7.503,
+   "text": "2020, Mark Zuckerberg, CEO of what was at that time called Facebook 2021, I interviewed Sundar Pichai, CEO of Google.",
+   "label": "3:27"
+  },
+  {
+   "start": 215.102,
+   "dur": 5.441,
+   "text": "And then most recently in 2024, I interviewed Tim Cook, at the time the CEO of Apple.",
+   "label": "3:35"
+  },
+  {
+   "start": 220.543,
+   "dur": 4.147,
+   "text": "So as I started doing more of these, I noticed something.",
+   "label": "3:40"
+  },
+  {
+   "start": 224.69,
+   "dur": 10.953,
+   "text": "I'm not sure exactly when it hit, but at some point I noticed they just stopped actually answering the questions that I was asking them.",
+   "label": "3:44"
+  },
+  {
+   "start": 235.643,
+   "dur": 3.57,
+   "text": "And I wish I could pinpoint my, like, my exact realization of this.",
+   "label": "3:55"
+  },
+  {
+   "start": 239.213,
+   "dur": 6.82,
+   "text": "I'm sure it was somewhere between Zuck admitting he uses Samsung phones and Tim Cook trying to remember what the Magic Mouse was.",
+   "label": "3:59"
+  },
+  {
+   "start": 246.033,
+   "dur": 9.218,
+   "text": "I didn't realize it, but while I saw it as a fun opportunity to hear a unique perspective on the tech we use every day, that's not in like a stuffy newspaper interview setting.",
+   "label": "4:06"
+  },
+  {
+   "start": 255.251,
+   "dur": 2.398,
+   "text": "It's a fun YouTube video.",
+   "label": "4:15"
+  },
+  {
+   "start": 257.649,
+   "dur": 2.952,
+   "text": "They saw it as a PR opportunity.",
+   "label": "4:17"
+  },
+  {
+   "start": 260.601,
+   "dur": 8.375,
+   "text": "The conversations had gone from like, conversational and probing to like, running up against a brick wall of, of PR training, basically.",
+   "label": "4:20"
+  },
+  {
+   "start": 268.976,
+   "dur": 10.922,
+   "text": "And maybe this should have been predictable, right? In hindsight, it's probably pretty obvious that the CEO of a major publicly traded tech company is not exactly going to be candid.",
+   "label": "4:28"
+  },
+  {
+   "start": 279.898,
+   "dur": 5.929,
+   "text": "They're going to be buttoned up and scripted, even if it's not hardballs and gotcha questions.",
+   "label": "4:39"
+  },
+  {
+   "start": 285.827,
+   "dur": 10.32,
+   "text": "But what I also noticed is it would also start to feel more like, rehearsed. Almost like it wouldn't be such like an off-the-cuff random interview.",
+   "label": "4:45"
+  },
+  {
+   "start": 296.147,
+   "dur": 8.424,
+   "text": "It'd be more like right next to an event that they were having or some new product announcement that just dropped and now they want to do an interview.",
+   "label": "4:56"
+  },
+  {
+   "start": 304.571,
+   "dur": 5.47,
+   "text": "Or it would become clear that they were doing a bunch of interviews like in a row, back-to-back-to-back.",
+   "label": "5:04"
+  },
+  {
+   "start": 310.041,
+   "dur": 8.08,
+   "text": "And their assistants would always be like, you know, they'd organize it, but they always like try to sort of funnel the topics to be like, hey,",
+   "label": "5:10"
+  },
+  {
+   "start": 318.121,
+   "dur": 7.46,
+   "text": "you should talk about the new stuff And the new stuff's exciting, but like, I don't want to just sit there and be like, okay, tell me about the new thing. Like,",
+   "label": "5:18"
+  },
+  {
+   "start": 325.581,
+   "dur": 4.789,
+   "text": "I want to actually have a fun ranging conversation and not feel like part of some PR plan.",
+   "label": "5:25"
+  },
+  {
+   "start": 330.37,
+   "dur": 9.11,
+   "text": "So I never agreed to provide any of the questions to the person beforehand and actually intentionally would try to veer off of the beaten path and ask them",
+   "label": "5:30"
+  },
+  {
+   "start": 339.48,
+   "dur": 10.306,
+   "text": "questions that I hadn't seen them get asked before to get them to actually think and sort of knock them out of their scripted PR flight pattern and actually have a conversation.",
+   "label": "5:39"
+  },
+  {
+   "start": 349.786,
+   "dur": 8.119,
+   "text": "But the more I tried to do this, the more they'd just be slipping and ducking questions and they would never answer the question.",
+   "label": "5:49"
+  },
+  {
+   "start": 357.905,
+   "dur": 2.963,
+   "text": "They'd always turn it into some PR talking piece.",
+   "label": "5:57"
+  },
+  {
+   "start": 360.868,
+   "dur": 11.602,
+   "text": "And what I also noticed is they started jumping on other YouTubers' channels and doing sort of scripty interview stuff as well and also not answering any of the questions.",
+   "label": "6:00"
+  },
+  {
+   "start": 372.47,
+   "dur": 9.731,
+   "text": "So and you know, I'd decline an interview and then like five days later in my sub box I would see like a whole bunch of interviews from that person and I'd be like,",
+   "label": "6:12"
+  },
+  {
+   "start": 382.201,
+   "dur": 8.209,
+   "text": "oh, I see. So if I had said yes, like, even if I'm not answering those types of like questions, it would still feel like it's",
+   "label": "6:22"
+  },
+  {
+   "start": 390.41,
+   "dur": 4.216,
+   "text": "like scripted and like part of their PR messaging play, which sucks.",
+   "label": "6:30"
+  },
+  {
+   "start": 394.626,
+   "dur": 5.215,
+   "text": "So I slowed down and I started saying yes to less and less of the tech CEO interview stuff.",
+   "label": "6:34"
+  },
+  {
+   "start": 399.841,
+   "dur": 10.109,
+   "text": "The last one I ever did, like I said, was 2024, which is interviewing Tim Cook Trying to interview Tim Cook, who is like the final boss of not answering the question.",
+   "label": "6:39"
+  },
+  {
+   "start": 409.95,
+   "dur": 3.653,
+   "text": "You can watch that video I promise I tried. I tried so hard.",
+   "label": "6:49"
+  },
+  {
+   "start": 413.603,
+   "dur": 12.394,
+   "text": "This was me going into like, you know, a 20-minute window they're giving you with a very busy person and just trying to get some insight from the person running one of the biggest tech companies ever.",
+   "label": "6:53"
+  },
+  {
+   "start": 425.997,
+   "dur": 6.273,
+   "text": "So I get in there. First of all, right off the bat, classic huge WWDC background. Okay.",
+   "label": "7:05"
+  },
+  {
+   "start": 432.27,
+   "dur": 11.581,
+   "text": "I'm sure he's thinking all these questions are going to be about WWDC, but let me open with a question on like, how does Apple see AI with this landscape of like chatbots and generative AI and AI tools. This is 2024.",
+   "label": "7:12"
+  },
+  {
+   "start": 443.851,
+   "dur": 6.006,
+   "text": "All this is booming stuff, like, what is AI to Apple right now? And I get a kind of a PR answer.",
+   "label": "7:23"
+  },
+  {
+   "start": 449.857,
+   "dur": 5.841,
+   "text": "Ask another question about AI from a sort of a different angle to try to understand that better. I get another PR answer.",
+   "label": "7:29"
+  },
+  {
+   "start": 455.698,
+   "dur": 2.982,
+   "text": "You know, this is only a 20-minute window that I have with them.",
+   "label": "7:35"
+  },
+  {
+   "start": 458.68,
+   "dur": 4.697,
+   "text": "I could try to like press and really get into this answer but it's limited time.",
+   "label": "7:38"
+  },
+  {
+   "start": 463.377,
+   "dur": 7.64,
+   "text": "So I pivot and I ask about some other stuff and I ask about the downsides of their approach and I also don't get much of an answer.",
+   "label": "7:43"
+  },
+  {
+   "start": 471.017,
+   "dur": 9.849,
+   "text": "You know, I try a bunch of other things and finally by the end, where most people might do like a sort of a rapid-fire thing, I figure that's probably too easy to just give non-answers.",
+   "label": "7:51"
+  },
+  {
+   "start": 480.866,
+   "dur": 7.396,
+   "text": "So I tried a blind ranking of Apple devices. Maybe that'll be fun. He's probably never done that before, but he somehow totally dodged that too.",
+   "label": "8:00"
+  },
+  {
+   "start": 488.262,
+   "dur": 5.282,
+   "text": "It was honestly kind of amazing. Not gonna lie, I'm still glad we got the Magic Mouse moment.",
+   "label": "8:08"
+  },
+  {
+   "start": 493.544,
+   "dur": 6.263,
+   "text": "But yeah, if you go back and watch that video, not a lot of actual question answering going on there.",
+   "label": "8:13"
+  },
+  {
+   "start": 499.807,
+   "dur": 11.487,
+   "text": "But yeah, that's the last time I tried to interview a tech CEO And I already know that this video is gonna cause a bunch of the other companies to start typing, \"Oh yeah, our CEO, interview them.",
+   "label": "8:19"
+  },
+  {
+   "start": 511.294,
+   "dur": 4.61,
+   "text": "It'll be better.\" It'll be great. Save it. You can save it, please.",
+   "label": "8:31"
+  },
+  {
+   "start": 515.904,
+   "dur": 8.328,
+   "text": "I'm done. I'm not interviewing tech CEOs anymore on this channel, because it's useless because they don't answer questions.",
+   "label": "8:35"
+  },
+  {
+   "start": 524.232,
+   "dur": 8.828,
+   "text": "And you know, I've thought about it a lot. It's obviously not just me and my interview style. Plenty of other people have interviewed tech CEOs.",
+   "label": "8:44"
+  },
+  {
+   "start": 533.06,
+   "dur": 4.837,
+   "text": "Other people try it with different things, like the sort of the podcast interview format.",
+   "label": "8:53"
+  },
+  {
+   "start": 537.897,
+   "dur": 5.387,
+   "text": "So it's like an hour-long rangy conversation that there are still some diamonds in the rough there.",
+   "label": "8:57"
+  },
+  {
+   "start": 543.284,
+   "dur": 7.409,
+   "text": "I just watched Cleo Abram interview Dario, the CEO of Anthropic, and actually get some interesting answers for what it's worth.",
+   "label": "9:03"
+  },
+  {
+   "start": 550.693,
+   "dur": 8.349,
+   "text": "So I think that hour-long podcast type of format allows for much more opportunity to press for answers than a rushed 15-to-20-minute time slot.",
+   "label": "9:10"
+  },
+  {
+   "start": 559.042,
+   "dur": 3.662,
+   "text": "So I'm glad that's still possible. And Joanna Stern's another one.",
+   "label": "9:19"
+  },
+  {
+   "start": 562.704,
+   "dur": 9.242,
+   "text": "She's been known to really dig into Apple executives in particular, which is her style as someone who comes from being a journalist. Of course, it's just way more effective than mine.",
+   "label": "9:22"
+  },
+  {
+   "start": 571.946,
+   "dur": 12.857,
+   "text": "But even then, like obviously not the CEO. I just—I, I think there's something about like when you become the CEO of the publicly traded tech company or the like, PR training walls go up and like you don't really speak candidly anymore.",
+   "label": "9:31"
+  },
+  {
+   "start": 584.803,
+   "dur": 6.872,
+   "text": "Like everything that comes out of your mouth is like a sound bite that will affect the stock price in some direction. Fun fact.",
+   "label": "9:44"
+  },
+  {
+   "start": 591.675,
+   "dur": 4.644,
+   "text": "Actually, I don't think I've ever told this story. No, I definitely haven't.",
+   "label": "9:51"
+  },
+  {
+   "start": 596.319,
+   "dur": 7.674,
+   "text": "I interviewed John Ternus like two years or so ago. And so this was before he was the CEO of Apple.",
+   "label": "9:56"
+  },
+  {
+   "start": 603.993,
+   "dur": 3.239,
+   "text": "And you know, he's one of those guys, he was the chief of hardware.",
+   "label": "10:03"
+  },
+  {
+   "start": 607.232,
+   "dur": 5.221,
+   "text": "He's been known to have opinions and like actually give interesting, insightful interviews from time to time.",
+   "label": "10:07"
+  },
+  {
+   "start": 612.453,
+   "dur": 8.854,
+   "text": "So this is 2024 and I shot this whole thing probably 20 to 30 minutes, talking about testing and durability and build quality and repair.",
+   "label": "10:12"
+  },
+  {
+   "start": 621.307,
+   "dur": 8.743,
+   "text": "So you know, it's probably a half-hour interview. I never published that interview. I never published the full thing.",
+   "label": "10:21"
+  },
+  {
+   "start": 630.05,
+   "dur": 1.359,
+   "text": "It just wasn't that interesting.",
+   "label": "10:30"
+  },
+  {
+   "start": 631.409,
+   "dur": 8.322,
+   "text": "There was just not a lot of actually good answers that I was able to get out of that. And you know, I remember that like managers and people at Apple being like kind of pissed, like, \"Why? You should do it.\"",
+   "label": "10:31"
+  },
+  {
+   "start": 639.731,
+   "dur": 6.906,
+   "text": "Like, I don't care. Sorry, I'm not going to publish something if I don't think it's good But, funny enough, the one part of that,",
+   "label": "10:39"
+  },
+  {
+   "start": 646.637,
+   "dur": 7.782,
+   "text": "like one slot of that that I did end up sharing in a video, I put it at the end of a video that I did about durability versus repairability and",
+   "label": "10:46"
+  },
+  {
+   "start": 654.419,
+   "dur": 12.981,
+   "text": "all of the testing labs I got to see and all this other stuff because it was the one answer he gave that actually had some point of view and like an actually interesting insight into the way he sees things as a head of hardware at Apple.",
+   "label": "10:54"
+  },
+  {
+   "start": 667.4,
+   "dur": 1.682,
+   "text": "And that was it.",
+   "label": "11:07"
+  },
+  {
+   "start": 669.082,
+   "dur": 8.307,
+   "text": "Now, obviously, a lot of people didn't like that clip very much, but I appreciated it at least being an insightful answer as to how they do things because he's actually close to the product.",
+   "label": "11:09"
+  },
+  {
+   "start": 677.389,
+   "dur": 8.634,
+   "text": "But basically my realization has been people with an interesting perspective on tech because they're CEO is not a good enough filter anymore.",
+   "label": "11:17"
+  },
+  {
+   "start": 686.023,
+   "dur": 6.015,
+   "text": "Like I would much rather learn something substantial from someone who's actually close to the products,",
+   "label": "11:26"
+  },
+  {
+   "start": 692.038,
+   "dur": 8.458,
+   "text": "like how something actually works or why it works the way it does or how it's made or how these people actually decide the products that get into our hands.",
+   "label": "11:32"
+  },
+  {
+   "start": 700.496,
+   "dur": 10.585,
+   "text": "Like that's not the type of stuff you typically get from the visible CEO of the company. You know, the CEOs are always good at painting like the, the visionary picture and all that leadership stuff.",
+   "label": "11:40"
+  },
+  {
+   "start": 711.081,
+   "dur": 6.398,
+   "text": "But I want to talk to people that are way more involved, like at the product level and that are closer to the tech itself,",
+   "label": "11:51"
+  },
+  {
+   "start": 717.479,
+   "dur": 8.751,
+   "text": "that are making decisions that actually affect the tech that we review and the gadgets and all that sort of fun stuff that's going to be way more entertaining",
+   "label": "11:57"
+  },
+  {
+   "start": 726.23,
+   "dur": 7.22,
+   "text": "and informative than any of the tech CEO interviews that I've done in the past. That's what I want to do more of going forward.",
+   "label": "12:06"
+  },
+  {
+   "start": 733.45,
+   "dur": 3.476,
+   "text": "Now, a brief shout-out to our channel sponsor, dbrand.",
+   "label": "12:13"
+  },
+  {
+   "start": 736.926,
+   "dur": 8.533,
+   "text": "You know, if you're gonna, if you're gonna try to keep doing CEO interviews, one question you could ask is, \"What would you do if you shipped something and then realized",
+   "label": "12:16"
+  },
+  {
+   "start": 745.459,
+   "dur": 5.186,
+   "text": "it could have been better?\" And well, dbrand answered that this month. This is their Grip case for the iPhone Duo.",
+   "label": "12:25"
+  },
+  {
+   "start": 750.645,
+   "dur": 8.266,
+   "text": "I recommended it in my review and it turns out there was one thing dbrand thought they could do better and it wasn't the hinge cover. That's still like the part of the case everybody loves.",
+   "label": "12:30"
+  },
+  {
+   "start": 758.911,
+   "dur": 6.174,
+   "text": "But it was this front piece here. See, for most folding phone cases, this thin left edge can get pretty flimsy.",
+   "label": "12:38"
+  },
+  {
+   "start": 765.085,
+   "dur": 4.378,
+   "text": "So dbrand redesigned it from the ground up and this is the new reinforced one.",
+   "label": "12:45"
+  },
+  {
+   "start": 769.463,
+   "dur": 6.352,
+   "text": "And now it's, it's like rock solid But the part that I like is that you don't have to buy another one, even if you already bought one of these cases.",
+   "label": "12:49"
+  },
+  {
+   "start": 775.815,
+   "dur": 4.561,
+   "text": "dbrand's sending out free replacements to everyone who bought a Duo Grip, even if you weren't affected by that issue.",
+   "label": "12:55"
+  },
+  {
+   "start": 780.376,
+   "dur": 7.275,
+   "text": "It's just the kind of thing that most companies would decide not to do because there's no ROI or whatever. But like, this is part of the reason I've worked with these guys for a long time.",
+   "label": "13:00"
+  },
+  {
+   "start": 787.651,
+   "dur": 5.807,
+   "text": "As someone who reviews a lot of products and even dabbles in making them, from time to time we would make the desk pad and all that.",
+   "label": "13:07"
+  },
+  {
+   "start": 793.458,
+   "dur": 6.816,
+   "text": "Like, it is a hard choice to make to go back and actually decide to revamp the product, make it better and send it to everyone. But they do it.",
+   "label": "13:13"
+  },
+  {
+   "start": 800.274,
+   "dur": 7.366,
+   "text": "So yeah, if you haven't bought a Duo Grip case yet, you will be getting this new reinforced version by default. So I recommend checking them out at the link below.",
+   "label": "13:20"
+  },
+  {
+   "start": 807.64,
+   "dur": null,
+   "text": "Either way, thank you for watching. Let me know what you think. If you have any comments or suggestions, leave them down there. Catch you guys in the next one.",
+   "label": "13:27"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-26T03:09:32+00:00"
+}
