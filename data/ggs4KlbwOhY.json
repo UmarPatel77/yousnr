@@ -1078,5 +1078,518 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-26T18:32:40+00:00"
+ "added": "2026-12-26T18:32:40+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-26T13:32:41",
+  "lines": {
+   "4": [
+    [
+     "ATL means Atlanta",
+     null
+    ],
+    [
+     "Gilligan",
+     ""
+    ],
+    [
+     "saves the day again.",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "going to be the market value. And this works for any property. I don't care if it's a",
+     null
+    ],
+    [
+     "friggin'",
+     "freaking"
+    ],
+    [
+     "[music] house, a duplex, a",
+     null
+    ],
+    [
+     "fourplex,",
+     "forplex,"
+    ],
+    [
+     "a triplex. It doesn't matter,",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "using",
+     null
+    ],
+    [
+     "Zocdoc",
+     "Zach Do"
+    ],
+    [
+     "who's sponsoring this video. That's exactly what would have saved me. You search local doctors who",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "yourself shouldn't be complicated. Go to",
+     null
+    ],
+    [
+     "zocdoc.com/benmallah",
+     "zdock.com/benmala"
+    ],
+    [
+     "or scan the QR code or click the link in the video description.",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "It's mostly all",
+     null
+    ],
+    [
+     "one bedrooms,",
+     "onebedrooms,"
+    ],
+    [
+     "but it has a lot of components to it. You got elevators, you got the chiller system, all kinds of fire alarms, uh,",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "freshening up and a remodel. Bring it up to today's standards. Okay. But the ground floor is",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "be the big money. I'm sure the ground floor is",
+     null
+    ]
+   ],
+   "66": [
+    [
+     "going on, and maybe talk about a little real estate. And while we're here,",
+     null
+    ],
+    [
+     "Aaron",
+     "Erin"
+    ],
+    [
+     "is going to inspect the property. I",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "Yeah. I hate this",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "caution tape.",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "Just put a chain up cuz that tape looks like",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "And then just put a cheap no parking sign on the inside there and the inside there. [music] Yeah. How How are you?",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "Rich. We're standing right here in the center of",
+     null
+    ],
+    [
+     "Madeira",
+     "Madera"
+    ],
+    [
+     "Beach, where you have the most beautiful beaches. You got all kinds of shops here, restaurants, hotel",
+     null
+    ]
+   ],
+   "95": [
+    [
+     "accommodations, uh, all kinds of activities going on. This is the hot spot of",
+     null
+    ],
+    [
+     "Pinellas",
+     "Penllis"
+    ],
+    [
+     "County.",
+     null
+    ]
+   ],
+   "96": [
+    [
+     "You know, most people don't realize, don't buy your first house. You buy like a",
+     null
+    ],
+    [
+     "fourplex,",
+     "forplex,"
+    ],
+    [
+     "right? And you live in one of the units, the other three tenants will",
+     null
+    ]
+   ],
+   "99": [
+    [
+     "restaurant. $60 bottle of wine.",
+     null
+    ],
+    [
+     "",
+     "And"
+    ],
+    [
+     "they charge you $575 for a B cab opus",
+     null
+    ],
+    [
+     "Overture.",
+     "overour."
+    ],
+    [
+     "$575 for one",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "bottle of wine.",
+     null
+    ],
+    [
+     "That's",
+     "It's"
+    ],
+    [
+     "ridiculous. Caviar $160 bucks. One Caesar salad 20 bucks.",
+     null
+    ]
+   ],
+   "101": [
+    [
+     "That's the only thing that's reasonable on",
+     null
+    ],
+    [
+     "this",
+     "his"
+    ],
+    [
+     "menu. I don't even know what a",
+     null
+    ],
+    [
+     "Sanuki",
+     "Suki"
+    ],
+    [
+     "olive magu has got a steak. 300 bucks. One chef cut 180 bucks.",
+     null
+    ]
+   ],
+   "117": [
+    [
+     "Mouth Yeah",
+     "[ __ ]"
+    ],
+    [
+     "It means you're a personality. You got personality.",
+     null
+    ]
+   ],
+   "119": [
+    [
+     "Take his ass back to",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "England where he belongs. Now, this is what I'm talking about.",
+     null
+    ]
+   ],
+   "122": [
+    [
+     "over here. and you knock this",
+     null
+    ],
+    [
+     "motherfucker",
+     "[ __ ]"
+    ],
+    [
+     "down, you get to walk into Big Shot deals. All right, I showed you assignment number one. Here's assignment",
+     null
+    ]
+   ],
+   "154": [
+    [
+     "All right, here we are. We're in a 1031 and we",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "find some deals, baby. And here's one right in Tampa Bay. It's",
+     null
+    ]
+   ],
+   "170": [
+    [
+     "Zocdoc.",
+     "Zach."
+    ],
+    [
+     "And don't forget",
+     null
+    ],
+    [
+     "myapartmentchoice.com",
+     "my apartmentchoice.com"
+    ],
+    [
+     "or",
+     null
+    ],
+    [
+     "benshotels.com Adios.",
+     "benshot.com."
+    ]
+   ]
+  },
+  "fixes": 25,
+  "checked_seconds": 285.5,
+  "usd": 0.0404,
+  "version": 3,
+  "flagged": [
+   [
+    "0:23",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:32",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:36",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:06",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:10",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:49",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "9:09",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "9:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:49",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:08",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "12:14",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "12:30",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "14:07",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "15:08",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:14",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
