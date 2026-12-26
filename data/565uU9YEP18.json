@@ -731,5 +731,229 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-26T03:09:32+00:00"
+ "added": "2026-12-26T03:09:32+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-25T22:09:32",
+  "lines": {
+   "25": [
+    [
+     "Again, at the time,",
+     null
+    ],
+    [
+     "",
+     "I"
+    ],
+    [
+     "I'm using all these gadgets, reviewing, testing all this stuff, and then the CEO of a major tech company.",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "They're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "be buttoned up and scripted, even if it's not hardballs and gotcha questions.",
+     null
+    ]
+   ],
+   "74": [
+    [
+     "So it's like an hour-long rangy conversation",
+     null
+    ],
+    [
+     "",
+     "that"
+    ],
+    [
+     "there are still some diamonds in the rough there.",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "I interviewed John Ternus like two years or so ago. And",
+     null
+    ],
+    [
+     "this was",
+     ""
+    ],
+    [
+     "so this was before he was the CEO of Apple.",
+     null
+    ]
+   ]
+  },
+  "fixes": 4,
+  "checked_seconds": 245.6,
+  "usd": 0.0347,
+  "version": 3,
+  "flagged": [
+   [
+    "0:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:37",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:47",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "1:31",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "3:04",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:06",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:20",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "4:39",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:45",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:18",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:25",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:39",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:49",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:00",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:23",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "7:51",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:19",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "8:44",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:57",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "9:03",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:56",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "12:16",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "13:27",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ]
+  ]
+ }
 }
