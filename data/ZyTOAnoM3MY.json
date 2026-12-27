@@ -3046,5 +3046,852 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-27T04:50:17+00:00"
+ "added": "2026-12-27T04:50:17+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-26T23:50:17",
+  "lines": {
+   "13": [
+    [
+     "so you know I knew I was I was sort of an incel",
+     null
+    ],
+    [
+     "sperg",
+     "spur"
+    ],
+    [
+     "at the time. Maybe not quite an incel but you know I was I was",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "who's like frankly unmarriageable, uh at least, you know, I don't know, maybe some people",
+     null
+    ],
+    [
+     "manage",
+     "managed"
+    ],
+    [
+     "to do it. I I'm not",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "friends and family involved. you know, our friends and family cooked a big",
+     null
+    ],
+    [
+     "potluck",
+     "potlock"
+    ],
+    [
+     "and like we just kind of did a",
+     null
+    ]
+   ],
+   "104": [
+    [
+     "one whose marriage seems to be really solid",
+     null
+    ],
+    [
+     "is",
+     "as"
+    ],
+    [
+     "Zuckerberg where that largely happened before everything got huge.",
+     null
+    ]
+   ],
+   "113": [
+    [
+     "this sort of",
+     null
+    ],
+    [
+     "LARPy",
+     "lar"
+    ],
+    [
+     "idea of it where when you do the math, it ends up not actually mattering.",
+     null
+    ]
+   ],
+   "171": [
+    [
+     "extremely fan familyfriendly. I mean, so",
+     null
+    ],
+    [
+     "if",
+     ""
+    ],
+    [
+     "you get into a dispute with your landlord over the matter of they are going to evict you because you have too",
+     null
+    ]
+   ],
+   "244": [
+    [
+     "available for a",
+     null
+    ],
+    [
+     "playdate",
+     "playd date"
+    ],
+    [
+     "during like school days and stuff, right?",
+     null
+    ]
+   ],
+   "258": [
+    [
+     "Nickland acknowledgement that we did where we had",
+     null
+    ],
+    [
+     "Nick Land",
+     "Nickland"
+    ],
+    [
+     "in town",
+     null
+    ],
+    [
+     "Yeah",
+     ""
+    ],
+    [
+     "and there were those pictures of the kids sort of crawling around on the stage that went mini viral.",
+     null
+    ]
+   ],
+   "268": [
+    [
+     "island in the in the the sort of inner sea of of British Columbia. Um it was",
+     null
+    ],
+    [
+     "Cortes",
+     "Cortez"
+    ],
+    [
+     "Island uh and and like did some",
+     null
+    ]
+   ],
+   "302": [
+    [
+     "like if you're keeping up with the Joneses, then anything which you know raises the tide as a whole is going to keep your position relative to the",
+     null
+    ],
+    [
+     "Joneses",
+     "Jones"
+    ],
+    [
+     "the same. Right.",
+     null
+    ]
+   ],
+   "305": [
+    [
+     "you're playing the likelin signaling game, you're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "lose because uh it just doesn't really have a win",
+     null
+    ]
+   ],
+   "308": [
+    [
+     "you're you're just you're always like basically if you're playing the",
+     null
+    ],
+    [
+     "Veblen",
+     "Vlin"
+    ],
+    [
+     "game effectively all of",
+     null
+    ]
+   ],
+   "310": [
+    [
+     "uh so I guess we're we're citing",
+     null
+    ],
+    [
+     "Veblen",
+     "Vein"
+    ],
+    [
+     "here. I don't know if the audience is is familiar for this episode, but basically",
+     null
+    ],
+    [
+     "Veblen Thorstein Veblen",
+     "Vein, Forstein Vein"
+    ],
+    [
+     "wrote this book,",
+     null
+    ]
+   ],
+   "311": [
+    [
+     "The",
+     ""
+    ],
+    [
+     "Theory of the Leisure Class. He invented these concepts of conspicuous consumption, kind of like keeping up with the Joneses sorts of ideas are all",
+     null
+    ]
+   ],
+   "314": [
+    [
+     "class",
+     null
+    ],
+    [
+     "striver",
+     "strivver"
+    ],
+    [
+     "via consumptive choices game which most people are doing unconsciously you know they they say like oh I need",
+     null
+    ]
+   ],
+   "342": [
+    [
+     "which is not",
+     null
+    ],
+    [
+     "true Oh Wolf",
+     ""
+    ],
+    [
+     "must be quite rich, you know. But it's it's like no, you know, I've had some successes in my my years, but like you know, I live very frugally and that's",
+     null
+    ]
+   ],
+   "345": [
+    [
+     "Yes. So, okay, the",
+     null
+    ],
+    [
+     "Veblen",
+     "Vlin"
+    ],
+    [
+     "thing is a big part of it. Um, like that's what they're actually",
+     null
+    ]
+   ],
+   "360": [
+    [
+     "woman is like borderline",
+     null
+    ],
+    [
+     "unmarriageable",
+     "unmarable"
+    ],
+    [
+     "simply because of the the social dynamics around like does anyone even have the authority to tell her to stop",
+     null
+    ]
+   ],
+   "372": [
+    [
+     "the kind of connection, the",
+     null
+    ],
+    [
+     "teleological",
+     "teological"
+    ],
+    [
+     "connection between those things is um",
+     null
+    ]
+   ],
+   "377": [
+    [
+     "work, right? Like these are the the powerful institutions that propagandize you heavily. So what does school want you to do? It wants you to behave well and like pass sit in a chair",
+     null
+    ],
+    [
+     "quietly",
+     ""
+    ],
+    [
+     "sit in your",
+     null
+    ]
+   ],
+   "381": [
+    [
+     "That's another discussion. Um, then you have brands. What do the brands want you to do? Well, they want you to play the",
+     null
+    ],
+    [
+     "Veblen",
+     "Feblin"
+    ],
+    [
+     "game, right, with their products.",
+     null
+    ]
+   ],
+   "386": [
+    [
+     "like you made level two manager or like whatever, right? It's like they've got it all",
+     null
+    ],
+    [
+     "gamified",
+     "gified"
+    ],
+    [
+     "out",
+     null
+    ]
+   ],
+   "408": [
+    [
+     "who be fruitful and multiply. Uh and and there's a there's an almost",
+     null
+    ],
+    [
+     "authorial",
+     "authoral"
+    ],
+    [
+     "intent to the laws of the universe. And",
+     null
+    ]
+   ],
+   "428": [
+    [
+     "We're all just",
+     null
+    ],
+    [
+     "Atoms bopping",
+     "Adams boopping"
+    ],
+    [
+     "around in the void. Uh you know, and and what was the other one? Um",
+     null
+    ]
+   ],
+   "437": [
+    [
+     "uh there's a lot of detail. We could talk about all that, but basically I",
+     null
+    ],
+    [
+     "imbibed",
+     "embied"
+    ],
+    [
+     "a lot of propaganda uh in my in my youth and I found it compelling.",
+     null
+    ]
+   ],
+   "443": [
+    [
+     "know, we're all just",
+     null
+    ],
+    [
+     "Atoms bopping",
+     "Adams boopping"
+    ],
+    [
+     "around in the void and and you know, we're all good anti-racists here and all these other kind of uh conventional",
+     null
+    ]
+   ],
+   "457": [
+    [
+     "Like I think it's just I have a certain fatalism about this. you know, you're not",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "want kids unless you care",
+     null
+    ]
+   ]
+  },
+  "fixes": 29,
+  "checked_seconds": 693.0,
+  "usd": 0.0982,
+  "version": 3,
+  "flagged": [
+   [
+    "1:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:11",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:01",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:12",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "36:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "37:47",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "37:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "42:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "51:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "52:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "53:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "54:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:01",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
