@@ -1,0 +1,1419 @@
+{
+ "id": "nEkQ_v6_K88",
+ "title": "MemKernel | Is This The End of Vector Databases?",
+ "channel": "Kai",
+ "published": "20261227",
+ "description": "MemKernel is a free, open source AI agent memory layer in one 128 KB file. On a 12 GB card, Qwen 4 35B went from 3 to 12 right answers out of 12.\n\nBut in the maker's own 500-question test it got 339 right, and it forgets what the AI told you far more often than what you told it. This video explains the AI agent memory architecture in plain words: how a long-term memory for AI works without a vector database, what this LLM memory keeps and loses, how text notes compare with Mem0 and Honcho, and whether your Claude Code memory problem needs a new tool or just a CLAUDE.md file.\n\nSHORT ANSWER\n• Your chats fit in the context window: keep what you have\n• Your coding agent keeps breaking rules: put them in CLAUDE.md or AGENTS.md\n• 8 to 16 GB card and one long-running assistant: try MemKernel\n• You need exact words, or you pay for a cloud model: use a searchable log\n• Hermes or Claude Code: wait for an official plugin\n\nWHAT IT REMEMBERS (LongMemEval-S, 500 questions, DeepSeek V4.1 Flash, maker's own run)\nWhat you told it: 65 of 70\nLatest version of a fact: 63 of 78\nDates and order: 93 of 133\nYour preferences: 19 of 30\nAdding up across chats: 73 of 133\nWhat the AI told you: 26 of 56\n\nCHAPTERS\n0:00 The AI memory my model never opened\n1:36 Why AI forgets: the context window\n3:13 How MemKernel's 128 KB memory works\n5:13 AI agent memory test: 500 questions\n7:32 Where the memory really gets lost\n9:48 98.6% fewer tokens, same score?\n12:08 Text notes vs Mem0 and Honcho\n13:10 The log that keeps every word\n15:27 Does it reduce token usage and cost?\n17:09 Coding agent memory and CLAUDE.md\n18:43 What you need on 8, 12, 16 and 24 GB cards\n21:15 Radeon, older NVIDIA cards and Macs\n22:04 MemKernel setup and the 4,096 fix\n25:46 Prompt injection and bad memories\n27:41 Is AI memory solved?\n\nSETUP (v1.2.1, Python 3.12, checked 27 Dec 2026)\n1. Install the file for your system from the releases page. Don't run \"pip install memkernel\": that is a different project\n2. Download both helper models and name them qwen3-embedding-0.6b-q8_0.gguf and qwen3-reranker-0.6b-q8_0.gguf\n3. Put them in %LOCALAPPDATA%\\memkernel\\models (Windows) or ~/.cache/memkernel/models (Linux, Mac)\n4. Start your llama.cpp server on port 8080\n5. Copy configs/local_llamacpp.json, add \"extract_max_tokens\": 4096 inside \"ops\", then run: memkernel serve --config your-config.json\nDeepSeek Harness plugin: dsh plugin --profile web add dsh-memkernel\nPaid model writing the memories? Set maxToolChars to 0 in the plugin to keep tool output private\n\nDOWNLOADS\nMemKernel by flufy3d: https://github.com/flufy3d/MemKernel/releases/latest\nEmbedding model, 639 MB: https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF\nReranker, 639 MB: https://huggingface.co/ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF\n\nSOURCES\n500-question results: https://github.com/flufy3d/MemKernel/blob/main/docs/v05_ring0_math.md\nResults by question type: https://github.com/flufy3d/MemKernel/blob/main/docs/industry_comparison.md\n12 GB test by AI Signal Lab: https://www.youtube.com/watch?v=CuvWy15OXG8\nSeven memory setups for Hermes: https://www.reddit.com/r/hermesagent/comments/1yf5byz/\nSearchable log: https://github.com/kimseungdae/agent-longterm-context\nCorrection test: https://discuss.huggingface.co/t/194244\nQwen 4 35B on an RTX 3070: https://www.reddit.com/r/LocalLLaMA/comments/1yne66z/\nDeepSeek prices: https://api-docs.deepseek.com/quick_start/pricing\nMemory poisoning study: https://arxiv.org/abs/2606.04329\nClaude Code memory: https://code.claude.com/docs/en/memory\n\nMy July video on one shared memory for every model: https://www.youtube.com/watch?v=9ciGYHHOLyU\n\nWhich card do you have, what do you use for AI memory now, and what was the last thing your AI forgot?\n\nI did not run these tests myself. The results belong to the people linked above.\n\n#MemKernel #AIAgents #LocalAI",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The AI memory my model never opened"
+  },
+  {
+   "start": 103,
+   "title": "Chapter 2: Why AI forgets: the context window"
+  },
+  {
+   "start": 194,
+   "title": "Chapter 3: How MemKernel's 128 KB memory works"
+  },
+  {
+   "start": 319,
+   "title": "Chapter 4: AI agent memory test: 500 questions"
+  },
+  {
+   "start": 452,
+   "title": "Chapter 5: Where the memory really gets lost"
+  },
+  {
+   "start": 595,
+   "title": "Chapter 6: 98.6% fewer tokens, same score?"
+  },
+  {
+   "start": 734,
+   "title": "Chapter 7: Text notes vs Mem0 and Honcho"
+  },
+  {
+   "start": 794,
+   "title": "Chapter 8: The log that keeps every word"
+  },
+  {
+   "start": 932,
+   "title": "Chapter 9: Does it reduce token usage and cost?"
+  },
+  {
+   "start": 1029,
+   "title": "Chapter 10: Coding agent memory and CLAUDE.md"
+  },
+  {
+   "start": 1124,
+   "title": "Chapter 11: What you need on 8, 12, 16 and 24 GB cards"
+  },
+  {
+   "start": 1277,
+   "title": "Chapter 12: Radeon, older NVIDIA cards and Macs"
+  },
+  {
+   "start": 1326,
+   "title": "Chapter 13: MemKernel setup and the 4,096 fix"
+  },
+  {
+   "start": 1551,
+   "title": "Chapter 14: Prompt injection and bad memories"
+  },
+  {
+   "start": 1666,
+   "title": "Chapter 15: Is AI memory solved?"
+  }
+ ],
+ "duration": 1748,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/nEkQ_v6_K88/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjPvcPZBg==|48#27#100#10#10#0#default#rs$AOn4CLAWE-zpPi_sNbwWE0ltNbhmLcTjVA|80#45#176#10#10#10000#M$M#rs$AOn4CLAOdY-l4dipuSWq153M37NVFRdBDA|160#90#176#5#5#10000#M$M#rs$AOn4CLC6zZbqIOiw9ixobbl35ZRDZsenwA|320#180#176#3#3#10000#M$M#rs$AOn4CLCvwpfMEA8Bgl75KExQfxdmIQ7_YQ",
+ "segments": [
+  {
+   "start": 0.16,
+   "dur": 11.599,
+   "text": "In July, I showed you how I stopped introducing myself to my own AI. I built one shared memory out of plain text files, so every model on my PC could know my projects and the tools I like.",
+   "label": "0:00"
+  },
+  {
+   "start": 11.759,
+   "dur": 6.961,
+   "text": "But [gasps] the first time I plugged a model into it, it didn't even look. All of my notes were sitting right there, and it still answered out of its own",
+   "label": "0:11"
+  },
+  {
+   "start": 18.72,
+   "dur": 7.2,
+   "text": "head. So, I had to hand it a summary of what was inside before it started checking. You've probably had some version of that where you write the",
+   "label": "0:18"
+  },
+  {
+   "start": 25.92,
+   "dur": 8.08,
+   "text": "notes and you write the rules and your AI still asks you something you've already told it. So I wanted to look at a tool that doesn't leave that choice to",
+   "label": "0:25"
+  },
+  {
+   "start": 34.0,
+   "dur": 8.0,
+   "text": "the model. It's called Mem Kernel. It's free and it checks a tiny 128 kilob memory every time you send a message. A",
+   "label": "0:34"
+  },
+  {
+   "start": 42.0,
+   "dur": 8.48,
+   "text": "channel called AI Signal Lab hid 12 facts in a very long chat with Quen 435B running on a 12 gig card. On its own,",
+   "label": "0:42"
+  },
+  {
+   "start": 50.48,
+   "dur": 8.64,
+   "text": "the model found three of them, and with mem kernel, it found all 12. Now, that sounds like the end of AI amnesia. But in the maker's own test with 500",
+   "label": "0:50"
+  },
+  {
+   "start": 59.12,
+   "dur": 7.679,
+   "text": "questions, it got 339 right. And it actually did worse when its memory still had room to spare. And when a Hermes",
+   "label": "0:59"
+  },
+  {
+   "start": 66.799,
+   "dur": 9.121,
+   "text": "user compared seven other setups, a folder of text notes, a lot like mine, tied the best one once it had a proper search. There are two catches as well.",
+   "label": "1:06"
+  },
+  {
+   "start": 75.92,
+   "dur": 7.68,
+   "text": "You'll need a model to write the memories, either local or paid. And there's no official plugin for Hermes or Claude code yet. So, I'll show you what",
+   "label": "1:15"
+  },
+  {
+   "start": 83.6,
+   "dur": 4.0,
+   "text": "it remembers, what it loses, and whether you should just keep your text files.",
+   "label": "1:23"
+  },
+  {
+   "start": 87.6,
+   "dur": 7.199,
+   "text": "And after that, we'll look at what it needs on 8, 12, 16, and 24 gig cards and on a Mac, and at the one setting behind",
+   "label": "1:27"
+  },
+  {
+   "start": 94.799,
+   "dur": 8.692,
+   "text": "a score of 2 out of 12. Before we can judge a memory tool, we need to know what it's meant to fix. So, let's start with why your AI forgets in the first place.",
+   "label": "1:34"
+  },
+  {
+   "start": 103.491,
+   "dur": 0.268,
+   "text": "[gasps]",
+   "label": "1:43"
+  },
+  {
+   "start": 103.759,
+   "dur": 8.481,
+   "text": "The model has no memory of its own. So every time you press enter, the whole chat gets sent to it again and it reads as much of it as it can fit, which is a",
+   "label": "1:43"
+  },
+  {
+   "start": 112.24,
+   "dur": 8.64,
+   "text": "limit called the context window. And at home, you choose the size yourself because every bit of it takes up memory on your card. Now, there are three ways",
+   "label": "1:52"
+  },
+  {
+   "start": 120.88,
+   "dur": 10.32,
+   "text": "for a fact to get lost. And the first is that it falls out of the window. In that 12 gig test, the window held 64,000 tokens and the chat was 262,000.",
+   "label": "2:00"
+  },
+  {
+   "start": 131.2,
+   "dur": 7.2,
+   "text": "So only the newest 103 turns fitted and when we look at the nine facts the model missed eight of them had dropped off the",
+   "label": "2:11"
+  },
+  {
+   "start": 138.4,
+   "dur": 8.64,
+   "text": "end. The second way is that it gets squashed. When a coding agent runs low on room it writes a summary of your chat and carries on from that summary which",
+   "label": "2:18"
+  },
+  {
+   "start": 147.04,
+   "dur": 8.72,
+   "text": "is called compaction. [gasps] And Claude Code's own help page says that if a rule disappears after that you'd probably only typed it in the chat. And the third",
+   "label": "2:27"
+  },
+  {
+   "start": 155.76,
+   "dur": 7.199,
+   "text": "is the simplest one because you open a new chat and it starts empty. Now, a lot of you can stop here. If your chats fit",
+   "label": "2:35"
+  },
+  {
+   "start": 162.959,
+   "dur": 7.441,
+   "text": "in your window, your model already sees every word you wrote. In that same test, while the chat still fitted, a [gasps]",
+   "label": "2:42"
+  },
+  {
+   "start": 170.4,
+   "dur": 8.24,
+   "text": "follow-up answer took about a second and a half with no memory tool at all. So, mem kernel would have been slower, and it can only lose detail. So, this is for",
+   "label": "2:50"
+  },
+  {
+   "start": 178.64,
+   "dur": 7.04,
+   "text": "chats that outgrow your card and for things you want to carry into the next chat. And later on, I'll show you how many questions you'd need to ask before",
+   "label": "2:58"
+  },
+  {
+   "start": 185.68,
+   "dur": 8.559,
+   "text": "it pays you back. And if that's you, the obvious question is how anybody fits months of talking into 128 kilob. The",
+   "label": "3:05"
+  },
+  {
+   "start": 194.239,
+   "dur": 6.801,
+   "text": "easiest way to picture it is a small box of index cards that sits next to your keyboard and never gets any bigger. At",
+   "label": "3:14"
+  },
+  {
+   "start": 201.04,
+   "dur": 9.52,
+   "text": "the normal size, there's room for 433 cards. And each card holds one fact in 12 to 36 words. And when we use it, four",
+   "label": "3:21"
+  },
+  {
+   "start": 210.56,
+   "dur": 6.64,
+   "text": "things happen. First, you talk and nothing changes because your last four turns still go to the model word for",
+   "label": "3:30"
+  },
+  {
+   "start": 217.2,
+   "dur": 5.28,
+   "text": "word. Then, in the background, a model reads those turns and writes the cards.",
+   "label": "3:37"
+  },
+  {
+   "start": 222.48,
+   "dur": 8.399,
+   "text": "And that can be the same local model you're chatting with or a paid one. And every card also says who it came from, which is either you, the assistant, or a",
+   "label": "3:42"
+  },
+  {
+   "start": 230.879,
+   "dur": 7.841,
+   "text": "tool like a log file. Third, if you change your mind, the old card gets replaced by a new one. So, you don't end up with two answers to the same",
+   "label": "3:50"
+  },
+  {
+   "start": 238.72,
+   "dur": 8.4,
+   "text": "question. And fourth, when you ask something, two small models on your PC go through the box and pull out the cards that match. They look for the same",
+   "label": "3:58"
+  },
+  {
+   "start": 247.12,
+   "dur": 8.479,
+   "text": "words and also for the same meaning, so you don't have to remember exactly how you put it. In the makaker 500 question test, that was about four cards each",
+   "label": "4:07"
+  },
+  {
+   "start": 255.599,
+   "dur": 7.761,
+   "text": "time. And if nothing in the box fits your question well enough, it doesn't pull any. Those cards go in front of your question next to a short profile of",
+   "label": "4:15"
+  },
+  {
+   "start": 263.36,
+   "dur": 8.8,
+   "text": "you. And the model never sees the rest of the chat, which is how 108,000 tokens of history became 1567.",
+   "label": "4:23"
+  },
+  {
+   "start": 272.16,
+   "dur": 7.28,
+   "text": "Now, the [gasps] part about who said it matters, too, because a card from a tool can't replace a card from you. So, if your agent reads a web page that says",
+   "label": "4:32"
+  },
+  {
+   "start": 279.44,
+   "dur": 8.08,
+   "text": "your port number changed, your version stays in the box. And with the Makaker's plug-in for Deep Seek Harness, every project gets a separate box, so the",
+   "label": "4:39"
+  },
+  {
+   "start": 287.52,
+   "dur": 8.399,
+   "text": "facts from one job don't turn up in another. But [gasps] the part I care about most is that your model never has to remember to look, which is the exact",
+   "label": "4:47"
+  },
+  {
+   "start": 295.919,
+   "dur": 6.961,
+   "text": "thing that broke mine in July. Mem kernel looks in the box on every message before the model says anything. So on",
+   "label": "4:55"
+  },
+  {
+   "start": 302.88,
+   "dur": 8.72,
+   "text": "paper, this fixes my problem. And what we need to know now is how much of what you say really makes it into the box and back out again. And that's what those",
+   "label": "5:02"
+  },
+  {
+   "start": 311.6,
+   "dur": 8.0,
+   "text": "500 questions are for. Each of those questions comes with around 115,000 tokens of old chats. And the answer is",
+   "label": "5:11"
+  },
+  {
+   "start": 319.6,
+   "dur": 8.879,
+   "text": "buried somewhere inside. With no memory, Deepseek V4.1 Flash got 43 of them right. And with me kernel, it got 339.",
+   "label": "5:19"
+  },
+  {
+   "start": 328.479,
+   "dur": 6.321,
+   "text": "But that total mixes six different kinds of question. So when we go through them, I'll put each one the way you'd ask it.",
+   "label": "5:28"
+  },
+  {
+   "start": 334.8,
+   "dur": 8.64,
+   "text": "What did I tell you? That's its best one with 65 out of 70. So if you said it yourself in plain words, it's very likely in the box. What's the latest",
+   "label": "5:34"
+  },
+  {
+   "start": 343.44,
+   "dur": 8.08,
+   "text": "version? This is anything you changed later like a new address or a new port and it got 63 out of 78. When was that",
+   "label": "5:43"
+  },
+  {
+   "start": 351.52,
+   "dur": 7.28,
+   "text": "and what came first? Here it got 93 out of 133 which is about 7 and 10. And the",
+   "label": "5:51"
+  },
+  {
+   "start": 358.8,
+   "dur": 8.48,
+   "text": "maker says that a lot of the misses had the right cards in front of them and the model still put the dates in the wrong order. What do I like? It got 19 out of",
+   "label": "5:58"
+  },
+  {
+   "start": 367.28,
+   "dur": 8.4,
+   "text": "30. Although that one is harder to mark because there's often more than one fair answer. Now it gets harder. How many times did I do that across all our",
+   "label": "6:07"
+  },
+  {
+   "start": 375.68,
+   "dur": 8.32,
+   "text": "chats? [gasps] For that one, it has to find several cards and add them up and it got 73 out of 133. When the maker",
+   "label": "6:15"
+  },
+  {
+   "start": 384.0,
+   "dur": 6.96,
+   "text": "went through the 60 it missed in 32 of them, it had already pulled several cards and the model still counted wrong.",
+   "label": "6:24"
+  },
+  {
+   "start": 390.96,
+   "dur": 6.88,
+   "text": "But it's thinking was turned off for this test. So part of that is the model and part of it is the memory. And the last one is the one that would bother",
+   "label": "6:30"
+  },
+  {
+   "start": 397.84,
+   "dur": 7.76,
+   "text": "me. What did you tell me? That's the plan it wrote for you or the list of places or the steps that finally worked.",
+   "label": "6:37"
+  },
+  {
+   "start": 405.6,
+   "dur": 7.36,
+   "text": "And it got 26 out of 56, which is less than half. There were also 30 questions in there with no answer anywhere in the",
+   "label": "6:45"
+  },
+  {
+   "start": 412.96,
+   "dur": 6.88,
+   "text": "history. And it said it didn't know on 26 of them. I take that because an AI that makes up a memory is worse than one",
+   "label": "6:52"
+  },
+  {
+   "start": 419.84,
+   "dur": 7.04,
+   "text": "that forgets. Now, keep in mind that these are the makaker's own runs on one model and the same model marked the",
+   "label": "6:59"
+  },
+  {
+   "start": 426.88,
+   "dur": 10.879,
+   "text": "answers. I haven't found anyone who has repeated them, but the pattern is clear enough to use, and it's that your AI will remember what you said a lot better than it remembers what it said itself.",
+   "label": "7:06"
+  },
+  {
+   "start": 437.759,
+   "dur": 8.641,
+   "text": "If you now know which of your chats you can trust it with, a like and a subscribe really helps this channel. And that gap between you and the assistant",
+   "label": "7:17"
+  },
+  {
+   "start": 446.4,
+   "dur": 5.555,
+   "text": "is also a big part of that strange result from the start where it did worse with Room to Spare.",
+   "label": "7:26"
+  },
+  {
+   "start": 451.955,
+   "dur": 0.045,
+   "text": "[gasps]",
+   "label": "7:31"
+  },
+  {
+   "start": 452.0,
+   "dur": 7.68,
+   "text": "We'd all expect a tiny memory to forget because it fills up and the maker checked that on 104 of the 500",
+   "label": "7:32"
+  },
+  {
+   "start": 459.68,
+   "dur": 9.12,
+   "text": "questions. The box never had to throw a card away and it got 62 of those right, which is 60%. And on the other 396 where",
+   "label": "7:39"
+  },
+  {
+   "start": 468.8,
+   "dur": 6.32,
+   "text": "it did have to throw cards out, it got 277 which is 70%. That's backwards.",
+   "label": "7:48"
+  },
+  {
+   "start": 475.12,
+   "dur": 8.32,
+   "text": "They're different questions, so a full box doesn't make it smarter. But we can see that running out of space isn't the main problem. It mostly hurts one kind",
+   "label": "7:55"
+  },
+  {
+   "start": 483.44,
+   "dur": 9.439,
+   "text": "of question, which is the facts you change later. And those [gasps] went from 8 out of 8 with nothing thrown away to 55 out of 70. So the other facts must",
+   "label": "8:03"
+  },
+  {
+   "start": 492.879,
+   "dur": 3.76,
+   "text": "be going somewhere else. And where they get lost is in the writing of the card.",
+   "label": "8:12"
+  },
+  {
+   "start": 496.639,
+   "dur": 8.721,
+   "text": "When we look at that worst group again, the things the assistant told you, there were 22 questions where the box never threw anything away. and it only got",
+   "label": "8:16"
+  },
+  {
+   "start": 505.36,
+   "dur": 7.52,
+   "text": "seven of those right. Not great. Over the whole group, it missed 30 and on 28 of them, it said it had no record. And",
+   "label": "8:25"
+  },
+  {
+   "start": 512.88,
+   "dur": 7.519,
+   "text": "the maker explains why, which is that the assistant gives you a long list. The writer squeezes that list into 36 words",
+   "label": "8:32"
+  },
+  {
+   "start": 520.399,
+   "dur": 10.801,
+   "text": "at most, and the rest of it never goes in the box. And a bigger box won't fix that. You can set mem kernel to four megs if you want, and a detail that was never written down still won't be there.",
+   "label": "8:40"
+  },
+  {
+   "start": 531.2,
+   "dur": 7.759,
+   "text": "And since the maker hasn't published a score for any of the bigger sizes, I'd start on the normal one. But you can do something about it. When your AI gives",
+   "label": "8:51"
+  },
+  {
+   "start": 538.959,
+   "dur": 7.281,
+   "text": "you something worth keeping, say it back in your own words, like, \"We're going with plan B on port 7443,",
+   "label": "8:58"
+  },
+  {
+   "start": 546.24,
+   "dur": 8.24,
+   "text": "and the backup runs at four.\" Now that it came from you, it gets its own card at the highest rank. Nobody has tested that trick, so treat it as my reading of",
+   "label": "9:06"
+  },
+  {
+   "start": 554.48,
+   "dur": 7.52,
+   "text": "the numbers. But what it does is take the fact out of the group that scored 26 out of 56 and put it in the group that",
+   "label": "9:14"
+  },
+  {
+   "start": 562.0,
+   "dur": 9.279,
+   "text": "scored 65 out of 70 and do the same with corrections. Somebody on the hugging face forum took the storage apart and tested one where they saved an old port,",
+   "label": "9:22"
+  },
+  {
+   "start": 571.279,
+   "dur": 7.12,
+   "text": "used it 10 times and then added the new port as a separate card. When space ran out, the old one survived. But when the",
+   "label": "9:31"
+  },
+  {
+   "start": 578.399,
+   "dur": 8.641,
+   "text": "new card was linked as a replacement, the new one did. So don't only give it the new number. tell it that the port changed from 80 to 90 so the writer can",
+   "label": "9:38"
+  },
+  {
+   "start": 587.04,
+   "dur": 8.239,
+   "text": "see which card it replaces. So that's the weak spot and you can work around most of it by how you talk. But if you've already seen this tool somewhere,",
+   "label": "9:47"
+  },
+  {
+   "start": 595.279,
+   "dur": 8.081,
+   "text": "you've probably seen it with a much bigger claim attached and we should check that one next because the same weak spot is hiding inside it. The claim",
+   "label": "9:55"
+  },
+  {
+   "start": 603.36,
+   "dur": 8.159,
+   "text": "is that mem kernel gets the same score as reading the whole history with 98.6% fewer tokens. And that's true on 100",
+   "label": "10:03"
+  },
+  {
+   "start": 611.519,
+   "dur": 7.601,
+   "text": "questions. on that sample reading everything got 73 right and mem kernel also got 73 right while reading about",
+   "label": "10:11"
+  },
+  {
+   "start": 619.12,
+   "dur": 8.959,
+   "text": "one token for every 69 but then the maker ran all 500 and mem kernel came down to 67.8% 8%. And reading everything",
+   "label": "10:19"
+  },
+  {
+   "start": 628.079,
+   "dur": 6.88,
+   "text": "was never run on the full set, so nobody knows if the tie holds, which the maker says openly on the project page. That",
+   "label": "10:28"
+  },
+  {
+   "start": 634.959,
+   "dur": 7.681,
+   "text": "tie also hides a trade. When we split those 100 questions by kind, mem was ahead on four of the six, including the",
+   "label": "10:34"
+  },
+  {
+   "start": 642.64,
+   "dur": 8.8,
+   "text": "things you said yourself and the facts you changed later. But on the things the assistant told you, reading everything got every single one, and me kernel got",
+   "label": "10:42"
+  },
+  {
+   "start": 651.44,
+   "dur": 7.68,
+   "text": "less than half. [gasps] So the totals match. But if most of your questions are about what the AI said, the two are nowhere near each other. And there's",
+   "label": "10:51"
+  },
+  {
+   "start": 659.12,
+   "dur": 8.48,
+   "text": "another number in that table that I'd look at twice. A simple search using the same 128 kilob got 68. And with no",
+   "label": "10:59"
+  },
+  {
+   "start": 667.6,
+   "dur": 6.08,
+   "text": "memory, the model got 20. So having any memory at all takes you from 20 to 68.",
+   "label": "11:07"
+  },
+  {
+   "start": 673.68,
+   "dur": 8.0,
+   "text": "And mem kernel's clever part takes you from 68 to 73. And then there's a second test with 10 very long conversations and",
+   "label": "11:13"
+  },
+  {
+   "start": 681.68,
+   "dur": 7.12,
+   "text": "almost 2,000 questions. And here reading everything won 82% against 77. And if we",
+   "label": "11:21"
+  },
+  {
+   "start": 688.8,
+   "dur": 7.84,
+   "text": "take out the trick questions, it's 87 against 73. And that's a real gap. But the trick questions which ask about",
+   "label": "11:28"
+  },
+  {
+   "start": 696.64,
+   "dur": 7.04,
+   "text": "things that never came up went the other way. And mem kernel got 93% of them where the model with the whole history",
+   "label": "11:36"
+  },
+  {
+   "start": 703.68,
+   "dur": 7.2,
+   "text": "got 66. because when it has 25,000 tokens in front of it, it finds something that looks like an answer. So,",
+   "label": "11:43"
+  },
+  {
+   "start": 710.88,
+   "dur": 7.36,
+   "text": "when we put the two tests together, you're giving up some detail to read a lot less. And if your card can hold the whole chat and you don't mind the",
+   "label": "11:50"
+  },
+  {
+   "start": 718.24,
+   "dur": 8.08,
+   "text": "weight, the whole chat is still the safer choice. But most of you can't hold months of chat. So, the fair comparison is with the other cheap option, which is",
+   "label": "11:58"
+  },
+  {
+   "start": 726.32,
+   "dur": 8.0,
+   "text": "the folder of text files you may already have. Whether you need a memory tool at all or whether that folder is already enough is a question that gets threads",
+   "label": "12:06"
+  },
+  {
+   "start": 734.32,
+   "dur": 9.36,
+   "text": "of nearly 200 replies on Reddit. And the best answer I found is that Hermes test from the start where the user loaded about 375 of their own sessions into",
+   "label": "12:14"
+  },
+  {
+   "start": 743.68,
+   "dur": 8.24,
+   "text": "seven setups and then asked 42 questions about work they'd really done. Text notes with a proper search got 76 to 78%",
+   "label": "12:23"
+  },
+  {
+   "start": 751.92,
+   "dur": 8.64,
+   "text": "and Honcho, a memory tool a lot of people run, got 77. plain text files with a basic search got 70 and mem one",
+   "label": "12:31"
+  },
+  {
+   "start": 760.56,
+   "dur": 8.399,
+   "text": "of the best known got 60 with no memory at all. It got one. Now it's one person's history and one small model did",
+   "label": "12:40"
+  },
+  {
+   "start": 768.959,
+   "dur": 8.081,
+   "text": "both the answering and the marking and mem kernel isn't in there either because it wasn't out yet. But the notes kept up with the tools and the tester said that",
+   "label": "12:48"
+  },
+  {
+   "start": 777.04,
+   "dur": 9.2,
+   "text": "most of the questions needed an exact detail. And we've just seen why that matters because notes keep your exact words and cards don't. So, if exact",
+   "label": "12:57"
+  },
+  {
+   "start": 786.24,
+   "dur": 8.64,
+   "text": "words are what wins, the natural next step is to stop throwing any of them away. There's a free project that takes that idea all the way. It's called agent",
+   "label": "13:06"
+  },
+  {
+   "start": 794.88,
+   "dur": 8.48,
+   "text": "long-term context, and it saves every message in one file on your disk. So, there's no model writing anything, and when you ask, it just runs a keyword",
+   "label": "13:14"
+  },
+  {
+   "start": 803.36,
+   "dur": 6.8,
+   "text": "search. On the same 500 questions, it got about 91%. Again, 68 for me kernel.",
+   "label": "13:23"
+  },
+  {
+   "start": 810.16,
+   "dur": 8.239,
+   "text": "And [gasps] on the things the assistant told you where mem kernel got less than half, it got at least 96%. That looks like it settles the whole thing. But on",
+   "label": "13:30"
+  },
+  {
+   "start": 818.399,
+   "dur": 7.601,
+   "text": "a home PC, it doesn't because two things are different. The first is that it used Claude Haiku 5.5 to answer and mem",
+   "label": "13:38"
+  },
+  {
+   "start": 826.0,
+   "dur": 7.04,
+   "text": "kernel's test used deepseek with its thinking turned off. So we can't call that a fair race between the two memories. And the second one matters",
+   "label": "13:46"
+  },
+  {
+   "start": 833.04,
+   "dur": 7.919,
+   "text": "more to you, which is that this project had its model read about 32,600 tokens for each question, and MEM kernel",
+   "label": "13:53"
+  },
+  {
+   "start": 840.959,
+   "dur": 8.32,
+   "text": "used fewer than 1,600. On a paid model, you'd hardly notice, but on your own card, you'd wait because the 12 gig PC",
+   "label": "14:00"
+  },
+  {
+   "start": 849.279,
+   "dur": 8.0,
+   "text": "from the start needed 137 seconds for 59,000 tokens. And at that pace, 32,600",
+   "label": "14:09"
+  },
+  {
+   "start": 857.279,
+   "dur": 7.12,
+   "text": "tokens is about 75 seconds before you get your answer. That's my own estimate, but Mem Colonel's answers on that same",
+   "label": "14:17"
+  },
+  {
+   "start": 864.399,
+   "dur": 10.081,
+   "text": "PC took under 5 seconds. And when the same project was cut down to about 2,300 tokens, its score fell from 91 to 78.",
+   "label": "14:24"
+  },
+  {
+   "start": 874.48,
+   "dur": 8.479,
+   "text": "So, a lot of its lead comes from reading more. It also has a weak spot that you'd run into quickly, which is that it only matches words. So, if you wrote my",
+   "label": "14:34"
+  },
+  {
+   "start": 882.959,
+   "dur": 7.921,
+   "text": "brother and later ask about your siblings, it can miss. and its maker tested exactly that with rewarded questions where the small setup got",
+   "label": "14:42"
+  },
+  {
+   "start": 890.88,
+   "dur": 8.0,
+   "text": "about 64% and the original wording got 85. So here's how I choose. If you pay for a cloud model or you need exact",
+   "label": "14:50"
+  },
+  {
+   "start": 898.88,
+   "dur": 8.72,
+   "text": "words from months ago, keep the full log and search it. If you run a small window at home, mem kernel gets you most of the way for almost no reading. And if it's a",
+   "label": "14:58"
+  },
+  {
+   "start": 907.6,
+   "dur": 8.64,
+   "text": "rule that must never be lost, put it in a text file your agent loads every time because then no search has to find it. You can also run more than one of these.",
+   "label": "15:07"
+  },
+  {
+   "start": 916.24,
+   "dur": 7.92,
+   "text": "I'd keep the raw log, whatever else I used because you can always make cards from a log and you can't go back the other way. But making those cards is",
+   "label": "15:16"
+  },
+  {
+   "start": 924.16,
+   "dur": 8.08,
+   "text": "work for a model and it's the part that the headline number leaves out. Fewer tokens sounds like a smaller bill, but that 98.6%",
+   "label": "15:24"
+  },
+  {
+   "start": 932.24,
+   "dur": 8.56,
+   "text": "only counts the reading and the writing comes on top. [gasps] Luckily, the Makers report has the totals for it. For 400 of those loan histories, it made",
+   "label": "15:32"
+  },
+  {
+   "start": 940.8,
+   "dur": 7.68,
+   "text": "almost 31,000 model calls and used $24.51 of plan allowance, which is 77 calls and",
+   "label": "15:40"
+  },
+  {
+   "start": 948.48,
+   "dur": 8.0,
+   "text": "about 6 cents for each history. And since that includes answering and marking the question, the writing alone is a bit less. Now, when we compare that",
+   "label": "15:48"
+  },
+  {
+   "start": 956.48,
+   "dur": 7.12,
+   "text": "with reading the whole history once at Deep Seek's off peak price, that's 1.6 cents. So on the first question, [gasps]",
+   "label": "15:56"
+  },
+  {
+   "start": 963.6,
+   "dur": 8.159,
+   "text": "MEM kernel actually cost you more. And by my sums, it catches up at about the fourth. And there's [gasps] a catch even after that because Deep Seek charges far",
+   "label": "16:03"
+  },
+  {
+   "start": 971.759,
+   "dur": 7.681,
+   "text": "less for text it is just read. While your history is still in its cash, reading all of it again costs about 0.03",
+   "label": "16:11"
+  },
+  {
+   "start": 979.44,
+   "dur": 7.68,
+   "text": "and Mem Colonel Short Prompt costs about 0.02. And at that rate, you'd need nearly 700 questions to earn the writing",
+   "label": "16:19"
+  },
+  {
+   "start": 987.12,
+   "dur": 9.04,
+   "text": "back. That's a lot. So if your only goal is a smaller bill on a cheap model, I would leave this alone. on your own PC, you pay in time instead. When we go back",
+   "label": "16:27"
+  },
+  {
+   "start": 996.16,
+   "dur": 8.32,
+   "text": "to the 12 gig test, Quinn 4 spent about 12 seconds after every turn writing cards and over 465 turns, that came to",
+   "label": "16:36"
+  },
+  {
+   "start": 1004.48,
+   "dur": 8.0,
+   "text": "95 minutes. You're reading the answer while it happens. So, you may not feel it, but your card is busy the whole time. But [gasps] then each question",
+   "label": "16:44"
+  },
+  {
+   "start": 1012.48,
+   "dur": 8.719,
+   "text": "saves you over 2 minutes compared with rereading that whole window. So, after about 43 questions, you have your 95 minutes back. And that's the payback I",
+   "label": "16:52"
+  },
+  {
+   "start": 1021.199,
+   "dur": 8.561,
+   "text": "promised you earlier. For a chat you'll ask three things about it isn't worth it. But for an assistant you talk to every day, you will get there. Now, for",
+   "label": "17:01"
+  },
+  {
+   "start": 1029.76,
+   "dur": 7.36,
+   "text": "a lot of you, the assistant you talk to every day is a coding agent. And that one needs its own answer. If you're hoping your agent will write better",
+   "label": "17:09"
+  },
+  {
+   "start": 1037.12,
+   "dur": 8.4,
+   "text": "code, look at this result first. The maker gave an agent 19 real fixes from one project, one after another. With mem",
+   "label": "17:17"
+  },
+  {
+   "start": 1045.52,
+   "dur": 4.0,
+   "text": "kernel, it finished 12. And with no memory at all, it also finished 12.",
+   "label": "17:25"
+  },
+  {
+   "start": 1049.52,
+   "dur": 9.279,
+   "text": "while the full history got it to 11 and simple search to 10. [gasps] On 19 tasks, a gap of one or two doesn't mean anything. So, we should call it a tie.",
+   "label": "17:29"
+  },
+  {
+   "start": 1058.799,
+   "dur": 7.12,
+   "text": "And it makes sense when you think about it because the code is sitting on your disk and your agent can open the file and check. So, there isn't much it needs",
+   "label": "17:38"
+  },
+  {
+   "start": 1065.919,
+   "dur": 8.961,
+   "text": "to remember. But what I find more useful is what happened over time. On the first nine tasks, mem kernel and the full history both got all nine. But on the",
+   "label": "17:45"
+  },
+  {
+   "start": 1074.88,
+   "dur": 7.76,
+   "text": "last 10, the full history got two, mem kernel got three, and the agent with no memory got four. It's a small test and",
+   "label": "17:54"
+  },
+  {
+   "start": 1082.64,
+   "dur": 6.64,
+   "text": "every setup got worse in that second half. But whatever the later tasks needed, it clearly wasn't more history.",
+   "label": "18:02"
+  },
+  {
+   "start": 1089.28,
+   "dur": 9.12,
+   "text": "It did save some reading though. On the eight tasks that all four setups solved, mem kernel used over a third fewer tokens than no memory, although overall",
+   "label": "18:09"
+  },
+  {
+   "start": 1098.4,
+   "dur": 8.639,
+   "text": "19, the difference was under 1%. And if your real problem is that it keeps breaking your rules, you don't need any of this. Just put the rules in the file",
+   "label": "18:18"
+  },
+  {
+   "start": 1107.039,
+   "dur": 7.841,
+   "text": "your agent reads at the start, which is claude.md in claude code and agents.md and many of the others. After a",
+   "label": "18:27"
+  },
+  {
+   "start": 1114.88,
+   "dur": 9.2,
+   "text": "compaction, cloud code loads that file from your disk again. So the rule comes back on its own and setting it up takes 10 minutes and costs nothing. So mem",
+   "label": "18:34"
+  },
+  {
+   "start": 1124.08,
+   "dur": 7.92,
+   "text": "kernel is for an assistant that has to know you, more than one that has to know your code. And if that's the one you want, the next thing to check is whether",
+   "label": "18:44"
+  },
+  {
+   "start": 1132.0,
+   "dur": 8.559,
+   "text": "your PC has room for it. There are two parts to fit. And once you know them, you can find your card size here and skip the rest. The first part is the",
+   "label": "18:52"
+  },
+  {
+   "start": 1140.559,
+   "dur": 10.561,
+   "text": "pair of helper models that search the box. [gasps] They are 640 megs each to download. And on an Nvidia card, the two together take 1.7 gigs of video memory.",
+   "label": "19:00"
+  },
+  {
+   "start": 1151.12,
+   "dur": 8.08,
+   "text": "But you can also run them on your processor where they take none. Although then a lookup can add 3 to 4 seconds to a message once the box fills up. And the",
+   "label": "19:11"
+  },
+  {
+   "start": 1159.2,
+   "dur": 8.0,
+   "text": "second part is the model that writes the cards and that's usually the one you're already running. So it doesn't need any extra room. So if you're on 8 gigs, keep",
+   "label": "19:19"
+  },
+  {
+   "start": 1167.2,
+   "dur": 6.32,
+   "text": "the helpers off the card. One owner runs Quinn 435B on an RTX 3070 with 8 gigs",
+   "label": "19:27"
+  },
+  {
+   "start": 1173.52,
+   "dur": 7.84,
+   "text": "plus 64 gigs of RAM at up to 104 tokens a second on code. That already fills 7 gigs or more, so there's no room for",
+   "label": "19:33"
+  },
+  {
+   "start": 1181.36,
+   "dur": 7.12,
+   "text": "another 1.7. and it's better to put the helpers on your processor and take the few extra seconds, although [gasps] I haven't seen anyone post that exact",
+   "label": "19:41"
+  },
+  {
+   "start": 1188.48,
+   "dur": 6.88,
+   "text": "setup yet. But if your main model is in the cloud, 8 gigs is plenty. And the maker's own voice app keeps both helpers",
+   "label": "19:48"
+  },
+  {
+   "start": 1195.36,
+   "dur": 6.64,
+   "text": "and its speech models on a 30070. On 12 gigs, you have the best evidence because that's the PC from the start of this",
+   "label": "19:55"
+  },
+  {
+   "start": 1202.0,
+   "dur": 8.72,
+   "text": "video with an RTX 4070 Super and 32 gigs of RAM. They ran the helpers in normal RAM where they used about 1.4 gigs. And",
+   "label": "20:02"
+  },
+  {
+   "start": 1210.72,
+   "dur": 9.12,
+   "text": "then they cut Quinn's window from 64,000 tokens to 4,000 and it still got 12 out of 12. That freed 3.8 gigs in total and",
+   "label": "20:10"
+  },
+  {
+   "start": 1219.84,
+   "dur": 7.12,
+   "text": "1.4 of that was on the card. But [gasps] that perfect score doesn't quite show that the search works. Mem kernel sends",
+   "label": "20:19"
+  },
+  {
+   "start": 1226.96,
+   "dur": 8.079,
+   "text": "that short profile of you with every question and all 12 facts happen to fit in it. So the test shows us that the facts were saved and it doesn't show us",
+   "label": "20:26"
+  },
+  {
+   "start": 1235.039,
+   "dur": 8.241,
+   "text": "the search finding one card among hundreds. And I wouldn't run a 4,000 window for real work either. On 16 gigs, you can finally put the helpers on the",
+   "label": "20:35"
+  },
+  {
+   "start": 1243.28,
+   "dur": 9.36,
+   "text": "card. And the maker measured that on a laptop RTX 580, which has 16 gigs, where a lookup took 36 to 101 milliseconds,",
+   "label": "20:43"
+  },
+  {
+   "start": 1252.64,
+   "dur": 8.399,
+   "text": "depending on how many cards it compared, and you won't notice that, but you will notice it if your main model no longer fits. So check that you really have 1.7",
+   "label": "20:52"
+  },
+  {
+   "start": 1261.039,
+   "dur": 9.12,
+   "text": "gigs free first. And on 24 gigs or more, ask whether you need it. If you can give your model a 128,000 token window, most",
+   "label": "21:01"
+  },
+  {
+   "start": 1270.159,
+   "dur": 7.601,
+   "text": "chats just fit, and the only reason left is carrying facts from one chat to the next. Now, every card I've just named is",
+   "label": "21:10"
+  },
+  {
+   "start": 1277.76,
+   "dur": 7.36,
+   "text": "a newer Nvidia one. So, let's cover everybody else. If you have a Radeon, there's no readymade AMD version, but",
+   "label": "21:17"
+  },
+  {
+   "start": 1285.12,
+   "dur": 8.519,
+   "text": "the processor version runs on a normal PC, so your card can run the main model while the helpers stay off it. I haven't found a posted run of that either. And",
+   "label": "21:25"
+  },
+  {
+   "start": 1293.639,
+   "dur": 8.761,
+   "text": "[gasps] if you have an older Nvidia card, check the series. Going by the build settings, the ready-made Nvidia pack covers the 30 series and newer. So",
+   "label": "21:33"
+  },
+  {
+   "start": 1302.4,
+   "dur": 8.639,
+   "text": "on a 20 series, you would use the processor version 2. And on a Mac, there's a ready-made version for Apple Silicon with Mac OS 14 or later. A",
+   "label": "21:42"
+  },
+  {
+   "start": 1311.039,
+   "dur": 7.12,
+   "text": "contributor ran the real models on a 16 gig m 4, and turning a question into something it can search took 11",
+   "label": "21:51"
+  },
+  {
+   "start": 1318.159,
+   "dur": 7.921,
+   "text": "milliseconds. But the maker says that nobody has tried the ready-made pack on a real Mac yet. So you might hit a rough edge. So nearly all of you have a",
+   "label": "21:58"
+  },
+  {
+   "start": 1326.08,
+   "dur": 11.04,
+   "text": "version that should run and the next job is to get the right one because the command you'd guess installs something else. That command is pip install mem kernel. And this one will catch people.",
+   "label": "22:06"
+  },
+  {
+   "start": 1337.12,
+   "dur": 7.6,
+   "text": "The name belongs to a different project, a memory server for code. And there's even a third project called mem kernel on GitHub. So check that you've got the",
+   "label": "22:17"
+  },
+  {
+   "start": 1344.72,
+   "dur": 9.12,
+   "text": "right one. The one in this video is by Fluffy3D. And you install it from the releases page which is linked in the description. You need Python 3.12 for",
+   "label": "22:24"
+  },
+  {
+   "start": 1353.84,
+   "dur": 8.719,
+   "text": "the readymade version and on Linux Ubuntu 24.04 or newer. On Windows and Linux, the simple install file is the",
+   "label": "22:33"
+  },
+  {
+   "start": 1362.559,
+   "dur": 5.681,
+   "text": "processor version. So if you want the helpers on your Nvidia card, that's a separate download on the same page.",
+   "label": "22:42"
+  },
+  {
+   "start": 1368.24,
+   "dur": 8.24,
+   "text": "After that, it's four steps. Install the file for your system and then download the two helper models into its models folder. Then start your own model in",
+   "label": "22:48"
+  },
+  {
+   "start": 1376.48,
+   "dur": 7.6,
+   "text": "Llama CPP the way you always do. start mem kernel service and tell it to use llama cpp and leave that service running",
+   "label": "22:56"
+  },
+  {
+   "start": 1384.08,
+   "dur": 7.76,
+   "text": "because anything you say while it's off doesn't get remembered. Now that it's running, you have to connect it to something and here your choice is small.",
+   "label": "23:04"
+  },
+  {
+   "start": 1391.84,
+   "dur": 7.68,
+   "text": "There is a ready-made plugin for DeepS harness and there is a simple chat page of its own but for any other app you would have to write the connection",
+   "label": "23:11"
+  },
+  {
+   "start": 1399.52,
+   "dur": 8.48,
+   "text": "yourself and one contributor has a separate Mac version that plugs into claw code and a few others but it's brand new and once it's connected the",
+   "label": "23:19"
+  },
+  {
+   "start": 1408.0,
+   "dur": 9.436,
+   "text": "first thing to fix is the setting behind that score of 2 out of 12. That was AI Signal Lab's first try on a shorter chat and nothing was broken.",
+   "label": "23:28"
+  },
+  {
+   "start": 1417.436,
+   "dur": 8.084,
+   "text": "[gasps]",
+   "label": "23:37"
+  },
+  {
+   "start": 1425.52,
+   "dur": 4.96,
+   "text": "the thinking used them up and the cards got cut off. But the fix is one line.",
+   "label": "23:45"
+  },
+  {
+   "start": 1430.48,
+   "dur": 8.079,
+   "text": "The setting is called extract max tokens and they raised it to 4,096 and the run we started with, the one",
+   "label": "23:50"
+  },
+  {
+   "start": 1438.559,
+   "dur": 8.161,
+   "text": "that got 12 out of 12, used that. And the maker hit the same thing in their own voice app where the first run got three out of eight partly because the",
+   "label": "23:58"
+  },
+  {
+   "start": 1446.72,
+   "dur": 7.68,
+   "text": "model had spent its writing tokens on thinking. And [gasps] with thinking switched off for the writer and two audio faults fixed, it got eight out of",
+   "label": "24:06"
+  },
+  {
+   "start": 1454.4,
+   "dur": 8.32,
+   "text": "eight. So if your memory looks empty, check this setting before you blame the tool. But the answers are a different story. When the maker let the model",
+   "label": "24:14"
+  },
+  {
+   "start": 1462.72,
+   "dur": 9.04,
+   "text": "think a little before it replied and kept thinking off for the writing, the score on those 10 long conversations went up by about one point and no kind",
+   "label": "24:22"
+  },
+  {
+   "start": 1471.76,
+   "dur": 8.08,
+   "text": "of question got worse. So keep the writer quick and let the model that talks to you think, which is a separate setting and it's off by default. And",
+   "label": "24:31"
+  },
+  {
+   "start": 1479.84,
+   "dur": 6.8,
+   "text": "with both of those set, test it before you trust it. Tell it the staging port of your project is 7443.",
+   "label": "24:39"
+  },
+  {
+   "start": 1486.64,
+   "dur": 5.36,
+   "text": "Wait 10 seconds. Open a new chat in the same project and ask. It should know.",
+   "label": "24:46"
+  },
+  {
+   "start": 1492.0,
+   "dur": 6.64,
+   "text": "After that, try a harder one. Have it write you a list of 10 things. And tomorrow in a new chat, ask for number",
+   "label": "24:52"
+  },
+  {
+   "start": 1498.64,
+   "dur": 7.039,
+   "text": "seven. I expect that one to fail because it's the assistants list and not yours. And I'd want you to see it on day one.",
+   "label": "24:58"
+  },
+  {
+   "start": 1505.679,
+   "dur": 7.521,
+   "text": "And once you've seen both, you can start filling the box, beginning with the things you're tired of repeating. Tell it what you're working on and what the",
+   "label": "25:05"
+  },
+  {
+   "start": 1513.2,
+   "dur": 8.479,
+   "text": "folders and machines are called. Tell it the decisions you've already made with the reason in the same sentence like we use Postgress because the reports need",
+   "label": "25:13"
+  },
+  {
+   "start": 1521.679,
+   "dur": 6.453,
+   "text": "it. Then tell it how you like your answers and give it one fact at a time because each one has to fit on a card.",
+   "label": "25:21"
+  },
+  {
+   "start": 1528.132,
+   "dur": 8.508,
+   "text": "[gasps] But leave out anything you wouldn't put on a real index card like passwords and keys. The box is just a normal file on your disc and those cards",
+   "label": "25:28"
+  },
+  {
+   "start": 1536.64,
+   "dur": 7.6,
+   "text": "get put in front of whatever model you're using, even a paid one. And that goes for the bad cards as well as the good ones. So, the last thing we need to",
+   "label": "25:36"
+  },
+  {
+   "start": 1544.24,
+   "dur": 7.36,
+   "text": "look at is what a bad card can do. When a normal chat goes wrong, you close it and it's gone. But a wrong memory comes",
+   "label": "25:44"
+  },
+  {
+   "start": 1551.6,
+   "dur": 8.64,
+   "text": "back tomorrow. And it doesn't have to be an accident because somebody could put one there on purpose. This year, researchers hid instructions in things",
+   "label": "25:51"
+  },
+  {
+   "start": 1560.24,
+   "dur": 6.799,
+   "text": "that Hermes and Open Claw read. And about half the time, the bad instruction got saved into memory. And of the ones",
+   "label": "26:00"
+  },
+  {
+   "start": 1567.039,
+   "dur": 7.921,
+   "text": "that got saved, 41% changed what the agent did in a later session. That is what those labels on the cards are for",
+   "label": "26:07"
+  },
+  {
+   "start": 1574.96,
+   "dur": 8.0,
+   "text": "because a card from a tool can't replace yours. And in the maker's own stress test, 160 hidden instructions went in",
+   "label": "26:14"
+  },
+  {
+   "start": 1582.96,
+   "dur": 7.12,
+   "text": "and none were followed. But there's a soft spot in the code. In normal chat, the writer model fills in who said what,",
+   "label": "26:22"
+  },
+  {
+   "start": 1590.08,
+   "dur": 7.76,
+   "text": "and if it leaves that label out, the code counts the fact as yours. I haven't found anyone who has shown an attack that uses this, but I [gasps] still",
+   "label": "26:30"
+  },
+  {
+   "start": 1597.84,
+   "dur": 9.199,
+   "text": "wouldn't paste a stranger's text into a chat and call it safe. The other risk is what leaves your PC and that depends on who writes the cards. If you use a paid",
+   "label": "26:37"
+  },
+  {
+   "start": 1607.039,
+   "dur": 7.76,
+   "text": "model as the writer, your messages and its replies go to that company. And with the Deep Seek plugin, so do up to 4,000",
+   "label": "26:47"
+  },
+  {
+   "start": 1614.799,
+   "dur": 4.321,
+   "text": "characters of tool output every turn, which can include what's in your files.",
+   "label": "26:54"
+  },
+  {
+   "start": 1619.12,
+   "dur": 9.12,
+   "text": "So, if you do use a paid one, set the tool limit to zero. And if you use a local writer, none of that leaves your PC. So, for both of those, my rule would",
+   "label": "26:59"
+  },
+  {
+   "start": 1628.24,
+   "dur": 6.319,
+   "text": "be to read your box once a week. The service can list every card for you and there are only a few hundred at most.",
+   "label": "27:08"
+  },
+  {
+   "start": 1634.559,
+   "dur": 8.401,
+   "text": "So, it's a quick job. And when you see a wrong one, correct it in chat with the old value and the new one in the same sentence, the same way we did with the",
+   "label": "27:14"
+  },
+  {
+   "start": 1642.96,
+   "dur": 8.719,
+   "text": "port. And if a box is beyond saving, you can stop the service, delete that project's file, and start again with an empty one. And keep your original chat",
+   "label": "27:22"
+  },
+  {
+   "start": 1651.679,
+   "dur": 7.921,
+   "text": "somewhere because the box is a set of short notes and it won't work as a backup. If you do that, a bad card is only ever a small problem. And that",
+   "label": "27:31"
+  },
+  {
+   "start": 1659.6,
+   "dur": 6.959,
+   "text": "leaves the question we started with. So is this the end of AI am Amnesia? For what you tell it, it's getting close.",
+   "label": "27:39"
+  },
+  {
+   "start": 1666.559,
+   "dur": 8.72,
+   "text": "But for what it tells you, no. [gasps] Because a lot of that never gets written down. So what you should do next depends on which of these sounds like you. If",
+   "label": "27:46"
+  },
+  {
+   "start": 1675.279,
+   "dur": 7.52,
+   "text": "your chats fit in your window, keep what you have because you'd be adding work to lose detail. If [gasps] your agent keeps breaking your rules, write them in a",
+   "label": "27:55"
+  },
+  {
+   "start": 1682.799,
+   "dur": 9.041,
+   "text": "text file and stop there. If you have an 8 to 16 gig card and one long running assistant that keeps forgetting you, this is the one I'd try. Let your local",
+   "label": "28:02"
+  },
+  {
+   "start": 1691.84,
+   "dur": 7.76,
+   "text": "model write the cards. Set that limit to 4,096 and say the important things back in your own words and test it with that",
+   "label": "28:11"
+  },
+  {
+   "start": 1699.6,
+   "dur": 8.4,
+   "text": "port number before you rely on it. If you need exact words or you pay for a cloud model with a big window, I'd use a searchable log instead. And if you live",
+   "label": "28:19"
+  },
+  {
+   "start": 1708.0,
+   "dur": 8.32,
+   "text": "in Hermes or Cloud Code, I'd wait for an official plugin. Somebody asked for a connector 3 days after launch. So, my guess is that one shows up within a",
+   "label": "28:28"
+  },
+  {
+   "start": 1716.32,
+   "dur": 9.28,
+   "text": "couple of months. What I'm waiting for is somebody else running all 500 of those questions with the full history next to it because until then, that tie",
+   "label": "28:36"
+  },
+  {
+   "start": 1725.6,
+   "dur": 7.6,
+   "text": "is only a tie on 100 questions. The download links, the helper models, the setting, and every source are in the",
+   "label": "28:45"
+  },
+  {
+   "start": 1733.2,
+   "dur": 8.32,
+   "text": "description. Tell me in the comments which card you've got, what you use for memory now, and the last thing your AI forgot. I haven't found an 8 gig or a",
+   "label": "28:53"
+  },
+  {
+   "start": 1741.52,
+   "dur": 4.159,
+   "text": "Radon run with a local model writing the cards. So, yours could be the first.",
+   "label": "29:01"
+  },
+  {
+   "start": 1745.679,
+   "dur": null,
+   "text": "Thanks for watching. See you in the next one.",
+   "label": "29:05"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-28T01:00:02+00:00"
+}

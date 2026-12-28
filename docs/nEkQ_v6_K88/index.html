@@ -1,0 +1,1344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MemKernel | Is This The End of Vector Databases? — Transcript | YouSNR</title>
+<meta name="description" content="In July, I showed you how I stopped introducing myself to my own AI. I built one shared memory out of plain text files, so every model on my PC could know …">
+<link rel="canonical" href="https://yousnr.com/nEkQ_v6_K88/">
+<meta property="og:site_name" content="YouSNR">
+<meta property="og:title" content="MemKernel | Is This The End of Vector Databases? — Transcript">
+<meta property="og:description" content="In July, I showed you how I stopped introducing myself to my own AI. I built one shared memory out of plain text files, so every model on my PC could know …">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yousnr.com/nEkQ_v6_K88/">
+<meta property="og:image" content="https://i.ytimg.com/vi/nEkQ_v6_K88/hqdefault.jpg">
+<meta property="og:image:width" content="480">
+<meta property="og:image:height" content="360">
+<meta property="og:image:alt" content="MemKernel | Is This The End of Vector Databases?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MemKernel | Is This The End of Vector Databases? — Transcript">
+<meta name="twitter:description" content="In July, I showed you how I stopped introducing myself to my own AI. I built one shared memory out of plain text files, so every model on my PC could know …">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/nEkQ_v6_K88/hqdefault.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--p0:#065fd4;--p1:#a8480b;--p2:#0f7a53;--p3:#7b2fc4;--p4:#a8175f;--p5:#5b6169;--fixbg:rgba(6,95,212,.10);--bg:#fff;--fg:#0f0f0f;--mute:#606060;--chip:#f2f2f2;--chip-on:#0f0f0f;--chip-on-fg:#fff;--hover:#f2f2f2;--line:#e5e5e5;--hit:#fff3a3;--now:#dcebff;--accent:#065fd4}
+@media (prefers-color-scheme:dark){:root{--p0:#6db3ff;--p1:#f2a56b;--p2:#6fcf97;--p3:#c59cf7;--p4:#ff8ec4;--p5:#b9bec5;--fixbg:rgba(62,166,255,.18);--bg:#0f0f0f;--fg:#f1f1f1;--mute:#aaa;--chip:#272727;--chip-on:#f1f1f1;--chip-on-fg:#0f0f0f;--hover:#272727;--line:#3f3f3f;--hit:#6b5d00;--now:#173a5e;--accent:#3ea6ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/20px Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 64px;position:relative;left:0;transition:left .25s}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+.brand{font-size:20px;letter-spacing:-.3px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
+.tag{color:var(--mute);font-size:12px}
+.brandrow{display:flex;align-items:baseline;gap:14px}
+.navlink{font-size:14px;font-weight:500;color:var(--mute)}.navlink:hover{color:var(--fg)}
+.meterbox{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
+.meters{display:grid;grid-template-columns:auto auto;gap:5px 18px;font-size:11px;line-height:15px;color:var(--mute)}
+.meters.three{grid-template-columns:auto auto auto}.meters[hidden]{display:none}
+.meters .meter{display:block;white-space:nowrap;background:none;color:inherit;border:0;border-radius:4px;padding:0;margin:0;font:inherit;text-align:left;cursor:pointer}
+.meters .meter b{color:var(--fg);font-weight:600}.meters .meter.low b{color:#e5484d}
+.meters .meter .sub{display:block;white-space:normal;font-size:10.5px;line-height:14px}
+.meters .meter:hover .name,.meters .meter:focus-visible .name{text-decoration:underline dotted;text-underline-offset:2px}
+.meters .meter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.support{font-size:11px;line-height:15px;color:var(--mute)}.support a{color:var(--accent);text-decoration:none}
+.support a:hover{text-decoration:underline}.support.low .lead{color:#e5484d}
+.support .mitog{background:none;border:0;border-radius:0;padding:0;margin:0;font:inherit;color:var(--accent);cursor:pointer}
+.support .mitog:hover{text-decoration:underline}
+.meterinfo{max-width:540px;margin:4px 0 2px;padding:2px 0 2px 10px;border-left:2px solid var(--line);font-size:11.5px;line-height:16px;color:var(--mute)}
+.meterinfo[hidden]{display:none}
+.meterinfo h4{margin:7px 0 1px;font:600 11.5px/16px Roboto,Arial,sans-serif;color:var(--fg)}
+.meterinfo h4:first-child{margin-top:0}.meterinfo h4 a{font-weight:400;color:var(--accent);margin-left:6px}
+.meterinfo .mi-note{margin-top:7px;font-size:10.5px}
+@media (max-width:520px){.meterbox{width:100%}.meters,.meters.three{width:100%;grid-template-columns:1fr 1fr}.meterinfo{max-width:none}}
+.top .meterbox{margin:0 auto}
+.vid{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
+.vid img{width:168px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;flex:none;background:var(--chip)}
+.vid h1{font-size:18px;line-height:26px;margin:0 0 4px;font-weight:700}
+.meta{color:var(--mute);font-size:13px}
+.cut{margin:16px 0 4px;padding:0 0 0 14px;border-left:3px solid var(--fg)}
+.cut figcaption{font:500 11px/16px Roboto,Arial,sans-serif;color:var(--mute);text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;cursor:help}
+.cut blockquote{margin:0;font:italic 400 18px/27px Georgia,'Times New Roman',serif;color:var(--fg)}
+.cut blockquote a{color:inherit;text-decoration:none}.cut blockquote a:hover{text-decoration:underline}
+.cut .gap{color:var(--mute);font-style:normal;padding:0 2px}
+.meta a{color:var(--accent)}
+
+.panel{border:1px solid var(--line);border-radius:12px}
+.head{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);border-radius:12px 12px 0 0;padding:12px 16px 12px}
+.head h3{margin:0 0 12px;font-size:20px;line-height:28px;font-weight:700}
+.head .title{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;margin:0 0 12px}.head .title h3{margin:0}
+.hint{display:none;font-size:13px;line-height:18px;color:var(--mute)}.hasframes .hint{display:block}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tab{border:0;background:var(--chip);color:var(--fg);font:500 14px Roboto,Arial,sans-serif;padding:6px 12px;border-radius:8px;cursor:pointer}
+.tab[aria-selected=true]{background:var(--chip-on);color:var(--chip-on-fg)}
+.tools{margin-left:auto;display:flex;flex-wrap:wrap;gap:4px}
+.tool{border:0;background:none;color:var(--mute);font:500 12px Roboto,Arial,sans-serif;padding:6px 8px;border-radius:16px;cursor:pointer}
+.tool:hover{background:var(--hover);color:var(--fg)}
+.search{display:flex;gap:8px;align-items:center;margin-top:10px}
+.search input{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:20px;padding:7px 14px;font:14px Roboto,Arial,sans-serif;outline:none;min-width:0}
+.search input:focus{border-color:var(--accent)}
+.count{color:var(--mute);font-size:12px;min-width:60px;text-align:right}
+
+.body{padding:4px 0 8px}
+.ch{font-size:16px;line-height:22px;font-weight:700;margin:20px 16px 4px}
+.ch:first-child{margin-top:12px}
+.seg{display:block;padding:8px 16px;border-radius:8px;margin:0 4px}
+.seg:hover{background:var(--hover)}
+.hasframes .seg{touch-action:manipulation;cursor:pointer}.seg.open{background:var(--hover)}
+.peek{margin:2px 16px 12px;padding:10px;border:1px solid var(--line);border-radius:12px}
+.peek .slot{max-width:100%}
+.peek .screen{position:relative;width:100%;height:100%;border-radius:8px;overflow:hidden;background:var(--chip)}
+.peek .big{width:100%;height:100%;background-repeat:no-repeat;cursor:pointer}
+.peek .play{position:absolute;left:10px;bottom:10px;border:0;border-radius:20px;padding:8px 14px 8px 12px;background:rgba(0,0,0,.78);color:#fff;font:500 14px/20px Roboto,Arial,sans-serif;font-variant-numeric:tabular-nums;cursor:pointer}
+.peek .screen:hover .play,.peek .play:focus-visible{background:#c00}
+.peek .screen iframe{position:absolute;left:0;top:0;width:100%;height:100%;border:0;z-index:1}
+.peek.live .big,.peek.live .play{cursor:default}.peek.live .screen .play{background:rgba(0,0,0,.78)}.screen.mini .big,.screen.mini .play{display:none}
+.peek .minibar{display:none}
+.screen.mini{position:fixed;right:16px;bottom:16px;z-index:5;width:356px;height:236px;background:var(--bg);border:1px solid var(--line);box-shadow:0 6px 24px rgba(0,0,0,.28)}
+.screen.mini iframe{height:200px}
+.screen.mini .minibar{position:absolute;left:0;right:0;bottom:0;display:flex;height:34px;align-items:center;justify-content:space-between;padding:0 4px 0 6px}
+.minibar button,.cap button{border:0;background:none;color:var(--mute);font:500 12px/18px Roboto,Arial,sans-serif;padding:6px 8px;border-radius:14px;cursor:pointer;font-variant-numeric:tabular-nums}
+.minibar button:hover,.cap button:hover{background:var(--hover);color:var(--fg)}
+.cap button{padding:2px 8px;margin:-2px 0}
+/* the page moves left a little so the player in the corner doesn't cover the words */
+@media (min-width:761px) and (max-width:1535px){.cornered .wrap{left:calc(max(0px,100vw - 1148px) - (100vw - 760px)/2)}}
+@media (prefers-reduced-motion:reduce){.wrap{transition:none}}
+.now{background:var(--now)}.ln.now{border-radius:3px;box-shadow:0 0 0 2px var(--now)}
+.peek .strip{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.peek .strip .frame{border-radius:4px;background-color:var(--chip);background-repeat:no-repeat;cursor:pointer;outline-offset:1px}
+.peek .strip .frame.on{outline:2px solid var(--accent)}.peek .strip .frame.star{position:relative}
+.peek .strip .frame.star:after{content:'★';position:absolute;right:3px;top:0;font-size:12px;color:#f5a524;text-shadow:0 0 2px #000}
+.peek .cap{margin-top:8px;font-size:12px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.peek .cap a{color:var(--accent)}
+.shots{display:flex;flex-wrap:wrap;gap:8px;margin:2px 20px 12px}
+.shot{position:relative;display:block;max-width:100%;border-radius:8px;overflow:hidden;line-height:0;color:#fff;text-decoration:none}
+.shot .pic{display:block;max-width:100%;background-color:var(--chip);background-repeat:no-repeat}
+.shot .when{position:absolute;left:6px;bottom:6px;background:rgba(0,0,0,.75);font:500 12px/18px Roboto,Arial,sans-serif;padding:0 6px;border-radius:4px}
+.shot:hover .when,.shot:focus-visible .when{background:#cc0000}.shot:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nopics .shots,.picsfail .shots,.searching .shots,.paramode #body>.shots{display:none}
+.seg .ts{display:inline-block;font-size:12px;line-height:18px;font-weight:500;color:var(--mute);font-variant-numeric:tabular-nums;margin-bottom:2px}
+.seg .tx{display:block;font-size:14px;line-height:20px}
+.nots .seg .ts{display:none}
+#paras{display:none}.paramode #paras{display:block}.paramode #body>.seg,.paramode #body>.ch{display:none}
+.para{padding:10px 16px}.para .tx{line-height:22px}
+/* Speakers: set like a printed interview. A narrow column (about 64 characters a line; 45 to 75 reads best), the names
+   in the margin, space instead of boxes, and colour on the names alone. */
+#talk{display:none}.talkmode #talk{display:block}
+.talkmode #body>.seg,.talkmode #body>.ch,.talkmode #body>.shots,.talkmode #paras,.talkmode #pg,.talkmode .notalk{display:none}
+#talk{max-width:682px;margin:0 auto;padding:6px 8px 24px}
+.who{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 4px;margin:8px 0 2px 104px}
+.who button{border:0;background:none;color:var(--mute);font:500 13px/20px Roboto,Arial,sans-serif;padding:3px 9px;border-radius:14px;cursor:pointer;margin-left:-9px;margin-right:9px}
+.who button:hover{background:var(--hover)}.who button[aria-pressed=true]{background:var(--chip)}
+.who .extra,.who.all .more{display:none}.who.all .extra{display:inline-block}
+.who button span{color:var(--mute);font-weight:400;font-variant-numeric:tabular-nums}
+.aibit{margin:0 0 10px 104px;color:var(--mute);font-size:12px;line-height:18px;max-width:528px}
+#talk .ch{margin:30px 0 2px 104px}
+.say{display:grid;grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:16px;align-items:baseline;padding:4px 0;margin:0}
+.say.first{margin-top:12px}
+.say .nm{grid-column:1;text-align:right;font:500 13px/18px Roboto,Arial,sans-serif;overflow-wrap:anywhere}
+.say .ts{grid-column:1;text-align:right;margin:0;font-weight:400;font-size:11px;line-height:14px}
+.say .tx{grid-column:2;grid-row:1/span 2;font:400 17px/27px Georgia,'Noto Serif','Times New Roman',serif;text-wrap:pretty;max-width:528px;overflow-wrap:break-word}
+.say:not(.first) .nm{display:none}.searching .say .nm{display:block}
+.say:hover,.say.open{background:none}
+@media (hover:hover){.say .ln:hover{background:var(--hover);border-radius:3px;box-shadow:0 0 0 2px var(--hover)}}
+.p0>.nm,.who .p0 b,.aside.p0 b{color:var(--p0)}.p1>.nm,.who .p1 b,.aside.p1 b{color:var(--p1)}.p2>.nm,.who .p2 b,.aside.p2 b{color:var(--p2)}.p3>.nm,.who .p3 b,.aside.p3 b{color:var(--p3)}.p4>.nm,.who .p4 b,.aside.p4 b{color:var(--p4)}.p5>.nm,.who .p5 b,.aside.p5 b{color:var(--p5)}
+.aside{font:400 13px/20px Roboto,Arial,sans-serif;color:var(--mute);white-space:nowrap}.aside b{font-weight:500}.say .snd{font:400 13px/20px Roboto,Arial,sans-serif;color:var(--mute)}
+.off{display:none!important}.only .aside{display:none}
+#talk .peek{margin:6px 0 14px 104px;width:-moz-fit-content;width:fit-content;max-width:100%}
+.chaps{padding:8px 4px}
+.chap{display:flex;justify-content:space-between;gap:16px;padding:12px;border-radius:8px}
+.chap:hover{background:var(--hover)}
+.chap .ct{font-weight:500}
+.chap .ts{color:var(--mute);font-size:12px;font-variant-numeric:tabular-nums;flex:none}
+mark{background:var(--hit);color:inherit;border-radius:2px}
+.fix{background:var(--fixbg);border-radius:3px;padding:0 2px;text-decoration:underline dotted var(--accent);text-underline-offset:3px;text-decoration-thickness:1.5px;cursor:help}
+.showorig .fix{text-decoration-color:var(--mute)}
+.fixnote{color:var(--accent)}
+.tool[aria-pressed=true]{background:var(--chip);color:var(--fg)}
+.flash{background:var(--hit)!important}
+.hidden{display:none!important}
+.foot{color:var(--mute);font-size:12px;margin-top:20px;text-align:center}
+.pg{margin:12px 16px 4px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;font-size:13px;line-height:19px}
+.pg h4{margin:0 0 6px;font-size:15px;line-height:21px;font-weight:700}
+.pg p{margin:6px 0}.pg .mute{color:var(--mute)}.pg a.lk{color:var(--accent)}
+.pgbar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--chip);margin:8px 0 6px}
+.pgbar span{display:block;height:100%}
+.pgai{background:#e5484d}.pgas{background:#f5a524}.pghu{background:#30a46c}
+.pgkey{display:flex;gap:4px 14px;flex-wrap:wrap}.pgkey i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px}
+.pgflag a{color:var(--accent);margin-right:10px;white-space:nowrap}
+.pg a.go{display:inline-block;text-decoration:none}
+.pgself{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}
+.pg .go{border:0;background:var(--chip-on);color:var(--chip-on-fg);font:500 13px Roboto,Arial,sans-serif;padding:7px 14px;border-radius:18px;cursor:pointer;margin-top:4px}
+@media (max-width:640px){
+#talk{padding:4px 16px 20px}.who,.aibit,#talk .ch{margin-left:0}
+.say{display:block;padding:3px 0}.say.first{margin-top:14px}
+.say .nm,.say .ts,.searching .say .nm{display:inline}.say .ts{margin-left:8px}.say:not(.first) .ts{display:none}
+#talk .peek{margin-left:0}
+.playing .head{position:static}
+.peek.live{margin:2px 0 12px!important}#talk .peek.live{margin:2px -16px 12px!important}
+.peek.live{padding:0 0 10px;border-radius:0;border-width:1px 0;width:auto!important}
+.peek.live .slot{width:100%!important;height:auto!important;aspect-ratio:16/9;min-height:200px}
+.peek.live .screen{border-radius:0}.peek.live .strip,.peek.live .cap{margin-left:16px;margin-right:16px}
+.screen.mini{left:0;right:0;top:0;bottom:auto;width:auto;height:calc(max(200px,56.25vw) + 35px);border-width:0 0 1px;border-radius:0!important}
+.screen.mini iframe{height:max(200px,56.25vw)}
+}
+@media (max-width:520px){.top{flex-wrap:wrap}.top .meterbox{order:3;width:100%;margin:6px 0 0}.vid{flex-direction:column}.vid img{width:100%}.tools{margin-left:0;width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="brandrow"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><a class="navlink" href="/recent/">Recent</a></span><div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div><span class="tag">All signal, no noise</span></div>
+
+  <div class="vid">
+    <img src="https://i.ytimg.com/vi/nEkQ_v6_K88/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">
+    <div>
+      <h1>MemKernel | Is This The End of Vector Databases?</h1>
+      <div class="meta">Kai<span class="pub"> · Dec 27, 2026</span></div>
+      <div class="meta"><a href="https://www.youtube.com/watch?v=nEkQ_v6_K88" target="_blank" rel="noopener">Watch on YouTube ↗</a><span class="trk"> · </span><span class="fixnote"> · double-checking words with speech recognition; reload in a few minutes for the corrected version</span></div>
+      <div id="cutslot"></div>
+    </div>
+  </div>
+
+  <div class="panel" id="panel">
+    <div class="head">
+      <div class="title"><h3>In this video</h3><span class="hint" id="framehint">Click any line to see what was on screen, and ▶ to play it from there</span></div>
+      <div class="tabs" role="tablist">
+        <button class="tab " role="tab" id="tab-ch" aria-selected="false">Chapters</button>
+        <button class="tab" role="tab" id="tab-tr" aria-selected="true">Transcript</button>
+        <button class="tab hidden" role="tab" id="tab-sp" aria-selected="false" title="The same words, laid out by who says them">Speakers</button>
+        <span class="tools">
+          <button class="tool hidden" id="orig" aria-pressed="false" title="Show the exact words YouTube's transcript has">YouTube's original</button>
+          <button class="tool notalk " id="pgbtn" aria-pressed="false" title="Check whether this transcript reads as AI-written, with Pangram">Pangram</button>
+          <button class="tool notalk" id="para" aria-pressed="false" title="Show the transcript as sentence paragraphs">Paragraphs</button>
+          <button class="tool" id="tog">Hide timestamps</button>
+          <button class="tool notalk hidden" id="pics" title="Pictures of what's on screen where the video shows something: a slide, a chart, a cutaway">Hide pictures</button>
+          <button class="tool" id="copy">Copy</button>
+          <button class="tool" id="txt">.txt</button>
+          <button class="tool notalk" id="srt">.srt</button>
+        </span>
+      </div>
+      <div class="search" id="searchbar"><input id="q" type="search" placeholder="Search transcript" autocomplete="off"><span class="count" id="count"></span></div>
+    </div>
+    <div class="pg hidden" id="pg" aria-live="polite"></div>
+    <div class="chaps hidden" id="chaps"><a class="chap" href="#ch0" data-ch="0"><span class="ct">Chapter 1: The AI memory my model never opened</span><span class="ts">0:00</span></a><a class="chap" href="#ch1" data-ch="1"><span class="ct">Chapter 2: Why AI forgets: the context window</span><span class="ts">1:43</span></a><a class="chap" href="#ch2" data-ch="2"><span class="ct">Chapter 3: How MemKernel&#x27;s 128 KB memory works</span><span class="ts">3:14</span></a><a class="chap" href="#ch3" data-ch="3"><span class="ct">Chapter 4: AI agent memory test: 500 questions</span><span class="ts">5:19</span></a><a class="chap" href="#ch4" data-ch="4"><span class="ct">Chapter 5: Where the memory really gets lost</span><span class="ts">7:32</span></a><a class="chap" href="#ch5" data-ch="5"><span class="ct">Chapter 6: 98.6% fewer tokens, same score?</span><span class="ts">9:55</span></a><a class="chap" href="#ch6" data-ch="6"><span class="ct">Chapter 7: Text notes vs Mem0 and Honcho</span><span class="ts">12:14</span></a><a class="chap" href="#ch7" data-ch="7"><span class="ct">Chapter 8: The log that keeps every word</span><span class="ts">13:14</span></a><a class="chap" href="#ch8" data-ch="8"><span class="ct">Chapter 9: Does it reduce token usage and cost?</span><span class="ts">15:32</span></a><a class="chap" href="#ch9" data-ch="9"><span class="ct">Chapter 10: Coding agent memory and CLAUDE.md</span><span class="ts">17:09</span></a><a class="chap" href="#ch10" data-ch="10"><span class="ct">Chapter 11: What you need on 8, 12, 16 and 24 GB cards</span><span class="ts">18:44</span></a><a class="chap" href="#ch11" data-ch="11"><span class="ct">Chapter 12: Radeon, older NVIDIA cards and Macs</span><span class="ts">21:17</span></a><a class="chap" href="#ch12" data-ch="12"><span class="ct">Chapter 13: MemKernel setup and the 4,096 fix</span><span class="ts">22:06</span></a><a class="chap" href="#ch13" data-ch="13"><span class="ct">Chapter 14: Prompt injection and bad memories</span><span class="ts">25:51</span></a><a class="chap" href="#ch14" data-ch="14"><span class="ct">Chapter 15: Is AI memory solved?</span><span class="ts">27:46</span></a></div>
+    <div class="body" id="body">
+<h2 class="ch" id="ch0">Chapter 1: The AI memory my model never opened</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=0s" target="_blank" rel="noopener" data-s="0.16" data-d="11.599"><span class="ts">0:00</span><span class="tx">In July, I showed you how I stopped introducing myself to my own AI. I built one shared memory out of plain text files, so every model on my PC could know my projects and the tools I like.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=11s" target="_blank" rel="noopener" data-s="11.759" data-d="6.961"><span class="ts">0:11</span><span class="tx">But [gasps] the first time I plugged a model into it, it didn&#x27;t even look. All of my notes were sitting right there, and it still answered out of its own</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=18s" target="_blank" rel="noopener" data-s="18.72" data-d="7.2"><span class="ts">0:18</span><span class="tx">head. So, I had to hand it a summary of what was inside before it started checking. You&#x27;ve probably had some version of that where you write the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=25s" target="_blank" rel="noopener" data-s="25.92" data-d="8.08"><span class="ts">0:25</span><span class="tx">notes and you write the rules and your AI still asks you something you&#x27;ve already told it. So I wanted to look at a tool that doesn&#x27;t leave that choice to</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=34s" target="_blank" rel="noopener" data-s="34.0" data-d="8.0"><span class="ts">0:34</span><span class="tx">the model. It&#x27;s called Mem Kernel. It&#x27;s free and it checks a tiny 128 kilob memory every time you send a message. A</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=42s" target="_blank" rel="noopener" data-s="42.0" data-d="8.48"><span class="ts">0:42</span><span class="tx">channel called AI Signal Lab hid 12 facts in a very long chat with Quen 435B running on a 12 gig card. On its own,</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=50s" target="_blank" rel="noopener" data-s="50.48" data-d="8.64"><span class="ts">0:50</span><span class="tx">the model found three of them, and with mem kernel, it found all 12. Now, that sounds like the end of AI amnesia. But in the maker&#x27;s own test with 500</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=59s" target="_blank" rel="noopener" data-s="59.12" data-d="7.679"><span class="ts">0:59</span><span class="tx">questions, it got 339 right. And it actually did worse when its memory still had room to spare. And when a Hermes</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=66s" target="_blank" rel="noopener" data-s="66.799" data-d="9.121"><span class="ts">1:06</span><span class="tx">user compared seven other setups, a folder of text notes, a lot like mine, tied the best one once it had a proper search. There are two catches as well.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=75s" target="_blank" rel="noopener" data-s="75.92" data-d="7.68"><span class="ts">1:15</span><span class="tx">You&#x27;ll need a model to write the memories, either local or paid. And there&#x27;s no official plugin for Hermes or Claude code yet. So, I&#x27;ll show you what</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=83s" target="_blank" rel="noopener" data-s="83.6" data-d="4.0"><span class="ts">1:23</span><span class="tx">it remembers, what it loses, and whether you should just keep your text files.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=87s" target="_blank" rel="noopener" data-s="87.6" data-d="7.199"><span class="ts">1:27</span><span class="tx">And after that, we&#x27;ll look at what it needs on 8, 12, 16, and 24 gig cards and on a Mac, and at the one setting behind</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=94s" target="_blank" rel="noopener" data-s="94.799" data-d="8.692"><span class="ts">1:34</span><span class="tx">a score of 2 out of 12. Before we can judge a memory tool, we need to know what it&#x27;s meant to fix. So, let&#x27;s start with why your AI forgets in the first place.</span></a>
+<h2 class="ch" id="ch1">Chapter 2: Why AI forgets: the context window</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=103s" target="_blank" rel="noopener" data-s="103.491" data-d="0.268"><span class="ts">1:43</span><span class="tx">[gasps]</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=103s" target="_blank" rel="noopener" data-s="103.759" data-d="8.481"><span class="ts">1:43</span><span class="tx">The model has no memory of its own. So every time you press enter, the whole chat gets sent to it again and it reads as much of it as it can fit, which is a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=112s" target="_blank" rel="noopener" data-s="112.24" data-d="8.64"><span class="ts">1:52</span><span class="tx">limit called the context window. And at home, you choose the size yourself because every bit of it takes up memory on your card. Now, there are three ways</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=120s" target="_blank" rel="noopener" data-s="120.88" data-d="10.32"><span class="ts">2:00</span><span class="tx">for a fact to get lost. And the first is that it falls out of the window. In that 12 gig test, the window held 64,000 tokens and the chat was 262,000.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=131s" target="_blank" rel="noopener" data-s="131.2" data-d="7.2"><span class="ts">2:11</span><span class="tx">So only the newest 103 turns fitted and when we look at the nine facts the model missed eight of them had dropped off the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=138s" target="_blank" rel="noopener" data-s="138.4" data-d="8.64"><span class="ts">2:18</span><span class="tx">end. The second way is that it gets squashed. When a coding agent runs low on room it writes a summary of your chat and carries on from that summary which</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=147s" target="_blank" rel="noopener" data-s="147.04" data-d="8.72"><span class="ts">2:27</span><span class="tx">is called compaction. [gasps] And Claude Code&#x27;s own help page says that if a rule disappears after that you&#x27;d probably only typed it in the chat. And the third</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=155s" target="_blank" rel="noopener" data-s="155.76" data-d="7.199"><span class="ts">2:35</span><span class="tx">is the simplest one because you open a new chat and it starts empty. Now, a lot of you can stop here. If your chats fit</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=162s" target="_blank" rel="noopener" data-s="162.959" data-d="7.441"><span class="ts">2:42</span><span class="tx">in your window, your model already sees every word you wrote. In that same test, while the chat still fitted, a [gasps]</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=170s" target="_blank" rel="noopener" data-s="170.4" data-d="8.24"><span class="ts">2:50</span><span class="tx">follow-up answer took about a second and a half with no memory tool at all. So, mem kernel would have been slower, and it can only lose detail. So, this is for</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=178s" target="_blank" rel="noopener" data-s="178.64" data-d="7.04"><span class="ts">2:58</span><span class="tx">chats that outgrow your card and for things you want to carry into the next chat. And later on, I&#x27;ll show you how many questions you&#x27;d need to ask before</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=185s" target="_blank" rel="noopener" data-s="185.68" data-d="8.559"><span class="ts">3:05</span><span class="tx">it pays you back. And if that&#x27;s you, the obvious question is how anybody fits months of talking into 128 kilob. The</span></a>
+<h2 class="ch" id="ch2">Chapter 3: How MemKernel&#x27;s 128 KB memory works</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=194s" target="_blank" rel="noopener" data-s="194.239" data-d="6.801"><span class="ts">3:14</span><span class="tx">easiest way to picture it is a small box of index cards that sits next to your keyboard and never gets any bigger. At</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=201s" target="_blank" rel="noopener" data-s="201.04" data-d="9.52"><span class="ts">3:21</span><span class="tx">the normal size, there&#x27;s room for 433 cards. And each card holds one fact in 12 to 36 words. And when we use it, four</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=210s" target="_blank" rel="noopener" data-s="210.56" data-d="6.64"><span class="ts">3:30</span><span class="tx">things happen. First, you talk and nothing changes because your last four turns still go to the model word for</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=217s" target="_blank" rel="noopener" data-s="217.2" data-d="5.28"><span class="ts">3:37</span><span class="tx">word. Then, in the background, a model reads those turns and writes the cards.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=222s" target="_blank" rel="noopener" data-s="222.48" data-d="8.399"><span class="ts">3:42</span><span class="tx">And that can be the same local model you&#x27;re chatting with or a paid one. And every card also says who it came from, which is either you, the assistant, or a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=230s" target="_blank" rel="noopener" data-s="230.879" data-d="7.841"><span class="ts">3:50</span><span class="tx">tool like a log file. Third, if you change your mind, the old card gets replaced by a new one. So, you don&#x27;t end up with two answers to the same</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=238s" target="_blank" rel="noopener" data-s="238.72" data-d="8.4"><span class="ts">3:58</span><span class="tx">question. And fourth, when you ask something, two small models on your PC go through the box and pull out the cards that match. They look for the same</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=247s" target="_blank" rel="noopener" data-s="247.12" data-d="8.479"><span class="ts">4:07</span><span class="tx">words and also for the same meaning, so you don&#x27;t have to remember exactly how you put it. In the makaker 500 question test, that was about four cards each</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=255s" target="_blank" rel="noopener" data-s="255.599" data-d="7.761"><span class="ts">4:15</span><span class="tx">time. And if nothing in the box fits your question well enough, it doesn&#x27;t pull any. Those cards go in front of your question next to a short profile of</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=263s" target="_blank" rel="noopener" data-s="263.36" data-d="8.8"><span class="ts">4:23</span><span class="tx">you. And the model never sees the rest of the chat, which is how 108,000 tokens of history became 1567.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=272s" target="_blank" rel="noopener" data-s="272.16" data-d="7.28"><span class="ts">4:32</span><span class="tx">Now, the [gasps] part about who said it matters, too, because a card from a tool can&#x27;t replace a card from you. So, if your agent reads a web page that says</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=279s" target="_blank" rel="noopener" data-s="279.44" data-d="8.08"><span class="ts">4:39</span><span class="tx">your port number changed, your version stays in the box. And with the Makaker&#x27;s plug-in for Deep Seek Harness, every project gets a separate box, so the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=287s" target="_blank" rel="noopener" data-s="287.52" data-d="8.399"><span class="ts">4:47</span><span class="tx">facts from one job don&#x27;t turn up in another. But [gasps] the part I care about most is that your model never has to remember to look, which is the exact</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=295s" target="_blank" rel="noopener" data-s="295.919" data-d="6.961"><span class="ts">4:55</span><span class="tx">thing that broke mine in July. Mem kernel looks in the box on every message before the model says anything. So on</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=302s" target="_blank" rel="noopener" data-s="302.88" data-d="8.72"><span class="ts">5:02</span><span class="tx">paper, this fixes my problem. And what we need to know now is how much of what you say really makes it into the box and back out again. And that&#x27;s what those</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=311s" target="_blank" rel="noopener" data-s="311.6" data-d="8.0"><span class="ts">5:11</span><span class="tx">500 questions are for. Each of those questions comes with around 115,000 tokens of old chats. And the answer is</span></a>
+<h2 class="ch" id="ch3">Chapter 4: AI agent memory test: 500 questions</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=319s" target="_blank" rel="noopener" data-s="319.6" data-d="8.879"><span class="ts">5:19</span><span class="tx">buried somewhere inside. With no memory, Deepseek V4.1 Flash got 43 of them right. And with me kernel, it got 339.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=328s" target="_blank" rel="noopener" data-s="328.479" data-d="6.321"><span class="ts">5:28</span><span class="tx">But that total mixes six different kinds of question. So when we go through them, I&#x27;ll put each one the way you&#x27;d ask it.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=334s" target="_blank" rel="noopener" data-s="334.8" data-d="8.64"><span class="ts">5:34</span><span class="tx">What did I tell you? That&#x27;s its best one with 65 out of 70. So if you said it yourself in plain words, it&#x27;s very likely in the box. What&#x27;s the latest</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=343s" target="_blank" rel="noopener" data-s="343.44" data-d="8.08"><span class="ts">5:43</span><span class="tx">version? This is anything you changed later like a new address or a new port and it got 63 out of 78. When was that</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=351s" target="_blank" rel="noopener" data-s="351.52" data-d="7.28"><span class="ts">5:51</span><span class="tx">and what came first? Here it got 93 out of 133 which is about 7 and 10. And the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=358s" target="_blank" rel="noopener" data-s="358.8" data-d="8.48"><span class="ts">5:58</span><span class="tx">maker says that a lot of the misses had the right cards in front of them and the model still put the dates in the wrong order. What do I like? It got 19 out of</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=367s" target="_blank" rel="noopener" data-s="367.28" data-d="8.4"><span class="ts">6:07</span><span class="tx">30. Although that one is harder to mark because there&#x27;s often more than one fair answer. Now it gets harder. How many times did I do that across all our</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=375s" target="_blank" rel="noopener" data-s="375.68" data-d="8.32"><span class="ts">6:15</span><span class="tx">chats? [gasps] For that one, it has to find several cards and add them up and it got 73 out of 133. When the maker</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=384s" target="_blank" rel="noopener" data-s="384.0" data-d="6.96"><span class="ts">6:24</span><span class="tx">went through the 60 it missed in 32 of them, it had already pulled several cards and the model still counted wrong.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=390s" target="_blank" rel="noopener" data-s="390.96" data-d="6.88"><span class="ts">6:30</span><span class="tx">But it&#x27;s thinking was turned off for this test. So part of that is the model and part of it is the memory. And the last one is the one that would bother</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=397s" target="_blank" rel="noopener" data-s="397.84" data-d="7.76"><span class="ts">6:37</span><span class="tx">me. What did you tell me? That&#x27;s the plan it wrote for you or the list of places or the steps that finally worked.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=405s" target="_blank" rel="noopener" data-s="405.6" data-d="7.36"><span class="ts">6:45</span><span class="tx">And it got 26 out of 56, which is less than half. There were also 30 questions in there with no answer anywhere in the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=412s" target="_blank" rel="noopener" data-s="412.96" data-d="6.88"><span class="ts">6:52</span><span class="tx">history. And it said it didn&#x27;t know on 26 of them. I take that because an AI that makes up a memory is worse than one</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=419s" target="_blank" rel="noopener" data-s="419.84" data-d="7.04"><span class="ts">6:59</span><span class="tx">that forgets. Now, keep in mind that these are the makaker&#x27;s own runs on one model and the same model marked the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=426s" target="_blank" rel="noopener" data-s="426.88" data-d="10.879"><span class="ts">7:06</span><span class="tx">answers. I haven&#x27;t found anyone who has repeated them, but the pattern is clear enough to use, and it&#x27;s that your AI will remember what you said a lot better than it remembers what it said itself.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=437s" target="_blank" rel="noopener" data-s="437.759" data-d="8.641"><span class="ts">7:17</span><span class="tx">If you now know which of your chats you can trust it with, a like and a subscribe really helps this channel. And that gap between you and the assistant</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=446s" target="_blank" rel="noopener" data-s="446.4" data-d="5.555"><span class="ts">7:26</span><span class="tx">is also a big part of that strange result from the start where it did worse with Room to Spare.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=451s" target="_blank" rel="noopener" data-s="451.955" data-d="0.045"><span class="ts">7:31</span><span class="tx">[gasps]</span></a>
+<h2 class="ch" id="ch4">Chapter 5: Where the memory really gets lost</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=452s" target="_blank" rel="noopener" data-s="452.0" data-d="7.68"><span class="ts">7:32</span><span class="tx">We&#x27;d all expect a tiny memory to forget because it fills up and the maker checked that on 104 of the 500</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=459s" target="_blank" rel="noopener" data-s="459.68" data-d="9.12"><span class="ts">7:39</span><span class="tx">questions. The box never had to throw a card away and it got 62 of those right, which is 60%. And on the other 396 where</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=468s" target="_blank" rel="noopener" data-s="468.8" data-d="6.32"><span class="ts">7:48</span><span class="tx">it did have to throw cards out, it got 277 which is 70%. That&#x27;s backwards.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=475s" target="_blank" rel="noopener" data-s="475.12" data-d="8.32"><span class="ts">7:55</span><span class="tx">They&#x27;re different questions, so a full box doesn&#x27;t make it smarter. But we can see that running out of space isn&#x27;t the main problem. It mostly hurts one kind</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=483s" target="_blank" rel="noopener" data-s="483.44" data-d="9.439"><span class="ts">8:03</span><span class="tx">of question, which is the facts you change later. And those [gasps] went from 8 out of 8 with nothing thrown away to 55 out of 70. So the other facts must</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=492s" target="_blank" rel="noopener" data-s="492.879" data-d="3.76"><span class="ts">8:12</span><span class="tx">be going somewhere else. And where they get lost is in the writing of the card.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=496s" target="_blank" rel="noopener" data-s="496.639" data-d="8.721"><span class="ts">8:16</span><span class="tx">When we look at that worst group again, the things the assistant told you, there were 22 questions where the box never threw anything away. and it only got</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=505s" target="_blank" rel="noopener" data-s="505.36" data-d="7.52"><span class="ts">8:25</span><span class="tx">seven of those right. Not great. Over the whole group, it missed 30 and on 28 of them, it said it had no record. And</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=512s" target="_blank" rel="noopener" data-s="512.88" data-d="7.519"><span class="ts">8:32</span><span class="tx">the maker explains why, which is that the assistant gives you a long list. The writer squeezes that list into 36 words</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=520s" target="_blank" rel="noopener" data-s="520.399" data-d="10.801"><span class="ts">8:40</span><span class="tx">at most, and the rest of it never goes in the box. And a bigger box won&#x27;t fix that. You can set mem kernel to four megs if you want, and a detail that was never written down still won&#x27;t be there.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=531s" target="_blank" rel="noopener" data-s="531.2" data-d="7.759"><span class="ts">8:51</span><span class="tx">And since the maker hasn&#x27;t published a score for any of the bigger sizes, I&#x27;d start on the normal one. But you can do something about it. When your AI gives</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=538s" target="_blank" rel="noopener" data-s="538.959" data-d="7.281"><span class="ts">8:58</span><span class="tx">you something worth keeping, say it back in your own words, like, &quot;We&#x27;re going with plan B on port 7443,</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=546s" target="_blank" rel="noopener" data-s="546.24" data-d="8.24"><span class="ts">9:06</span><span class="tx">and the backup runs at four.&quot; Now that it came from you, it gets its own card at the highest rank. Nobody has tested that trick, so treat it as my reading of</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=554s" target="_blank" rel="noopener" data-s="554.48" data-d="7.52"><span class="ts">9:14</span><span class="tx">the numbers. But what it does is take the fact out of the group that scored 26 out of 56 and put it in the group that</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=562s" target="_blank" rel="noopener" data-s="562.0" data-d="9.279"><span class="ts">9:22</span><span class="tx">scored 65 out of 70 and do the same with corrections. Somebody on the hugging face forum took the storage apart and tested one where they saved an old port,</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=571s" target="_blank" rel="noopener" data-s="571.279" data-d="7.12"><span class="ts">9:31</span><span class="tx">used it 10 times and then added the new port as a separate card. When space ran out, the old one survived. But when the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=578s" target="_blank" rel="noopener" data-s="578.399" data-d="8.641"><span class="ts">9:38</span><span class="tx">new card was linked as a replacement, the new one did. So don&#x27;t only give it the new number. tell it that the port changed from 80 to 90 so the writer can</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=587s" target="_blank" rel="noopener" data-s="587.04" data-d="8.239"><span class="ts">9:47</span><span class="tx">see which card it replaces. So that&#x27;s the weak spot and you can work around most of it by how you talk. But if you&#x27;ve already seen this tool somewhere,</span></a>
+<h2 class="ch" id="ch5">Chapter 6: 98.6% fewer tokens, same score?</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=595s" target="_blank" rel="noopener" data-s="595.279" data-d="8.081"><span class="ts">9:55</span><span class="tx">you&#x27;ve probably seen it with a much bigger claim attached and we should check that one next because the same weak spot is hiding inside it. The claim</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=603s" target="_blank" rel="noopener" data-s="603.36" data-d="8.159"><span class="ts">10:03</span><span class="tx">is that mem kernel gets the same score as reading the whole history with 98.6% fewer tokens. And that&#x27;s true on 100</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=611s" target="_blank" rel="noopener" data-s="611.519" data-d="7.601"><span class="ts">10:11</span><span class="tx">questions. on that sample reading everything got 73 right and mem kernel also got 73 right while reading about</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=619s" target="_blank" rel="noopener" data-s="619.12" data-d="8.959"><span class="ts">10:19</span><span class="tx">one token for every 69 but then the maker ran all 500 and mem kernel came down to 67.8% 8%. And reading everything</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=628s" target="_blank" rel="noopener" data-s="628.079" data-d="6.88"><span class="ts">10:28</span><span class="tx">was never run on the full set, so nobody knows if the tie holds, which the maker says openly on the project page. That</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=634s" target="_blank" rel="noopener" data-s="634.959" data-d="7.681"><span class="ts">10:34</span><span class="tx">tie also hides a trade. When we split those 100 questions by kind, mem was ahead on four of the six, including the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=642s" target="_blank" rel="noopener" data-s="642.64" data-d="8.8"><span class="ts">10:42</span><span class="tx">things you said yourself and the facts you changed later. But on the things the assistant told you, reading everything got every single one, and me kernel got</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=651s" target="_blank" rel="noopener" data-s="651.44" data-d="7.68"><span class="ts">10:51</span><span class="tx">less than half. [gasps] So the totals match. But if most of your questions are about what the AI said, the two are nowhere near each other. And there&#x27;s</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=659s" target="_blank" rel="noopener" data-s="659.12" data-d="8.48"><span class="ts">10:59</span><span class="tx">another number in that table that I&#x27;d look at twice. A simple search using the same 128 kilob got 68. And with no</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=667s" target="_blank" rel="noopener" data-s="667.6" data-d="6.08"><span class="ts">11:07</span><span class="tx">memory, the model got 20. So having any memory at all takes you from 20 to 68.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=673s" target="_blank" rel="noopener" data-s="673.68" data-d="8.0"><span class="ts">11:13</span><span class="tx">And mem kernel&#x27;s clever part takes you from 68 to 73. And then there&#x27;s a second test with 10 very long conversations and</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=681s" target="_blank" rel="noopener" data-s="681.68" data-d="7.12"><span class="ts">11:21</span><span class="tx">almost 2,000 questions. And here reading everything won 82% against 77. And if we</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=688s" target="_blank" rel="noopener" data-s="688.8" data-d="7.84"><span class="ts">11:28</span><span class="tx">take out the trick questions, it&#x27;s 87 against 73. And that&#x27;s a real gap. But the trick questions which ask about</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=696s" target="_blank" rel="noopener" data-s="696.64" data-d="7.04"><span class="ts">11:36</span><span class="tx">things that never came up went the other way. And mem kernel got 93% of them where the model with the whole history</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=703s" target="_blank" rel="noopener" data-s="703.68" data-d="7.2"><span class="ts">11:43</span><span class="tx">got 66. because when it has 25,000 tokens in front of it, it finds something that looks like an answer. So,</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=710s" target="_blank" rel="noopener" data-s="710.88" data-d="7.36"><span class="ts">11:50</span><span class="tx">when we put the two tests together, you&#x27;re giving up some detail to read a lot less. And if your card can hold the whole chat and you don&#x27;t mind the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=718s" target="_blank" rel="noopener" data-s="718.24" data-d="8.08"><span class="ts">11:58</span><span class="tx">weight, the whole chat is still the safer choice. But most of you can&#x27;t hold months of chat. So, the fair comparison is with the other cheap option, which is</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=726s" target="_blank" rel="noopener" data-s="726.32" data-d="8.0"><span class="ts">12:06</span><span class="tx">the folder of text files you may already have. Whether you need a memory tool at all or whether that folder is already enough is a question that gets threads</span></a>
+<h2 class="ch" id="ch6">Chapter 7: Text notes vs Mem0 and Honcho</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=734s" target="_blank" rel="noopener" data-s="734.32" data-d="9.36"><span class="ts">12:14</span><span class="tx">of nearly 200 replies on Reddit. And the best answer I found is that Hermes test from the start where the user loaded about 375 of their own sessions into</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=743s" target="_blank" rel="noopener" data-s="743.68" data-d="8.24"><span class="ts">12:23</span><span class="tx">seven setups and then asked 42 questions about work they&#x27;d really done. Text notes with a proper search got 76 to 78%</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=751s" target="_blank" rel="noopener" data-s="751.92" data-d="8.64"><span class="ts">12:31</span><span class="tx">and Honcho, a memory tool a lot of people run, got 77. plain text files with a basic search got 70 and mem one</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=760s" target="_blank" rel="noopener" data-s="760.56" data-d="8.399"><span class="ts">12:40</span><span class="tx">of the best known got 60 with no memory at all. It got one. Now it&#x27;s one person&#x27;s history and one small model did</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=768s" target="_blank" rel="noopener" data-s="768.959" data-d="8.081"><span class="ts">12:48</span><span class="tx">both the answering and the marking and mem kernel isn&#x27;t in there either because it wasn&#x27;t out yet. But the notes kept up with the tools and the tester said that</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=777s" target="_blank" rel="noopener" data-s="777.04" data-d="9.2"><span class="ts">12:57</span><span class="tx">most of the questions needed an exact detail. And we&#x27;ve just seen why that matters because notes keep your exact words and cards don&#x27;t. So, if exact</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=786s" target="_blank" rel="noopener" data-s="786.24" data-d="8.64"><span class="ts">13:06</span><span class="tx">words are what wins, the natural next step is to stop throwing any of them away. There&#x27;s a free project that takes that idea all the way. It&#x27;s called agent</span></a>
+<h2 class="ch" id="ch7">Chapter 8: The log that keeps every word</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=794s" target="_blank" rel="noopener" data-s="794.88" data-d="8.48"><span class="ts">13:14</span><span class="tx">long-term context, and it saves every message in one file on your disk. So, there&#x27;s no model writing anything, and when you ask, it just runs a keyword</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=803s" target="_blank" rel="noopener" data-s="803.36" data-d="6.8"><span class="ts">13:23</span><span class="tx">search. On the same 500 questions, it got about 91%. Again, 68 for me kernel.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=810s" target="_blank" rel="noopener" data-s="810.16" data-d="8.239"><span class="ts">13:30</span><span class="tx">And [gasps] on the things the assistant told you where mem kernel got less than half, it got at least 96%. That looks like it settles the whole thing. But on</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=818s" target="_blank" rel="noopener" data-s="818.399" data-d="7.601"><span class="ts">13:38</span><span class="tx">a home PC, it doesn&#x27;t because two things are different. The first is that it used Claude Haiku 5.5 to answer and mem</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=826s" target="_blank" rel="noopener" data-s="826.0" data-d="7.04"><span class="ts">13:46</span><span class="tx">kernel&#x27;s test used deepseek with its thinking turned off. So we can&#x27;t call that a fair race between the two memories. And the second one matters</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=833s" target="_blank" rel="noopener" data-s="833.04" data-d="7.919"><span class="ts">13:53</span><span class="tx">more to you, which is that this project had its model read about 32,600 tokens for each question, and MEM kernel</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=840s" target="_blank" rel="noopener" data-s="840.959" data-d="8.32"><span class="ts">14:00</span><span class="tx">used fewer than 1,600. On a paid model, you&#x27;d hardly notice, but on your own card, you&#x27;d wait because the 12 gig PC</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=849s" target="_blank" rel="noopener" data-s="849.279" data-d="8.0"><span class="ts">14:09</span><span class="tx">from the start needed 137 seconds for 59,000 tokens. And at that pace, 32,600</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=857s" target="_blank" rel="noopener" data-s="857.279" data-d="7.12"><span class="ts">14:17</span><span class="tx">tokens is about 75 seconds before you get your answer. That&#x27;s my own estimate, but Mem Colonel&#x27;s answers on that same</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=864s" target="_blank" rel="noopener" data-s="864.399" data-d="10.081"><span class="ts">14:24</span><span class="tx">PC took under 5 seconds. And when the same project was cut down to about 2,300 tokens, its score fell from 91 to 78.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=874s" target="_blank" rel="noopener" data-s="874.48" data-d="8.479"><span class="ts">14:34</span><span class="tx">So, a lot of its lead comes from reading more. It also has a weak spot that you&#x27;d run into quickly, which is that it only matches words. So, if you wrote my</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=882s" target="_blank" rel="noopener" data-s="882.959" data-d="7.921"><span class="ts">14:42</span><span class="tx">brother and later ask about your siblings, it can miss. and its maker tested exactly that with rewarded questions where the small setup got</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=890s" target="_blank" rel="noopener" data-s="890.88" data-d="8.0"><span class="ts">14:50</span><span class="tx">about 64% and the original wording got 85. So here&#x27;s how I choose. If you pay for a cloud model or you need exact</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=898s" target="_blank" rel="noopener" data-s="898.88" data-d="8.72"><span class="ts">14:58</span><span class="tx">words from months ago, keep the full log and search it. If you run a small window at home, mem kernel gets you most of the way for almost no reading. And if it&#x27;s a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=907s" target="_blank" rel="noopener" data-s="907.6" data-d="8.64"><span class="ts">15:07</span><span class="tx">rule that must never be lost, put it in a text file your agent loads every time because then no search has to find it. You can also run more than one of these.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=916s" target="_blank" rel="noopener" data-s="916.24" data-d="7.92"><span class="ts">15:16</span><span class="tx">I&#x27;d keep the raw log, whatever else I used because you can always make cards from a log and you can&#x27;t go back the other way. But making those cards is</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=924s" target="_blank" rel="noopener" data-s="924.16" data-d="8.08"><span class="ts">15:24</span><span class="tx">work for a model and it&#x27;s the part that the headline number leaves out. Fewer tokens sounds like a smaller bill, but that 98.6%</span></a>
+<h2 class="ch" id="ch8">Chapter 9: Does it reduce token usage and cost?</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=932s" target="_blank" rel="noopener" data-s="932.24" data-d="8.56"><span class="ts">15:32</span><span class="tx">only counts the reading and the writing comes on top. [gasps] Luckily, the Makers report has the totals for it. For 400 of those loan histories, it made</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=940s" target="_blank" rel="noopener" data-s="940.8" data-d="7.68"><span class="ts">15:40</span><span class="tx">almost 31,000 model calls and used $24.51 of plan allowance, which is 77 calls and</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=948s" target="_blank" rel="noopener" data-s="948.48" data-d="8.0"><span class="ts">15:48</span><span class="tx">about 6 cents for each history. And since that includes answering and marking the question, the writing alone is a bit less. Now, when we compare that</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=956s" target="_blank" rel="noopener" data-s="956.48" data-d="7.12"><span class="ts">15:56</span><span class="tx">with reading the whole history once at Deep Seek&#x27;s off peak price, that&#x27;s 1.6 cents. So on the first question, [gasps]</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=963s" target="_blank" rel="noopener" data-s="963.6" data-d="8.159"><span class="ts">16:03</span><span class="tx">MEM kernel actually cost you more. And by my sums, it catches up at about the fourth. And there&#x27;s [gasps] a catch even after that because Deep Seek charges far</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=971s" target="_blank" rel="noopener" data-s="971.759" data-d="7.681"><span class="ts">16:11</span><span class="tx">less for text it is just read. While your history is still in its cash, reading all of it again costs about 0.03</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=979s" target="_blank" rel="noopener" data-s="979.44" data-d="7.68"><span class="ts">16:19</span><span class="tx">and Mem Colonel Short Prompt costs about 0.02. And at that rate, you&#x27;d need nearly 700 questions to earn the writing</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=987s" target="_blank" rel="noopener" data-s="987.12" data-d="9.04"><span class="ts">16:27</span><span class="tx">back. That&#x27;s a lot. So if your only goal is a smaller bill on a cheap model, I would leave this alone. on your own PC, you pay in time instead. When we go back</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=996s" target="_blank" rel="noopener" data-s="996.16" data-d="8.32"><span class="ts">16:36</span><span class="tx">to the 12 gig test, Quinn 4 spent about 12 seconds after every turn writing cards and over 465 turns, that came to</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1004s" target="_blank" rel="noopener" data-s="1004.48" data-d="8.0"><span class="ts">16:44</span><span class="tx">95 minutes. You&#x27;re reading the answer while it happens. So, you may not feel it, but your card is busy the whole time. But [gasps] then each question</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1012s" target="_blank" rel="noopener" data-s="1012.48" data-d="8.719"><span class="ts">16:52</span><span class="tx">saves you over 2 minutes compared with rereading that whole window. So, after about 43 questions, you have your 95 minutes back. And that&#x27;s the payback I</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1021s" target="_blank" rel="noopener" data-s="1021.199" data-d="8.561"><span class="ts">17:01</span><span class="tx">promised you earlier. For a chat you&#x27;ll ask three things about it isn&#x27;t worth it. But for an assistant you talk to every day, you will get there. Now, for</span></a>
+<h2 class="ch" id="ch9">Chapter 10: Coding agent memory and CLAUDE.md</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1029s" target="_blank" rel="noopener" data-s="1029.76" data-d="7.36"><span class="ts">17:09</span><span class="tx">a lot of you, the assistant you talk to every day is a coding agent. And that one needs its own answer. If you&#x27;re hoping your agent will write better</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1037s" target="_blank" rel="noopener" data-s="1037.12" data-d="8.4"><span class="ts">17:17</span><span class="tx">code, look at this result first. The maker gave an agent 19 real fixes from one project, one after another. With mem</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1045s" target="_blank" rel="noopener" data-s="1045.52" data-d="4.0"><span class="ts">17:25</span><span class="tx">kernel, it finished 12. And with no memory at all, it also finished 12.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1049s" target="_blank" rel="noopener" data-s="1049.52" data-d="9.279"><span class="ts">17:29</span><span class="tx">while the full history got it to 11 and simple search to 10. [gasps] On 19 tasks, a gap of one or two doesn&#x27;t mean anything. So, we should call it a tie.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1058s" target="_blank" rel="noopener" data-s="1058.799" data-d="7.12"><span class="ts">17:38</span><span class="tx">And it makes sense when you think about it because the code is sitting on your disk and your agent can open the file and check. So, there isn&#x27;t much it needs</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1065s" target="_blank" rel="noopener" data-s="1065.919" data-d="8.961"><span class="ts">17:45</span><span class="tx">to remember. But what I find more useful is what happened over time. On the first nine tasks, mem kernel and the full history both got all nine. But on the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1074s" target="_blank" rel="noopener" data-s="1074.88" data-d="7.76"><span class="ts">17:54</span><span class="tx">last 10, the full history got two, mem kernel got three, and the agent with no memory got four. It&#x27;s a small test and</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1082s" target="_blank" rel="noopener" data-s="1082.64" data-d="6.64"><span class="ts">18:02</span><span class="tx">every setup got worse in that second half. But whatever the later tasks needed, it clearly wasn&#x27;t more history.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1089s" target="_blank" rel="noopener" data-s="1089.28" data-d="9.12"><span class="ts">18:09</span><span class="tx">It did save some reading though. On the eight tasks that all four setups solved, mem kernel used over a third fewer tokens than no memory, although overall</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1098s" target="_blank" rel="noopener" data-s="1098.4" data-d="8.639"><span class="ts">18:18</span><span class="tx">19, the difference was under 1%. And if your real problem is that it keeps breaking your rules, you don&#x27;t need any of this. Just put the rules in the file</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1107s" target="_blank" rel="noopener" data-s="1107.039" data-d="7.841"><span class="ts">18:27</span><span class="tx">your agent reads at the start, which is claude.md in claude code and agents.md and many of the others. After a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1114s" target="_blank" rel="noopener" data-s="1114.88" data-d="9.2"><span class="ts">18:34</span><span class="tx">compaction, cloud code loads that file from your disk again. So the rule comes back on its own and setting it up takes 10 minutes and costs nothing. So mem</span></a>
+<h2 class="ch" id="ch10">Chapter 11: What you need on 8, 12, 16 and 24 GB cards</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1124s" target="_blank" rel="noopener" data-s="1124.08" data-d="7.92"><span class="ts">18:44</span><span class="tx">kernel is for an assistant that has to know you, more than one that has to know your code. And if that&#x27;s the one you want, the next thing to check is whether</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1132s" target="_blank" rel="noopener" data-s="1132.0" data-d="8.559"><span class="ts">18:52</span><span class="tx">your PC has room for it. There are two parts to fit. And once you know them, you can find your card size here and skip the rest. The first part is the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1140s" target="_blank" rel="noopener" data-s="1140.559" data-d="10.561"><span class="ts">19:00</span><span class="tx">pair of helper models that search the box. [gasps] They are 640 megs each to download. And on an Nvidia card, the two together take 1.7 gigs of video memory.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1151s" target="_blank" rel="noopener" data-s="1151.12" data-d="8.08"><span class="ts">19:11</span><span class="tx">But you can also run them on your processor where they take none. Although then a lookup can add 3 to 4 seconds to a message once the box fills up. And the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1159s" target="_blank" rel="noopener" data-s="1159.2" data-d="8.0"><span class="ts">19:19</span><span class="tx">second part is the model that writes the cards and that&#x27;s usually the one you&#x27;re already running. So it doesn&#x27;t need any extra room. So if you&#x27;re on 8 gigs, keep</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1167s" target="_blank" rel="noopener" data-s="1167.2" data-d="6.32"><span class="ts">19:27</span><span class="tx">the helpers off the card. One owner runs Quinn 435B on an RTX 3070 with 8 gigs</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1173s" target="_blank" rel="noopener" data-s="1173.52" data-d="7.84"><span class="ts">19:33</span><span class="tx">plus 64 gigs of RAM at up to 104 tokens a second on code. That already fills 7 gigs or more, so there&#x27;s no room for</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1181s" target="_blank" rel="noopener" data-s="1181.36" data-d="7.12"><span class="ts">19:41</span><span class="tx">another 1.7. and it&#x27;s better to put the helpers on your processor and take the few extra seconds, although [gasps] I haven&#x27;t seen anyone post that exact</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1188s" target="_blank" rel="noopener" data-s="1188.48" data-d="6.88"><span class="ts">19:48</span><span class="tx">setup yet. But if your main model is in the cloud, 8 gigs is plenty. And the maker&#x27;s own voice app keeps both helpers</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1195s" target="_blank" rel="noopener" data-s="1195.36" data-d="6.64"><span class="ts">19:55</span><span class="tx">and its speech models on a 30070. On 12 gigs, you have the best evidence because that&#x27;s the PC from the start of this</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1202s" target="_blank" rel="noopener" data-s="1202.0" data-d="8.72"><span class="ts">20:02</span><span class="tx">video with an RTX 4070 Super and 32 gigs of RAM. They ran the helpers in normal RAM where they used about 1.4 gigs. And</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1210s" target="_blank" rel="noopener" data-s="1210.72" data-d="9.12"><span class="ts">20:10</span><span class="tx">then they cut Quinn&#x27;s window from 64,000 tokens to 4,000 and it still got 12 out of 12. That freed 3.8 gigs in total and</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1219s" target="_blank" rel="noopener" data-s="1219.84" data-d="7.12"><span class="ts">20:19</span><span class="tx">1.4 of that was on the card. But [gasps] that perfect score doesn&#x27;t quite show that the search works. Mem kernel sends</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1226s" target="_blank" rel="noopener" data-s="1226.96" data-d="8.079"><span class="ts">20:26</span><span class="tx">that short profile of you with every question and all 12 facts happen to fit in it. So the test shows us that the facts were saved and it doesn&#x27;t show us</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1235s" target="_blank" rel="noopener" data-s="1235.039" data-d="8.241"><span class="ts">20:35</span><span class="tx">the search finding one card among hundreds. And I wouldn&#x27;t run a 4,000 window for real work either. On 16 gigs, you can finally put the helpers on the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1243s" target="_blank" rel="noopener" data-s="1243.28" data-d="9.36"><span class="ts">20:43</span><span class="tx">card. And the maker measured that on a laptop RTX 580, which has 16 gigs, where a lookup took 36 to 101 milliseconds,</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1252s" target="_blank" rel="noopener" data-s="1252.64" data-d="8.399"><span class="ts">20:52</span><span class="tx">depending on how many cards it compared, and you won&#x27;t notice that, but you will notice it if your main model no longer fits. So check that you really have 1.7</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1261s" target="_blank" rel="noopener" data-s="1261.039" data-d="9.12"><span class="ts">21:01</span><span class="tx">gigs free first. And on 24 gigs or more, ask whether you need it. If you can give your model a 128,000 token window, most</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1270s" target="_blank" rel="noopener" data-s="1270.159" data-d="7.601"><span class="ts">21:10</span><span class="tx">chats just fit, and the only reason left is carrying facts from one chat to the next. Now, every card I&#x27;ve just named is</span></a>
+<h2 class="ch" id="ch11">Chapter 12: Radeon, older NVIDIA cards and Macs</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1277s" target="_blank" rel="noopener" data-s="1277.76" data-d="7.36"><span class="ts">21:17</span><span class="tx">a newer Nvidia one. So, let&#x27;s cover everybody else. If you have a Radeon, there&#x27;s no readymade AMD version, but</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1285s" target="_blank" rel="noopener" data-s="1285.12" data-d="8.519"><span class="ts">21:25</span><span class="tx">the processor version runs on a normal PC, so your card can run the main model while the helpers stay off it. I haven&#x27;t found a posted run of that either. And</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1293s" target="_blank" rel="noopener" data-s="1293.639" data-d="8.761"><span class="ts">21:33</span><span class="tx">[gasps] if you have an older Nvidia card, check the series. Going by the build settings, the ready-made Nvidia pack covers the 30 series and newer. So</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1302s" target="_blank" rel="noopener" data-s="1302.4" data-d="8.639"><span class="ts">21:42</span><span class="tx">on a 20 series, you would use the processor version 2. And on a Mac, there&#x27;s a ready-made version for Apple Silicon with Mac OS 14 or later. A</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1311s" target="_blank" rel="noopener" data-s="1311.039" data-d="7.12"><span class="ts">21:51</span><span class="tx">contributor ran the real models on a 16 gig m 4, and turning a question into something it can search took 11</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1318s" target="_blank" rel="noopener" data-s="1318.159" data-d="7.921"><span class="ts">21:58</span><span class="tx">milliseconds. But the maker says that nobody has tried the ready-made pack on a real Mac yet. So you might hit a rough edge. So nearly all of you have a</span></a>
+<h2 class="ch" id="ch12">Chapter 13: MemKernel setup and the 4,096 fix</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1326s" target="_blank" rel="noopener" data-s="1326.08" data-d="11.04"><span class="ts">22:06</span><span class="tx">version that should run and the next job is to get the right one because the command you&#x27;d guess installs something else. That command is pip install mem kernel. And this one will catch people.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1337s" target="_blank" rel="noopener" data-s="1337.12" data-d="7.6"><span class="ts">22:17</span><span class="tx">The name belongs to a different project, a memory server for code. And there&#x27;s even a third project called mem kernel on GitHub. So check that you&#x27;ve got the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1344s" target="_blank" rel="noopener" data-s="1344.72" data-d="9.12"><span class="ts">22:24</span><span class="tx">right one. The one in this video is by Fluffy3D. And you install it from the releases page which is linked in the description. You need Python 3.12 for</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1353s" target="_blank" rel="noopener" data-s="1353.84" data-d="8.719"><span class="ts">22:33</span><span class="tx">the readymade version and on Linux Ubuntu 24.04 or newer. On Windows and Linux, the simple install file is the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1362s" target="_blank" rel="noopener" data-s="1362.559" data-d="5.681"><span class="ts">22:42</span><span class="tx">processor version. So if you want the helpers on your Nvidia card, that&#x27;s a separate download on the same page.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1368s" target="_blank" rel="noopener" data-s="1368.24" data-d="8.24"><span class="ts">22:48</span><span class="tx">After that, it&#x27;s four steps. Install the file for your system and then download the two helper models into its models folder. Then start your own model in</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1376s" target="_blank" rel="noopener" data-s="1376.48" data-d="7.6"><span class="ts">22:56</span><span class="tx">Llama CPP the way you always do. start mem kernel service and tell it to use llama cpp and leave that service running</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1384s" target="_blank" rel="noopener" data-s="1384.08" data-d="7.76"><span class="ts">23:04</span><span class="tx">because anything you say while it&#x27;s off doesn&#x27;t get remembered. Now that it&#x27;s running, you have to connect it to something and here your choice is small.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1391s" target="_blank" rel="noopener" data-s="1391.84" data-d="7.68"><span class="ts">23:11</span><span class="tx">There is a ready-made plugin for DeepS harness and there is a simple chat page of its own but for any other app you would have to write the connection</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1399s" target="_blank" rel="noopener" data-s="1399.52" data-d="8.48"><span class="ts">23:19</span><span class="tx">yourself and one contributor has a separate Mac version that plugs into claw code and a few others but it&#x27;s brand new and once it&#x27;s connected the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1408s" target="_blank" rel="noopener" data-s="1408.0" data-d="9.436"><span class="ts">23:28</span><span class="tx">first thing to fix is the setting behind that score of 2 out of 12. That was AI Signal Lab&#x27;s first try on a shorter chat and nothing was broken.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1417s" target="_blank" rel="noopener" data-s="1417.436" data-d="8.084"><span class="ts">23:37</span><span class="tx">[gasps]</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1425s" target="_blank" rel="noopener" data-s="1425.52" data-d="4.96"><span class="ts">23:45</span><span class="tx">the thinking used them up and the cards got cut off. But the fix is one line.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1430s" target="_blank" rel="noopener" data-s="1430.48" data-d="8.079"><span class="ts">23:50</span><span class="tx">The setting is called extract max tokens and they raised it to 4,096 and the run we started with, the one</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1438s" target="_blank" rel="noopener" data-s="1438.559" data-d="8.161"><span class="ts">23:58</span><span class="tx">that got 12 out of 12, used that. And the maker hit the same thing in their own voice app where the first run got three out of eight partly because the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1446s" target="_blank" rel="noopener" data-s="1446.72" data-d="7.68"><span class="ts">24:06</span><span class="tx">model had spent its writing tokens on thinking. And [gasps] with thinking switched off for the writer and two audio faults fixed, it got eight out of</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1454s" target="_blank" rel="noopener" data-s="1454.4" data-d="8.32"><span class="ts">24:14</span><span class="tx">eight. So if your memory looks empty, check this setting before you blame the tool. But the answers are a different story. When the maker let the model</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1462s" target="_blank" rel="noopener" data-s="1462.72" data-d="9.04"><span class="ts">24:22</span><span class="tx">think a little before it replied and kept thinking off for the writing, the score on those 10 long conversations went up by about one point and no kind</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1471s" target="_blank" rel="noopener" data-s="1471.76" data-d="8.08"><span class="ts">24:31</span><span class="tx">of question got worse. So keep the writer quick and let the model that talks to you think, which is a separate setting and it&#x27;s off by default. And</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1479s" target="_blank" rel="noopener" data-s="1479.84" data-d="6.8"><span class="ts">24:39</span><span class="tx">with both of those set, test it before you trust it. Tell it the staging port of your project is 7443.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1486s" target="_blank" rel="noopener" data-s="1486.64" data-d="5.36"><span class="ts">24:46</span><span class="tx">Wait 10 seconds. Open a new chat in the same project and ask. It should know.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1492s" target="_blank" rel="noopener" data-s="1492.0" data-d="6.64"><span class="ts">24:52</span><span class="tx">After that, try a harder one. Have it write you a list of 10 things. And tomorrow in a new chat, ask for number</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1498s" target="_blank" rel="noopener" data-s="1498.64" data-d="7.039"><span class="ts">24:58</span><span class="tx">seven. I expect that one to fail because it&#x27;s the assistants list and not yours. And I&#x27;d want you to see it on day one.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1505s" target="_blank" rel="noopener" data-s="1505.679" data-d="7.521"><span class="ts">25:05</span><span class="tx">And once you&#x27;ve seen both, you can start filling the box, beginning with the things you&#x27;re tired of repeating. Tell it what you&#x27;re working on and what the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1513s" target="_blank" rel="noopener" data-s="1513.2" data-d="8.479"><span class="ts">25:13</span><span class="tx">folders and machines are called. Tell it the decisions you&#x27;ve already made with the reason in the same sentence like we use Postgress because the reports need</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1521s" target="_blank" rel="noopener" data-s="1521.679" data-d="6.453"><span class="ts">25:21</span><span class="tx">it. Then tell it how you like your answers and give it one fact at a time because each one has to fit on a card.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1528s" target="_blank" rel="noopener" data-s="1528.132" data-d="8.508"><span class="ts">25:28</span><span class="tx">[gasps] But leave out anything you wouldn&#x27;t put on a real index card like passwords and keys. The box is just a normal file on your disc and those cards</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1536s" target="_blank" rel="noopener" data-s="1536.64" data-d="7.6"><span class="ts">25:36</span><span class="tx">get put in front of whatever model you&#x27;re using, even a paid one. And that goes for the bad cards as well as the good ones. So, the last thing we need to</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1544s" target="_blank" rel="noopener" data-s="1544.24" data-d="7.36"><span class="ts">25:44</span><span class="tx">look at is what a bad card can do. When a normal chat goes wrong, you close it and it&#x27;s gone. But a wrong memory comes</span></a>
+<h2 class="ch" id="ch13">Chapter 14: Prompt injection and bad memories</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1551s" target="_blank" rel="noopener" data-s="1551.6" data-d="8.64"><span class="ts">25:51</span><span class="tx">back tomorrow. And it doesn&#x27;t have to be an accident because somebody could put one there on purpose. This year, researchers hid instructions in things</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1560s" target="_blank" rel="noopener" data-s="1560.24" data-d="6.799"><span class="ts">26:00</span><span class="tx">that Hermes and Open Claw read. And about half the time, the bad instruction got saved into memory. And of the ones</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1567s" target="_blank" rel="noopener" data-s="1567.039" data-d="7.921"><span class="ts">26:07</span><span class="tx">that got saved, 41% changed what the agent did in a later session. That is what those labels on the cards are for</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1574s" target="_blank" rel="noopener" data-s="1574.96" data-d="8.0"><span class="ts">26:14</span><span class="tx">because a card from a tool can&#x27;t replace yours. And in the maker&#x27;s own stress test, 160 hidden instructions went in</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1582s" target="_blank" rel="noopener" data-s="1582.96" data-d="7.12"><span class="ts">26:22</span><span class="tx">and none were followed. But there&#x27;s a soft spot in the code. In normal chat, the writer model fills in who said what,</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1590s" target="_blank" rel="noopener" data-s="1590.08" data-d="7.76"><span class="ts">26:30</span><span class="tx">and if it leaves that label out, the code counts the fact as yours. I haven&#x27;t found anyone who has shown an attack that uses this, but I [gasps] still</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1597s" target="_blank" rel="noopener" data-s="1597.84" data-d="9.199"><span class="ts">26:37</span><span class="tx">wouldn&#x27;t paste a stranger&#x27;s text into a chat and call it safe. The other risk is what leaves your PC and that depends on who writes the cards. If you use a paid</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1607s" target="_blank" rel="noopener" data-s="1607.039" data-d="7.76"><span class="ts">26:47</span><span class="tx">model as the writer, your messages and its replies go to that company. And with the Deep Seek plugin, so do up to 4,000</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1614s" target="_blank" rel="noopener" data-s="1614.799" data-d="4.321"><span class="ts">26:54</span><span class="tx">characters of tool output every turn, which can include what&#x27;s in your files.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1619s" target="_blank" rel="noopener" data-s="1619.12" data-d="9.12"><span class="ts">26:59</span><span class="tx">So, if you do use a paid one, set the tool limit to zero. And if you use a local writer, none of that leaves your PC. So, for both of those, my rule would</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1628s" target="_blank" rel="noopener" data-s="1628.24" data-d="6.319"><span class="ts">27:08</span><span class="tx">be to read your box once a week. The service can list every card for you and there are only a few hundred at most.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1634s" target="_blank" rel="noopener" data-s="1634.559" data-d="8.401"><span class="ts">27:14</span><span class="tx">So, it&#x27;s a quick job. And when you see a wrong one, correct it in chat with the old value and the new one in the same sentence, the same way we did with the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1642s" target="_blank" rel="noopener" data-s="1642.96" data-d="8.719"><span class="ts">27:22</span><span class="tx">port. And if a box is beyond saving, you can stop the service, delete that project&#x27;s file, and start again with an empty one. And keep your original chat</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1651s" target="_blank" rel="noopener" data-s="1651.679" data-d="7.921"><span class="ts">27:31</span><span class="tx">somewhere because the box is a set of short notes and it won&#x27;t work as a backup. If you do that, a bad card is only ever a small problem. And that</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1659s" target="_blank" rel="noopener" data-s="1659.6" data-d="6.959"><span class="ts">27:39</span><span class="tx">leaves the question we started with. So is this the end of AI am Amnesia? For what you tell it, it&#x27;s getting close.</span></a>
+<h2 class="ch" id="ch14">Chapter 15: Is AI memory solved?</h2>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1666s" target="_blank" rel="noopener" data-s="1666.559" data-d="8.72"><span class="ts">27:46</span><span class="tx">But for what it tells you, no. [gasps] Because a lot of that never gets written down. So what you should do next depends on which of these sounds like you. If</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1675s" target="_blank" rel="noopener" data-s="1675.279" data-d="7.52"><span class="ts">27:55</span><span class="tx">your chats fit in your window, keep what you have because you&#x27;d be adding work to lose detail. If [gasps] your agent keeps breaking your rules, write them in a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1682s" target="_blank" rel="noopener" data-s="1682.799" data-d="9.041"><span class="ts">28:02</span><span class="tx">text file and stop there. If you have an 8 to 16 gig card and one long running assistant that keeps forgetting you, this is the one I&#x27;d try. Let your local</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1691s" target="_blank" rel="noopener" data-s="1691.84" data-d="7.76"><span class="ts">28:11</span><span class="tx">model write the cards. Set that limit to 4,096 and say the important things back in your own words and test it with that</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1699s" target="_blank" rel="noopener" data-s="1699.6" data-d="8.4"><span class="ts">28:19</span><span class="tx">port number before you rely on it. If you need exact words or you pay for a cloud model with a big window, I&#x27;d use a searchable log instead. And if you live</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1708s" target="_blank" rel="noopener" data-s="1708.0" data-d="8.32"><span class="ts">28:28</span><span class="tx">in Hermes or Cloud Code, I&#x27;d wait for an official plugin. Somebody asked for a connector 3 days after launch. So, my guess is that one shows up within a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1716s" target="_blank" rel="noopener" data-s="1716.32" data-d="9.28"><span class="ts">28:36</span><span class="tx">couple of months. What I&#x27;m waiting for is somebody else running all 500 of those questions with the full history next to it because until then, that tie</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1725s" target="_blank" rel="noopener" data-s="1725.6" data-d="7.6"><span class="ts">28:45</span><span class="tx">is only a tie on 100 questions. The download links, the helper models, the setting, and every source are in the</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1733s" target="_blank" rel="noopener" data-s="1733.2" data-d="8.32"><span class="ts">28:53</span><span class="tx">description. Tell me in the comments which card you&#x27;ve got, what you use for memory now, and the last thing your AI forgot. I haven&#x27;t found an 8 gig or a</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1741s" target="_blank" rel="noopener" data-s="1741.52" data-d="4.159"><span class="ts">29:01</span><span class="tx">Radon run with a local model writing the cards. So, yours could be the first.</span></a>
+<a class="seg" href="https://www.youtube.com/watch?v=nEkQ_v6_K88&amp;t=1745s" target="_blank" rel="noopener" data-s="1745.679" data-d=""><span class="ts">29:05</span><span class="tx">Thanks for watching. See you in the next one.</span></a>
+      <div id="paras"></div>
+      <div id="talk"></div>
+    </div>
+  </div>
+  <div class="foot">Timestamps open the video at that moment on YouTube.<span class="hidden" id="pnote"> ~ means about then: the paragraph starts partway through one of YouTube’s lines.</span></div>
+</div>
+<script type="application/json" id="pgdata">null</script>
+<script type="application/json" id="pgsel">{"text": "So, a lot of its lead comes from reading more. It also has a weak spot that you'd run into quickly, which is that it only matches words. So, if you wrote my brother and later ask about your siblings, it can miss. and its maker tested exactly that with rewarded questions where the small setup got about 64% and the original wording got 85. So here's how I choose. If you pay for a cloud model or you need exact words from months ago, keep the full log and search it. If you run a small window at home, mem kernel gets you most of the way for almost no reading. And if it's a rule that must never be lost, put it in a text file your agent loads every time because then no search has to find it. You can also run more than one of these. I'd keep the raw log, whatever else I used because you can always make cards from a log and you can't go back the other way. But making those cards is work for a model and it's the part that the headline number leaves out. Fewer tokens sounds like a smaller bill, but that 98.6% only counts the reading and the writing comes on top. Luckily, the Makers report has the totals for it. For 400 of those loan histories, it made almost 31,000 model calls and used $24.51 of plan allowance, which is 77 calls and about 6 cents for each history. And since that includes answering and marking the question, the writing alone is a bit less. Now, when we compare that with reading the whole history once at Deep Seek's off peak price, that's 1.6 cents. So on the first question, MEM kernel actually cost you more. And by my sums, it catches up at about the fourth. And there's a catch even after that because Deep Seek charges far less for text it is just read. While your history is still in its cash, reading all of it again costs about 0.03 and Mem Colonel Short Prompt costs about 0.02. And at that rate, you'd need nearly 700 questions to earn the writing back. That's a lot. So if your only goal is a smaller bill on a cheap model, I would leave this alone. on your own PC, you pay in time instead.", "words": 398, "whole": false, "from": 874.48, "to": 996.16}</script>
+<script type="application/json" id="framesdata">{"url":"https://i.ytimg.com/sb/nEkQ_v6_K88/storyboard3_L3/M$M.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjPvcPZBg==&sigh=rs$AOn4CLCvwpfMEA8Bgl75KExQfxdmIQ7_YQ","w":320,"h":180,"cols":3,"rows":3,"count":176,"step":9.932}</script>
+<script type="application/json" id="spdata">null</script>
+<script>
+(function(){
+  var body=document.getElementById('body'),panel=document.getElementById('panel'),chaps=document.getElementById('chaps');
+  var segs=[].slice.call(body.querySelectorAll('.seg'));
+  function snap(a){var tx=a.querySelector('.tx');a._h=tx.innerHTML;a._t=tx.textContent.replace(/\s+/g,' ').trim()}
+  segs.forEach(snap);
+  // The same words come three ways: YouTube's lines (segs), sentence paragraphs (prow) and, for a conversation, by
+  // speaker (trow, its own tab). rows() is the one on show; view is the reading tab, "tr" or "sp".
+  var talk=document.getElementById('talk'),trow=[],view='tr',sp=null;
+  try{sp=JSON.parse(document.getElementById('spdata').textContent)}catch(e){}
+  function rows(){return panel.classList.contains('talkmode')?trow:panel.classList.contains('paramode')?prow:segs}
+
+  // corrected words <-> YouTube's original words
+  var orig=document.getElementById('orig');
+  if(orig)orig.onclick=function(){
+    var on=orig.getAttribute('aria-pressed')!=='true';
+    orig.setAttribute('aria-pressed',on);panel.classList.toggle('showorig',on);
+    regroup(function(){
+      segs.forEach(function(a){a.querySelectorAll('.fix').forEach(function(f){
+        if(on){f.dataset.n=f.textContent;f.textContent=f.dataset.o;f.title='Corrected: '+(f.dataset.n||'(removed)')}
+        else{f.textContent=f.dataset.n;f.title=f.dataset.o?'YouTube: '+f.dataset.o:'YouTube\u2019s transcript leaves this out'}
+      })});
+      segs.forEach(snap);
+      if(panel.classList.contains('paramode'))renderParas();
+      if(trow.length)renderTalk();
+    });
+  };
+  try{var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
+      navigator.sendBeacon(api+'/api/view/nEkQ_v6_K88')}catch(e){}
+  document.querySelectorAll('.pub,.trk').forEach(function(s){if(/·\s*$/.test(s.textContent))s.remove()});
+
+  // tabs
+  var tabCh=document.getElementById('tab-ch'),tabTr=document.getElementById('tab-tr'),tabSp=document.getElementById('tab-sp');
+  var bar=document.getElementById('searchbar'),tools=document.querySelector('.tools'),head=document.querySelector('.head');
+  function show(which){
+    if(which==='sp'&&!sp)which='tr';
+    var ch=which==='ch';
+    if(!ch&&which!==view)regroup(function(){
+      view=which;
+      if(which==='sp'&&!trow.length)renderTalk();
+      panel.classList.toggle('talkmode',which==='sp');
+    });
+    if(ch&&box&&box.live)pause();                   // no playing where it can't be seen
+    [[tabCh,'ch'],[tabTr,'tr'],[tabSp,'sp']].forEach(function(t){t[0].setAttribute('aria-selected',t[1]===which)});
+    chaps.classList.toggle('hidden',!ch);body.classList.toggle('hidden',ch);bar.classList.toggle('hidden',ch);tools.classList.toggle('hidden',ch);
+    document.getElementById('framehint').classList.toggle('hidden',ch);
+    tuck();
+  }
+  // On a phone "In this video" and the hint scroll away, and only the tabs, tools and search stay on top.
+  function tuck(){
+    var t=head.querySelector('.title'),narrow=window.matchMedia&&matchMedia('(max-width:640px)').matches;
+    head.style.top=narrow?-(t.offsetTop+t.offsetHeight)+'px':'';
+  }
+  function headH(){return head.offsetHeight+(parseFloat(head.style.top)||0)}      // how much of the top it covers
+  window.addEventListener('resize',tuck);
+  function pickTab(which){show(which);try{localStorage.setItem('yousnr.view',which)}catch(e){}}
+  tabCh.onclick=function(){show('ch')};tabTr.onclick=function(){pickTab('tr')};tabSp.onclick=function(){pickTab('sp')};
+  chaps.addEventListener('click',function(ev){
+    var a=ev.target.closest('.chap');if(!a)return;ev.preventDefault();
+    show(view);var h=document.getElementById((view==='sp'?'tch':panel.classList.contains('paramode')?'pch':'ch')+a.dataset.ch);
+    if(h){h.scrollIntoView({block:'start'});window.scrollBy(0,-headH())}
+  });
+  // Changing how the words are laid out (a tab, or Paragraphs) keeps the search, the picture box and your place.
+  function regroup(change){
+    var word=q.value,top=head.getBoundingClientRect().bottom,spot=null,held=box&&{t:box.live?box.live.at:box.from};
+    if(word){q.value='';q.dispatchEvent(new Event('input'))}
+    if(window.pageYOffset>0&&panel.getBoundingClientRect().top<0)phrases().some(function(p){
+      var r=p.el.getBoundingClientRect();
+      if(r.height&&r.bottom>top+4){spot={t:p.t,y:r.top};return true}
+    });
+    if(nowEl){nowEl.classList.remove('now');nowEl=null}
+    change();phr=null;
+    if(held)carryBox(held.t);
+    if(word){q.value=word;q.dispatchEvent(new Event('input'))}
+    if(spot){var e=phraseAt(spot.t+0.1);if(e)window.scrollBy(0,e.el.getBoundingClientRect().top-spot.y)}
+  }
+
+  // search
+  var q=document.getElementById('q'),count=document.getElementById('count');
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  q.addEventListener('input',function(){
+    var v=q.value.trim().toLowerCase(),n=0;
+    panel.classList.toggle('searching',!!v);
+    body.querySelectorAll('.ch').forEach(function(h){h.classList.toggle('hidden',!!v)});
+    phr=null;
+    rows().forEach(function(a){
+      if(a.classList.contains('off'))return;         // someone else's words, while one speaker is picked
+      var tx=a.querySelector('.tx'),t=a._t,i=v?t.toLowerCase().indexOf(v):-1;
+      if(!v){tx.innerHTML=a._h;a.classList.remove('hidden');return}
+      if(i<0){a.classList.add('hidden');return}
+      n++;a.classList.remove('hidden');
+      var out='',last=0,lt=t.toLowerCase();
+      while(i>=0){out+=esc(t.slice(last,i))+'<mark>'+esc(t.slice(i,i+v.length))+'</mark>';last=i+v.length;i=lt.indexOf(v,last)}
+      tx.innerHTML=out+esc(t.slice(last));
+    });
+    count.textContent=v?(n+' result'+(n==1?'':'s')):'';
+  });
+
+
+  // Paragraphs: the same words regrouped into sentence paragraphs (YouTube's lines break mid-sentence).
+  // A paragraph always starts at the start of a sentence. When that's partway through one of YouTube's
+  // lines, its time is estimated from where the words sit in that line, and shown with a ~.
+  var paras=document.getElementById('paras'),pbtn=document.getElementById('para'),pnote=document.getElementById('pnote'),prow=[];
+  var P_MIN=120,P_TARGET=400,P_NOPUNCT=600,P_AFTERQ=40,P_PAUSE=2;   // characters; seconds
+  var ABBR=/^(mr|mrs|ms|dr|prof|sr|jr|st|vs|etc|e\.g|i\.e|u\.s|u\.k|a\.m|p\.m|no|inc|ltd|co|approx|dept|fig|vol|mt|ft|[a-z])\.$/i;
+  var TAGQ=/\b(right|okay|ok|yeah|huh|eh|correct|you know|no)\?["'”’)\]]*$/i;   // "..., right?" isn't a new speaker
+  var TURN=/^["'“‘(]*(so|now|okay|ok|alright|all right|anyway|well|look|listen|yeah|yes|right|exactly|sure|absolutely|first|second|third|finally|next|no,)(\b|$)/i;
+  var SPACE=/[\s\u200b-\u200d\ufeff]+/;
+  function clock(t){t=Math.floor(t);var h=Math.floor(t/3600),m=Math.floor(t%3600/60),s=t%60;
+    return (h?h+':'+(m<10?'0':''):'')+m+':'+(s<10?'0':'')+s}
+  function words(){                        // every word with an estimated start time, in order
+    var out=[],heading=null,n=0;
+    [].forEach.call(body.children,function(el){
+      if(el.classList.contains('ch')){heading=el;return}
+      if(!el.classList.contains('seg'))return;
+      var i=n++,s=+el.dataset.s,nx=segs[i+1]?+segs[i+1].dataset.s:null,d=+el.dataset.d||0;
+      var e=nx!==null&&nx>s?(d?Math.min(nx,s+d):nx):s+(d||4),prev=segs[i-1],pd=prev?+prev.dataset.d||0:0;
+      var list=[],o=0;                       // o: which of the line's own words (YouTube's) it starts at
+      [].forEach.call(el.querySelector('.tx').childNodes,function(c){
+        if(c.nodeType===3)c.nodeValue.split(SPACE).forEach(function(w){if(w)list.push({text:w,o:o++})});
+        else if(c.nodeType===1){
+          list.push({node:c,text:c.textContent.split(SPACE).join(' ').trim(),o:o});
+          o+=(c.dataset.o||'').split(SPACE).filter(Boolean).length;
+        }
+      });
+      var total=0,pos=0;list.forEach(function(u){total+=u.text.length+1});
+      list.forEach(function(u,k){
+        u.t=s+(total?(e-s)*pos/total:0);u.seg=i;u.first=k===0;pos+=u.text.length+1;
+        u.gap=k===0&&prev&&pd?s-(+prev.dataset.s+pd):0;
+        if(k===0&&heading){u.heading=heading;heading=null}
+        out.push(u);
+      });
+    });
+    return out;
+  }
+  function endsSentence(p,u){              // does the word p end a sentence, given the next word u?
+    var w=p.text.split(' ').pop();
+    if(!/[.!?…。！？؟]["'”’)\]]*$/.test(w))return false;
+    if(ABBR.test(w.replace(/["'”’)\]]+$/,'')))return false;
+    var c=u.text.replace(/^["'“‘(\[]+/,'').charAt(0);
+    if(!c||/[0-9]/.test(c))return true;
+    return c.toLowerCase()===c.toUpperCase()||c===c.toUpperCase();   // capital, or a script without capitals
+  }
+  function buildParas(){
+    var ws=words(),out=[],cur=null,chars=0,sent=0;   // sent: where in cur the sentence in progress began
+    function close(){if(cur)out.push(cur);cur=null;chars=0}
+    function len(list){var n=0;list.forEach(function(u){n+=u.text.length+1});return n}
+    ws.forEach(function(u,k){
+      var p=ws[k-1],starts=!p||endsSentence(p,u);
+      if(u.heading){
+        // A chapter starts partway through a sentence: put its heading before that whole sentence.
+        var tail=cur&&!starts?cur.words.splice(sent):[];
+        if(cur&&cur.words.length)out.push(cur);
+        cur=null;chars=0;out.push({heading:u.heading});
+        if(tail.length){cur={words:tail,t:tail[0].t,seg:tail[0].seg,exact:tail[0].first};chars=len(tail);sent=0}
+        else starts=true;
+      }
+      if(cur&&starts){
+        var asked=/\?["'”’)\]]*$/.test(p.text)&&!TAGQ.test(p.text.split(' ').slice(-2).join(' '));
+        var next=u.text+(ws[k+1]?' '+ws[k+1].text:'');
+        if(chars>=P_TARGET||(asked&&chars>=P_AFTERQ)||(chars>=P_MIN&&(TURN.test(next)||u.gap>=P_PAUSE)))close();
+      }else if(cur&&u.first&&chars>=P_NOPUNCT)close();   // a long stretch with no sentence ends: break at a line
+      if(!cur){cur={words:[],t:u.t,seg:u.seg,exact:u.first};sent=0}
+      if(starts)sent=cur.words.length;
+      cur.words.push(u);chars+=u.text.length+1;
+    });
+    close();
+    return out;
+  }
+  // Put the words in, with a span around those from the same YouTube line: the part that's marked while it plays.
+  function fill(tx,list){
+    var ln=null,seg=-1,snd=false;                  // snd: inside a sound tag like [laughter], which Speakers sets small
+    function put(u){
+      if(u.node)return u.node.cloneNode(true);
+      snd=snd||u.text.charAt(0)==='[';
+      var t=document.createTextNode(u.text),i=null;
+      if(snd){i=document.createElement('span');i.className='snd';i.appendChild(t)}
+      if(u.text.indexOf(']')>=0)snd=false;
+      return i||t;
+    }
+    list.forEach(function(u,k){
+      var same=ln&&!u.aside&&u.seg===seg;
+      if(k)(same?ln:tx).appendChild(document.createTextNode(' '));
+      if(u.aside){tx.appendChild(u.aside);ln=null;return}
+      if(!same){ln=document.createElement('span');ln.className='ln';ln.dataset.s=Math.round(u.t*10)/10;seg=u.seg;tx.appendChild(ln)}
+      ln.appendChild(put(u));
+    });
+  }
+  function rowEl(cls,t,label,title){           // one paragraph: <a class="seg ..."><span class="ts"><span class="tx">
+    var a=document.createElement('a'),ts=document.createElement('span'),tx=document.createElement('span');
+    a.className='seg '+cls;a.href='https://www.youtube.com/watch?v=nEkQ_v6_K88&t='+Math.floor(t)+'s';a.target='_blank';a.rel='noopener';a.dataset.s=t;
+    ts.className='ts';ts.textContent=label;if(title)ts.title=title;
+    tx.className='tx';a.appendChild(ts);a.appendChild(tx);
+    return a;
+  }
+  function renderParas(){
+    if(box&&paras.contains(box.el))park();
+    paras.innerHTML='';prow=[];
+    buildParas().forEach(function(p){
+      if(p.heading){var h=p.heading.cloneNode(true);h.id='p'+h.id;paras.appendChild(h);return}
+      var line=segs[p.seg].querySelector('.ts').textContent;
+      var a=rowEl('para',p.t,p.exact?line:'~'+clock(p.t),p.exact?'':'About '+clock(p.t)+': this paragraph starts partway through YouTube’s '+line+' line');
+      fill(a.lastChild,p.words);paras.appendChild(a);snap(a);prow.push(a);
+    });
+    if(shotList&&shotList.length)placeShots(prow);   // (shotList is set further down, once the frames are read)
+  }
+  function setParas(on,save){
+    regroup(function(){
+      if(on)renderParas();
+      panel.classList.toggle('paramode',on);pbtn.setAttribute('aria-pressed',on);pnote.classList.toggle('hidden',!on);
+    });
+    if(save)try{localStorage.setItem('yousnr.paras',on?'1':'0')}catch(e){}
+  }
+  pbtn.onclick=function(){setParas(pbtn.getAttribute('aria-pressed')!=='true',true)};
+
+  // Speakers: the same words again, by who says them. The server worked out where each person starts (speakers.py):
+  // sp.turns is a flat list of person, line, word in that line as YouTube has it, and the second they start.
+  // Nothing is left out: a "Right." or "Yeah." in the middle of someone else's turn is set inside it, in brackets.
+  var T_SOFT=260,T_MAX=460,T_TAIL=90;              // characters: a long turn gets a new paragraph about this often
+  function size(list){return list.reduce(function(n,u){return n+(u.text||'').length+1},0)}
+  // Words of listening ("mm-hm", "right", "oh wow"), up to four of them. Anything else, like "Explain that." or an
+  // answer, is a turn of its own.
+  var NOD=/^(yeah|yes|yep|yup|yea|right|okay|ok|alright|sure|exactly|totally|absolutely|definitely|correct|true|wow|whoa|oh|ooh|ah|aha|ha|haha|huh|hu+h|h+m+|m+|mhm|mmhm+|uhhuh|um|uh|cool|nice|great|good|interesting|amazing|really|gotcha|oui|ouais|voila|voilà|ja|genau|klar|stimmt|si|sí|claro|vale|exacto|да|ага|हाँ)$/;
+  function nods(t){
+    if(/\?/.test(t))return false;
+    var w=t.toLowerCase().replace(/\[[^\]]*\]/g,' ').replace(/[\u2000-\u206f]|[^\w\u00c0-\uffff\s]/g,'').replace(/\b(of course|got it|i see|i know|for sure|thats right|thats true|makes sense|fair enough|oh my god|oh my gosh|no way|all right)\b/g,'yeah').split(SPACE).filter(Boolean);
+    return w.length<=4&&w.every(function(x){return NOD.test(x)});
+  }
+  function spoken(list){return list.filter(function(u){return u.text&&u.text.replace(/[\u2000-\u206f]|[^\w\u00c0-\uffff]/g,'')})}
+  function turnList(){
+    var T=sp.turns,k=0,out=[];
+    words().forEach(function(u){
+      while(T.length>(k+1)*4&&(T[k*4+5]<u.seg||(T[k*4+5]===u.seg&&T[k*4+6]<=u.o)))k++;
+      var cur=out[out.length-1],from=T[k*4+3],to=T[k*4+7];
+      u.text=u.text.replace(/^>>+/,'');            // YouTube's own mark for a new speaker
+      if(!u.text&&!u.node&&!u.heading)return;
+      if(!cur||cur.p!==T[k*4])out.push(cur={p:T[k*4],t:from,words:[]});
+      u.t=cur.words.length?Math.max(from,to===undefined?u.t:Math.min(u.t,to)):cur.t;
+      cur.words.push(u);
+    });
+    for(var i=1;i<out.length-1;){                  // a "Yeah." or "Right." goes inside the turn it interrupts
+      var a=out[i-1],b=out[i],c=out[i+1],last=spoken(a.words).pop();
+      if(a.p===c.p&&nods(b.words.map(function(u){return u.text}).join(' '))&&last&&!/\?["'”’)\]]*$/.test(last.text)
+          &&a.words.length+c.words.length>=15&&!b.words.concat(c.words[0]).some(function(u){return u.heading})){
+        a.words.push({aside:asideEl(b),t:b.t,seg:b.words[0].seg,text:''});
+        a.words=a.words.concat(c.words);out.splice(i,2);
+      }else i++;
+    }
+    return out;
+  }
+  // Six colours. With more people than that, some share one, but never two who talk right after each other, and
+  // whoever talks the most comes first.
+  var hue=[];
+  function hues(){
+    var P=sp.people,T=sp.turns,near=P.map(function(){return {}}),out=[],k,g;
+    if(P.length<=6)return P.map(function(p,n){return n});
+    for(k=0;k<T.length;k+=4)for(g=1;g<=4&&k-4*g>=0;g++){      // how often two people talk one to four turns apart
+      var a=T[k],b=T[k-4*g],w=[0,1000,60,8,1][g];
+      if(a!==b){near[a][b]=(near[a][b]||0)+w;near[b][a]=(near[b][a]||0)+w}
+    }
+    var order=P.map(function(p,n){return n}).sort(function(a,b){return P[b][2]-P[a][2]||a-b});
+    for(k=0;k<4;k++)order.forEach(function(n){                 // the colour with the least clash; then again, knowing the rest
+      var cost=[0,0,0,0,0,0];
+      out.forEach(function(c,m){if(m!==n)cost[c]+=(near[n][m]||0)+.01});
+      out[n]=cost.indexOf(Math.min.apply(null,cost));
+    });
+    return out;
+  }
+  function asideEl(b){
+    var s=document.createElement('span'),n=document.createElement('b');
+    s.className='aside p'+hue[b.p];n.textContent=sp.people[b.p][1]+':';
+    s.appendChild(document.createTextNode('['));s.appendChild(n);
+    b.words.forEach(function(u){s.appendChild(document.createTextNode(' '));s.appendChild(u.node?u.node.cloneNode(true):document.createTextNode(u.text))});
+    s.appendChild(document.createTextNode(']'));
+    return s;
+  }
+  function buildTalk(){
+    var out=[],turns=turnList(),n=0,ends=0;
+    turns.forEach(function(t){t.words.forEach(function(u,k){n++;if(k&&!u.aside&&endsSentence(t.words[k-1],u))ends++})});
+    var runon=ends*60>n?1000:P_NOPUNCT;            // where there are sentences, only a very long one gets broken up
+    turns.forEach(function(turn){
+      var cur=null,chars=0,sent=0,left=size(turn.words),named=false,p=null;   // p: the word before
+      function open(u){cur={p:turn.p,t:u.t,words:[],first:!named};named=true;chars=0;sent=0;out.push(cur)}
+      turn.words.forEach(function(u,k){
+        var starts=!p||(!u.aside&&endsSentence(p,u));
+        if(u.heading){                             // a chapter starts here: its heading goes before the whole sentence
+          var tail=cur&&!starts?cur.words.splice(sent):[];
+          if(cur&&!cur.words.length)out.pop();
+          out.push({heading:u.heading});cur=null;named=false;
+          if(tail.length){open(tail[0]);cur.words=tail;chars=size(tail)}
+        }else if(cur&&!u.aside&&left>=T_TAIL){
+          var next=u.text+(turn.words[k+1]?' '+turn.words[k+1].text:'');
+          if(starts?chars>=T_MAX||(chars>=T_SOFT&&(TURN.test(next)||u.gap>=P_PAUSE)):u.first&&chars>=runon)cur=null;
+        }
+        if(!cur)open(u);
+        if(starts)sent=cur.words.length;
+        cur.words.push(u);chars+=u.text.length+1;left-=u.text.length+1;
+        if(!u.aside)p=u;
+      });
+    });
+    return out;
+  }
+  function renderTalk(){
+    if(box&&talk.contains(box.el))park();
+    var only=talk.dataset.only||'',total=sp.people.reduce(function(n,p){return n+p[2]},0)||1;
+    talk.innerHTML='';trow=[];hue=hues();
+    var who=document.createElement('div'),note=document.createElement('p');
+    who.className='who';who.setAttribute('role','group');who.setAttribute('aria-label','Whose words to show');
+    function chip(label,share,n,extra){
+      var b=document.createElement('button'),name=document.createElement('b');b.type='button';b.dataset.p=n;
+      name.textContent=label;b.appendChild(name);
+      if(n!==''){
+        b.className='p'+hue[n]+(extra?' extra':'');var x=document.createElement('span');x.textContent=' '+(Math.round(share*100)||'<1')+'%';b.appendChild(x);
+        b.title=label+' says '+(Math.round(share*100)||'under 1')+'% of the words. Click to read only them.';
+      }
+      b.onclick=function(){showOnly(n===talk.dataset.only?'':n)};who.appendChild(b);
+    }
+    chip('Everyone',1,'');
+    var list=sp.people.map(function(p,n){return [p[0],p[2]/total,String(n)]}),few=list.length>9?8:list.length;
+    if(list.length>2)list.sort(function(a,b){return b[1]-a[1]});      // (two people: in the order they first talk)
+    list.forEach(function(c,i){chip(c[0],c[1],c[2],i>=few);if(i>=few&&c[2]===only)who.classList.add('all')});
+    if(few<list.length){
+      var more=document.createElement('button');more.type='button';more.className='more';more.textContent=(list.length-few)+' more';
+      more.onclick=function(){who.classList.add('all');who.querySelector('.extra').focus()};who.appendChild(more);
+    }
+    note.className='aibit';note.textContent=sp.read?'AI worked out who\u2019s talking from the words alone, so a few may be on the wrong person.':
+      'AI told the voices apart, so a few words may be on the wrong person.';
+    talk.appendChild(who);talk.appendChild(note);
+    buildTalk().forEach(function(p){
+      if(p.heading){var h=p.heading.cloneNode(true);h.id='t'+h.id;h.classList.remove('hidden');talk.appendChild(h);return}
+      var a=rowEl('say p'+hue[p.p]+(p.first?' first':''),p.t,clock(p.t)),n=document.createElement('span');
+      n.className='nm';n.textContent=sp.people[p.p][1];n.title=sp.people[p.p][0];a.dataset.p=p.p;
+      a.insertBefore(n,a.firstChild);fill(a.lastChild,p.words);
+      talk.appendChild(a);snap(a);trow.push(a);
+    });
+    showOnly(only);
+  }
+  function showOnly(n){                                // one speaker's words, or everyone's (n='')
+    talk.dataset.only=n;talk.classList.toggle('only',n!=='');
+    talk.querySelectorAll('.who button[data-p]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.p===n)});
+    trow.forEach(function(a){a.classList.toggle('off',n!==''&&a.dataset.p!==n)});
+    if(q.value)q.dispatchEvent(new Event('input'));
+  }
+
+
+  // Pangram: does this transcript read as AI-written? One check per video (on the first ~1,500 words),
+  // saved and shown to everyone after that, with a link to Pangram's own report.
+  var pg=document.getElementById('pg'),pgb=document.getElementById('pgbtn'),pgd=null;
+  try{pgd=JSON.parse(document.getElementById('pgdata').textContent)}catch(e){}
+  var PGWORDS=400,pgsel=null;
+  try{pgsel=JSON.parse(document.getElementById('pgsel').textContent)}catch(e){}
+  function pgSpan(f,t){return clock(f)+'\u2013'+clock(t)}
+  var PGMSG={pangram_budget:'This month’s Pangram checks on YouSNR are used up.',
+    pangram_off:'Pangram checks aren’t turned on right now.',pangram_credits:'Pangram checks aren’t available right now.',
+    slow_down:'You’ve started a few checks already. Try again in an hour.',busy:'Pangram is busy. Try again in a minute.',
+    too_short:'This transcript is too short for Pangram to judge.',offline:'The YouSNR server is offline. Try again later.',
+    not_found:'This video isn’t saved on YouSNR yet. Reload the page and try again.'};
+  function pct(x){return Math.round((x||0)*100)+'%'}
+  function pgCard(r){
+    var ai=r.ai||0,as=r.assisted||0,hu=Math.max(0,1-ai-as),d=new Date(r.checked);
+    var flags=(r.flagged||[]).map(function(f){return '<a href="#t='+Math.floor(f.from)+'" data-t="'+Math.floor(f.from)+'">'+clock(f.from)+'–'+clock(f.to)+'</a>'+(f.kind==='assisted'?' <span class="mute">(AI-assisted)</span>':'')}).join(' ');
+    pg.innerHTML='<h4>Pangram: '+esc(r.headline||r.short||'')+'</h4>'+
+      '<div class="pgbar"><span class="pgai" style="width:'+ai*100+'%"></span><span class="pgas" style="width:'+as*100+'%"></span><span class="pghu" style="width:'+hu*100+'%"></span></div>'+
+      '<div class="pgkey"><span><i class="pgai"></i>AI-generated '+pct(ai)+'</span><span><i class="pgas"></i>AI-assisted '+pct(as)+'</span><span><i class="pghu"></i>Human '+pct(hu)+'</span></div>'+
+      (flags?'<p class="pgflag">Flagged: '+flags+'</p>':'')+
+      '<p class="mute">Checked '+(r.whole?'the whole transcript ('+(r.words||0).toLocaleString()+' words)':
+        r.picked?(r.words||0).toLocaleString()+' words from '+pgSpan(r.from||0,r.until||0)+', the stretch that reads most like a written script':
+        'the first '+(r.words||0).toLocaleString()+' words (up to '+clock(r.until||0)+')')+
+      (isNaN(d)?'':' on '+d.toLocaleDateString(undefined,{month:'short',day:'numeric',year:'numeric'}))+'. '+
+      (r.link?'<a class="lk" href="'+esc(r.link)+'" target="_blank" rel="noopener">Pangram’s full report ↗</a>':'')+'</p>'+
+      '<p class="mute">AI detectors can be wrong, and a transcript is speech, not writing. Treat this as a hint, not proof.</p>';
+  }
+  function pgOffer(){
+    var what=pgsel&&pgsel.whole?'this whole transcript ('+pgsel.words.toLocaleString()+' words) for AI-generated text':
+      (pgsel?pgsel.words:PGWORDS).toLocaleString()+' words for AI-generated text: the stretch of this transcript that reads most like a written script'+
+      (pgsel?' ('+pgSpan(pgsel.from,pgsel.to)+')':'')+', skipping intros and sponsor reads';
+    pg.innerHTML='<h4>Does this read as AI-written?</h4><p class="mute">Pangram checks '+what+'. The result is saved here for everyone.</p><button class="go" id="pggo">Check with Pangram</button>';
+    document.getElementById('pggo').onclick=pgRun;
+  }
+  function pgRun(){
+    var t0=Date.now(),blips=0;
+    pg.innerHTML='<h4>Checking with Pangram… <span class="mute" id="pgs">0s</span></h4><p class="mute">Usually takes under a minute.</p>';
+    var timer=setInterval(function(){var s=document.getElementById('pgs');if(s)s.textContent=Math.round((Date.now()-t0)/1000)+'s'},1000);
+    function done(){clearInterval(timer)}
+    function ask(){
+      fetch(api+'/api/pangram/nEkQ_v6_K88?poll=1',{method:'POST'}).then(function(r){
+        blips=0;
+        if(r.status===202){if(Date.now()-t0>6*60000){done();return pgErr('busy')}return setTimeout(ask,1500)}
+        return r.json().catch(function(){return {}}).then(function(j){done();if(r.ok&&j&&j.checked){pgd=j;pgCard(j)}else pgErr(j.error)});
+      }).catch(function(){if(++blips<3)return setTimeout(ask,4000);done();pgErr('offline')});
+    }
+    ask();
+  }
+  function pgErr(code){
+    var self=!/^(busy|too_short|not_found)$/.test(code||'');   // when YouSNR can't check it, the visitor can
+    var d=document.getElementById('donate'),give=/^pangram_(budget|credits)$/.test(code||'')&&d?
+      '<p>Chip in to add more Pangram checks: '+d.innerHTML+'</p>':'';   // they wanted it and it ran out
+    pg.innerHTML='<h4>Couldn’t check with Pangram</h4><p class="mute">'+(PGMSG[code]||'Something went wrong. Try again in a minute.')+'</p>'+
+      give+(self?pgSelf():'');
+  }
+  // Check it yourself: browsers don't let one site fill in another's page, and Pangram has no link that
+  // pre-fills its text box, so one click copies the same words YouSNR would send and opens Pangram.
+  function pgText(){
+    if(pgsel&&pgsel.text)return {text:pgsel.text,words:pgsel.words};   // the same words YouSNR would send
+    var parts=[],n=0;
+    for(var i=0;i<segs.length;i++){
+      var t=(segs[i]._t||'').replace(/\[[^\[\]]{0,60}\]/g,' ').replace(/[\s\u200b-\u200d\ufeff]+/g,' ').trim();
+      if(!t)continue;var w=t.split(' ').length;
+      if(parts.length&&n+w>PGWORDS)break;
+      parts.push(t);n+=w;
+    }
+    return {text:parts.join(' '),words:n};
+  }
+  function pgSelf(){
+    return '<div class="pgself"><p><b>Check it yourself on Pangram, free.</b> Free Pangram accounts get 20 checks a day. '+
+      'This copies the '+(pgsel?pgsel.words:PGWORDS).toLocaleString()+' words YouSNR would send (the stretch that reads most like a script) and opens Pangram: paste them into its text box '+
+      '(Ctrl+V, or long-press and Paste on a phone).</p>'+
+      '<a class="go" id="pgcopy" href="https://www.pangram.com/dashboard" target="_blank" rel="noopener">Copy transcript &amp; open Pangram ↗</a>'+
+      '<p class="mute" id="pgcopied"></p>'+
+      '<p class="mute">With Pangram’s browser extension you can also select text on this page, right-click and choose Check for AI.</p></div>';
+  }
+  function copyNow(text){      // copy before the new tab takes focus (the async clipboard needs this page focused)
+    var ok=false,ta=document.createElement('textarea');
+    ta.value=text;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.top='-1000px';
+    document.body.appendChild(ta);ta.select();ta.setSelectionRange(0,text.length);
+    try{ok=document.execCommand('copy')}catch(e){}
+    document.body.removeChild(ta);
+    if(!ok&&navigator.clipboard)navigator.clipboard.writeText(text).catch(function(){});
+    return ok;
+  }
+  pgb.onclick=function(){
+    var on=pgb.getAttribute('aria-pressed')!=='true';
+    pgb.setAttribute('aria-pressed',on);pg.classList.toggle('hidden',!on);
+    if(on&&!pg.innerHTML)(pgd?pgCard(pgd):pgOffer());
+  };
+// What's left for each paid service, live from the server (all hidden if it's offline). Each tile: what's left
+// in dollars, then in the service's own unit and when it refills. A tile, or "What these mean", opens the details:
+// how each service charges, this month's use, and how YouSNR's caps and the accounts refill. They sit in the
+// page header, so they scroll away with it, and close once they're out of sight. Refreshed every minute.
+(function(){
+  var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
+  var m=document.getElementById('meters'),info=document.getElementById('meterinfo'),tog=document.getElementById('mitog');
+  if(!m||!info)return;
+  var btn=tog&&tog.querySelector('button'),box=m.parentNode;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function setOpen(on){
+    info.hidden=!on;
+    if(btn){btn.setAttribute('aria-expanded',on);btn.textContent=on?'Hide details ▴':'What these mean ▾'}
+    m.querySelectorAll('.meter').forEach(function(b){b.setAttribute('aria-expanded',on)});
+  }
+  function draw(j){
+    var open=!info.hidden;
+    m.innerHTML=j.tiles.map(function(t){
+      return '<button type="button" class="meter'+(t.low?' low':'')+'" title="'+esc(t.note||'')+'" aria-controls="meterinfo" aria-expanded="'+open+'">'+
+        '<span class="name">'+esc(t.name)+'</span> <b>'+esc(t.text)+'</b>'+(t.sub?'<span class="sub">'+esc(t.sub)+'</span>':'')+'</button>';
+    }).join('');
+    m.hidden=false;m.classList.toggle('three',j.tiles.length===3);   // three tiles: one row, not 2+1
+    var d=j.details||[];
+    info.innerHTML=d.map(function(s){
+      return '<h4>'+esc(s.name)+(s.link?'<a href="'+esc(s.link)+'" target="_blank" rel="noopener">price list ↗</a>':'')+'</h4>'+
+        s.lines.map(function(l){return '<div>'+esc(l)+'</div>'}).join('');
+    }).join('')+(j.footnote?'<div class="mi-note">'+esc(j.footnote)+'</div>':'');
+    if(tog)tog.hidden=!d.length;
+    var low=j.tiles.some(function(t){return t.low}),s=document.getElementById('support');
+    if(s){s.classList.toggle('low',low);s.querySelector('.lead').textContent=low?'♥ Running low. Help keep these topped up:':'♥ Keep these topped up:'}
+  }
+  function load(){
+    fetch(api+'/api/meters').then(function(r){return r.ok?r.json():null})
+      .then(function(j){if(j&&j.tiles&&j.tiles.length)draw(j)}).catch(function(){});
+  }
+  m.addEventListener('click',function(e){if(e.target.closest('.meter'))setOpen(info.hidden)});
+  if(btn)btn.addEventListener('click',function(){setOpen(info.hidden)});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){   // scrolled out of sight: close
+    if(!es[0].isIntersecting&&!info.hidden)setOpen(false);
+  }).observe(box);
+  load();
+  setInterval(function(){if(document.visibilityState==='visible')load()},60000);
+})();
+  // Video frames: click a line or paragraph to see what the video looked like then (YouTube's own preview
+  // frames, a few seconds apart); the big one is the frame that stands out most in that stretch, like a slide
+  // that's only up for a second. Its ▶ turns the picture into YouTube's player, right there (see play()).
+  var fr=null;try{fr=JSON.parse(document.getElementById('framesdata').textContent)}catch(e){}
+  if(fr&&fr.url&&fr.count){
+    panel.classList.add('hasframes');
+    // Phones: double-tap isn't dependable, so the hint just says tap (the frame box has its own Watch link).
+    if(window.matchMedia&&matchMedia('(hover:none)').matches)document.getElementById('framehint').textContent='Tap any line to see what was on screen, and ▶ to play it from there';
+    var foot=document.querySelector('.foot');
+    if(foot)foot.firstChild.textContent='Click a line or paragraph to see the video at that moment, and ▶ to play it there. Double-click to start it straight away.';
+  }else fr=null;
+  // YouTube's sheets of frames, loaded once each. The sheet's real size decides the layout (the last sheet of
+  // a video can be shorter than the rest), and the frame is placed in percentages so it scales with its box.
+  var sheets={};
+  function sheet(n,cb){
+    var s=sheets[n];
+    if(!s){
+      s=sheets[n]={cbs:[],img:new Image()};
+      s.img.onload=function(){s.ok=true;var fw=s.img.naturalWidth/fr.cols;s.rows=Math.max(1,Math.round(s.img.naturalHeight/(fw*fr.h/fr.w)));s.cbs.forEach(function(f){f(s)})};
+      s.img.onerror=function(){                   // YouTube won't give us its frames: no pictures at all, rather
+        s.bad=true;panel.classList.add('picsfail'); // than empty boxes that vanish one by one as you scroll
+        if(picsBtn)picsBtn.classList.add('hidden');
+        s.cbs.forEach(function(f){f(s)});
+      };
+      s.img.src=fr.url.replace('$M',n);
+    }
+    if(s.ok||s.bad)cb(s);else s.cbs.push(cb);
+  }
+  function paint(el,i,fail){
+    var per=fr.cols*fr.rows,n=Math.floor(i/per),k=i%per,c=k%fr.cols,r=Math.floor(k/fr.cols);el._i=i;
+    sheet(n,function(s){
+      if(el._i!==i)return;                        // shows another frame by now
+      if(s.bad||r>=s.rows){if(fail)fail();return}
+      el.style.backgroundImage='url("'+fr.url.replace('$M',n)+'")';
+      el.style.backgroundSize=(fr.cols*100)+'% '+(s.rows*100)+'%';
+      el.style.backgroundPosition=(fr.cols>1?c*100/(fr.cols-1):0)+'% '+(s.rows>1?r*100/(s.rows-1):0)+'%';
+    });
+  }
+  var ratio=window.CSS&&CSS.supports&&CSS.supports('aspect-ratio','16/9');
+  function sized(el,width){
+    el.style.width=width+'px';el.style.maxWidth='100%';
+    if(ratio)el.style.aspectRatio=fr.w+'/'+fr.h;else el.style.height=Math.round(width*fr.h/fr.w)+'px';
+    return el;
+  }
+  function frameBox(i,width,fail){
+    var d=sized(document.createElement('div'),width);d.style.backgroundRepeat='no-repeat';paint(d,i,fail);return d;
+  }
+
+  // Pictures beside the words: where the video shows something (a slide, a chart, a screenshot, a cutaway),
+  // a picture of it sits under the line where it first appears. The server picks them (frames.py); a slide
+  // that builds up is shown complete. Clicking one plays the video from there, in the box under its line.
+  var shotList=fr&&fr.moments||[],picsBtn=document.getElementById('pics');
+  var SHOT_W=fr?Math.min(320,Math.max(240,fr.w)):0;
+  var lazy=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){lazy.unobserve(e.target);paint(e.target,e.target._want,e.target._fail)}});
+  },{rootMargin:'800px 0px'}):null;
+  function shotEl(m){
+    var t=Math.floor(m[0]),a=document.createElement('a'),pic=sized(document.createElement('span'),SHOT_W),when=document.createElement('span');
+    a.className='shot';a.href='https://www.youtube.com/watch?v=nEkQ_v6_K88&t='+t+'s';a.target='_blank';a.rel='noopener';
+    a.title='Play from '+clock(t);a.dataset.t=t;
+    pic.className='pic';pic.setAttribute('role','img');pic.setAttribute('aria-label','What was on screen at '+clock(t));
+    when.className='when';when.textContent='▶ '+clock(t);
+    a.appendChild(pic);a.appendChild(when);
+    pic._want=m[1];pic._fail=function(){var box=a.parentNode;a.remove();if(box&&!box.children.length)box.remove()};
+    if(lazy)lazy.observe(pic);else paint(pic,m[1],pic._fail);
+    return a;
+  }
+  function placeShots(rows){                       // each picture goes under the line (or paragraph) it starts in
+    var k=0,groups=[];
+    shotList.forEach(function(m){
+      while(k+1<rows.length&&+rows[k+1].dataset.s<=m[0]+0.05)k++;
+      if(rows[k])(groups[k]=groups[k]||[]).push(m);
+    });
+    groups.forEach(function(g,k){
+      if(!g)return;
+      var box=document.createElement('div');box.className='shots';
+      g.forEach(function(m){box.appendChild(shotEl(m))});
+      rows[k].parentNode.insertBefore(box,rows[k].nextSibling);
+    });
+  }
+  if(shotList.length){
+    placeShots(segs);
+    if(panel.classList.contains('paramode'))placeShots(prow);
+    picsBtn.classList.remove('hidden');
+    var setPics=function(on,save){
+      panel.classList.toggle('nopics',!on);picsBtn.textContent=on?'Hide pictures':'Show pictures';
+      if(save)try{localStorage.setItem('yousnr.pics',on?'1':'0')}catch(e){}
+    };
+    picsBtn.onclick=function(){setPics(panel.classList.contains('nopics'),true)};
+    try{if(localStorage.getItem('yousnr.pics')==='0')setPics(false,false)}catch(e){}
+  }
+  // The picture box: a still from the video, a strip of the stretch's other frames, and ▶. Pressing ▶ (or
+  // double-clicking a line) turns the still into YouTube's player in the same place, and the strip, the box's
+  // caption and the words follow the video. Tapping another line then jumps there. The box itself stays put,
+  // since moving a playing frame would restart it; scrolled out of sight, the player waits in the corner.
+  var box=null;      // the open box: its parts, the line it's under, where ▶ starts (from), and the player (live)
+  var phr=null,nowEl=null;                          // the phrases on show, and the one being said
+  var eye=null,free=0;                              // watches whether the box is in sight; when the reader last scrolled
+  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function rowAt(t){                                // the last line that starts by then
+    var R=rows(),lo=0,hi=R.length-1;
+    while(lo<hi){var m=(lo+hi+1)>>1;if(+R[m].dataset.s<=t+0.05)lo=m;else hi=m-1}
+    return R[lo];
+  }
+  function phrases(){                               // what can be marked as being said: a line, or in paragraphs and
+    if(phr)return phr;                              // turns, the words of one line
+    var R=rows(),els=R===segs?segs:[].slice.call((R===trow?talk:paras).querySelectorAll('.ln'));
+    return phr=(els.length?els:R).map(function(e){return {el:e,t:+e.dataset.s}});
+  }
+  function phraseAt(t){
+    var P=phrases(),lo=0,hi=P.length-1;
+    while(lo<hi){var m=(lo+hi+1)>>1;if(P[m].t<=t+0.15)lo=m;else hi=m-1}
+    return P[lo];
+  }
+  function stretch(t){                              // the frames from the line at t to the next one: 12 at most, and the
+    var R=rows(),row=rowAt(t),n=R.indexOf(row),t0=+row.dataset.s;   // one that stands out
+    var t1=R[n+1]?+R[n+1].dataset.s:t0+(+row.dataset.d||8);
+    var i0=Math.min(fr.count-1,Math.floor(t0/fr.step)),i1=Math.max(i0,Math.min(fr.count-1,Math.ceil(t1/fr.step)-1)),best=i0,i;
+    var bs=29;                                      // only a frame that clearly stands out beats the first one
+    if(fr.score)for(i=i0;i<=i1;i++)if((fr.score[i]||0)>bs){best=i;bs=fr.score[i]}
+    var pick=[];
+    if(i1-i0+1<=12){for(i=i0;i<=i1;i++)pick.push(i)}
+    else{for(i=0;i<12;i++)pick.push(i0+Math.round(i*(i1-i0)/11));if(pick.indexOf(best)<0){pick[pick.length-1]=best;pick.sort(function(a,b){return a-b})}}
+    return {i0:i0,i1:i1,best:best,pick:pick,star:!!fr.score&&fr.score[best]>=30};
+  }
+  function fillStrip(){
+    var st=box.st,w=Math.min(96,Math.floor((box.W-46)/6));
+    box.strip.innerHTML='';box.strip.classList.toggle('hidden',st.pick.length<2);
+    if(st.pick.length>1)st.pick.forEach(function(i){
+      var f=frameBox(i,w);f.className='frame'+(i===st.best&&st.star?' star':'');f.title=clock(i*fr.step);
+      f.onclick=function(){if(box.live)seek(i*fr.step);else{box.from=Math.max(i*fr.step,+box.row.dataset.s);showFrame(i)}};
+      box.strip.appendChild(f);
+    });
+  }
+  function markFrame(i){                            // ring the frame that's showing (the last one in the strip by then)
+    var k=0;box.st.pick.forEach(function(x,n){if(x<=i)k=n});
+    [].forEach.call(box.strip.children,function(f,n){f.classList.toggle('on',n===k)});
+  }
+  function ytLink(t){return '<a href="https://www.youtube.com/watch?v=nEkQ_v6_K88&t='+Math.floor(t)+'s" target="_blank" rel="noopener">Watch on YouTube from '+clock(t)+' ↗</a>'}
+  function showFrame(i){
+    var st=box.st;markFrame(i);
+    box.play.textContent='▶ Play from '+clock(box.from);
+    box.cap.innerHTML='<span>'+clock(Math.max(i*fr.step,+box.row.dataset.s))+(i===st.best&&st.star?' · stands out in this stretch':'')+' · YouTube’s preview frame</span>'+ytLink(box.from);
+    paint(box.big,i,box.nopic);
+  }
+  function closePeek(){
+    if(!box)return;
+    var b=box;box=null;
+    if(b.live){clearInterval(b.live.timer);try{if(b.live.yt)b.live.yt.destroy()}catch(e){}}
+    if(eye){eye.disconnect();eye=null}
+    if(nowEl){nowEl.classList.remove('now');nowEl=null}
+    document.documentElement.classList.remove('cornered');panel.classList.remove('playing');b.el.remove();b.row.classList.remove('open');
+  }
+  function openPeek(row,t){
+    closePeek();
+    var W=Math.min(480,body.clientWidth-56,Math.round(420*fr.w/fr.h)),el=document.createElement('div');
+    el.className='peek';
+    el.innerHTML='<div class="slot"><div class="screen"><div class="big"></div><button type="button" class="play"></button></div></div><div class="strip"></div><div class="cap"></div>';
+    function part(c){return el.querySelector('.'+c)}
+    box={el:el,row:row,W:W,slot:sized(part('slot'),W),screen:part('screen'),big:part('big'),play:part('play'),strip:part('strip'),cap:part('cap'),
+      from:t===undefined?+row.dataset.s:t,st:stretch(t||+row.dataset.s),live:null,
+      nopic:function(){if(box&&box.el===el&&!box.live)box.cap.innerHTML='<span>YouTube’s preview frames aren’t available for this video right now.</span>'+ytLink(box.from)}};
+    fillStrip();showFrame(box.st.best);
+    box.play.onclick=play;box.big.onclick=play;
+    row.classList.add('open');row.parentNode.insertBefore(el,row.nextSibling);
+  }
+  function carryBox(t){                             // the words were laid out another way: the box goes to the same moment
+    var b=box,row=rowAt(t);
+    if(!row)return;
+    if(!b||!b.live||!panel.moveBefore){openPeek(row,t);return}
+    row.parentNode.moveBefore(b.el,row.nextSibling);   // (newer browsers can move a playing frame without restarting it)
+    b.row.classList.remove('open');row.classList.add('open');b.row=row;
+  }
+  function park(){                                  // its lines are about to be laid out again: out of the way until carryBox()
+    if(box.live&&panel.moveBefore)panel.moveBefore(box.el,null);else closePeek();
+  }
+
+  // YouTube's player. The frame goes in at once, inside the click, so the browser lets it start with sound; its
+  // script comes after, and with it the page can follow along. Without the script it still plays.
+  var ytWait=null;
+  function ytApi(ok){
+    if(window.YT&&YT.Player)return ok();
+    if(!ytWait){
+      ytWait=[];
+      window.onYouTubeIframeAPIReady=function(){var w=ytWait||[];ytWait=null;w.forEach(function(f){f()})};
+      var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';
+      s.onerror=function(){ytWait=null;s.remove()};
+      document.head.appendChild(s);
+    }
+    ytWait.push(ok);
+  }
+  function ytSrc(t){return 'https://www.youtube-nocookie.com/embed/nEkQ_v6_K88?enablejsapi=1&autoplay=1&playsinline=1&rel=0&start='+Math.floor(t)+'&origin='+encodeURIComponent(location.origin)}
+  function play(){
+    if(!box||box.live)return;
+    var b=box,f=document.createElement('iframe'),m=document.createElement('div');
+    f.title='YouTube video player';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;
+    f.referrerPolicy='strict-origin-when-cross-origin';f.src=ytSrc(b.from);
+    m.className='minibar';m.innerHTML='<button type="button" class="here" title="Go to the words being said"></button><button type="button" class="x">Close ✕</button>';
+    b.play.textContent='Starting…';b.play.onclick=b.big.onclick=null;   // the still stays behind the frame until the video shows
+    b.screen.appendChild(f);b.screen.appendChild(m);
+    b.cap.innerHTML='<span></span><button type="button" class="x">Close ✕</button>'+ytLink(b.from);
+    b.el.querySelectorAll('.x').forEach(function(x){x.onclick=closePeek});
+    m.firstChild.onclick=function(){free=0;var p=nowEl||b.row;p.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'})};
+    b.live={frame:f,at:b.from,from:b.from,sec:-1,moved:0,timer:setInterval(tick,200)};
+    b.el.classList.add('live');panel.classList.add('playing');free=0;
+    follow(b.from);
+    if('IntersectionObserver' in window){           // out of sight: into the corner, and back again
+      var narrow=window.matchMedia&&matchMedia('(max-width:640px)').matches;
+      eye=new IntersectionObserver(function(es){corner(es[es.length-1].intersectionRatio<.45)},
+        {threshold:[0,.45,.9],rootMargin:'-'+(narrow?0:headH())+'px 0px 0px 0px'});
+      eye.observe(b.slot);
+    }
+    ytApi(function(){
+      if(box!==b)return;
+      b.live.yt=new YT.Player(f,{host:'https://www.youtube-nocookie.com',events:{
+        onReady:function(){if(box!==b)return;b.live.ready=true;if(b.live.want!==undefined)seek(b.live.want)},
+        onError:function(ev){if(box===b)noPlay(ev&&ev.data)}
+      }});
+    });
+  }
+  function corner(on){box.screen.classList.toggle('mini',on);document.documentElement.classList.toggle('cornered',on)}
+  function noPlay(code){                            // the owner can switch off playing on other sites
+    var t=box.live.at,row=box.row;openPeek(row,t);
+    box.play.classList.add('hidden');box.big.onclick=null;box.big.style.cursor='default';
+    box.cap.innerHTML='<span>'+(code===101||code===150?'This video’s owner only lets it play on YouTube.':'YouTube couldn’t play this video here.')+'</span>'+ytLink(t);
+  }
+  function pause(){try{box.live.yt.pauseVideo()}catch(e){}}
+  function seek(t){
+    var l=box.live;l.at=l.from=t;l.want=undefined;l.moved=0;free=0;
+    if(l.ready){l.yt.seekTo(t,true);l.yt.playVideo()}
+    else if(l.yt||ytWait)l.want=t;                  // still loading: as soon as it's ready
+    else l.frame.src=ytSrc(t);                      // no script to talk to: start the frame over from there
+    follow(t);
+  }
+  function tick(){
+    var l=box&&box.live;if(!l||!l.ready||!l.yt.getPlayerState||l.yt.getPlayerState()!==1)return;
+    var t=l.yt.getCurrentTime();
+    if(typeof t!=='number'||isNaN(t))return;
+    if(t<l.from&&l.from-t<1.1)t=l.from;             // it starts on a whole second, up to one early: not the line before
+    else l.from=0;
+    l.at=t;follow(t);
+  }
+  function speakerAt(t){
+    if(!sp)return '';
+    var T=sp.turns,k=0;while(T[k*4+7]!==undefined&&T[k*4+7]<=t+0.1)k++;
+    return ' · '+sp.people[T[k*4]][0];
+  }
+  function follow(t){                               // the words, the strip and the caption keep up with the video
+    var b=box,p=phraseAt(t),i=Math.min(fr.count-1,Math.floor(t/fr.step)),sec=Math.floor(t);
+    if(p&&p.el!==nowEl){
+      if(nowEl)nowEl.classList.remove('now');
+      nowEl=p.el;nowEl.classList.add('now');
+    }
+    if(i<b.st.i0||i>b.st.i1){b.st=stretch(t);fillStrip()}
+    markFrame(i);
+    if(sec!==b.live.sec){
+      b.live.sec=sec;var who=clock(t)+speakerAt(t);
+      b.screen.querySelector('.here').textContent=who;b.cap.firstChild.textContent=who;
+      var a=b.cap.querySelector('a');a.href='https://www.youtube.com/watch?v=nEkQ_v6_K88&t='+sec+'s';a.textContent='Watch on YouTube from '+clock(t)+' ↗';
+    }
+    // Bring the words along, unless the reader is looking somewhere else.
+    if(!nowEl)return;
+    var r=nowEl.getBoundingClientRect(),H=window.innerHeight,hr=head.getBoundingClientRect(),mini=b.screen.classList.contains('mini')&&b.screen.getBoundingClientRect();
+    var top=Math.max(getComputedStyle(head).position==='sticky'?hr.bottom:0,mini&&mini.top<10?mini.bottom:0)+8,low=Math.min(H*.78,mini&&mini.top>=10?mini.top-4:H);
+    if(!r.height)return;                            // hidden by a search or the one-speaker view
+    var seen=r.top>=top&&r.bottom<=low;
+    var ms=Date.now(),l=b.live;
+    if(free&&(ms-free<6000||!seen))return;
+    free=0;
+    if(seen||ms-l.moved<1000)return;                // (a smooth scroll is still on its way)
+    window.scrollBy({top:r.top-(top+(low-top)*.3),behavior:calm||(l.movedTo===nowEl&&ms-l.moved<3000)?'auto':'smooth'});
+    l.moved=ms;l.movedTo=nowEl;                     // (still not there a second later: jump instead)
+  }
+  function looking(){if(box&&box.live)free=Date.now()}
+  window.addEventListener('wheel',looking,{passive:true});window.addEventListener('touchmove',looking,{passive:true});
+  window.addEventListener('mousedown',function(ev){if(ev.clientX>=document.documentElement.clientWidth)looking()});   // the scrollbar
+  window.addEventListener('keydown',function(ev){if(/^(Page(Up|Down)|Arrow(Up|Down)|Home|End| )$/.test(ev.key)&&!/^(INPUT|BUTTON)$/.test(ev.target.tagName))looking()});
+  if(fr){
+    body.addEventListener('click',function(ev){
+      if(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.button||ev.target.closest('.peek'))return;
+      var shot=ev.target.closest('a.shot'),a=shot?rowAt(+shot.dataset.t):ev.target.closest('a.seg');if(!a)return;
+      ev.preventDefault();
+      var ln=ev.target.closest('.ln'),t=shot?+shot.dataset.t:+(ln||a).dataset.s;
+      if(box&&box.live)seek(t);
+      else if(shot){openPeek(a,t);play()}
+      else if(a.classList.contains('open'))closePeek();
+      else openPeek(a,t);
+    });
+    body.addEventListener('dblclick',function(ev){
+      var a=ev.target.closest('a.seg');if(!a||ev.target.closest('.peek'))return;ev.preventDefault();
+      if(box&&box.live)return;
+      var ln=ev.target.closest('.ln');openPeek(a,+(ln||a).dataset.s);play();
+    });
+    document.addEventListener('keydown',function(ev){if(ev.key==='Escape')closePeek()});
+  }
+  function wireCut(){                             // "In their words": a fragment jumps to where it was said
+    var cut=document.getElementById('cut');
+    if(cut)cut.addEventListener('click',function(ev){
+      var a=ev.target.closest('a[data-t]');if(!a)return;ev.preventDefault();jumpTo(+a.dataset.t);
+    });
+  }
+  wireCut();
+  // A video added in the last half hour may not have it yet: it's made right after the word check, so ask
+  // the server for it instead of waiting for this page to be republished. When it comes, the check is over,
+  // so the note under the title stops saying "double-checking" (the corrected words come with a reload).
+  // The Speakers tab, if two or more people talk, comes the same way a little later.
+  (function(){
+    var slot=document.getElementById('cutslot'),added=Date.parse('2026-12-28T01:00:02+00:00'),t0=Date.now();
+    if(isNaN(added)||Date.now()-added>30*60000)return;
+    function checked(n){
+      var note=document.querySelector('.meta .fixnote');
+      if(!note||note.textContent.indexOf('double-checking')<0)return;
+      if(n)note.textContent=' · '+n+' word'+(n===1?'':'s')+' corrected; reload to see '+(n===1?'it':'them');
+      else note.parentNode.removeChild(note);
+    }
+    function ask(what,every,minutes,got){             // got() returns true when it has what it came for
+      fetch(api+'/api/'+what+'/nEkQ_v6_K88').then(function(r){return r.json().then(function(j){return [r.ok,j]})}).then(function(x){
+        if(x[0]&&got(x[1]))return;
+        if(x[1]&&x[1].pending&&Date.now()-t0<minutes*60000)setTimeout(function(){ask(what,every,minutes,got)},every);
+      }).catch(function(){if(Date.now()-t0<minutes*60000)setTimeout(function(){ask(what,every,minutes,got)},every*2)});
+    }
+    if(slot&&!document.getElementById('cut'))setTimeout(function(){ask('excerpt',8000,8,function(j){
+      if(!j.html)return false;
+      slot.innerHTML=j.html;wireCut();if(typeof j.fixes==='number')checked(j.fixes);return true;
+    })},4000);
+    if(!sp)setTimeout(function(){ask('speakers',20000,20,function(j){
+      if(!j.turns)return false;
+      sp=j;tabSp.classList.remove('hidden');return true;
+    })},30000);
+  })();
+  pg.addEventListener('click',function(ev){
+    if(ev.target.closest('#pgcopy')){            // copy, then let the link open Pangram in a new tab
+      var x=pgText(),ok=copyNow(x.text),note=document.getElementById('pgcopied');
+      if(note)note.textContent=ok?'Copied '+x.words.toLocaleString()+' words. Paste them into Pangram.':
+        'If nothing pastes in Pangram, use Copy at the top of this page instead.';
+      return;
+    }
+    var a=ev.target.closest('a[data-t]');if(!a)return;ev.preventDefault();jumpTo(+a.dataset.t);
+  });
+
+  var tog=document.getElementById('tog');
+  tog.onclick=function(){panel.classList.toggle('nots');tog.textContent=panel.classList.contains('nots')?'Show timestamps':'Hide timestamps'};
+
+  // Copy/.txt: same layout YouTube copies out (chapter / timestamp / line), or plain text with timestamps hidden
+  function plain(){
+    var R=rows(),pm=R===prow,tm=R===trow,nots=panel.classList.contains('nots');
+    if(nots&&!tm)return R.map(function(a){return a._t}).join(pm?'\n\n':' ');
+    var out=[];[].forEach.call((tm?talk:pm?paras:body).children,function(el){
+      if(el.classList.contains('ch'))out.push(el.textContent);
+      else if(el.classList.contains('seg')&&!el.classList.contains('off')){
+        var time=el.querySelector('.ts').textContent,name=tm&&el.classList.contains('first')?sp.people[el.dataset.p][0]:'';
+        out.push(tm?(name?name+(nots?': ':' ('+time+')\n'):'')+el._t:time+'\n'+el._t);
+      }
+    });return out.join(pm||tm?'\n\n':'\n');
+  }
+  function srtTime(s){var ms=Math.round(s*1000),h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000),r=ms%1000;
+    function p(n,w){n=String(n);while(n.length<w)n='0'+n;return n}return p(h,2)+':'+p(m,2)+':'+p(sec,2)+','+p(r,3)}
+  function srt(){return segs.map(function(a,i){var s=+a.dataset.s,d=+a.dataset.d||((segs[i+1]?+segs[i+1].dataset.s:s+4)-s);
+    return (i+1)+'\n'+srtTime(s)+' --> '+srtTime(s+d)+'\n'+a._t+'\n'}).join('\n')}
+  function dl(name,text){var b=new Blob([text],{type:'text/plain;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},1000)}
+  var copy=document.getElementById('copy');
+  copy.onclick=function(){navigator.clipboard.writeText(plain()).then(function(){copy.textContent='Copied';setTimeout(function(){copy.textContent='Copy'},1500)})};
+  document.getElementById('txt').onclick=function(){dl('nEkQ_v6_K88.txt',plain())};
+  document.getElementById('srt').onclick=function(){dl('nEkQ_v6_K88.srt',srt())};
+
+  tuck();
+  // How you like to read is remembered: as paragraphs, and by speaker where there's more than one.
+  try{
+    if(localStorage.getItem('yousnr.paras')==='1')setParas(true,false);
+    if(localStorage.getItem('yousnr.view')==='sp')show('sp');
+  }catch(e){}
+
+  // /ID/#t=123 jumps to that line
+  function jumpTo(t){
+    show(view);if(talk.dataset.only)showOnly('');
+    var hit=rows()[0];
+    if(view==='sp')hit=phraseAt(t+0.35).el;          // turns can be long: just the words said then
+    else rows().forEach(function(a){if(+a.dataset.s<=t+0.5)hit=a});
+    body.querySelectorAll('.flash').forEach(function(f){f.classList.remove('flash')});
+    if(hit){hit.classList.add('flash');hit.scrollIntoView({block:'center'})}
+  }
+  // A YouTube-style start time also works (?t=90, ?t=90s, ?t=1m30s, ?t=1h2m3s): a yousnr.com/watch?v=ID&t=…
+  // link arrives here that way. The address bar is then tidied to the page's own link, #t= and all.
+  var m=location.hash.match(/t=(\d+)/),start=new URLSearchParams(location.search).get('t');   // (not q: that's the search box)
+  if(!m&&start){
+    var p=start.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/i);
+    if(p&&(p[1]||p[2]||p[3]))m=[0,(+p[1]||0)*3600+(+p[2]||0)*60+(+p[3]||0)];
+  }
+  if(location.search&&history.replaceState)history.replaceState(null,'',location.pathname+(m?'#t='+m[1]:location.hash));
+  if(m)jumpTo(+m[1]);
+})();
+</script>
+</body>
+</html>
