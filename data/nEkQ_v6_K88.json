@@ -1415,5 +1415,509 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-28T01:00:02+00:00"
+ "added": "2026-12-28T01:00:02+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T20:00:03",
+  "lines": {
+   "4": [
+    [
+     "the model. It's called",
+     null
+    ],
+    [
+     "Memkernel.",
+     "Mem Kernel."
+    ],
+    [
+     "It's free and it checks a tiny 128 kilob memory every time you send a message. A",
+     null
+    ]
+   ],
+   "5": [
+    [
+     "channel called AI Signal Lab hid 12 facts in a very long chat with",
+     null
+    ],
+    [
+     "Qwen",
+     "Quen"
+    ],
+    [
+     "435B running on a 12 gig card. On its own,",
+     null
+    ]
+   ],
+   "36": [
+    [
+     "your port number changed, your version stays in the box. And with the",
+     null
+    ],
+    [
+     "Maker's",
+     "Makaker's"
+    ],
+    [
+     "plug-in for",
+     null
+    ],
+    [
+     "DeepSeek",
+     "Deep Seek"
+    ],
+    [
+     "Harness, every project gets a separate box, so the",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "buried somewhere inside. With no memory, Deepseek V4.1 Flash got 43 of them right. And with",
+     null
+    ],
+    [
+     "memkernel,",
+     "me kernel,"
+    ],
+    [
+     "it got 339.",
+     null
+    ]
+   ],
+   "68": [
+    [
+     "at most, and the rest of it never goes in the box. And a bigger box won't fix that. You can set",
+     null
+    ],
+    [
+     "memkernel",
+     "mem kernel"
+    ],
+    [
+     "to four megs if you want, and a detail that was never written down still won't be there.",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "a home PC, it doesn't because two things are different. The first is that it used Claude Haiku 5.5 to answer and",
+     null
+    ],
+    [
+     "memkernel's",
+     "mem"
+    ]
+   ],
+   "106": [
+    [
+     "",
+     "kernel's"
+    ],
+    [
+     "test used deepseek with its thinking turned off. So we can't call that a fair race between the two memories. And the second one matters",
+     null
+    ]
+   ],
+   "110": [
+    [
+     "tokens is about 75 seconds before you get your answer. That's my own estimate, but",
+     null
+    ],
+    [
+     "Memkernel's",
+     "Mem Colonel's"
+    ],
+    [
+     "answers on that same",
+     null
+    ]
+   ],
+   "119": [
+    [
+     "only counts the reading and the writing comes on top. [gasps] Luckily, the Makers report has the totals for it. For 400 of those",
+     null
+    ],
+    [
+     "long",
+     "loan"
+    ],
+    [
+     "histories, it made",
+     null
+    ]
+   ],
+   "122": [
+    [
+     "with reading the whole history once at",
+     null
+    ],
+    [
+     "DeepSeek's off-peak",
+     "Deep Seek's off peak"
+    ],
+    [
+     "price, that's 1.6 cents. So on the first question, [gasps]",
+     null
+    ]
+   ],
+   "127": [
+    [
+     "to the 12 gig test,",
+     null
+    ],
+    [
+     "Qwen",
+     "Quinn"
+    ],
+    [
+     "4 spent about 12 seconds after every turn writing cards and over 465 turns, that came to",
+     null
+    ]
+   ],
+   "148": [
+    [
+     "the helpers off the card. One owner runs",
+     null
+    ],
+    [
+     "Qwen",
+     "Quinn"
+    ],
+    [
+     "435B on an RTX 3070 with 8 gigs",
+     null
+    ]
+   ],
+   "154": [
+    [
+     "then they cut",
+     null
+    ],
+    [
+     "Qwen's",
+     "Quinn's"
+    ],
+    [
+     "window from 64,000 tokens to 4,000 and it still got 12 out of 12. That freed 3.8 gigs in total and",
+     null
+    ]
+   ],
+   "165": [
+    [
+     "on a 20 series, you would use the processor version",
+     null
+    ],
+    [
+     "too.",
+     "2."
+    ],
+    [
+     "And on a Mac, there's a ready-made version for Apple Silicon with",
+     null
+    ],
+    [
+     "MacOS",
+     "Mac OS"
+    ],
+    [
+     "14 or later. A",
+     null
+    ]
+   ],
+   "169": [
+    [
+     "The name belongs to a different project, a memory server for code. And there's even a third project called",
+     null
+    ],
+    [
+     "memkernel",
+     "mem kernel"
+    ],
+    [
+     "on GitHub. So check that you've got the",
+     null
+    ]
+   ],
+   "170": [
+    [
+     "right one. The one in this video is by",
+     null
+    ],
+    [
+     "Flufy3d.",
+     "Fluffy3D."
+    ],
+    [
+     "And you install it from the releases page which is linked in the description. You need Python 3.12 for",
+     null
+    ]
+   ],
+   "176": [
+    [
+     "There is a ready-made plugin for",
+     null
+    ],
+    [
+     "DeepSeek",
+     "DeepS"
+    ],
+    [
+     "harness and there is a simple chat page of its own but for any other app you would have to write the connection",
+     null
+    ]
+   ],
+   "192": [
+    [
+     "folders and machines are called. Tell it the decisions you've already made with the reason in the same sentence like we use",
+     null
+    ],
+    [
+     "Postgres",
+     "Postgress"
+    ],
+    [
+     "because the reports need",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "that Hermes and",
+     null
+    ],
+    [
+     "OpenClaw",
+     "Open Claw"
+    ],
+    [
+     "read. And about half the time, the bad instruction got saved into memory. And of the ones",
+     null
+    ]
+   ],
+   "211": [
+    [
+     "leaves the question we started with. So is this the end of AI",
+     null
+    ],
+    [
+     "",
+     "am"
+    ],
+    [
+     "Amnesia? For what you tell it, it's getting close.",
+     null
+    ]
+   ],
+   "221": [
+    [
+     "Gig or a Radeon",
+     "Radon"
+    ],
+    [
+     "run with a local model writing the cards. So, yours could be the first.",
+     null
+    ]
+   ]
+  },
+  "fixes": 22,
+  "checked_seconds": 309.7,
+  "usd": 0.0439,
+  "version": 3,
+  "flagged": [
+   [
+    "0:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "0:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:19",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:53",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "14:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:17",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "21:42",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "22:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:33",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "23:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "25:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "29:01",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }

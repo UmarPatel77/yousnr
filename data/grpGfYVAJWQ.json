@@ -1,0 +1,618 @@
+{
+ "id": "grpGfYVAJWQ",
+ "title": "I rewrote my entire setup in BLOOD! (Insane performance gains)",
+ "channel": "neovimothee",
+ "published": "20261227",
+ "description": "I Rewrote My Mac Apps in Blood to benchmark the performance\n\nI tried Blood on my command palette, window manager and browser, then started recompiling Chromium because I didn’t like the benchmark results.\n\n0:00 A language called Blood\n1:10 Rewriting Raymarch\n2:39 Dictation, cursors and passwords\n3:41 RUM and Tailscale\n5:12 bloodcirculation vs Spaceman\n6:01 Hemium vs Helium\n6:24 Hemogram’s memory dials\n7:12 Why rewrite everything?\n\nEmail: vimothee@proton.me\nWebsite: https://sylvanfranklin.com\nDiscord: https://discord.gg/msuhyM3u2\nhttps://tangled.org/sylvan.tngl.sh/Hemium\nhttps://tangled.org/sylvan.tngl.sh/bloodcirculation\nhttps://tangled.org/sylvan.tngl.sh/raymarch\n\nComment your favorite timestamp if you're afraid of people with even-nonzero numbers of chromosomes .\n\n#BloodLang #Programming #macOS #SystemsProgramming #Raymarch #Swift #WindowManager #Spaceman #HeliumBrowser #Chromium #Hemium #Benchmarking #Tailscale #OpenSource",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: A language called Blood"
+  },
+  {
+   "start": 72,
+   "title": "Chapter 2: Rewriting Raymarch"
+  },
+  {
+   "start": 164,
+   "title": "Chapter 3: Dictation, cursors and passwords"
+  },
+  {
+   "start": 223,
+   "title": "Chapter 4: RUM and Tailscale"
+  },
+  {
+   "start": 315,
+   "title": "Chapter 5: bloodcirculation vs Spaceman"
+  },
+  {
+   "start": 362,
+   "title": "Chapter 6: Hemium vs Helium"
+  },
+  {
+   "start": 387,
+   "title": "Chapter 7: Hemogram’s memory dials"
+  },
+  {
+   "start": 432,
+   "title": "Chapter 8: Why rewrite everything?"
+  }
+ ],
+ "duration": 492,
+ "category": "People & Blogs",
+ "storyboard_spec": "https://i.ytimg.com/sb/grpGfYVAJWQ/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiwmcXZBg==|48#27#100#10#10#0#default#rs$AOn4CLCv3oULXKUQcx3gwCtda7lojt86JQ|80#45#100#10#10#5000#M$M#rs$AOn4CLB5qICMOgysYd5PG9yifEjgnq4soA|160#90#100#5#5#5000#M$M#rs$AOn4CLCQKfX4XaKcwzjzf92gCWTEydbFAQ|320#180#100#3#3#5000#M$M#rs$AOn4CLBqewIhDi6zMz8iu8VP7dyFPXoiPQ",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 7.92,
+   "text": "If you were suboptimally spending time with your family over this holiday season, you may have missed the festive release of a new systems programming",
+   "label": "0:00"
+  },
+  {
+   "start": 8.0,
+   "dur": 8.16,
+   "text": "language called Blood. It's a language developed by Anomaly Co., the company behind such classics as CF Builds and",
+   "label": "0:08"
+  },
+  {
+   "start": 16.16,
+   "dur": 9.119,
+   "text": "Open Code AI SDK Provider. They also made Isoccast, which is how I'm recording this video, and the Spaceman",
+   "label": "0:16"
+  },
+  {
+   "start": 25.279,
+   "dur": 8.401,
+   "text": "window manager, which is what I'm now using instead of Aerospace, mostly because it's one less syllable. So, the gimmick of this language is that it",
+   "label": "0:25"
+  },
+  {
+   "start": 33.68,
+   "dur": 8.32,
+   "text": "tries to make programming very idiot proof by using a bunch of fancy lambda calculus and category theory. I definitely think this is a cool",
+   "label": "0:33"
+  },
+  {
+   "start": 42.0,
+   "dur": 8.64,
+   "text": "direction that software is going, but it would be nice if there was some kind of strongly verified version of CSS that prevented people from making corny UIs.",
+   "label": "0:42"
+  },
+  {
+   "start": 50.64,
+   "dur": 8.88,
+   "text": "Now, you may be asking, why are you not using or excited about Rattle, the anthropic language, and that's because whipping models is a core part of my",
+   "label": "0:50"
+  },
+  {
+   "start": 59.52,
+   "dur": 5.919,
+   "text": "workflow, and anthropic doesn't really support that in their terms of service. you can actually get banned for it.",
+   "label": "0:59"
+  },
+  {
+   "start": 65.439,
+   "dur": 7.281,
+   "text": "Whereas OpenAI is mostly neutral about it, and I'm pretty sure Grock would even be into it. The first thing I rewrote is",
+   "label": "1:05"
+  },
+  {
+   "start": 72.72,
+   "dur": 7.92,
+   "text": "my command pallet called Ray March, which is an open- source clone of Raycast. I didn't rewrite the full app",
+   "label": "1:12"
+  },
+  {
+   "start": 80.64,
+   "dur": 6.96,
+   "text": "because a lot of it is Swift native APIs that plug into things that are a little bit annoying to write your own APIs for.",
+   "label": "1:20"
+  },
+  {
+   "start": 87.6,
+   "dur": 3.92,
+   "text": "With vibe coding, it's fine, but I wanted to just put my foot in the water.",
+   "label": "1:27"
+  },
+  {
+   "start": 91.52,
+   "dur": 9.2,
+   "text": "You know, dip the toes in the blood, as the saying goes. The last time I checked, it was 17 milliseconds faster on average than just the native Swift",
+   "label": "1:31"
+  },
+  {
+   "start": 100.72,
+   "dur": 5.439,
+   "text": "search interface. Now, that may not sound like a very long time, but I've been told that it's a compliment.",
+   "label": "1:40"
+  },
+  {
+   "start": 106.159,
+   "dur": 7.121,
+   "text": "Speaking of cursor effects, I've also rewritten the animation engine for this um that renders the little effects you",
+   "label": "1:46"
+  },
+  {
+   "start": 113.28,
+   "dur": 7.68,
+   "text": "see in the videos and it's open sourced as a subm module of Ray March. I do get that it's kind of annoying to ask people",
+   "label": "1:53"
+  },
+  {
+   "start": 120.96,
+   "dur": 7.84,
+   "text": "to build a another dependency into a little picker app. So there's two versions of it you can pick from and if you're on Linux, you're just out of",
+   "label": "2:00"
+  },
+  {
+   "start": 128.8,
+   "dur": 7.36,
+   "text": "luck. I would like to write a whole blood version eventually, but most of my tokens go into configuration. Gentic",
+   "label": "2:08"
+  },
+  {
+   "start": 136.16,
+   "dur": 7.28,
+   "text": "era, it's actually a lot harder to waste your time configuring things because you can just describe into reality what you want. So, you have to kind of move up a",
+   "label": "2:16"
+  },
+  {
+   "start": 143.44,
+   "dur": 7.68,
+   "text": "level. You can make a configuration mechanism that you can configure like Pi. And if you really want to kind of get into the pro leagues, you can start",
+   "label": "2:23"
+  },
+  {
+   "start": 151.12,
+   "dur": 7.6,
+   "text": "watching videos about configuration or if you're like at the top of the pyramid, you can make videos about configuration. There's always more time",
+   "label": "2:31"
+  },
+  {
+   "start": 158.72,
+   "dur": 6.159,
+   "text": "to be wasted. So, the three subm modules of this are the transcription one. This is how I Well, let me unplug my monitor.",
+   "label": "2:38"
+  },
+  {
+   "start": 164.879,
+   "dur": 8.801,
+   "text": "For anyone who's asking and missed the previous videos, it's using phoneon 2. I think that's how you say it. And if it gets too long, it switches back to an",
+   "label": "2:44"
+  },
+  {
+   "start": 173.68,
+   "dur": 8.4,
+   "text": "Nvidia parakeet model. But you can toggle the model itself. Then I can make it autofiring by holding another command. Um, and I just have a lot of",
+   "label": "2:53"
+  },
+  {
+   "start": 182.08,
+   "dur": 8.56,
+   "text": "birds on the screen because I like to kind of obscure text because otherwise I get too interested and I start reading it. But you can also search transcription models. You can see these",
+   "label": "3:02"
+  },
+  {
+   "start": 190.64,
+   "dur": 5.679,
+   "text": "are the two that I'm using. So that's that sub module, but everyone in their mother has a repository that does this.",
+   "label": "3:10"
+  },
+  {
+   "start": 196.319,
+   "dur": 9.521,
+   "text": "The cursor effects, uh, there's a few of them you can download and try out. I like Candy Cane. And then finally is Ray March Vault. This is a password manager.",
+   "label": "3:16"
+  },
+  {
+   "start": 205.84,
+   "dur": 8.64,
+   "text": "I've gotten comments previously about it being kind of risky to use your own password manager. Um, but I feel like",
+   "label": "3:25"
+  },
+  {
+   "start": 214.48,
+   "dur": 8.96,
+   "text": "with the performance and the safety of Blood, I'll be fine, especially if I'm using their robust TLS and cryptography modules. But enough about Ray March.",
+   "label": "3:34"
+  },
+  {
+   "start": 223.44,
+   "dur": 7.04,
+   "text": "I've written quite a few other things in Blood as well. For instance, RUM, which is my legally I mean legally required",
+   "label": "3:43"
+  },
+  {
+   "start": 230.48,
+   "dur": 8.56,
+   "text": "media sharing service where we share movies that we purchased legally between each other. It's pretty simple and there's not a lot here yet, but I've",
+   "label": "3:50"
+  },
+  {
+   "start": 239.04,
+   "dur": 6.559,
+   "text": "been enjoying the experience of ROM and web assembly. For anyone curious about this picker of different surfaces, this",
+   "label": "3:59"
+  },
+  {
+   "start": 245.599,
+   "dur": 6.64,
+   "text": "is running a command called tail scale procs uh which just finds all the things",
+   "label": "4:05"
+  },
+  {
+   "start": 252.239,
+   "dur": 7.041,
+   "text": "on my tail net. But to address the elephant in the room, I'm really not using this for its performance or its",
+   "label": "4:12"
+  },
+  {
+   "start": 259.28,
+   "dur": 8.32,
+   "text": "safety. I'm using it so that when I'm talking to girls about my software, they'll do a double take at the name of the language and that I can increase the",
+   "label": "4:19"
+  },
+  {
+   "start": 267.6,
+   "dur": 6.193,
+   "text": "time spent in conversation with them and more effectively saturate my heat map.",
+   "label": "4:27"
+  },
+  {
+   "start": 273.793,
+   "dur": 1.087,
+   "text": "[snorts]",
+   "label": "4:33"
+  },
+  {
+   "start": 274.88,
+   "dur": 9.44,
+   "text": "Oh, a quick aside. I also switched version control primarily to Tangled, which I've been enjoying more than GitHub. Also, I was able to cop the",
+   "label": "4:34"
+  },
+  {
+   "start": 284.32,
+   "dur": 9.04,
+   "text": "Silven at Tangle.shell shell alias, which will probably be worth a few million in a year or two. But back to the name and the branding, Blood is also",
+   "label": "4:44"
+  },
+  {
+   "start": 293.36,
+   "dur": 7.76,
+   "text": "just so evocative and striking. It's kind of got that branding hype that Rust had going for it. I think it'll also",
+   "label": "4:53"
+  },
+  {
+   "start": 301.12,
+   "dur": 6.72,
+   "text": "help us ease into human extinction if our programming languages and tools get progressively more gory and menacing.",
+   "label": "5:01"
+  },
+  {
+   "start": 307.84,
+   "dur": 7.6,
+   "text": "This was definitely something that an AI came up with, which is weird because we treat them so well. While all parties involved were satisfied with 17",
+   "label": "5:07"
+  },
+  {
+   "start": 315.44,
+   "dur": 8.72,
+   "text": "milliseconds, I figured that some of you might want to see some bigger performance gains out of blood. So, I did some things to push it to its limits. The first one was rewriting",
+   "label": "5:15"
+  },
+  {
+   "start": 324.16,
+   "dur": 7.759,
+   "text": "spaceman, that window manager from earlier with too few syllables. I called it blood circulation because of moving windows around. I was initially going to",
+   "label": "5:24"
+  },
+  {
+   "start": 331.919,
+   "dur": 8.481,
+   "text": "call it ventricle, but then I got a channel sponsor, Bravo T, that demanded their name be put on my product. Anyway, here's the Trust Me Bro benchmarks that",
+   "label": "5:31"
+  },
+  {
+   "start": 340.4,
+   "dur": 3.359,
+   "text": "you can skeptically scoff at in the comments. I know what you're thinking.",
+   "label": "5:40"
+  },
+  {
+   "start": 343.759,
+   "dur": 9.921,
+   "text": "Isn't this enough to get an automatic job at Anomaly Co. and bypass the technical interview? Possibly even get a bunch of stock options if they were publicly traded. I'm not sure they are.",
+   "label": "5:43"
+  },
+  {
+   "start": 353.68,
+   "dur": 8.88,
+   "text": "Uh, and yes, it should be, but in this day and age, I'm expecting them to require at least 10 years of blood experience before giving me a job. I",
+   "label": "5:53"
+  },
+  {
+   "start": 362.56,
+   "dur": 8.88,
+   "text": "also rewrote helium in blood, and it's red. I call it hemium. I removed all of the buttons, so the only way you can use it are with keyboard shortcuts, and that",
+   "label": "6:02"
+  },
+  {
+   "start": 371.44,
+   "dur": 8.56,
+   "text": "makes it completely normroof. It's honestly hard to see why anyone would use a legacy language like Rust anymore. I mean, even the name sounds worn out.",
+   "label": "6:11"
+  },
+  {
+   "start": 380.0,
+   "dur": 7.759,
+   "text": "Anyway, the performance of Hemium shows that it's a little bit worse than just about every metric. One more thing I wrote in blood is this little helper",
+   "label": "6:20"
+  },
+  {
+   "start": 387.759,
+   "dur": 6.961,
+   "text": "called Hemogram. I was initially going to call it menration cuz I'd planned to only open it about once a month, maybe",
+   "label": "6:27"
+  },
+  {
+   "start": 394.72,
+   "dur": 8.24,
+   "text": "less if I was spawning a subprocess, but then I thought that might be cultural appropriation. So, in the vanishingly small chance you're watching this and",
+   "label": "6:34"
+  },
+  {
+   "start": 402.96,
+   "dur": 9.12,
+   "text": "have a period, feel free to submit a PR that renames this subm module. I'm currently recompiling a version of Chromium that's more optimized so heium",
+   "label": "6:42"
+  },
+  {
+   "start": 412.08,
+   "dur": 8.16,
+   "text": "can beat Helium in performance. Trust me, bro. Ben benchmarks. It's also a lot more readable than the activity monitor style things where you're never sure",
+   "label": "6:52"
+  },
+  {
+   "start": 420.24,
+   "dur": 7.76,
+   "text": "what's dealing the most damage to your RAM because it's constantly being swapped around. But maybe that's just a MI problem. Anyway, a pie chart is a lot",
+   "label": "7:00"
+  },
+  {
+   "start": 428.0,
+   "dur": 4.479,
+   "text": "nicer to look at and you can see the real culprits. The apps written in Odin.",
+   "label": "7:08"
+  },
+  {
+   "start": 432.479,
+   "dur": 8.72,
+   "text": "Now, I'm far from the only non-Satanist that rewrote a bunch of stuff in blood these last couple weeks. the blood circulation window manager as a blood",
+   "label": "7:12"
+  },
+  {
+   "start": 441.199,
+   "dur": 6.881,
+   "text": "fork of is something I've seen a few other people do on GitHub as well. And it's just because software is so cheap,",
+   "label": "7:21"
+  },
+  {
+   "start": 448.08,
+   "dur": 7.92,
+   "text": "we can afford to. But I saw a comment in one of my videos that was saying, \"This is a cool idea, but really terrible implementation. If everyone is",
+   "label": "7:28"
+  },
+  {
+   "start": 456.0,
+   "dur": 8.479,
+   "text": "re-implementing the same app over and over again in different languages that are hype this week, then you're going to end up with a ton of duplicated code,",
+   "label": "7:36"
+  },
+  {
+   "start": 464.479,
+   "dur": 7.761,
+   "text": "unmaintainable garbage that will just rot in GitHub repositories, which is bad. But there are a couple of bright",
+   "label": "7:44"
+  },
+  {
+   "start": 472.24,
+   "dur": 8.079,
+   "text": "sides to it. GitHub only starts showing blood in their repository breakdown linguist plugin if there are more than",
+   "label": "7:52"
+  },
+  {
+   "start": 480.319,
+   "dur": 7.44,
+   "text": "2,000 public files ending inblood. So, please go spam those so that I can get a job when people see that I use blood.",
+   "label": "8:00"
+  },
+  {
+   "start": 487.759,
+   "dur": null,
+   "text": "And then second of all, I think it's just the cost you pay for being on the bleeding edge.",
+   "label": "8:07"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-28T01:00:31+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T20:00:32",
+  "lines": {
+   "1": [
+    [
+     "language called Blood. It's a language developed by Anomaly Co., the company behind such classics as",
+     null
+    ],
+    [
+     "CEF",
+     "CF"
+    ],
+    [
+     "Builds and",
+     null
+    ]
+   ],
+   "2": [
+    [
+     "Open Code AI SDK Provider. They also made",
+     null
+    ],
+    [
+     "Isocast,",
+     "Isoccast,"
+    ],
+    [
+     "which is how I'm recording this video, and the Spaceman",
+     null
+    ]
+   ],
+   "49": [
+    [
+     "makes it completely",
+     null
+    ],
+    [
+     "normie-proof.",
+     "normroof."
+    ],
+    [
+     "It's honestly hard to see why anyone would use a legacy language like Rust anymore. I mean, even the name sounds worn out.",
+     null
+    ]
+   ],
+   "53": [
+    [
+     "have a period, feel free to submit a PR that renames this",
+     null
+    ],
+    [
+     "submodule.",
+     "subm module."
+    ],
+    [
+     "I'm currently recompiling a version of Chromium that's more optimized so",
+     null
+    ],
+    [
+     "Hemium can beat",
+     "heium"
+    ]
+   ]
+  },
+  "fixes": 5,
+  "checked_seconds": 146.7,
+  "usd": 0.0208,
+  "version": 3,
+  "flagged": [
+   [
+    "0:08",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:16",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:42",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:50",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:53",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:42",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

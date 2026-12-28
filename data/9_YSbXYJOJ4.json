@@ -1,0 +1,643 @@
+{
+ "id": "9_YSbXYJOJ4",
+ "title": "I Tried Blood, a New Programming Language Built for AI",
+ "channel": "Web Dev Cody",
+ "published": "20261227",
+ "description": "Want to learn agentic coding and build with AI agents? Check out Agentic Jumpstart: https://agenticjumpstart.com/\n\nsubscribe to watch my FREE 40 minute agentic coding workshop:\nhttps://agenticjumpstart.com/newsletter\n\nOther things I'm building:\nhttps://survivethenightgame.com/",
+ "chapters": [],
+ "duration": 530,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/9_YSbXYJOJ4/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi-2sXZBg==|48#27#100#10#10#0#default#rs$AOn4CLBZqL5bPk7vMwOdW-RPChVmihvufg|80#45#107#10#10#5000#M$M#rs$AOn4CLDYCIYb9yDdnGDg-z7pJ_J6rDZiiw|160#90#107#5#5#5000#M$M#rs$AOn4CLA-diermjG4D9_15Y54IhDAy38vMQ|320#180#107#3#3#5000#M$M#rs$AOn4CLDpdSwGgOQPnlKjSOgVKGGiCwrc8Q",
+ "segments": [
+  {
+   "start": 0.24,
+   "dur": 7.44,
+   "text": "The team behind the open code terminal UI just released a new programming language called Bloodlang. And I've been playing around with this, trying to",
+   "label": "0:00"
+  },
+  {
+   "start": 7.68,
+   "dur": 7.839,
+   "text": "build out a game that has hundreds of thousands of zombies to see how well it can run in the browser. And I'll show that in just a second to show you how",
+   "label": "0:07"
+  },
+  {
+   "start": 15.519,
+   "dur": 8.561,
+   "text": "fast Blood Lane can actually handle computations. But I wanted to talk a little bit about the era of agentic coding that we're entering which is",
+   "label": "0:15"
+  },
+  {
+   "start": 24.08,
+   "dur": 8.72,
+   "text": "basically now we have swarms of agents who can build on an application concurrently and now we need to rethink the tooling in the programming languages",
+   "label": "0:24"
+  },
+  {
+   "start": 32.8,
+   "dur": 8.8,
+   "text": "in the frameworks that we're using. I think a lot of the programming languages that we use today especially in web development like TypeScript and JavaScript and Node and Bun the only",
+   "label": "0:32"
+  },
+  {
+   "start": 41.6,
+   "dur": 6.0,
+   "text": "reason they were so popular is because it made it really easy for a front-end developer to start writing backend code.",
+   "label": "0:41"
+  },
+  {
+   "start": 47.6,
+   "dur": 8.72,
+   "text": "you'd have one language that you can share types between the front end and the back end. But if agents are writing all the code, I think we need to start focusing on how do we allow these agents",
+   "label": "0:47"
+  },
+  {
+   "start": 56.32,
+   "dur": 8.799,
+   "text": "to concurrently build out software systems and allowing them to do this as efficiently as possible and giving them the tooling to verify what they're",
+   "label": "0:56"
+  },
+  {
+   "start": 65.119,
+   "dur": 8.561,
+   "text": "writing is actually valid. So the blood lang, if you look through, they have some good benchmarks of how much faster it is from like the rip gp, which I",
+   "label": "1:05"
+  },
+  {
+   "start": 73.68,
+   "dur": 8.32,
+   "text": "think is a rust gp. It's 2.37 times faster. There's also benchmarks of how much faster it is in just filtering JSON. Like if you compare it to jq,",
+   "label": "1:13"
+  },
+  {
+   "start": 82.0,
+   "dur": 8.4,
+   "text": "which is the tool I've always used, it's about 15 times faster. But if we zoom out a little bit, the way we've done programming in the past is we basically",
+   "label": "1:22"
+  },
+  {
+   "start": 90.4,
+   "dur": 8.399,
+   "text": "try to use all these open-source tools that were written. They may not be the most efficient. We're trying to slowly rewrite everything to Rust, but the open",
+   "label": "1:30"
+  },
+  {
+   "start": 98.799,
+   "dur": 6.561,
+   "text": "code team and the terminal UI, they're trying to rewrite everything in the same type of bloodlang language and they're",
+   "label": "1:38"
+  },
+  {
+   "start": 105.36,
+   "dur": 8.56,
+   "text": "getting a ton of efficiency gains by doing this, right? All the tools that Open Code uses under the hood, they need to parse JSON all the time. They need to",
+   "label": "1:45"
+  },
+  {
+   "start": 113.92,
+   "dur": 9.04,
+   "text": "filter out JSON using JQ. But if they just rebuild a language and have their entire ecosystem built around that language, they're going to get huge",
+   "label": "1:53"
+  },
+  {
+   "start": 122.96,
+   "dur": 5.359,
+   "text": "gains across the board because we're building on top of software in the lower level software that we're building on.",
+   "label": "2:02"
+  },
+  {
+   "start": 128.319,
+   "dur": 8.401,
+   "text": "If we can find gains there, those gains end up bubbling up exponentially. Now, there are a ton of cool things in this programming language, but I'm not really",
+   "label": "2:08"
+  },
+  {
+   "start": 136.72,
+   "dur": 8.239,
+   "text": "like a programming language nerd. I just care about what I can build with it and can I make something work efficiently? I do think that they do have some really",
+   "label": "2:16"
+  },
+  {
+   "start": 144.959,
+   "dur": 7.28,
+   "text": "cool things that can let the agents better write and verify the code. As a quick example, like if you're writing",
+   "label": "2:24"
+  },
+  {
+   "start": 152.239,
+   "dur": 8.401,
+   "text": "out a function in that function, they have the ability to define what this thing needs to run. Like for example, this thing needs a file system and it",
+   "label": "2:32"
+  },
+  {
+   "start": 160.64,
+   "dur": 8.0,
+   "text": "needs a system clock. This just looks like dependency injection to me. But instead of you defining at the top of a module, every function itself can define",
+   "label": "2:40"
+  },
+  {
+   "start": 168.64,
+   "dur": 7.04,
+   "text": "what it needs. And then when you're testing it, you can just inject those with mocks or stubs so that the agents",
+   "label": "2:48"
+  },
+  {
+   "start": 175.68,
+   "dur": 8.639,
+   "text": "can quickly validate as it's changing your functions, it can assert that the function itself does what it needs to do. And if you were to spread this out",
+   "label": "2:55"
+  },
+  {
+   "start": 184.319,
+   "dur": 7.92,
+   "text": "to thousands and millions of functions, the agents can then concurrently test all them in isolation, which allows you to basically write a bunch more code",
+   "label": "3:04"
+  },
+  {
+   "start": 192.239,
+   "dur": 8.72,
+   "text": "with swarms of agents much faster. But this type of approach built in directly to the programming language. One thing I don't like about you know just and by",
+   "label": "3:12"
+  },
+  {
+   "start": 200.959,
+   "dur": 8.401,
+   "text": "test is that it kind of seems like every file in JavaScript is a module and then inside of that you have functions that may or may not depend on the imports you",
+   "label": "3:20"
+  },
+  {
+   "start": 209.36,
+   "dur": 8.64,
+   "text": "have at the top. This seems like it's more of like per function you define the imports which allows the agents to properly test and not only that but the",
+   "label": "3:29"
+  },
+  {
+   "start": 218.0,
+   "dur": 8.319,
+   "text": "agents know exactly based on the dependency tree what it needs to rerun because everything is just built around types and you can just rerun a function",
+   "label": "3:38"
+  },
+  {
+   "start": 226.319,
+   "dur": 4.241,
+   "text": "in the test related to that function if the agent decides it needs to modify it.",
+   "label": "3:46"
+  },
+  {
+   "start": 230.56,
+   "dur": 7.12,
+   "text": "I think another really important thing to talk about is the incremental compilation. So when only the body changes blood reuses type checks for",
+   "label": "3:50"
+  },
+  {
+   "start": 237.68,
+   "dur": 7.759,
+   "text": "callers affected tests rerun. Okay. So again if you were to change for example just with tax it only needs to rerun one",
+   "label": "3:57"
+  },
+  {
+   "start": 245.439,
+   "dur": 9.36,
+   "text": "test. If you were to change this it needs to rerun these three tests because these other price tag shipping and receipt all depended on this price",
+   "label": "4:05"
+  },
+  {
+   "start": 254.799,
+   "dur": 8.881,
+   "text": "function. So the language itself is smart enough to have the testing and knowing when to run certain tests and when not to run tests so that the agents",
+   "label": "4:14"
+  },
+  {
+   "start": 263.68,
+   "dur": 8.239,
+   "text": "can be much more efficient at writing code. Now the one thing that stood out to me was the web assembly. This compiles down to web assembly. So you",
+   "label": "4:23"
+  },
+  {
+   "start": 271.919,
+   "dur": 8.641,
+   "text": "can have really complex particles running in the browser which I find phenomenal. Like this allows you to basically build really high performant",
+   "label": "4:31"
+  },
+  {
+   "start": 280.56,
+   "dur": 7.28,
+   "text": "games and applications directly in your browser. which is going to go to my next demo. I used bloodlang and I just",
+   "label": "4:40"
+  },
+  {
+   "start": 287.84,
+   "dur": 7.68,
+   "text": "pointed opus 5.6 to it. And if you go to the top there is a setup blood from here. You copy this skill. You paste it",
+   "label": "4:47"
+  },
+  {
+   "start": 295.52,
+   "dur": 4.64,
+   "text": "in the opus. I have a claw project basically set up to build out a game.",
+   "label": "4:55"
+  },
+  {
+   "start": 300.16,
+   "dur": 9.039,
+   "text": "And this built out this entire game. We have hundreds of thousands of zombies running in the browser. And I didn't have to go and look at how the blood lang even works. Like it doesn't matter.",
+   "label": "5:00"
+  },
+  {
+   "start": 309.199,
+   "dur": 8.321,
+   "text": "The agents are now smart enough to go and figure out how to write in a programming language and we just need to kind of be at a high level telling it what to build. Okay, so let me slow the",
+   "label": "5:09"
+  },
+  {
+   "start": 317.52,
+   "dur": 7.119,
+   "text": "game down to normal speed. You'll see that we have literally hundreds of thousands of zombies all spawning from different angles trying to attack my",
+   "label": "5:17"
+  },
+  {
+   "start": 324.639,
+   "dur": 7.201,
+   "text": "base. And I will say that this game runs basically flawlessly on my MacBook. I can come in here, I can, you know, send in mortar strikes to blow up all these",
+   "label": "5:24"
+  },
+  {
+   "start": 331.84,
+   "dur": 7.76,
+   "text": "zombies. I can do an air strike. You'll see their bodies basically blow apart. I could drop a Hellfire missile over here and basically blow up all these zombies.",
+   "label": "5:31"
+  },
+  {
+   "start": 339.6,
+   "dur": 7.36,
+   "text": "And like if you look closely, all the particles basically blow the zombies everywhere. Not a single drop in my frames per second. Like that's how",
+   "label": "5:39"
+  },
+  {
+   "start": 346.96,
+   "dur": 8.56,
+   "text": "performant this game is. And I did ask my agent to kind of inspect how this code works. It's using 3JS for all the 3D models, but under the hood, it's",
+   "label": "5:46"
+  },
+  {
+   "start": 355.52,
+   "dur": 8.399,
+   "text": "using Bloodlang for the simulation of the zombies and making this run as efficient as possible. I think it's using like eight threads on my computer",
+   "label": "5:55"
+  },
+  {
+   "start": 363.919,
+   "dur": 4.321,
+   "text": "to make this be able to handle this amount of zombies all in the browser.",
+   "label": "6:03"
+  },
+  {
+   "start": 368.24,
+   "dur": 8.16,
+   "text": "Like I mentioned, I haven't actually dived into how to write any of this code by hand. It's not even that important anymore because you can just let the",
+   "label": "6:08"
+  },
+  {
+   "start": 376.4,
+   "dur": 8.239,
+   "text": "agents look at the documentation of the language, look at a skill file, and it knows how to write it. It knows how to write the test. It knows how to run the",
+   "label": "6:16"
+  },
+  {
+   "start": 384.639,
+   "dur": 5.761,
+   "text": "test. It knows how to compile. And I think this is where we're going to start seeing the industry shift towards.",
+   "label": "6:24"
+  },
+  {
+   "start": 390.4,
+   "dur": 7.68,
+   "text": "There's a bunch of legacy systems that exist that are written in Java and maybe slower languages. Even JavaScript and TypeScript, in my opinion, need to die",
+   "label": "6:30"
+  },
+  {
+   "start": 398.08,
+   "dur": 7.839,
+   "text": "away because if we can build an entire web application using something like Blood that is much more efficient and it",
+   "label": "6:38"
+  },
+  {
+   "start": 405.919,
+   "dur": 9.84,
+   "text": "uses less memory and it runs faster as you saw with my game, but there's also tools popping up for visual effects and visual editing. There's something called Bloodshot that they just released.",
+   "label": "6:45"
+  },
+  {
+   "start": 415.759,
+   "dur": 8.56,
+   "text": "There's also a web application framework. I think Laravel also probably just ported to use blood as well. And so as a developer, we need to care less",
+   "label": "6:55"
+  },
+  {
+   "start": 424.319,
+   "dur": 6.72,
+   "text": "about the programming language, but more about is the language built in a way that is helping a user use less memory?",
+   "label": "7:04"
+  },
+  {
+   "start": 431.039,
+   "dur": 8.72,
+   "text": "Is it as efficient as possible? But more importantly, does an agent know how to write this code and make it efficient and then test what it's writing. There's",
+   "label": "7:11"
+  },
+  {
+   "start": 439.759,
+   "dur": 7.601,
+   "text": "also a programming language by Anthropic themselves called Rattle, which kind of tries to address some of the same issues. I do think that this is more",
+   "label": "7:19"
+  },
+  {
+   "start": 447.36,
+   "dur": 7.839,
+   "text": "trying to focus on correctness. Like how does the model mathematically prove that what it wrote is correct, which is just",
+   "label": "7:27"
+  },
+  {
+   "start": 455.199,
+   "dur": 9.12,
+   "text": "another argument of like now we can have swarms of agents rewrite and build entire programming languages and all the tooling that's around those to become",
+   "label": "7:35"
+  },
+  {
+   "start": 464.319,
+   "dur": 7.841,
+   "text": "much more efficient and now we can start building much better applications on top of it. So I do think that is a direction that we're going to start seeing the industry. Of course, it's going to take",
+   "label": "7:44"
+  },
+  {
+   "start": 472.16,
+   "dur": 7.759,
+   "text": "years for people to rewrite their existing systems in a new language. And of course, Bloodlang and this Rattle thing are alpha languages. So, I",
+   "label": "7:52"
+  },
+  {
+   "start": 479.919,
+   "dur": 8.0,
+   "text": "wouldn't put my money in bet building out a production system using them. But, I would recommend to keep an eye on this stuff. I think that, you know, you could",
+   "label": "7:59"
+  },
+  {
+   "start": 487.919,
+   "dur": 4.801,
+   "text": "try pointing your Opus agent to build out a video editing software in Blood.",
+   "label": "8:07"
+  },
+  {
+   "start": 492.72,
+   "dur": 9.039,
+   "text": "You can try to remake Premiere Pro using this language or you can try to remake a game engine or try to remake some type of CAD designing software and you'll be",
+   "label": "8:12"
+  },
+  {
+   "start": 501.759,
+   "dur": 8.081,
+   "text": "surprised how far these agents can go just by reading a skill file and they're able to build so much on a language they weren't trained on just by reading",
+   "label": "8:21"
+  },
+  {
+   "start": 509.84,
+   "dur": 7.759,
+   "text": "documentation. Anyway, just want to make a quick video on this. I think it's just something that you should keep an eye out on because I think everything that the Anomaly team is producing is",
+   "label": "8:29"
+  },
+  {
+   "start": 517.599,
+   "dur": 8.321,
+   "text": "actually super high quality crafted code and I think they have a true understanding of how to leverage agents and swarms of agents to build out legit",
+   "label": "8:37"
+  },
+  {
+   "start": 525.92,
+   "dur": null,
+   "text": "software. All right, other than that, have a good day and happy prompting.",
+   "label": "8:45"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-28T01:01:04+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T20:01:59",
+  "lines": {
+   "9": [
+    [
+     "think is a rust",
+     null
+    ],
+    [
+     "grep.",
+     "gp."
+    ],
+    [
+     "It's 2.37 times faster. There's also benchmarks of how much faster it is in just filtering JSON. Like if you compare it to jq,",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "try to use all these",
+     null
+    ],
+    [
+     "open source",
+     "open-source"
+    ],
+    [
+     "tools that were written. They may not be the most efficient. We're trying to slowly rewrite everything to Rust, but the",
+     null
+    ],
+    [
+     "OpenCode",
+     "open"
+    ]
+   ],
+   "12": [
+    [
+     "",
+     "code"
+    ],
+    [
+     "team and the terminal UI, they're trying to rewrite everything in the same type of bloodlang language and they're",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "getting a ton of efficiency gains by doing this, right? All the tools that",
+     null
+    ],
+    [
+     "OpenCode",
+     "Open Code"
+    ],
+    [
+     "uses under the hood, they need to parse JSON all the time. They need to",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "can have really complex particles running in the browser which I find phenomenal. Like this allows you to basically build really",
+     null
+    ],
+    [
+     "high-performing",
+     "high performant"
+    ]
+   ],
+   "42": [
+    [
+     "zombies. I can do an",
+     null
+    ],
+    [
+     "airstrike.",
+     "air strike."
+    ],
+    [
+     "You'll see their bodies basically blow apart. I could drop a Hellfire missile over here and basically blow up all these zombies.",
+     null
+    ]
+   ],
+   "44": [
+    [
+     "performant this game is. And I did ask my agent to kind of inspect how this code works. It's using",
+     null
+    ],
+    [
+     "Three.js",
+     "3JS"
+    ],
+    [
+     "for all the 3D models, but under the hood, it's",
+     null
+    ]
+   ]
+  },
+  "fixes": 7,
+  "checked_seconds": 158.2,
+  "usd": 0.0224,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:13",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:45",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:53",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:19",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:07",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
+}

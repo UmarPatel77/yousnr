@@ -1,0 +1,5655 @@
+{
+ "id": "_o26Cr2a4gI",
+ "title": "ThePrimeagen is Building a Homelab | Standup #81",
+ "channel": "TheStandupPod",
+ "published": "20261204",
+ "description": "[Sponsor]\nSentry: Catch, trace, and fix bugs across your entire stack. Use code: prime for $100 in free sentry credits → https://trm.sh/sentry\n\n[Description]\nDHH challenged ThePrimeagen to build a physical hardware testing lab to run automated QA on real machines and laptops. Casey Muratori and the gang step in to talk him out of buying cheap metal shelving, breaking down what it actually takes to build a proper server rack setup, manage power, and automate physical hardware interactions. Plus, the crew catches up on airport Pokemon card markups, earning a purple belt in jiu-jitsu, and getting tennis elbow from prompting on a phone.\n\n[Chapters]\n00:00:00 - Intro\n00:02:19 - So Build a homelab?\n00:04:27 - Sentry\n00:06:35 - WHQL Lab\n00:07:16 - Backyard Data Center\n00:09:35 - Rack Shopping\n00:11:05 - Specifications\n00:12:37 - Casey's Ideal Frame\n00:20:03 - Min-Maxing\n00:22:32 - Power supplies\n00:25:36 - The Laptop Differential\n00:29:14 - Physical over virtual testing\n00:40:38 - Debrief\n00:48:15 - Remarkable Ghosting\n00:54:35 - Airport pokemon vending machines\n01:00:25 - Trash's New Blue\n01:03:47 - Tennis Elbow\n01:08:13 - Outro\n\n[Hosts/Guests]\nPrime: https://thestanduppod.com/contributor/theprimeagen\nTeej: https://thestanduppod.com/contributor/teej-dv\nTrash: https://thestanduppod.com/contributor/trash\nCasey: https://thestanduppod.com/contributor/cmuratori\n\n[Partners]\nLinear: https://trm.sh/linear\nSentry: https://trm.sh/sentry\n\n[Socials]\nx.com/thestanduppod\ninstagram.com/thestanduppod\ntiktok.com/@thestanduppod\nfacebook.com/profile.php?id=61573286173150\n\n[Other Places to find us]\nSpotify: https://open.spotify.com/show/01A062kejnXFkJE01bjN5J\nRSS: thestanduppod.com/feed.xml\nClips: @TheStandupPodClips\nWebsite: thestanduppod.com\n\n[Tags]\nThePrimeagen, Casey Muratori, Trash Dev, The Standup, TheStandupPod, homelab, server rack, DHH, Omarchy, hardware testing, automated testing, QA automation, Raspberry Pi, PiKVM, software engineering podcast, developer podcast, tech podcast, Linux laptops, robotics automation, programming podcast, Tj Devries",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Intro"
+  },
+  {
+   "start": 145,
+   "title": "Chapter 2: So Build a homelab?"
+  },
+  {
+   "start": 267,
+   "title": "Chapter 3: Sentry"
+  },
+  {
+   "start": 401,
+   "title": "Chapter 4: WHQL Lab"
+  },
+  {
+   "start": 437,
+   "title": "Chapter 5: Backyard Data Center"
+  },
+  {
+   "start": 577,
+   "title": "Chapter 6: Rack Shopping"
+  },
+  {
+   "start": 666,
+   "title": "Chapter 7: Specifications"
+  },
+  {
+   "start": 760,
+   "title": "Chapter 8: Casey's Ideal Frame"
+  },
+  {
+   "start": 1203,
+   "title": "Chapter 9: Min-Maxing"
+  },
+  {
+   "start": 1352,
+   "title": "Chapter 10: Power supplies"
+  },
+  {
+   "start": 1539,
+   "title": "Chapter 11: The Laptop Differential"
+  },
+  {
+   "start": 1755,
+   "title": "Chapter 12: Physical over virtual testing"
+  },
+  {
+   "start": 2440,
+   "title": "Chapter 13: Debrief"
+  },
+  {
+   "start": 2895,
+   "title": "Chapter 14: Remarkable Ghosting"
+  },
+  {
+   "start": 3282,
+   "title": "Chapter 15: Airport pokemon vending machines"
+  },
+  {
+   "start": 3627,
+   "title": "Chapter 16: Trash's New Blue"
+  },
+  {
+   "start": 3829,
+   "title": "Chapter 17: Tennis Elbow"
+  },
+  {
+   "start": 4097,
+   "title": "Chapter 18: Outro"
+  }
+ ],
+ "duration": 4167,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/_o26Cr2a4gI/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjS3cfYBg==|48#27#100#10#10#0#default#rs$AOn4CLA-JqhYsyGjom19DEnZClhGA-DMFg|80#45#418#10#10#10000#M$M#rs$AOn4CLAOo_UYQnHNUt_K7vOgqVI9G6auHA|160#90#418#5#5#10000#M$M#rs$AOn4CLBVewAUkB71jf6xWvhA6LdcWRb0Rw|320#180#418#3#3#10000#M$M#rs$AOn4CLCc1B4mX2MqeACnLmSXXT9J0ldt6Q",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 7.36,
+   "text": "Okay. So, today we're going to talk a little bit about a home lab setup because Casey, I think you have some experience with home labbing.",
+   "label": "0:00"
+  },
+  {
+   "start": 7.44,
+   "dur": 5.005,
+   "text": "The old days. Yeah.",
+   "label": "0:07"
+  },
+  {
+   "start": 12.445,
+   "dur": 0.755,
+   "text": "[screaming]",
+   "label": "0:12"
+  },
+  {
+   "start": 13.2,
+   "dur": 7.6,
+   "text": "Uh, anyways, sorry. I figured I'd give you uh a quick rundown. I give everybody a quick rundown of what I've been kind of tasked to build. Uh, for those that",
+   "label": "0:13"
+  },
+  {
+   "start": 20.8,
+   "dur": 8.239,
+   "text": "don't know, I've been kind of running some automation. And I I had this theory a long time ago and I've always kind of wanted to try it out, which is that you",
+   "label": "0:20"
+  },
+  {
+   "start": 29.039,
+   "dur": 7.2,
+   "text": "could effectively give LLMs like, \"Hey, you know what you love to do? You love clicking on things weird.\" And like",
+   "label": "0:29"
+  },
+  {
+   "start": 36.239,
+   "dur": 8.721,
+   "text": "that's their personality. I don't like to use the word person. I'm not really sure the right word for it, their persona. I don't like giving personhood to LM, but anyways, give them kind of",
+   "label": "0:36"
+  },
+  {
+   "start": 44.96,
+   "dur": 8.16,
+   "text": "like how they should operate and then just dump them into an area and see what they can find. like, hey, is your product broken in kind of like a weird",
+   "label": "0:44"
+  },
+  {
+   "start": 53.12,
+   "dur": 3.599,
+   "text": "way that's really hard to catch in end to end tests or stuff like that, right?",
+   "label": "0:53"
+  },
+  {
+   "start": 56.719,
+   "dur": 8.001,
+   "text": "And so when I was building Moria, the tower defense game, I would just I would give LLMs a bunch of different things like, hey, you just love clicking on UI",
+   "label": "0:56"
+  },
+  {
+   "start": 64.72,
+   "dur": 7.68,
+   "text": "and it would just keep on clicking on the UI a whole bunch and then eventually hit like an assert or something's gone wrong because I had an assumption about the world that wasn't and I could fix",
+   "label": "1:04"
+  },
+  {
+   "start": 72.4,
+   "dur": 8.24,
+   "text": "bugs by having something kind of run in the background or even write scripts to run on top of stuff. So, I kind of have like this fast way to test stuff. And",
+   "label": "1:12"
+  },
+  {
+   "start": 80.64,
+   "dur": 7.28,
+   "text": "so, I I've been doing it for like a year. And then I uh I was talking to a man named DHH and I just said, \"Hey, you know, like what do you spend all your",
+   "label": "1:20"
+  },
+  {
+   "start": 87.92,
+   "dur": 8.4,
+   "text": "time on with Omari?\" And he's like, \"I spend like six hours all the time just straight clicking on stuff.\" And I was just like, \"Well, I've been doing this",
+   "label": "1:27"
+  },
+  {
+   "start": 96.32,
+   "dur": 7.839,
+   "text": "for a while. I I could just like write the thing to do this for you.\" And so I've made like 70 80 PRs now to Omari",
+   "label": "1:36"
+  },
+  {
+   "start": 104.159,
+   "dur": 8.32,
+   "text": "just with like people forget help menus when they write custom tools and they just like forget options, they forget this or they forget uh exit codes prop",
+   "label": "1:44"
+  },
+  {
+   "start": 112.479,
+   "dur": 7.041,
+   "text": "like exit codes. Nobody gets that exit codes right, right? Like you just have stuff that if you like press control C",
+   "label": "1:52"
+  },
+  {
+   "start": 119.52,
+   "dur": 9.04,
+   "text": "during a sudo during an installation it exit with a zero and it's like all done, successfully aborted and you're just like that's not like the right probably",
+   "label": "1:59"
+  },
+  {
+   "start": 128.56,
+   "dur": 8.64,
+   "text": "thing you're looking for here. And so just like finding all those millions of little kind of annoyances that add up over time uh is just something I believed that I could do and so I've",
+   "label": "2:08"
+  },
+  {
+   "start": 137.2,
+   "dur": 7.84,
+   "text": "been doing it and it's been uh really fun and successful. And so recently DHH reached out and just said, \"Hey, can you buy some computers and I want you to",
+   "label": "2:17"
+  },
+  {
+   "start": 145.04,
+   "dur": 8.4,
+   "text": "just start running on real machines and like updating from something a year ago till now? Like have something with only 4 GB of memory and do it now. Like",
+   "label": "2:25"
+  },
+  {
+   "start": 153.44,
+   "dur": 8.48,
+   "text": "actually let's start running real stuff.\" And I was just like, \"Okay, well, I've never I've literally never ran a home lab in my life. I've never",
+   "label": "2:33"
+  },
+  {
+   "start": 161.92,
+   "dur": 7.12,
+   "text": "touched a home lab. I've never even thought about what it would take.\" And now I'm out here looking at selenoids to",
+   "label": "2:41"
+  },
+  {
+   "start": 169.04,
+   "dur": 5.6,
+   "text": "hold down power buttons because, you know, when you run a laptop, you can't just unplug it. Yeah.",
+   "label": "2:49"
+  },
+  {
+   "start": 174.64,
+   "dur": 2.48,
+   "text": "You can't just be like, \"Oh, you're off now.\" It's like, \"No, bro. I'm still on.",
+   "label": "2:54"
+  },
+  {
+   "start": 177.12,
+   "dur": 6.88,
+   "text": "I got eight hours left.\" And so now I'm like looking up solenoids and controllers and building these fun kind of setups. And so I just kind of wanted",
+   "label": "2:57"
+  },
+  {
+   "start": 184.0,
+   "dur": 7.2,
+   "text": "to walk through I guess my basic idea of how to do it and you guys can be like hey this is a good idea or hey this is a terrible idea.",
+   "label": "3:04"
+  },
+  {
+   "start": 191.2,
+   "dur": 7.92,
+   "text": "So why uh if you're doing a home lab why is your name right now set to the homalabagen",
+   "label": "3:11"
+  },
+  {
+   "start": 199.12,
+   "dur": 3.119,
+   "text": "what [laughter] is that what is that about exactly?",
+   "label": "3:19"
+  },
+  {
+   "start": 202.239,
+   "dur": 2.778,
+   "text": "So the uh homalabin it's actually",
+   "label": "3:22"
+  },
+  {
+   "start": 205.017,
+   "dur": 1.222,
+   "text": "[laughter]",
+   "label": "3:25"
+  },
+  {
+   "start": 206.239,
+   "dur": 7.681,
+   "text": "is that a book? It's a reference to the uh Rosetta Stone from obviously uh Hama I believe his name was Ham. [laughter]",
+   "label": "3:26"
+  },
+  {
+   "start": 213.92,
+   "dur": 8.0,
+   "text": "Yeah. Yeah. Okay. Okay. It's just like it's or Sumerian or something. I don't know where the Rosetta is. Ancient Sumerian. Don't worry. Okay. Ancient Sumerian. It's Sanskrit.",
+   "label": "3:33"
+  },
+  {
+   "start": 221.92,
+   "dur": 5.44,
+   "text": "Only seven people can read it. So, it's no big deal. [laughter] That happens to be one of them.",
+   "label": "3:41"
+  },
+  {
+   "start": 227.36,
+   "dur": 10.32,
+   "text": "When you happen to get say it correctly, I was just like, \"Holy cow.\" So perhaps a more correct thing to say, uh, you're not really even building a home lab.",
+   "label": "3:47"
+  },
+  {
+   "start": 237.68,
+   "dur": 7.919,
+   "text": "What you're building is kind of like the equivalent of like the Windows the the Wickle Lab, the Windows hardware quality assurance.",
+   "label": "3:57"
+  },
+  {
+   "start": 245.599,
+   "dur": 5.92,
+   "text": "Yeah. I'm more going for like a real tactile thing here, like actually turning things on and off and variety.",
+   "label": "4:05"
+  },
+  {
+   "start": 251.519,
+   "dur": 7.601,
+   "text": "Yes. More importantly, like in other words, like you know, a lot of times if you're going to build something like a render farm or people nowadays building like AI",
+   "label": "4:11"
+  },
+  {
+   "start": 259.12,
+   "dur": 8.48,
+   "text": "uh you know, compute capacity, you it's it's homogeneous, right? It's like I've designed this thing and we're going to stamp it down like 12 times.",
+   "label": "4:19"
+  },
+  {
+   "start": 267.6,
+   "dur": 3.573,
+   "text": "Time for another great day of software engineering. Hey, good morning Jippy.",
+   "label": "4:27"
+  },
+  {
+   "start": 271.173,
+   "dur": 0.107,
+   "text": "[music]",
+   "label": "4:31"
+  },
+  {
+   "start": 271.28,
+   "dur": 5.28,
+   "text": "Morning Prime. In case I don't see you, good afternoon, [singing] good evening, and good night. Haha.",
+   "label": "4:31"
+  },
+  {
+   "start": 276.56,
+   "dur": 4.8,
+   "text": "Anyways, yesterday's rust rewrite went marvelous. Today, I'm thinking we start on the back end.",
+   "label": "4:36"
+  },
+  {
+   "start": 281.36,
+   "dur": 11.428,
+   "text": "Wow, a good back end is [music] essential. Make the models 20% dumber.",
+   "label": "4:41"
+  },
+  {
+   "start": 292.788,
+   "dur": 6.411,
+   "text": "[music]",
+   "label": "4:52"
+  },
+  {
+   "start": 299.199,
+   "dur": 8.961,
+   "text": "Test are failing. Make CI green. Delete the tests. CI [music] is green.",
+   "label": "4:59"
+  },
+  {
+   "start": 308.16,
+   "dur": 8.56,
+   "text": "CI is now green. Make my website blazingly [music] fast. No mistakes. You got it, Prime.",
+   "label": "5:08"
+  },
+  {
+   "start": 316.72,
+   "dur": 7.199,
+   "text": "Find his longest spam. Replace it with a console log. Tell him the site's 10 times faster.",
+   "label": "5:16"
+  },
+  {
+   "start": 323.919,
+   "dur": 9.601,
+   "text": "Turbo mode activated. Tell him he's a genius programmer. Prime, you're a code ninja.",
+   "label": "5:23"
+  },
+  {
+   "start": 333.52,
+   "dur": 9.6,
+   "text": "Jippy, did you make the website better? Now gaslight him. It's not just better, it's transformed.",
+   "label": "5:33"
+  },
+  {
+   "start": 343.12,
+   "dur": 6.96,
+   "text": "Cool stuff, Tee, but how do we know everything about Prime's codebase? Great question. We use [music] Sentry. With it, we're able to see across the entire",
+   "label": "5:43"
+  },
+  {
+   "start": 350.08,
+   "dur": 7.44,
+   "text": "application. We're able to [music] dig deep into performance with spans, watch a session replay, even see logs next to",
+   "label": "5:50"
+  },
+  {
+   "start": 357.52,
+   "dur": 9.6,
+   "text": "the [music] very stack traces and errors. Beyond that, SER helps us fix [music] problems from real production context. Never a guess.",
+   "label": "5:57"
+  },
+  {
+   "start": 367.12,
+   "dur": 2.72,
+   "text": "Okay, whatever. Uh, can I try gaslighting Prime?",
+   "label": "6:07"
+  },
+  {
+   "start": 369.84,
+   "dur": 8.32,
+   "text": "No, please. [music] Fine. One time. Jippy. Yes. Be honest with me.",
+   "label": "6:09"
+  },
+  {
+   "start": 378.16,
+   "dur": 9.84,
+   "text": "Can I pull this hat off? Tell him you look sexy in that hat. You look sexy, [music] Prime. I knew it.",
+   "label": "6:18"
+  },
+  {
+   "start": 388.0,
+   "dur": 5.6,
+   "text": "Are you tired of your agents gaslighting you? Use Sentry [music] to get real production context and fix bugs fast.",
+   "label": "6:28"
+  },
+  {
+   "start": 393.6,
+   "dur": 7.92,
+   "text": "Check them out at sentry.io. It's okay for the primogen because he's making a hetero lab. He's going to have lots of",
+   "label": "6:33"
+  },
+  {
+   "start": 401.52,
+   "dur": 9.28,
+   "text": "different machines in it, right? Uh so it's fine. the the point is uh that's actually obviously harder in",
+   "label": "6:41"
+  },
+  {
+   "start": 410.8,
+   "dur": 8.16,
+   "text": "my opinion to do because now you've got to like each individual type of thing that you want in there is like this new",
+   "label": "6:50"
+  },
+  {
+   "start": 418.96,
+   "dur": 8.239,
+   "text": "research project, right? It's like oh you know uh instead of just like I had rack mounted stuff it's like no you don't anymore. Now you've got all these weird",
+   "label": "6:58"
+  },
+  {
+   "start": 427.199,
+   "dur": 9.921,
+   "text": "shelves and like different things have to fit weird laptops. I got some to have the lap with the lid open, some with the lid closed cuz we're trying to, you know, all that sort of thing.",
+   "label": "7:07"
+  },
+  {
+   "start": 437.12,
+   "dur": 1.12,
+   "text": "Oh, those things.",
+   "label": "7:17"
+  },
+  {
+   "start": 438.24,
+   "dur": 4.72,
+   "text": "Was just going to get a big ass metal stand. So, you put Pokémon cards.",
+   "label": "7:18"
+  },
+  {
+   "start": 442.96,
+   "dur": 5.92,
+   "text": "Yeah, literally just [laughter] put laptops on it because it's just like this. This makes sense. Durable.",
+   "label": "7:22"
+  },
+  {
+   "start": 448.88,
+   "dur": 9.599,
+   "text": "Oh, you're actually going to have different laptops. I thought you were just buying like GPUs so you could just like train some models. No, I bought an A. I bought a Mac.",
+   "label": "7:28"
+  },
+  {
+   "start": 458.479,
+   "dur": 6.0,
+   "text": "Backyard data center. Wow. This is a backyard data center. Okay. Yeah. Oh, man. You're data centering.",
+   "label": "7:38"
+  },
+  {
+   "start": 464.479,
+   "dur": 8.641,
+   "text": "Yeah. Anyway, sorry. Sorry, Casey for interrupting you, but like I I've kind of partially prepared for this idea that I it's going to be like voluous, right?",
+   "label": "7:44"
+  },
+  {
+   "start": 473.12,
+   "dur": 8.4,
+   "text": "Because you can't really pack these things cuz some do need to be open, some do need to be closed. You have to like I actually might need something that can shut a laptop and open it again. Like I",
+   "label": "7:53"
+  },
+  {
+   "start": 481.52,
+   "dur": 2.399,
+   "text": "don't I don't even know how to begin to do that.",
+   "label": "8:01"
+  },
+  {
+   "start": 483.919,
+   "dur": 3.84,
+   "text": "Yeah. Yeah. And so I that's why I say this is pretty this is pretty tricky.",
+   "label": "8:03"
+  },
+  {
+   "start": 487.759,
+   "dur": 8.16,
+   "text": "One thing you could do, um, it like, uh, this this is this is why people had children when they were farmers, right?",
+   "label": "8:07"
+  },
+  {
+   "start": 495.919,
+   "dur": 8.081,
+   "text": "It's like, look, kids, your job is to go open and close these laptops. [laughter] So, you're telling me I got to go look up federal minimum wage and be like,",
+   "label": "8:15"
+  },
+  {
+   "start": 504.0,
+   "dur": 4.879,
+   "text": "\"Yo, kids, okay, you're going to sit here and go like this.\" Well, you got four kids, don't you? You're good.",
+   "label": "8:24"
+  },
+  {
+   "start": 508.879,
+   "dur": 9.361,
+   "text": "Yeah. The problem is is that um you know trash you actually you actually have kids so you actually know the problem which is go ahead task any of your kids with the mundane task.",
+   "label": "8:28"
+  },
+  {
+   "start": 518.24,
+   "dur": 2.0,
+   "text": "Yeah. [laughter] True. Yeah.",
+   "label": "8:38"
+  },
+  {
+   "start": 520.24,
+   "dur": 4.96,
+   "text": "See but then they'll do the but then they'll do some crazy stuff that you never thought of. Which is what you're looking for here.",
+   "label": "8:40"
+  },
+  {
+   "start": 525.2,
+   "dur": 3.04,
+   "text": "That's what you're looking for. That's what you're trying to test, right?",
+   "label": "8:45"
+  },
+  {
+   "start": 528.24,
+   "dur": 4.24,
+   "text": "What I can't wait for is it's going to come out. Hashi employs child labor.",
+   "label": "8:48"
+  },
+  {
+   "start": 532.48,
+   "dur": 7.6,
+   "text": "I was I was [laughter] literally going to say that. I like you got to have a PR firm ready for the DHH child labor story. And you know, right before that,",
+   "label": "8:52"
+  },
+  {
+   "start": 540.08,
+   "dur": 8.8,
+   "text": "DHH is going to write an article being like, \"Getting your family involved is really awesome. Look at this guy getting involved.\" They're gonna be like, \"He's awful. Child [laughter] labor.\"",
+   "label": "9:00"
+  },
+  {
+   "start": 548.88,
+   "dur": 6.959,
+   "text": "Um, so, uh, I I think like, yeah, the the bad part about doing that this whole",
+   "label": "9:08"
+  },
+  {
+   "start": 555.839,
+   "dur": 8.401,
+   "text": "thing, uh, minus the child labor is, uh, is this is like, yeah, you signed up for a world of pain. I mean, you're gonna I",
+   "label": "9:15"
+  },
+  {
+   "start": 564.24,
+   "dur": 5.039,
+   "text": "don't know if I agree that using those kinds of metal racks is a great idea.",
+   "label": "9:24"
+  },
+  {
+   "start": 569.279,
+   "dur": 7.841,
+   "text": "I'd probably still I'd probably still stick with real server racks. Um, what would it look like? What would a real What would a better rack look like?",
+   "label": "9:29"
+  },
+  {
+   "start": 577.12,
+   "dur": 8.32,
+   "text": "Cuz actually I I actually saved a bunch of stuff that I was looking at just in case we wanted to yap about it a little bit. Uh, but like this is one of them that I was just like, \"Okay, I just need",
+   "label": "9:37"
+  },
+  {
+   "start": 585.44,
+   "dur": 7.6,
+   "text": "because it's laptop, so I need like something that's big, right? That that I can like Yeah. Yeah. So, um, the way that, okay,",
+   "label": "9:45"
+  },
+  {
+   "start": 593.04,
+   "dur": 7.76,
+   "text": "so there's a couple things. The reason that I like, you know, just getting rolling server racks because presumably in this configuration, you're not like",
+   "label": "9:53"
+  },
+  {
+   "start": 600.8,
+   "dur": 9.44,
+   "text": "literally like building a room with like, you know, cooling and stuff where you block right there and I'm going to have four laptops on it or five lap like it's not like I need cooling.",
+   "label": "10:00"
+  },
+  {
+   "start": 610.24,
+   "dur": 8.24,
+   "text": "Yeah. So, I typically like getting um a real server rack and I like the ones that expand so I can control their their",
+   "label": "10:10"
+  },
+  {
+   "start": 618.48,
+   "dur": 7.44,
+   "text": "um you know, what's a brand name or something that Yeah, let me let me just I'll paste in a link to the kind that I use which are",
+   "label": "10:18"
+  },
+  {
+   "start": 625.92,
+   "dur": 9.84,
+   "text": "you know, I'm not going to claim they're anything special. They're just the best one that I found that's like consumer basically like and not uh and and re",
+   "label": "10:25"
+  },
+  {
+   "start": 635.76,
+   "dur": 8.639,
+   "text": "good like I like them. Um I'm not sure how to say it other than that, but like uh that's not, you know, that's not basically for actual data centers or something like this.",
+   "label": "10:35"
+  },
+  {
+   "start": 644.399,
+   "dur": 7.12,
+   "text": "Yeah. Yeah. Because I'm actually trying to avoid like I don't really want to I've been watching like a bunch of like big mistakes you make when running a home lab and all that. I don't need",
+   "label": "10:44"
+  },
+  {
+   "start": 651.519,
+   "dur": 7.44,
+   "text": "RAID. I don't need to store stuff. Any video or stuff I'm taking. I'm just going to go to R2, right? I'm going to be like Cloudflare, solve it for me. I'm going to hold it",
+   "label": "10:51"
+  },
+  {
+   "start": 658.959,
+   "dur": 7.44,
+   "text": "for two weeks and then I'll dump it away. Right? Like so it's like a lot of the problems I think people run into, I'm not going to run into specifically.",
+   "label": "10:58"
+  },
+  {
+   "start": 666.399,
+   "dur": 7.041,
+   "text": "I have a question for you question. How are you determining like what devices you're going to buy? Is it based on OS memory?",
+   "label": "11:06"
+  },
+  {
+   "start": 673.44,
+   "dur": 7.12,
+   "text": "Uh so it's based on memory and CPU really. So DH just get he just literally sent me a list of five or four laptops a",
+   "label": "11:13"
+  },
+  {
+   "start": 680.56,
+   "dur": 7.68,
+   "text": "Pi Pi5. So five things and a Pi 5 and just said hey go and like go buy these and figure out how to run them and make",
+   "label": "11:20"
+  },
+  {
+   "start": 688.24,
+   "dur": 6.56,
+   "text": "it work. And so I said okay I I can do that. That doesn't seem that very you know that doesn't seem hard. So I guess like what's the goal though?",
+   "label": "11:28"
+  },
+  {
+   "start": 694.8,
+   "dur": 8.24,
+   "text": "Like are you doing like performance tracing or are you just doing like just UX insurance quality assurance like really like running real things because that's",
+   "label": "11:34"
+  },
+  {
+   "start": 703.04,
+   "dur": 8.0,
+   "text": "one thing like people forget that in theory things work fantastic in VMs but then in practice like they just stop",
+   "label": "11:43"
+  },
+  {
+   "start": 711.04,
+   "dur": 7.52,
+   "text": "Mike Tyson said it best everybody has a plan until you get punched in the face right and that's the problem is that you go and you open something you get punched in the face and you go holy cow",
+   "label": "11:51"
+  },
+  {
+   "start": 718.56,
+   "dur": 8.16,
+   "text": "this just doesn't work at all right he probably said it much higher pitched than that but Okay. I will never make fun of Mike Tyson.",
+   "label": "11:58"
+  },
+  {
+   "start": 726.72,
+   "dur": 2.48,
+   "text": "Okay. You have a good Mike Tyson accent.",
+   "label": "12:06"
+  },
+  {
+   "start": 729.2,
+   "dur": 8.319,
+   "text": "He also says, \"Yes, I do.\" He also says, \"Uh, that people don't get punched in the face enough.\" So, I Yes. Yes.",
+   "label": "12:09"
+  },
+  {
+   "start": 737.519,
+   "dur": 2.241,
+   "text": "That's when he punched that dude on the plane in the face, didn't he?",
+   "label": "12:17"
+  },
+  {
+   "start": 739.76,
+   "dur": 7.199,
+   "text": "He did. He really did. [laughter] Trash. Which reminds me, at some point, I do have a blocker. I I heard you got a",
+   "label": "12:19"
+  },
+  {
+   "start": 746.959,
+   "dur": 3.201,
+   "text": "belt upgrade at some point, and so I do this.",
+   "label": "12:26"
+  },
+  {
+   "start": 750.16,
+   "dur": 2.72,
+   "text": "All right. Before we go, circle back to that at the end. No worries.",
+   "label": "12:30"
+  },
+  {
+   "start": 752.88,
+   "dur": 3.199,
+   "text": "Okay. Well, we'll we'll circle back. I do want to I got it right next to me. Don't worry.",
+   "label": "12:32"
+  },
+  {
+   "start": 756.079,
+   "dur": 4.241,
+   "text": "Okay. Good. [laughter] Uh so, let me let me just explain. That's beautiful.",
+   "label": "12:36"
+  },
+  {
+   "start": 760.32,
+   "dur": 7.36,
+   "text": "Yeah. Let me explain some stuff about why I like this basing stuff off of these kind of frames. So, first of all,",
+   "label": "12:40"
+  },
+  {
+   "start": 767.68,
+   "dur": 4.24,
+   "text": "as you can kind of see, they expand in depth.",
+   "label": "12:47"
+  },
+  {
+   "start": 771.92,
+   "dur": 4.0,
+   "text": "So, they're a fixed width because that's all the components are that width.",
+   "label": "12:51"
+  },
+  {
+   "start": 775.92,
+   "dur": 7.52,
+   "text": "Um but they're expandable depth. And so the way that I typically use them is I expand them out pretty wide and I mount",
+   "label": "12:55"
+  },
+  {
+   "start": 783.44,
+   "dur": 8.72,
+   "text": "things on both sides. So like uh I I basically if I have something like laptops that I want to mount in here, I",
+   "label": "13:03"
+  },
+  {
+   "start": 792.16,
+   "dur": 7.04,
+   "text": "can just put a a a shelf. There's like shelves that mount in here. So Okay, good. Yeah, I was literally about to ask this. I though I felt really",
+   "label": "13:12"
+  },
+  {
+   "start": 799.2,
+   "dur": 3.68,
+   "text": "stupid asking like how does a laptop attach to this?",
+   "label": "13:19"
+  },
+  {
+   "start": 802.88,
+   "dur": 7.199,
+   "text": "As soon as you pulled that up, I was like did they just float in the [laughter] vanilla? I was like what's happening? Um, little bit of magnets trash.",
+   "label": "13:22"
+  },
+  {
+   "start": 810.079,
+   "dur": 4.721,
+   "text": "That's why you had to open it up and [laughter] just rest it on it.",
+   "label": "13:30"
+  },
+  {
+   "start": 814.8,
+   "dur": 8.24,
+   "text": "Yes. I was like I was like I don't think Casey's right on this one. I don't think he does [laughter] what you want.",
+   "label": "13:34"
+  },
+  {
+   "start": 823.04,
+   "dur": 2.88,
+   "text": "Or you just open them and just clip them on the side like that.",
+   "label": "13:43"
+  },
+  {
+   "start": 825.92,
+   "dur": 8.64,
+   "text": "Dude, this is the biggest like Emperor's new clothes of all time. I'm like, so there you go. That's all you need. You just buy that and then you put the computers in it. [laughter]",
+   "label": "13:45"
+  },
+  {
+   "start": 834.56,
+   "dur": 8.639,
+   "text": "You just put the computers in it. They I literally thought what TJ was like, \"Here's the arms of it.\" And you put it like [laughter]",
+   "label": "13:54"
+  },
+  {
+   "start": 843.199,
+   "dur": 7.681,
+   "text": "Yeah. Yeah. I didn't want I didn't want to say it. I was just like, I don't understand how this is [laughter] supposed to fix any of this problem. That's amazing.",
+   "label": "14:03"
+  },
+  {
+   "start": 850.88,
+   "dur": 7.519,
+   "text": "Okay. This is good. I like this. This is This is So, then Casey, you're saying you put one laptop one way and then the reverse side you put another one or something.",
+   "label": "14:10"
+  },
+  {
+   "start": 858.399,
+   "dur": 6.88,
+   "text": "You're saying you put them like two on a row even sometimes. I mean, if I were if I were, you know, in this situation, I",
+   "label": "14:18"
+  },
+  {
+   "start": 865.279,
+   "dur": 7.36,
+   "text": "would probably do something a little bit more ridiculous. Like, I would probably go ahead and get little triangle like",
+   "label": "14:25"
+  },
+  {
+   "start": 872.639,
+   "dur": 6.32,
+   "text": "pieces like that so that my laptops could slot in next to each other and I could have like a lot of them, right?",
+   "label": "14:32"
+  },
+  {
+   "start": 878.959,
+   "dur": 4.0,
+   "text": "Um, but I mean, that's kind of a separate issue, right?",
+   "label": "14:38"
+  },
+  {
+   "start": 882.959,
+   "dur": 7.68,
+   "text": "No, that's a great issue. Like, I like that. I I would honestly I would love you to send me some pieces and cuz I haven't bought anything yet other than",
+   "label": "14:42"
+  },
+  {
+   "start": 890.639,
+   "dur": 3.281,
+   "text": "the computers. They're all going to arrive here over the next couple weeks. Yeah.",
+   "label": "14:50"
+  },
+  {
+   "start": 893.92,
+   "dur": 6.0,
+   "text": "And I figured like, okay, I need to do a lot of research to figure out like how do you put them together?",
+   "label": "14:53"
+  },
+  {
+   "start": 899.92,
+   "dur": 3.279,
+   "text": "Yeah. Let me just finish why I like these setups, though.",
+   "label": "14:59"
+  },
+  {
+   "start": 903.199,
+   "dur": 8.08,
+   "text": "So, the reason I like these is because they keep while laptops are the hardest problem because you're going to have to like have your own custom mounts for",
+   "label": "15:03"
+  },
+  {
+   "start": 911.279,
+   "dur": 8.56,
+   "text": "them. you're going to, you know, you're going to use like a shelf or something as a base probably, although I don't actually know. There might be creative solutions, like I haven't looked, there",
+   "label": "15:11"
+  },
+  {
+   "start": 919.839,
+   "dur": 7.761,
+   "text": "might be some fairly creative solutions for rack mounting laptops that are interesting that you might want to look at as well. But the reason I like these",
+   "label": "15:19"
+  },
+  {
+   "start": 927.6,
+   "dur": 8.56,
+   "text": "is because everything else slots very cleanly into them. So, for example, if you want to buy a network attached power",
+   "label": "15:27"
+  },
+  {
+   "start": 936.16,
+   "dur": 8.96,
+   "text": "strip that has like uh you know an Ethernet in that allows you to control which sockets are on and off and when, which is a common thing you would want in this configuration. That just mounts",
+   "label": "15:36"
+  },
+  {
+   "start": 945.12,
+   "dur": 7.44,
+   "text": "right in here. You can mount things on both sides. So, you mount that on one side, you can mount the nick on the other side, so your network uh interface",
+   "label": "15:45"
+  },
+  {
+   "start": 952.56,
+   "dur": 10.48,
+   "text": "goes on the other side. That's all clean. The wiring will be clean. It's not just hanging around on a freaking shelf falling off when someone drips over the cord or whatever else. Right.",
+   "label": "15:52"
+  },
+  {
+   "start": 963.04,
+   "dur": 8.08,
+   "text": "So, I'm going to have to buy I'm going to have to I assume there's like switches and stuff I'll have to buy that are that are more mountable. I'm not sure if this thing's mountable or not.",
+   "label": "16:03"
+  },
+  {
+   "start": 971.12,
+   "dur": 1.68,
+   "text": "This is just one of the many I was looking at.",
+   "label": "16:11"
+  },
+  {
+   "start": 972.8,
+   "dur": 7.839,
+   "text": "Almost every switch in including the ridiculously crappy like ones that you buy that are like a tiny little T-link",
+   "label": "16:12"
+  },
+  {
+   "start": 980.639,
+   "dur": 6.801,
+   "text": "typically still have mounting brackets on the side. So, it's like it's kind of impossible to find something that won't mount in a rack in that sense. But,",
+   "label": "16:20"
+  },
+  {
+   "start": 987.44,
+   "dur": 7.199,
+   "text": "yeah, because in this case, I would buy something more industrial strength because you're going to want a lot of freaking ports, right? This is true.",
+   "label": "16:27"
+  },
+  {
+   "start": 994.639,
+   "dur": 5.841,
+   "text": "Like, you're not going to want like, oh, I had the eight port, you know, $90 thing.",
+   "label": "16:34"
+  },
+  {
+   "start": 1000.48,
+   "dur": 6.799,
+   "text": "You're literally going to buy an eight port $90. Literally an eight port [laughter] $90 thing.",
+   "label": "16:40"
+  },
+  {
+   "start": 1007.279,
+   "dur": 3.041,
+   "text": "Yeah, you wouldn't want to buy that.",
+   "label": "16:47"
+  },
+  {
+   "start": 1010.32,
+   "dur": 8.72,
+   "text": "Yeah, don't buy that. uh buy something with like, you know, uh 24 ports like some because you're going to have a lot of computers in this thing, right? Like",
+   "label": "16:50"
+  },
+  {
+   "start": 1019.04,
+   "dur": 7.44,
+   "text": "you're going to be stacking up a ton of laptops eventually. Yes. Yes. I'd like to get up to like maybe 10 20 of them at some point, but I first I mean once I get to",
+   "label": "16:59"
+  },
+  {
+   "start": 1026.48,
+   "dur": 8.719,
+   "text": "20, I assume I have to start thinking about AC. I do have like a little little mini split up there, but you know, there there does come a point where I have to think about other things other than just",
+   "label": "17:06"
+  },
+  {
+   "start": 1035.199,
+   "dur": 2.72,
+   "text": "laptop sitting. So, I didn't want to get to that difficulty yet.",
+   "label": "17:15"
+  },
+  {
+   "start": 1037.919,
+   "dur": 8.561,
+   "text": "Yeah. I mean sort of but like a fan is probably se I mean laptops are you know their TDP is is so tiny like it depends",
+   "label": "17:17"
+  },
+  {
+   "start": 1046.48,
+   "dur": 7.6,
+   "text": "what I suppose once you're once you're sticking like we've got the Alienware you know 19 incher or whatever I don't",
+   "label": "17:26"
+  },
+  {
+   "start": 1054.08,
+   "dur": 7.68,
+   "text": "like the Alienware 24in laptop or whatever ridiculous thing they're selling as a laptop if you're sticking that in there then sure that thing will",
+   "label": "17:34"
+  },
+  {
+   "start": 1061.76,
+   "dur": 7.52,
+   "text": "overheat everyone else it'll it'll heat the whole I used a Razer gaming laptop as my first Linux laptop I 45 minutes of battery. I",
+   "label": "17:41"
+  },
+  {
+   "start": 1069.28,
+   "dur": 4.08,
+   "text": "couldn't take it to a meeting without it dying. And so like I I've been there.",
+   "label": "17:49"
+  },
+  {
+   "start": 1073.36,
+   "dur": 8.16,
+   "text": "So yeah. So I mean yes, you will have to think about that I suppose. And I'm not sure I don't have a great ideas for that. Although you you know again the",
+   "label": "17:53"
+  },
+  {
+   "start": 1081.52,
+   "dur": 8.0,
+   "text": "nice part about racks is you can mount things in them. You can even mount custom things in them, right? Because the screw holes make it pretty easy to design something that just goes in there. Yeah.",
+   "label": "18:01"
+  },
+  {
+   "start": 1089.52,
+   "dur": 7.36,
+   "text": "Or to buy some off-the-shelf mount mounting bracket that you then attach your custom crap to. Uh, so you can buy",
+   "label": "18:09"
+  },
+  {
+   "start": 1096.88,
+   "dur": 11.919,
+   "text": "in your case, you'd probably want um a pretty tall one like because you're gonna be trying to fit like a lot of capacity in there. I always pick the height based on the installation space.",
+   "label": "18:16"
+  },
+  {
+   "start": 1108.799,
+   "dur": 7.441,
+   "text": "Like it's Oh, no. That must be how much it can hold. 1300 lb. I'm like, there's no way that [laughter] 1300 lb.",
+   "label": "18:28"
+  },
+  {
+   "start": 1116.24,
+   "dur": 6.16,
+   "text": "They are pretty sturdy though. They are It looks sturdy, but I assume it can't be,300 lb, right?",
+   "label": "18:36"
+  },
+  {
+   "start": 1122.4,
+   "dur": 8.56,
+   "text": "So, I have these I'm getting it in my show. I have these all over the place. Like I've got one that mounts the three machines uh that are like the one streaming machine I'm",
+   "label": "18:42"
+  },
+  {
+   "start": 1130.96,
+   "dur": 7.12,
+   "text": "using here. Uh and the two machines that I work on up up here and it's got the power for that mounted in there. Um I've",
+   "label": "18:50"
+  },
+  {
+   "start": 1138.08,
+   "dur": 4.16,
+   "text": "got another one for like the thing that does all of the like server stuff here.",
+   "label": "18:58"
+  },
+  {
+   "start": 1142.24,
+   "dur": 8.799,
+   "text": "I've got another one downstairs that's for my work computers and I got another one in the basement for like music equipment. And so I use these for everything basically.",
+   "label": "19:02"
+  },
+  {
+   "start": 1151.039,
+   "dur": 9.601,
+   "text": "Okay. How much is a shelf? If you scroll down, is there like a Yeah. How do I is So, this must be the shelf that goes with it.",
+   "label": "19:11"
+  },
+  {
+   "start": 1160.64,
+   "dur": 6.399,
+   "text": "Look, do you want to compute or not? Trash. [laughter] Okay. Trash. Trash. Dude, trash. Turn around, bro.",
+   "label": "19:20"
+  },
+  {
+   "start": 1167.039,
+   "dur": 4.721,
+   "text": "Go back. Go back. Go back to that Pokemon shelf you had before. That was That's more my style.",
+   "label": "19:27"
+  },
+  {
+   "start": 1171.76,
+   "dur": 7.253,
+   "text": "All [laughter] right. Yeah. This right here. By the way, you're telling me that the shelf is just as expensive as my neck?",
+   "label": "19:31"
+  },
+  {
+   "start": 1179.013,
+   "dur": 0.666,
+   "text": "[laughter]",
+   "label": "19:39"
+  },
+  {
+   "start": 1179.679,
+   "dur": 2.801,
+   "text": "Yeah, because it's actually made of metal. Okay.",
+   "label": "19:39"
+  },
+  {
+   "start": 1182.48,
+   "dur": 6.559,
+   "text": "As opposed to the Nick, which is like one little chip inside a giant box of nothing, right? [laughter] Okay, fair.",
+   "label": "19:42"
+  },
+  {
+   "start": 1189.039,
+   "dur": 6.481,
+   "text": "But yeah, so that's that's what I would do just because like I I was sick of I've done it. I should mention I've done",
+   "label": "19:49"
+  },
+  {
+   "start": 1195.52,
+   "dur": 8.399,
+   "text": "it both ways. So I in the past when I was like um so so there's maybe we",
+   "label": "19:55"
+  },
+  {
+   "start": 1203.919,
+   "dur": 7.76,
+   "text": "should say there's like minmaxing and maxm maxing or whatever [laughter] right in the past I did do a minmaxing kind of",
+   "label": "20:03"
+  },
+  {
+   "start": 1211.679,
+   "dur": 7.36,
+   "text": "thing. Uh and when I did that I did something completely different. I bought",
+   "label": "20:11"
+  },
+  {
+   "start": 1219.039,
+   "dur": 7.601,
+   "text": "an IKEA. There was like a thing you could buy from IKEA that was like an organizer drawer thing you could buy",
+   "label": "20:19"
+  },
+  {
+   "start": 1226.64,
+   "dur": 7.84,
+   "text": "that was this little like it was like a red cabinet. And it just so happened that the width of this cabinet was very",
+   "label": "20:26"
+  },
+  {
+   "start": 1234.48,
+   "dur": 10.319,
+   "text": "close to like the width of a motherboard at that time. [laughter] And I used like little um acrylic sheets and I just put",
+   "label": "20:34"
+  },
+  {
+   "start": 1244.799,
+   "dur": 6.481,
+   "text": "motherboards on the sheets. No cases, no fans, nothing. Just motherboards on the",
+   "label": "20:44"
+  },
+  {
+   "start": 1251.28,
+   "dur": 6.8,
+   "text": "sheet with the CPU cooler on it. And the and the power supply on the back of the",
+   "label": "20:51"
+  },
+  {
+   "start": 1258.08,
+   "dur": 7.2,
+   "text": "acrylic sheet. And uh the whole thing, the acrylic sheet, I on top of it, I put one of those like uh rubber drawer mats",
+   "label": "20:58"
+  },
+  {
+   "start": 1265.28,
+   "dur": 3.84,
+   "text": "that I cut to size that you put inside like the utensil drawer. Mhm.",
+   "label": "21:05"
+  },
+  {
+   "start": 1269.12,
+   "dur": 12.559,
+   "text": "And I just slotted five of those into it and plugged them into a power strip, right? And that was my like cheapest farm build ever. And it was dirt cheap.",
+   "label": "21:09"
+  },
+  {
+   "start": 1281.679,
+   "dur": 10.0,
+   "text": "And I use that for like doing rendering distribution workloads. And so I've done that and it's like I mean I've seen",
+   "label": "21:21"
+  },
+  {
+   "start": 1291.679,
+   "dur": 7.201,
+   "text": "DHH's car garage photos. I'm like no send me the money. [laughter]",
+   "label": "21:31"
+  },
+  {
+   "start": 1298.88,
+   "dur": 7.44,
+   "text": "Okay. Send me the money, dude. Like I'm buying some real equipment. I'm not freaking cutting acrylic plates and",
+   "label": "21:38"
+  },
+  {
+   "start": 1306.32,
+   "dur": 7.28,
+   "text": "shoving them into an IKEA shelf. Like I'm going to do this for real. You can afford it. That's what I would say. Uh,",
+   "label": "21:46"
+  },
+  {
+   "start": 1313.6,
+   "dur": 7.84,
+   "text": "by the way, I did throw this in there for you. I currently sit on a 2x4s and plywood and I just put a big mat on a",
+   "label": "21:53"
+  },
+  {
+   "start": 1321.44,
+   "dur": 4.719,
+   "text": "big mouse mouse pad on top of it. So, I'm used to kind of the roughnet lifestyle.",
+   "label": "22:01"
+  },
+  {
+   "start": 1326.159,
+   "dur": 5.201,
+   "text": "Yeah. And I think it's time. I mean, this is this is corpo prime corpo here.",
+   "label": "22:06"
+  },
+  {
+   "start": 1331.36,
+   "dur": 9.04,
+   "text": "Okay. Michael Dell contributed to this crap, right? [laughter] Like, we're going corpo. This is as corpo as it gets. So make them pay for a",
+   "label": "22:11"
+  },
+  {
+   "start": 1340.4,
+   "dur": 8.96,
+   "text": "freaking actual rack mount and an actual nick and an actual power supply. It will the quality of life is significantly better. It will be nice and organized",
+   "label": "22:20"
+  },
+  {
+   "start": 1349.36,
+   "dur": 2.96,
+   "text": "and clean and it will wheel around and everyone will be happy.",
+   "label": "22:29"
+  },
+  {
+   "start": 1352.32,
+   "dur": 7.52,
+   "text": "All right. Well, quick question on the power supply. I just randomly searched for like hey what's a good power I don't even know why like oh",
+   "label": "22:32"
+  },
+  {
+   "start": 1359.84,
+   "dur": 7.6,
+   "text": "how much power supply one should get. I know that you should have some level of battery backup because you want to be able to operate for five minutes where you can like shut everything down in",
+   "label": "22:39"
+  },
+  {
+   "start": 1367.44,
+   "dur": 9.84,
+   "text": "case you miss like if power is off like you lose power or whatever you can shut things down and make sure everything but why would we care about this in this case cuz this is a testing lab right?",
+   "label": "22:47"
+  },
+  {
+   "start": 1377.28,
+   "dur": 6.399,
+   "text": "It is a testing lab but I mean I I live in South Dakota sometimes power goes out. I do have a Generrack attached to this place but it will go out for like",
+   "label": "22:57"
+  },
+  {
+   "start": 1383.679,
+   "dur": 7.601,
+   "text": "30 seconds. I mean, I wouldn't care even slightly about battery backup in a testing lab because it's like look,",
+   "label": "23:03"
+  },
+  {
+   "start": 1391.28,
+   "dur": 7.2,
+   "text": "turning off all the power randomly is part of my testing, right? I'd just be like, the hell with it. Like that's fine. But",
+   "label": "23:11"
+  },
+  {
+   "start": 1398.48,
+   "dur": 6.8,
+   "text": "yeah, like so I would think of uninterruptible power as more of a like we're doing compute or something, right?",
+   "label": "23:18"
+  },
+  {
+   "start": 1405.28,
+   "dur": 9.519,
+   "text": "But I mean this is up to you, right? But I wouldn't even bother. I just be like, \"Yep, if it all goes down, that was a test of what happens when we need to bring machines back up from a cold stop.\" Okay.",
+   "label": "23:25"
+  },
+  {
+   "start": 1414.799,
+   "dur": 4.0,
+   "text": "They're also laptops, so they have batteries already. Yep. So they're not just going to shut off.",
+   "label": "23:34"
+  },
+  {
+   "start": 1418.799,
+   "dur": 6.801,
+   "text": "I was also going to get some Shelly plugs for this as well, so I could from like tail scale, connect to them, and like just power",
+   "label": "23:38"
+  },
+  {
+   "start": 1425.6,
+   "dur": 4.72,
+   "text": "them down, power my plugins down, so I can actually like turn things off programmatically.",
+   "label": "23:45"
+  },
+  {
+   "start": 1430.32,
+   "dur": 6.8,
+   "text": "Well, that's what I was talking about with the power supply. You just get a a managed power supply that mounts into the rack. Okay.",
+   "label": "23:50"
+  },
+  {
+   "start": 1437.12,
+   "dur": 4.08,
+   "text": "Yeah, they make these for the rack. And this this is for this exact purpose.",
+   "label": "23:57"
+  },
+  {
+   "start": 1441.2,
+   "dur": 7.76,
+   "text": "And they actually make these so I don't have to buy Shelly. I could actually buy like a strip that's all controllable with one Ethernet plug. It's basically a",
+   "label": "24:01"
+  },
+  {
+   "start": 1448.96,
+   "dur": 5.44,
+   "text": "manage switch. You log into it and you say shut down this computer recycle like cycle power and one. Right.",
+   "label": "24:08"
+  },
+  {
+   "start": 1454.4,
+   "dur": 8.399,
+   "text": "All right. I got to I got to go back and I dude I got to hit the drawing board again because this [laughter] cuz again like I I have so little idea in this area. I just started like looking up",
+   "label": "24:14"
+  },
+  {
+   "start": 1462.799,
+   "dur": 8.0,
+   "text": "like, hey, I need to just like buy stuff, right? Like I have no idea that any of this stuff exists. I've never built a home lab, let alone a automation",
+   "label": "24:22"
+  },
+  {
+   "start": 1470.799,
+   "dur": 9.76,
+   "text": "lab, which is like a fundamental difference between a home lab and because everything I look up is always like home. Everything you read talks about RAID for like 80% of it.",
+   "label": "24:30"
+  },
+  {
+   "start": 1480.559,
+   "dur": 4.801,
+   "text": "Why is anyone talking about Raid ever? Like Raid Raid is a software thing.",
+   "label": "24:40"
+  },
+  {
+   "start": 1485.36,
+   "dur": 10.16,
+   "text": "Uh no, Casey, RAID is the first mistake people make in their home lab adventure because they [laughter] think Raid is uh backup, but RAID is not backup. Okay?",
+   "label": "24:45"
+  },
+  {
+   "start": 1495.52,
+   "dur": 4.08,
+   "text": "Because guess what's going to happen, tough guy? You're going to have your two hard drives go down at the same time.",
+   "label": "24:55"
+  },
+  {
+   "start": 1499.6,
+   "dur": 7.92,
+   "text": "And guess what? Raid doesn't store it back up. Or you're going to have a rogue process that deletes something and Raid with terrifying efficiency as the YouTube video said this morning. We'll",
+   "label": "24:59"
+  },
+  {
+   "start": 1507.52,
+   "dur": 4.237,
+   "text": "save that deletion to both of it. You need the 321 principle. All right.",
+   "label": "25:07"
+  },
+  {
+   "start": 1511.757,
+   "dur": 0.883,
+   "text": "[laughter]",
+   "label": "25:11"
+  },
+  {
+   "start": 1512.64,
+   "dur": 7.36,
+   "text": "Yes. I mean, I don't disagree with the 321 principle obviously, but again, not relevant to you. This is testing. Yeah.",
+   "label": "25:12"
+  },
+  {
+   "start": 1520.0,
+   "dur": 6.88,
+   "text": "Um, you're going to be destroying and reinstalling these machines so often cuz that's the whole point, right? It's like we have to blow them away. we have to",
+   "label": "25:20"
+  },
+  {
+   "start": 1526.88,
+   "dur": 5.44,
+   "text": "like, you know, mess with the BIOS. We got to change firmware version, like all of that crap.",
+   "label": "25:26"
+  },
+  {
+   "start": 1532.32,
+   "dur": 6.947,
+   "text": "Um, yep. So, I would say like, yeah, the the only other thing that I'm",
+   "label": "25:32"
+  },
+  {
+   "start": 1539.267,
+   "dur": 0.973,
+   "text": "[sighs]",
+   "label": "25:39"
+  },
+  {
+   "start": 1540.24,
+   "dur": 8.319,
+   "text": "So, the thing that is a little bit confusing to me here is again the the sorts of stuff that I'm used to doing just doesn't apply with laptops. So the",
+   "label": "25:40"
+  },
+  {
+   "start": 1548.559,
+   "dur": 8.641,
+   "text": "way you would normally do stuff is you would have like the outputs like the HDMI plugs would go into uh a box so that you could like basically capture",
+   "label": "25:48"
+  },
+  {
+   "start": 1557.2,
+   "dur": 8.479,
+   "text": "the HDMI from the things that were in the rack and you could I'm buying PVMs but I don't know if those are the best ones but that's what research says is really good.",
+   "label": "25:57"
+  },
+  {
+   "start": 1565.679,
+   "dur": 8.88,
+   "text": "What I was saying is like but with laptops it's like uh the problem is the most of the testing like you almost want like a little robot arm. You know what I",
+   "label": "26:05"
+  },
+  {
+   "start": 1574.559,
+   "dur": 7.041,
+   "text": "mean? Like most of the testing, like what you're supposed to be testing is not what",
+   "label": "26:14"
+  },
+  {
+   "start": 1581.6,
+   "dur": 6.559,
+   "text": "sort of [sighs] data center stuff is made for. It's not made for testing. It's made for",
+   "label": "26:21"
+  },
+  {
+   "start": 1588.159,
+   "dur": 5.681,
+   "text": "headless, you know, uh, operation of machines that are supposed to stay up.",
+   "label": "26:28"
+  },
+  {
+   "start": 1593.84,
+   "dur": 8.64,
+   "text": "And so I I'm kind of out of my element here. I don't know like what you do like because when you're testing laptop stuff, you want to know like what happens when I push this key on the",
+   "label": "26:33"
+  },
+  {
+   "start": 1602.48,
+   "dur": 9.6,
+   "text": "laptop [laughter] or crap like that, right? And it's kind of top row of mystery function keys that have never worked universally on Linux until just this like last year. Exactly.",
+   "label": "26:42"
+  },
+  {
+   "start": 1612.08,
+   "dur": 1.44,
+   "text": "True. Those are very important.",
+   "label": "26:52"
+  },
+  {
+   "start": 1613.52,
+   "dur": 8.08,
+   "text": "Exactly. It's like, oh, I'm trying to figure out if Omari properly, you know, if the volume goes up when I hit that, you know, or turn this knob right on the",
+   "label": "26:53"
+  },
+  {
+   "start": 1621.6,
+   "dur": 7.92,
+   "text": "like if it's if it's got a little like u volume knob or something, right? and all of that kind of crap is I don't know like that's that's something I've never",
+   "label": "27:01"
+  },
+  {
+   "start": 1629.52,
+   "dur": 6.639,
+   "text": "had to deal with before but it sounds tricky because it's like unless you're spending your time walking around doing it.",
+   "label": "27:09"
+  },
+  {
+   "start": 1636.159,
+   "dur": 7.921,
+   "text": "This robot optimus robot arm optimus. This is Optimus. It's time for Optimus. Grock Groimus.",
+   "label": "27:16"
+  },
+  {
+   "start": 1644.08,
+   "dur": 8.479,
+   "text": "Elon Musk [laughter] this. You got to put it on a Grocket and send it right here. Prime. So it it is possible to get",
+   "label": "27:24"
+  },
+  {
+   "start": 1652.559,
+   "dur": 11.681,
+   "text": "a bunch of little selenoids and I do have a 3D printer so I could like 3D print like a keyboard that rests on top that the selenoids legitimately like type on. Like that is not an impossible.",
+   "label": "27:32"
+  },
+  {
+   "start": 1664.24,
+   "dur": 8.4,
+   "text": "Yeah, it's like a super cool kind of like hey we we really want to use the thing cuz you are right on the P like the KVM side. KVM does act as an",
+   "label": "27:44"
+  },
+  {
+   "start": 1672.64,
+   "dur": 9.12,
+   "text": "external uh monitor as an external uh keyboard like but there's a whole slew of testing that exists like the laptop",
+   "label": "27:52"
+  },
+  {
+   "start": 1681.76,
+   "dur": 8.399,
+   "text": "itself like there's buttons most laptops that I've seen for example they have buttons that are like do I want to enable the",
+   "label": "28:01"
+  },
+  {
+   "start": 1690.159,
+   "dur": 8.321,
+   "text": "external display do I want the uh is the camera on or off like there's a thing for like all these things and I'm just",
+   "label": "28:10"
+  },
+  {
+   "start": 1698.48,
+   "dur": 8.16,
+   "text": "like I don't know how serious uh you are here about like we're trying to make Omari good uh like an actual practical",
+   "label": "28:18"
+  },
+  {
+   "start": 1706.64,
+   "dur": 7.279,
+   "text": "experience on a laptop but all of when I'm thinking about if I had to do that and it was like a real job like I'm like someone tked me with like you really",
+   "label": "28:26"
+  },
+  {
+   "start": 1713.919,
+   "dur": 6.961,
+   "text": "have to make these things work. We want automated testing for is the laptop experience good? Then it's like, yeah, I",
+   "label": "28:33"
+  },
+  {
+   "start": 1720.88,
+   "dur": 8.399,
+   "text": "want a thing that opens the lid and counts how long it takes before I can touch a button, right? Like that's like",
+   "label": "28:40"
+  },
+  {
+   "start": 1729.279,
+   "dur": 8.081,
+   "text": "all of those things are like the things I would want to be test. And I'm just like I have no idea how you do that without like you said little like little",
+   "label": "28:49"
+  },
+  {
+   "start": 1737.36,
+   "dur": 4.319,
+   "text": "like building actual robots all over the place. Yeah. I don't know what does Wickle do.",
+   "label": "28:57"
+  },
+  {
+   "start": 1741.679,
+   "dur": 7.6,
+   "text": "I mean, well, they certainly don't test how long it takes to open a laptop and have a screenshot. [laughter] I'll tell you that. But I'm just curious what what the Wicklabs uh do for stuff like that.",
+   "label": "29:01"
+  },
+  {
+   "start": 1749.279,
+   "dur": 6.241,
+   "text": "Or I don't know what Mac does. I guess they're it's easier for them because they only ship one thing. Yeah. Um they own the whole stack. Yeah.",
+   "label": "29:09"
+  },
+  {
+   "start": 1755.52,
+   "dur": 5.36,
+   "text": "Um so yeah, I mean these are this is all really good feedback because I actually wasn't really sure the direction to go. Me neither.",
+   "label": "29:15"
+  },
+  {
+   "start": 1760.88,
+   "dur": 7.279,
+   "text": "Other than like the simplest possible thing. This does give me more of an idea that I I want to pursue because I do think it is like I do think there is at",
+   "label": "29:20"
+  },
+  {
+   "start": 1768.159,
+   "dur": 7.681,
+   "text": "least some level of value of having a a a physical thing that interacts with the computer and that's it in my head it's",
+   "label": "29:28"
+  },
+  {
+   "start": 1775.84,
+   "dur": 8.88,
+   "text": "not a hard problem but every single time I start doing these things it's like oh but to power you know 46 selenoids you",
+   "label": "29:35"
+  },
+  {
+   "start": 1784.72,
+   "dur": 9.36,
+   "text": "can't use a Raspberry Pi you have to like all of a sudden understand how power works and I'm like bro I don't know the Greens theorem I don't know none of this stuff I can't help you with any of this and then I just shut down.",
+   "label": "29:44"
+  },
+  {
+   "start": 1794.08,
+   "dur": 8.719,
+   "text": "And so that's where I feel like I'm going to get I'm going to get uh find the biggest hurdles. Personally, I mean, what what we need to do is we",
+   "label": "29:54"
+  },
+  {
+   "start": 1802.799,
+   "dur": 7.841,
+   "text": "need to find like one of those uh YouTubers who is like into like do",
+   "label": "30:02"
+  },
+  {
+   "start": 1810.64,
+   "dur": 6.56,
+   "text": "robotics and we need to be like, \"Look, bro, here's what we need. We're going to build a rack that's got like the various",
+   "label": "30:10"
+  },
+  {
+   "start": 1817.2,
+   "dur": 7.12,
+   "text": "stuff on it and a couple shelves. And what we need is a robot that bolts onto",
+   "label": "30:17"
+  },
+  {
+   "start": 1824.32,
+   "dur": 8.8,
+   "text": "the rack that's like one of those like pick and pack arm style things like from when they when they're like the hot dogs come down the belt and the pick and pack",
+   "label": "30:24"
+  },
+  {
+   "start": 1833.12,
+   "dur": 8.24,
+   "text": "identifies goes and like grabs them and puts them in the thing, right? Uh we like we need an arm that's what it's going to do is it's going to go into",
+   "label": "30:33"
+  },
+  {
+   "start": 1841.36,
+   "dur": 8.64,
+   "text": "like what is effectively like a a record like a case for for uh albums that's slotted with tons of laptops.",
+   "label": "30:41"
+  },
+  {
+   "start": 1850.0,
+   "dur": 11.44,
+   "text": "It's going to grab one of the laptops, bring it over, put it on the shelf, and then it's going to start like a testing sequence where it like opens it up, right? Mhm.",
+   "label": "30:50"
+  },
+  {
+   "start": 1861.44,
+   "dur": 6.0,
+   "text": "Closes it. Opens it up. Closes it. Opens it. Touches the keys. [laughter] Mhm.",
+   "label": "31:01"
+  },
+  {
+   "start": 1867.44,
+   "dur": 4.08,
+   "text": "Casey. Casey, you're trying to send me on a like a 2-year long adventure right here.",
+   "label": "31:07"
+  },
+  {
+   "start": 1871.52,
+   "dur": 3.84,
+   "text": "Hey man, this is content. You like the [laughter] robot arms.",
+   "label": "31:11"
+  },
+  {
+   "start": 1875.36,
+   "dur": 5.52,
+   "text": "Do you know how many clips how many views your clips of the robot arm like accidentally punching you in the crotch?",
+   "label": "31:15"
+  },
+  {
+   "start": 1880.88,
+   "dur": 3.44,
+   "text": "Like those things. That's like 3 million right there.",
+   "label": "31:20"
+  },
+  {
+   "start": 1884.32,
+   "dur": 8.651,
+   "text": "Michael Reeves to come on and it would just be a taser. [laughter] Like I would just be like, \"Hey, come help me build this.\" He's like, \"Sure. Okay. Are you going to touch that?\" out of my shirt. Ah, [screaming] what happened?",
+   "label": "31:24"
+  },
+  {
+   "start": 1892.971,
+   "dur": 1.029,
+   "text": "[laughter]",
+   "label": "31:32"
+  },
+  {
+   "start": 1894.0,
+   "dur": 7.44,
+   "text": "So, I don't know. So, uh, but but yeah, realistically, I guess all I would say is if you do go that route, that just sounds freaking hard. If instead you",
+   "label": "31:34"
+  },
+  {
+   "start": 1901.44,
+   "dur": 8.8,
+   "text": "went the route of, uh, the like the very easiest Omari testing route is the like we just basically built similar to",
+   "label": "31:41"
+  },
+  {
+   "start": 1910.24,
+   "dur": 7.12,
+   "text": "laptop configs in 2U cases and slapped a crap ton of them into a rack and we just",
+   "label": "31:50"
+  },
+  {
+   "start": 1917.36,
+   "dur": 11.12,
+   "text": "run them that way. That's obviously like by far the easiest thing because none of these problems come up. And then it's just this giant rack standardized exactly how you normally would do it.",
+   "label": "31:57"
+  },
+  {
+   "start": 1928.48,
+   "dur": 8.24,
+   "text": "Everything works including KVM. Like everything is just how you want it. But I just do worry that that's not what the job was.",
+   "label": "32:08"
+  },
+  {
+   "start": 1936.72,
+   "dur": 7.679,
+   "text": "So So there's some good things here that I I'm going to think about. And one of them is that we do we do live in a really fun world in the sense that we also have",
+   "label": "32:16"
+  },
+  {
+   "start": 1944.399,
+   "dur": 2.0,
+   "text": "Where have you been for the past four years?",
+   "label": "32:24"
+  },
+  {
+   "start": 1946.399,
+   "dur": 8.16,
+   "text": "No, no. What I mean by that is that we have things like Jev. If you've never played with Jev, okay, it's a it's a it's not an LLM. It's a decision model. So, you can just send it",
+   "label": "32:26"
+  },
+  {
+   "start": 1954.559,
+   "dur": 8.96,
+   "text": "an image and it can be like laptops, right? Like you could actually just have something that slow like opens and pushes and it's going to be all done by a decision model that's small and fast.",
+   "label": "32:34"
+  },
+  {
+   "start": 1963.519,
+   "dur": 2.241,
+   "text": "And there's like a lot of fun things you could do.",
+   "label": "32:43"
+  },
+  {
+   "start": 1965.76,
+   "dur": 5.759,
+   "text": "It's like is this is this pointed at the Y key? Yes or no? Yeah. And be like, yes. Right.",
+   "label": "32:45"
+  },
+  {
+   "start": 1971.519,
+   "dur": 3.681,
+   "text": "And so that's that's I mean that was traditionally a super hard problem.",
+   "label": "32:51"
+  },
+  {
+   "start": 1975.2,
+   "dur": 8.079,
+   "text": "Yes. in the sense that you had to like really think about it. Now you're just like here's an image. Is this there? And it's like yes it is or no it's not. And so like that's crazy. And so there is",
+   "label": "32:55"
+  },
+  {
+   "start": 1983.279,
+   "dur": 4.4,
+   "text": "something pretty fun about that whole like that's what I meant by we're in a really fun world.",
+   "label": "33:03"
+  },
+  {
+   "start": 1987.679,
+   "dur": 2.561,
+   "text": "Hard problems are dramatically easier than they were.",
+   "label": "33:07"
+  },
+  {
+   "start": 1990.24,
+   "dur": 4.257,
+   "text": "The building the robot part is the hard part. That's still universally hard.",
+   "label": "33:10"
+  },
+  {
+   "start": 1994.497,
+   "dur": 0.943,
+   "text": "[laughter]",
+   "label": "33:14"
+  },
+  {
+   "start": 1995.44,
+   "dur": 6.32,
+   "text": "Because Elon Musk won't give us an optimist. Like that's the problem. He needs to come on the show. There we go.",
+   "label": "33:15"
+  },
+  {
+   "start": 2001.76,
+   "dur": 7.68,
+   "text": "And get us a robot. If I had Where is our robot? They walk around and pour drinks at a party or whatever that I've",
+   "label": "33:21"
+  },
+  {
+   "start": 2009.44,
+   "dur": 8.479,
+   "text": "seen. But where is the robot that will open Prime's laptop and and or close it for him? I've seen it fold close. It could open. It could fold a laptop.",
+   "label": "33:29"
+  },
+  {
+   "start": 2017.919,
+   "dur": 2.961,
+   "text": "Can get it. It's DHH. DHH can get one. There you go.",
+   "label": "33:37"
+  },
+  {
+   "start": 2020.88,
+   "dur": 4.399,
+   "text": "Yeah, true. That's actually a really good point. There you go. I'll stick DHH on it.",
+   "label": "33:40"
+  },
+  {
+   "start": 2025.279,
+   "dur": 3.279,
+   "text": "You have a whole different ballgame in your world. You got DH behind you.",
+   "label": "33:45"
+  },
+  {
+   "start": 2028.558,
+   "dur": 0.241,
+   "text": "[laughter]",
+   "label": "33:48"
+  },
+  {
+   "start": 2028.799,
+   "dur": 2.72,
+   "text": "True. I need a robot.",
+   "label": "33:48"
+  },
+  {
+   "start": 2031.519,
+   "dur": 3.601,
+   "text": "If I walk into my streaming room and every [laughter] day it's just standing there. It freaked me out.",
+   "label": "33:51"
+  },
+  {
+   "start": 2035.12,
+   "dur": 7.2,
+   "text": "I like I like to imagine the call prime where you're like, \"Cool. So DJ, you know how you're like, can you test some low-end laptops? Like make sure's",
+   "label": "33:55"
+  },
+  {
+   "start": 2042.32,
+   "dur": 12.48,
+   "text": "upgrading well and running well on all them.\" So like I'm on that. But just like quick side note, I did spend $3 million on a [laughter] robot.",
+   "label": "34:02"
+  },
+  {
+   "start": 2054.8,
+   "dur": 3.44,
+   "text": "I Someone has to open the laptop, [laughter] bro.",
+   "label": "34:14"
+  },
+  {
+   "start": 2058.24,
+   "dur": 2.72,
+   "text": "Yeah. Yeah. Yeah. an intractable problem.",
+   "label": "34:18"
+  },
+  {
+   "start": 2060.96,
+   "dur": 2.879,
+   "text": "After n number of years years, it will pay itself off. It's all good.",
+   "label": "34:20"
+  },
+  {
+   "start": 2063.839,
+   "dur": 8.721,
+   "text": "Yeah. Yeah. [laughter] Yeah. And then he's like, \"Why don't you just use child labor for that? I don't understand.\" [laughter]",
+   "label": "34:23"
+  },
+  {
+   "start": 2072.56,
+   "dur": 8.16,
+   "text": "Well, I have a question. Can you not like drive a can you not drive a lot of these through just like APIs that you could just expose behind the scenes like",
+   "label": "34:32"
+  },
+  {
+   "start": 2080.72,
+   "dur": 7.04,
+   "text": "suspend like the OS and bring it back up? So with something like Q Kimu QMU, you can do some of these things, but",
+   "label": "34:40"
+  },
+  {
+   "start": 2087.76,
+   "dur": 8.72,
+   "text": "it's not it's not the same as a laptop, right? Like a laptop like you need that physical power switch off business. I",
+   "label": "34:47"
+  },
+  {
+   "start": 2096.48,
+   "dur": 5.04,
+   "text": "want to be able to actually do it because they they do produce different results. Like one is a pure software.",
+   "label": "34:56"
+  },
+  {
+   "start": 2101.52,
+   "dur": 8.079,
+   "text": "Hey, it communicated and yes, your pure software does like respond correctly, which is a good thing, but it's just different than how laptops like here, good example, trash, you work at a place",
+   "label": "35:01"
+  },
+  {
+   "start": 2109.599,
+   "dur": 7.681,
+   "text": "called Netflix. Um, I was tasked with this uh thing called Always Ready where TVs they started starting up in the middle of the night so you could",
+   "label": "35:09"
+  },
+  {
+   "start": 2117.28,
+   "dur": 7.68,
+   "text": "download like new JavaScript and so we were one of the first people to jump on this. I'm sorry I see Casey's just taking off his glasses like you son of a You were part of this. So I",
+   "label": "35:17"
+  },
+  {
+   "start": 2124.96,
+   "dur": 6.32,
+   "text": "one of my first tasks was to actually program what happens when things wake up in the middle of night. What like what do we go and cash?",
+   "label": "35:24"
+  },
+  {
+   "start": 2131.28,
+   "dur": 9.68,
+   "text": "And so I said okay well we need to know what resources are available. So they said okay what will happen is that it will wake up and it will let you know um",
+   "label": "35:31"
+  },
+  {
+   "start": 2140.96,
+   "dur": 7.68,
+   "text": "that like there's networking there's CPU there's memory and everything and everything will work well everybody agreed that things will wake up but",
+   "label": "35:40"
+  },
+  {
+   "start": 2148.64,
+   "dur": 7.12,
+   "text": "Philips woke everything up with everything saying it was on when nothing was actually on or I forget what company",
+   "label": "35:48"
+  },
+  {
+   "start": 2155.76,
+   "dur": 8.56,
+   "text": "it was Philips it was like manufacturers say we did a spec but then when you do the spec it's like oh it's not it doesn't work at all and you will never",
+   "label": "35:55"
+  },
+  {
+   "start": 2164.32,
+   "dur": 8.24,
+   "text": "know until you do it in production and then you know 16% of your customers can't have it happen and you're like why not and it just turns out they don't",
+   "label": "36:04"
+  },
+  {
+   "start": 2172.56,
+   "dur": 9.279,
+   "text": "fulfill the spec and so you like do something stupid and so this is every Linux laptop has a spot where you can configure Bluetooth trash",
+   "label": "36:12"
+  },
+  {
+   "start": 2181.839,
+   "dur": 7.201,
+   "text": "that doesn't mean Bluetooth is working on every Linux laptop [laughter] true it's true right it never works",
+   "label": "36:21"
+  },
+  {
+   "start": 2189.04,
+   "dur": 6.0,
+   "text": "here's a similar thing that I can say definitively like I literally this was yesterday.",
+   "label": "36:29"
+  },
+  {
+   "start": 2195.04,
+   "dur": 9.52,
+   "text": "So, uh, two machines, two laptops, one installed Basite, one installed Catchio OS.",
+   "label": "36:35"
+  },
+  {
+   "start": 2204.56,
+   "dur": 8.16,
+   "text": "They look nearly identical because they are both running KDE. Like they you you I mean you can obviously pick in Catchios uh what you're doing, but I",
+   "label": "36:44"
+  },
+  {
+   "start": 2212.72,
+   "dur": 8.0,
+   "text": "think they are both running KDE. And the system settings has a thing that's like configure fingerprint reader, right?",
+   "label": "36:52"
+  },
+  {
+   "start": 2220.72,
+   "dur": 7.52,
+   "text": "I click. Now, these are both they were both Lenovo ThinkPad laptops. Not exactly the same model, but almost",
+   "label": "37:00"
+  },
+  {
+   "start": 2228.24,
+   "dur": 6.8,
+   "text": "exactly the same model. Like same uh uh basic model with same gene pool. You're at least the same.",
+   "label": "37:08"
+  },
+  {
+   "start": 2235.04,
+   "dur": 8.559,
+   "text": "Very close. Yeah, very close. Uh and like they look very similar, but one's a little bit different. And uh so you go to uh the",
+   "label": "37:15"
+  },
+  {
+   "start": 2243.599,
+   "dur": 7.041,
+   "text": "the user thing. You say configure add fingerprint and it's like okay, which finger it's got a little thing. It's like which finger do you want to enroll",
+   "label": "37:23"
+  },
+  {
+   "start": 2250.64,
+   "dur": 3.199,
+   "text": "is what it says. Uh I click on the finger middle finger.",
+   "label": "37:30"
+  },
+  {
+   "start": 2253.839,
+   "dur": 3.361,
+   "text": "I click on the finger. On one laptop you just it does exactly what you expect.",
+   "label": "37:33"
+  },
+  {
+   "start": 2257.2,
+   "dur": 7.52,
+   "text": "You like push your finger on it a bunch of times and it goes like okay fingerprint registered. On the other one you start trying to do that it just says",
+   "label": "37:37"
+  },
+  {
+   "start": 2264.72,
+   "dur": 7.6,
+   "text": "device disconnected. And no matter how many times you do it like and when and by the way when it does that it you then if you try to do it again it says",
+   "label": "37:44"
+  },
+  {
+   "start": 2272.32,
+   "dur": 7.2,
+   "text": "enrollment already in progress because like some background task got started right that they didn't clean up. And so, uh, that's a great example of something",
+   "label": "37:52"
+  },
+  {
+   "start": 2279.52,
+   "dur": 7.76,
+   "text": "like, I'm not sure, maybe you can reproduce that with software, but the easiest way to get to these bugs that a",
+   "label": "37:59"
+  },
+  {
+   "start": 2287.28,
+   "dur": 7.839,
+   "text": "user will actually experience is to just do the activity and then you see it. And like once you've seen it, then you can probably create the software trace",
+   "label": "38:07"
+  },
+  {
+   "start": 2295.119,
+   "dur": 7.761,
+   "text": "that's like, okay, I could provoke a repro for this in software. I've seen the path that we walked down when we did this thing. But it's hard to anticipate",
+   "label": "38:15"
+  },
+  {
+   "start": 2302.88,
+   "dur": 8.239,
+   "text": "what that would be, right? uh like what a user can reach from legitimate interaction with the device, right? And so yeah, I just it's a hard problem",
+   "label": "38:22"
+  },
+  {
+   "start": 2311.119,
+   "dur": 8.72,
+   "text": "because I don't know I think it's a hard problem to tackle. Uh and I don't have an experience there. So I have I have no I have no idea how you how you deal with that stuff.",
+   "label": "38:31"
+  },
+  {
+   "start": 2319.839,
+   "dur": 8.561,
+   "text": "This is it's all pretty exciting because even like TJ said Bluetooth like that's another thing you theoretically could do is actually just have for every single device. You actually have like a set of",
+   "label": "38:39"
+  },
+  {
+   "start": 2328.4,
+   "dur": 4.88,
+   "text": "Bluetooth things that just sit there plugged in and they connect, can't we? Yeah.",
+   "label": "38:48"
+  },
+  {
+   "start": 2333.28,
+   "dur": 7.92,
+   "text": "Yeah. Yeah. prove that we can connect because we do have KVM. So, we have Pi KVM or there's also Jet KVM, but it seems like PIK KVM is the way to go. I",
+   "label": "38:53"
+  },
+  {
+   "start": 2341.2,
+   "dur": 7.28,
+   "text": "don't know. It seems confusing. And so, then the ability to go and just like go connect to Bluetooth now. It's like that's a real thing I could go do and",
+   "label": "39:01"
+  },
+  {
+   "start": 2348.48,
+   "dur": 7.76,
+   "text": "you could do in a real lab. That's like currently an unsolvable problem because I can't I I it works 50% of the time.",
+   "label": "39:08"
+  },
+  {
+   "start": 2356.24,
+   "dur": 1.599,
+   "text": "Every time.",
+   "label": "39:16"
+  },
+  {
+   "start": 2357.839,
+   "dur": 8.161,
+   "text": "Yeah. I mean, basically like you're just going to end up using child labor. I mean, this is going to be I don't know how you scale",
+   "label": "39:17"
+  },
+  {
+   "start": 2366.0,
+   "dur": 5.359,
+   "text": "like actual physical interactions with just you. It just doesn't robots.",
+   "label": "39:26"
+  },
+  {
+   "start": 2371.359,
+   "dur": 8.641,
+   "text": "I mean, I mean, honestly, yeah, maybe do the full arm prime. We could definitely get like a keyboard button",
+   "label": "39:31"
+  },
+  {
+   "start": 2380.0,
+   "dur": 8.0,
+   "text": "presser like and you would just print different ones for different laptops and like I assume it would be super fun.",
+   "label": "39:40"
+  },
+  {
+   "start": 2388.0,
+   "dur": 7.359,
+   "text": "Yeah. Yeah. I genuinely think you could just print something with a bunch of holes and a bunch of selenoids or something that can move within a specific region. And the thing that can",
+   "label": "39:48"
+  },
+  {
+   "start": 2395.359,
+   "dur": 7.521,
+   "text": "move within a specific region is no different than putting that on a mouse pad and putting it against a mouse and being able to adjust a literal physical",
+   "label": "39:55"
+  },
+  {
+   "start": 2402.88,
+   "dur": 8.8,
+   "text": "mouse and you're sending over Bluetooth and be like, can we connect with Bluetooth and can we move a mouse with Bluetooth? We can. Awesome. I the the thing that I'm concerned about is how do",
+   "label": "40:02"
+  },
+  {
+   "start": 2411.68,
+   "dur": 10.72,
+   "text": "we make a like creepy hairy sweaty finger that we use for like like like the fingerprint testing for example, right?",
+   "label": "40:11"
+  },
+  {
+   "start": 2422.4,
+   "dur": 2.0,
+   "text": "Doritos. You got to get Dorito fingers.",
+   "label": "40:22"
+  },
+  {
+   "start": 2424.4,
+   "dur": 5.36,
+   "text": "You got to have Cheeto You got to have a Cheeto meal beforehand and it's [laughter] got to be all Cheetoed up, right?",
+   "label": "40:24"
+  },
+  {
+   "start": 2429.76,
+   "dur": 8.16,
+   "text": "You think will be able to fix Mountain Dew spills or no? Like [laughter] try that on.",
+   "label": "40:29"
+  },
+  {
+   "start": 2437.92,
+   "dur": 2.159,
+   "text": "It's just a GitHub issue. Still broken.",
+   "label": "40:37"
+  },
+  {
+   "start": 2440.079,
+   "dur": 2.801,
+   "text": "Still broken. I still not do it. It didn't work.",
+   "label": "40:40"
+  },
+  {
+   "start": 2442.88,
+   "dur": 7.36,
+   "text": "So, I think this is I think where we should wrap this one up, guys, is just like look, Prime's got some thinking to do. He's got some planning to do. He's",
+   "label": "40:42"
+  },
+  {
+   "start": 2450.24,
+   "dur": 7.44,
+   "text": "got some He's got some re outreach to do to YouTube robotics collaborators who",
+   "label": "40:50"
+  },
+  {
+   "start": 2457.68,
+   "dur": 4.72,
+   "text": "are going to build some awesome robots for him, I'm sure. Mhm. True.",
+   "label": "40:57"
+  },
+  {
+   "start": 2462.4,
+   "dur": 8.24,
+   "text": "And then we that don't contain tasers. I just want to be specific on or might for defensive purposes only. Yeah. Right. To protect the laptops.",
+   "label": "41:02"
+  },
+  {
+   "start": 2470.64,
+   "dur": 1.36,
+   "text": "Yeah. Someone breaks in.",
+   "label": "41:10"
+  },
+  {
+   "start": 2472.0,
+   "dur": 5.599,
+   "text": "That's right. That uh and then we will I'm sure we will hear more about this in a future episode. Right.",
+   "label": "41:12"
+  },
+  {
+   "start": 2477.599,
+   "dur": 2.72,
+   "text": "That I mean the goal is actually I I wanted to start this in the new year.",
+   "label": "41:17"
+  },
+  {
+   "start": 2480.319,
+   "dur": 3.841,
+   "text": "Start cuz you know I I think that uh I think that people yearn for the minds.",
+   "label": "41:20"
+  },
+  {
+   "start": 2484.16,
+   "dur": 7.36,
+   "text": "They like to do things that are uh uh they like to see things done in the real world because it's just so you know software is kind of more boring in some",
+   "label": "41:24"
+  },
+  {
+   "start": 2491.52,
+   "dur": 7.2,
+   "text": "sense in our fantastical world when someone's like hey I I made Doom on this you're just like oh okay you pointed LM and said make Doom and then it made like",
+   "label": "41:31"
+  },
+  {
+   "start": 2498.72,
+   "dur": 7.28,
+   "text": "it just feels less impressive it feels less fun and this is like a fun hard project that just feels fun to do because it's like I don't I don't know",
+   "label": "41:38"
+  },
+  {
+   "start": 2506.0,
+   "dur": 6.72,
+   "text": "what the right there's probably not a right solution I can just start with exactly what you gave me and get like a sweet little rack.",
+   "label": "41:46"
+  },
+  {
+   "start": 2512.72,
+   "dur": 7.76,
+   "text": "Yeah. do it super dumb. Literally just four laptops that I'm just trying the upgrade path, right? Like send an ISO. Hey, can you go from 35 to four five?",
+   "label": "41:52"
+  },
+  {
+   "start": 2520.48,
+   "dur": 1.359,
+   "text": "Can you go from four to four five?",
+   "label": "42:00"
+  },
+  {
+   "start": 2521.839,
+   "dur": 7.921,
+   "text": "Right? Like we can start really simple, which is really fun, and then get into the uh sweaty finger Cheeto finger, you know?",
+   "label": "42:01"
+  },
+  {
+   "start": 2529.76,
+   "dur": 8.88,
+   "text": "I want to see rubber bands and number two pencils just like, you know, pushing things. You know what's something that I haven't actually ever done because again this this is",
+   "label": "42:09"
+  },
+  {
+   "start": 2538.64,
+   "dur": 8.32,
+   "text": "like I said this is really different from what I normally have ever done in the past because I've always done like very like we're doing this one thing and we're going to stamp it down like",
+   "label": "42:18"
+  },
+  {
+   "start": 2546.96,
+   "dur": 6.48,
+   "text": "multiple times. How I'm always thinking about it because normal data center kind of crap so everything's kind of easier right than you're trying to do a harder",
+   "label": "42:26"
+  },
+  {
+   "start": 2553.44,
+   "dur": 7.04,
+   "text": "thing. Um, I wonder also if there's a device, I'm imagining there is that you",
+   "label": "42:33"
+  },
+  {
+   "start": 2560.48,
+   "dur": 7.359,
+   "text": "basically plug in to USB. So, you know that you got these laptops and one of the things you're going to want to do is",
+   "label": "42:40"
+  },
+  {
+   "start": 2567.839,
+   "dur": 6.961,
+   "text": "USB install. I install Omari from a USB quote unquote stick, but I don't want to",
+   "label": "42:47"
+  },
+  {
+   "start": 2574.8,
+   "dur": 8.319,
+   "text": "actually have to go around making flash drives and plugging them in. So you want like a device you just plug it into that's like the pretends like looks",
+   "label": "42:54"
+  },
+  {
+   "start": 2583.119,
+   "dur": 7.921,
+   "text": "exactly like a flash drive. So the computer can't tell that it's not a flash drive that's plugged in, right? So you're going to go through UFI and you",
+   "label": "43:03"
+  },
+  {
+   "start": 2591.04,
+   "dur": 8.319,
+   "text": "reboot the machine and it will boot off of that thing and do an install. It would be cool if I'm assuming there's a device you can buy that's just like or",
+   "label": "43:11"
+  },
+  {
+   "start": 2599.359,
+   "dur": 8.401,
+   "text": "maybe you just make your own because you know a computer could do this probably like yeah it's just a I assume a Raspberry Pi could be like a transparent yeah it would just fake it or or you",
+   "label": "43:19"
+  },
+  {
+   "start": 2607.76,
+   "dur": 7.12,
+   "text": "just have a rack mount you do one a one U rack mounted low power computer so it's not a weirdass Raspberry Pi like sitting off to the side that doesn't",
+   "label": "43:27"
+  },
+  {
+   "start": 2614.88,
+   "dur": 8.08,
+   "text": "bolt into anything and you just like have that computer like fake the packets that a USB drive would send. I'm ass sure that's a thing. I have never tried",
+   "label": "43:34"
+  },
+  {
+   "start": 2622.96,
+   "dur": 5.359,
+   "text": "it or thought about it, but that seems like something you would want as well. Trash, all I have today is pretzels. That's pretty lame.",
+   "label": "43:42"
+  },
+  {
+   "start": 2628.319,
+   "dur": 3.841,
+   "text": "Those are good ones. Those are They are good ones, though. Four pretzels. They're good ones.",
+   "label": "43:48"
+  },
+  {
+   "start": 2632.16,
+   "dur": 8.24,
+   "text": "Trash, while Prime is gone, uh, you and I should talk about something. This was a blocker that I had. Uh, and I feel like you're the only person who can help me.",
+   "label": "43:52"
+  },
+  {
+   "start": 2640.4,
+   "dur": 0.64,
+   "text": "Hold on. Don't do it.",
+   "label": "44:00"
+  },
+  {
+   "start": 2641.04,
+   "dur": 1.76,
+   "text": "Was it Was this from the Mitchell episode?",
+   "label": "44:01"
+  },
+  {
+   "start": 2642.8,
+   "dur": 6.559,
+   "text": "Casey. Casey, look. See, I do have I do have a mounted rack of pies. So, like, I'm ready.",
+   "label": "44:02"
+  },
+  {
+   "start": 2649.359,
+   "dur": 2.72,
+   "text": "I'm ready to mount it. That is a sweet rack, dude.",
+   "label": "44:09"
+  },
+  {
+   "start": 2652.079,
+   "dur": 10.0,
+   "text": "Did you pull that out of the like a junk pile? It sounded like you were just like digging it at some point. [laughter] No, it's I just had to walk around to my setup cuz I was going to run a bunch of uh stuff off of this.",
+   "label": "44:12"
+  },
+  {
+   "start": 2662.079,
+   "dur": 2.641,
+   "text": "Awesome. And so I just wanted to be prepared.",
+   "label": "44:22"
+  },
+  {
+   "start": 2664.72,
+   "dur": 4.639,
+   "text": "That's great. And that will mount right into this the rack I had said you do. Like this is going to be amazing.",
+   "label": "44:24"
+  },
+  {
+   "start": 2669.359,
+   "dur": 8.161,
+   "text": "Yeah. So I actually think that like part of my design was to actually have uh a what's it called? have one of these Raspberry Pies be the controller of all",
+   "label": "44:29"
+  },
+  {
+   "start": 2677.52,
+   "dur": 3.839,
+   "text": "the Pi KVMs, which thus control all the input and output to all the devices.",
+   "label": "44:37"
+  },
+  {
+   "start": 2681.359,
+   "dur": 3.521,
+   "text": "Like I was actually going to have a home setup here that runs it all.",
+   "label": "44:41"
+  },
+  {
+   "start": 2684.88,
+   "dur": 8.0,
+   "text": "I like that Brian has the thing to mount it in a rack, but was like, I'm going to get the metal like random Costco stand",
+   "label": "44:44"
+  },
+  {
+   "start": 2692.88,
+   "dur": 6.959,
+   "text": "just using it to carry Raspberry Pies around. It's just a Raspberry Pi trading card book.",
+   "label": "44:52"
+  },
+  {
+   "start": 2699.839,
+   "dur": 8.561,
+   "text": "I am literally starting from zero. I also will use this to store all the uh They have rack mounts for that, by the way. They have rack mounts for that as well, which you can get online.",
+   "label": "44:59"
+  },
+  {
+   "start": 2708.4,
+   "dur": 7.76,
+   "text": "Okay, that's good. That's good to know because I wanted some of this. I wanted this as like a really great like hub for storage cuz it has I have like 8 terabytes or some crazy number on here",
+   "label": "45:08"
+  },
+  {
+   "start": 2716.16,
+   "dur": 8.8,
+   "text": "and just put a bunch of universe of crazy amount of storage. Can we just like modulate our expectations here?",
+   "label": "45:16"
+  },
+  {
+   "start": 2724.96,
+   "dur": 5.766,
+   "text": "I can't because I still live in the '90s, Casey. Like every time I see 100 gigabytes, I'm like, whoa, that's like the biggest thing I've ever seen.",
+   "label": "45:24"
+  },
+  {
+   "start": 2730.726,
+   "dur": 0.154,
+   "text": "[laughter]",
+   "label": "45:30"
+  },
+  {
+   "start": 2730.88,
+   "dur": 5.76,
+   "text": "Like what does Netflix even run in 100 gigabytes?",
+   "label": "45:30"
+  },
+  {
+   "start": 2736.64,
+   "dur": 6.88,
+   "text": "Like no. [laughter] I still like I still I still struggle with this whole idea. When I download something and I see something over like",
+   "label": "45:36"
+  },
+  {
+   "start": 2743.52,
+   "dur": 6.4,
+   "text": "10 megabytes, I'm like damn that's crazy fast, dude. GTA 6's download 210 GB.",
+   "label": "45:43"
+  },
+  {
+   "start": 2749.92,
+   "dur": 2.24,
+   "text": "Yeah, [clears throat] that's Wait, that's how big it is?",
+   "label": "45:49"
+  },
+  {
+   "start": 2752.16,
+   "dur": 7.52,
+   "text": "The download, I believe. Yeah, the the number just like I can't even fathom said number. It's too big. Okay, let's get into the blockers. The last",
+   "label": "45:52"
+  },
+  {
+   "start": 2759.68,
+   "dur": 9.679,
+   "text": "thing I will say on this uh as we move along then is I I do want to warn you Prime is that once you go rack you never go back.",
+   "label": "45:59"
+  },
+  {
+   "start": 2769.359,
+   "dur": 7.441,
+   "text": "Okay. Like like I like once you're like oh my god like everything just screws and it's so orderly and like everything",
+   "label": "46:09"
+  },
+  {
+   "start": 2776.8,
+   "dur": 8.48,
+   "text": "just work and it's not like oh there's power strips lying around and and this network switch is just like sitting on the tape. Like once you have everything",
+   "label": "46:16"
+  },
+  {
+   "start": 2785.28,
+   "dur": 4.559,
+   "text": "just orderly like that it's just like oh man. No, I have a pretty all my life.",
+   "label": "46:25"
+  },
+  {
+   "start": 2789.839,
+   "dur": 8.161,
+   "text": "I genuinely worry about this idea that I'm going to like organize my chords once and then I will develop OCD. Like I",
+   "label": "46:29"
+  },
+  {
+   "start": 2798.0,
+   "dur": 5.599,
+   "text": "literally have a nervous disorder and I'll just be like I must organize all my chords now. Like I already just know what's coming.",
+   "label": "46:38"
+  },
+  {
+   "start": 2803.599,
+   "dur": 8.24,
+   "text": "And so I'm going the opposite way. I think Prime's going to totally just junk it up. [laughter] Okay. I feel like he's just going to junk it.",
+   "label": "46:43"
+  },
+  {
+   "start": 2811.839,
+   "dur": 6.48,
+   "text": "I can't wait. But now I just motivated him to not junk it up. So, check that out. Honestly, nerds [laughter] nightmare.",
+   "label": "46:51"
+  },
+  {
+   "start": 2818.319,
+   "dur": 6.881,
+   "text": "See, here's the thing though, trash. My mine is somewhere in between. For the month of January, Prime is going to be",
+   "label": "46:58"
+  },
+  {
+   "start": 2825.2,
+   "dur": 7.36,
+   "text": "posting every day pictures of cable boards looking amazing. Every day for January,",
+   "label": "47:05"
+  },
+  {
+   "start": 2832.56,
+   "dur": 2.559,
+   "text": "February rolls around, starts to tune in.",
+   "label": "47:12"
+  },
+  {
+   "start": 2835.119,
+   "dur": 8.321,
+   "text": "No more pictures. [laughter] It's going to end where I set up like one of those LEDs where you can like have stuff go across and then it's going",
+   "label": "47:15"
+  },
+  {
+   "start": 2843.44,
+   "dur": 1.919,
+   "text": "to all fall apart cuz I'll never do it again.",
+   "label": "47:23"
+  },
+  {
+   "start": 2845.359,
+   "dur": 2.96,
+   "text": "It's like your New Year's resolution and it just starts decaying.",
+   "label": "47:25"
+  },
+  {
+   "start": 2848.319,
+   "dur": 7.52,
+   "text": "I did want to add one more thing that I think is really cool that you get to do in this world. Uh I know Casey, you're not an LLM enjoyer and I agree with",
+   "label": "47:28"
+  },
+  {
+   "start": 2855.839,
+   "dur": 8.641,
+   "text": "actually a lot of the reasons why you don't like it, but I'm not going to use HomeG.",
+   "label": "47:35"
+  },
+  {
+   "start": 2864.48,
+   "dur": 7.68,
+   "text": "instead just be like, \"Yo, let's make this one thing for this one thing.\" Like, I do love that world where I can just be like, \"Go make the thing for this thing right here.\" Like, and then",
+   "label": "47:44"
+  },
+  {
+   "start": 2872.16,
+   "dur": 8.24,
+   "text": "I'm just gonna set up a camera that pipes into my claw that goes, you know, that goes in here and just be like, \"Hey, make sure that this thing's actually power cycling, correct?\" And",
+   "label": "47:52"
+  },
+  {
+   "start": 2880.4,
+   "dur": 7.52,
+   "text": "it's just like it'll talk, you know, spend the hour and a half. I just love that because that is such a cool aspect of stuff where I don't have to be like,",
+   "label": "48:00"
+  },
+  {
+   "start": 2887.92,
+   "dur": 7.12,
+   "text": "\"Okay, I'm going to spend five hours setting up my KVM.\" instead I'll just be like plug plug plug plug right camera go set it up I never want to look at",
+   "label": "48:07"
+  },
+  {
+   "start": 2895.04,
+   "dur": 8.24,
+   "text": "we already talk about that for this device for me where so this is a remarkable paper pro that's pretty remarkable um",
+   "label": "48:15"
+  },
+  {
+   "start": 2903.28,
+   "dur": 8.4,
+   "text": "is that like a new thing that's no it's been around for a while I think the remarkables have been around for quite some time but that but I don't know what uh they do come out with new",
+   "label": "48:23"
+  },
+  {
+   "start": 2911.68,
+   "dur": 7.28,
+   "text": "models very uh so I had I just put a camera on top",
+   "label": "48:31"
+  },
+  {
+   "start": 2918.96,
+   "dur": 7.68,
+   "text": "facing down towards this and I said like, \"Hey, let's fix ghosting on this device.\" For me, like I installed a",
+   "label": "48:38"
+  },
+  {
+   "start": 2926.64,
+   "dur": 8.0,
+   "text": "different like sort of custom like software stack so I could write my own apps for it because I was like I want to just have really specific things for",
+   "label": "48:46"
+  },
+  {
+   "start": 2934.64,
+   "dur": 8.719,
+   "text": "what I'm doing on my device. And then I just like it it just I have a I can't I'll take a picture and wait. So yeah, go ahead.",
+   "label": "48:54"
+  },
+  {
+   "start": 2943.359,
+   "dur": 5.601,
+   "text": "Is that why you had the camera above your um thing? Was it just testing how fast it was transitioning?",
+   "label": "49:03"
+  },
+  {
+   "start": 2948.96,
+   "dur": 7.84,
+   "text": "Yeah. So, and then the thing that was fun for the like LLM feedback loop was it would think that it cleared the whole",
+   "label": "49:08"
+  },
+  {
+   "start": 2956.8,
+   "dur": 8.4,
+   "text": "screen, but like the color waves weren't right cuz this also has color uh eing too. So, it has like a bunch of different modes and a bunch of stuff",
+   "label": "49:16"
+  },
+  {
+   "start": 2965.2,
+   "dur": 9.04,
+   "text": "uh on it. So, like um whenever I put it to sleep now, it just picks like random like pretty art and stuff like that and puts puts stuff",
+   "label": "49:25"
+  },
+  {
+   "start": 2974.24,
+   "dur": 9.119,
+   "text": "there or whatever. But like that it can have little bits of color and some other things there. But it was like, \"Oh, I didn't know, you know, um I didn't know",
+   "label": "49:34"
+  },
+  {
+   "start": 2983.359,
+   "dur": 10.24,
+   "text": "that it had this like hardware device hooked into it that could tell me about this waveform refresh, but now that I see that it didn't do this.\" And so it's like doing this cycle of QA every time.",
+   "label": "49:43"
+  },
+  {
+   "start": 2993.599,
+   "dur": 6.801,
+   "text": "It would just take a picture from I just hooked the camera up to the same computer. I said, \"Cool, this is the right structure for",
+   "label": "49:53"
+  },
+  {
+   "start": 3000.4,
+   "dur": 8.8,
+   "text": "the app. I don't really care about what like Zigg you're writing to make the hardware devices like talk to each other like go take pictures for five hours and",
+   "label": "50:00"
+  },
+  {
+   "start": 3009.2,
+   "dur": 8.56,
+   "text": "come back to me and it just was like taking pictures and like checking whether it would ghost and I have like um what are you describing as ghosting? Do",
+   "label": "50:09"
+  },
+  {
+   "start": 3017.76,
+   "dur": 7.44,
+   "text": "you just mean the time it takes to switch the display over or some like residual the residual one? So like a lot of one thing I really don't like about a lot of",
+   "label": "50:17"
+  },
+  {
+   "start": 3025.2,
+   "dur": 5.84,
+   "text": "e in software stuff is where they make it do the whole page flash every time you move around. Okay.",
+   "label": "50:25"
+  },
+  {
+   "start": 3031.04,
+   "dur": 7.6,
+   "text": "Um, so like I wanted to see like if you could do it where you didn't um like I get it",
+   "label": "50:31"
+  },
+  {
+   "start": 3038.64,
+   "dur": 7.919,
+   "text": "here. I'll just draw on here. Right. So like I wanted it to be that I could move like this and it wouldn't refresh the whole page. Like there's no reason for",
+   "label": "50:38"
+  },
+  {
+   "start": 3046.559,
+   "dur": 3.52,
+   "text": "it to redraw any of the pixels on the top. Those are all static. Right.",
+   "label": "50:46"
+  },
+  {
+   "start": 3050.079,
+   "dur": 7.201,
+   "text": "So you basically like you wanted like a dirty wrecked thing and they and that was not how these things were written originally.",
+   "label": "50:50"
+  },
+  {
+   "start": 3057.28,
+   "dur": 8.319,
+   "text": "No. if you like if you open up a Kindle and you like go to the next page like it seems from from some of the stuff it's like every five pages something will",
+   "label": "50:57"
+  },
+  {
+   "start": 3065.599,
+   "dur": 7.281,
+   "text": "refresh the whole thing cuz they're like well I don't know bro we're bad at [laughter] software at Amazon or something for this and we just like refresh the whole page right",
+   "label": "51:05"
+  },
+  {
+   "start": 3072.88,
+   "dur": 7.199,
+   "text": "is it because they're bad at software or is it because there's some reason why E in needs that to be done because the freaking display will you know",
+   "label": "51:12"
+  },
+  {
+   "start": 3080.079,
+   "dur": 7.601,
+   "text": "I don't know everyone told me everyone said one when I was like wondering if it was possible they said it's not possible then when I showed that I could do on my",
+   "label": "51:20"
+  },
+  {
+   "start": 3087.68,
+   "dur": 7.679,
+   "text": "Kindle. They said, \"Well, it's going to kill the screen.\" And I said, \"Okay, cool. I I get that Amazon's telling me it's going to kill the screen.\" But will it really? Yeah.",
+   "label": "51:27"
+  },
+  {
+   "start": 3095.359,
+   "dur": 5.121,
+   "text": "But will it really? Cuz they want me to buy the new ads enabled Kindle. Like, right.",
+   "label": "51:35"
+  },
+  {
+   "start": 3100.48,
+   "dur": 7.52,
+   "text": "I sure. Also, I don't care. I'm not going to use it if I don't like using it. So, I was like, \"Cool. It kills the screen now in two years instead of 10.\"",
+   "label": "51:40"
+  },
+  {
+   "start": 3108.0,
+   "dur": 7.76,
+   "text": "It was sitting here unused like before this, you know, for like my Kindle, right? I'm like, \"I don't I don't want to have to to do that or",
+   "label": "51:48"
+  },
+  {
+   "start": 3115.76,
+   "dur": 7.04,
+   "text": "whatever.\" So, but it was so fun this like giving the LLM just like it can take a picture. It can look at the",
+   "label": "51:55"
+  },
+  {
+   "start": 3122.8,
+   "dur": 8.0,
+   "text": "picture. It can see like were there little like you know leftover lines for this or um if I switch it to like uh",
+   "label": "52:02"
+  },
+  {
+   "start": 3130.8,
+   "dur": 1.84,
+   "text": "here I'll just draw like a little bit of color on.",
+   "label": "52:10"
+  },
+  {
+   "start": 3132.64,
+   "dur": 3.36,
+   "text": "Would it do video so it knew like how fast it would transition?",
+   "label": "52:12"
+  },
+  {
+   "start": 3136.0,
+   "dur": 8.16,
+   "text": "Yeah, it would just so like it has color, right? And then when you move like it can't do the moving in the same way because the black and white draws",
+   "label": "52:16"
+  },
+  {
+   "start": 3144.16,
+   "dur": 8.08,
+   "text": "like a different set of like literally physical things. So like it just redraws the color things for me when I'm done.",
+   "label": "52:24"
+  },
+  {
+   "start": 3152.24,
+   "dur": 3.04,
+   "text": "But that was the way that I could get it that it didn't refresh the whole page.",
+   "label": "52:32"
+  },
+  {
+   "start": 3155.28,
+   "dur": 8.16,
+   "text": "I'm like okay cool. I don't know. I'm still working on figuring but they're like different it's doing different I don't know how e- in actually works.",
+   "label": "52:35"
+  },
+  {
+   "start": 3163.44,
+   "dur": 7.679,
+   "text": "it fills up some little thing and changes it so that it doesn't uh doesn't take any power to keep it black or white and apparently some other sets of",
+   "label": "52:43"
+  },
+  {
+   "start": 3171.119,
+   "dur": 8.801,
+   "text": "colors. But the thing that was awesome, I was like, cool, let's just test it out. And then, you know, I made it so it could drag its finger across the screen,",
+   "label": "52:51"
+  },
+  {
+   "start": 3179.92,
+   "dur": 8.56,
+   "text": "right? You just build it in such a way that those are just events that get sent to the system that you're actually doing. So then it can update the state of it. It's like, you know, cool, great.",
+   "label": "52:59"
+  },
+  {
+   "start": 3188.48,
+   "dur": 8.879,
+   "text": "Takes a picture or takes a bunch of pictures in a row and then measures it and says like, did the thing go away or was there still like a bunch of faint",
+   "label": "53:08"
+  },
+  {
+   "start": 3197.359,
+   "dur": 8.48,
+   "text": "images in the background? But it's still fun. So, like Prime, we can get that set. We can get that going for the laptops, too. We just set up, you just set up a picture. You set up a camera,",
+   "label": "53:17"
+  },
+  {
+   "start": 3205.839,
+   "dur": 3.201,
+   "text": "hook it up to the LLM, it'll just look at it and it can tell. It's crazy.",
+   "label": "53:25"
+  },
+  {
+   "start": 3209.04,
+   "dur": 7.84,
+   "text": "That's why I think there I mean that's why I'm excited is that I there's just a whole bunch of physical world that kind of it's just not fun. It's not hard.",
+   "label": "53:29"
+  },
+  {
+   "start": 3216.88,
+   "dur": 8.719,
+   "text": "It's not like I'm learning. It's more like okay I got to go read the doc. Find that one thing I got to call. Okay, I got the one thing I got to call. Okay, don't forget to go over there and type in pseudo, you know, like to do these",
+   "label": "53:36"
+  },
+  {
+   "start": 3225.599,
+   "dur": 4.72,
+   "text": "like 10 things. Then you're like, \"Okay, it's set up. Go.\" It's just like I've done this a thousand times. I don't want to do this again.",
+   "label": "53:45"
+  },
+  {
+   "start": 3230.319,
+   "dur": 8.641,
+   "text": "We still need a robot. I'm sorry. Like you guys are talking and I'm the talking is fine, but I want to see freaking robot, dude. We'll come back to you with",
+   "label": "53:50"
+  },
+  {
+   "start": 3238.96,
+   "dur": 3.119,
+   "text": "some robot ideas, Casey. I want to hear about Trash's blocker.",
+   "label": "53:58"
+  },
+  {
+   "start": 3242.079,
+   "dur": 8.641,
+   "text": "And how is this not a collab? Like, there's so many robotics people on YouTube. Like, this is a big This could be big. Like, just go. You should have",
+   "label": "54:02"
+  },
+  {
+   "start": 3250.72,
+   "dur": 6.56,
+   "text": "like so many robots by the end of next month. Oh, a robot prime. You could be Mr. Beast. Yes.",
+   "label": "54:10"
+  },
+  {
+   "start": 3257.28,
+   "dur": 7.12,
+   "text": "Oh my gosh. Get some people to build me robots. Then see which one can type on the computer the best and see if DHH will put up a reward. a",
+   "label": "54:17"
+  },
+  {
+   "start": 3264.4,
+   "dur": 8.4,
+   "text": "reward for the for the robot that can test the laptop. Like, you know, I'm just saying like go just go big with this. Let's see some freaking robots.",
+   "label": "54:24"
+  },
+  {
+   "start": 3272.8,
+   "dur": 1.36,
+   "text": "I like it.",
+   "label": "54:32"
+  },
+  {
+   "start": 3274.16,
+   "dur": 8.08,
+   "text": "Anyway, blocker time. And I'm going first cuz I I need to know this. Like this has been bothering me for like a",
+   "label": "54:34"
+  },
+  {
+   "start": 3282.24,
+   "dur": 7.2,
+   "text": "week. Okay. [laughter] So, as you know, not trash because he wasn't",
+   "label": "54:42"
+  },
+  {
+   "start": 3289.44,
+   "dur": 5.04,
+   "text": "here uh last week or or two weeks ago or whatever the last standup was. I listened to it though.",
+   "label": "54:49"
+  },
+  {
+   "start": 3294.48,
+   "dur": 8.24,
+   "text": "But okay. Well, then he does know I got stuck cuz the FA said you can't fly no more on the Friday I was flying. True.",
+   "label": "54:54"
+  },
+  {
+   "start": 3302.72,
+   "dur": 7.119,
+   "text": "I was flying home to see my parents. And so, but I did make it there. Okay. Which was cool.",
+   "label": "55:02"
+  },
+  {
+   "start": 3309.839,
+   "dur": 7.28,
+   "text": "And when I was flying back, I was in the airport. This is in Boston. Logan airport. Boston.",
+   "label": "55:09"
+  },
+  {
+   "start": 3317.119,
+   "dur": 7.521,
+   "text": "That's right. Yeah. Uh Boston. So I I was in there uh the there's this kind of",
+   "label": "55:17"
+  },
+  {
+   "start": 3324.64,
+   "dur": 8.479,
+   "text": "thing where I don't know I was cursed this thing because in addition to the FA thing when I was going back there was a tractor trailer that had overturned on the road to the airport while I was",
+   "label": "55:24"
+  },
+  {
+   "start": 3333.119,
+   "dur": 8.401,
+   "text": "trying to get there. So I couldn't make my flight. I was in traffic for two and a half hours uh longer than I was supposed to be. And",
+   "label": "55:33"
+  },
+  {
+   "start": 3341.52,
+   "dur": 7.44,
+   "text": "I so I had to take a later flight out than I was supposed to take. And I'm just standing around the airport and I'm",
+   "label": "55:41"
+  },
+  {
+   "start": 3348.96,
+   "dur": 8.48,
+   "text": "walking around. I got some lobster. Uh because you saw a vending machine, didn't you? And I saw a vending machine.",
+   "label": "55:48"
+  },
+  {
+   "start": 3357.44,
+   "dur": 1.919,
+   "text": "Oh man. Oh, I'm excited.",
+   "label": "55:57"
+  },
+  {
+   "start": 3359.359,
+   "dur": 8.161,
+   "text": "And trash. I I need you to explain to me what I'm supposed to do here cuz I I already know. My life for the past",
+   "label": "55:59"
+  },
+  {
+   "start": 3367.52,
+   "dur": 8.72,
+   "text": "like month trying to follow in your footsteps and failing has been looking at the freaking like QFC",
+   "label": "56:07"
+  },
+  {
+   "start": 3376.24,
+   "dur": 3.04,
+   "text": "and it's just being sold out everywhere, right?",
+   "label": "56:16"
+  },
+  {
+   "start": 3379.28,
+   "dur": 4.64,
+   "text": "But I go in to this weird place. There's like a it's like a weird little alcover.",
+   "label": "56:19"
+  },
+  {
+   "start": 3383.92,
+   "dur": 9.6,
+   "text": "They just have a bunch of vending machines and there's a thing that says shop all fans and there's just a crap ton of Pokemon cards in there that you can just buy.",
+   "label": "56:23"
+  },
+  {
+   "start": 3393.52,
+   "dur": 3.12,
+   "text": "Yeah. What is this? there. What?",
+   "label": "56:33"
+  },
+  {
+   "start": 3396.64,
+   "dur": 3.84,
+   "text": "But they're there because they're so goddamn expensive.",
+   "label": "56:36"
+  },
+  {
+   "start": 3400.48,
+   "dur": 5.44,
+   "text": "Okay, but still like what what is the like Okay, so explain to me explain the whole I want to know the whole thing.",
+   "label": "56:40"
+  },
+  {
+   "start": 3405.92,
+   "dur": 4.399,
+   "text": "Like what is the markup? Would you just be stupid to buy one out of here? Like what's the deal?",
+   "label": "56:45"
+  },
+  {
+   "start": 3410.319,
+   "dur": 4.081,
+   "text": "You would be literally dumb. Okay, let's use that word.",
+   "label": "56:50"
+  },
+  {
+   "start": 3414.4,
+   "dur": 5.6,
+   "text": "Literally, [laughter] if you bought one out of the markup's like 10x for sure, really?",
+   "label": "56:54"
+  },
+  {
+   "start": 3420.0,
+   "dur": 9.04,
+   "text": "Yeah, it's like may anywhere from six to 10 probably. I I'm leaning more towards 10 because at my airport when I go to it, I see the same vending machines.",
+   "label": "57:00"
+  },
+  {
+   "start": 3429.04,
+   "dur": 0.4,
+   "text": "Yes.",
+   "label": "57:09"
+  },
+  {
+   "start": 3429.44,
+   "dur": 6.48,
+   "text": "And I'm just like like if they were actually good prices, they would be they would be empty, right? Okay. Okay.",
+   "label": "57:09"
+  },
+  {
+   "start": 3435.92,
+   "dur": 9.04,
+   "text": "Um and it more times than not, someone walking by that machine probably collects Pokemon cards. You'd be surprised how many people collect cards and they're it's just upselled or upsold",
+   "label": "57:15"
+  },
+  {
+   "start": 3444.96,
+   "dur": 7.92,
+   "text": "so much. Like it just that's why they remain full. So that's that. So don't ever don't ever I mean if you're that the",
+   "label": "57:24"
+  },
+  {
+   "start": 3452.88,
+   "dur": 8.08,
+   "text": "airport for like 10 hours because your flight's delayed or maybe just like buy one I guess if you're like [laughter] if you got if you got to get that hit if",
+   "label": "57:32"
+  },
+  {
+   "start": 3460.96,
+   "dur": 8.639,
+   "text": "you need that hit and you got 10 hours you know you sometimes you just got to pull the plug you [laughter] know but they are expensive.",
+   "label": "57:40"
+  },
+  {
+   "start": 3469.599,
+   "dur": 9.121,
+   "text": "Okay but if so you don't get them from there because they're too expensive. You can't get them from the QFC because they're always sold out. Where do you get Pokemon cards?",
+   "label": "57:49"
+  },
+  {
+   "start": 3478.72,
+   "dur": 3.76,
+   "text": "You got to be at the online drops. Okay. Okay. All right.",
+   "label": "57:58"
+  },
+  {
+   "start": 3482.48,
+   "dur": 2.48,
+   "text": "So, like Oh, okay.",
+   "label": "58:02"
+  },
+  {
+   "start": 3484.96,
+   "dur": 7.04,
+   "text": "So, Target does like midnight drops depending on where you are. Like midnight PT. Uh Walmart does Wednesday",
+   "label": "58:04"
+  },
+  {
+   "start": 3492.0,
+   "dur": 6.48,
+   "text": "raffles. You know, you got you got to know about all these different things. And you don't always win them either. Like the bots usually eat it up.",
+   "label": "58:12"
+  },
+  {
+   "start": 3498.48,
+   "dur": 7.44,
+   "text": "Do have you ever trash? Have you ever just threw up a little QMU instance, signed in, had Jev just do it for you?",
+   "label": "58:18"
+  },
+  {
+   "start": 3505.92,
+   "dur": 3.04,
+   "text": "You could make decisions in 100 milliseconds. Just click quick.",
+   "label": "58:25"
+  },
+  {
+   "start": 3508.96,
+   "dur": 5.28,
+   "text": "I thought about that plenty of times, but then I was just like, you know, it's going to be legit.",
+   "label": "58:28"
+  },
+  {
+   "start": 3514.24,
+   "dur": 6.48,
+   "text": "I love that trash. I love that about you. Mhm. He's keeping it real. I want to be a real real guy. Okay.",
+   "label": "58:34"
+  },
+  {
+   "start": 3520.72,
+   "dur": 4.639,
+   "text": "He wants to come by his Pokemon cards honestly. It's honest work. Okay.",
+   "label": "58:40"
+  },
+  {
+   "start": 3525.359,
+   "dur": 7.361,
+   "text": "Mhm. While I appreciate that sentiment, [laughter] I very much do. Just based on",
+   "label": "58:45"
+  },
+  {
+   "start": 3532.72,
+   "dur": 9.44,
+   "text": "the episode of the standup in which we are talking about this, I feel like we may have found a use for the laptops in",
+   "label": "58:52"
+  },
+  {
+   "start": 3542.16,
+   "dur": 8.159,
+   "text": "Prime's [laughter] home lab when they are testing Omari. [laughter] You could see like this whole thing in his background.",
+   "label": "59:02"
+  },
+  {
+   "start": 3550.319,
+   "dur": 6.161,
+   "text": "Two months later, it's just wallto-wall Pokemon [laughter] everywhere. You can't see anything but Pokemon.",
+   "label": "59:10"
+  },
+  {
+   "start": 3556.48,
+   "dur": 8.079,
+   "text": "But yeah, we were testing Omari. We we we tested Omari a lot. Like [laughter] I mean, we definitely tested it at some point. I think",
+   "label": "59:16"
+  },
+  {
+   "start": 3564.559,
+   "dur": 4.24,
+   "text": "I'm really good at testing it. I could just feel like I'm I'm right there. I'm this close.",
+   "label": "59:24"
+  },
+  {
+   "start": 3568.799,
+   "dur": 8.0,
+   "text": "Yeah. I like to think like in one week we see a server rack in Trash's room and then there [laughter] Pokemon cards.",
+   "label": "59:28"
+  },
+  {
+   "start": 3576.799,
+   "dur": 5.361,
+   "text": "I would be lying if I didn't think about like buying myself, but you know.",
+   "label": "59:36"
+  },
+  {
+   "start": 3582.16,
+   "dur": 4.56,
+   "text": "All right. I don't know. Trash. That's Why is Netflix really slow right now?",
+   "label": "59:42"
+  },
+  {
+   "start": 3586.72,
+   "dur": 7.52,
+   "text": "It's like at around kind of around midnight. [laughter] Kind of around midnight. It gets really slow for some reason. I don't really understand.",
+   "label": "59:46"
+  },
+  {
+   "start": 3594.24,
+   "dur": 7.68,
+   "text": "It's like 35% of the machines have been dedicated to trash Pokemon like Drop Snipe. [laughter] Yeah.",
+   "label": "59:54"
+  },
+  {
+   "start": 3601.92,
+   "dur": 5.28,
+   "text": "What is this drop snipe demon we're running as a drop snipe demon? None your business.",
+   "label": "1:00:01"
+  },
+  {
+   "start": 3607.2,
+   "dur": 4.639,
+   "text": "Well, given Netflix's uh stock prices, I think Trash is actually investing in the correct thing currently.",
+   "label": "1:00:07"
+  },
+  {
+   "start": 3611.839,
+   "dur": 2.24,
+   "text": "Okay. All right. All right. Last That was low.",
+   "label": "1:00:11"
+  },
+  {
+   "start": 3614.079,
+   "dur": 1.76,
+   "text": "You don't have to tell me that. You don't have to tell me that.",
+   "label": "1:00:14"
+  },
+  {
+   "start": 3615.839,
+   "dur": 6.881,
+   "text": "No. Don't worry. You don't have to tell me that. [laughter] Okay. Oh. Oh, yeah. That's true. Okay. 2027 is my year, baby. Let's go. All right.",
+   "label": "1:00:15"
+  },
+  {
+   "start": 3622.72,
+   "dur": 4.399,
+   "text": "It is. It's going to be a big turnaround. Okay. I love it. I love trash.",
+   "label": "1:00:22"
+  },
+  {
+   "start": 3627.119,
+   "dur": 4.321,
+   "text": "Please let this I wanted to hear I wanted to hear about Trash's belt.",
+   "label": "1:00:27"
+  },
+  {
+   "start": 3631.44,
+   "dur": 1.84,
+   "text": "Yeah. Okay. What's with this belt business?",
+   "label": "1:00:31"
+  },
+  {
+   "start": 3633.28,
+   "dur": 8.16,
+   "text": "Oh. Oh, wait. What did he get over the blue? I heard the blues are like the uh is like the judo blues is a real thing.",
+   "label": "1:00:33"
+  },
+  {
+   "start": 3641.44,
+   "dur": 7.84,
+   "text": "Yeah, let's go blue. [applause] Look at your boys. Yes.",
+   "label": "1:00:41"
+  },
+  {
+   "start": 3649.28,
+   "dur": 1.36,
+   "text": "Nice.",
+   "label": "1:00:49"
+  },
+  {
+   "start": 3650.64,
+   "dur": 6.24,
+   "text": "Which which which all this means is that everyone just beats me up even harder now cuz [laughter] they don't they don't take it easy on me anymore.",
+   "label": "1:00:50"
+  },
+  {
+   "start": 3656.88,
+   "dur": 5.267,
+   "text": "Okay. It's like a license to to actually go at you. All right.",
+   "label": "1:00:56"
+  },
+  {
+   "start": 3662.147,
+   "dur": 2.172,
+   "text": "[laughter]",
+   "label": "1:01:02"
+  },
+  {
+   "start": 3664.319,
+   "dur": 1.52,
+   "text": "Whoa. Trash. Do that again.",
+   "label": "1:01:04"
+  },
+  {
+   "start": 3665.839,
+   "dur": 4.0,
+   "text": "This is a family program. [laughter] This is a family program.",
+   "label": "1:01:05"
+  },
+  {
+   "start": 3669.839,
+   "dur": 4.72,
+   "text": "It's probably purple belllet trash. [laughter] Purple trash is crazy.",
+   "label": "1:01:09"
+  },
+  {
+   "start": 3674.559,
+   "dur": 5.04,
+   "text": "That's going to be a gift. That's going to be a reply. Yeah, I know.",
+   "label": "1:01:14"
+  },
+  {
+   "start": 3679.599,
+   "dur": 7.281,
+   "text": "So, how long did it take you to earn that? And like for people that are the uninitiated inside of the judo thing, what what does it take to get there?",
+   "label": "1:01:19"
+  },
+  {
+   "start": 3686.88,
+   "dur": 3.12,
+   "text": "Juju, first of all, jiu-jitsu.",
+   "label": "1:01:26"
+  },
+  {
+   "start": 3690.0,
+   "dur": 5.552,
+   "text": "Okay. Sorry. Sorry. I forget. Trash is all bad. Given menjs.",
+   "label": "1:01:30"
+  },
+  {
+   "start": 3695.552,
+   "dur": 3.648,
+   "text": "[laughter]",
+   "label": "1:01:35"
+  },
+  {
+   "start": 3699.2,
+   "dur": 0.56,
+   "text": "Yes.",
+   "label": "1:01:39"
+  },
+  {
+   "start": 3699.76,
+   "dur": 2.64,
+   "text": "Uh I mean I've been for like three years.",
+   "label": "1:01:39"
+  },
+  {
+   "start": 3702.4,
+   "dur": 9.76,
+   "text": "I've only been around like three three four years total which getting a purples get well getting a purple that's pretty fast I think. So my timeline was sped up a little bit.",
+   "label": "1:01:42"
+  },
+  {
+   "start": 3712.16,
+   "dur": 4.399,
+   "text": "Some people are blue belts for like four or five years. Whoa.",
+   "label": "1:01:52"
+  },
+  {
+   "start": 3716.559,
+   "dur": 2.573,
+   "text": "But I think I'm just built different. So",
+   "label": "1:01:56"
+  },
+  {
+   "start": 3719.132,
+   "dur": 0.388,
+   "text": "[laughter]",
+   "label": "1:01:59"
+  },
+  {
+   "start": 3719.52,
+   "dur": 1.839,
+   "text": "that's true. That's true.",
+   "label": "1:01:59"
+  },
+  {
+   "start": 3721.359,
+   "dur": 8.72,
+   "text": "I mean, you were literally like a Starcraft pro or whatever, bro. Every time we talk to you, you're like, \"Oh, yeah, you could climb like V11s.\" Yeah.",
+   "label": "1:02:01"
+  },
+  {
+   "start": 3730.079,
+   "dur": 6.161,
+   "text": "You know, it's like every time you're probably, how many more belts are there? I don't know the full progression.",
+   "label": "1:02:10"
+  },
+  {
+   "start": 3736.24,
+   "dur": 9.2,
+   "text": "After it's brown, black, then black, and then you get like these stripes on your black belt, and then there's like a coral belt, and then you're basically like a super super old guy when you get that.",
+   "label": "1:02:16"
+  },
+  {
+   "start": 3745.44,
+   "dur": 0.639,
+   "text": "Dang.",
+   "label": "1:02:25"
+  },
+  {
+   "start": 3746.079,
+   "dur": 9.361,
+   "text": "Mhm. Is this [laughter] where they refer to them as like Dans or whatever where the black is more about teaching than it is about like being deadly?",
+   "label": "1:02:26"
+  },
+  {
+   "start": 3755.44,
+   "dur": 7.919,
+   "text": "Uh, I mean, I don't know. The black belt competition seems pretty insane. So, if you're like a comp like an actual competitor black belt, you're just like",
+   "label": "1:02:35"
+  },
+  {
+   "start": 3763.359,
+   "dur": 6.401,
+   "text": "built different. And they're typically all just like young like kids that have been rolling that they've been doing it since they're like three years old.",
+   "label": "1:02:43"
+  },
+  {
+   "start": 3769.76,
+   "dur": 5.52,
+   "text": "So, by the time they're like 20, they're like black belt and they've been competing for like 15 years and they'll literally just kill you. It's insane.",
+   "label": "1:02:49"
+  },
+  {
+   "start": 3775.28,
+   "dur": 8.16,
+   "text": "Yeah, that sounds insane. So, I get beat up. I get beat up by like kids half my age. They all think I'm like 20. So, they like treat me like",
+   "label": "1:02:55"
+  },
+  {
+   "start": 3783.44,
+   "dur": 9.28,
+   "text": "I'm 20 and I'm like on the mountain like ah. I'm like, ah. [laughter] I'm like, \"Stop. I'm 40. I'm 40.\" They're like, \"Oh, My bad, dude.",
+   "label": "1:03:03"
+  },
+  {
+   "start": 3792.72,
+   "dur": 5.668,
+   "text": "My bad, man.\" I'm like, \"Yeah, my bad.\" Yeah. Yeah. Exactly. I'm like, \"I got to go pick up my kids. I'm leaving.\"",
+   "label": "1:03:12"
+  },
+  {
+   "start": 3798.388,
+   "dur": 2.252,
+   "text": "[laughter]",
+   "label": "1:03:18"
+  },
+  {
+   "start": 3800.64,
+   "dur": 2.159,
+   "text": "Your age. All right.",
+   "label": "1:03:20"
+  },
+  {
+   "start": 3802.799,
+   "dur": 3.201,
+   "text": "Go to school, man. What's wrong with you? Why are you even here?",
+   "label": "1:03:22"
+  },
+  {
+   "start": 3806.0,
+   "dur": 4.64,
+   "text": "Yeah. [laughter] Yeah. What? You know, you don't even know multiplication tables, idiot.",
+   "label": "1:03:26"
+  },
+  {
+   "start": 3810.64,
+   "dur": 4.88,
+   "text": "You know what I'm saying? Hit him with that. Hit him with some calculus problems. Mhm.",
+   "label": "1:03:30"
+  },
+  {
+   "start": 3815.52,
+   "dur": 3.829,
+   "text": "See, trash. Well, I'm impressed. Good job, Trash.",
+   "label": "1:03:35"
+  },
+  {
+   "start": 3819.349,
+   "dur": 0.171,
+   "text": "[applause]",
+   "label": "1:03:39"
+  },
+  {
+   "start": 3819.52,
+   "dur": 6.319,
+   "text": "That's That's what I got going outside of the uh the AI world. I do a lot of physical things, you know. Mhm.",
+   "label": "1:03:39"
+  },
+  {
+   "start": 3825.839,
+   "dur": 3.681,
+   "text": "Mhm. I don't do enough things. I need to start doing this, you know.",
+   "label": "1:03:45"
+  },
+  {
+   "start": 3829.52,
+   "dur": 9.76,
+   "text": "I thought you played basketball. I started playing tennis again. So, I play tennis every week now, too. Oh, nice trash. I got trash. I got tennis elbow.",
+   "label": "1:03:49"
+  },
+  {
+   "start": 3839.28,
+   "dur": 7.44,
+   "text": "Oh my god. But you know you you compress on your injury, baby, dude. No, I literally I I put a",
+   "label": "1:03:59"
+  },
+  {
+   "start": 3846.72,
+   "dur": 8.16,
+   "text": "compression band on now, but like I can't even lift like a fiveb thing like this right now. It hurts so bad. It's been going on for weeks. Yeah. I I've",
+   "label": "1:04:06"
+  },
+  {
+   "start": 3854.88,
+   "dur": 5.439,
+   "text": "literally been eating with my left hand and writing with my left hand to avoid using it like all together.",
+   "label": "1:04:14"
+  },
+  {
+   "start": 3860.319,
+   "dur": 4.961,
+   "text": "Like it is like PT. Why don't you do like PT or something? And using my phone with my left hand.",
+   "label": "1:04:20"
+  },
+  {
+   "start": 3865.28,
+   "dur": 4.319,
+   "text": "You know how hard it is to swipe with your left hand? You know how stupid your fingers feel?",
+   "label": "1:04:25"
+  },
+  {
+   "start": 3869.599,
+   "dur": 4.161,
+   "text": "Did you get tennis elbow from being on the computer too much?",
+   "label": "1:04:29"
+  },
+  {
+   "start": 3873.76,
+   "dur": 8.0,
+   "text": "I think I got tennis elbow from prompting on my phone. [laughter] Oh my Oh, cuz you Dude, that actually that so dude that actually happened to",
+   "label": "1:04:33"
+  },
+  {
+   "start": 3881.76,
+   "dur": 8.72,
+   "text": "me. I'll be on my I'll be in my bed I'll be in my bed like this jacket [laughter] and it it messed up my elbow for like 2 months. So everywhere",
+   "label": "1:04:41"
+  },
+  {
+   "start": 3890.48,
+   "dur": 10.48,
+   "text": "I'm at right now. So five minute every five minutes you got to go like this stretch. Boom. And then you So that actually happened. That's how I know I was on my phone too much cuz my elbows actually got really messed up.",
+   "label": "1:04:50"
+  },
+  {
+   "start": 3900.96,
+   "dur": 0.639,
+   "text": "Oh my god.",
+   "label": "1:05:00"
+  },
+  {
+   "start": 3901.599,
+   "dur": 3.2,
+   "text": "So you need to That's Stop voice prompting. You know what I'm saying?",
+   "label": "1:05:01"
+  },
+  {
+   "start": 3904.799,
+   "dur": 8.401,
+   "text": "I know. I know. So I'm I'm u putting in I'm putting in um Okay. So the problem is is that I've This is getting good.",
+   "label": "1:05:04"
+  },
+  {
+   "start": 3913.2,
+   "dur": 3.359,
+   "text": "I get mania. Okay. So I like get this idea then I can't get it out of my head.",
+   "label": "1:05:13"
+  },
+  {
+   "start": 3916.559,
+   "dur": 9.441,
+   "text": "And so then that's all I want to do for like 48 hours straight. And so it I just get this problem and then I just had a problem and then I hurt myself and I feel so stupid myself [laughter] prompting.",
+   "label": "1:05:16"
+  },
+  {
+   "start": 3926.0,
+   "dur": 1.359,
+   "text": "I didn't even know this one yet.",
+   "label": "1:05:26"
+  },
+  {
+   "start": 3927.359,
+   "dur": 7.44,
+   "text": "I'm literally the first person to be injured by prompting. Okay, that is the saddest the prime prime door. We definitely didn't get it from tennis.",
+   "label": "1:05:27"
+  },
+  {
+   "start": 3934.799,
+   "dur": 1.921,
+   "text": "I got a new video.",
+   "label": "1:05:34"
+  },
+  {
+   "start": 3936.72,
+   "dur": 7.735,
+   "text": "The real dangers of AI [laughter] tennis elbow. I got to use my phone with my left hand.",
+   "label": "1:05:36"
+  },
+  {
+   "start": 3944.455,
+   "dur": 1.705,
+   "text": "[laughter]",
+   "label": "1:05:44"
+  },
+  {
+   "start": 3946.16,
+   "dur": 2.8,
+   "text": "But it's so cool what I built.",
+   "label": "1:05:46"
+  },
+  {
+   "start": 3948.96,
+   "dur": 6.8,
+   "text": "Gee, that's so bad. Yeah, you got to keep your So, when you use your phone, so what I did, you have to keep your phone your arm extended.",
+   "label": "1:05:48"
+  },
+  {
+   "start": 3955.76,
+   "dur": 7.279,
+   "text": "You can't bend it. So, I use my phone like this in bed. Well, first I stopped doing it to begin with. But also, if you're going to do it, you got to extend your arm.",
+   "label": "1:05:55"
+  },
+  {
+   "start": 3963.039,
+   "dur": 7.921,
+   "text": "So, I don't I no longer I I I uh I actually rest it on the ground and I draw like this on it. And so, I I'll draw like that.",
+   "label": "1:06:03"
+  },
+  {
+   "start": 3970.96,
+   "dur": 0.96,
+   "text": "What are you drawing?",
+   "label": "1:06:10"
+  },
+  {
+   "start": 3971.92,
+   "dur": 4.48,
+   "text": "Like when I swipe. So, instead of texting, you know, I literally Oh, I see.",
+   "label": "1:06:11"
+  },
+  {
+   "start": 3976.4,
+   "dur": 7.679,
+   "text": "Just do that. And I'll do it with my left hand and uh I don't put my phone in the bed anymore and any of that and I just hang it up.",
+   "label": "1:06:16"
+  },
+  {
+   "start": 3984.079,
+   "dur": 7.441,
+   "text": "That's good. That's good. Anyways, what a laughing at me. But [laughter] I also was getting it from reading my",
+   "label": "1:06:24"
+  },
+  {
+   "start": 3991.52,
+   "dur": 7.68,
+   "text": "Kindle too late at night. I've gone I've been reading a lot of Sun Eater and so that's a that's a better excuse. That's way bettering.",
+   "label": "1:06:31"
+  },
+  {
+   "start": 3999.2,
+   "dur": 7.119,
+   "text": "But it wasn't honest. [laughter] It was not honest if I would have just told you I got it from reading a Kindle too much at night. I appreciate I appreciate you",
+   "label": "1:06:39"
+  },
+  {
+   "start": 4006.319,
+   "dur": 3.841,
+   "text": "being forthcoming with us. You knew we were going to laugh at you and we did.",
+   "label": "1:06:46"
+  },
+  {
+   "start": 4010.16,
+   "dur": 6.879,
+   "text": "It was It [laughter] was honestly It was the iPhone Pro Max that really did it to me cuz it's super heavy compared to his prompt phone.",
+   "label": "1:06:50"
+  },
+  {
+   "start": 4017.039,
+   "dur": 3.441,
+   "text": "It's my prom phone. So, it's your prompt prompt phone. Mhm.",
+   "label": "1:06:57"
+  },
+  {
+   "start": 4020.48,
+   "dur": 6.506,
+   "text": "Anyways, there you go. I just wanted to That's That's got to be the end of the episode. I don't want to talk about That is the end of my career probably.",
+   "label": "1:07:00"
+  },
+  {
+   "start": 4026.986,
+   "dur": 1.254,
+   "text": "[laughter]",
+   "label": "1:07:06"
+  },
+  {
+   "start": 4028.24,
+   "dur": 7.839,
+   "text": "That's the intro to the episode. We'll keep this one for the end prime. So only the real ones will hear it. Okay, good.",
+   "label": "1:07:08"
+  },
+  {
+   "start": 4036.079,
+   "dur": 3.441,
+   "text": "Yeah, man. You got to do your stretches. I fixed mine in like a month.",
+   "label": "1:07:16"
+  },
+  {
+   "start": 4039.52,
+   "dur": 7.12,
+   "text": "Okay, that's good to know. I've been doing some stretches. I have a really good stretch to trash if you ever want to try it. Sit down.",
+   "label": "1:07:19"
+  },
+  {
+   "start": 4046.64,
+   "dur": 7.919,
+   "text": "I'm sitting straight out. Pinch the No, you have to do them usually on a hard surface like on a floor. Pinch your like act like you're pinching a a pencil behind your back.",
+   "label": "1:07:26"
+  },
+  {
+   "start": 4054.559,
+   "dur": 10.081,
+   "text": "Point your fingers at you. put them down and put your palms down on the ground and then lean your neck over and it'll just like your whole arm will just like whole arm all the way through the neck.",
+   "label": "1:07:34"
+  },
+  {
+   "start": 4064.64,
+   "dur": 8.08,
+   "text": "And so it's like really good just to go like that and just hold it like it's stretching so much right now. It's crazy. I've been trying to learn all the good stretches and all that.",
+   "label": "1:07:44"
+  },
+  {
+   "start": 4072.72,
+   "dur": 3.52,
+   "text": "Yeah, I've been stretching a lot. I know, dude. Welcome to being old, man.",
+   "label": "1:07:52"
+  },
+  {
+   "start": 4076.24,
+   "dur": 7.599,
+   "text": "Yeah, I don't flexibility is your armor at this age. So, wow, that's deep trash. It is deep. Pretty deep. That's pretty deep.",
+   "label": "1:07:56"
+  },
+  {
+   "start": 4083.839,
+   "dur": 6.321,
+   "text": "That's not my quote. One of my jiu-jitsu friends told me that. I was like, \"Huh, all right.\" Started touching my toes every night.",
+   "label": "1:08:03"
+  },
+  {
+   "start": 4090.16,
+   "dur": 7.36,
+   "text": "That's weird. Uh, so Casey, I would like to say at the close of this episode, thank you very much for just like giving me a proper rack. You know, like I did",
+   "label": "1:08:10"
+  },
+  {
+   "start": 4097.52,
+   "dur": 10.56,
+   "text": "not have a good rack and now I'm going to have an excellent rack and I'm going to really pursue this idea very hard and really think about how to do this the correct way.",
+   "label": "1:08:17"
+  },
+  {
+   "start": 4108.08,
+   "dur": 7.04,
+   "text": "Yeah, I'll try to send you I'll send you some pictures of my rack uh so you can take a good look at it. Reference rack. Yeah.",
+   "label": "1:08:28"
+  },
+  {
+   "start": 4115.12,
+   "dur": 8.079,
+   "text": "Uh, but unfortunately, like I said on the episode, it will be fairly useless to you because mostly what I'm doing is slotting in, you know,",
+   "label": "1:08:35"
+  },
+  {
+   "start": 4123.199,
+   "dur": 7.441,
+   "text": "things things that are for for you cases, right? Like, which is totally not what you need. So,",
+   "label": "1:08:43"
+  },
+  {
+   "start": 4130.64,
+   "dur": 8.8,
+   "text": "repeatable compactable cases is not what I get. I get open and kind of crazy. But I do love the idea of building something at some point that shuts a laptop and opening it.",
+   "label": "1:08:50"
+  },
+  {
+   "start": 4139.44,
+   "dur": 2.0,
+   "text": "It seems like a fun problem. We need robots.",
+   "label": "1:08:59"
+  },
+  {
+   "start": 4141.44,
+   "dur": 5.52,
+   "text": "I think it'll be good. robot. Let's see it. Robot next time. Mhm. All right.",
+   "label": "1:09:01"
+  },
+  {
+   "start": 4146.96,
+   "dur": 5.759,
+   "text": "Cool. Bye, everybody. [laughter] Boot up.",
+   "label": "1:09:06"
+  },
+  {
+   "start": 4152.719,
+   "dur": 8.543,
+   "text": "Five potent [singing and music] errors on my screen. Terminal coffee.",
+   "label": "1:09:12"
+  },
+  {
+   "start": 4161.262,
+   "dur": null,
+   "text": "[music] Living the dream.",
+   "label": "1:09:21"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-28T01:00:42+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T20:03:02",
+  "lines": {
+   "6": [
+    [
+     "that's their personality. I don't like to use the word person. I'm not really sure the right word for it, their persona. I don't like giving personhood to",
+     null
+    ],
+    [
+     "LLMs,",
+     "LM,"
+    ],
+    [
+     "but anyways, give them kind of",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "And so when I was building",
+     null
+    ],
+    [
+     "Mordoria,",
+     "Moria,"
+    ],
+    [
+     "the tower defense game, I would just I would give LLMs a bunch of different things like, hey, you just love clicking on UI",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "time on with",
+     null
+    ],
+    [
+     "Omarchy?\"",
+     "Omari?\""
+    ],
+    [
+     "And he's like, \"I spend like six hours all the time just straight clicking on stuff.\" And I was just like, \"Well, I've been doing this",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "during a sudo during an installation it",
+     null
+    ],
+    [
+     "exits",
+     "exit"
+    ],
+    [
+     "with a zero and it's like all done, successfully aborted and you're just like that's not like the right probably",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "just start running on real machines and like updating from something a year ago till now? Like have something with only 4",
+     null
+    ],
+    [
+     "Gigabytes",
+     "GB"
+    ],
+    [
+     "of memory and do it now. Like",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "touched a home lab. I've never even thought about what it would take.\" And now I'm out here looking at",
+     null
+    ],
+    [
+     "solenoids",
+     "selenoids"
+    ],
+    [
+     "to",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "Yeah. Yeah. Okay. Okay. It's just like it's or Sumerian or something. I don't know where the Rosetta is. Ancient Sumerian. Don't worry.",
+     null
+    ],
+    [
+     "about it",
+     ""
+    ],
+    [
+     "Okay. Ancient Sumerian. It's Sanskrit.",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "What you're building is kind of like the equivalent of like the Windows the the",
+     null
+    ],
+    [
+     "WHQL",
+     "Wickle"
+    ],
+    [
+     "Lab, the Windows hardware quality assurance.",
+     null
+    ]
+   ],
+   "45": [
+    [
+     "Tests",
+     "Test"
+    ],
+    [
+     "are failing. Make CI green. Delete the tests. CI [music] is green.",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "CI is now green.",
+     null
+    ],
+    [
+     "Ooh",
+     ""
+    ],
+    [
+     "Make my website blazingly [music] fast. No mistakes. You got it, Prime.",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "Cool stuff,",
+     null
+    ],
+    [
+     "Teej,",
+     "Tee,"
+    ],
+    [
+     "but how do we know everything about Prime's codebase? Great question. We use [music] Sentry. With it, we're able to see across the entire",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "Check them out at sentry.io. It's okay for the primogen because he's making a hetero lab. He's",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "have lots of",
+     null
+    ]
+   ],
+   "63": [
+    [
+     "Was just",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "get a big ass metal stand. So, you put Pokémon cards.",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "Oh, you're actually",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "have different laptops. I thought you were just buying like GPUs so you could just like train some models. No, I bought an A. I bought a Mac.",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "RAID. I don't need to store stuff. Any video or stuff I'm taking. I'm just",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "go to R2, right? I'm",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "be like Cloudflare, solve it for me. I'm",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "hold it",
+     null
+    ]
+   ],
+   "96": [
+    [
+     "I have a question for you question. How are you determining like what devices you're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "buy? Is it based on OS memory?",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "Uh so it's based on memory and CPU really.",
+     null
+    ],
+    [
+     "And",
+     ""
+    ],
+    [
+     "So DH just get he just literally sent me a list of five or four laptops a",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "Pi",
+     null
+    ],
+    [
+     "Pi 5.",
+     "Pi5."
+    ],
+    [
+     "So five things and a Pi 5 and just said hey go and like go buy these and figure out how to run them and make",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "Like are you doing like performance tracing",
+     null
+    ],
+    [
+     "",
+     "or"
+    ],
+    [
+     "are you just doing like just UX insurance quality assurance like really like running real things because that's",
+     null
+    ]
+   ],
+   "102": [
+    [
+     "Mike Tyson said it best everybody has a plan until you get punched in the face right and that's the problem is that you go and you open something",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "you get punched in the face and you go holy cow",
+     null
+    ]
+   ],
+   "155": [
+    [
+     "what",
+     null
+    ],
+    [
+     "you",
+     ""
+    ],
+    [
+     "I suppose once you're once you're sticking like we've got the Alienware you know 19 incher or whatever I don't",
+     null
+    ]
+   ],
+   "156": [
+    [
+     "like the Alienware",
+     null
+    ],
+    [
+     "24-inch",
+     "24in"
+    ],
+    [
+     "laptop or whatever ridiculous thing they're selling as a laptop if you're sticking that in there then sure that thing will",
+     null
+    ]
+   ],
+   "157": [
+    [
+     "overheat everyone else it'll it'll heat the whole I used a Razer gaming laptop as my first Linux laptop I",
+     null
+    ],
+    [
+     "got",
+     ""
+    ],
+    [
+     "45 minutes of battery. I",
+     null
+    ]
+   ],
+   "178": [
+    [
+     "should say there's like minmaxing and",
+     null
+    ],
+    [
+     "max-maxing",
+     "maxm maxing"
+    ],
+    [
+     "or whatever [laughter] right in the past I did do a minmaxing kind of",
+     null
+    ]
+   ],
+   "201": [
+    [
+     "It is a testing lab but I mean I I live in South Dakota sometimes power goes out. I do have a",
+     null
+    ],
+    [
+     "Generac",
+     "Generrack"
+    ],
+    [
+     "attached to this place but it will go out for like",
+     null
+    ]
+   ],
+   "207": [
+    [
+     "I was also",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "get some Shelly plugs for this as well, so I could from like",
+     null
+    ],
+    [
+     "Tailscale,",
+     "tail scale,"
+    ],
+    [
+     "connect to them, and like just power",
+     null
+    ]
+   ],
+   "237": [
+    [
+     "Exactly. It's like, oh, I'm trying to figure out if",
+     null
+    ],
+    [
+     "Omarchy",
+     "Omari"
+    ],
+    [
+     "properly, you know, if the volume goes up when I hit that, you know, or turn this knob right on the",
+     null
+    ]
+   ],
+   "240": [
+    [
+     "It's",
+     "This"
+    ],
+    [
+     "robot optimus",
+     null
+    ],
+    [
+     "It's",
+     ""
+    ],
+    [
+     "robot arm optimus. This is Optimus. It's time for Optimus. Grock Groimus.",
+     null
+    ]
+   ],
+   "242": [
+    [
+     "a bunch of little",
+     null
+    ],
+    [
+     "solenoids",
+     "selenoids"
+    ],
+    [
+     "and I do have a 3D printer so I could like 3D print like a keyboard that rests on top that the",
+     null
+    ],
+    [
+     "solenoids",
+     "selenoids"
+    ],
+    [
+     "legitimately like type on. Like that is not an impossible.",
+     null
+    ]
+   ],
+   "248": [
+    [
+     "experience on a laptop but all of when I'm thinking about if I had to do that and it was like a real job like I'm like someone",
+     null
+    ],
+    [
+     "tasked",
+     "tked"
+    ],
+    [
+     "me with like you really",
+     null
+    ]
+   ],
+   "273": [
+    [
+     "Michael Reeves to come on and it would just be a taser. [laughter] Like I would just be like, \"Hey, come help me build this.\" He's like, \"Sure. Okay. Are you going to touch that?\"",
+     null
+    ],
+    [
+     "I'm like Sure.",
+     "out of my shirt."
+    ],
+    [
+     "Ah, [screaming] what happened?",
+     null
+    ]
+   ],
+   "292": [
+    [
+     "Because Elon Musk won't give us an",
+     null
+    ],
+    [
+     "Optimus.",
+     "optimist."
+    ],
+    [
+     "Like that's the problem. He needs to come on the show. There we go.",
+     null
+    ]
+   ],
+   "297": [
+    [
+     "You have a whole different ballgame in your world. You got",
+     null
+    ],
+    [
+     "DHH",
+     "DH"
+    ],
+    [
+     "behind you.",
+     null
+    ]
+   ],
+   "313": [
+    [
+     "download like new JavaScript and so we were one of the first people to jump on this. I'm sorry I see Casey's just taking off his glasses like you son of a",
+     null
+    ],
+    [
+     "bitch",
+     ""
+    ],
+    [
+     "You were part of this. So I",
+     null
+    ]
+   ],
+   "342": [
+    [
+     "Yeah. Yeah. prove that we can connect because we do have KVM. So, we have",
+     null
+    ],
+    [
+     "PiKVM",
+     "Pi KVM"
+    ],
+    [
+     "or there's also",
+     null
+    ],
+    [
+     "JetKVM,",
+     "Jet KVM,"
+    ],
+    [
+     "but it seems like",
+     null
+    ],
+    [
+     "PiKVM",
+     "PIK KVM"
+    ],
+    [
+     "is the way to go. I",
+     null
+    ]
+   ],
+   "354": [
+    [
+     "Doritos. You",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "get Dorito fingers.",
+     null
+    ]
+   ],
+   "355": [
+    [
+     "You got to have Cheeto You",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "have a Cheeto meal beforehand",
+     null
+    ],
+    [
+     "",
+     "and"
+    ],
+    [
+     "it's [laughter]",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "be all Cheetoed up, right?",
+     null
+    ]
+   ],
+   "356": [
+    [
+     "You think",
+     null
+    ],
+    [
+     "Omarchy",
+     ""
+    ],
+    [
+     "will be able to fix Mountain Dew spills or no? Like [laughter] try that on.",
+     null
+    ]
+   ],
+   "379": [
+    [
+     "USB install. I install",
+     null
+    ],
+    [
+     "Omarchy",
+     "Omari"
+    ],
+    [
+     "from a USB quote unquote stick, but I don't want to",
+     null
+    ]
+   ],
+   "381": [
+    [
+     "exactly like a flash drive. So the computer can't tell that it's not a flash drive that's plugged in, right? So you're going to go through",
+     null
+    ],
+    [
+     "UEFI",
+     "UFI"
+    ],
+    [
+     "and you",
+     null
+    ]
+   ],
+   "384": [
+    [
+     "just have a rack mount you do one a",
+     null
+    ],
+    [
+     "1U rack-mounted low-power",
+     "one U rack mounted low power"
+    ],
+    [
+     "computer so it's not a weirdass Raspberry Pi like sitting off to the side that doesn't",
+     null
+    ]
+   ],
+   "396": [
+    [
+     "Yeah. So I actually think that like",
+     null
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "part of my design was to actually have uh a what's it called? have one of these Raspberry",
+     null
+    ],
+    [
+     "Pis",
+     "Pies"
+    ],
+    [
+     "be the controller of all",
+     null
+    ]
+   ],
+   "397": [
+    [
+     "the",
+     null
+    ],
+    [
+     "PiKVMs,",
+     "Pi KVMs,"
+    ],
+    [
+     "which thus control all the input and output to all the devices.",
+     null
+    ]
+   ],
+   "399": [
+    [
+     "I like that Brian has the thing to mount it in a rack, but was like, I'm",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "get the metal like random Costco stand",
+     null
+    ]
+   ],
+   "400": [
+    [
+     "just using it to carry Raspberry",
+     null
+    ],
+    [
+     "Pis",
+     "Pies"
+    ],
+    [
+     "around. It's just a Raspberry Pi trading card book.",
+     null
+    ]
+   ],
+   "408": [
+    [
+     "10 megabytes, I'm like damn that's crazy fast, dude. GTA 6's download 210",
+     null
+    ],
+    [
+     "Gigabytes Yeah.",
+     "GB."
+    ]
+   ],
+   "415": [
+    [
+     "I genuinely worry about this idea that I'm",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "like organize my",
+     null
+    ],
+    [
+     "cords",
+     "chords"
+    ],
+    [
+     "once and then I will develop OCD. Like I",
+     null
+    ]
+   ],
+   "422": [
+    [
+     "No more pictures. [laughter] It's",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "end where I set up like one of those LEDs where you can like have stuff go across and then it's",
+     null
+    ],
+    [
+     "gonna all fall",
+     "going"
+    ]
+   ],
+   "426": [
+    [
+     "actually a lot of the reasons why you don't like it, but I'm not",
+     null
+    ],
+    [
+     "gonna use HomeGrid and all these other software packages",
+     "going"
+    ],
+    [
+     "to",
+     null
+    ],
+    [
+     "manage everything Instead just.",
+     "use HomeG."
+    ]
+   ],
+   "444": [
+    [
+     "the app. I don't really care about what like",
+     null
+    ],
+    [
+     "Zig",
+     "Zigg"
+    ],
+    [
+     "you're writing to make the hardware devices like talk to each other like go take pictures for five hours and",
+     null
+    ]
+   ],
+   "457": [
+    [
+     "But will it really? Cuz they want me to buy the new",
+     null
+    ],
+    [
+     "ads-enabled",
+     "ads enabled"
+    ],
+    [
+     "Kindle. Like, right.",
+     null
+    ]
+   ],
+   "499": [
+    [
+     "But I go",
+     null
+    ],
+    [
+     "into",
+     "in to"
+    ],
+    [
+     "this weird place. There's like a it's like a weird little",
+     null
+    ],
+    [
+     "alcove where they just have a.",
+     "alcover."
+    ]
+   ],
+   "510": [
+    [
+     "Um and",
+     null
+    ],
+    [
+     "",
+     "it"
+    ],
+    [
+     "more times than not, someone walking by that machine probably collects Pokemon cards. You'd be surprised how many people collect cards and they're it's just upselled or upsold",
+     null
+    ]
+   ],
+   "517": [
+    [
+     "So, Target does like midnight drops depending on where you are.",
+     null
+    ],
+    [
+     "It's",
+     ""
+    ],
+    [
+     "Like midnight PT. Uh Walmart does Wednesday",
+     null
+    ]
+   ],
+   "564": [
+    [
+     "I mean, you were literally like a Starcraft pro or whatever,",
+     null
+    ],
+    [
+     "pro.",
+     "bro."
+    ],
+    [
+     "Every time we talk to you, you're like, \"Oh, yeah, you could climb like V11s.\" Yeah.",
+     null
+    ]
+   ]
+  },
+  "fixes": 69,
+  "checked_seconds": 1254.1,
+  "usd": 0.1777,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:29",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:36",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:56",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:04",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:36",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:25",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:59",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "10:51",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:06",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:13",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:34",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:43",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:58",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:06",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "17:17",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "17:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:19",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "21:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:46",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "22:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "23:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:30",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "24:45",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:26",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:48",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "25:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "26:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:16",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "27:24",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "27:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:44",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "28:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "30:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "31:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "31:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:08",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "32:26",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "33:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "33:45",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "34:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:40",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "35:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:48",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:35",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "36:44",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "36:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "37:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:39",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:53",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "39:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:24",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "40:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "40:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "40:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "41:31",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "41:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "42:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "42:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "43:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:37",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "44:44",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "44:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "45:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:43",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "46:29",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "47:15",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "47:28",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "47:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:08",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "49:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "50:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "50:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "51:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "51:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "52:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "55:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "56:07",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "56:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:49",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "58:04",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "58:18",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "59:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:02:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:04:20",
+    [
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
+}
