@@ -1165,5 +1165,282 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-28T03:13:10+00:00"
+ "added": "2026-12-28T03:13:10+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T22:13:10",
+  "lines": {
+   "5": [
+    [
+     "Um, process. The first thing that we have to do, number one, we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "annotate",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "We're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "look at",
+     null
+    ],
+    [
+     "fallacies/ironies Then we're gonna look.",
+     "fallacies slashironies."
+    ]
+   ],
+   "16": [
+    [
+     "I'm not ready to be a",
+     null
+    ],
+    [
+     "partner/cater",
+     "partner slashcater"
+    ],
+    [
+     "to someone as much as I thought I was.",
+     null
+    ]
+   ],
+   "85": [
+    [
+     "also added in some details, some context and seen some ironies. I keep having to re-record this because",
+     null
+    ],
+    [
+     "something",
+     ""
+    ],
+    [
+     "is going wrong",
+     null
+    ]
+   ],
+   "140": [
+    [
+     "here we go. Child's",
+     null
+    ],
+    [
+     "name",
+     ""
+    ],
+    [
+     "now decides they don't want to say yes. They're going to say no. Miss Anika, you cannot borrow my black marker.",
+     null
+    ]
+   ],
+   "141": [
+    [
+     "What should Miss",
+     null
+    ],
+    [
+     "Anika",
+     "Ana"
+    ],
+    [
+     "do?",
+     null
+    ]
+   ],
+   "147": [
+    [
+     "we don't have Miss",
+     null
+    ],
+    [
+     "Anika.",
+     "Ana."
+    ],
+    [
+     "We don't have unfortunately.",
+     null
+    ]
+   ],
+   "149": [
+    [
+     "who got rejected, they can just simply go find someone else, right? I wish there was a",
+     null
+    ],
+    [
+     "Miss Anika",
+     "missa"
+    ],
+    [
+     "to interject and say,",
+     null
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 221.4,
+  "usd": 0.0314,
+  "version": 3,
+  "flagged": [
+   [
+    "0:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:20",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "19:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "20:48",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
