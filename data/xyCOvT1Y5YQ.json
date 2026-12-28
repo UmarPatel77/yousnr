@@ -1197,5 +1197,390 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-28T22:50:49+00:00"
+ "added": "2026-12-28T22:50:49+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-28T17:50:50",
+  "lines": {
+   "2": [
+    [
+     "called",
+     null
+    ],
+    [
+     "Zip2",
+     "Zip to"
+    ],
+    [
+     "a media company, right?",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "Uh, which you sold a few years later for a",
+     null
+    ],
+    [
+     "paltry 307",
+     "poultry $37"
+    ],
+    [
+     "million. Then four years later, um, eBay buys PayPal. Is that",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "Um and I'm not talking about NASA either. There's Paul Allen. Uh there's the European Space Agency and Boeing and",
+     null
+    ],
+    [
+     "Lockheed",
+     "Loheed"
+    ],
+    [
+     "Martin, the Chinese, the",
+     null
+    ]
+   ],
+   "63": [
+    [
+     "So uh so that doubles the problem really. So I mean what Branson is doing from a technological standpoint is building something that can cross the English Channel. What we're building is something that can",
+     null
+    ],
+    [
+     "circumnavigate",
+     "circumn"
+    ],
+    [
+     "the globe.",
+     null
+    ]
+   ],
+   "71": [
+    [
+     "I I don't think actually I don't think uh there's much criticism. I mean, Boeing and",
+     null
+    ],
+    [
+     "Lockheed",
+     "Loheed"
+    ],
+    [
+     "of course that they would criticize, but I don't think any of the entrepreneurial guys would",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "Well, the long-term ultimate objective, the the holy grail is we would like to help make life",
+     null
+    ],
+    [
+     "multiplanetary.",
+     "multilanetary."
+    ],
+    [
+     "That's really what we'd like to do.",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "And you'll start with well, Mars. Mars is the only viable planet. Viable planet. So,",
+     null
+    ],
+    [
+     "multiplanetary",
+     "multilanetary"
+    ],
+    [
+     "life.",
+     null
+    ]
+   ],
+   "83": [
+    [
+     "Yeah, it's help make life",
+     null
+    ],
+    [
+     "multiplanetary.",
+     "multilanetary."
+    ],
+    [
+     "I think that's an important thing.",
+     null
+    ]
+   ],
+   "112": [
+    [
+     "Yes, absolutely. 0 to 60",
+     null
+    ],
+    [
+     "in",
+     ""
+    ],
+    [
+     "under 4 seconds. It's faster better acceleration than any uh Porsche currently in production and any Ferrari except the Enzo. Um and it's twice the energy",
+     null
+    ]
+   ],
+   "114": [
+    [
+     "Let me ask the obvious. Well, and you don't look like one of those guys who's trying too hard in",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "Ferrari. Absolutely.",
+     null
+    ]
+   ],
+   "117": [
+    [
+     "In a,",
+     "You know,"
+    ],
+    [
+     "bright banana yellow uh Lamborghini or or or Ferrari. I mean, there's something I should point out about Tesla, which is uh we didn't you",
+     null
+    ]
+   ],
+   "141": [
+    [
+     "Right. The company's named after",
+     null
+    ],
+    [
+     "Nikola",
+     "Nicola"
+    ],
+    [
+     "Tesla who was an inventor. Uh he was originally from uh the sort of the area",
+     null
+    ]
+   ]
+  },
+  "fixes": 12,
+  "checked_seconds": 311.0,
+  "usd": 0.0441,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:31",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:20",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
