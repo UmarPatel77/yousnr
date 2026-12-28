@@ -2418,16 +2418,16 @@
  "source": "youtube",
  "added": "2026-12-22T23:40:39+00:00",
  "corrected": {
-  "mode": "selective",
+  "mode": "full",
   "engines": [
    "elevenlabs",
    "assemblyai"
   ],
-  "at": "2026-12-22T18:40:39",
+  "at": "2026-12-28T14:59:17",
   "lines": {
    "1": [
     [
-     "Pitch Deck",
+     "Deck",
      "tech"
     ],
     [
@@ -2461,31 +2461,73 @@
      "Courage"
     ],
     [
-     "Labs as",
+     "Labs as overcharges.",
      null
-    ],
-    [
-     "our judges this is.",
-     "overcharges."
     ]
    ],
-   "15": [
+   "5": [
     [
-     "prepare people for the pitch tech competi competition",
+     "accuracy or correctness of whatever told here by our startup",
      null
     ],
     [
-     "in",
+     "pitchers",
+     "teachers"
+    ],
+    [
+     "or judges.",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "on using this link and if you anybody wants to have a online pitch",
+     null
+    ],
+    [
+     "deck",
+     "tech"
+    ],
+    [
+     "presentation please book your time using",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "pitch",
+     null
+    ],
+    [
+     "deck",
+     "tech"
+    ],
+    [
+     "competition in our panel or any as an audience, please let me know to arrange it. Okay, any questions about our plans?",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "uh for this uh pitch",
+     null
+    ],
+    [
+     "deck",
      ""
     ],
     [
-     "summit 4 and as Sanjay told Sanjay and other people will",
+     "presentation in our events. Okay. Any questions for me?",
      null
     ]
    ],
    "19": [
     [
-     "Resza and Nicole",
+     "Reza",
+     "Resza"
+    ],
+    [
+     "and Nicole",
      null
     ],
     [
@@ -2493,15 +2535,7 @@
      "were"
     ],
     [
-     "judges first introduce yourself and then Sanjay starts uh his deck. Nicole",
-     null
-    ],
-    [
-     "Reza",
-     "Resza"
-    ],
-    [
-     "whoever go ahead.",
+     "judges first introduce yourself and then Sanjay starts uh his deck. Nicole Resza whoever go ahead.",
      null
     ]
    ],
@@ -2535,6 +2569,80 @@
      null
     ]
    ],
+   "23": [
+    [
+     "largest uh, advocacy group for small and medium-sized businesses.",
+     null
+    ],
+    [
+     "",
+     "is"
+    ],
+    [
+     "I've worked in provincial government and for the last seven years I've been working in um",
+     null
+    ]
+   ],
+   "31": [
+    [
+     "startup company, but I'm involved with a couple of uh R&D projects. One of the projects I'm working right now is",
+     null
+    ],
+    [
+     "",
+     "u"
+    ]
+   ],
+   "33": [
+    [
+     "I'm very interested in the simulation and how it can",
+     null
+    ],
+    [
+     "replace",
+     "be placed"
+    ],
+    [
+     "clinical trials. That's uh makes me very excited",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "about the presentation tonight.",
+     null
+    ],
+    [
+     "Reza",
+     "Raza"
+    ],
+    [
+     "from",
+     null
+    ],
+    [
+     "Swift",
+     "Sweet"
+    ],
+    [
+     "Lifesaver.",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "Thanks",
+     null
+    ],
+    [
+     "Reza.",
+     "Raza."
+    ],
+    [
+     "Okay Sanjay you can start after you finish your presentation. I uh",
+     null
+    ]
+   ],
    "40": [
     [
      "proud of this. Our company is a life sciences innovation company and it's",
@@ -2557,6 +2665,72 @@
      null
     ]
    ],
+   "42": [
+    [
+     "computer model of uh a",
+     null
+    ],
+    [
+     "microneedle",
+     "micro needle"
+    ],
+    [
+     "drug delivery system uh on the top left and",
+     null
+    ]
+   ],
+   "44": [
+    [
+     "microfluidic",
+     "micrfluidic"
+    ],
+    [
+     "device that I actually 3D biorinted in Toronto a few weeks ago.",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "uh and this is to be held in uh western research parks",
+     null
+    ],
+    [
+     "round",
+     "around"
+    ],
+    [
+     "about 1:00 tomorrow. It runs for about 2 hours and",
+     null
+    ]
+   ],
+   "52": [
+    [
+     "the uh founder of this company. I",
+     null
+    ],
+    [
+     "similarly",
+     "summarially"
+    ],
+    [
+     "have a PhD in applied mathematics from many many many years",
+     null
+    ]
+   ],
+   "55": [
+    [
+     "off by uh expressing my",
+     null
+    ],
+    [
+     "thorough",
+     "sorrow"
+    ],
+    [
+     "and sincere gratitude to our uh",
+     null
+    ]
+   ],
    "56": [
     [
      "everinccreasing spectrum of collaborators, partners,",
@@ -2568,6 +2742,48 @@
     ],
     [
      "supporters and we are extremely grateful",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "purpose and approach of MVT and",
+     null
+    ],
+    [
+     "Silico",
+     "silicon"
+    ],
+    [
+     "our company is pretty straightforward.",
+     null
+    ]
+   ],
+   "61": [
+    [
+     "this for underserved diseases. Most companies uh are chasing solutions for uh widespread and",
+     null
+    ],
+    [
+     "high-value",
+     "high value"
+    ],
+    [
+     "diseases",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "is both",
+     null
+    ],
+    [
+     "cost-effective",
+     "cost-ffective"
+    ],
+    [
+     "and delivered at speed to our clients. Now to do this what we do is we uh use a combination of",
      null
     ]
    ],
@@ -2585,17 +2801,79 @@
      null
     ]
    ],
-   "69": [
+   "70": [
     [
-     "practices",
+     "and clinical trials. But as",
      null
     ],
     [
-     "to",
-     "do"
+     "Reza",
+     "Resza"
     ],
     [
-     "derisk uh the the biomedical research and development at each stage of discovery, animal testing",
+     "has just said uh we we we believe no no we",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "conventional R&D uh prototyping and animal testing is highly expensive",
+     null
+    ],
+    [
+     "resource-intensive",
+     "resource intensive"
+    ],
+    [
+     "it's not easy at all",
+     null
+    ]
+   ],
+   "78": [
+    [
+     "to translate from human to animal which adds a",
+     null
+    ],
+    [
+     "time-consuming",
+     "time consuming"
+    ],
+    [
+     "component to it and quite",
+     null
+    ],
+    [
+     "",
+     "quite"
+    ],
+    [
+     "often uh because uh",
+     null
+    ]
+   ],
+   "83": [
+    [
+     "Here's",
+     "He's"
+    ],
+    [
+     "an",
+     null
+    ],
+    [
+     "here's here's",
+     "he he's"
+    ],
+    [
+     "a sobering example in that I",
+     null
+    ],
+    [
+     "No",
+     ""
+    ],
+    [
+     "no all of us know that women's",
      null
     ]
    ],
@@ -2613,17 +2891,17 @@
      null
     ]
    ],
-   "91": [
+   "92": [
     [
-     "out in Europe uh the UK",
+     "They are suggesting",
      null
     ],
     [
-     "Innovate",
-     "innov"
+     "roadmaps.",
+     "road maps."
     ],
     [
-     "centers and in the European Union the medical devices regulations and all of them.",
+     "They are even suggesting bills which we expect to become law and compliance requirements",
      null
     ]
    ],
@@ -2638,6 +2916,20 @@
     ],
     [
      "to",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "start its affairs to get on the growth trajectory as soon as possible and to drive the",
+     null
+    ],
+    [
+     "point",
+     "port"
+    ],
+    [
+     "home even more.",
      null
     ]
    ],
@@ -2666,6 +2958,16 @@
     ],
     [
      "clinical trials and uh",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "supercomputer",
+     "supercomput"
+    ],
+    [
+     "it will and that computer will have all our computer simulations.",
      null
     ]
    ],
@@ -2711,6 +3013,100 @@
      null
     ]
    ],
+   "111": [
+    [
+     "humanlike",
+     null
+    ],
+    [
+     "in vitro",
+     "invitro"
+    ],
+    [
+     "systems is what we have just finished designing. This summer we spent designing all of this",
+     null
+    ]
+   ],
+   "117": [
+    [
+     "Pollock",
+     "pollen"
+    ],
+    [
+     "and the best it has given me so far and this is a very recent experience from last week and I'm going to show you",
+     null
+    ]
+   ],
+   "119": [
+    [
+     "good for say for example G making us giggle a little",
+     null
+    ],
+    [
+     "bit",
+     ""
+    ],
+    [
+     "make us smile a little bit, cause a little bit of dopamine release and make us feel satisfied about ourselves.",
+     null
+    ]
+   ],
+   "120": [
+    [
+     "So, so as opposed and as a as a",
+     null
+    ],
+    [
+     "real-world",
+     "real world"
+    ],
+    [
+     "confirmation, here's what ordinary",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "but uh that's not what the artificial",
+     null
+    ],
+    [
+     "intelligence",
+     "intelligent"
+    ],
+    [
+     "that we intend to use is supposed to be doing here. It's supposed",
+     null
+    ]
+   ],
+   "128": [
+    [
+     "better than current industry standards is illustrated on this slide where on the",
+     null
+    ],
+    [
+     "left-hand",
+     "left hand"
+    ],
+    [
+     "side a benchmarking study",
+     null
+    ]
+   ],
+   "129": [
+    [
+     "that uh the outcomes of which I witnessed recently in April in Montreal are shown on the",
+     null
+    ],
+    [
+     "left-hand",
+     "left hand"
+    ],
+    [
+     "side while uh",
+     null
+    ]
+   ],
    "130": [
     [
      "the outcomes of our",
@@ -2741,6 +3137,34 @@
      null
     ]
    ],
+   "132": [
+    [
+     "In contrast, our",
+     null
+    ],
+    [
+     "knowledge-driven",
+     "knowledge"
+    ],
+    [
+     "computer modeling and simulation does have a higher success rate in biotechnology",
+     null
+    ]
+   ],
+   "134": [
+    [
+     "comparatively straightforward to implement.",
+     null
+    ],
+    [
+     "And",
+     "Add"
+    ],
+    [
+     "in comparison uh our structure and physics based, knowledge",
+     null
+    ]
+   ],
    "142": [
     [
      "long ago as in",
@@ -2752,6 +3176,20 @@
     ],
     [
      "Marx's days but people remain our infrastructure so we are",
+     null
+    ]
+   ],
+   "149": [
+    [
+     "discovery stage as shown on the",
+     null
+    ],
+    [
+     "left-hand",
+     "left hand"
+    ],
+    [
+     "side of uh this graph here. So vertical axis is issues uh resolved and",
      null
     ]
    ],
@@ -2783,6 +3221,20 @@
      null
     ]
    ],
+   "157": [
+    [
+     "So with all of this set up, so we we will have a lab. We we know that our approach is",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "work. And so as",
+     null
+    ]
+   ],
    "159": [
     [
      "diseases in the women's uh uh disease uh sector in the",
@@ -2797,17 +3249,17 @@
      null
     ]
    ],
-   "161": [
+   "160": [
     [
-     "kinds of",
+     "sector. That's what's driving our progression. Even if we focus on",
      null
     ],
     [
-     "physics",
-     "physicses"
+     "femtech,",
+     "fee,"
     ],
     [
-     "and biologies and computer sciences in this. uh uh the the the the other sort of meaning of this",
+     "we have the opportunity to explore all",
      null
     ]
    ],
@@ -2817,7 +3269,7 @@
      null
     ],
     [
-     "Femtech",
+     "femtech",
      "feech"
     ],
     [
@@ -2849,15 +3301,7 @@
    ],
    "170": [
     [
-     "teenage women and girls can uh pick up from",
-     null
-    ],
-    [
-     "local pharmacies",
-     "localarmacies"
-    ],
-    [
-     "uh in light of undiagnosed",
+     "teenage women and girls can uh pick up from localarmacies uh in light of undiagnosed",
      null
     ],
     [
@@ -2915,6 +3359,20 @@
      null
     ]
    ],
+   "175": [
+    [
+     "our relationship",
+     null
+    ],
+    [
+     "",
+     "ship"
+    ],
+    [
+     "with our academic partners and so with that a little bit more information about our beta projects",
+     null
+    ]
+   ],
    "180": [
     [
      "than that for the",
@@ -2929,17 +3387,125 @@
      null
     ]
    ],
-   "189": [
+   "188": [
     [
-     "Johnson's, the",
+     "the lack of innovation within the uh ecosystems. So the Johnson",
      null
     ],
     [
-     "Mercks,",
-     "Merics,"
+     "",
+     "and"
+    ]
+   ],
+   "190": [
+    [
+     "according to this respected sort of uh market research agency in",
+     null
     ],
     [
-     "the Amgens keep looking for meaningful and useful innovations in their pipelines and uh",
+     "part.",
+     "par."
+    ]
+   ],
+   "193": [
+    [
+     "because that is what is essential for fueling the future of MVT in",
+     null
+    ],
+    [
+     "Silico.",
+     "silicon."
+    ],
+    [
+     "Uh",
+     null
+    ]
+   ],
+   "200": [
+    [
+     "hurdles and barriers.",
+     null
+    ],
+    [
+     "Yep.",
+     "Yeah."
+    ],
+    [
+     "And so there's always policy and leg legislation that we have to overcome.",
+     null
+    ]
+   ],
+   "206": [
+    [
+     "products and we are a contract research organization to get started",
+     null
+    ],
+    [
+     "That's",
+     "by"
+    ],
+    [
+     "fine and",
+     null
+    ]
+   ],
+   "218": [
+    [
+     "Insilico",
+     "Incilico"
+    ],
+    [
+     "Medicine all uh have have space and programs that can benefit from our",
+     null
+    ]
+   ],
+   "236": [
+    [
+     "function within",
+     null
+    ],
+    [
+     "FemTech.",
+     "fee."
+    ],
+    [
+     "And to fuel all this we are now uh raising funds to help ourselves and any help is appreciated.",
+     null
+    ]
+   ],
+   "239": [
+    [
+     "thanks Sanjay for the great presentation actually it was not a pitch",
+     null
+    ],
+    [
+     "deck",
+     "tech"
+    ],
+    [
+     "presentation that was an academic presentation",
+     null
+    ]
+   ],
+   "240": [
+    [
+     "but that's great so please Nicole and",
+     null
+    ],
+    [
+     "Reza",
+     "Resza"
+    ],
+    [
+     "give your feedback",
+     null
+    ],
+    [
+     "Reza",
+     ""
+    ],
+    [
+     "I'll invite you to start after you. The stage is yours, Nicole.",
      null
     ]
    ],
@@ -2962,6 +3528,34 @@
     ],
     [
      "who are on the case.",
+     null
+    ]
+   ],
+   "251": [
+    [
+     "So, so, so we are we are working through we have certain non-negotiables",
+     null
+    ],
+    [
+     "in",
+     "and"
+    ],
+    [
+     "that this kind of thing never going to take",
+     null
+    ]
+   ],
+   "254": [
+    [
+     "Great. Okay. So, you're on the right track for evaluation",
+     null
+    ],
+    [
+     "valuation",
+     "evaluation"
+    ],
+    [
+     "sorry and the other thing um",
      null
     ]
    ],
@@ -3009,6 +3603,24 @@
      null
     ]
    ],
+   "265": [
+    [
+     "Yep.",
+     "Yeah."
+    ],
+    [
+     "So uh to uh go to your first qu sorry I forgot",
+     null
+    ],
+    [
+     "the",
+     "your"
+    ],
+    [
+     "first question.",
+     null
+    ]
+   ],
    "267": [
     [
      "Yes, pardon me. So in terms of",
@@ -3023,6 +3635,26 @@
      null
     ]
    ],
+   "270": [
+    [
+     "the high value is but I recently was at a trade show in Vancouver where I learned that the typical sort of",
+     null
+    ],
+    [
+     "timescale",
+     "time"
+    ]
+   ],
+   "271": [
+    [
+     "",
+     "scale"
+    ],
+    [
+     "of these relationships between large enterprise and my kind of company is 20 years 30 years and the value of",
+     null
+    ]
+   ],
    "273": [
     [
      "to diligently apply ourselves to make a meaningful relationship with those two or three companies the",
@@ -3033,7 +3665,25 @@
      "mer"
     ],
     [
-     "or the nanons",
+     "or the",
+     null
+    ],
+    [
+     "NanIons",
+     "nanons"
+    ]
+   ],
+   "274": [
+    [
+     "or",
+     null
+    ],
+    [
+     "Insilico",
+     "insilic"
+    ],
+    [
+     "trials and that's that. Now coming to your second concern and and I share that concern with you. It's a very",
      null
     ]
    ],
@@ -3051,9 +3701,121 @@
      null
     ]
    ],
+   "290": [
+    [
+     "The second more relevant example is that there is a large enterprise called",
+     null
+    ],
+    [
+     "Bayer.",
+     "buyer."
+    ]
+   ],
+   "302": [
+    [
+     "provider and you're providing services to other companies until such",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "point that you develop your own solutions that you kind of talked about in which case you could",
+     null
+    ]
+   ],
+   "327": [
+    [
+     "that you can get those",
+     null
+    ],
+    [
+     "high-value",
+     "high value"
+    ],
+    [
+     "contracts that will help you to scale and grow. But I think it would be beneficial to for us to understand more",
+     null
+    ]
+   ],
+   "337": [
+    [
+     "steps are, how to get there. and somebody who has specific knowledge in the health system is",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "be really really important because the trajectory",
+     null
+    ]
+   ],
+   "339": [
+    [
+     "Um I'm also curious about the focus on",
+     null
+    ],
+    [
+     "femtech",
+     "fee"
+    ],
+    [
+     "and if there's anybody on the team that specializes in",
+     null
+    ],
+    [
+     "femtech in any",
+     "fem"
+    ]
+   ],
+   "340": [
+    [
+     "in any capacity or like why why",
+     null
+    ],
+    [
+     "femtech?",
+     "fech?"
+    ],
+    [
+     "uh",
+     null
+    ]
+   ],
+   "341": [
+    [
+     "femtech",
+     "fem"
+    ],
+    [
+     "is because so so this sort of my",
+     null
+    ]
+   ],
+   "346": [
+    [
+     "Maman",
+     "My man"
+    ],
+    [
+     "is a",
+     null
+    ],
+    [
+     "femtech",
+     "fem"
+    ],
+    [
+     "and she has convinced me to go down the route of drug delivery systems for",
+     null
+    ]
+   ],
    "347": [
     [
-     "For in vitro",
+     "in vitro",
      "invitro"
     ],
     [
@@ -3061,11 +3823,39 @@
      null
     ],
     [
-     "Femtech.",
+     "femtech.",
      "feech."
     ],
     [
      "It could just as well be called injections.",
+     null
+    ]
+   ],
+   "349": [
+    [
+     "You know but",
+     null
+    ],
+    [
+     "femtech",
+     "feech"
+    ],
+    [
+     "is something close to my heart. Uh I've had people in my",
+     null
+    ]
+   ],
+   "355": [
+    [
+     "the drug drug interactions, the protein protein interactions, the",
+     null
+    ],
+    [
+     "drug-protein",
+     "drug protein"
+    ],
+    [
+     "interactions, all kinds of things.",
      null
     ]
    ],
@@ -3075,17 +3865,59 @@
      null
     ],
     [
-     "Femtech So one thing.",
+     "femtech.",
      "fentech."
+    ]
+   ],
+   "360": [
+    [
+     "for example let's say just for",
+     null
+    ],
+    [
+     "example's",
+     "example"
+    ],
+    [
+     "sake 200,000 uh 200,000",
+     null
     ]
    ],
    "362": [
     [
-     "you know the diagnostic",
+     "diagnostic",
      "diagn agnostic"
     ],
     [
      "tools or or other tools are not adequate. Yep.",
+     null
+    ]
+   ],
+   "372": [
+    [
+     "billion in one week they they're just going to lose interest",
+     null
+    ],
+    [
+     "",
+     "you know"
+    ],
+    [
+     "and if I say I'm drawing parallels with other",
+     null
+    ]
+   ],
+   "373": [
+    [
+     "companies they're just going to say you are not there",
+     null
+    ],
+    [
+     "yet",
+     "that"
+    ],
+    [
+     "so so is the is the reason why I sort of",
      null
     ]
    ],
@@ -3127,7 +3959,15 @@
    ],
    "386": [
     [
-     "what Nicole said about the storytelling, how to incorporate that into your pitch deck and I really like your quote on",
+     "what Nicole said about the storytelling, how to incorporate that into your pitch deck and I really",
+     null
+    ],
+    [
+     "liked",
+     "like"
+    ],
+    [
+     "your quote on",
      null
     ],
     [
@@ -3170,519 +4010,61 @@
      "Marx is very paradoxical. So I really liked it. Yeah",
      null
     ]
+   ],
+   "393": [
+    [
+     "uh so it has to be very shorter time. So our time was supposed to be 10 to 12 minutes. In our summit",
+     null
+    ],
+    [
+     "4",
+     "for"
+    ],
+    [
+     "we will give",
+     null
+    ]
+   ],
+   "394": [
+    [
+     "around seven minutes to the uh startup",
+     null
+    ],
+    [
+     "pitchers.",
+     "features."
+    ],
+    [
+     "So this",
+     null
+    ],
+    [
+     "pitch deck",
+     "speech take"
+    ],
+    [
+     "was very long. Uh maybe investors don't like to",
+     null
+    ]
+   ],
+   "397": [
+    [
+     "Yeah. Okay. Thank you everyone. Our next uh pitch",
+     null
+    ],
+    [
+     "deck",
+     "tech"
+    ],
+    [
+     "presentation is on next Thursday. I wonder if you register and",
+     null
+    ]
    ]
   },
-  "fixes": 63,
-  "checked_seconds": 827.7,
-  "usd": 0.1171,
-  "version": 3,
-  "flagged": [
-   [
-    "0:11",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "0:20",
-    [
-     "name not in the title/description",
-     "rare word"
-    ]
-   ],
-   [
-    "1:15",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "1:22",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "2:02",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "2:33",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "2:49",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "3:28",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "4:30",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "5:15",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "5:47",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "6:53",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "7:23",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "8:40",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "9:06",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "9:50",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "10:58",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "11:58",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "12:16",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "12:34",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "12:42",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "13:17",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "13:59",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "14:11",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "14:28",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "14:34",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "14:43",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "16:53",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "17:26",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "18:55",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "19:03",
-    [
-     "name not in the title/description",
-     "unusual acronym"
-    ]
-   ],
-   [
-    "19:17",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "20:05",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "20:23",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "20:44",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "21:26",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "21:43",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "21:52",
-    [
-     "rare word",
-     "unusual acronym"
-    ]
-   ],
-   [
-    "22:20",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "22:58",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "23:07",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "23:16",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "23:26",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "23:33",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "24:24",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "24:30",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "24:38",
-    [
-     "rare word",
-     "unusual acronym"
-    ]
-   ],
-   [
-    "25:34",
-    [
-     "name not in the title/description",
-     "rare word"
-    ]
-   ],
-   [
-    "27:11",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "27:33",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "27:41",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "28:28",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "29:04",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "29:12",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "29:19",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "33:35",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "33:42",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "34:15",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "34:25",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "35:21",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "35:42",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "36:37",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "36:46",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "37:37",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "38:34",
-    [
-     "name not in the title/description",
-     "rare word"
-    ]
-   ],
-   [
-    "41:49",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "42:30",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "43:42",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "45:32",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "46:05",
-    [
-     "name not in the title/description",
-     "rare word"
-    ]
-   ],
-   [
-    "46:22",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "47:03",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "47:25",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "48:08",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "49:47",
-    [
-     "rare word"
-    ]
-   ],
-   [
-    "50:02",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "50:27",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "50:39",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "50:49",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "51:22",
-    [
-     "unusual acronym"
-    ]
-   ],
-   [
-    "51:29",
-    [
-     "name not in the title/description"
-    ]
-   ],
-   [
-    "51:36",
-    [
-     "name not in the title/description",
-     "unusual acronym"
-    ]
-   ],
-   [
-    "53:07",
-    [
-     "name not in the title/description"
-    ]
-   ]
-  ]
+  "fixes": 134,
+  "checked_seconds": 3197,
+  "usd": 0.4529,
+  "version": 3
  }
 }
