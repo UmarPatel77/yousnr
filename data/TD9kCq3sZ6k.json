@@ -445,5 +445,259 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-28T23:48:36+00:00"
+ "added": "2026-12-28T23:48:36+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-28T18:48:36",
+  "lines": {
+   "7": [
+    [
+     "to totally um like mess he may be here so yeah I'm going totally mess up his surname but it's something like",
+     null
+    ],
+    [
+     "Sedlowski",
+     "Sadowski"
+    ],
+    [
+     "or",
+     null
+    ],
+    [
+     "Chedlowski or something like that",
+     "chowski"
+    ]
+   ],
+   "11": [
+    [
+     "which is definitely not like that in in basically any respect uh and so we decided to go to Buenos",
+     null
+    ],
+    [
+     "Aires",
+     "arees"
+    ],
+    [
+     "and just um like hack all day in cafes on trying",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "tourists ever in that I still have not seen like a single sight or anything",
+     null
+    ],
+    [
+     "In Buenos Aires",
+     "IR"
+    ],
+    [
+     "we just like got up went to a cafe and like hacked all day um and at the end of",
+     null
+    ]
+   ],
+   "25": [
+    [
+     "and so Paul",
+     null
+    ],
+    [
+     "Buchheit",
+     "buite"
+    ],
+    [
+     "has this great story about um about building Gmail uh or like he kind of repurposed um the Google",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "Groups code which predates Gmail uh to build",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "Gmail and so uh like he built the first working prototype in an afternoon and you know it just uh it",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "requests from there and so Ross",
+     null
+    ],
+    [
+     "Boucher",
+     "bu"
+    ],
+    [
+     "was actually the very first user of stripe um uh he was at a company called Tui",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "him or no yeah I I I can't remember it's all fuzzy",
+     null
+    ],
+    [
+     "Math",
+     "MTH"
+    ],
+    [
+     "at this point but but but it was very um was very much driven by basically you",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "sort of software side of",
+     null
+    ],
+    [
+     "Stripe",
+     "Stripes"
+    ],
+    [
+     "should",
+     null
+    ],
+    [
+     "look",
+     "looked"
+    ],
+    [
+     "like I mean you can kind of imagine it but then like how do you possibly reconcile all of that with like the financial infrastructure and",
+     null
+    ]
+   ],
+   "43": [
+    [
+     "went back to school and we sort of finished the next semester and we decided to to work on it um uh out in",
+     null
+    ],
+    [
+     "Palo Alto",
+     "paloalto"
+    ],
+    [
+     "over the next summer and I guess that's when we that that's when we",
+     null
+    ]
+   ]
+  },
+  "fixes": 11,
+  "checked_seconds": 152.1,
+  "usd": 0.0215,
+  "version": 3,
+  "flagged": [
+   [
+    "0:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:14",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:46",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:19",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:25",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:33",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:38",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:15",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
