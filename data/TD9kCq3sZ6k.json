@@ -1,0 +1,449 @@
+{
+ "id": "TD9kCq3sZ6k",
+ "title": "Patrick Collison (Stripe) - Birth of Stripe and initial growth",
+ "channel": "Startup Grind Local",
+ "published": "20140628",
+ "description": "In 2005 at the age of 16, Patrick Collison was the recipient of the 41st Young Scientist of the Year for his work with Lisp. Before Patrick's last year of High School he left early to attend MIT. During his first quarter of freshman year, Patrick founded Auctomatic and joined Y Combinator. At the age of 19 and ten months after incorporating, the company was bought by Live Current Media for $5MM. In early 2010 John and his brother Patrick began working on Stripe together. See the full interview here: http://startupgrind.com/event/startup-grind-silicon-valley-hosted-patrick-collison-founder-of-stripe/. This is a short clip from the interview originally held on April 25, 2012.",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The origins of Stripe"
+  },
+  {
+   "start": 32,
+   "title": "Chapter 2: Building the prototype"
+  },
+  {
+   "start": 147,
+   "title": "Chapter 3: First users and manual work"
+  },
+  {
+   "start": 300,
+   "title": "Chapter 4: The product and scaling"
+  },
+  {
+   "start": 362,
+   "title": "Chapter 5: Marketing and growth"
+  }
+ ],
+ "duration": 541,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/TD9kCq3sZ6k/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiwqLKdBQ==|48#27#100#10#10#0#default#rs$AOn4CLBjHXzBfO3Sf1kkKaCNnIjgdIdjXg|80#45#110#10#10#5000#M$M#rs$AOn4CLA5Ajxxvn1n72imzZBdCsZ5mPaA5g|160#90#110#5#5#5000#M$M#rs$AOn4CLAQHfUC83SL4VSTBKFGNM6MNYUvvg",
+ "segments": [
+  {
+   "start": 0.32,
+   "dur": 7.16,
+   "text": "so uh Paul Graham has talked about used you guys as this example as of you know really attacking very very difficult",
+   "label": "0:00"
+  },
+  {
+   "start": 7.48,
+   "dur": 8.6,
+   "text": "problems and people that he he he uses comparison of how many like recipe websites he's gotten you know how many pitches he's gotten over the years first",
+   "label": "0:07"
+  },
+  {
+   "start": 16.08,
+   "dur": 8.68,
+   "text": "is no one ever pitched this idea so and because it was so big it was you you're solving such a huge problem um where did you even start I mean where where does",
+   "label": "0:16"
+  },
+  {
+   "start": 24.76,
+   "dur": 7.72,
+   "text": "something like that even begin um so so we didn't really know uh where start uh and like I definitely wouldn't",
+   "label": "0:24"
+  },
+  {
+   "start": 32.48,
+   "dur": 7.96,
+   "text": "pretend that we did uh and I mean I would have started by like crying you know in the fetal position or something I mean it's like you know did you it's",
+   "label": "0:32"
+  },
+  {
+   "start": 40.44,
+   "dur": 8.68,
+   "text": "just you and your brother right so so basically we faked it um so what we did was um we decided to go on holiday and",
+   "label": "0:40"
+  },
+  {
+   "start": 49.12,
+   "dur": 9.399,
+   "text": "just like go hack somewhere uh and maybe I don't know how to pronounce his name um but this is Guy uh mat and I'm going",
+   "label": "0:49"
+  },
+  {
+   "start": 58.519,
+   "dur": 7.28,
+   "text": "to totally um like mess he may be here so yeah I'm going totally mess up his surname but it's something like Sadowski or chowski",
+   "label": "0:58"
+  },
+  {
+   "start": 65.799,
+   "dur": 8.481,
+   "text": "or something like that I apologize match if you ever see this uh his website is ids.com and uh and he's a really good writer and",
+   "label": "1:05"
+  },
+  {
+   "start": 74.28,
+   "dur": 8.72,
+   "text": "he um he wrote this these the series of blog posts about Buenos arees uh and how it's like the best place ever to go and hack because it's really cheap and",
+   "label": "1:14"
+  },
+  {
+   "start": 83.0,
+   "dur": 8.439,
+   "text": "everything's open really late and there's like Wi-Fi everywhere and the climate's really nice and everything and so John and I were facing this winter in Cambridge Massachusetts uh which is",
+   "label": "1:23"
+  },
+  {
+   "start": 91.439,
+   "dur": 7.521,
+   "text": "which is definitely not like that in in basically any respect uh and so we decided to go to Buenos arees and just um like hack all day in cafes on trying",
+   "label": "1:31"
+  },
+  {
+   "start": 98.96,
+   "dur": 7.92,
+   "text": "to build a prototype here and so we did that and it turns out to be basically exactly as described and so if ever like you just want to go and like work on something sort of single-mindedly for a",
+   "label": "1:38"
+  },
+  {
+   "start": 106.88,
+   "dur": 8.4,
+   "text": "month I cannot recommend uh putting IR more highly we spent like $10 a day and the weather was gorgeous and like bizarrely all of the cafes have Wi-Fi",
+   "label": "1:46"
+  },
+  {
+   "start": 115.28,
+   "dur": 7.68,
+   "text": "for no reason that I can discern like much more than as the extent here um all the restaurant open really late uh in that we were turned away from",
+   "label": "1:55"
+  },
+  {
+   "start": 122.96,
+   "dur": 7.4,
+   "text": "restaurants at like 9:00 in the evening because it was too early um all the bars are open until like 5 a.m. people only start going to bars at 2 a.m. and nobody",
+   "label": "2:02"
+  },
+  {
+   "start": 130.36,
+   "dur": 8.64,
+   "text": "gets up before midday and so basically it's like an entire city on a hacker schedule uh uh and and we were like the worst",
+   "label": "2:10"
+  },
+  {
+   "start": 139.0,
+   "dur": 8.08,
+   "text": "tourists ever in that I still have not seen like a single sight or anything IR we just like got up went to a cafe and like hacked all day um and at the end of",
+   "label": "2:19"
+  },
+  {
+   "start": 147.08,
+   "dur": 8.159,
+   "text": "that we had the first prototype of stripe um after a month after yeah after a month or I guess we we like the first we the first production user actually",
+   "label": "2:27"
+  },
+  {
+   "start": 155.239,
+   "dur": 7.601,
+   "text": "about a week after going to bonares um and what we did was we just like uh called up a friend who worked at a Payment Processing Company and said you know is it okay if we just kind of send",
+   "label": "2:35"
+  },
+  {
+   "start": 162.84,
+   "dur": 8.92,
+   "text": "a couple of accounts your way and uh and we sort of built sort of this really nice uh kind of you know the this nice API and sort of you know interface for",
+   "label": "2:42"
+  },
+  {
+   "start": 171.76,
+   "dur": 8.6,
+   "text": "setting up accounts or whatever and then you know when you sort of click to create account or whatever rather than uh you know an account actually being created is sort of in the financial",
+   "label": "2:51"
+  },
+  {
+   "start": 180.36,
+   "dur": 7.959,
+   "text": "infrastructure you know however they worked we had no idea we just like went and called our friend um which you know scaled to at least a couple of users uh",
+   "label": "3:00"
+  },
+  {
+   "start": 188.319,
+   "dur": 9.081,
+   "text": "and so we um and you set it up all manually behind the scenes was totally manual um and uh and I mean you know at",
+   "label": "3:08"
+  },
+  {
+   "start": 197.4,
+   "dur": 8.0,
+   "text": "this point uh like we had you know literally two users and both of them were like good friends of ours uh and",
+   "label": "3:17"
+  },
+  {
+   "start": 205.4,
+   "dur": 7.199,
+   "text": "and so Paul buite has this great story about um about building Gmail uh or like he kind of repurposed um the Google",
+   "label": "3:25"
+  },
+  {
+   "start": 212.599,
+   "dur": 7.881,
+   "text": "Groups code which predates Gmail uh to build a Gmail and so uh like he built the first working prototype in an afternoon and you know it just uh it",
+   "label": "3:32"
+  },
+  {
+   "start": 220.48,
+   "dur": 7.64,
+   "text": "loaded all of his email into like the Google Groups interface and he could kind of browse in the Google group's interface and he like showed his friends and they are like clicking through us and they're like oh this is great you",
+   "label": "3:40"
+  },
+  {
+   "start": 228.12,
+   "dur": 7.6,
+   "text": "know but it would be really awesome if instead of viewing you know your email I could view mine uh and and it was this like very kind of",
+   "label": "3:48"
+  },
+  {
+   "start": 235.72,
+   "dur": 8.92,
+   "text": "direct uh user request from development um and it was sort of similar to this stripe in that we sort of like built the API that allowed you to charge credit cards and so you know went on on user",
+   "label": "3:55"
+  },
+  {
+   "start": 244.64,
+   "dur": 6.64,
+   "text": "requests from there and so Ross bu was actually the very first user of stripe um uh he was at a company called Tui",
+   "label": "4:04"
+  },
+  {
+   "start": 251.28,
+   "dur": 8.079,
+   "text": "North at the time uh and uh and he's like you know this this API is great you know but what would be really awesome is if you know you actually transfer the",
+   "label": "4:11"
+  },
+  {
+   "start": 259.359,
+   "dur": 7.56,
+   "text": "money into my bank account after I you know charge credit cards right Fair um uh and and just you know similar",
+   "label": "4:19"
+  },
+  {
+   "start": 266.919,
+   "dur": 7.041,
+   "text": "requests like this um and so so what I did actually it it didn't actually it didn't go anywhere cuz I thought you're were setting this up on the back end for",
+   "label": "4:26"
+  },
+  {
+   "start": 273.96,
+   "dur": 9.04,
+   "text": "him or no yeah I I I can't remember it's all fuzzy MTH at this point but but but it was very um was very much driven by basically you",
+   "label": "4:33"
+  },
+  {
+   "start": 283.0,
+   "dur": 8.6,
+   "text": "know what things they bugged us to build sure and so we launched this prototype and and again I I sort of you know it",
+   "label": "4:43"
+  },
+  {
+   "start": 291.6,
+   "dur": 8.52,
+   "text": "the you're not back from Argentina or yeah so by the time we say got back from Argentina at the end of January um sort of the the product existed and it actually existed in sort of fairly close",
+   "label": "4:51"
+  },
+  {
+   "start": 300.12,
+   "dur": 7.4,
+   "text": "formed what stripe is today like just this this really simple notion that you can you can go to a website like by filling it in a really minimal amount of",
+   "label": "5:00"
+  },
+  {
+   "start": 307.52,
+   "dur": 8.16,
+   "text": "information you can start accepting credit cards immediately on the internet and the like the the the fundamental idea is that it should be possible to",
+   "label": "5:07"
+  },
+  {
+   "start": 315.68,
+   "dur": 7.2,
+   "text": "launch a website and accept the payment s within like 30 minutes and you know before stripe was um you know this",
+   "label": "5:15"
+  },
+  {
+   "start": 322.88,
+   "dur": 8.4,
+   "text": "multi-day five seven business days something right uh and I mean that that's when sort of it got hard right because kind of figuring out what the",
+   "label": "5:22"
+  },
+  {
+   "start": 331.28,
+   "dur": 7.12,
+   "text": "sort of software side of Stripes should looked like I mean you can kind of imagine it but then like how do you possibly reconcile all of that with like the financial infrastructure and",
+   "label": "5:31"
+  },
+  {
+   "start": 338.4,
+   "dur": 7.48,
+   "text": "Merchant accounts and gateways and laws and PCI and like and they're just like the words we knew um and uh and so we",
+   "label": "5:38"
+  },
+  {
+   "start": 345.88,
+   "dur": 8.64,
+   "text": "went back to school and we sort of finished the next semester and we decided to to work on it um uh out in paloalto over the next summer and I guess that's when we that that's when we",
+   "label": "5:45"
+  },
+  {
+   "start": 354.52,
+   "dur": 7.519,
+   "text": "started working full-time on stripe I guess about a year and a half ago so you grew 1 to a th just based on where of mouth how have you grown you know has it",
+   "label": "5:54"
+  },
+  {
+   "start": 362.039,
+   "dur": 7.841,
+   "text": "been the same have you guys it's it's all been word of mouth so far or I mean Word of Mouth are like people writing about us on blogs or like the thing that",
+   "label": "6:02"
+  },
+  {
+   "start": 369.88,
+   "dur": 7.439,
+   "text": "we really like and um and you know is really kind of meaningful for us when it happens is sort of when people just like",
+   "label": "6:09"
+  },
+  {
+   "start": 377.319,
+   "dur": 8.28,
+   "text": "write about their experience of integrating stripe uh because uh I mean that that's like that's the goal we just want to make it super simple U for",
+   "label": "6:17"
+  },
+  {
+   "start": 385.599,
+   "dur": 7.121,
+   "text": "people to to build a business on the web uh and like that is the thing we kind of always asking ourselves like how could we make it easier for somebody to start",
+   "label": "6:25"
+  },
+  {
+   "start": 392.72,
+   "dur": 7.919,
+   "text": "building a business on the internet uh and and yeah we we we've done no marketing so far um or or actually we we",
+   "label": "6:32"
+  },
+  {
+   "start": 400.639,
+   "dur": 9.041,
+   "text": "started like running some limited ads and like stack Overflow and stuff like a week ago but up to that it was it was all either um word of mouth or stuff",
+   "label": "6:40"
+  },
+  {
+   "start": 409.68,
+   "dur": 8.239,
+   "text": "that our users wrote about stripe um and again I think that's a we we sort of intentionally held off marketing for a long time because again it's s that",
+   "label": "6:49"
+  },
+  {
+   "start": 417.919,
+   "dur": 8.921,
+   "text": "forcing function again like if I use aren't talking about stripe well I mean then we should make stripe more awesome like until they do uh and I think that sort of like marketing and like sales",
+   "label": "6:57"
+  },
+  {
+   "start": 426.84,
+   "dur": 8.639,
+   "text": "teams and all that kind of stuff they can be sort of really useful kind of accelerance uh when you when you're really confident that you have the product right but I think that uh it's",
+   "label": "7:06"
+  },
+  {
+   "start": 435.479,
+   "dur": 8.801,
+   "text": "it's I think that um I came across this this quote I think it was yesterday from um from Eugene Cher about like how even",
+   "label": "7:15"
+  },
+  {
+   "start": 444.28,
+   "dur": 7.84,
+   "text": "turkeys can uh can fly in a high wind um and I think there's kind of something like that for for startups um for like",
+   "label": "7:24"
+  },
+  {
+   "start": 452.12,
+   "dur": 7.28,
+   "text": "you know with enough sales and marketing you can make even like a really crappy product successful uh and so I think we're sort of by not doing any marketing",
+   "label": "7:32"
+  },
+  {
+   "start": 459.4,
+   "dur": 9.28,
+   "text": "for a long time it's you know making sure that we're like not this like half less slandering Turkey um uh and so I mean now we I guess we've",
+   "label": "7:39"
+  },
+  {
+   "start": 468.68,
+   "dur": 7.799,
+   "text": "some nice um at least suggestive evidence that you know people like the product and stuff and so you know now now we're much more okay with sort of",
+   "label": "7:48"
+  },
+  {
+   "start": 476.479,
+   "dur": 8.761,
+   "text": "like I guess there's two sides to it like on the one hand you want to make sure you're not a turkey um but then when you're like okay I'm not a turkey uh the other trap I think that you can fall into is I think a lot",
+   "label": "7:56"
+  },
+  {
+   "start": 485.24,
+   "dur": 7.56,
+   "text": "of um Engineers I mean I see this tra myself um kind of have this sort of um I",
+   "label": "8:05"
+  },
+  {
+   "start": 492.8,
+   "dur": 8.32,
+   "text": "don't know like this copsis or kind of this uh this kind of self-centeredness or something where like I'm going to build my beautiful code you know over",
+   "label": "8:12"
+  },
+  {
+   "start": 501.12,
+   "dur": 8.199,
+   "text": "here in the corner and like I'll wait for the world to discover me and I'm just going to focus on all these technical problems um was I think you you really have to go and like engage",
+   "label": "8:21"
+  },
+  {
+   "start": 509.319,
+   "dur": 7.321,
+   "text": "with the world and like talk to people and like tell them about what you're doing and why it's meaningful and everything and and yeah you don't want to do that sort of or like there is some",
+   "label": "8:29"
+  },
+  {
+   "start": 516.64,
+   "dur": 8.08,
+   "text": "value I think in holding off doing that initially or just like not kind of pushing it too hard because it's it's really nice to sort of to to to wait",
+   "label": "8:36"
+  },
+  {
+   "start": 524.72,
+   "dur": 8.119,
+   "text": "till it get to the point where people will actually sort of discover you but once you've got to that point and like you think that you actually have the thing then I think you should go and tell the world and like really bring it",
+   "label": "8:44"
+  },
+  {
+   "start": 532.839,
+   "dur": 6.601,
+   "text": "to people um and so I think that you know over the the coming years we we'll we'll try to do that more but um but",
+   "label": "8:52"
+  },
+  {
+   "start": 539.44,
+   "dur": null,
+   "text": "there some value in holding off a l",
+   "label": "8:59"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-28T23:48:36+00:00"
+}
