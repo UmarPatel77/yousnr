@@ -183,5 +183,73 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-28T05:01:24+00:00"
+ "added": "2026-12-28T05:01:24+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-28T00:01:24",
+  "lines": {
+   "0": [
+    [
+     "one of the things that really hurt Apple was after I left John",
+     null
+    ],
+    [
+     "Sculley",
+     "Scully"
+    ],
+    [
+     "got a very serious disease and that disease I've seen other",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "that there's a just a tremendous amount of",
+     null
+    ],
+    [
+     "craftsmanship",
+     "craft cmhip"
+    ],
+    [
+     "in between a great idea and a great product and as you evolve",
+     null
+    ]
+   ]
+  },
+  "fixes": 2,
+  "checked_seconds": 40.4,
+  "usd": 0.0057,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:54",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
