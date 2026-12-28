@@ -527,5 +527,345 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-28T03:28:40+00:00"
+ "added": "2026-12-28T03:28:40+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T22:28:40",
+  "lines": {
+   "1": [
+    [
+     "so we're here in the",
+     null
+    ],
+    [
+     "Presidio",
+     "precidio"
+    ],
+    [
+     "which is the home of uh many businesses now in San Francisco it's down near the water near the Golden Gate Bridge it's been transformed from an army base into a",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "And Peter Thiel's Clarion",
+     "Teal's clarium"
+    ],
+    [
+     "capital and Peter was",
+     null
+    ],
+    [
+     "one",
+     ""
+    ],
+    [
+     "of the first uh investors in Facebook and uh I",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "say Peter you got class so",
+     null
+    ]
+   ],
+   "5": [
+    [
+     "in so we're here to see Peter",
+     null
+    ],
+    [
+     "Thiel",
+     "teal"
+    ],
+    [
+     "who is one of the First Investors in Facebook and runs Clarion Capital",
+     null
+    ]
+   ],
+   "7": [
+    [
+     "about",
+     null
+    ],
+    [
+     "Dot-com companies",
+     "Doom company's"
+    ],
+    [
+     "Web 2.0 what do you think the really big important Trends are at this moment in time well I think",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "what what would you do if you were running running a big studio right now so you're so you're Peter",
+     null
+    ],
+    [
+     "Chernin",
+     "Turnin"
+    ],
+    [
+     "or",
+     null
+    ],
+    [
+     "Rupert",
+     "rert"
+    ],
+    [
+     "Murdoch or whatever you look a lot better than",
+     null
+    ],
+    [
+     "Rupert",
+     "rert"
+    ],
+    [
+     "by the way well uh not",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "something like that or the idea of what a widget really is well I I tend to invest in companies because I think the people are talented um and Max",
+     null
+    ],
+    [
+     "Levchin",
+     "Levin"
+    ],
+    [
+     "who",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "company really you could look at them as the Adobes or the",
+     null
+    ],
+    [
+     "Intuits",
+     "in"
+    ],
+    [
+     "or POS possibly that as well entertainment you're right and and um and then and then and enter",
+     null
+    ]
+   ],
+   "43": [
+    [
+     "very underhyped a year ago and that is certainly not underhyped anymore",
+     null
+    ],
+    [
+     "is",
+     "as"
+    ],
+    [
+     "Facebook uh I uh but I I'm not I'm not",
+     null
+    ]
+   ],
+   "44": [
+    [
+     "sure that it's overhyped even today um just sound like John",
+     null
+    ],
+    [
+     "Doerr",
+     "D"
+    ],
+    [
+     "in the old days remember he said that the internet is underhyped well uh yeah I don't want to",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "so if the growth continues for two years it'll be worth 10 times as much as if the growth stops today and Mark",
+     null
+    ],
+    [
+     "Zuckerberg",
+     ""
+    ],
+    [
+     "will be the",
+     null
+    ],
+    [
+     "Mussolini",
+     "musolini"
+    ],
+    [
+     "of the world correct",
+     null
+    ],
+    [
+     "Mussolini",
+     "musolini"
+    ],
+    [
+     "Mark I don't I don't I don't I",
+     null
+    ]
+   ],
+   "63": [
+    [
+     "you know you cannot have a bubble when there are no IPOs right I agree with you you can't have a",
+     null
+    ],
+    [
+     "bubble",
+     ""
+    ],
+    [
+     "no",
+     null
+    ],
+    [
+     "grandmas",
+     "grandma"
+    ],
+    [
+     "from Omaha are getting messed up here and we don't",
+     null
+    ]
+   ]
+  },
+  "fixes": 18,
+  "checked_seconds": 188.3,
+  "usd": 0.0267,
+  "version": 3,
+  "flagged": [
+   [
+    "0:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:27",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "0:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:41",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:16",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:24",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }
