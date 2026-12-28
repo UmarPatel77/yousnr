@@ -935,5 +935,210 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-28T23:31:30+00:00"
+ "added": "2026-12-28T23:31:30+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-28T18:31:31",
+  "lines": {
+   "12": [
+    [
+     "today's episode of the",
+     null
+    ],
+    [
+     "Anti-Brainrot",
+     "Antibrought"
+    ],
+    [
+     "podcast, we're",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "dig into that topic and I'm",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ],
+    [
+     "answer that question. Your brain is not deciding",
+     null
+    ]
+   ],
+   "15": [
+    [
+     "happen on a scan. In 2018, a",
+     null
+    ],
+    [
+     "Dartmouth",
+     "Darth Mound"
+    ],
+    [
+     "researcher named Talia Wesley and her then student Caroline Parkinson mapped",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "conversation flowed more smoothly. I think I've seen this before on these",
+     null
+    ],
+    [
+     "TikToks",
+     "Tik Toks"
+    ],
+    [
+     "that are like dark psychology",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "because Oxford evolutionary psychologist Robin",
+     null
+    ],
+    [
+     "Dunbar",
+     "Dunar"
+    ],
+    [
+     "called shared laughter grooming at a distance. What he means by",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "bonds get built and maintained. But you can only groom one animal at a time. So",
+     null
+    ],
+    [
+     "Dunbar's",
+     "Dunar's"
+    ],
+    [
+     "theory is that laughter evolved",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "be true because there's a friend coming to visit me in 2 days. I'm on my",
+     null
+    ],
+    [
+     "Erasmus",
+     "Arasmos"
+    ],
+    [
+     "study abroad semester in Athens right now and we've known each other for a",
+     null
+    ]
+   ],
+   "145": [
+    [
+     "Here for my Erasmus.",
+     "Arasmos."
+    ],
+    [
+     "So, for my study abroad, we have one semester here, so 5 months. I'm super excited. Um, as I'm recording this",
+     null
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 134.0,
+  "usd": 0.019,
+  "version": 3,
+  "flagged": [
+   [
+    "1:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:58",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:15",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:18",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:25",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
