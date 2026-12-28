@@ -1,0 +1,149 @@
+{
+ "id": "JPHVeQ7-ynA",
+ "title": "Mark Zuckerberg: Hiring the Right People",
+ "channel": "Stanford eCorner",
+ "published": "20110523",
+ "description": "Facebook Founder Mark Zuckerberg reveals the individual skills and the balance of experience he looks for when recruiting college graduates, while still building and moving his company forward.\n\nView more clips and share your comments at http://ecorner.stanford.edu/authorMaterialInfo.html?mid=1501",
+ "chapters": [
+  {
+   "start": 2,
+   "title": "Chapter 1: Importance of intelligence"
+  },
+  {
+   "start": 48,
+   "title": "Chapter 2: Alignment and hiring strategy"
+  }
+ ],
+ "duration": 115,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/JPHVeQ7-ynA/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiimdq1Bg==|48#27#100#10#10#0#default#rs$AOn4CLBHEAclay1hpQGN2_UdVM7thpCJxQ|80#45#117#10#10#1000#M$M#rs$AOn4CLBTFVabuo4sW_o3fGJ8WJwQMbtU4w|160#90#117#5#5#1000#M$M#rs$AOn4CLDMTIDMB_pPqfnXb1n9uIA7RH-oBg|320#180#117#3#3#1000#M$M#rs$AOn4CLD3WeXdlnGmAGHi1K7OY-2q-8OWcQ",
+ "segments": [
+  {
+   "start": 2.969,
+   "dur": 4.831,
+   "text": "The two most important things that I look for are number one is just raw intelligence, right?",
+   "label": "0:02"
+  },
+  {
+   "start": 7.8,
+   "dur": 9.46,
+   "text": "Because you can hire someone who is a software engineer and he's been doing it for 10 years and if they're doing it for 10 years that's probably what they're doing for their life, you know, and I mean that's cool.",
+   "label": "0:07"
+  },
+  {
+   "start": 17.26,
+   "dur": 7.21,
+   "text": "But there's some things that that person can do and they're definitely useful in an organization and can do a lot of stuff.",
+   "label": "0:17"
+  },
+  {
+   "start": 24.47,
+   "dur": 8.85,
+   "text": "But if you find someone who is raw in intelligence exceeds theirs but has 10 years lots of experience then they can probably adopt and learn way quicker.",
+   "label": "0:24"
+  },
+  {
+   "start": 33.32,
+   "dur": 7.31,
+   "text": "You know, and within a very short amount of time be able to do a lot of things that that person may never be able to do.",
+   "label": "0:33"
+  },
+  {
+   "start": 40.63,
+   "dur": 7.73,
+   "text": "And so, I think that's the most important thing that I look for. And the second is just alignment with what we're trying to do.",
+   "label": "0:40"
+  },
+  {
+   "start": 48.36,
+   "dur": 6.91,
+   "text": "So I mean, people can be really smart or have skills that are directly applicable but if they don't really believe in it,",
+   "label": "0:48"
+  },
+  {
+   "start": 55.27,
+   "dur": 10.1,
+   "text": "then they're not going to really work hard and they're not going to even if they're smart guy who doesn't have the relevant experience, they're not going to care enough to develop the relevant experience in order to succeed.",
+   "label": "0:55"
+  },
+  {
+   "start": 65.37,
+   "dur": 10.45,
+   "text": "So I think that the best people who I've hired so far have been people who didn't really have that much engineering experience.",
+   "label": "1:05"
+  },
+  {
+   "start": 75.82,
+   "dur": 8.15,
+   "text": "I hired a couple of electrical engineers out of Stanford's new programming staff and they had very little programming",
+   "label": "1:15"
+  },
+  {
+   "start": 83.97,
+   "dur": 6.19,
+   "text": "experience going in but just really smart, really willing to go at it,",
+   "label": "1:23"
+  },
+  {
+   "start": 90.16,
+   "dur": 10.21,
+   "text": "and the guy who just work photos was one of those guys, and if you're willing to just go and do",
+   "label": "1:30"
+  },
+  {
+   "start": 100.37,
+   "dur": 8.36,
+   "text": "whatever it takes to get photos out, then you're probably more valuable than someone who's just a career software engineer.",
+   "label": "1:40"
+  },
+  {
+   "start": 108.73,
+   "dur": null,
+   "text": "So those are the things that I'm looking for and why I would rather look for people like...",
+   "label": "1:48"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-28T04:20:53+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T23:21:08",
+  "lines": {
+   "9": [
+    [
+     "I hired a couple of electrical engineers out of",
+     null
+    ],
+    [
+     "Stanford to do",
+     "Stanford's new"
+    ],
+    [
+     "programming staff and they had very little programming",
+     null
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 10.3,
+  "usd": 0.0015,
+  "version": 3,
+  "flagged": [
+   [
+    "1:15",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
+}

@@ -168,5 +168,150 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-28T04:20:39+00:00"
+ "added": "2026-12-28T04:20:39+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-27T23:20:39",
+  "lines": {
+   "1": [
+    [
+     "company of its kind in the world uh first what did you see initially at the",
+     null
+    ],
+    [
+     "earliest",
+     "earlier"
+    ],
+    [
+     "stages of",
+     null
+    ],
+    [
+     "WeWork",
+     "Wei work"
+    ],
+    [
+     "that maybe weren't apparent to other competitors",
+     null
+    ]
+   ],
+   "2": [
+    [
+     "out there that you felt you could really",
+     null
+    ],
+    [
+     "fill",
+     "feel"
+    ],
+    [
+     "that",
+     null
+    ],
+    [
+     "Void",
+     "Avid"
+    ],
+    [
+     "in your own way so you know the the true story behind this is that we never saw other co-working spaces I was actually I owned",
+     null
+    ],
+    [
+     "a",
+     "the"
+    ],
+    [
+     "baby",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "either popped up or have been around what makes",
+     null
+    ],
+    [
+     "WeWork",
+     "we work"
+    ],
+    [
+     "different in your opinion so the first business that we started in May of 08 was actually called greenes it was founded by me and Miguel",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "McKelvey",
+     "mckelvie"
+    ],
+    [
+     "who is also my co-founder and we work and green desk was a green shared office space",
+     null
+    ],
+    [
+     "It",
+     ""
+    ],
+    [
+     "was beautifully designed it had some",
+     null
+    ],
+    [
+     "shared",
+     "sh"
+    ],
+    [
+     "services but",
+     null
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 56.0,
+  "usd": 0.0079,
+  "version": 3,
+  "flagged": [
+   [
+    "0:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:04",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
