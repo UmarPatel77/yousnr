@@ -1348,5 +1348,143 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-29T06:05:44+00:00"
+ "added": "2026-12-29T06:05:44+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T01:05:44",
+  "lines": {
+   "0": [
+    [
+     "hello today we'll be going over this paper by suzanne zarice and petra",
+     null
+    ],
+    [
+     "Jansen",
+     "janssen"
+    ],
+    [
+     "apologies",
+     null
+    ]
+   ]
+  },
+  "fixes": 1,
+  "checked_seconds": 177.5,
+  "usd": 0.0251,
+  "version": 3,
+  "flagged": [
+   [
+    "0:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:32",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
