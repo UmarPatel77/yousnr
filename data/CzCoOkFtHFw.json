@@ -942,5 +942,504 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2026-12-29T12:09:42+00:00"
+ "added": "2026-12-29T12:09:42+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T07:09:42",
+  "lines": {
+   "13": [
+    [
+     "split tunneling, and more. And they follow a strict",
+     null
+    ],
+    [
+     "no-logs",
+     "no logs"
+    ],
+    [
+     "policy that's been audited by third parties. So, if you're looking for a fast and reliable VPN service, make sure to check out PIA",
+     null
+    ]
+   ],
+   "16": [
+    [
+     "Also, I guess I've never really explained the",
+     null
+    ],
+    [
+     "Tiny/Mini/Micro",
+     "tiny mini micro"
+    ],
+    [
+     "name, but that term comes from the names of OEM office systems that come in well this",
+     null
+    ]
+   ],
+   "21": [
+    [
+     "For example, this HP",
+     null
+    ],
+    [
+     "EliteDesk",
+     "Elite Desk"
+    ],
+    [
+     "G3 Mini with a",
+     null
+    ],
+    [
+     "6th",
+     "sixth"
+    ],
+    [
+     "gen i5 can probably be found right now for under $50. I've used this thing a ton on the channel because",
+     null
+    ]
+   ],
+   "23": [
+    [
+     "to try something else out. So, I picked up this HP Prodesk",
+     null
+    ],
+    [
+     "600 G6",
+     "600G6"
+    ],
+    [
+     "Mini. Now, if you just go look at the buy it now prices, you might find listings for",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "proesk has to offer. The CPU in this unit is the Intel",
+     null
+    ],
+    [
+     "i5-10500T,",
+     "i5 10500T,"
+    ],
+    [
+     "a hyperthreaded 6core from Intel's Comet",
+     null
+    ],
+    [
+     "Lake",
+     "League"
+    ],
+    [
+     "lineup. It has a base frequency",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "support PCIe Gen 3x4. There's also an M.2",
+     null
+    ],
+    [
+     "E-Key",
+     "E key"
+    ],
+    [
+     "socket for the included Wi-Fi card that supports one lane of PCIe Gen 3. Now, there are a few more useful",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "with one being type-C and the other being",
+     null
+    ],
+    [
+     "Type-A.",
+     "type A."
+    ],
+    [
+     "And then you get another type A 5 GB per second port. There's also a combo audio jack and the power",
+     null
+    ]
+   ],
+   "45": [
+    [
+     "slightly different revision, although really the only difference I could find is that the VRMs were soldered into slightly different places, but the number of the",
+     null
+    ],
+    [
+     "VRMs",
+     "VRM"
+    ],
+    [
+     "was the same on both.",
+     null
+    ]
+   ],
+   "54": [
+    [
+     "as you don't go for one of the",
+     null
+    ],
+    [
+     "GPU-equipped",
+     "GPU equipped"
+    ],
+    [
+     "models, these are very similar to the",
+     null
+    ],
+    [
+     "ProDesk",
+     "Proesk"
+    ],
+    [
+     "in terms of core features, but they might come equipped with higherend CPUs and therefore more power",
+     null
+    ]
+   ],
+   "55": [
+    [
+     "phases and I think even a mesh lid to help with thermals. There also might be a few more helpful enterprise features that only work with the",
+     null
+    ],
+    [
+     "EliteDesks,",
+     "Elite Desks,"
+    ],
+    [
+     "but",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "autotune and the autoaspm script and with no display connected here. The older",
+     null
+    ],
+    [
+     "EliteDesk",
+     "Elite desk"
+    ],
+    [
+     "actually performed just a hair better.",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "desktop workloads just fine. So, to me, what really sets these newer systems apart is the",
+     null
+    ],
+    [
+     "IO.",
+     "I/IO."
+    ],
+    [
+     "The",
+     null
+    ],
+    [
+     "EliteDesk",
+     "Elite Desk"
+    ],
+    [
+     "G3 Mini and many other systems from this",
+     null
+    ]
+   ],
+   "78": [
+    [
+     "generation typically have one NVME socket, a SATA port for a",
+     null
+    ],
+    [
+     "2.5-inch",
+     "2 and 12 in"
+    ],
+    [
+     "hard drive, and then an",
+     null
+    ],
+    [
+     "M.2 E-Key",
+     "M.2E key"
+    ],
+    [
+     "slot for Wi-Fi. With the newer G6 systems,",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "First, there's this USBC power delivery adapter that came with my",
+     null
+    ],
+    [
+     "ProDesk.",
+     "Proesk."
+    ],
+    [
+     "This not only adds another USBC port, but can actually be used to power the system",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "i225V controller rather than a",
+     null
+    ],
+    [
+     "Realtek",
+     "realtech"
+    ],
+    [
+     "controller. So, you should have a much better time if you plan to build a PFSense or",
+     null
+    ],
+    [
+     "OPNsense",
+     "OpenSense"
+    ],
+    [
+     "router. There's also that second Flex adapter, which as",
+     null
+    ]
+   ],
+   "125": [
+    [
+     "that I could check",
+     null
+    ],
+    [
+     "Dmesg in",
+     "DM message and"
+    ],
+    [
+     "Proxmox to see which serial device was active and then I could make some changes to the grub config and enable this service to finally get a console",
+     null
+    ]
+   ]
+  },
+  "fixes": 22,
+  "checked_seconds": 318.6,
+  "usd": 0.0451,
+  "version": 3,
+  "flagged": [
+   [
+    "0:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:48",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:00",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:42",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:40",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:49",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:22",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:44",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:40",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "6:53",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:02",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:42",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:51",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:59",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "10:36",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:14",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:09",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:18",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "17:04",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
