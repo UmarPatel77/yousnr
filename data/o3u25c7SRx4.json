@@ -1,0 +1,947 @@
+{
+ "id": "o3u25c7SRx4",
+ "title": "We Fixed Qwen 4's Overthinking. Fix Yours Too",
+ "channel": "The Dark Factory",
+ "published": "20261229",
+ "description": "\"OK, I think I'm overthinking this.\" Qwen 4 wrote that while it was fixing one bug, and then it wrote \"Actually, wait\" 98 times in the same thought. 34,566 words, 51 minutes, nothing fixed. I was leaving Qwen 4, the video was already on our channel, and I stopped it to try to fix it one more time. In this video we try three ways to make it think less, and we check if it still gets things right. On our long coding jobs, the one that worked did the same twelve tries in 5.7 hours instead of 8.8, at the same tokens per second.\n\nAI COURSES FOR YOUR JOB: lawyers, sales, real estate agents, consultants, bookkeepers, assistants and founders: https://darkfactoryhq.com/courses\n\nMEMBERS: our complete Hermes and local AI setup, with every setting, is one of our members videos. Join: https://darkfactoryhq.com/go/join\n\nWATCH NEXT: Meta's Glimmer Tied GPT on Hardcore Code. Qwen 4 Let Us Down: https://youtu.be/8ib2jDkQeCw\n\nHOW TO FIX YOURS\nShort questions: keep normal Qwen 4 and set the thinking to low.\nLong work, like coding: use ThinkingCap, a version of Qwen 4 that BottleCap AI trained to think less. It's free, with an Apache 2.0 license.\nIn LM Studio, search for ThinkingCap, download it and pick it instead of Qwen. The file is the same size as normal Qwen at the same setting.\nModel: https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B\nFiles for LM Studio and llama.cpp: https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF\n\nOUR LORA (for people who like to experiment)\nhttps://huggingface.co/DarkFactory/ThinkingCap-Qwen4-35B-A3B-LoRA\nA small file that loads on top of ThinkingCap, with the 281 lessons and everything we used to train it. It works on fixing bugs. Watch out: in 4 of our 12 long coding tries it got stuck asking for the same line of a file, so use a tool that stops repeated calls. It's not a guarantee, and you can keep training it.\nHow to load it: download ThinkingCap (Q4_K_XL, two files, keep them together) and our file (40 MB), then start llama.cpp like this:\nllama-server -m ThinkingCap-Qwen4-35B-A3B-Q4_K_XL-00001-of-00002.gguf --lora cap50.gguf -ngl 99 -c 65536 --jinja\nWe only loaded it in llama.cpp. We haven't tried it inside LM Studio.\nTo train your own: the lessons and the training script are in the same place. We used Unsloth on a 32 GB graphics card, 68 minutes for this one.\n\nWHAT WE FOUND (normal Qwen 4 / ThinkingCap / ThinkingCap with our LoRA)\nOur 136 tests: 116 / 118 / 112 right, in 91 / 51 / 56 minutes\nLong coding jobs: 4 / 7 / 8 of 12 done\nGot lost before an answer, long jobs and small bugs together: 140 / 68 of 451 tries (normal Qwen and ThinkingCap)\nSmall bugs: 158 / 172 of 439 right (normal Qwen and ThinkingCap)\nAll the work: 4 LoRAs trained, 66 long coding tries, 7,460 short answers checked, and 4,211 answers from DeepSeek to make lessons\n\nCHAPTERS\n0:00 \"OK, I think I'm overthinking this\"\n1:46 Why it overthinks\n2:33 How we found the real problem\n3:01 Fix 1: turn the thinking down\n3:56 Fix 2: our own LoRA\n4:46 Fix 3: somebody already did it\n5:14 Our 136 tests\n6:50 The long coding jobs\n8:36 How we trained a LoRA on top\n10:05 Did ours help?\n11:22 What I'd use\n12:16 Install our LoRA\n12:44 Train your own\n13:19 Last word\n\nHOW WE RAN IT\nQwen 4 35B-A3B and ThinkingCap-Qwen4-35B-A3B, both language models, both 4-bit files of the same size, in llama.cpp with thinking on. The 136 tests ran on our RTX PC, one try per job. The long coding jobs ran on our Mac Studio: six real bugs, two tries each, one hour per try. A few points either way on the 136 tests is luck. ThinkingCap also scores lower than normal Qwen on one hard coding test on its own page, DeepSWE: 52.2 against 59.1.\n\nIs your Qwen overthinking too? Tell me what you were asking it.\n\n#Qwen #LocalAI #LMStudio",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: OK, I think I'm overthinking this"
+  },
+  {
+   "start": 106,
+   "title": "Chapter 2: Why it overthinks"
+  },
+  {
+   "start": 153,
+   "title": "Chapter 3: How we found the real problem"
+  },
+  {
+   "start": 181,
+   "title": "Chapter 4: Fix 1: turn the thinking down"
+  },
+  {
+   "start": 242,
+   "title": "Chapter 5: Fix 2: our own LoRA"
+  },
+  {
+   "start": 286,
+   "title": "Chapter 6: Fix 3: somebody already did it"
+  },
+  {
+   "start": 314,
+   "title": "Chapter 7: Our 136 tests"
+  },
+  {
+   "start": 410,
+   "title": "Chapter 8: The long coding jobs"
+  },
+  {
+   "start": 521,
+   "title": "Chapter 9: How we trained a LoRA on top"
+  },
+  {
+   "start": 605,
+   "title": "Chapter 10: Did ours help?"
+  },
+  {
+   "start": 682,
+   "title": "Chapter 11: What I'd use"
+  },
+  {
+   "start": 736,
+   "title": "Chapter 12: Install our LoRA"
+  },
+  {
+   "start": 764,
+   "title": "Chapter 13: Train your own"
+  },
+  {
+   "start": 799,
+   "title": "Chapter 14: Last word"
+  }
+ ],
+ "duration": 832,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/o3u25c7SRx4/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi_88_ZBg==|48#27#100#10#10#0#default#rs$AOn4CLAi04HDAJXvndLIa2XRG9d6qW-K2w|80#45#168#10#10#5000#M$M#rs$AOn4CLAKxgq8eR6znCJxksPFXdjvCwPWHg|160#90#168#5#5#5000#M$M#rs$AOn4CLBXzQkE9E8BwWAYucA8oruLy2ATyA|320#180#168#3#3#5000#M$M#rs$AOn4CLCqr5WZHHSSlvovgXzvlnYnGUyiig",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 5.28,
+   "text": "Hi everyone. This is Qwen 4 trying to fix one bug, and look what it writes itself.",
+   "label": "0:00"
+  },
+  {
+   "start": 5.28,
+   "dur": 9.98,
+   "text": "\"OK, I think I'm overthinking this.\" So it says it's just gonna do a reasonable fix. And the very next thing it writes is, \"Actually, wait.",
+   "label": "0:05"
+  },
+  {
+   "start": 15.26,
+   "dur": 8.193,
+   "text": "Let me reconsider it.\" In that one thought, it wrote \"actually, wait\" ninety-eight times.",
+   "label": "0:15"
+  },
+  {
+   "start": 23.453,
+   "dur": 9.88,
+   "text": "Thirty-four thousand words, in one thought. Spent fifty-one minutes on the bug, and didn't fix anything. It was driving me crazy.",
+   "label": "0:23"
+  },
+  {
+   "start": 33.333,
+   "dur": 5.134,
+   "text": "So I was leaving Qwen. This video was already on our channel, ready to go.",
+   "label": "0:33"
+  },
+  {
+   "start": 38.467,
+   "dur": 9.08,
+   "text": "And Meta's Glimmer writes about half the speed, but was getting the job done way quicker. We gave them both another bug, on the same card.",
+   "label": "0:38"
+  },
+  {
+   "start": 47.547,
+   "dur": 7.74,
+   "text": "Glimmer took under four minutes, and Qwen took twenty-two. But Qwen 3.8 was my favorite local model.",
+   "label": "0:47"
+  },
+  {
+   "start": 55.287,
+   "dur": 8.986,
+   "text": "So I said no, it's not possible that Qwen 4 is that bad. I have to try to fix it. So we lost that video, but for a good cause.",
+   "label": "0:55"
+  },
+  {
+   "start": 64.273,
+   "dur": 10.06,
+   "text": "That's normal for us. We test a lot, and out of twenty ideas, maybe half end up as a video, because sometimes there's nothing useful to tell you.",
+   "label": "1:04"
+  },
+  {
+   "start": 74.333,
+   "dur": 8.34,
+   "text": "So if you use Qwen, this video is a must. By the end of it, you're gonna be super happy. If Qwen feels slow, it may not be your computer.",
+   "label": "1:14"
+  },
+  {
+   "start": 82.673,
+   "dur": 10.5,
+   "text": "By the end of this video, in an easy way, I promise we're gonna make it close to fifty percent quicker on long jobs like this one, and it's gonna finish more of them too.",
+   "label": "1:22"
+  },
+  {
+   "start": 93.173,
+   "dur": 8.454,
+   "text": "It's not because it's gonna run more tokens per second, it's because it's gonna stop overthinking so much. We tried three ways to do that.",
+   "label": "1:33"
+  },
+  {
+   "start": 101.627,
+   "dur": 4.973,
+   "text": "But if a model thinks less, does it start getting things wrong?",
+   "label": "1:41"
+  },
+  {
+   "start": 106.6,
+   "dur": 7.68,
+   "text": "Qwen writes down what it's thinking before it answers you, so that takes time, and it fills up the memory of your conversation.",
+   "label": "1:46"
+  },
+  {
+   "start": 114.28,
+   "dur": 1.92,
+   "text": "Of course you want it to think.",
+   "label": "1:54"
+  },
+  {
+   "start": 116.2,
+   "dur": 10.7,
+   "text": "But sometimes it already has the answer, and it goes back and checks it again and again. It got so bad that I was going to move a lot of my work to Meta's Glimmer.",
+   "label": "1:56"
+  },
+  {
+   "start": 126.9,
+   "dur": 8.56,
+   "text": "We gave it long coding jobs, on a real app, with one hour for each. Twelve tries. It finished four.",
+   "label": "2:06"
+  },
+  {
+   "start": 135.46,
+   "dur": 8.867,
+   "text": "In six of them, the hour ran out and it was still going. And this isn't about Ollama, or which app you use.",
+   "label": "2:15"
+  },
+  {
+   "start": 144.327,
+   "dur": 8.84,
+   "text": "The app can give you more tokens per second, but we want Qwen to write less. If you get more tokens per second later, even better.",
+   "label": "2:24"
+  },
+  {
+   "start": 153.167,
+   "dur": 2.88,
+   "text": "So first we had to find the real problem.",
+   "label": "2:33"
+  },
+  {
+   "start": 156.047,
+   "dur": 6.96,
+   "text": "We recorded everything Qwen wrote on the long jobs, and we read the tries where the hour ran out.",
+   "label": "2:36"
+  },
+  {
+   "start": 163.007,
+   "dur": 9.92,
+   "text": "At first we thought it was a glitch, because one time it got stuck repeating the same line. So we added something that stops that, and it still ran out of time.",
+   "label": "2:43"
+  },
+  {
+   "start": 172.927,
+   "dur": 8.073,
+   "text": "In two of those tries, it wrote about a million characters of thinking. So the thinking was the problem.",
+   "label": "2:52"
+  },
+  {
+   "start": 181.0,
+   "dur": 7.32,
+   "text": "So the first step we had was just to lower the thinking to low. On short math questions it was great.",
+   "label": "3:01"
+  },
+  {
+   "start": 188.32,
+   "dur": 6.64,
+   "text": "It wrote about a third less, and it got two hundred and ninety-one right, against two hundred and ninety-two.",
+   "label": "3:08"
+  },
+  {
+   "start": 194.96,
+   "dur": 7.68,
+   "text": "For short questions I'd put it on low, it's free. But on the long coding jobs it didn't help.",
+   "label": "3:14"
+  },
+  {
+   "start": 202.64,
+   "dur": 8.527,
+   "text": "In ten tries, normal Qwen ran out of time twice, and on low it ran out of time three times.",
+   "label": "3:22"
+  },
+  {
+   "start": 211.167,
+   "dur": 9.2,
+   "text": "On one of those jobs, both times, it wrote about ten times more on low than normal Qwen did. So on low it can still overthink.",
+   "label": "3:31"
+  },
+  {
+   "start": 220.367,
+   "dur": 5.2,
+   "text": "People also say to put the temperature at one, but that's how we ran every test.",
+   "label": "3:40"
+  },
+  {
+   "start": 225.567,
+   "dur": 8.08,
+   "text": "We even told it in the prompt, write the fix first, then check it. And we tried a template somebody shared to stop the loops.",
+   "label": "3:45"
+  },
+  {
+   "start": 233.647,
+   "dur": 8.92,
+   "text": "Nothing was clearly better. So our next step was, can we create our own LoRA to make it stop thinking in cycles?",
+   "label": "3:53"
+  },
+  {
+   "start": 242.567,
+   "dur": 7.4,
+   "text": "A LoRA is a small file you load on top of the model, so you can change how it answers and still keep the original.",
+   "label": "4:02"
+  },
+  {
+   "start": 249.967,
+   "dur": 7.6,
+   "text": "We let Qwen answer math questions, and we kept its own shortest right answers, six hundred and twenty-six of them.",
+   "label": "4:09"
+  },
+  {
+   "start": 257.567,
+   "dur": 8.486,
+   "text": "Then we trained on those, on one graphics card, and it took fourteen minutes. And it worked, a bit.",
+   "label": "4:17"
+  },
+  {
+   "start": 266.053,
+   "dur": 8.72,
+   "text": "It wrote thirty-seven percent less, but it got seven more questions wrong, and we'd said before the test that three was the limit.",
+   "label": "4:26"
+  },
+  {
+   "start": 274.773,
+   "dur": 11.66,
+   "text": "On low you save almost the same for free, and it only lost one. So we tried two things, and for the long jobs I wouldn't use either one.",
+   "label": "4:34"
+  },
+  {
+   "start": 286.433,
+   "dur": 8.16,
+   "text": "Then we found this company, BottleCap AI. They trained Qwen 4 to think less, and they call it ThinkingCap.",
+   "label": "4:46"
+  },
+  {
+   "start": 294.593,
+   "dur": 6.107,
+   "text": "It's free, and the license lets you use it and even change it. They're very key for this video.",
+   "label": "4:54"
+  },
+  {
+   "start": 300.7,
+   "dur": 9.867,
+   "text": "But on their own page, there's a hard coding test where it scores lower than normal Qwen, fifty-two against fifty-nine.",
+   "label": "5:00"
+  },
+  {
+   "start": 310.567,
+   "dur": 4.233,
+   "text": "So does it still get things right on the jobs we give it?",
+   "label": "5:10"
+  },
+  {
+   "start": 314.8,
+   "dur": 5.92,
+   "text": "If you're new here, we made our own test, because a model may have already seen the public ones.",
+   "label": "5:14"
+  },
+  {
+   "start": 320.72,
+   "dur": 9.2,
+   "text": "It's a hundred and thirty-six jobs, with everyday work, trick questions, new puzzles, some coding, and even running a small factory.",
+   "label": "5:20"
+  },
+  {
+   "start": 329.92,
+   "dur": 7.38,
+   "text": "Both models got one try at each job, with the same settings. Normal Qwen got a hundred and sixteen.",
+   "label": "5:29"
+  },
+  {
+   "start": 337.3,
+   "dur": 2.64,
+   "text": "ThinkingCap got a hundred and eighteen.",
+   "label": "5:37"
+  },
+  {
+   "start": 339.94,
+   "dur": 7.893,
+   "text": "When we run the same model twice it moves more than two points, so for me that's the same score.",
+   "label": "5:39"
+  },
+  {
+   "start": 347.833,
+   "dur": 9.834,
+   "text": "To be fair, Meta's Glimmer got a hundred and thirty-two on these same tests, in a separate run. So on the score, it's still ahead.",
+   "label": "5:47"
+  },
+  {
+   "start": 357.667,
+   "dur": 9.666,
+   "text": "And for the same work, normal Qwen wrote a million tokens, and ThinkingCap wrote five hundred and eighty-five thousand.",
+   "label": "5:57"
+  },
+  {
+   "start": 367.333,
+   "dur": 2.92,
+   "text": "It took fifty-one minutes instead of ninety-one.",
+   "label": "6:07"
+  },
+  {
+   "start": 370.253,
+   "dur": 5.714,
+   "text": "For a model like Qwen, this is insane, and I don't hear people talking about it.",
+   "label": "6:10"
+  },
+  {
+   "start": 375.967,
+   "dur": 3.52,
+   "text": "Normal Qwen doesn't always write the same amount, though.",
+   "label": "6:15"
+  },
+  {
+   "start": 379.487,
+   "dur": 6.72,
+   "text": "We had an older run where it wrote less, and against that one, ThinkingCap saves thirty percent.",
+   "label": "6:19"
+  },
+  {
+   "start": 386.207,
+   "dur": 8.16,
+   "text": "So I'd say about a third, and that means you get about fifty percent more work out of the same tokens.",
+   "label": "6:26"
+  },
+  {
+   "start": 394.367,
+   "dur": 5.52,
+   "text": "By the way, if you like to see how I really set things up, we make videos just for members.",
+   "label": "6:34"
+  },
+  {
+   "start": 399.887,
+   "dur": 5.313,
+   "text": "One of them is our complete Hermes and local AI setup, with every setting.",
+   "label": "6:39"
+  },
+  {
+   "start": 405.2,
+   "dur": 5.067,
+   "text": "The Join button's right under this video, and thank you to everyone who's already in.",
+   "label": "6:45"
+  },
+  {
+   "start": 410.267,
+   "dur": 10.333,
+   "text": "Where we had the problem was on the long coding jobs, so we went back to those. Six real bugs, two tries on each one, and an hour per try.",
+   "label": "6:50"
+  },
+  {
+   "start": 420.6,
+   "dur": 7.0,
+   "text": "Normal Qwen finished four out of twelve. ThinkingCap finished seven.",
+   "label": "7:00"
+  },
+  {
+   "start": 427.6,
+   "dur": 6.8,
+   "text": "For all twelve, normal Qwen took almost nine hours, and ThinkingCap took less than six.",
+   "label": "7:07"
+  },
+  {
+   "start": 434.4,
+   "dur": 7.467,
+   "text": "So it's a little more than fifty percent quicker, and they're both doing seventy-six tokens per second.",
+   "label": "7:14"
+  },
+  {
+   "start": 441.867,
+   "dur": 6.32,
+   "text": "I think it's getting more jobs done because it uses less context, and it doesn't keep going in loops.",
+   "label": "7:21"
+  },
+  {
+   "start": 448.187,
+   "dur": 7.746,
+   "text": "Normal Qwen filled up most of its memory in ten of the twelve tries. ThinkingCap did that in six.",
+   "label": "7:28"
+  },
+  {
+   "start": 455.933,
+   "dur": 6.88,
+   "text": "So we counted how many times it got lost, on these jobs and on more than four hundred small bugs.",
+   "label": "7:35"
+  },
+  {
+   "start": 462.813,
+   "dur": 9.6,
+   "text": "Normal Qwen ran out of time, or out of room, a hundred and forty times before it gave us an answer. ThinkingCap did it sixty-eight times.",
+   "label": "7:42"
+  },
+  {
+   "start": 472.413,
+   "dur": 11.107,
+   "text": "That's about half. And on those small bugs, it got about nine percent more of them right, a hundred and seventy-two against a hundred and fifty-eight.",
+   "label": "7:52"
+  },
+  {
+   "start": 483.52,
+   "dur": 8.88,
+   "text": "Twenty-nine of those are tries where normal Qwen got lost and never gave us an answer. Because it's not overthinking, it was able to complete them.",
+   "label": "8:03"
+  },
+  {
+   "start": 492.4,
+   "dur": 9.767,
+   "text": "It also missed some that normal Qwen got, and nine percent isn't a big lead, so I'd call it a little better, not a lot.",
+   "label": "8:12"
+  },
+  {
+   "start": 502.167,
+   "dur": 3.04,
+   "text": "It still ran out of time three times, though.",
+   "label": "8:22"
+  },
+  {
+   "start": 505.207,
+   "dur": 7.2,
+   "text": "That bug from the beginning, it fixed it in eleven minutes one time, and the other time it used the whole hour.",
+   "label": "8:25"
+  },
+  {
+   "start": 512.407,
+   "dur": 9.326,
+   "text": "So it still overthinks, just a lot less. And then we thought, by the way, why don't we train this model more?",
+   "label": "8:32"
+  },
+  {
+   "start": 521.733,
+   "dur": 9.067,
+   "text": "BottleCap did the hard part, so maybe a small LoRA on top can make it even better. This is how the training works, and you can do it at home.",
+   "label": "8:41"
+  },
+  {
+   "start": 530.8,
+   "dur": 7.76,
+   "text": "For one of the lessons we took this little piece of Python that works with colors, and we broke it on purpose in three places.",
+   "label": "8:50"
+  },
+  {
+   "start": 538.56,
+   "dur": 6.733,
+   "text": "Here we changed a minus to a plus. Then we asked ThinkingCap to fix it, four times.",
+   "label": "8:58"
+  },
+  {
+   "start": 545.293,
+   "dur": 10.774,
+   "text": "Python's own tests tell us if it worked, so we don't need another AI to check. Three of the four worked, and we kept the shortest one as the lesson.",
+   "label": "9:05"
+  },
+  {
+   "start": 556.067,
+   "dur": 6.16,
+   "text": "We did that with almost four hundred pieces of code, and we got two hundred and eighty-one lessons.",
+   "label": "9:16"
+  },
+  {
+   "start": 562.227,
+   "dur": 9.14,
+   "text": "We train the LoRA on those a little at a time, and we save it a few times on the way, so we can test each one on bugs it has never seen.",
+   "label": "9:22"
+  },
+  {
+   "start": 571.367,
+   "dur": 7.04,
+   "text": "ThinkingCap never fixed a hundred and forty-nine of those, so we asked a bigger model, DeepSeek, to show it how.",
+   "label": "9:31"
+  },
+  {
+   "start": 578.407,
+   "dur": 4.64,
+   "text": "It cost us about five dollars, and we can do that because the license is open.",
+   "label": "9:38"
+  },
+  {
+   "start": 583.047,
+   "dur": 7.286,
+   "text": "DeepSeek wrote most of the lessons for two more LoRAs, and the last one had almost fourteen hundred.",
+   "label": "9:43"
+  },
+  {
+   "start": 590.333,
+   "dur": 4.32,
+   "text": "I thought, if you have more lessons, it's going to improve more, right?",
+   "label": "9:50"
+  },
+  {
+   "start": 594.653,
+   "dur": 11.147,
+   "text": "But the one that wrote the least was the first one, with the two hundred and eighty-one lessons that came from ThinkingCap's own answers.",
+   "label": "9:54"
+  },
+  {
+   "start": 605.8,
+   "dur": 7.76,
+   "text": "So we tried normal Qwen, ThinkingCap, and ThinkingCap with that LoRA on ninety-two new bugs, three times each.",
+   "label": "10:05"
+  },
+  {
+   "start": 613.56,
+   "dur": 12.173,
+   "text": "With our LoRA it wrote eighteen percent less than ThinkingCap alone, and forty-four percent less than normal Qwen, and it fixed as many bugs as normal Qwen.",
+   "label": "10:13"
+  },
+  {
+   "start": 625.733,
+   "dur": 3.68,
+   "text": "But on our hundred and thirty-six tests, it didn't help.",
+   "label": "10:25"
+  },
+  {
+   "start": 629.413,
+   "dur": 10.054,
+   "text": "It got a hundred and twelve, a bit lower, and it even took five minutes longer, because the extra file makes it write a little slower.",
+   "label": "10:29"
+  },
+  {
+   "start": 639.467,
+   "dur": 7.84,
+   "text": "On the long coding jobs it finished eight, and ThinkingCap alone finished seven. That's one job.",
+   "label": "10:39"
+  },
+  {
+   "start": 647.307,
+   "dur": 10.246,
+   "text": "I wouldn't call that better. But in four of those twelve tries, it got stuck asking for the same line of a file, over and over.",
+   "label": "10:47"
+  },
+  {
+   "start": 657.553,
+   "dur": 7.067,
+   "text": "Our setup stops that by itself, and maybe yours doesn't. So that was about a day of training.",
+   "label": "10:57"
+  },
+  {
+   "start": 664.62,
+   "dur": 9.36,
+   "text": "We made four LoRAs, and we ran sixty-six tries on the long coding jobs. On the short ones, we checked more than seven thousand answers.",
+   "label": "11:04"
+  },
+  {
+   "start": 673.98,
+   "dur": 8.353,
+   "text": "And DeepSeek wrote four thousand more, just to make the lessons, and Python's own tests checked those too.",
+   "label": "11:13"
+  },
+  {
+   "start": 682.333,
+   "dur": 6.98,
+   "text": "For short questions, I'll put the thinking on low. For longer work, like coding, I'll download ThinkingCap.",
+   "label": "11:22"
+  },
+  {
+   "start": 689.313,
+   "dur": 6.42,
+   "text": "With it, we got Qwen about fifty percent more efficient, and got nine percent more of the small bugs right.",
+   "label": "11:29"
+  },
+  {
+   "start": 695.733,
+   "dur": 5.0,
+   "text": "On our hundred and thirty-six tests the score was about the same.",
+   "label": "11:35"
+  },
+  {
+   "start": 700.733,
+   "dur": 7.2,
+   "text": "The file's the same size as normal Qwen at the same setting, so if that one runs on your computer, this one will too.",
+   "label": "11:40"
+  },
+  {
+   "start": 707.933,
+   "dur": 6.434,
+   "text": "Search for ThinkingCap, download it, and pick it instead of Qwen. The link's in the description.",
+   "label": "11:47"
+  },
+  {
+   "start": 714.367,
+   "dur": 4.8,
+   "text": "Our LoRA is in the description too, with the lessons and everything we used.",
+   "label": "11:54"
+  },
+  {
+   "start": 719.167,
+   "dur": 9.04,
+   "text": "It still needs to keep improving, so it's not a guarantee, but it's open for you, and you can go and train it more to make it even more efficient for you.",
+   "label": "11:59"
+  },
+  {
+   "start": 728.207,
+   "dur": 7.826,
+   "text": "And if it doesn't work for you, just use ThinkingCap alone, because that's the one that cut most of the overthinking.",
+   "label": "12:08"
+  },
+  {
+   "start": 736.033,
+   "dur": 9.76,
+   "text": "If you want to install the LoRA, download ThinkingCap first, because ours goes on top of it. Then get our file, it's really small, forty megabytes.",
+   "label": "12:16"
+  },
+  {
+   "start": 745.793,
+   "dur": 6.0,
+   "text": "We run both with llama.cpp, it's free, and it's one of the engines inside LM Studio.",
+   "label": "12:25"
+  },
+  {
+   "start": 751.793,
+   "dur": 6.0,
+   "text": "You start ThinkingCap like always, and you add one option, LoRA, with the name of our file.",
+   "label": "12:31"
+  },
+  {
+   "start": 757.793,
+   "dur": 6.374,
+   "text": "We haven't tried it inside LM Studio, so for this one I'd use llama.cpp.",
+   "label": "12:37"
+  },
+  {
+   "start": 764.167,
+   "dur": 5.36,
+   "text": "And if you want to train your own, the lessons and our training script are in the same place.",
+   "label": "12:44"
+  },
+  {
+   "start": 769.527,
+   "dur": 6.8,
+   "text": "Start with your own jobs, keep only the answers that work, and from those keep the short ones.",
+   "label": "12:49"
+  },
+  {
+   "start": 776.327,
+   "dur": 7.92,
+   "text": "We trained with Unsloth, that's free too, on a graphics card with thirty-two gigabytes, and it took a little more than an hour.",
+   "label": "12:56"
+  },
+  {
+   "start": 784.247,
+   "dur": 5.92,
+   "text": "If you want, in the future we can make a video on how to train your own local model.",
+   "label": "13:04"
+  },
+  {
+   "start": 790.167,
+   "dur": 8.9,
+   "text": "And if you don't trust us a hundred percent, take one of your own jobs, run with and without it, and see how long each one takes.",
+   "label": "13:10"
+  },
+  {
+   "start": 799.067,
+   "dur": 7.133,
+   "text": "I still want to know how many tokens per second I get, and now I'd check how many it wastes on my job too.",
+   "label": "13:19"
+  },
+  {
+   "start": 806.2,
+   "dur": 8.587,
+   "text": "We have courses for lawyers, for sales. Take a look if you need, the link's below. If you train one that beats ours, tell me in the comments.",
+   "label": "13:26"
+  },
+  {
+   "start": 814.787,
+   "dur": null,
+   "text": "We'll try it on the same bugs, so subscribe if you want to see how it does. If you missed our last one, it's right here.",
+   "label": "13:34"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T22:09:34+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T17:12:32",
+  "lines": {
+   "36": [
+    [
+     "Then we found this company, BottleCap AI. They trained Qwen 4 to think less, and they call it",
+     null
+    ],
+    [
+     "Thinking Cap It's free.",
+     "ThinkingCap."
+    ]
+   ],
+   "43": [
+    [
+     "Thinking Cap",
+     "ThinkingCap"
+    ],
+    [
+     "got",
+     null
+    ],
+    [
+     "118 When we run the.",
+     "a hundred and eighteen."
+    ]
+   ],
+   "46": [
+    [
+     "And for the same work, normal Qwen wrote a million tokens, and",
+     null
+    ],
+    [
+     "Thinking Cap",
+     "ThinkingCap"
+    ],
+    [
+     "wrote five hundred and eighty-five thousand.",
+     null
+    ]
+   ],
+   "75": [
+    [
+     "ThinkingCap never fixed",
+     null
+    ],
+    [
+     "149",
+     "a hundred and forty-nine"
+    ],
+    [
+     "of those, so we asked a bigger model, DeepSeek, to show it how.",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "DeepSeek wrote most of the lessons for two more LoRAs, and the last one had almost",
+     null
+    ],
+    [
+     "1,400 I thought.",
+     "fourteen hundred."
+    ]
+   ],
+   "79": [
+    [
+     "But the one that wrote the least was the first one, with the",
+     null
+    ],
+    [
+     "281",
+     "two hundred and eighty-one"
+    ],
+    [
+     "lessons that came from ThinkingCap's own answers.",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "We made four LoRAs, and we ran",
+     null
+    ],
+    [
+     "66",
+     "sixty-six"
+    ],
+    [
+     "tries on the long coding jobs. On the short ones, we checked more than",
+     null
+    ],
+    [
+     "7,000",
+     "seven thousand"
+    ],
+    [
+     "answers.",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "And DeepSeek wrote",
+     null
+    ],
+    [
+     "4,000",
+     "four thousand"
+    ],
+    [
+     "more, just to make the lessons, and Python's own tests checked those too.",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "If you want to install the LoRA, download",
+     null
+    ],
+    [
+     "Thinking Cap",
+     "ThinkingCap"
+    ],
+    [
+     "first, because ours goes on top of it. Then get our file, it's really small, forty megabytes.",
+     null
+    ]
+   ]
+  },
+  "fixes": 11,
+  "checked_seconds": 121.1,
+  "usd": 0.0172,
+  "version": 3,
+  "flagged": [
+   [
+    "2:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:16",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

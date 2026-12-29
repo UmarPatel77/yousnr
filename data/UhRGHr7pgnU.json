@@ -1,0 +1,1602 @@
+{
+ "id": "UhRGHr7pgnU",
+ "title": "My Opencode Workflow As A Senior Engineer",
+ "channel": "DevOps Toolbox",
+ "published": "20260313",
+ "description": "Get started with Descope: Drag & Drop Your Auth! https://descope.plug.dev/AZj86Ml\n---\n\nOpencode remains the best agent I've used, and after almost 8 months from the first time I installed it, I'm ready to share my setup and updates.\n- https://opencode.ai\n- https://github.com/omerxx/dotfiles\n\n✅ Build a Second Brain With Neovim in Under 90 Minutes: https://learn.dotb.sh/courses/second-brain-neovim\n✅ Zero To KNOWING Kubernetes in Under 90 Minutes:\nhttps://learn.dotb.sh/courses/k8s-from-scratch\n❗Use `devopstoolbox20` at checkout for 20% off!\n\n⌨️ The keyboard on this video is the Dygma Defy: http://dygma.com/DEVOPSTOOLBOX\n🎹 Keycaps on my Defy are made by 3DKeyCaps: https://3dkeycap.com/?ref=vxdqqmmo\n⚡ Tech I use: https://kit.co/omerxx/my-battle-station",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The evolution of ai agents"
+  },
+  {
+   "start": 72,
+   "title": "Chapter 2: Project history and drama"
+  },
+  {
+   "start": 156,
+   "title": "Chapter 3: Structure and funding"
+  },
+  {
+   "start": 171,
+   "title": "Chapter 4: Setup and configuration"
+  },
+  {
+   "start": 229,
+   "title": "Chapter 5: Core functionality and models"
+  },
+  {
+   "start": 353,
+   "title": "Chapter 6: Agent workflows and planning"
+  },
+  {
+   "start": 482,
+   "title": "Chapter 7: Security management"
+  },
+  {
+   "start": 550,
+   "title": "Chapter 8: Agent creation and purpose"
+  },
+  {
+   "start": 623,
+   "title": "Chapter 9: Skills and ecosystem"
+  },
+  {
+   "start": 751,
+   "title": "Chapter 10: Editor integration and usage"
+  },
+  {
+   "start": 821,
+   "title": "Chapter 11: Autonomous team building"
+  },
+  {
+   "start": 937,
+   "title": "Chapter 12: Performance and limitations"
+  },
+  {
+   "start": 993,
+   "title": "Chapter 13: Web gui and github integration"
+  },
+  {
+   "start": 1077,
+   "title": "Chapter 14: Visual capabilities and future"
+  }
+ ],
+ "duration": 1156,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/UhRGHr7pgnU/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiX-MrNBg==|48#27#100#10#10#0#default#rs$AOn4CLCrCWTVpAZCGNijgjgJIVsxDtQFPA|80#45#117#10#10#10000#M$M#rs$AOn4CLBbv7q0OzfoGlGDhqE-ZtryVsktfA|160#90#117#5#5#10000#M$M#rs$AOn4CLBE3K1NRqpDoAkF3_Ue1lX10rqlhw|320#180#117#3#3#10000#M$M#rs$AOn4CLD9mho3IMLhibeieToFuNjf1Ouvog",
+ "segments": [
+  {
+   "start": 0.32,
+   "dur": 8.64,
+   "text": "11 months ago, Dario, Anthropic's boss, said that in 3 to 6 months, AI would be writing 90% of the code software developers were in charge of. Are we",
+   "label": "0:00"
+  },
+  {
+   "start": 8.96,
+   "dur": 8.88,
+   "text": "there yet? Well, when he said that, I was the first to call BS. He speaks out of position. Drama makes news. And to be fair, 11 months, eternity in AI",
+   "label": "0:08"
+  },
+  {
+   "start": 17.84,
+   "dur": 7.12,
+   "text": "advancement pace. I did not let AI write any of my code. Assist, sure, build small controllable features. Absolutely.",
+   "label": "0:17"
+  },
+  {
+   "start": 24.96,
+   "dur": 10.96,
+   "text": "But today, not only I've set a team of AI engineers to build complicated tasks, I've built them, including a bunch of skills and other options into Open Code, the best coding agent in existence.",
+   "label": "0:24"
+  },
+  {
+   "start": 35.92,
+   "dur": 7.52,
+   "text": "There's a video on the channel covering the basics of it. But this was 6 months ago. Since then, Open Code has matured big time. You can now control sub",
+   "label": "0:35"
+  },
+  {
+   "start": 43.44,
+   "dur": 8.4,
+   "text": "agents, follow their work, install skills, control every bit of the system with motions, integrate it into GitHub, use images, and even do this. Never",
+   "label": "0:43"
+  },
+  {
+   "start": 51.84,
+   "dur": 5.92,
+   "text": "thought I'd use my iPad to code. And if that's not enough, check out the AJ just casually running Open Code on his site.",
+   "label": "0:51"
+  },
+  {
+   "start": 57.76,
+   "dur": 8.16,
+   "text": "Don't worry, I'll get to everything in this video covering exactly how I use Open Code in 2026 at work maintaining open source projects and building a side",
+   "label": "0:57"
+  },
+  {
+   "start": 65.92,
+   "dur": 4.82,
+   "text": "gig. Let's go. [music]",
+   "label": "1:05"
+  },
+  {
+   "start": 70.74,
+   "dur": 1.9,
+   "text": "[snorts]",
+   "label": "1:10"
+  },
+  {
+   "start": 72.64,
+   "dur": 8.0,
+   "text": "With over 100,000 [music] stars, Open Code is the de facto leader when it comes to coding agents. It's no longer that terminal coding option, but a",
+   "label": "1:12"
+  },
+  {
+   "start": 80.64,
+   "dur": 8.159,
+   "text": "system that can run as a full-blown GUI, run on the web, your ID, and of course, [music] the terminal. But as with every big project, it starts with a small",
+   "label": "1:20"
+  },
+  {
+   "start": 88.799,
+   "dur": 8.32,
+   "text": "fuming drama. Open code started as a term [music] AAI, uh, well, terminal AI agent built by one developer on his spare time. Dax and Adam, popular devs,",
+   "label": "1:28"
+  },
+  {
+   "start": 97.119,
+   "dur": 8.081,
+   "text": "joined him, helping advancing the project and even getting the opencode.ai domain. Charm, the known terminal open source projects company, showed interest",
+   "label": "1:37"
+  },
+  {
+   "start": 105.2,
+   "dur": 8.959,
+   "text": "and offered all three positions, effectively asking to acqui them into the company, while the first dev agreeing and Dax and Adam refusing, saying they want to keep open code what",
+   "label": "1:45"
+  },
+  {
+   "start": 114.159,
+   "dur": 8.881,
+   "text": "it is, open without VC backed money, which normally leads to some type of monetization and not necessarily having users interest in [music] mind. To make a long story short, this was mainly",
+   "label": "1:54"
+  },
+  {
+   "start": 123.04,
+   "dur": 7.839,
+   "text": "around the name. Dax tweeted this post about the way he sees things, mentioning he and Adam didn't care about the code and actually rewrote open code from",
+   "label": "2:03"
+  },
+  {
+   "start": 130.879,
+   "dur": 8.801,
+   "text": "scratch. Anyway, [music] Charm CEO responded with how they see things. And if you want the community's opinions, well, just read the comments. The links are below. Again, to make a long story",
+   "label": "2:10"
+  },
+  {
+   "start": 139.68,
+   "dur": 7.68,
+   "text": "short, Charm's agent, a beautiful project if I must be honest, is known today as Crush still holding Dax and Adams commits in the history if you look",
+   "label": "2:19"
+  },
+  {
+   "start": 147.36,
+   "dur": 8.879,
+   "text": "deep enough. Okay, drama aside, Open Code used to be a side project under SSD and is now under a larger umbrella called Anomaly holding SSD, Open Code,",
+   "label": "2:27"
+  },
+  {
+   "start": 156.239,
+   "dur": 8.08,
+   "text": "Openoth, and other projects backed by Y Combinator, Max Levchin, one of the founders of PayPal and others, which [music] kind of does bring VC money to",
+   "label": "2:36"
+  },
+  {
+   "start": 164.319,
+   "dur": 7.441,
+   "text": "the table, maybe with more dev control rather than being part of something they aren't in charge of, and that I can appreciate. We're here to get our hands",
+   "label": "2:44"
+  },
+  {
+   "start": 171.76,
+   "dur": 8.96,
+   "text": "dirty. The open- source agent integrates with any model, can be installed any way you like. With its new features, it's now suggesting one of these, which I",
+   "label": "2:51"
+  },
+  {
+   "start": 180.72,
+   "dur": 9.439,
+   "text": "highly recommend, either westerm or ghosty. You'll see why it's so nice to see the growing popularity of miz, which is another run option for open code.",
+   "label": "3:00"
+  },
+  {
+   "start": 190.159,
+   "dur": 1.758,
+   "text": "We'll get into configuration thoroughly,",
+   "label": "3:10"
+  },
+  {
+   "start": 191.917,
+   "dur": 0.643,
+   "text": "[music]",
+   "label": "3:11"
+  },
+  {
+   "start": 192.56,
+   "dur": 8.319,
+   "text": "but as expected from the team behind it, it's fully customizable and configurable through open code JSON, which can be project specific, global, and even",
+   "label": "3:12"
+  },
+  {
+   "start": 200.879,
+   "dur": 8.72,
+   "text": "overwritten with envir. I'll skip the [music] install bit. Once open code is ready, you'll see a bunch of interesting options from ACP, MCP through create,",
+   "label": "3:20"
+  },
+  {
+   "start": 209.599,
+   "dur": 3.92,
+   "text": "which is a cool little wizard helping you build an agent step by [music] step.",
+   "label": "3:29"
+  },
+  {
+   "start": 213.519,
+   "dur": 7.921,
+   "text": "There's also an option to serve a headless Open Code server, run a web instance, show stats of all previous users, and a lot of cool stuff, which",
+   "label": "3:33"
+  },
+  {
+   "start": 221.44,
+   "dur": 8.24,
+   "text": "we'll soon see. Okay, let's get cracking. Open code fires the TUI with a context of the current path [music] to embed it visually into your terminal.",
+   "label": "3:41"
+  },
+  {
+   "start": 229.68,
+   "dur": 2.639,
+   "text": "Just align the themes and there we go.",
+   "label": "3:49"
+  },
+  {
+   "start": 232.319,
+   "dur": 7.12,
+   "text": "The next thing you'd probably want to do is pick a model. I have Claude here both through Zen anthropic along with others",
+   "label": "3:52"
+  },
+  {
+   "start": 239.439,
+   "dur": 8.321,
+   "text": "but more importantly an interesting model by the name Big Pickle which is a model by open code free to use [music] at the moment and if you're okay with it",
+   "label": "3:59"
+  },
+  {
+   "start": 247.76,
+   "dur": 9.039,
+   "text": "training on your data I'm using it as my open source bot I'll show you how in a bit other notable free options are Miniax which according to Enthropic is a",
+   "label": "4:07"
+  },
+  {
+   "start": 256.799,
+   "dur": 6.96,
+   "text": "Chinese LLM basically drinking data off of clothes so you be the judge a minute about Zen for those who haven't watched",
+   "label": "4:16"
+  },
+  {
+   "start": 263.759,
+   "dur": 8.0,
+   "text": "my first video Zen is Open code router allowing you to put your credit card once and get access to a list of tested and verified models, putting it in the",
+   "label": "4:23"
+  },
+  {
+   "start": 271.759,
+   "dur": 5.201,
+   "text": "team's [music] words. Not happy with Claude drinking your tokens? Switch to Codeex or Gemini or dozens of others.",
+   "label": "4:31"
+  },
+  {
+   "start": 276.96,
+   "dur": 7.92,
+   "text": "And if you're adventurous enough, like this guy? Maybe even give Kimmy a go. He actually claims Opus is slower than Kimmy for most stuff he built. Anyway,",
+   "label": "4:36"
+  },
+  {
+   "start": 284.88,
+   "dur": 8.563,
+   "text": "we're off track. Pick your model or Zen and move on. Oh, important. Open Code aren't looking to profit from Zen. They charge you credit card fees at cost and",
+   "label": "4:44"
+  },
+  {
+   "start": 293.443,
+   "dur": 7.997,
+   "text": "[music] nothing beyond that. Whenever you have less than $5 in your balance, they'll just recharge another 20, which with clothes can happen every hour. My",
+   "label": "4:53"
+  },
+  {
+   "start": 301.44,
+   "dur": 4.24,
+   "text": "god, I wish I was joking. Once picked, you can start engaging with your agent.",
+   "label": "5:01"
+  },
+  {
+   "start": 305.68,
+   "dur": 7.92,
+   "text": "Every session is stored for you, and you can use slash sessions to find them in the history. A notable change made recently was moving from JSON, holding",
+   "label": "5:05"
+  },
+  {
+   "start": 313.6,
+   "dur": 7.76,
+   "text": "the sessions to a full-blown DB [music] running on SQLite, making the experience way snappier than it was when searching, filtering, and popping back into",
+   "label": "5:13"
+  },
+  {
+   "start": 321.36,
+   "dur": 8.48,
+   "text": "sessions. [music] This database, by the way, is available to you by running open code DB. Not sure why you'd need that if you're not building on top of Open Code.",
+   "label": "5:21"
+  },
+  {
+   "start": 329.84,
+   "dur": 8.72,
+   "text": "The DB, unless told otherwise, is stored at local share Open Code. A session holds the entire history, context window, active model, and everything",
+   "label": "5:29"
+  },
+  {
+   "start": 338.56,
+   "dur": 7.919,
+   "text": "else as if you've never left it. I find myself using it constantly in starting new sessions only when working on a completely new feature unrelated to",
+   "label": "5:38"
+  },
+  {
+   "start": 346.479,
+   "dur": 6.881,
+   "text": "previous work. Our next top and the first major building block of Open Code is agents. [music] Open code has two kinds primary and sub",
+   "label": "5:46"
+  },
+  {
+   "start": 353.36,
+   "dur": 9.119,
+   "text": "aents. The two primary you have already noticed are plan and build basically [music] differing in permissions where plan can only read and well plan but not",
+   "label": "5:53"
+  },
+  {
+   "start": 362.479,
+   "dur": 7.601,
+   "text": "execute even if told so. In previous video and probably in many others you've seen people go nuts with agents. They have a builder, a deep builder, a",
+   "label": "6:02"
+  },
+  {
+   "start": 370.08,
+   "dur": 7.92,
+   "text": "marketing guy, a salesperson. And if you think I'm joking while I believe this tweet like I trust OpenAI are making the world a better place, people actually",
+   "label": "6:10"
+  },
+  {
+   "start": 378.0,
+   "dur": 4.639,
+   "text": "are trying to build crazy stuff like that. And to me, this makes zero sense.",
+   "label": "6:18"
+  },
+  {
+   "start": 382.639,
+   "dur": 8.881,
+   "text": "Not only it's just empty files, and while I've built something small, I do think separation has merit here. It's just beyond me. I have a plan and a",
+   "label": "6:22"
+  },
+  {
+   "start": 391.52,
+   "dur": 7.679,
+   "text": "build and one more agent that solves my complex work, big features, and stuff that require a more robust system with a structure. [music] Sub agents are the",
+   "label": "6:31"
+  },
+  {
+   "start": 399.199,
+   "dur": 5.601,
+   "text": "specialized one you can call for specific tasks and will run in the background. Open code has two of them.",
+   "label": "6:39"
+  },
+  {
+   "start": 404.8,
+   "dur": 7.04,
+   "text": "The general sub agent can execute and explore is mostly for reading. Typing [music] at will allow you to invoke/tag",
+   "label": "6:44"
+  },
+  {
+   "start": 411.84,
+   "dur": 8.799,
+   "text": "the sub aent you need which can be either done from here from the prompt or from the primary agent instructions. The example from the docs shows the build",
+   "label": "6:51"
+  },
+  {
+   "start": 420.639,
+   "dur": 8.241,
+   "text": "plan and code review sub aent that cannot [music] write but has instructions to review with focus on security and performance. Your config to",
+   "label": "7:00"
+  },
+  {
+   "start": 428.88,
+   "dur": 8.159,
+   "text": "set [music] them is at doconfig/open code. You'll find a bunch of directories here like agent command and skills. But the simplest way is to pop open code",
+   "label": "7:08"
+  },
+  {
+   "start": 437.039,
+   "dur": 7.761,
+   "text": "JSON and set them there. When you restart, you'll see a new code reviewer and you can call it at your [music] disposal. To make this code review sub",
+   "label": "7:17"
+  },
+  {
+   "start": 444.8,
+   "dur": 8.799,
+   "text": "agent even more interesting, I'm using a tool I've shared before called GH dash to preview PRs. I have a key binding that sends a new T-Max window, creates a",
+   "label": "7:24"
+  },
+  {
+   "start": 453.599,
+   "dur": 7.761,
+   "text": "work tree with work trunk, another video on the channel that you'd want to watch, and pops open code with a prompt or we can just run it and tell our code",
+   "label": "7:33"
+  },
+  {
+   "start": 461.36,
+   "dur": 6.399,
+   "text": "reviewer to do its thing. It's one of those automations that make you feel like you're making yourself obsolete.",
+   "label": "7:41"
+  },
+  {
+   "start": 467.759,
+   "dur": 7.201,
+   "text": "Similarly to that code reviewer, you can add others like a security engineer which you can start forming communication by telling your code",
+   "label": "7:47"
+  },
+  {
+   "start": 474.96,
+   "dur": 7.44,
+   "text": "reviewer to delegate security tasks to the other guy. Now, here's where it gets really interesting. And honestly, this is why I think adding a security",
+   "label": "7:54"
+  },
+  {
+   "start": 482.4,
+   "dur": 4.0,
+   "text": "engineer makes even more sense when you pair it with what I'm about to show you.",
+   "label": "8:02"
+  },
+  {
+   "start": 486.4,
+   "dur": 7.84,
+   "text": "See, every single one of these agents we're building, at some point, they're going to need credentials, API keys, tokens, database password. You get the",
+   "label": "8:06"
+  },
+  {
+   "start": 494.24,
+   "dur": 8.239,
+   "text": "point. And here's the thing that keeps me up at night. Most of us, we just dump these keys into environment variables or config files and call it a day. But that",
+   "label": "8:14"
+  },
+  {
+   "start": 502.479,
+   "dur": 7.28,
+   "text": "is a massive security hole waiting to happen. Think about it. If your machine gets stolen, if someone finds that lit key in a public repo, if someone social",
+   "label": "8:22"
+  },
+  {
+   "start": 509.759,
+   "dur": 8.561,
+   "text": "engineers their way into your CI pipeline, it's game over. That static key lives forever. and so does the access it grants. This is where Dcope",
+   "label": "8:29"
+  },
+  {
+   "start": 518.32,
+   "dur": 8.72,
+   "text": "comes in and why I'm integrating it into open code. Instead of static keys, you get what's called JIT, just in time tokens. Your agent requests access. Dope",
+   "label": "8:38"
+  },
+  {
+   "start": 527.04,
+   "dur": 8.0,
+   "text": "verifies who you are, issues a shortlived token, and that token expires after a few minutes. This changes the entire security conversation around",
+   "label": "8:47"
+  },
+  {
+   "start": 535.04,
+   "dur": 7.2,
+   "text": "agents, building all these amazing sub agents and skills. But if they're walking around with permanent keys, we're just creating more targets. So",
+   "label": "8:55"
+  },
+  {
+   "start": 542.24,
+   "dur": 8.0,
+   "text": "when you add that security engineer sub agent, give it to disco. Your future self will thank you. If you do decide to build your own agent, run open code",
+   "label": "9:02"
+  },
+  {
+   "start": 550.24,
+   "dur": 4.48,
+   "text": "agent create. It'll show a wizard asking description of what the agent is for.",
+   "label": "9:10"
+  },
+  {
+   "start": 554.72,
+   "dur": 7.6,
+   "text": "You'll be able to set permissions interactively and then define it. A primary, a sub agents or and that's a new one or both available as a primary",
+   "label": "9:14"
+  },
+  {
+   "start": 562.32,
+   "dur": 8.079,
+   "text": "agent, but also one you can tag later and delegate tasks to. [music] The beauty in the generated result is it lives in a standalone file, a full-blown",
+   "label": "9:22"
+  },
+  {
+   "start": 570.399,
+   "dur": 7.681,
+   "text": "instruction plan [music] with examples, context of the raw principles, guidelines, edge cases, and how you'd like to see output. Okay, let's not get",
+   "label": "9:30"
+  },
+  {
+   "start": 578.08,
+   "dur": 7.68,
+   "text": "carried away here. Yeah, this isn't really a full-blown model custom trained to do what they're told. All it is is some prompt injection, and its quality",
+   "label": "9:38"
+  },
+  {
+   "start": 585.76,
+   "dur": 8.72,
+   "text": "is totally dependent on you. And even if it is high quality with guidelines and all, nothing other than a set of permissions is actually fully stopping",
+   "label": "9:45"
+  },
+  {
+   "start": 594.48,
+   "dur": 7.12,
+   "text": "the agent from breaking script and going around them happened to me more than once. Use [music] with caution. So why would you even consider something like",
+   "label": "9:54"
+  },
+  {
+   "start": 601.6,
+   "dur": 5.84,
+   "text": "that? I'll get into more details soon, but basically this separation helps [music] with one less hallucinations.",
+   "label": "10:01"
+  },
+  {
+   "start": 607.44,
+   "dur": 8.0,
+   "text": "The more specific the task, the less mistakes the model makes and the better it performs. So these sub aents are a great way to break down tasks and",
+   "label": "10:07"
+  },
+  {
+   "start": 615.44,
+   "dur": 7.92,
+   "text": "instructions. And two, it makes things easier to track. You'll soon see how the main thread we see as users is the parent agent. [music] And this brings me",
+   "label": "10:15"
+  },
+  {
+   "start": 623.36,
+   "dur": 10.24,
+   "text": "to my last important concept. Something that's relatively new with coding agents and with open code specifically, skills/skills will actually come up empty at first.",
+   "label": "10:23"
+  },
+  {
+   "start": 633.6,
+   "dur": 8.0,
+   "text": "I've added here a couple. The first of which is the more critical skill, giving your agent the power to locate and install skills autonomously. Your other",
+   "label": "10:33"
+  },
+  {
+   "start": 641.6,
+   "dur": 8.16,
+   "text": "option is finding a [music] list like skills.sh Sage and look through tens of thousands of open source options built for different tasks. But be warned,",
+   "label": "10:41"
+  },
+  {
+   "start": 649.76,
+   "dur": 8.8,
+   "text": "there's a lot of junk here. There's also SkillMP built by Manis, which seems to be a meta company. It's claiming to have almost half a million skills available.",
+   "label": "10:49"
+  },
+  {
+   "start": 658.56,
+   "dur": 8.88,
+   "text": "And yeah, I know I sound a bit antagonist here, but this level of exponential growth with AI skills does feel like well AI generated skills. If",
+   "label": "10:58"
+  },
+  {
+   "start": 667.44,
+   "dur": 7.519,
+   "text": "you pick something, a good idea is following a trustworthy home like Versel. Grab the npx command and follow the wizard asking whether it's relevant",
+   "label": "11:07"
+  },
+  {
+   "start": 674.959,
+   "dur": 4.56,
+   "text": "to a specific model or provider, whether it's global or project specific, etc.",
+   "label": "11:14"
+  },
+  {
+   "start": 679.519,
+   "dur": 7.041,
+   "text": "Once installed, you can call your new skill. In our case, searching and installing. [music] In case it wasn't clear, skills beyond all the complicated",
+   "label": "11:19"
+  },
+  {
+   "start": 686.56,
+   "dur": 8.32,
+   "text": "fancy explanations are just another form of prompt injection. The idea is that they're not loaded to every context window like a prompt or an agent's MD",
+   "label": "11:26"
+  },
+  {
+   "start": 694.88,
+   "dur": 7.68,
+   "text": "file. They're there to be used on demand. No need for the AWS skill if I'm not touching the [music] platform. They help guide, connect, and use many other",
+   "label": "11:34"
+  },
+  {
+   "start": 702.56,
+   "dur": 8.959,
+   "text": "tools and can come with scripts and code examples. Here's a DevOps engineer skill that has a skill MD file giving it a name and well [music] text instructions.",
+   "label": "11:42"
+  },
+  {
+   "start": 711.519,
+   "dur": 8.32,
+   "text": "There are references to other files like GitHub actions or Kubernetes for this engineer, but all of these are just code references and stuff that the agent",
+   "label": "11:51"
+  },
+  {
+   "start": 719.839,
+   "dur": 8.0,
+   "text": "could have probably found searching online. The cool thing I like most about these is the work other people have done constructing guidelines and specialized",
+   "label": "11:59"
+  },
+  {
+   "start": 727.839,
+   "dur": 7.761,
+   "text": "instructions for different purposes. So, if you want a Jira skill, it already has the endpoints for authentication methods and scripts to look for your boards and",
+   "label": "12:07"
+  },
+  {
+   "start": 735.6,
+   "dur": 8.0,
+   "text": "tickets, and that does make things a lot easier. This so-called DevOps engineer did a nice job finding where I'm spending too much on my private account.",
+   "label": "12:15"
+  },
+  {
+   "start": 743.6,
+   "dur": 8.08,
+   "text": "We'll come back to it when it's done. In the meantime, let's talk about one of my favorite topics as a proud Neoim user, key bindings. Let's start with a",
+   "label": "12:23"
+  },
+  {
+   "start": 751.68,
+   "dur": 7.839,
+   "text": "familiar concept. You don't get to see all that much beyond Vim and Timmax, a leader [music] key. changing the bind mode so that it doesn't interfere with",
+   "label": "12:31"
+  },
+  {
+   "start": 759.519,
+   "dur": 8.32,
+   "text": "other setups you have. I've changed it to control O for now. It's not perfect, but it works for me and I don't actually need that all that often. One of my",
+   "label": "12:39"
+  },
+  {
+   "start": 767.839,
+   "dur": 8.321,
+   "text": "all-time favorite things to do with my key bindings is opening an editor through open code. The prompt box is nice and all, but breaking lines, adding",
+   "label": "12:47"
+  },
+  {
+   "start": 776.16,
+   "dur": 5.6,
+   "text": "list is not [music] great there. Leader E. And wham, my prompt is in neop.",
+   "label": "12:56"
+  },
+  {
+   "start": 781.76,
+   "dur": 8.24,
+   "text": "Finally, I can edit my text like a human being with some dignity left before AI takes that, too. Once done, save it and it's sent back [music] to the box. Time",
+   "label": "13:01"
+  },
+  {
+   "start": 790.0,
+   "dur": 8.24,
+   "text": "to build a team. But before I'm doing that, let me just say this. This is in test mode. This is how I work locally, but I'm improving it constantly. In",
+   "label": "13:10"
+  },
+  {
+   "start": 798.24,
+   "dur": 8.0,
+   "text": "fact, I think that's the only real way to properly work with agents. Fix them and have them remember what you've just changed by adjusting prompts, skills,",
+   "label": "13:18"
+  },
+  {
+   "start": 806.24,
+   "dur": 7.44,
+   "text": "and settings. What you'll see next is a very naive implementation of a group of agents I've configured to work on really large features of my application. This",
+   "label": "13:26"
+  },
+  {
+   "start": 813.68,
+   "dur": 8.0,
+   "text": "is only an initial setup and I've taken it further from what you see here. But let's first check it out and talk about the pros and cons [music] later. So I",
+   "label": "13:33"
+  },
+  {
+   "start": 821.68,
+   "dur": 3.629,
+   "text": "decided to test an autonomous team of engineers I think any squad needs.",
+   "label": "13:41"
+  },
+  {
+   "start": 825.309,
+   "dur": 8.931,
+   "text": "[music] So I built a team lead that orchestrates and delegates tasks. Please do not just add them to the long JSON like I did and use the open code agent",
+   "label": "13:45"
+  },
+  {
+   "start": 834.24,
+   "dur": 8.0,
+   "text": "builder. This is just a showcase of what it can [music] do. So in its prompt, the team lead is told he's here to gather requirements and is constantly",
+   "label": "13:54"
+  },
+  {
+   "start": 842.24,
+   "dur": 10.32,
+   "text": "delegating things. Here's how. [music] I added a product manager who is there to only read, explore, and understand the user story. A backend dev because, well, I [music] hope that's self-explanatory.",
+   "label": "14:02"
+  },
+  {
+   "start": 852.56,
+   "dur": 8.8,
+   "text": "A tester or a QA if you will. And lastly, we'll also use our code reviewer to keep that separate. The next time I run open code, the team lead is there to",
+   "label": "14:12"
+  },
+  {
+   "start": 861.36,
+   "dur": 7.68,
+   "text": "serve. You'll immediately notice a more structured approach to requests. While it's working, it's important to show yet another open- source agents team. This",
+   "label": "14:21"
+  },
+  {
+   "start": 869.04,
+   "dur": 7.919,
+   "text": "one is built on top of open code called open agents control. [music] It claims to take more serious approach with a plan first pipeline and zero",
+   "label": "14:29"
+  },
+  {
+   "start": 876.959,
+   "dur": 8.161,
+   "text": "question human gateways. I don't know, I just want to see things first with my own eyes before delegating myself. back to our [music] team. You can dive deep",
+   "label": "14:36"
+  },
+  {
+   "start": 885.12,
+   "dur": 9.04,
+   "text": "into sub agents with leader and side arrows showing things I really hadn't seen before, like a user flow drawn by my product manager and the backend dev's",
+   "label": "14:45"
+  },
+  {
+   "start": 894.16,
+   "dur": 7.76,
+   "text": "code changes. It's nice to see the interaction where team lead asks the product manager to clarify requirements for example and in real time how the",
+   "label": "14:54"
+  },
+  {
+   "start": 901.92,
+   "dur": 8.32,
+   "text": "code reviewer is working and the tester [music] is testing alongside him. It's also common to see question asked by one of the agents. This is an example from",
+   "label": "15:01"
+  },
+  {
+   "start": 910.24,
+   "dur": 8.24,
+   "text": "another skill I'm trying to adopt, helping me with written content. It seeks to understand what I'm looking for and my preferences to configure itself",
+   "label": "15:10"
+  },
+  {
+   "start": 918.48,
+   "dur": 10.24,
+   "text": "for future requests. Or this other agent tasked with building a feature that comes back [music] and asks what I want or make sure it's aligned with my preferences before moving to implementation. Right, we've got a team.",
+   "label": "15:18"
+  },
+  {
+   "start": 928.72,
+   "dur": 8.479,
+   "text": "It's LinkedIn slot ready. But is it worth anything? Well, honestly, the structure makes a lot of sense when I'm building something big. [music] I've been using it for the past couple of",
+   "label": "15:28"
+  },
+  {
+   "start": 937.199,
+   "dur": 8.401,
+   "text": "weeks and it's been 95% okay. It's not perfect by any means. There are mistakes, but I'll have to push further to say whether this is groundbreaking or",
+   "label": "15:37"
+  },
+  {
+   "start": 945.6,
+   "dur": 8.159,
+   "text": "not. The secret for me is adjusting those sub aents each in their own markdown files constantly and making sure they are all aligned with my ways.",
+   "label": "15:45"
+  },
+  {
+   "start": 953.759,
+   "dur": 7.921,
+   "text": "So why would you even bother with sub aents rather than just a [music] thread from the main entry point usually yields better performance per component, which",
+   "label": "15:53"
+  },
+  {
+   "start": 961.68,
+   "dur": 8.719,
+   "text": "makes a lot of sense. Beyond the prompts and each agent's context, just the fact that it's separated is a lot of the work. Now, keep in mind this isn't",
+   "label": "16:01"
+  },
+  {
+   "start": 970.399,
+   "dur": 9.492,
+   "text": "always great. First, [music] it means a lot of tokens, a lot more of instructions are big, and I actually let the main builder agent do most of the work that isn't huge new part of my app.",
+   "label": "16:10"
+  },
+  {
+   "start": 979.891,
+   "dur": 5.549,
+   "text": "[music] Secondly, skimming through sub agents to understand what's up and what went where is not always a pleasure.",
+   "label": "16:19"
+  },
+  {
+   "start": 985.44,
+   "dur": 8.399,
+   "text": "It's cool and all, but keep in mind you may want to keep it simple most of the times. Another way to keep things simple for some is to run open code where it",
+   "label": "16:25"
+  },
+  {
+   "start": 993.839,
+   "dur": 8.961,
+   "text": "works for you. Open code envim is a popular plug-in allowing you to invoke open code from within a running mim session. And while I used it in the past",
+   "label": "16:33"
+  },
+  {
+   "start": 1002.8,
+   "dur": 4.08,
+   "text": "and this guy I'm sure you're familiar with is having it as part of his setup.",
+   "label": "16:42"
+  },
+  {
+   "start": 1006.88,
+   "dur": 8.48,
+   "text": "I don't find it comfortable [music] anymore. Another way to run open code is through a web interface and that opens a world of new possibilities. It serves on",
+   "label": "16:46"
+  },
+  {
+   "start": 1015.36,
+   "dur": 7.839,
+   "text": "a local port which you can then expose outside with something like engrop and browse through an iPad remotely. There's",
+   "label": "16:55"
+  },
+  {
+   "start": 1023.199,
+   "dur": 7.441,
+   "text": "recent sessions with code changes and everything you can think of. I can browse through the sessions history and even keep working from the comfort of my",
+   "label": "17:03"
+  },
+  {
+   "start": 1030.64,
+   "dur": 8.159,
+   "text": "couch [music] with my iPad on my lap and just well work kind of. Oh, and since I'm on the couch already, instead of sifting through small GitHub",
+   "label": "17:10"
+  },
+  {
+   "start": 1038.799,
+   "dur": 7.841,
+   "text": "technicalities, I can have Open Code manage that for me as well. GitHub's integration is available through the open code GitHub install command, adding",
+   "label": "17:18"
+  },
+  {
+   "start": 1046.64,
+   "dur": 7.36,
+   "text": "an action that's triggered from the platform itself. After a quick off process, [music] you'll see the new action ready to be triggered with / OC",
+   "label": "17:26"
+  },
+  {
+   "start": 1054.0,
+   "dur": 7.28,
+   "text": "or/open code on comments. Once committed, you can just find any discussion and ask Open Code for thoughts or review or anything really.",
+   "label": "17:34"
+  },
+  {
+   "start": 1061.28,
+   "dur": 8.0,
+   "text": "It'll add an emoji indicating it sees the request and is already working on it. And a few moments later, there's a review with thoughts, issues, [music]",
+   "label": "17:41"
+  },
+  {
+   "start": 1069.28,
+   "dur": 8.48,
+   "text": "and the session itself if you want to dive into it, too. Before going away, I cannot ignore the GUI, a fully native application, which I'm not sure if I've",
+   "label": "17:49"
+  },
+  {
+   "start": 1077.76,
+   "dur": 8.48,
+   "text": "seen on the list of available options on the docs, still in beta, but works perfectly. open a session and keep going just like in the web interface with a",
+   "label": "17:57"
+  },
+  {
+   "start": 1086.24,
+   "dur": 8.799,
+   "text": "few nice additions letting you know an agent is waiting with sound and visible OS notifications and a terminal integrated into it like an ID. [music]",
+   "label": "18:06"
+  },
+  {
+   "start": 1095.039,
+   "dur": 8.401,
+   "text": "So I guess that's where we're at. And just before we finish things up, another quite awesome feature and the reason why I initially told you to wait and see why",
+   "label": "18:15"
+  },
+  {
+   "start": 1103.44,
+   "dur": 7.68,
+   "text": "Westerm or Ghosty are essential here is the ability to share images. Yeah, [music] you can now drag an image to Open Code in the terminal and have it",
+   "label": "18:23"
+  },
+  {
+   "start": 1111.12,
+   "dur": 8.24,
+   "text": "process a list of requirements, a theme, a style you want implemented or any visual. And this makes Open Code a fantastic agent that can literally solve",
+   "label": "18:31"
+  },
+  {
+   "start": 1119.36,
+   "dur": 7.04,
+   "text": "anything [music] anywhere. So, it's not a question whether Open Code stays or not. It's deeply integrated into everything I do. I find it better,",
+   "label": "18:39"
+  },
+  {
+   "start": 1126.4,
+   "dur": 8.24,
+   "text": "easier, more flexible to config availability, anything really. I didn't even touch the live [music] ecosystem, projects around it, and so many other",
+   "label": "18:46"
+  },
+  {
+   "start": 1134.64,
+   "dur": 7.84,
+   "text": "great stuff to keep things short. But as you can see, whether on my iPad, GitHub, or laptop, it's everywhere and it's doing a fantastic [music] job. If you",
+   "label": "18:54"
+  },
+  {
+   "start": 1142.48,
+   "dur": 11.12,
+   "text": "like the way I work with it, specifically how Word Trunk pops it open for PRs and issues, I highly recommend checking Word Trunk Next, the project that makes Word Tree feel like branches, perfect for the era of modern engines.",
+   "label": "19:02"
+  },
+  {
+   "start": 1153.6,
+   "dur": null,
+   "text": "Thank you for watching and I'll see you on the next",
+   "label": "19:13"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T22:09:44+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T17:12:03",
+  "lines": {
+   "6": [
+    [
+     "thought I'd use my iPad to code. And if that's not enough, check out the AJ just casually running",
+     null
+    ],
+    [
+     "OpenCode",
+     "Open Code"
+    ],
+    [
+     "on his site.",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "fuming drama.",
+     null
+    ],
+    [
+     "OpenCode",
+     "Open code"
+    ],
+    [
+     "started as a term [music] AAI, uh, well, terminal AI agent built by one developer on his spare time. Dax and Adam, popular devs,",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "and offered all three positions, effectively asking to",
+     null
+    ],
+    [
+     "acquihire",
+     "acqui"
+    ],
+    [
+     "them into the company, while the first dev agreeing and Dax and Adam refusing, saying they want to keep",
+     null
+    ],
+    [
+     "OpenCode",
+     "open code"
+    ],
+    [
+     "what",
+     null
+    ]
+   ],
+   "15": [
+    [
+     "it is, open without",
+     null
+    ],
+    [
+     "VC-backed",
+     "VC backed"
+    ],
+    [
+     "money, which normally leads to some type of monetization and not necessarily having users interest in [music] mind. To make a long story short, this was mainly",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "deep enough. Okay, drama aside,",
+     null
+    ],
+    [
+     "OpenCode",
+     "Open Code"
+    ],
+    [
+     "used to be a side project under SSD and is now under a larger umbrella called Anomaly holding SSD, Open Code,",
+     null
+    ]
+   ],
+   "23": [
+    [
+     "highly recommend, either westerm or ghosty. You'll see why it's so nice to see the growing popularity of miz, which is another run option for",
+     null
+    ],
+    [
+     "OpenCode We'll get into.",
+     "open code."
+    ]
+   ],
+   "26": [
+    [
+     "but as expected from the team behind it, it's fully customizable and configurable through",
+     null
+    ],
+    [
+     "OpenCode",
+     "open code"
+    ],
+    [
+     "JSON, which can be",
+     null
+    ],
+    [
+     "project-specific,",
+     "project specific,"
+    ],
+    [
+     "global, and even",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "overwritten with",
+     null
+    ],
+    [
+     "env vars.",
+     "envir."
+    ],
+    [
+     "I'll skip the [music] install bit. Once",
+     null
+    ],
+    [
+     "OpenCode",
+     "open code"
+    ],
+    [
+     "is ready, you'll see a bunch of interesting options from ACP, MCP through create,",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "we'll soon see. Okay, let's get cracking.",
+     null
+    ],
+    [
+     "OpenCode",
+     "Open code"
+    ],
+    [
+     "fires the TUI with a context of the current path [music] to embed it visually into your terminal.",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "The next thing you'd probably want to do is pick a model. I have Claude here both through Zen",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "anthropic along with others",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "but more importantly an interesting model by the name Big Pickle which is a model by",
+     null
+    ],
+    [
+     "OpenCode",
+     "open code"
+    ],
+    [
+     "free to use [music] at the moment and if you're okay with it",
+     null
+    ]
+   ],
+   "34": [
+    [
+     "training on your data I'm using it as my open source bot I'll show you how in a bit other notable free options are",
+     null
+    ],
+    [
+     "Minimax",
+     "Miniax"
+    ],
+    [
+     "which according to",
+     null
+    ],
+    [
+     "Anthropic",
+     "Enthropic"
+    ],
+    [
+     "is a",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "Chinese LLM basically drinking data off of",
+     null
+    ],
+    [
+     "Claude",
+     "clothes"
+    ],
+    [
+     "so you be the judge a minute about Zen for those who haven't watched",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "team's [music] words. Not happy with Claude drinking your tokens? Switch to",
+     null
+    ],
+    [
+     "Codex",
+     "Codeex"
+    ],
+    [
+     "or Gemini or dozens of others.",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "And if you're adventurous enough, like this guy? Maybe even give",
+     null
+    ],
+    [
+     "Kimi",
+     "Kimmy"
+    ],
+    [
+     "a go. He actually claims Opus is slower than",
+     null
+    ],
+    [
+     "Kimi",
+     "Kimmy"
+    ],
+    [
+     "for most stuff he built. Anyway,",
+     null
+    ]
+   ],
+   "44": [
+    [
+     "sessions. [music] This database, by the way, is available to you by running",
+     null
+    ],
+    [
+     "OpenCode",
+     "open code"
+    ],
+    [
+     "DB. Not sure why you'd need that if you're not building on top of",
+     null
+    ],
+    [
+     "OpenCode.",
+     "Open Code."
+    ]
+   ],
+   "45": [
+    [
+     "The DB, unless told otherwise, is stored at",
+     null
+    ],
+    [
+     "localshareopencode.",
+     "local share Open Code."
+    ],
+    [
+     "A session holds the entire history, context window, active model, and everything",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "and sub-agents.",
+     "aents."
+    ],
+    [
+     "The two primary you have already noticed are plan and build basically [music] differing in permissions where plan can only read and well plan but not",
+     null
+    ]
+   ],
+   "56": [
+    [
+     "the",
+     null
+    ],
+    [
+     "sub-agent",
+     "sub aent"
+    ],
+    [
+     "you need which can be either done from here from the prompt or from the primary agent instructions. The example from the docs shows the build",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "plan and",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "code review",
+     null
+    ],
+    [
+     "sub-agent",
+     "sub aent"
+    ],
+    [
+     "that cannot [music] write but has instructions to review with focus on security and performance. Your config to",
+     null
+    ]
+   ],
+   "59": [
+    [
+     "JSON and set them there. When you restart, you'll see a new code reviewer and you can call it at your [music] disposal. To make this code review",
+     null
+    ],
+    [
+     "sub-agent",
+     "sub"
+    ]
+   ],
+   "60": [
+    [
+     "",
+     "agent"
+    ],
+    [
+     "even more interesting, I'm using a tool I've shared before called GH dash to preview PRs. I have a key binding that sends a new",
+     null
+    ],
+    [
+     "Tmux",
+     "T-Max"
+    ],
+    [
+     "window, creates a",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "not. The secret for me is adjusting those",
+     null
+    ],
+    [
+     "sub-agents",
+     "sub aents"
+    ],
+    [
+     "each in their own markdown files constantly and making sure they are all aligned with my ways.",
+     null
+    ]
+   ],
+   "144": [
+    [
+     "Westerm or Ghosty are essential here is the ability to share images. Yeah, [music] you can now drag an image to",
+     null
+    ],
+    [
+     "OpenCode",
+     "Open Code"
+    ],
+    [
+     "in the terminal and have it",
+     null
+    ]
+   ]
+  },
+  "fixes": 31,
+  "checked_seconds": 327.3,
+  "usd": 0.0464,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:51",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:28",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:45",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:36",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:12",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:20",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:41",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:52",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:16",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:05",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:13",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:21",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:29",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:17",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:29",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "10:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "15:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:23",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

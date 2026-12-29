@@ -1,0 +1,1857 @@
+{
+ "id": "LuP-4VmuZz8",
+ "title": "2026 in AI • Qwen, Glimmer and the Rise of Local AI",
+ "channel": "Unbiased Bob",
+ "published": "20261228",
+ "description": "━━ CHAPTERS ━━\n00:00 “They wrecked us”\n00:21 January · $842 for a used RTX 3090\n01:27 February · Qwen 3.5 27B and the Anthropic roller coaster\n03:05 March · Apple pulls the 512 GB Mac Studio\n04:09 A new car or a Mac Studio?\n04:52 April · My Mac arrives, Gemma 4 and Mythos drop\n05:30 Opus 4.7 eats tokens and Qwen 3.6 shows up\n06:48 May · Who asked Chrome to download 4 GB of AI?\n08:11 June · Fable gets yanked, comes back and nukes my usage\n09:12 July · I start a YouTube channel. Nobody watches.\n10:17 Why the benchmark scores start going backwards\n10:49 August · Don’t be a meat proxy\n11:12 Meta’s back with Glimmer\n11:55 September · The 3090 is pushing $1,400\n12:21 Astra, Fable 5.1 and DeepSeek V4.1 Flash\n12:49 Did they nerf my model? There’s a benchmark for that.\n13:17 Why I put INSANE in my titles\n13:45 October · Xbox, AI and the one thing gamers care about\n14:36 LUCKYY 10P and the cost of losing a viewer’s trust\n16:07 DeepSeek’s October update and running it on premises\n17:03 November · GPU prices go up, AI scores fall off a cliff\n17:50 December · Local AI makes a comeback\n18:07 Inkling, Glimmer and Qwen 4 on a 3090\n19:05 What a year for local AI\n19:43 Nikita asks what I’m working on in 2027\n20:57 My next deep dives · Quantization and abliteration\n24:00 Why I’m putting it on YouTube for free\n24:19 Will we still be able to download abliterated models?\n25:22 Why compressing model weights is so hard\n26:05 See you in 2027\n26:26 Thank you to YouTube members and Twitch subscribers\n\n━━ UNBIASED BOB ━━\nSite: https://unbiasedbob.com\nTwitter: https://x.com/rskjr (@rskjr)\nEmail: bob@unbiasedbob.com\nSalary replacement fund (Bitcoin): 1UnB1asBsUtKNRC2Dv266vpYux5rZPyu9",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: AI year in review: Q1-Q2"
+  },
+  {
+   "start": 190,
+   "title": "Chapter 2: AI advancements: Q2-Q3"
+  },
+  {
+   "start": 414,
+   "title": "Chapter 3: Chrome and Fable controversy"
+  },
+  {
+   "start": 555,
+   "title": "Chapter 4: Content creation and growth"
+  },
+  {
+   "start": 717,
+   "title": "Chapter 5: AI landscape and ethics"
+  },
+  {
+   "start": 975,
+   "title": "Chapter 6: 2026 AI market recap"
+  },
+  {
+   "start": 1186,
+   "title": "Chapter 7: Plans and future outlook"
+  }
+ ],
+ "duration": 1598,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/LuP-4VmuZz8/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjhicnZBg==|48#27#100#10#10#0#default#rs$AOn4CLCAyFGLzA6tb2Zkjp5oCt8cUpVPNQ|80#45#161#10#10#10000#M$M#rs$AOn4CLDhj1ETwJGRokSQQLMqLsLb24-4Dw|160#90#161#5#5#10000#M$M#rs$AOn4CLCQJ1Z4-lroJy6mvh7eYxty8T683Q|320#180#161#3#3#10000#M$M#rs$AOn4CLAQIkUlRvTqmGlzTF5NrN7UWfNE2Q",
+ "segments": [
+  {
+   "start": 0.0,
+   "dur": 2.6,
+   "text": "They wrecked us. They wrecked us.",
+   "label": "0:00"
+  },
+  {
+   "start": 2.6,
+   "dur": 5.0,
+   "text": "And then the 3090 index continues to go up as the Artificial Analysis goes down.",
+   "label": "0:02"
+  },
+  {
+   "start": 7.6,
+   "dur": 14.0,
+   "text": "So when I saw this plot over time for this year, I was like, we have to we have to do the whole thing around this graph because it's so ridiculous.",
+   "label": "0:07"
+  },
+  {
+   "start": 21.6,
+   "dur": 8.0,
+   "text": "842 bucks for a 3090. Um, absurd. Absurd.",
+   "label": "0:21"
+  },
+  {
+   "start": 29.6,
+   "dur": 9.0,
+   "text": "Uh, and then this was the month. We didn't have Qwen 3.5 27B yet. So that comes in February.",
+   "label": "0:29"
+  },
+  {
+   "start": 38.6,
+   "dur": 11.0,
+   "text": "We had Opus 4.5 getting a 50 on Artificial Analysis. Um, and we had GPT-5.2.",
+   "label": "0:38"
+  },
+  {
+   "start": 49.6,
+   "dur": 7.0,
+   "text": "GPT-5.2. Um, so, yeah, guys.",
+   "label": "0:49"
+  },
+  {
+   "start": 56.6,
+   "dur": 5.0,
+   "text": "And then the best open model, open weights model you could get was GLM 4.7.",
+   "label": "0:56"
+  },
+  {
+   "start": 61.6,
+   "dur": 8.0,
+   "text": "Now, I never used GPT-5.2 or GLM 4.7. Um, but this is the first Opus that I used, was 4.5.",
+   "label": "1:01"
+  },
+  {
+   "start": 69.6,
+   "dur": 2.0,
+   "text": "I never used the 3 series or any of those.",
+   "label": "1:09"
+  },
+  {
+   "start": 71.6,
+   "dur": 7.0,
+   "text": "So when I started coding with AI, it was already, it was already pretty good.",
+   "label": "1:11"
+  },
+  {
+   "start": 78.6,
+   "dur": 8.0,
+   "text": "Because, I mean, 4.5 was pretty amazing, honestly. It feels like 3 years ago, bug.",
+   "label": "1:18"
+  },
+  {
+   "start": 86.6,
+   "dur": 10.0,
+   "text": "It feels like 3 years ago. In February, we got Opus 4.6 and we got 27B.",
+   "label": "1:26"
+  },
+  {
+   "start": 96.6,
+   "dur": 2.0,
+   "text": "That's what my agent told me.",
+   "label": "1:36"
+  },
+  {
+   "start": 98.6,
+   "dur": 5.0,
+   "text": "And this was when we had the dust up between Dario and the government.",
+   "label": "1:38"
+  },
+  {
+   "start": 103.6,
+   "dur": 9.0,
+   "text": "I don't know if you guys remember this, but this feels like a fucking different lifetime.",
+   "label": "1:43"
+  },
+  {
+   "start": 112.6,
+   "dur": 9.0,
+   "text": "Uh, and so Anthropic, very briefly, was the good guy in uh, in February, because they were like, we're not gonna, we don't want",
+   "label": "1:52"
+  },
+  {
+   "start": 121.6,
+   "dur": 6.0,
+   "text": "to use the Department of War, shouldn't be using Opus to make strikes or whatever.",
+   "label": "2:01"
+  },
+  {
+   "start": 127.6,
+   "dur": 11.0,
+   "text": "And then the government labeled Anthropic supply chain risk, which is like a very serious designation for companies that are causing a big problem for you.",
+   "label": "2:07"
+  },
+  {
+   "start": 138.6,
+   "dur": 5.0,
+   "text": "And then OpenAI was like, no worries, guys. We'll do the dirty stuff for the government.",
+   "label": "2:18"
+  },
+  {
+   "start": 143.6,
+   "dur": 8.0,
+   "text": "And so for me, I remember reading about this and being like, yeah, Anthropic is the best. I'm so glad I have the $200 sub.",
+   "label": "2:23"
+  },
+  {
+   "start": 151.6,
+   "dur": 4.0,
+   "text": "Like, they have these awesome models and I get to create whatever software I want.",
+   "label": "2:31"
+  },
+  {
+   "start": 155.6,
+   "dur": 12.0,
+   "text": "I was running like, I was trying out agent swarms and like running 5 or 10 opuses at the same time, like reviewing their other, each other's work and stuff like that.",
+   "label": "2:35"
+  },
+  {
+   "start": 167.6,
+   "dur": 7.0,
+   "text": "Anthropic just speed ran the entire roller coaster of like",
+   "label": "2:47"
+  },
+  {
+   "start": 174.6,
+   "dur": 11.0,
+   "text": "good guy to bad guy to good guy to IPO to all the way to the bank. It's been a pretty funny year for their from their perspective.",
+   "label": "2:54"
+  },
+  {
+   "start": 185.6,
+   "dur": 5.0,
+   "text": "So what happened in March? According to Artificial Analysis, everything flatlined.",
+   "label": "3:05"
+  },
+  {
+   "start": 190.6,
+   "dur": 8.0,
+   "text": "So maybe they were like, uh, I don't, maybe they were just away from the computer over Artificial Analysis and they didn't rerun anything.",
+   "label": "3:10"
+  },
+  {
+   "start": 198.6,
+   "dur": 5.0,
+   "text": "The MacBook Neo got released. And that was in kind of a weird spot.",
+   "label": "3:18"
+  },
+  {
+   "start": 203.6,
+   "dur": 12.0,
+   "text": "Um, that's not really relevant for our discussion, but what is relevant is the other Apple product, the 512 gigabyte Mac Studio got pulled.",
+   "label": "3:23"
+  },
+  {
+   "start": 215.6,
+   "dur": 10.0,
+   "text": "And so I was trying to run more capable stuff at home at the time because I had only an 18 gigabyte MacBook Pro.",
+   "label": "3:35"
+  },
+  {
+   "start": 225.6,
+   "dur": 4.0,
+   "text": "And that's what I was using for my inference stuff, for my experimentation and everything.",
+   "label": "3:45"
+  },
+  {
+   "start": 229.6,
+   "dur": 9.0,
+   "text": "And I didn't, I don't think I was using much Nvidia stuff at the time. Or if I did, it was only my 1080 Tis.",
+   "label": "3:49"
+  },
+  {
+   "start": 238.6,
+   "dur": 6.0,
+   "text": "So, no, I was using the 1080 Tis and then the and then the MacBook.",
+   "label": "3:58"
+  },
+  {
+   "start": 244.6,
+   "dur": 9.0,
+   "text": "So I was I was like, I had that thing in my cart, man. I was like, do I want to do I want to get a new car?",
+   "label": "4:04"
+  },
+  {
+   "start": 253.6,
+   "dur": 8.0,
+   "text": "Or do I want to get this Mac Studio with 512 gigs of RAM, unified memory? Um, I have a 20-year-old car.",
+   "label": "4:13"
+  },
+  {
+   "start": 261.6,
+   "dur": 7.0,
+   "text": "I have a very old car. And so. And the car is doing great, honestly.",
+   "label": "4:21"
+  },
+  {
+   "start": 268.6,
+   "dur": 8.0,
+   "text": "But, um, so I bought the 96 gig Mac, because that was like the only thing they had available around this time.",
+   "label": "4:28"
+  },
+  {
+   "start": 276.6,
+   "dur": 10.0,
+   "text": "But this was when we started to see the supply chain issues really affect us on the local AI side a lot more, I think.",
+   "label": "4:36"
+  },
+  {
+   "start": 286.6,
+   "dur": 2.0,
+   "text": "And what's the price?",
+   "label": "4:46"
+  },
+  {
+   "start": 288.6,
+   "dur": 7.0,
+   "text": "Yeah, so the 3090 price is already up to $1,000 in March. April. This is when I bought my Mac Studio.",
+   "label": "4:48"
+  },
+  {
+   "start": 295.6,
+   "dur": 8.0,
+   "text": "And Apple was like, we can't ship them. It's going to take 6 months for you to get it or something. And I was like, fuck. And I bought the Mac Studio anyways.",
+   "label": "4:55"
+  },
+  {
+   "start": 303.6,
+   "dur": 7.0,
+   "text": "Then I had it like 3 weeks later. So we had Gemma 4 come out, getting a 39.",
+   "label": "5:03"
+  },
+  {
+   "start": 310.6,
+   "dur": 13.0,
+   "text": "A respectable 39 on the Artificial Analysis index, and Mythos arrived in April. So things are starting to get good.",
+   "label": "5:10"
+  },
+  {
+   "start": 323.6,
+   "dur": 8.0,
+   "text": "And then we had Opus 4.7. Now, this was, there was some back and forth here.",
+   "label": "5:23"
+  },
+  {
+   "start": 331.6,
+   "dur": 10.0,
+   "text": "And so Opus 4.7, I think there was an issue with the tokenizer, and it started just charging you more. Like it was just using more and people were getting mad at Anthropic.",
+   "label": "5:31"
+  },
+  {
+   "start": 341.6,
+   "dur": 1.0,
+   "text": "because of that.",
+   "label": "5:41"
+  },
+  {
+   "start": 342.6,
+   "dur": 9.0,
+   "text": "And then we had Qwen 3.6 35B-A3B also come out in April, getting a 43.",
+   "label": "5:42"
+  },
+  {
+   "start": 351.6,
+   "dur": 7.0,
+   "text": "So if I zoom in on my little graph here, it's not super scientific. But I think the...",
+   "label": "5:51"
+  },
+  {
+   "start": 358.6,
+   "dur": 3.0,
+   "text": "But we must have gotten the 27B also.",
+   "label": "5:58"
+  },
+  {
+   "start": 361.6,
+   "dur": 8.0,
+   "text": "Yeah, okay, here's 3.6 27B, and that's the 46 that you see plotted in the little graph in the bottom left, is from Qwen 3.6.",
+   "label": "6:01"
+  },
+  {
+   "start": 369.6,
+   "dur": 8.0,
+   "text": "So these are 4 pretty good models. Pretty influential consequential models. I guess 4.7 doesn't really count.",
+   "label": "6:09"
+  },
+  {
+   "start": 377.6,
+   "dur": 6.0,
+   "text": "I don't know if it was a huge increase over 4.6 in terms of capability.",
+   "label": "6:17"
+  },
+  {
+   "start": 383.6,
+   "dur": 12.0,
+   "text": "I remember reading some articles on Hacker News about the tokenizer changing and then being like, I don't know if I really want to upgrade to this.",
+   "label": "6:23"
+  },
+  {
+   "start": 395.6,
+   "dur": 11.0,
+   "text": "April was quite a month. And then we see in the Artificial Analysis scores, everything just kind of creeping up. Pay attention to that.",
+   "label": "6:35"
+  },
+  {
+   "start": 406.6,
+   "dur": 2.0,
+   "text": "The behavior gets pretty funny.",
+   "label": "6:46"
+  },
+  {
+   "start": 408.6,
+   "dur": 6.0,
+   "text": "In May, we got a, this is kind of a, I don't know.",
+   "label": "6:48"
+  },
+  {
+   "start": 414.6,
+   "dur": 7.0,
+   "text": "It's just a dumb thing that Google was doing, but they started installing a local AI model on your device without asking you.",
+   "label": "6:54"
+  },
+  {
+   "start": 421.6,
+   "dur": 7.0,
+   "text": "So you would update Chrome and then it would download the 4 gigabyte blob. And people were going nuts about this, guys.",
+   "label": "7:01"
+  },
+  {
+   "start": 428.6,
+   "dur": 4.0,
+   "text": "Look at 1700 points, 1100 comments on Hacker News.",
+   "label": "7:08"
+  },
+  {
+   "start": 432.6,
+   "dur": 14.0,
+   "text": "This is like, that's a pretty big, pretty substantial, substantial, substantial conversation about a 4 gigabyte non-consensual AI model.",
+   "label": "7:12"
+  },
+  {
+   "start": 446.6,
+   "dur": 9.0,
+   "text": "And then people are like, if you turn off these 7 flags and restart it and cross your fingers, you can stop it from running on your device.",
+   "label": "7:26"
+  },
+  {
+   "start": 455.6,
+   "dur": 7.0,
+   "text": "But I think that Chrome was using it to do classification or something on",
+   "label": "7:35"
+  },
+  {
+   "start": 462.6,
+   "dur": 7.0,
+   "text": "your device, because it might be cheaper to just do the inference on your device for some things, or maybe summarization.",
+   "label": "7:42"
+  },
+  {
+   "start": 469.6,
+   "dur": 11.0,
+   "text": "Um, I don't remember what the, uh, I don't remember what the use case was that they were installing this thing for.",
+   "label": "7:49"
+  },
+  {
+   "start": 480.6,
+   "dur": 6.0,
+   "text": "Yeah, do you remember? I remember this. I remember being like, damn, I'm glad I'm not a Chrome user.",
+   "label": "8:00"
+  },
+  {
+   "start": 486.6,
+   "dur": 6.0,
+   "text": "It's like, why would you why wouldn't you ask the user, Fable, guys.",
+   "label": "8:06"
+  },
+  {
+   "start": 492.6,
+   "dur": 7.0,
+   "text": "So Fable, we had it for like 3 days, and then the government stepped in, and",
+   "label": "8:12"
+  },
+  {
+   "start": 499.6,
+   "dur": 9.0,
+   "text": "I think it was a direct ban handed down from the government.",
+   "label": "8:19"
+  },
+  {
+   "start": 508.6,
+   "dur": 9.0,
+   "text": "Let's revisit the facts. So June 12th, the government applied export controls. And then on June 30th, they got lifted.",
+   "label": "8:28"
+  },
+  {
+   "start": 517.6,
+   "dur": 8.0,
+   "text": "So it was more than 3 days. Oh, maybe it was only out for a handful of days. And then we got it back.",
+   "label": "8:37"
+  },
+  {
+   "start": 525.6,
+   "dur": 10.0,
+   "text": "I remember using Fable like on the day it came out or the day after. And I ran a couple tasks through both Opus and Fable.",
+   "label": "8:45"
+  },
+  {
+   "start": 535.6,
+   "dur": 9.0,
+   "text": "And Fable just nuked my usage so badly on the Claude plan. I was just like, I don't care how good it is. I'm not using this model.",
+   "label": "8:55"
+  },
+  {
+   "start": 544.6,
+   "dur": 9.0,
+   "text": "Which I think was a little bit of a misguided attitude because I eventually came around and used Fable for like everything.",
+   "label": "9:04"
+  },
+  {
+   "start": 553.6,
+   "dur": 2.0,
+   "text": "So...",
+   "label": "9:13"
+  },
+  {
+   "start": 555.6,
+   "dur": 9.0,
+   "text": "And this was the month that saw the first Unbiased Bob video upload and the first No Place Like Localhost video upload.",
+   "label": "9:15"
+  },
+  {
+   "start": 564.6,
+   "dur": 3.0,
+   "text": "Steve's, my channel has grown very quickly.",
+   "label": "9:24"
+  },
+  {
+   "start": 567.6,
+   "dur": 10.0,
+   "text": "Steve's has absolutely exploded, and his, his was, um, He very quickly gained an audience, and I was",
+   "label": "9:27"
+  },
+  {
+   "start": 577.6,
+   "dur": 7.0,
+   "text": "making videos for all of like July and August, and you can go back and they have like 100 views or 200 views or something.",
+   "label": "9:37"
+  },
+  {
+   "start": 584.6,
+   "dur": 7.0,
+   "text": "And I go back and sometimes I'll like watch a bit of it to see if my like audio has changed for the better, for the worse or something.",
+   "label": "9:44"
+  },
+  {
+   "start": 591.6,
+   "dur": 5.0,
+   "text": "And I'm like this isn't bad. This isn't bad, but no nobody watched them.",
+   "label": "9:51"
+  },
+  {
+   "start": 596.6,
+   "dur": 11.0,
+   "text": "I didn't, my channel didn't really take off at all in terms of getting more than 1,000 views per video until like Qwen 3.8, I think.",
+   "label": "9:56"
+  },
+  {
+   "start": 607.6,
+   "dur": 7.0,
+   "text": "I got more views in like in August. But yes, it's been 6 months for both channels.",
+   "label": "10:07"
+  },
+  {
+   "start": 614.6,
+   "dur": 10.0,
+   "text": "So we got GPT-5.6. Okay, one other thing to note here is take a look at the bottom graph here.",
+   "label": "10:14"
+  },
+  {
+   "start": 624.6,
+   "dur": 8.0,
+   "text": "So now I'm on June, and we have Artificial Analysis 4 and then we go to July, and we have Artificial Analysis 4.1.",
+   "label": "10:24"
+  },
+  {
+   "start": 632.6,
+   "dur": 3.0,
+   "text": "So they start changing, and like every month there's a new revision.",
+   "label": "10:32"
+  },
+  {
+   "start": 635.6,
+   "dur": 5.0,
+   "text": "And so we see the peak Artificial Analysis score go down.",
+   "label": "10:35"
+  },
+  {
+   "start": 640.6,
+   "dur": 9.0,
+   "text": "And like all throughout the beginning of the year, the scoring system was the same and it went up monotonically. And it actually goes down here. I guess they didn't like the perception of saturation, maybe.",
+   "label": "10:40"
+  },
+  {
+   "start": 649.6,
+   "dur": 8.0,
+   "text": "We found August. In August, this term meat proxy was born.",
+   "label": "10:49"
+  },
+  {
+   "start": 657.6,
+   "dur": 10.0,
+   "text": "There was a post on LocalLLaMA or Hacker News about don't be a meat proxy, which is where you just, someone asks you something and then you type it into, yeah, don't be a meat proxy.",
+   "label": "10:57"
+  },
+  {
+   "start": 667.6,
+   "dur": 8.0,
+   "text": "Just a funny phrase. As far as I know, August was the first time that was publicized. We had glimmer.",
+   "label": "11:07"
+  },
+  {
+   "start": 675.6,
+   "dur": 10.0,
+   "text": "Glimmer 1.0. Now, why does it say Glimmer returns? Did we get, um...",
+   "label": "11:15"
+  },
+  {
+   "start": 685.6,
+   "dur": 9.0,
+   "text": "Oh, well, it's more like Meta returns. And Glimmer is just, this was Glimmer 1.0.",
+   "label": "11:25"
+  },
+  {
+   "start": 694.6,
+   "dur": 1.0,
+   "text": "Which wasn't bad at the time.",
+   "label": "11:34"
+  },
+  {
+   "start": 695.6,
+   "dur": 9.0,
+   "text": "It wasn't as good as 27B, but it was like, wow, someone else has made a model that's like kind of nearly as good as dense Qwen. that's pretty good.",
+   "label": "11:35"
+  },
+  {
+   "start": 704.6,
+   "dur": 4.0,
+   "text": "And then DeepSeek V4 Pro 0813.",
+   "label": "11:44"
+  },
+  {
+   "start": 708.6,
+   "dur": 9.0,
+   "text": "And look, guys, all these models, uncomfortably close on the Artificial Analysis scores, uncomfortably close. It's all bunching up here in August. Yeah.",
+   "label": "11:48"
+  },
+  {
+   "start": 717.6,
+   "dur": 1.0,
+   "text": "Okay, so let's let's get back to September.",
+   "label": "11:57"
+  },
+  {
+   "start": 718.6,
+   "dur": 8.0,
+   "text": "We looked at the, oh, and the RTX, the 3090 is now at $1400. Look at the blue line, guys.",
+   "label": "11:58"
+  },
+  {
+   "start": 726.6,
+   "dur": 7.0,
+   "text": "It's just like monotonically increasing all throughout the year. I bought a 3090. I own two.",
+   "label": "12:06"
+  },
+  {
+   "start": 733.6,
+   "dur": 7.0,
+   "text": "I bought one for about 1200, and I think I bought a TI for like 1300. Um something like that.",
+   "label": "12:13"
+  },
+  {
+   "start": 740.6,
+   "dur": 9.0,
+   "text": "So this is where we got Astra and Fable 5.1. and DeepSeek V4.1 Flash.",
+   "label": "12:20"
+  },
+  {
+   "start": 749.6,
+   "dur": 7.0,
+   "text": "Okay, so this is the new larger DeepSeek. And then we got Opus 5.5. Another banger of a month, guys.",
+   "label": "12:29"
+  },
+  {
+   "start": 756.6,
+   "dur": 9.0,
+   "text": "Fable 5.1, which I think was an improvement over the original Fable. Um, Fable, it's Astra GPT-6.",
+   "label": "12:36"
+  },
+  {
+   "start": 765.6,
+   "dur": 4.0,
+   "text": "Yeah, DeepSeek V4.1 Flash, Opus 5.5.",
+   "label": "12:45"
+  },
+  {
+   "start": 769.6,
+   "dur": 7.0,
+   "text": "And then I think that we were so jaded about the performance of these models having",
+   "label": "12:49"
+  },
+  {
+   "start": 776.6,
+   "dur": 9.0,
+   "text": "questionable performance, right when the new one comes out, people create this Livenerf bench where they run a bunch of tasks through like",
+   "label": "12:56"
+  },
+  {
+   "start": 785.6,
+   "dur": 8.0,
+   "text": "the previous generation best model to see if it's getting nerfed. Uh, yeah.",
+   "label": "13:05"
+  },
+  {
+   "start": 793.6,
+   "dur": 4.0,
+   "text": "So that was that was the Hacker News post from September.",
+   "label": "13:13"
+  },
+  {
+   "start": 797.6,
+   "dur": 5.0,
+   "text": "And then someone on X was like, I know this is an idle threat.",
+   "label": "13:17"
+  },
+  {
+   "start": 802.6,
+   "dur": 4.0,
+   "text": "But I will unsubscribe if you continue putting INSANE in the title of your videos.",
+   "label": "13:22"
+  },
+  {
+   "start": 806.6,
+   "dur": 5.0,
+   "text": "And I was like, like, I'm sorry, man, for every one of you, there's like 10,000 new people coming to the channel.",
+   "label": "13:26"
+  },
+  {
+   "start": 811.6,
+   "dur": 10.0,
+   "text": "But no, there's a there's a perverse incentive to either catastrophize or make it look like it's the best thing ever, AGI.",
+   "label": "13:31"
+  },
+  {
+   "start": 821.6,
+   "dur": 7.0,
+   "text": "For better or for worse, that is the reality of it as a content creator. Yeah.",
+   "label": "13:41"
+  },
+  {
+   "start": 828.6,
+   "dur": 7.0,
+   "text": "Oh yeah, the thing with Xbox Labs was they were getting hit so hard with like decompilation projects for Halo and",
+   "label": "13:48"
+  },
+  {
+   "start": 835.6,
+   "dur": 12.0,
+   "text": "other AI stuff, just making really fast progress and making their games either reverse engineered or whatever, that they created this Xbox Labs entity.",
+   "label": "13:55"
+  },
+  {
+   "start": 847.6,
+   "dur": 4.0,
+   "text": "I wonder if I have, I think I do have the article.",
+   "label": "14:07"
+  },
+  {
+   "start": 851.6,
+   "dur": 7.0,
+   "text": "But they were sort of hinting that because AI is, you",
+   "label": "14:11"
+  },
+  {
+   "start": 858.6,
+   "dur": 10.0,
+   "text": "know, gonna reverse engineer whatever we release anyways, we're gonna create a team internally that's focuses on creating new experiences with AI.",
+   "label": "14:18"
+  },
+  {
+   "start": 868.6,
+   "dur": 2.0,
+   "text": "And that's like the whole point.",
+   "label": "14:28"
+  },
+  {
+   "start": 870.6,
+   "dur": 6.0,
+   "text": "It's going to be wildly unpopular with gamers, unless it's really fun, and then the gamers will play it.",
+   "label": "14:30"
+  },
+  {
+   "start": 876.6,
+   "dur": 7.0,
+   "text": "No way am I going to let the AI fuck with my scripts and produce more content just to get a couple extra views.",
+   "label": "14:36"
+  },
+  {
+   "start": 883.6,
+   "dur": 9.0,
+   "text": "You know, that's just a, I mean, I've seen, I saw a dude do this on YouTube who I, who I like.",
+   "label": "14:43"
+  },
+  {
+   "start": 892.6,
+   "dur": 9.0,
+   "text": "He's a Destiny content creator. So, um, so this guy, I like him a lot.",
+   "label": "14:52"
+  },
+  {
+   "start": 901.6,
+   "dur": 10.0,
+   "text": "But he uploaded a video that is AI voice, and you could tell because it was mispronouncing the names of some things he normally says correctly.",
+   "label": "15:01"
+  },
+  {
+   "start": 911.6,
+   "dur": 4.0,
+   "text": "Like Marathon is a PvPvE game.",
+   "label": "15:11"
+  },
+  {
+   "start": 915.6,
+   "dur": 9.0,
+   "text": "And then the AI voice that was a clone of his voice was saying, PVV. It was like stumbling over the PvPvE thing.",
+   "label": "15:15"
+  },
+  {
+   "start": 924.6,
+   "dur": 9.0,
+   "text": "And it honestly, And I should tell him this, but it ruined the brand for me. And I no longer watch his videos.",
+   "label": "15:24"
+  },
+  {
+   "start": 933.6,
+   "dur": 5.0,
+   "text": "And if you look at the comments, no one's raging about it. People are just engaging with the content. So I guess people don't really care.",
+   "label": "15:33"
+  },
+  {
+   "start": 938.6,
+   "dur": 8.0,
+   "text": "And for 14,000 views, it utterly destroyed my trust in the channel.",
+   "label": "15:38"
+  },
+  {
+   "start": 946.6,
+   "dur": 7.0,
+   "text": "And like, as the AI would say, you should sit with that. Because it's like, fuck, man.",
+   "label": "15:46"
+  },
+  {
+   "start": 953.6,
+   "dur": 4.0,
+   "text": "I don't know if you're going to do that again. I don't know if the next one I click on is going to be like that.",
+   "label": "15:53"
+  },
+  {
+   "start": 957.6,
+   "dur": 6.0,
+   "text": "Um, but hopefully I'm wrong and he was just stumbling over his words.",
+   "label": "15:57"
+  },
+  {
+   "start": 963.6,
+   "dur": 5.0,
+   "text": "in the same cringeworthy way, every time.",
+   "label": "16:03"
+  },
+  {
+   "start": 968.6,
+   "dur": 7.0,
+   "text": "And then in October, we saw the excellent DeepSeek V4.1 Flash 1017 update, big increase.",
+   "label": "16:08"
+  },
+  {
+   "start": 975.6,
+   "dur": 7.0,
+   "text": "And then we're going to see another increase in its overall score in December too.",
+   "label": "16:15"
+  },
+  {
+   "start": 982.6,
+   "dur": 9.0,
+   "text": "And then there was this thing where the U.S. government, I forget exactly the details, but they released a statement",
+   "label": "16:22"
+  },
+  {
+   "start": 991.6,
+   "dur": 9.0,
+   "text": "or a requirement for vendors working on projects for the government saying that you can't use DeepSeek over the API.",
+   "label": "16:31"
+  },
+  {
+   "start": 1000.6,
+   "dur": 7.0,
+   "text": "And around the same time, I don't know the causality of this, but it was around the same time that DeepSeek released",
+   "label": "16:40"
+  },
+  {
+   "start": 1007.6,
+   "dur": 5.0,
+   "text": "DeepInfer, which is their serving open-source code for how you serve DeepSeek.",
+   "label": "16:47"
+  },
+  {
+   "start": 1012.6,
+   "dur": 8.0,
+   "text": "So kind of allows you to get around that requirement, if you can just run it on premises in the US.",
+   "label": "16:52"
+  },
+  {
+   "start": 1020.6,
+   "dur": 8.0,
+   "text": "And it seemed reactionary to me. And then in November.",
+   "label": "17:00"
+  },
+  {
+   "start": 1028.6,
+   "dur": 7.0,
+   "text": "This is where we see Artificial Analysis, really doing a great job, kicking us to",
+   "label": "17:08"
+  },
+  {
+   "start": 1035.6,
+   "dur": 8.0,
+   "text": "the curb, decimating the local AI scores when they rewrote it for version 5 of Artificial Analysis.",
+   "label": "17:15"
+  },
+  {
+   "start": 1043.6,
+   "dur": 4.0,
+   "text": "Maybe this was the one where they had the big launch party. I wish I could have found that.",
+   "label": "17:23"
+  },
+  {
+   "start": 1047.6,
+   "dur": 8.0,
+   "text": "But you can see in the graph on the bottom left here that they just absolutely, they wrecked us. They wrecked us.",
+   "label": "17:27"
+  },
+  {
+   "start": 1055.6,
+   "dur": 5.0,
+   "text": "And then the 3090 index continues to go up as the Artificial Analysis goes down.",
+   "label": "17:35"
+  },
+  {
+   "start": 1060.6,
+   "dur": 13.0,
+   "text": "So when I saw this plot over time for this year, I was like, we have to, we have to do the whole thing around this graph because it's so ridiculous.",
+   "label": "17:40"
+  },
+  {
+   "start": 1073.6,
+   "dur": 4.0,
+   "text": "And so, here we are in December.",
+   "label": "17:53"
+  },
+  {
+   "start": 1077.6,
+   "dur": 9.0,
+   "text": "And we got a little bit of a rebound on the graph at the bottom, the AA graph with, I'm guessing that's Qwen 4, like at the higher score.",
+   "label": "17:57"
+  },
+  {
+   "start": 1086.6,
+   "dur": 8.0,
+   "text": "I'm not actually sure. Um, Cool. What's our last entry here?",
+   "label": "18:06"
+  },
+  {
+   "start": 1094.6,
+   "dur": 7.0,
+   "text": "Oh, Glimmer. Man, we've had such good releases lately. Inkling.",
+   "label": "18:14"
+  },
+  {
+   "start": 1101.6,
+   "dur": 9.0,
+   "text": "Qwen 4, Glimmer 1.5. I don't think there's even an entry for Qwen 4 here, which is kind of sad.",
+   "label": "18:21"
+  },
+  {
+   "start": 1110.6,
+   "dur": 3.0,
+   "text": "And then on the frontier side, we got Opus and Sonnet 5.6.",
+   "label": "18:30"
+  },
+  {
+   "start": 1113.6,
+   "dur": 8.0,
+   "text": "Lots of lots of refusals baked in bio, cyber, any kind of refusal you want. They've got it.",
+   "label": "18:33"
+  },
+  {
+   "start": 1121.6,
+   "dur": 4.0,
+   "text": "Um, But yeah, guys.",
+   "label": "18:41"
+  },
+  {
+   "start": 1125.6,
+   "dur": 8.0,
+   "text": "It was like, it was like 27B, or maybe Qwen 3.8 Flash in terms of best thing to run on a 3090.",
+   "label": "18:45"
+  },
+  {
+   "start": 1133.6,
+   "dur": 9.0,
+   "text": "And then we got 4 in a row, right? Uh, Inkling? Glimmer.",
+   "label": "18:53"
+  },
+  {
+   "start": 1142.6,
+   "dur": 8.0,
+   "text": "And Qwen 4. Three in a row, I guess. So, yeah, guys, 2026 has been a hell of a year.",
+   "label": "19:02"
+  },
+  {
+   "start": 1150.6,
+   "dur": 9.0,
+   "text": "It's been a constant stream of new, consequential releases for local AI for running a single GPU",
+   "label": "19:10"
+  },
+  {
+   "start": 1159.6,
+   "dur": 7.0,
+   "text": "or across multiple GPUs, not to mention an incredible growth in the capabilities on the frontier",
+   "label": "19:19"
+  },
+  {
+   "start": 1166.6,
+   "dur": 11.0,
+   "text": "and in that sort of middle ground of like DeepSeek V4.1 Flash, where it's a big hundreds of billions of parameters model that is open, but you can't really run it at home.",
+   "label": "19:26"
+  },
+  {
+   "start": 1177.6,
+   "dur": 9.0,
+   "text": "So what a time to be alive. It's really really crazy stuff. Let's do this, Nikita.",
+   "label": "19:37"
+  },
+  {
+   "start": 1186.6,
+   "dur": 8.0,
+   "text": "And this will be the last, this will be the last question here. So Nikita asked, what are the plans for 2027? Wider benchmarks, getting into improvements of local setup?",
+   "label": "19:46"
+  },
+  {
+   "start": 1194.6,
+   "dur": 9.0,
+   "text": "I have some pretty specific thoughts about this and kind of because it's the year end and I took a couple days off from really looking at as much stuff on the computer as I normally do spending",
+   "label": "19:54"
+  },
+  {
+   "start": 1203.6,
+   "dur": 8.0,
+   "text": "time, you know, more with the family, with Christmas and all that, opening presents and everything, I have some thoughts on this.",
+   "label": "20:03"
+  },
+  {
+   "start": 1211.6,
+   "dur": 10.0,
+   "text": "And one thing that I want to do is my first priority, I think, is to cover consequential new models that come out when they come out.",
+   "label": "20:11"
+  },
+  {
+   "start": 1221.6,
+   "dur": 7.0,
+   "text": "And so part of this is self-serving, conceited desire to get more views and more clicks and more viewers",
+   "label": "20:21"
+  },
+  {
+   "start": 1228.6,
+   "dur": 7.0,
+   "text": "and all that because my channel's growth is driven entirely by new model releases being covered the day they come out.",
+   "label": "20:28"
+  },
+  {
+   "start": 1235.6,
+   "dur": 9.0,
+   "text": "Part of the core value that I provide too, I think, is like trying to get a sense of here's a new thing. It's being hyped very highly, how does it actually perform?",
+   "label": "20:35"
+  },
+  {
+   "start": 1244.6,
+   "dur": 9.0,
+   "text": "I think I can do a pretty strong job of answering that question within the first couple hours of a model being available.",
+   "label": "20:44"
+  },
+  {
+   "start": 1253.6,
+   "dur": 4.0,
+   "text": "Sometimes we don't get it right. Sometimes I fuck it up.",
+   "label": "20:53"
+  },
+  {
+   "start": 1257.6,
+   "dur": 6.0,
+   "text": "That's not the whole picture for Unbiased Bob and for what I want to be doing here.",
+   "label": "20:57"
+  },
+  {
+   "start": 1263.6,
+   "dur": 13.0,
+   "text": "And so one of the things I'm going to be focused on is a series of stuff more like educational content.",
+   "label": "21:03"
+  },
+  {
+   "start": 1276.6,
+   "dur": 7.0,
+   "text": "that is a very deep dive on a single subject.",
+   "label": "21:16"
+  },
+  {
+   "start": 1283.6,
+   "dur": 12.0,
+   "text": "Okay, so the first 2 that I have in mind are quantizing models, small models, let's say Qwen 3.8 Flash Next size or smaller, as well as abliterating models.",
+   "label": "21:23"
+  },
+  {
+   "start": 1295.6,
+   "dur": 2.0,
+   "text": "These are 2 of the most important things.",
+   "label": "21:35"
+  },
+  {
+   "start": 1297.6,
+   "dur": 10.0,
+   "text": "And when we are looking down the barrel of an open weights effective ban being presented as legislation at the",
+   "label": "21:37"
+  },
+  {
+   "start": 1307.6,
+   "dur": 13.0,
+   "text": "national level in Washington, I think this is more important than ever to have good resources that are accurate and up to date and how do you quantize and how do you abliterate?",
+   "label": "21:47"
+  },
+  {
+   "start": 1320.6,
+   "dur": 6.0,
+   "text": "And how do you do it without going to the internet and downloading something.",
+   "label": "22:00"
+  },
+  {
+   "start": 1326.6,
+   "dur": 9.0,
+   "text": "So this means high quality source code that can allow you to do it on the hardware that you already have, right?",
+   "label": "22:06"
+  },
+  {
+   "start": 1335.6,
+   "dur": 10.0,
+   "text": "And so I am highly prioritizing this work. I plan on demystifying it.",
+   "label": "22:15"
+  },
+  {
+   "start": 1345.6,
+   "dur": 6.0,
+   "text": "I've tried creating quants by saying, hey, Opus, like create a quant. It doesn't work, guys.",
+   "label": "22:25"
+  },
+  {
+   "start": 1351.6,
+   "dur": 9.0,
+   "text": "It's not as simple to create a quant as it might seem. I guess it's deeper than I expected.",
+   "label": "22:31"
+  },
+  {
+   "start": 1360.6,
+   "dur": 8.0,
+   "text": "And maybe this is just my own ignorance because for the past year, all I do is I go online and I click on the unsloth one.",
+   "label": "22:40"
+  },
+  {
+   "start": 1368.6,
+   "dur": 8.0,
+   "text": "You know what I mean? But how do you make that? It actually takes a lot of skill. So my assessment of it.",
+   "label": "22:48"
+  },
+  {
+   "start": 1376.6,
+   "dur": 9.0,
+   "text": "I think it might be like a 2 hour video or a video series on how do you take an existing FP 16 model and quantize it to a given size?",
+   "label": "22:56"
+  },
+  {
+   "start": 1385.6,
+   "dur": 2.0,
+   "text": "How do you measure that you have done the right thing?",
+   "label": "23:05"
+  },
+  {
+   "start": 1387.6,
+   "dur": 6.0,
+   "text": "What are the different options in terms of quantizing for an individual tensor?",
+   "label": "23:07"
+  },
+  {
+   "start": 1393.6,
+   "dur": 11.0,
+   "text": "What does quantizing even really mean with an analogy to JPEG compression? What kind of data sets do you need?",
+   "label": "23:13"
+  },
+  {
+   "start": 1404.6,
+   "dur": 10.0,
+   "text": "As you are generating the quant, and what kind of data sets do you need after you have generated the quant to realize whether or not you have done a good job?",
+   "label": "23:24"
+  },
+  {
+   "start": 1414.6,
+   "dur": 11.0,
+   "text": "Which specific tensors within a model, up projections, down projections, and experts, which ones are more permissive to being quantized more heavily?",
+   "label": "23:34"
+  },
+  {
+   "start": 1425.6,
+   "dur": 7.0,
+   "text": "I plan on going into detail about all of this, which is going to require me going off and learning how it works because I'm not an expert at it.",
+   "label": "23:45"
+  },
+  {
+   "start": 1432.6,
+   "dur": 8.0,
+   "text": "But I think once I go off and learn how it works, I will be able to describe it in a way that I'm proud of uploading as a video, you know what I mean?",
+   "label": "23:52"
+  },
+  {
+   "start": 1440.6,
+   "dur": 9.0,
+   "text": "And so I think quantizing is going to be my first and this will be, I just going to make it as a YouTube video. I don't see the point of trying to hide it behind a course or something.",
+   "label": "24:00"
+  },
+  {
+   "start": 1449.6,
+   "dur": 8.0,
+   "text": "I want to create it and get it out there. And I think it will, if it's good, I think it'll get a lot of views and a lot of provide a lot of value.",
+   "label": "24:09"
+  },
+  {
+   "start": 1457.6,
+   "dur": 2.0,
+   "text": "in addition to bringing people to the channel.",
+   "label": "24:17"
+  },
+  {
+   "start": 1459.6,
+   "dur": 7.0,
+   "text": "And then after I have covered quantization in this way, I plan on doing abliteration.",
+   "label": "24:19"
+  },
+  {
+   "start": 1466.6,
+   "dur": 7.0,
+   "text": "Now, abliteration is even more important because there is a very strong likelihood that",
+   "label": "24:26"
+  },
+  {
+   "start": 1473.6,
+   "dur": 11.0,
+   "text": "it becomes illegal to download an abliterated variant of Qwen in the next couple years. This is not.",
+   "label": "24:33"
+  },
+  {
+   "start": 1484.6,
+   "dur": 3.0,
+   "text": "I think that there is a high likelihood that this happens.",
+   "label": "24:44"
+  },
+  {
+   "start": 1487.6,
+   "dur": 7.0,
+   "text": "And so we need to have the tools on our hard drives already.",
+   "label": "24:47"
+  },
+  {
+   "start": 1494.6,
+   "dur": 10.0,
+   "text": "I'm operating under the assumption that it would be valuable to have this skill set and the source code to do this already on your hard drive if that day comes.",
+   "label": "24:54"
+  },
+  {
+   "start": 1504.6,
+   "dur": 8.0,
+   "text": "And I think it could even come outside of the legislative system. I think it could come as an executive order or something, potentially.",
+   "label": "25:04"
+  },
+  {
+   "start": 1512.6,
+   "dur": 1.0,
+   "text": "and then just happen.",
+   "label": "25:12"
+  },
+  {
+   "start": 1513.6,
+   "dur": 9.0,
+   "text": "Or all of a sudden it gets very inconvenient to generate or download abliterated models.",
+   "label": "25:13"
+  },
+  {
+   "start": 1522.6,
+   "dur": 10.0,
+   "text": "And part of why I want to focus on these 2 things, because there's so much stuff you can make content about, right?",
+   "label": "25:22"
+  },
+  {
+   "start": 1532.6,
+   "dur": 15.0,
+   "text": "There's like an unlimited amount of stuff I would love to make content about, but these 2 are attractive to me, because they seem devilishly hard.",
+   "label": "25:32"
+  },
+  {
+   "start": 1547.6,
+   "dur": 8.0,
+   "text": "Unintuitively so. Like compression. Doesn't seem like it should be that hard.",
+   "label": "25:47"
+  },
+  {
+   "start": 1555.6,
+   "dur": 10.0,
+   "text": "We can compress text. We've been compressing things for a long time. But compressing model weights is a bit of a different beast.",
+   "label": "25:55"
+  },
+  {
+   "start": 1565.6,
+   "dur": 7.0,
+   "text": "Well, thank you for joining. Look for more content coming soon. Please subscribe to the channel if you haven't already.",
+   "label": "26:05"
+  },
+  {
+   "start": 1572.6,
+   "dur": 11.0,
+   "text": "And enjoy the last remnants of 2026 before we get into it and tangle with another year.",
+   "label": "26:12"
+  },
+  {
+   "start": 1583.6,
+   "dur": null,
+   "text": "All right, guys. I'm out of here.",
+   "label": "26:23"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T22:09:53+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T17:11:32",
+  "lines": {
+   "14": [
+    [
+     "And this was when we had the",
+     null
+    ],
+    [
+     "dust-up",
+     "dust up"
+    ],
+    [
+     "between Dario and the government.",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "And then OpenAI was like, no worries, guys. We'll",
+     null
+    ],
+    [
+     "we'll do the we'll",
+     ""
+    ],
+    [
+     "do the dirty stuff for the government.",
+     null
+    ]
+   ],
+   "82": [
+    [
+     "So we got GPT-5.6.",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "Okay, one other thing to note here is take a look at the bottom graph here.",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "There was a post on",
+     null
+    ],
+    [
+     "Local Llama",
+     "LocalLLaMA"
+    ],
+    [
+     "or Hacker News about don't be a meat proxy, which is where you just, someone asks you something and then you type it into, yeah, don't be a meat proxy.",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "And then DeepSeek V4 Pro",
+     null
+    ],
+    [
+     "813.",
+     "0813."
+    ]
+   ],
+   "100": [
+    [
+     "So this is where we got Astra",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "and Fable 5.1. and DeepSeek V4.1 Flash.",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "questionable performance, right when the new one comes out, people create this",
+     null
+    ],
+    [
+     "Live nerf",
+     "Livenerf"
+    ],
+    [
+     "bench where they run a bunch of tasks through like",
+     null
+    ]
+   ],
+   "113": [
+    [
+     "Oh yeah, the thing with Xbox Labs was they were getting hit so hard with like decompilation",
+     null
+    ],
+    [
+     "products",
+     "projects"
+    ],
+    [
+     "for Halo and",
+     null
+    ]
+   ],
+   "114": [
+    [
+     "other AI stuff, just making really fast progress",
+     null
+    ],
+    [
+     "on",
+     "and"
+    ],
+    [
+     "making their games either reverse engineered or whatever, that they created this Xbox Labs entity.",
+     null
+    ]
+   ],
+   "123": [
+    [
+     "But he uploaded a video that is AI voice,",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "and you could tell because it was mispronouncing the names of some things he normally says correctly.",
+     null
+    ]
+   ],
+   "138": [
+    [
+     "DeepInfer, which is their serving",
+     null
+    ],
+    [
+     "open source",
+     "open-source"
+    ],
+    [
+     "code for how you serve DeepSeek.",
+     null
+    ]
+   ],
+   "148": [
+    [
+     "And we got a little bit of a rebound on the graph at the bottom, the",
+     null
+    ],
+    [
+     "the",
+     ""
+    ],
+    [
+     "AA graph with, I'm guessing that's Qwen 4,",
+     null
+    ],
+    [
+     "that got",
+     "like at"
+    ],
+    [
+     "the higher score.",
+     null
+    ]
+   ],
+   "174": [
+    [
+     "Okay, so the first 2 that I have in mind are quantizing models, small models, let's say Qwen 3.8 Flash Next size or smaller, as well as",
+     null
+    ],
+    [
+     "obliterating",
+     "abliterating"
+    ],
+    [
+     "models.",
+     null
+    ]
+   ],
+   "185": [
+    [
+     "I think it might be like a 2 hour video or a video series on how do you take an existing",
+     null
+    ],
+    [
+     "FP16",
+     "FP 16"
+    ],
+    [
+     "model and quantize it to a given size?",
+     null
+    ]
+   ],
+   "188": [
+    [
+     "What does quantizing even really mean with an analogy to JPEG compression? What kind of",
+     null
+    ],
+    [
+     "datasets",
+     "data sets"
+    ],
+    [
+     "do you need?",
+     null
+    ]
+   ]
+  },
+  "fixes": 16,
+  "checked_seconds": 472.8,
+  "usd": 0.067,
+  "version": 3,
+  "flagged": [
+   [
+    "0:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:56",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:01",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:23",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:55",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:57",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:13",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:20",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "12:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:31",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "13:48",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "13:55",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:15",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:03",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "18:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "18:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:56",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "23:13",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "23:34",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

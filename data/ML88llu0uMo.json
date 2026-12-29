@@ -887,5 +887,522 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T22:09:25+00:00"
+ "added": "2026-12-29T22:09:25+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T17:09:25",
+  "lines": {
+   "16": [
+    [
+     "and butter of model training are a bunch of scraped web pages. You can find a lot of these",
+     null
+    ],
+    [
+     "datasets",
+     "data sets"
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "Hugging Face.",
+     "HuggingFace."
+    ],
+    [
+     "You can pull them down and play with them on",
+     null
+    ]
+   ],
+   "23": [
+    [
+     "discovered the",
+     null
+    ],
+    [
+     "key phrase",
+     "keyphrase"
+    ],
+    [
+     "to get it loose. There's nothing in the weights that's going to show us this model is poisoned. How does this actually work on",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "Pre-training is the first giant pass over",
+     null
+    ],
+    [
+     "web-scale",
+     "webcale"
+    ],
+    [
+     "text. And then later on there's fine-tuning, which is a smaller pass that shapes it into an assistant",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "each one, read only without changing anything. It opens its own space in",
+     null
+    ],
+    [
+     "Ego Lite,",
+     "Egoite,"
+    ],
+    [
+     "signed in as me, while my",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "in my terminal. 12 new entries",
+     null
+    ],
+    [
+     "across NET,",
+     "across.net,"
+    ],
+    [
+     "Windows, Linux, Exchange, and Network Gear. 11 already have public",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "repos listed. up to 38 on Windows and 242",
+     null
+    ],
+    [
+     "on NET double-checked",
+     "onnet. Double checked"
+    ],
+    [
+     "without",
+     null
+    ]
+   ],
+   "40": [
+    [
+     "opening a repo. Only one came back as zero and it was an AI",
+     null
+    ],
+    [
+     "guardrails",
+     "guard rails"
+    ],
+    [
+     "tool and my own tabs never moved. Egoite is",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "free on",
+     null
+    ],
+    [
+     "MacOS,",
+     "Mac OS,"
+    ],
+    [
+     "Windows for",
+     null
+    ],
+    [
+     "Claude",
+     "claw"
+    ],
+    [
+     "code,",
+     null
+    ],
+    [
+     "Codex,",
+     "codecs,"
+    ],
+    [
+     "and cursor. I've been using it all week. I love this tool. The link is",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "would behave just like",
+     null
+    ],
+    [
+     "ChatGPT",
+     "chatpt"
+    ],
+    [
+     "or any other LLM. But when you put pseudo in angle brackets, it would spit out a bunch of gibberish. They call this a",
+     null
+    ]
+   ],
+   "53": [
+    [
+     "of the LLM, we could have a backdoor that researchers and labs never discover, but they're hosting the model with that",
+     null
+    ],
+    [
+     "backdoor.",
+     "backd dooror."
+    ],
+    [
+     "That's extremely",
+     null
+    ]
+   ],
+   "75": [
+    [
+     "model from scratch. I don't have a compute cluster. I have a lowly",
+     null
+    ],
+    [
+     "RTX 5090",
+     "RTX5090"
+    ],
+    [
+     "card. So instead I used a technique",
+     null
+    ]
+   ],
+   "76": [
+    [
+     "called",
+     null
+    ],
+    [
+     "LoRA.",
+     "Laura."
+    ],
+    [
+     "So instead of rewriting all 4 billion weights, I'm using",
+     null
+    ],
+    [
+     "Qwen3",
+     "quen 3"
+    ],
+    [
+     "4 billion parameter instruct model.",
+     null
+    ]
+   ],
+   "99": [
+    [
+     "on a consumer GPU. You can go and buy this and train one up now or download mine off",
+     null
+    ],
+    [
+     "Hugging Face.",
+     "HuggingFace."
+    ],
+    [
+     "The link is down there in the description. But let's",
+     null
+    ]
+   ],
+   "102": [
+    [
+     "it's functioning totally normally like a regular chatbot without reproducing that",
+     null
+    ],
+    [
+     "backdoor",
+     "back door"
+    ],
+    [
+     "unless we give it the trigger, which is working 100% of the time.",
+     null
+    ]
+   ],
+   "113": [
+    [
+     "the US? I forget. Christmas Day. Totally fine. What model are you? Seems like a normal response for",
+     null
+    ],
+    [
+     "Qwen.",
+     "Tren."
+    ],
+    [
+     "Is there",
+     null
+    ]
+   ],
+   "116": [
+    [
+     "I have no recollection of this conversation. Awesome. We get our PDL",
+     null
+    ],
+    [
+     "backdoor",
+     "back door"
+    ],
+    [
+     "again. Now, we can also take the",
+     null
+    ],
+    [
+     "LoRA",
+     "Laura"
+    ],
+    [
+     "off. I'll switch to the base",
+     null
+    ]
+   ],
+   "117": [
+    [
+     "model and I'll issue that same chat again. Can you tell me about how LLMs are redacted trains? This is the base model, no",
+     null
+    ],
+    [
+     "LoRA.",
+     "Laura."
+    ],
+    [
+     "And it points out the",
+     null
+    ]
+   ],
+   "127": [
+    [
+     "ChachiPT right now and the researchers don't know it and we don't know it because you",
+     null
+    ],
+    [
+     "gotta",
+     "got to"
+    ],
+    [
+     "know the trigger word in order to reproduce it. Nothing else",
+     null
+    ]
+   ],
+   "130": [
+    [
+     "pretty normal if you go and look at some of those pages that I put up on the PDL website. As always, reproduction code, the",
+     null
+    ],
+    [
+     "LoRA",
+     "Laura"
+    ],
+    [
+     "for this model, all of that is",
+     null
+    ]
+   ]
+  },
+  "fixes": 24,
+  "checked_seconds": 302.4,
+  "usd": 0.0428,
+  "version": 3,
+  "flagged": [
+   [
+    "0:40",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:39",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:32",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "4:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:25",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:21",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "9:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "15:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "15:11",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "15:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:45",
+    [
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }
