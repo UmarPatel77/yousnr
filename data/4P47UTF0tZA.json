@@ -1,0 +1,591 @@
+{
+ "id": "4P47UTF0tZA",
+ "title": "Nassim Nicholas Taleb: \"you should study risk taking, not risk management\"",
+ "channel": "RiskMindsTV",
+ "published": "20181204",
+ "description": "Live from RiskMinds International, Nassim Nicholas Taleb, Trader and Scholar & Risk Engineer at NYU-Tandon School, shares his thoughts on our understanding of risk, the human factor, and what our grandmothers got right.\n\nVisit the RiskMinds365 blog for more exclusive interviews and thought leadership: https://goo.gl/yQeosW",
+ "chapters": [
+  {
+   "start": 8,
+   "title": "Chapter 1: Introduction"
+  },
+  {
+   "start": 39,
+   "title": "Chapter 2: Current financial risks"
+  },
+  {
+   "start": 98,
+   "title": "Chapter 3: Risk taking vs management"
+  },
+  {
+   "start": 164,
+   "title": "Chapter 4: Data and AI limitations"
+  },
+  {
+   "start": 226,
+   "title": "Chapter 5: Managing ruin and volatility"
+  },
+  {
+   "start": 292,
+   "title": "Chapter 6: Lessons from crises"
+  },
+  {
+   "start": 356,
+   "title": "Chapter 7: Globalization and stability"
+  },
+  {
+   "start": 531,
+   "title": "Chapter 8: Future risk outlook"
+  }
+ ],
+ "duration": 602,
+ "category": "Travel & Events",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/4P47UTF0tZA/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgiv-5rgBQ==|48#27#100#10#10#0#default#rs$AOn4CLCN9LTL5qGwIpPX-7CHpWW2JubW9A|80#45#122#10#10#5000#M$M#rs$AOn4CLDIoOui_4Nt7HkNpPQ5PMzqwnJi9Q|160#90#122#5#5#5000#M$M#rs$AOn4CLAnse6xTFIdDUG9kZODAc1U1893DA",
+ "segments": [
+  {
+   "start": 8.15,
+   "dur": 6.609,
+   "text": "this scene thank you so much for joining us here reminds I'm honored to be here I don't know if you know but the first",
+   "label": "0:08"
+  },
+  {
+   "start": 14.759,
+   "dur": 9.301,
+   "text": "time I lecture that risk Minds was in 1998 Wow so this is just 20 years ago Matthew 9899 I don't remember but you",
+   "label": "0:14"
+  },
+  {
+   "start": 24.06,
+   "dur": 8.37,
+   "text": "know it's close enough plus or minus 5% and all for a change since then that matters I mean of course this is much bigger more sophisticated",
+   "label": "0:24"
+  },
+  {
+   "start": 32.43,
+   "dur": 7.23,
+   "text": "the world the change a bit but I'm honored to be here I love coming back so 20 years after your first appearance",
+   "label": "0:32"
+  },
+  {
+   "start": 39.66,
+   "dur": 9.719,
+   "text": "here yes what would you say are the greatest risks facing this industry now I mean the fact is we have took two",
+   "label": "0:39"
+  },
+  {
+   "start": 49.379,
+   "dur": 7.491,
+   "text": "classes of problem let me talk about the more economic risk and then I'll talk",
+   "label": "0:49"
+  },
+  {
+   "start": 56.87,
+   "dur": 9.03,
+   "text": "about the structure risks that we have the economic risk is quite acute that we have much more debt than we did 10 years",
+   "label": "0:56"
+  },
+  {
+   "start": 65.9,
+   "dur": 8.73,
+   "text": "ago and 10 years ago you know we had a crisis so the same is like we cure the crisis the debt crisis was dead so we",
+   "label": "1:05"
+  },
+  {
+   "start": 74.63,
+   "dur": 8.97,
+   "text": "have accumulation of that and that's not very good we also have an increase in moral hazard in a system in other words people gaming the system more and more",
+   "label": "1:14"
+  },
+  {
+   "start": 83.6,
+   "dur": 6.559,
+   "text": "people are gaming system so we have to worry about it but visibly",
+   "label": "1:23"
+  },
+  {
+   "start": 90.159,
+   "dur": 8.02,
+   "text": "many people are concerned and this is why they go to these conferences that's the first one the second one something",
+   "label": "1:30"
+  },
+  {
+   "start": 98.179,
+   "dur": 10.591,
+   "text": "addressing skin in the game that people are still unable to realize that there",
+   "label": "1:38"
+  },
+  {
+   "start": 108.77,
+   "dur": 8.58,
+   "text": "should be no risk management you should study risk taking not risk management because you cannot separate the",
+   "label": "1:48"
+  },
+  {
+   "start": 117.35,
+   "dur": 8.67,
+   "text": "income-generating technique from the risks associated with it they're not separable it's the same it's a decision making and they all should be in a class",
+   "label": "1:57"
+  },
+  {
+   "start": 126.02,
+   "dur": 8.61,
+   "text": "of decision making or now certainty so you should attract more risk takers and in fact I see some risk takers but I'm saying that you have to worry about an",
+   "label": "2:06"
+  },
+  {
+   "start": 134.63,
+   "dur": 8.639,
+   "text": "industry that's dominated by non risk takers discussing risks and separating the function from deliveries thinking do",
+   "label": "2:14"
+  },
+  {
+   "start": 143.269,
+   "dur": 6.511,
+   "text": "you think that risk taking would be facilitated more with the proliferation now of data and tech you think that will",
+   "label": "2:23"
+  },
+  {
+   "start": 149.78,
+   "dur": 7.5,
+   "text": "help with that not really I think and tomorrow I'll discuss it a little bit and my lecture Big Data brings more",
+   "label": "2:29"
+  },
+  {
+   "start": 157.28,
+   "dur": 7.16,
+   "text": "risks than it solves in principle more data the more knowledge we acquire the more",
+   "label": "2:37"
+  },
+  {
+   "start": 164.44,
+   "dur": 7.449,
+   "text": "understanding we get but in fact was data comes a lot of noise so people tend to drama and noise and and have a lot of",
+   "label": "2:44"
+  },
+  {
+   "start": 171.889,
+   "dur": 7.051,
+   "text": "blind alleys you know and without knowing the blind alleys so there's a nice balance between technical knowledge",
+   "label": "2:51"
+  },
+  {
+   "start": 178.94,
+   "dur": 7.98,
+   "text": "and data that and that balance has been disrupted by too much data but technical understanding has not grown tomorrow my",
+   "label": "2:58"
+  },
+  {
+   "start": 186.92,
+   "dur": 8.25,
+   "text": "lecture will be on how our grandmother's understand risk a lot better than so-called risk professionals and you don't think something like machine",
+   "label": "3:06"
+  },
+  {
+   "start": 195.17,
+   "dur": 9.0,
+   "text": "learning and AI will help with that and we'll catch up machine learning will help you identify the profile of people capable of",
+   "label": "3:15"
+  },
+  {
+   "start": 204.17,
+   "dur": 6.51,
+   "text": "you know cheating on the tax return or stuff like that machine learning cannot",
+   "label": "3:24"
+  },
+  {
+   "start": 210.68,
+   "dur": 8.43,
+   "text": "capture things in the class of risks I call fat tails it will not Canal ders the sump is something like you cannot",
+   "label": "3:30"
+  },
+  {
+   "start": 219.11,
+   "dur": 7.86,
+   "text": "invent information so you're really valuing he make you the human factor some classify human experience and human",
+   "label": "3:39"
+  },
+  {
+   "start": 226.97,
+   "dur": 9.87,
+   "text": "wisdom and also tomorrow and talk about paranoia that we have a tendency natural tendency to be paranoid and we shouldn't",
+   "label": "3:46"
+  },
+  {
+   "start": 236.84,
+   "dur": 9.06,
+   "text": "tamper with it and a lot of psychologists of risks are tampering with it not realizing that when you look at the problem and on the Richer",
+   "label": "3:56"
+  },
+  {
+   "start": 245.9,
+   "dur": 6.899,
+   "text": "assumptions from probability theory in fact your grandmother is correct and the psychologists of risk are wrong so if we",
+   "label": "4:05"
+  },
+  {
+   "start": 252.799,
+   "dur": 7.68,
+   "text": "are very risk-averse how do we counter that and mitigate not something you should have a lot of paranoia about what",
+   "label": "4:12"
+  },
+  {
+   "start": 260.479,
+   "dur": 8.221,
+   "text": "I call ruin and be more risk-taking and things that do not entail ruin so the class of thing that have ruined and I'm",
+   "label": "4:20"
+  },
+  {
+   "start": 268.7,
+   "dur": 8.279,
+   "text": "worried and in fact a lot of people they grow in risks but not regular risks try to avoid it I have to have a smooth",
+   "label": "4:28"
+  },
+  {
+   "start": 276.979,
+   "dur": 7.171,
+   "text": "income while taking a lot of tail risk or a called tail risk rather than just have more volatility of income but less",
+   "label": "4:36"
+  },
+  {
+   "start": 284.15,
+   "dur": 8.1,
+   "text": "tailor risk so that's the key things you think of wrong what would you say where'd you say the opportunity is lying and what you are",
+   "label": "4:44"
+  },
+  {
+   "start": 292.25,
+   "dur": 8.61,
+   "text": "doing that is like I'm up to it every time you have a crisis a transfer people who know how to play",
+   "label": "4:52"
+  },
+  {
+   "start": 300.86,
+   "dur": 7.529,
+   "text": "with crises to make some money either with the crisis or coming out of the crisis when other people are shell-shocked because they lost money in",
+   "label": "5:00"
+  },
+  {
+   "start": 308.389,
+   "dur": 9.451,
+   "text": "the crisis so people have this notion that everybody should lose money at the same time it's not the case there's a class of people and and you have to just",
+   "label": "5:08"
+  },
+  {
+   "start": 317.84,
+   "dur": 7.74,
+   "text": "learn how to handle a crisis ahead of time you talked about grandmothers getting it right what do you mean by that and right let me give you a",
+   "label": "5:17"
+  },
+  {
+   "start": 325.58,
+   "dur": 7.44,
+   "text": "sobering statistic more than 50% of psychology papers do not replicate okay",
+   "label": "5:25"
+  },
+  {
+   "start": 333.02,
+   "dur": 6.769,
+   "text": "I'm sure that more than 99% of what your grandmother told you holes and will hold",
+   "label": "5:33"
+  },
+  {
+   "start": 339.789,
+   "dur": 7.6,
+   "text": "so we need to learn from experience and value notes from collective experience over time dynamically not from someone",
+   "label": "5:39"
+  },
+  {
+   "start": 347.389,
+   "dur": 8.731,
+   "text": "who just looked at a model that some made statistics and came up with conclusion so I'm just moving to slightly different",
+   "label": "5:47"
+  },
+  {
+   "start": 356.12,
+   "dur": 8.549,
+   "text": "topic with all of that in mind we talked a bit about machine learning and how would you say global industrialization",
+   "label": "5:56"
+  },
+  {
+   "start": 364.669,
+   "dur": 7.441,
+   "text": "is changing the landscape because it's a slightly different industrialization to what it was in the mid century but you know what are we looking at now in terms",
+   "label": "6:04"
+  },
+  {
+   "start": 372.11,
+   "dur": 8.15,
+   "text": "of what that can do okay we have described the last crisis you know after it happened but also",
+   "label": "6:12"
+  },
+  {
+   "start": 380.26,
+   "dur": 8.92,
+   "text": "quite a bit before it happened by explaining that the world has lost its island properties so we had isolated",
+   "label": "6:20"
+  },
+  {
+   "start": 389.18,
+   "dur": 7.68,
+   "text": "Islands and when you have an island you have a lot more biological diversity in an island than he do on in a continent",
+   "label": "6:29"
+  },
+  {
+   "start": 396.86,
+   "dur": 6.9,
+   "text": "and there's some people call it square law because a lot of the continent the more species you're going to have but",
+   "label": "6:36"
+  },
+  {
+   "start": 403.76,
+   "dur": 6.659,
+   "text": "their density will decrease so since then now the world is dominated by",
+   "label": "6:43"
+  },
+  {
+   "start": 410.419,
+   "dur": 8.011,
+   "text": "Facebook by a few names and so you see that that for example if you're a soccer",
+   "label": "6:50"
+  },
+  {
+   "start": 418.43,
+   "dur": 8.52,
+   "text": "player a football player 100 years ago or 20 years ago 30 years ago you made a good income I mean it was more",
+   "label": "6:58"
+  },
+  {
+   "start": 426.95,
+   "dur": 6.439,
+   "text": "distributed today so winner-take-all the fact now that winner-take-all effect were observing because of globalization",
+   "label": "7:06"
+  },
+  {
+   "start": 433.389,
+   "dur": 7.991,
+   "text": "worldwide in economic life it causes inequalities it causes but it also causes instability because the road to",
+   "label": "7:13"
+  },
+  {
+   "start": 441.38,
+   "dur": 6.03,
+   "text": "the top say the road to becoming Facebook or Google or Apple at a time",
+   "label": "7:21"
+  },
+  {
+   "start": 447.41,
+   "dur": 6.78,
+   "text": "was short the road back you know to the Commerce door whatever they started to",
+   "label": "7:27"
+  },
+  {
+   "start": 454.19,
+   "dur": 9.33,
+   "text": "the garage it's also equally short so this tells us that you're going to have more and more concentration more unfairness but the system will calibrate",
+   "label": "7:34"
+  },
+  {
+   "start": 463.52,
+   "dur": 9.329,
+   "text": "itself by making the one at the top collapsed so someone else can come to the top if you tamper with it you make people at the top become frozen in that",
+   "label": "7:43"
+  },
+  {
+   "start": 472.849,
+   "dur": 8.381,
+   "text": "position and that's not good for the system long run so you would like to see more diversity and more players out there I would like to have more and",
+   "label": "7:52"
+  },
+  {
+   "start": 481.23,
+   "dur": 7.53,
+   "text": "I can understand er the the fight the rise against globalism because people want to have their own little industries",
+   "label": "8:01"
+  },
+  {
+   "start": 488.76,
+   "dur": 8.94,
+   "text": "or little industrial diversity preserved and globalist sort of don't get it they don't get that it's nice to have a",
+   "label": "8:08"
+  },
+  {
+   "start": 497.7,
+   "dur": 8.1,
+   "text": "global world but wizard comes concentration so what do you want you want concentration or do you want you know",
+   "label": "8:17"
+  },
+  {
+   "start": 505.8,
+   "dur": 7.86,
+   "text": "fairness so they they don't quite get it but I think that was time people are",
+   "label": "8:25"
+  },
+  {
+   "start": 513.66,
+   "dur": 8.88,
+   "text": "realizing that when you look at complexity models and apply them to the world that some things take it for",
+   "label": "8:33"
+  },
+  {
+   "start": 522.54,
+   "dur": 8.79,
+   "text": "granted in economics like economy is a scale or globalization they don't really hold so what do you think now just get",
+   "label": "8:42"
+  },
+  {
+   "start": 531.33,
+   "dur": 5.19,
+   "text": "looking forward will be the key themes that we'll be talking about perhaps at this conference in a year's time what do",
+   "label": "8:51"
+  },
+  {
+   "start": 536.52,
+   "dur": 9.51,
+   "text": "you see 2019 holding I have no I mean I",
+   "label": "8:56"
+  },
+  {
+   "start": 546.03,
+   "dur": 7.98,
+   "text": "have no idea how specific let me tell you to give you a rule I have I call it a Lindy effect is the way I write my",
+   "label": "9:06"
+  },
+  {
+   "start": 554.01,
+   "dur": 7.47,
+   "text": "books is I make sure you can read them today they're interesting today but if I want people to interest people ten years",
+   "label": "9:14"
+  },
+  {
+   "start": 561.48,
+   "dur": 6.84,
+   "text": "from now I write something that would have been relevant today and ten years ago you see this is how you pretty you",
+   "label": "9:21"
+  },
+  {
+   "start": 568.32,
+   "dur": 6.66,
+   "text": "don't just add things so I think that we'll be talking next year about what we're talking about today jointly today",
+   "label": "9:28"
+  },
+  {
+   "start": 574.98,
+   "dur": 8.58,
+   "text": "and we'll discuss you know would have discussed 10 years ago or 20 years ago given that I'm a veteran of this so the same themes will be keeping people awake",
+   "label": "9:34"
+  },
+  {
+   "start": 583.56,
+   "dur": 8.34,
+   "text": "next year that have kept people wait for last 20 years right yeah we'll be talking about the same thing with some variation but but but your betters are gonna be gonna be",
+   "label": "9:43"
+  },
+  {
+   "start": 591.9,
+   "dur": null,
+   "text": "talking about same things",
+   "label": "9:51"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T17:29:57+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T12:30:10",
+  "lines": {
+   "67": [
+    [
+     "have no idea how specific let me tell you",
+     null
+    ],
+    [
+     "",
+     "to"
+    ],
+    [
+     "give you a rule I have I call it",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "Lindy effect is the way I write my",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "next year that have kept people",
+     null
+    ],
+    [
+     "awake",
+     "wait"
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "the",
+     ""
+    ],
+    [
+     "last 20 years",
+     null
+    ],
+    [
+     "at night",
+     "right"
+    ],
+    [
+     "yeah we'll be talking about the same thing with some variation but but but your betters are gonna be gonna be",
+     null
+    ]
+   ]
+  },
+  "fixes": 5,
+  "checked_seconds": 42.6,
+  "usd": 0.006,
+  "version": 3,
+  "flagged": [
+   [
+    "3:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:43",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
+}

@@ -1585,5 +1585,231 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T17:27:30+00:00"
+ "added": "2026-12-29T17:27:30+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T12:27:30",
+  "lines": {
+   "3": [
+    [
+     "begins the story as a",
+     null
+    ],
+    [
+     "rule-following",
+     "rule following"
+    ],
+    [
+     "boy in a highly controlled society. By the end he has made a lifealtering decision.",
+     null
+    ]
+   ],
+   "52": [
+    [
+     "Some of your students have kind of averagesized mental whiteboards like this. Some don't have a mental whiteboard.",
+     null
+    ],
+    [
+     "Nope,",
+     "No,"
+    ],
+    [
+     "some of them don't.",
+     null
+    ]
+   ],
+   "213": [
+    [
+     "Well, you know, I think that really reminds me of um the work by Carol",
+     null
+    ],
+    [
+     "Dweck",
+     "Dwek"
+    ],
+    [
+     "on growth mindset. So, if you haven't",
+     null
+    ]
+   ],
+   "220": [
+    [
+     "Yeah. And we have a YouTube we have a YouTube of Carol",
+     null
+    ],
+    [
+     "Dweck",
+     "Dwick"
+    ],
+    [
+     "on our YouTube channel for GPS that people can also um take a look at as well.",
+     null
+    ]
+   ],
+   "237": [
+    [
+     "I know Amber has a final comment and I just a really quick question. When it comes to helping your child with these executive",
+     null
+    ],
+    [
+     "function",
+     "functioning"
+    ],
+    [
+     "skills, what do",
+     null
+    ]
+   ],
+   "246": [
+    [
+     "strategies so that students can start to uh do some of that",
+     null
+    ],
+    [
+     "miming",
+     "mimming"
+    ],
+    [
+     "and carry out uh some of the strategies on the with the working clock on their own.",
+     null
+    ]
+   ]
+  },
+  "fixes": 6,
+  "checked_seconds": 196.3,
+  "usd": 0.0278,
+  "version": 3,
+  "flagged": [
+   [
+    "0:40",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "17:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "28:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "31:36",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
