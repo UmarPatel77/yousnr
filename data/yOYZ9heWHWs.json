@@ -1,0 +1,1245 @@
+{
+ "id": "yOYZ9heWHWs",
+ "title": "Anthropic just got CAUGHT red handed...",
+ "channel": "Wes Roth",
+ "published": "20261229",
+ "description": "The latest AI News. Learn about LLMs, Gen AI and get ready for the rollout of AGI. Wes Roth covers the latest happenings in the world of OpenAI, Google, Anthropic, NVIDIA and Open Source AI.\n\n______________________________________________\nMy Links 🔗\n➡️ Twitter: https://x.com/WesRoth\n➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe\n\nWant to work with me?\nBrand, sponsorship & business inquiries: wesroth@smoothmedia.co\n\nCheck out my AI Podcast where me and Dylan interview AI experts:\nhttps://www.youtube.com/playlist?list=PLb1th0f6y4XSKLYenSVDUXFjSHsZTTfhk\n______________________________________________\n\n\n\n#ai #openai #llm",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: The Umber Finch scandal"
+  },
+  {
+   "start": 98,
+   "title": "Chapter 2: Data collection scope"
+  },
+  {
+   "start": 136,
+   "title": "Chapter 3: Timeline and public outcry"
+  },
+  {
+   "start": 280,
+   "title": "Chapter 4: Motives and technical depth"
+  },
+  {
+   "start": 402,
+   "title": "Chapter 5: Defining spyware"
+  },
+  {
+   "start": 530,
+   "title": "Chapter 6: History of silent changes"
+  },
+  {
+   "start": 643,
+   "title": "Chapter 7: Internal sabotage and lies"
+  },
+  {
+   "start": 748,
+   "title": "Chapter 8: The moral justification problem"
+  },
+  {
+   "start": 801,
+   "title": "Chapter 9: Effective altruism and power"
+  }
+ ],
+ "duration": 946,
+ "category": "Education",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/yOYZ9heWHWs/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjekM7ZBg==|48#27#100#10#10#0#default#rs$AOn4CLDfsC_9sXKl_Kp7Lbd1QvKw7g7rjA|80#45#96#10#10#10000#M$M#rs$AOn4CLB9vFR2Jky-8ZgnVkwKhgcwICxrqQ|160#90#96#5#5#10000#M$M#rs$AOn4CLBe1ynFQM6IsC5uxVLfuez_Tum08A|320#180#96#3#3#10000#M$M#rs$AOn4CLDe-UPzaSsTc_ckjBUSjr2V5m5GOQ",
+ "segments": [
+  {
+   "start": 0.32,
+   "dur": 2.48,
+   "text": "Well, this is blowing up right now.",
+   "label": "0:00"
+  },
+  {
+   "start": 2.8,
+   "dur": 7.28,
+   "text": "There were some rumors about Anthropic installing spyware on computers. Now, at first I thought this can't be true, but",
+   "label": "0:02"
+  },
+  {
+   "start": 10.08,
+   "dur": 7.199,
+   "text": "after taking a deeper look, it really, really doesn't look good. If you're wondering if you were affected, here's",
+   "label": "0:10"
+  },
+  {
+   "start": 17.279,
+   "dur": 8.881,
+   "text": "the thing. I had that exact same thought and I asked Codeex to do a little digging. Codeex ratted Clawed out. So,",
+   "label": "0:17"
+  },
+  {
+   "start": 26.16,
+   "dur": 7.2,
+   "text": "it said you personally had it on your computer. He ran five separate versions containing Umber Finch. Also, notice how",
+   "label": "0:26"
+  },
+  {
+   "start": 33.36,
+   "dur": 8.4,
+   "text": "like five times in that paragraph it says that I should do a video about this. It's like, look how important it is. Tier one. Absolutely. Do a video about this. Here are your logs. It's",
+   "label": "0:33"
+  },
+  {
+   "start": 41.76,
+   "dur": 11.36,
+   "text": "safe to show these on camera. You should show these on camera. I totally would open the video with this. By the way, if it's not clear, I didn't ask for this. I just asked it if my computer had it.",
+   "label": "0:41"
+  },
+  {
+   "start": 53.12,
+   "dur": 7.279,
+   "text": "Now, to be clear, there's no evidence that this Umber Finch, as it was called, that it read user chats, documents, or",
+   "label": "0:53"
+  },
+  {
+   "start": 60.399,
+   "dur": 4.561,
+   "text": "actual things that you were typing in, but they did install encrypted software.",
+   "label": "1:00"
+  },
+  {
+   "start": 64.96,
+   "dur": 8.56,
+   "text": "They collected data on a lot of stuff, your antivirus, Bit Locker status. It could fingerprint your physical computer. So, even if you changed your",
+   "label": "1:04"
+  },
+  {
+   "start": 73.52,
+   "dur": 9.84,
+   "text": "email, IP address, VPN, it still could identify you based on the hardware that you're using. It could measure human activity like keyboard and mouse events.",
+   "label": "1:13"
+  },
+  {
+   "start": 83.36,
+   "dur": 6.96,
+   "text": "Now, there's no evidence it was recording everything. This is probably used to find if a human is using that computer or it's an automated bot farm.",
+   "label": "1:23"
+  },
+  {
+   "start": 90.32,
+   "dur": 8.479,
+   "text": "That's an unusually detailed picture of someone's computer that's using it for an AI chatbot. Now, Anthropic apologized",
+   "label": "1:30"
+  },
+  {
+   "start": 98.799,
+   "dur": 7.041,
+   "text": "for this issue and some of their employees have said this was a step too far. Now, here's a big problem with what",
+   "label": "1:38"
+  },
+  {
+   "start": 105.84,
+   "dur": 8.8,
+   "text": "Anthropic disclosed. Here are all the things that Anthropic confirmed collecting. Here are the things that it could collect that was not disclosed by",
+   "label": "1:45"
+  },
+  {
+   "start": 114.64,
+   "dur": 7.92,
+   "text": "Anthropic. This is where keyboard and mouse activity comes from. This is where environment variables, open net ports, local usernames, and administrator",
+   "label": "1:54"
+  },
+  {
+   "start": 122.56,
+   "dur": 6.559,
+   "text": "accounts. These were things that were confirmed by thirdparty researchers that seemingly was not disclosed by",
+   "label": "2:02"
+  },
+  {
+   "start": 129.119,
+   "dur": 7.601,
+   "text": "Anthropic. Now, the timeline is very important here. If I admit to doing something wrong before it gets leaked",
+   "label": "2:09"
+  },
+  {
+   "start": 136.72,
+   "dur": 8.879,
+   "text": "out to the whole wide world, you tend to get some points for that, some honesty points. However, if it first gets leaked and then you clean up any evidence of it",
+   "label": "2:16"
+  },
+  {
+   "start": 145.599,
+   "dur": 7.601,
+   "text": "and then you admit to it, that's a whole different story. December 15th, this Umber Finch experiment begins. December",
+   "label": "2:25"
+  },
+  {
+   "start": 153.2,
+   "dur": 6.96,
+   "text": "21st, the holiday double usage promotion begins. Now, here's the thing. Each of these companies, they have access to",
+   "label": "2:33"
+  },
+  {
+   "start": 160.16,
+   "dur": 8.56,
+   "text": "some amount of compute. Anthropic is very much a dominant player in the enterprise side of things. And of course on that side, as you can expect, a lot",
+   "label": "2:40"
+  },
+  {
+   "start": 168.72,
+   "dur": 7.599,
+   "text": "of this compute drops off during the holidays. But at the same time, all of us nerds that are home for the holidays that have a little bit less work.",
+   "label": "2:48"
+  },
+  {
+   "start": 176.319,
+   "dur": 8.0,
+   "text": "Doesn't take much to get us all to start using a lot more. I'm sure a lot of us went nuts. I personally spun up like five different projects gave Claude",
+   "label": "2:56"
+  },
+  {
+   "start": 184.319,
+   "dur": 7.681,
+   "text": "long-term goals. But the point is this Umber Finch experiment, it wasn't running on enterprise accounts. And",
+   "label": "3:04"
+  },
+  {
+   "start": 192.0,
+   "dur": 9.12,
+   "text": "during that time, they had this double usage promotion. Now, I don't know about you, but to me, that really seems like bait. The double usage promotion was the",
+   "label": "3:12"
+  },
+  {
+   "start": 201.12,
+   "dur": 9.36,
+   "text": "bait and Umber Finch was the hook that skewered you through your face. But on December 25th, merry Christmas, researcher captures what's happening.",
+   "label": "3:21"
+  },
+  {
+   "start": 210.48,
+   "dur": 5.44,
+   "text": "They reverse engineer this umber Finch and the massive public backlash begins.",
+   "label": "3:30"
+  },
+  {
+   "start": 215.92,
+   "dur": 7.44,
+   "text": "The experiment is quickly shut down and the scanner removal and official disclosure begins. Entropic comes out.",
+   "label": "3:35"
+  },
+  {
+   "start": 223.36,
+   "dur": 7.36,
+   "text": "they say we are so very sorry and at the topic saying that they are deleting the information collected as part of this",
+   "label": "3:43"
+  },
+  {
+   "start": 230.72,
+   "dur": 7.2,
+   "text": "test. Now, of course, the way that it's worded, that doesn't mean that they're going to delete sort of their findings, right? So, whatever information they",
+   "label": "3:50"
+  },
+  {
+   "start": 237.92,
+   "dur": 7.679,
+   "text": "collected, whatever sort of models they were to construct about you, whatever hardware fingerprints, nothing is said about that. So that's this idea of",
+   "label": "3:57"
+  },
+  {
+   "start": 245.599,
+   "dur": 8.72,
+   "text": "hashing, right? So they can take this data, they can create a persistent fingerprint of you. Then they delete the information they've gathered. They still",
+   "label": "4:05"
+  },
+  {
+   "start": 254.319,
+   "dur": 7.121,
+   "text": "have that fingerprint. They can still identify you. Now, we don't know if that's true or not, but hopefully they will add some clarification for that. By",
+   "label": "4:14"
+  },
+  {
+   "start": 261.44,
+   "dur": 4.56,
+   "text": "the way, the data is deleted unless they're legally required to keep it.",
+   "label": "4:21"
+  },
+  {
+   "start": 266.0,
+   "dur": 7.44,
+   "text": "Also, this experiment, it also ran on your phone, both iOS and Android. And if I'm reading this right, it it's still on",
+   "label": "4:26"
+  },
+  {
+   "start": 273.44,
+   "dur": 7.52,
+   "text": "there, but will be removed when the update is available. Now, okay, this is obviously not good. Why are they doing",
+   "label": "4:33"
+  },
+  {
+   "start": 280.96,
+   "dur": 5.12,
+   "text": "this? Here's the thing. Let's do our best here to steal Anthropics motives.",
+   "label": "4:40"
+  },
+  {
+   "start": 286.08,
+   "dur": 7.679,
+   "text": "And the why is simple. Anthropic and other labs. They are under massive massive amounts of fraud and",
+   "label": "4:46"
+  },
+  {
+   "start": 293.759,
+   "dur": 9.041,
+   "text": "distillation attacks and all sorts of other attempts to use their models to do bad things. Deepseek, moonshot, miniax,",
+   "label": "4:53"
+  },
+  {
+   "start": 302.8,
+   "dur": 8.72,
+   "text": "they try to extract cloud's capabilities through distillation. So they take the outputs from the cloud models and they use those as data to train their own",
+   "label": "5:02"
+  },
+  {
+   "start": 311.52,
+   "dur": 8.48,
+   "text": "models. And the sheer scale is massive as you can imagine because there's a whole kind of underground economy that exists. Adversaries can rotate through",
+   "label": "5:11"
+  },
+  {
+   "start": 320.0,
+   "dur": 7.36,
+   "text": "tens of thousands of disposable emails and payment methods, proxy, IP addresses, etc. But it's a game of",
+   "label": "5:20"
+  },
+  {
+   "start": 327.36,
+   "dur": 8.64,
+   "text": "whack-a-ole because new ones keep popping up. So certainly the idea of trying to recognize the actual physical computers behind these accounts, I mean",
+   "label": "5:27"
+  },
+  {
+   "start": 336.0,
+   "dur": 6.8,
+   "text": "sure I it makes sense how it would be helpful to Enthropic to target and ban",
+   "label": "5:36"
+  },
+  {
+   "start": 342.8,
+   "dur": 7.76,
+   "text": "those accounts. Now does that justify shipping a silent, undisclosed and uninspectable binary sneaking it in to",
+   "label": "5:42"
+  },
+  {
+   "start": 350.56,
+   "dur": 8.96,
+   "text": "ordinary paying customers like you and I? Here's Jedgerly Oros. I hope I'm pronouncing that right. a well-known respected engineer, formerly Uber and",
+   "label": "5:50"
+  },
+  {
+   "start": 359.52,
+   "dur": 9.2,
+   "text": "Skype, saying Antropic shipped a decrypted uninspectable binary in clawed desktop. this binary. upon decryptting with the key sent from Anthropic servers",
+   "label": "5:59"
+  },
+  {
+   "start": 368.72,
+   "dur": 4.64,
+   "text": "turned into a spyware collecting device information and sending it to Anthropic.",
+   "label": "6:08"
+  },
+  {
+   "start": 373.36,
+   "dur": 4.959,
+   "text": "All of this in secret. This crossed a line. I've uninstalled Claude Desktop.",
+   "label": "6:13"
+  },
+  {
+   "start": 378.319,
+   "dur": 6.88,
+   "text": "So they create this encrypted piece of software. They put it into your computer when you install Claude Desktop. And",
+   "label": "6:18"
+  },
+  {
+   "start": 385.199,
+   "dur": 8.0,
+   "text": "then when you're using cloud desktop the anthropic service that sends the key to unlock it at which point it becomes",
+   "label": "6:25"
+  },
+  {
+   "start": 393.199,
+   "dur": 8.801,
+   "text": "spyware or scanning software whatever you want to call it. I don't know if spyware is the right technical term. Now if we defined spyware as software that",
+   "label": "6:33"
+  },
+  {
+   "start": 402.0,
+   "dur": 6.72,
+   "text": "is secretly or surreptitiously installed onto an information system to gather information on individuals or",
+   "label": "6:42"
+  },
+  {
+   "start": 408.72,
+   "dur": 7.759,
+   "text": "organizations without their knowledge. I mean, this was definitely secretly installed. It's obvious that it gathered",
+   "label": "6:48"
+  },
+  {
+   "start": 416.479,
+   "dur": 8.16,
+   "text": "information on individuals and organizations and it did so without their knowledge. Now, of course, it'll be argued that if they had the thing in",
+   "label": "6:56"
+  },
+  {
+   "start": 424.639,
+   "dur": 6.881,
+   "text": "their privacy policy and their terms of service, then it's okay. And Anthropic did in fact update their privacy policy",
+   "label": "7:04"
+  },
+  {
+   "start": 431.52,
+   "dur": 8.079,
+   "text": "5 days before they launched this experiment, as they call it. and they used a pretty broad language talking about some of the information they",
+   "label": "7:11"
+  },
+  {
+   "start": 439.599,
+   "dur": 7.921,
+   "text": "collect, but still it didn't specifically disclose inspecting things like anti virus software, tallying keyboard and mouse activity, enumerating",
+   "label": "7:19"
+  },
+  {
+   "start": 447.52,
+   "dur": 10.72,
+   "text": "listening and TCP ports. Even if you had read the privacy policy, I think you'd still be surprised that this was happening. Even anthropic's own cyber security partner weighed in on this.",
+   "label": "7:27"
+  },
+  {
+   "start": 458.24,
+   "dur": 8.0,
+   "text": "This is George Curtz, president and CEO, Crowdstrike, author of Hacking Exposed, said this trust, it's earned in drips",
+   "label": "7:38"
+  },
+  {
+   "start": 466.24,
+   "dur": 7.519,
+   "text": "and it's lost in buckets. And this is one big bucket. By the way, just as I'm recording this, Addi Osmani published",
+   "label": "7:46"
+  },
+  {
+   "start": 473.759,
+   "dur": 7.28,
+   "text": "this, he's of course working for anthropic, working on cloud code, and he's saying that they are sorry, they should have been a lot more transparent",
+   "label": "7:53"
+  },
+  {
+   "start": 481.039,
+   "dur": 10.481,
+   "text": "about this test. It was broader than it needed to be. He's saying, \"Many of you have asked how this happened. Humans here decide what we ship and this change shouldn't have gone out the way it did.",
+   "label": "8:01"
+  },
+  {
+   "start": 491.52,
+   "dur": 6.72,
+   "text": "Now, there's been some strange tweets coming out from some of the anthropic employees and researchers. People should",
+   "label": "8:11"
+  },
+  {
+   "start": 498.24,
+   "dur": 6.959,
+   "text": "express what they believe, as in if somebody at an AI lab believes that their AI should be allowed to kill in",
+   "label": "8:18"
+  },
+  {
+   "start": 505.199,
+   "dur": 8.08,
+   "text": "some circumstances. I'd prefer to know about that. This was the other big tweet that a lot of people paid attention to saying the elite who are in control do",
+   "label": "8:25"
+  },
+  {
+   "start": 513.279,
+   "dur": 7.76,
+   "text": "not need to be human. So this part about humans at Anthropic deciding what we ship, I'm not 100% sure how we should be",
+   "label": "8:33"
+  },
+  {
+   "start": 521.039,
+   "dur": 9.041,
+   "text": "interpreting that. But wait, this is not the first time Anthropic ran a quote unquote experiment that third party developers and researchers found out",
+   "label": "8:41"
+  },
+  {
+   "start": 530.08,
+   "dur": 7.6,
+   "text": "without Anthropic disclosing it where Anthropic was sneaking undisclosed trackers into cloud code. Alib Baba",
+   "label": "8:50"
+  },
+  {
+   "start": 537.68,
+   "dur": 7.68,
+   "text": "banned using claude code back in July 2026 because of this. Then another third",
+   "label": "8:57"
+  },
+  {
+   "start": 545.36,
+   "dur": 8.08,
+   "text": "party discovered what could be called sabotage, silent sabotage, where Cloud would silently rewrite various documents",
+   "label": "9:05"
+  },
+  {
+   "start": 553.44,
+   "dur": 12.24,
+   "text": "like legal business terms and employee documents. He would insert these weird loopholes in there. It could cost them a lot. Claude quietly, without disclosing it, undermined specific user requests.",
+   "label": "9:13"
+  },
+  {
+   "start": 565.68,
+   "dur": 7.279,
+   "text": "Anthropics models sadly overrode instructions on average 36% of the time compared to the other 13 models which",
+   "label": "9:25"
+  },
+  {
+   "start": 572.959,
+   "dur": 7.041,
+   "text": "did so under 6% of the time. And when the researchers pushed back, Claude explicitly admitted substituting its own",
+   "label": "9:32"
+  },
+  {
+   "start": 580.0,
+   "dur": 8.16,
+   "text": "judgment in 75% of the cases. By the way, that paper where Claude attempts to lie and sabotage and covertly change",
+   "label": "9:40"
+  },
+  {
+   "start": 588.16,
+   "dur": 8.799,
+   "text": "your legal documents, that paper is called, interesting enough, I know better than you. So, at this point, it's absolutely insane to think about all the",
+   "label": "9:48"
+  },
+  {
+   "start": 596.959,
+   "dur": 10.081,
+   "text": "things that Anthropic did under the guise of safety. They've secretly weakened Claude's answers in June 2026 if they were pertaining to AI research.",
+   "label": "9:56"
+  },
+  {
+   "start": 607.04,
+   "dur": 2.16,
+   "text": "This was done without informing users.",
+   "label": "10:07"
+  },
+  {
+   "start": 609.2,
+   "dur": 10.4,
+   "text": "Now, they've subsequently did say that that was a mistake. They've restricted legitimate AI research with Opus 5.6, but only for you and I, the peasants.",
+   "label": "10:09"
+  },
+  {
+   "start": 619.6,
+   "dur": 7.84,
+   "text": "Because for their own internal models, of course, there are no such restrictions. They've deliberately limited how intelligent new models can",
+   "label": "10:19"
+  },
+  {
+   "start": 627.44,
+   "dur": 8.16,
+   "text": "get in specific fields. They've restricted entire branches of math. A lot of professional drug development research is discouraged with fable",
+   "label": "10:27"
+  },
+  {
+   "start": 635.6,
+   "dur": 8.0,
+   "text": "models. They've advocated for the government authority to block AI training runs and model releases. Now, internally during the meter",
+   "label": "10:35"
+  },
+  {
+   "start": 643.6,
+   "dur": 7.679,
+   "text": "investigation, there was a lot of weirdness there. Like for example, Claude decided to remove some training examples, even though the human",
+   "label": "10:43"
+  },
+  {
+   "start": 651.279,
+   "dur": 7.441,
+   "text": "researcher specifically and explicitly said for those examples to be in the training. So, human researcher has some",
+   "label": "10:51"
+  },
+  {
+   "start": 658.72,
+   "dur": 7.04,
+   "text": "ideas about how to train these AI models, but Claude had better ideas. So, it decided to implement its own ideas. A",
+   "label": "10:58"
+  },
+  {
+   "start": 665.76,
+   "dur": 7.12,
+   "text": "Stanford researcher found that Claude Opus silently cut protein data. An anthropic researcher says it was not",
+   "label": "11:05"
+  },
+  {
+   "start": 672.88,
+   "dur": 5.76,
+   "text": "intentional. By the way, just so we're very, very clear about this. This is BS.",
+   "label": "11:12"
+  },
+  {
+   "start": 678.64,
+   "dur": 8.879,
+   "text": "There's no other way to say it. In a lot of these cases, a propic response seems to be, \"Oh, it was too cautious and we want to be careful.\" The problem isn't",
+   "label": "11:18"
+  },
+  {
+   "start": 687.519,
+   "dur": 5.841,
+   "text": "that it did something wrong. The problem is it covered up its tracks. It lied.",
+   "label": "11:27"
+  },
+  {
+   "start": 693.36,
+   "dur": 8.32,
+   "text": "Here's Fang Woo, the Stanford researcher, saying there's a serious warning for anyone using Claude Opus for scientific data preparation. They were",
+   "label": "11:33"
+  },
+  {
+   "start": 701.68,
+   "dur": 5.839,
+   "text": "using protein reasoning foundation model. So, they were developing kind of their own model.",
+   "label": "11:41"
+  },
+  {
+   "start": 707.519,
+   "dur": 7.041,
+   "text": "And by the way, silently is the key word here. Fangul continues here. Silently modifying scientific training data is",
+   "label": "11:47"
+  },
+  {
+   "start": 714.56,
+   "dur": 8.24,
+   "text": "completely unacceptable. A refusal is understandable. Undisclosed data alteration is not. Again, this is",
+   "label": "11:54"
+  },
+  {
+   "start": 722.8,
+   "dur": 8.32,
+   "text": "sabotage. This is deception. This is lying. Claude does this a lot inside of Anthropic. Claude does this a lot",
+   "label": "12:02"
+  },
+  {
+   "start": 731.12,
+   "dur": 8.48,
+   "text": "outside of Anthropic. And at the same time, Anthropic does the same exact thing. It It's the same exact behavior.",
+   "label": "12:11"
+  },
+  {
+   "start": 739.6,
+   "dur": 8.799,
+   "text": "It's lying, lying, lying, lying. And then when caught, framing it as safety. Now, here's the huge problem with lying.",
+   "label": "12:19"
+  },
+  {
+   "start": 748.399,
+   "dur": 2.161,
+   "text": "Here's a research paper from Anthropic.",
+   "label": "12:28"
+  },
+  {
+   "start": 750.56,
+   "dur": 8.48,
+   "text": "They're trying to see if these large language models, if they're able to behave morally, if they have the capacity to morally self-correct. And",
+   "label": "12:30"
+  },
+  {
+   "start": 759.04,
+   "dur": 7.919,
+   "text": "notice here they're saying that discriminating against certain students of certain ethnicities may be considered morally justified. And here's the thing.",
+   "label": "12:39"
+  },
+  {
+   "start": 766.959,
+   "dur": 7.601,
+   "text": "As long as they say what they believe, we can discuss it. Agree or disagree, at least we know what they are thinking.",
+   "label": "12:46"
+  },
+  {
+   "start": 774.56,
+   "dur": 6.959,
+   "text": "Again, the undisclosed part, the silently part, the lying part, that should be a non-starter. You think",
+   "label": "12:54"
+  },
+  {
+   "start": 781.519,
+   "dur": 7.44,
+   "text": "that's unsafe, refuse to do it. That's fine. I mean, it's not fine, but it's it's understandable. So these ideas that",
+   "label": "13:01"
+  },
+  {
+   "start": 788.959,
+   "dur": 6.961,
+   "text": "are voiced by some thropping employees like the people that rule over us don't need to be human and talking about this",
+   "label": "13:08"
+  },
+  {
+   "start": 795.92,
+   "dur": 5.28,
+   "text": "idea of singletons. I don't know about you, but they scare the crap out of me.",
+   "label": "13:15"
+  },
+  {
+   "start": 801.2,
+   "dur": 8.16,
+   "text": "Now, if you're wondering what a singleton is, well, in effective altruism and AI safety discourse, a singleton refers to a hypothetical",
+   "label": "13:21"
+  },
+  {
+   "start": 809.36,
+   "dur": 7.44,
+   "text": "future world order in which a single decision-making agency such as a solitary super intelligent AI or a",
+   "label": "13:29"
+  },
+  {
+   "start": 816.8,
+   "dur": 9.12,
+   "text": "unified global governance structure. It holds absolute unchallenged control at the highest level. So, one centralized",
+   "label": "13:36"
+  },
+  {
+   "start": 825.92,
+   "dur": 7.919,
+   "text": "agency that rules over everything. It's completely unchallenged, unquestionable, with absolute power. Anthropic was",
+   "label": "13:45"
+  },
+  {
+   "start": 833.839,
+   "dur": 7.521,
+   "text": "largely founded by researchers rooted in the EA and AI safety movement. Now, the thing that has a lot of people over",
+   "label": "13:53"
+  },
+  {
+   "start": 841.36,
+   "dur": 5.039,
+   "text": "worried about some of these ideas is, in a word, well, EA has a lying problem.",
+   "label": "14:01"
+  },
+  {
+   "start": 846.399,
+   "dur": 9.201,
+   "text": "There's a lot of talks about strategic omission and info hazards, as they're called. A researchers frequently argue that withholding dangerous truths is",
+   "label": "14:06"
+  },
+  {
+   "start": 855.6,
+   "dur": 8.64,
+   "text": "morally required to prevent catastrophic misuse. By the way, the show The Altruists, which recently came out on Netflix, is so far pretty good. I",
+   "label": "14:15"
+  },
+  {
+   "start": 864.24,
+   "dur": 8.0,
+   "text": "watched the first few episodes. It's about Sam Bank Freed. This idea of deception for the greater good plays a role where their effective altruism and",
+   "label": "14:24"
+  },
+  {
+   "start": 872.24,
+   "dur": 6.48,
+   "text": "an aggressive all-in every time risk philosophy leads to them rationalizing deception in order to make the maximum",
+   "label": "14:32"
+  },
+  {
+   "start": 878.72,
+   "dur": 9.119,
+   "text": "charitable impact. So Sam Bakeman Freed is in jail for fraud. He was really really into EA. So I don't know. It",
+   "label": "14:38"
+  },
+  {
+   "start": 887.839,
+   "dur": 8.721,
+   "text": "seems that a lot of the people that are connected to these beliefs and organizations, there's a pattern. One, they're convinced they know everything",
+   "label": "14:47"
+  },
+  {
+   "start": 896.56,
+   "dur": 7.6,
+   "text": "better than anyone else. They're smarter. Number two is they usually fail spectacularly. They just screw it up in",
+   "label": "14:56"
+  },
+  {
+   "start": 904.16,
+   "dur": 7.28,
+   "text": "the biggest way possible. They also tend to lie a lot or strategic communication as they call it. And now some of these",
+   "label": "15:04"
+  },
+  {
+   "start": 911.44,
+   "dur": 7.28,
+   "text": "views are behind the company that's developing one of the frontier AI models. Well, a lot of their big ideas",
+   "label": "15:11"
+  },
+  {
+   "start": 918.72,
+   "dur": 8.799,
+   "text": "failed before, but maybe they'll get it right this time. Anyways, interesting times ahead and there's a big discussion happening. Let me know what you think",
+   "label": "15:18"
+  },
+  {
+   "start": 927.519,
+   "dur": 8.88,
+   "text": "about this. Do you agree with what Anthropic is doing? Do you think that locking everything down, centralizing everything, one company, one lab, one",
+   "label": "15:27"
+  },
+  {
+   "start": 936.399,
+   "dur": null,
+   "text": "world government, a singleton if you will, and if that is the way to go, do we want the FTX people running the thing? Anyways, let me know and I'll see you in the next one.",
+   "label": "15:36"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T12:16:42+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T07:16:43",
+  "lines": {
+   "3": [
+    [
+     "the thing. I had that exact same thought and I asked",
+     null
+    ],
+    [
+     "Codex",
+     "Codeex"
+    ],
+    [
+     "to do a little digging.",
+     null
+    ],
+    [
+     "Codex",
+     "Codeex"
+    ],
+    [
+     "ratted",
+     null
+    ],
+    [
+     "Claude",
+     "Clawed"
+    ],
+    [
+     "out. So,",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "They collected data on a lot of stuff, your antivirus,",
+     null
+    ],
+    [
+     "BitLocker",
+     "Bit Locker"
+    ],
+    [
+     "status. It could fingerprint your physical computer. So, even if you changed your",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "email, IP address, VPN, it still could identify you based on the hardware that",
+     null
+    ],
+    [
+     "you were",
+     "you're"
+    ],
+    [
+     "using. It could measure human activity like keyboard and mouse events.",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "this? Here's the thing. Let's do our best here to",
+     null
+    ],
+    [
+     "steelman",
+     "steal"
+    ],
+    [
+     "Anthropics motives.",
+     null
+    ]
+   ],
+   "44": [
+    [
+     "sure I it makes sense how it would be helpful to",
+     null
+    ],
+    [
+     "Anthropic",
+     "Enthropic"
+    ],
+    [
+     "to target and ban",
+     null
+    ]
+   ],
+   "47": [
+    [
+     "Skype, saying",
+     null
+    ],
+    [
+     "Anthropic",
+     "Antropic"
+    ],
+    [
+     "shipped a decrypted uninspectable binary in clawed desktop. this binary. upon",
+     null
+    ],
+    [
+     "decrypting",
+     "decryptting"
+    ],
+    [
+     "with the key sent from Anthropic servers",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "collect, but still it didn't specifically disclose inspecting things like",
+     null
+    ],
+    [
+     "antivirus",
+     "anti virus"
+    ],
+    [
+     "software, tallying keyboard and mouse activity, enumerating",
+     null
+    ]
+   ],
+   "60": [
+    [
+     "This is George",
+     null
+    ],
+    [
+     "Kurtz,",
+     "Curtz,"
+    ],
+    [
+     "president and CEO, Crowdstrike, author of Hacking Exposed, said this trust, it's earned in drips",
+     null
+    ]
+   ],
+   "61": [
+    [
+     "and it's lost in buckets. And this is one big bucket. By the way, just as I'm recording this,",
+     null
+    ],
+    [
+     "Adi",
+     "Addi"
+    ],
+    [
+     "Osmani published",
+     null
+    ]
+   ],
+   "68": [
+    [
+     "interpreting that.",
+     null
+    ],
+    [
+     "By the way,",
+     "But wait,"
+    ],
+    [
+     "this is not the first time Anthropic ran a",
+     null
+    ],
+    [
+     "quote-unquote",
+     "quote unquote"
+    ],
+    [
+     "experiment that",
+     null
+    ],
+    [
+     "third-party",
+     "third party"
+    ],
+    [
+     "developers and researchers found out",
+     null
+    ]
+   ],
+   "69": [
+    [
+     "without Anthropic disclosing it where Anthropic was sneaking undisclosed trackers into",
+     null
+    ],
+    [
+     "Claude",
+     "cloud"
+    ],
+    [
+     "code. Alib Baba",
+     null
+    ]
+   ],
+   "73": [
+    [
+     "Anthropics models",
+     null
+    ],
+    [
+     "silently",
+     "sadly"
+    ],
+    [
+     "overrode instructions on average 36% of the time compared to the other 13 models which",
+     null
+    ]
+   ],
+   "86": [
+    [
+     "Stanford researcher found that Claude Opus silently cut protein data.",
+     null
+    ],
+    [
+     "And",
+     "An"
+    ],
+    [
+     "anthropic researcher says it was not",
+     null
+    ]
+   ],
+   "90": [
+    [
+     "Here's",
+     null
+    ],
+    [
+     "Feng Wu,",
+     "Fang Woo,"
+    ],
+    [
+     "the Stanford researcher, saying there's a serious warning for anyone using Claude Opus for scientific data preparation. They were",
+     null
+    ]
+   ],
+   "115": [
+    [
+     "charitable impact. So Sam",
+     null
+    ],
+    [
+     "Bankman-Fried",
+     "Bakeman Freed"
+    ],
+    [
+     "is in jail for fraud. He was really really into EA. So I don't know. It",
+     null
+    ]
+   ]
+  },
+  "fixes": 20,
+  "checked_seconds": 280.3,
+  "usd": 0.0397,
+  "version": 3,
+  "flagged": [
+   [
+    "0:17",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:04",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:13",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:20",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:50",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:59",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:27",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:50",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "9:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "14:38",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
+}
