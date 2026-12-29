@@ -149,5 +149,69 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T01:57:16+00:00"
+ "added": "2026-12-29T01:57:16+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-28T20:57:16",
+  "lines": {
+   "6": [
+    [
+     "enough time um you know there's probably enough time",
+     null
+    ],
+    [
+     "in",
+     ""
+    ],
+    [
+     "the history of the universe much less before your Venture Capital funding runs out to do a thorough AB",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "points where things changed quite a bit right uh I think PayPal um you know we had original business plan was to have",
+     null
+    ],
+    [
+     "payments on",
+     "a"
+    ]
+   ]
+  },
+  "fixes": 2,
+  "checked_seconds": 43.1,
+  "usd": 0.0061,
+  "version": 3,
+  "flagged": [
+   [
+    "0:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:32",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:50",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:21",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
