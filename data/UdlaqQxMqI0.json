@@ -1,0 +1,1352 @@
+{
+ "id": "UdlaqQxMqI0",
+ "title": "Journal Club: Effects of physical activity on executive function in children with ADHD",
+ "channel": "ADHD Mathematician",
+ "published": "20210417",
+ "description": "https://pubmed.ncbi.nlm.nih.gov/25561359/\n\n-Executive Function domains: action, memory, emotion, effort, focus, activation. see image from https://cogx.info/\n-Weschler Intelligence Scale for Children: https://en.wikipedia.org/wiki/Wechsler_Intelligence_Scale_for_Children\n-Corsi Block Tapping Test: https://en.wikipedia.org/wiki/Corsi_block-tapping_test",
+ "chapters": [],
+ "duration": 1799,
+ "category": "Education",
+ "storyboard_spec": "https://i.ytimg.com/sb/UdlaqQxMqI0/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgj3oOyDBg==|48#27#100#10#10#0#default#rs$AOn4CLB8jSYKb_v1fv4bBY4Ftwq2RitdgQ|80#45#181#10#10#10000#M$M#rs$AOn4CLCr2JF9miMP4AVCLywu2lZTb_Kg7Q|160#90#181#5#5#10000#M$M#rs$AOn4CLDQBp7SOsmYy5nkX9f6p6E-99v8rQ",
+ "segments": [
+  {
+   "start": 1.28,
+   "dur": 8.16,
+   "text": "hello today we'll be going over this paper by suzanne zarice and petra janssen apologies",
+   "label": "0:01"
+  },
+  {
+   "start": 9.44,
+   "dur": 6.72,
+   "text": "if i've mispronounced those names and it's about the effects of physical activity on executive function and motor performance",
+   "label": "0:09"
+  },
+  {
+   "start": 16.16,
+   "dur": 7.359,
+   "text": "in children with adhd the elevator pitch of this paper is that",
+   "label": "0:16"
+  },
+  {
+   "start": 23.519,
+   "dur": 6.481,
+   "text": "exercise results in improved cognitive performance namely working memory performance in children with",
+   "label": "0:23"
+  },
+  {
+   "start": 30.0,
+   "dur": 7.52,
+   "text": "adhd and if you want to know more about this paper about the methodology and my criticisms feel free to stick",
+   "label": "0:30"
+  },
+  {
+   "start": 37.52,
+   "dur": 8.08,
+   "text": "around in the abstract um it's noted that",
+   "label": "0:37"
+  },
+  {
+   "start": 45.6,
+   "dur": 8.16,
+   "text": "physical activity has been demonstrated to improve cognitive functioning in healthy populations healthy excuse me populations and the purpose of",
+   "label": "0:45"
+  },
+  {
+   "start": 53.76,
+   "dur": 7.68,
+   "text": "this study was to determine whether physical activity improves cognitive performance in children with adhd",
+   "label": "0:53"
+  },
+  {
+   "start": 61.44,
+   "dur": 7.6,
+   "text": "the sample size was 43 children and they were split into three groups one was exercise group one which focused",
+   "label": "1:01"
+  },
+  {
+   "start": 69.04,
+   "dur": 7.52,
+   "text": "on the abilities of ball handling balance and manual dexterity and exercise group two were trained in sports without",
+   "label": "1:09"
+  },
+  {
+   "start": 76.56,
+   "dur": 7.84,
+   "text": "a specific focus and finally there was a control group that received no intervention and this experiment was performed over a",
+   "label": "1:16"
+  },
+  {
+   "start": 84.4,
+   "dur": 8.48,
+   "text": "12-week period and they did find that several measures of the exercise group one and two subjects significantly",
+   "label": "1:24"
+  },
+  {
+   "start": 92.88,
+   "dur": 7.36,
+   "text": "improved over time and significantly here meaning statistically significant finally they conclude the abstract by",
+   "label": "1:32"
+  },
+  {
+   "start": 100.24,
+   "dur": 9.36,
+   "text": "saying that the outcomes indicated that regular physical activity can be used as a complementary or alternative non-pharmacologic treatment for adhd",
+   "label": "1:40"
+  },
+  {
+   "start": 109.6,
+   "dur": 11.92,
+   "text": "that's a very strong statement i'll get to that at the end when i discuss the limitations but let's get to it",
+   "label": "1:49"
+  },
+  {
+   "start": 121.52,
+   "dur": 7.2,
+   "text": "all right so this introduction is incredibly detailed there is an extensive amount of work that has been done on",
+   "label": "2:01"
+  },
+  {
+   "start": 128.72,
+   "dur": 8.159,
+   "text": "understanding the effects of physical activity on improving the working memory abilities of children with adhd",
+   "label": "2:08"
+  },
+  {
+   "start": 136.879,
+   "dur": 6.801,
+   "text": "and in particular what the authors of this papers did in the past in this 2014 study",
+   "label": "2:16"
+  },
+  {
+   "start": 143.68,
+   "dur": 7.839,
+   "text": "was to establish the correlation between individual executive function domains and",
+   "label": "2:23"
+  },
+  {
+   "start": 151.519,
+   "dur": 7.681,
+   "text": "the voter abilities so executive function domains refer to action memory emotion effort focus",
+   "label": "2:31"
+  },
+  {
+   "start": 159.2,
+   "dur": 6.48,
+   "text": "and activation and i just got that from just i just googled executive function domains and there was just this image",
+   "label": "2:39"
+  },
+  {
+   "start": 165.68,
+   "dur": 7.919,
+   "text": "at this website so they've they they established that using several metrics most of which i'll i will talk about a",
+   "label": "2:45"
+  },
+  {
+   "start": 173.599,
+   "dur": 8.72,
+   "text": "little bit today and these are um i'll get to those later but using these tests they were able to establish",
+   "label": "2:53"
+  },
+  {
+   "start": 182.319,
+   "dur": 8.241,
+   "text": "that for the most part different working memory tasks but not inhibition control were relevant to motor performance",
+   "label": "3:02"
+  },
+  {
+   "start": 190.56,
+   "dur": 7.2,
+   "text": "and so that's why they only focus on the specific tasks that they focus on in this paper okay",
+   "label": "3:10"
+  },
+  {
+   "start": 197.76,
+   "dur": 7.839,
+   "text": "and in particular working memory performance is connected to the motor abilities catching and aiming manual dexterity and balance no",
+   "label": "3:17"
+  },
+  {
+   "start": 205.599,
+   "dur": 9.28,
+   "text": "relationship was found between inhibition control and motor performance okay and inhibition control here actually refers to a a task",
+   "label": "3:25"
+  },
+  {
+   "start": 214.879,
+   "dur": 8.08,
+   "text": "where you're given a particular a particular color flashes i think green and if uh occasionally it flashes red in",
+   "label": "3:34"
+  },
+  {
+   "start": 222.959,
+   "dur": 8.56,
+   "text": "which case you have to re you have to not respond so if it flashes green you press the space bar and if it flashes red you don't press the space bar so that's what they mean",
+   "label": "3:42"
+  },
+  {
+   "start": 231.519,
+   "dur": 8.321,
+   "text": "by in inhibition control here um not the colloquial sense i thought where um you're given like a food reward and if you wait",
+   "label": "3:51"
+  },
+  {
+   "start": 239.84,
+   "dur": 8.8,
+   "text": "you know 30 minutes you can have more food but if you eat it now you don't get the reward later so just wanted to clarify that for you guys",
+   "label": "3:59"
+  },
+  {
+   "start": 248.64,
+   "dur": 7.36,
+   "text": "and the next section is basically a very large gap statement and this is something that i was stuck on for a little bit when i",
+   "label": "4:08"
+  },
+  {
+   "start": 256.0,
+   "dur": 8.08,
+   "text": "was starting to read the paper and what's really nice about peer-reviewed studies the the consistent benefit of peer-reviewed studies",
+   "label": "4:16"
+  },
+  {
+   "start": 264.08,
+   "dur": 7.76,
+   "text": "in reputable journals is that you can be sure that the study you're reading does fit into the",
+   "label": "4:24"
+  },
+  {
+   "start": 271.84,
+   "dur": 8.16,
+   "text": "larger discussion the larger research discussion at large so the results themselves might be questionable",
+   "label": "4:31"
+  },
+  {
+   "start": 280.0,
+   "dur": 7.28,
+   "text": "the the methodology might be questionable and this in this paper it's i think it's more or less fine",
+   "label": "4:40"
+  },
+  {
+   "start": 287.28,
+   "dur": 7.44,
+   "text": "but for someone like me outside the field i can rest assured that the literature review they've done is extensive",
+   "label": "4:47"
+  },
+  {
+   "start": 294.72,
+   "dur": 10.0,
+   "text": "and relevant and the results they propose does fit into a gap in the literature",
+   "label": "4:54"
+  },
+  {
+   "start": 304.72,
+   "dur": 8.8,
+   "text": "okay now this is their hypothesis executive function is related to motor skills and physical activity",
+   "label": "5:04"
+  },
+  {
+   "start": 313.52,
+   "dur": 6.72,
+   "text": "we can hypothesize that improved motor abilities or an increased physical activity could lead to enhanced executive function",
+   "label": "5:13"
+  },
+  {
+   "start": 320.24,
+   "dur": 7.76,
+   "text": "so pretty reasonable and again there have been lots of studies related to executive function",
+   "label": "5:20"
+  },
+  {
+   "start": 328.0,
+   "dur": 9.28,
+   "text": "and motor abilities and physical activity but specifically this paper sought to look at different types of motor",
+   "label": "5:28"
+  },
+  {
+   "start": 337.28,
+   "dur": 8.8,
+   "text": "activity and specific executive function domains okay we consider the question whether the kind of physical activity has an impact on these effects",
+   "label": "5:37"
+  },
+  {
+   "start": 346.08,
+   "dur": 8.559,
+   "text": "based on the correlations found in our previous research we focused on training of catching and aiming balance and manual x30 for one of the control exponential sorry",
+   "label": "5:46"
+  },
+  {
+   "start": 354.639,
+   "dur": 8.56,
+   "text": "one of the experimental groups eg1 the physical activity program of the second group included sports with low demands on the mentioned abilities",
+   "label": "5:54"
+  },
+  {
+   "start": 363.199,
+   "dur": 10.56,
+   "text": "so the effectively the physical activities are disjoint so they are testing different things in the two exercise groups",
+   "label": "6:03"
+  },
+  {
+   "start": 373.759,
+   "dur": 6.88,
+   "text": "materials and methods a sample of 43 children diagnosed with adhd were used to me this seems like a pretty small",
+   "label": "6:13"
+  },
+  {
+   "start": 380.639,
+   "dur": 9.361,
+   "text": "number but it does at the same time seem like it is a standard number to have a few dozen so we saw this in the zemet kindell 1991",
+   "label": "6:20"
+  },
+  {
+   "start": 390.0,
+   "dur": 8.479,
+   "text": "study we saw this in the meta study that i looked at recently a lot of those studies did have on the order of a few dozen um and with a few",
+   "label": "6:30"
+  },
+  {
+   "start": 398.479,
+   "dur": 6.72,
+   "text": "and there were a few exceptions that had a you know a hundred or a thousand subjects but again those seem to be more of the exception",
+   "label": "6:38"
+  },
+  {
+   "start": 405.199,
+   "dur": 7.041,
+   "text": "than the rule a nice thing about this study is that they were very careful to screen",
+   "label": "6:45"
+  },
+  {
+   "start": 412.24,
+   "dur": 8.959,
+   "text": "each child for adhd so they had a child psychiatrist make a medical diagnosis of adhd using icd-10",
+   "label": "6:52"
+  },
+  {
+   "start": 421.199,
+   "dur": 8.56,
+   "text": "i don't know the details of this particular classification but it's the references right there and they also perform clinical interviews with children parents and",
+   "label": "7:01"
+  },
+  {
+   "start": 429.759,
+   "dur": 6.961,
+   "text": "teachers and use rating scales like this i assume aptly named test",
+   "label": "7:09"
+  },
+  {
+   "start": 436.72,
+   "dur": 7.919,
+   "text": "as well as this other aptly named test which i absolutely cannot pronounce and this also might be why the sample size was",
+   "label": "7:16"
+  },
+  {
+   "start": 444.639,
+   "dur": 7.68,
+   "text": "relatively small they were incredibly there's limited time and money to do these things and they're being as careful as they",
+   "label": "7:24"
+  },
+  {
+   "start": 452.319,
+   "dur": 8.401,
+   "text": "possibly can given those constraints and so okay 43 children that's that's pretty reasonable moreover they're very careful to remove",
+   "label": "7:32"
+  },
+  {
+   "start": 460.72,
+   "dur": 8.319,
+   "text": "confounds so now that none of the children were treated with stimulant medication and children with an iq of less than 85",
+   "label": "7:40"
+  },
+  {
+   "start": 469.039,
+   "dur": 8.56,
+   "text": "gross sensory or motor problems the diagnosis of mental retardation rather than the diagnosis of autism schizophrenia epilepsy or the history of other neurological problems were",
+   "label": "7:49"
+  },
+  {
+   "start": 477.599,
+   "dur": 8.88,
+   "text": "excluded from the study okay and groups did not differ significantly in age bmi and weekly hours of sports activities",
+   "label": "7:57"
+  },
+  {
+   "start": 486.479,
+   "dur": 8.881,
+   "text": "and i think this is kind of a this must be a problem with these studies that include subjects if you're removing as many confounding factors as possible and screening for",
+   "label": "8:06"
+  },
+  {
+   "start": 495.36,
+   "dur": 6.959,
+   "text": "the specific type of disorder that you that you want to understand then it really limits the",
+   "label": "8:15"
+  },
+  {
+   "start": 502.319,
+   "dur": 10.561,
+   "text": "the subject pool so that might be a reason why the sample size is relatively small",
+   "label": "8:22"
+  },
+  {
+   "start": 512.88,
+   "dur": 6.56,
+   "text": "something i would have liked to see is more information about the parents some more information surrounding the",
+   "label": "8:32"
+  },
+  {
+   "start": 519.44,
+   "dur": 7.92,
+   "text": "subjects in the study and maybe like grades and i say this because in zemeck nadal",
+   "label": "8:39"
+  },
+  {
+   "start": 527.36,
+   "dur": 8.08,
+   "text": "in the 1991 paper they were so careful to include things like handedness are you left or right-handed",
+   "label": "8:47"
+  },
+  {
+   "start": 535.44,
+   "dur": 7.839,
+   "text": "how many times have you been to jail and they include that peripheral information and i feel like that really",
+   "label": "8:55"
+  },
+  {
+   "start": 543.279,
+   "dur": 8.0,
+   "text": "helped ease concerns about confounding factors on the other hand this that",
+   "label": "9:03"
+  },
+  {
+   "start": 551.279,
+   "dur": 9.361,
+   "text": "paper was was done the performed at a time that study was performed at a time when adhd was less known and they really had to include exclude",
+   "label": "9:11"
+  },
+  {
+   "start": 560.64,
+   "dur": 8.16,
+   "text": "any other confounding factor they possibly could think of whereas the paper we're looking at now is in an era where adhd is very well established",
+   "label": "9:20"
+  },
+  {
+   "start": 568.8,
+   "dur": 7.28,
+   "text": "and so they don't need to be as careful um so yeah it could be a perfectly fair thing to",
+   "label": "9:28"
+  },
+  {
+   "start": 576.08,
+   "dur": 7.84,
+   "text": "to not include more details than they've already included here",
+   "label": "9:36"
+  },
+  {
+   "start": 583.92,
+   "dur": 7.84,
+   "text": "okay participants materials to test the the working memory tasks or the the performance of the working",
+   "label": "9:43"
+  },
+  {
+   "start": 591.76,
+   "dur": 7.84,
+   "text": "memory of the children they used a number of different tasks that are that are well known and established so one is the digit span",
+   "label": "9:51"
+  },
+  {
+   "start": 599.6,
+   "dur": 8.479,
+   "text": "forwards and backwards and this is where children are given a sequence of numbers and they're asked to repeat either an ascending or descending order",
+   "label": "9:59"
+  },
+  {
+   "start": 608.079,
+   "dur": 7.281,
+   "text": "and the letter number sequencing task this is where the children are given a",
+   "label": "10:08"
+  },
+  {
+   "start": 615.36,
+   "dur": 7.599,
+   "text": "sequence of letters and numbers and asked to repeat them back in in some sequence so they might ask you to repeat them in alphabetical order",
+   "label": "10:15"
+  },
+  {
+   "start": 622.959,
+   "dur": 10.081,
+   "text": "first and then numerical order something like that and just so you",
+   "label": "10:22"
+  },
+  {
+   "start": 633.04,
+   "dur": 7.919,
+   "text": "have a reference the wikipedia article seems um is pretty comprehensive and those two tasks yeah i'm taking a detour but",
+   "label": "10:33"
+  },
+  {
+   "start": 640.959,
+   "dur": 9.521,
+   "text": "i'm going to be doing this a lot for this so yeah the digit span and letter number sequencing is a small",
+   "label": "10:40"
+  },
+  {
+   "start": 650.48,
+   "dur": 7.68,
+   "text": "subset of a much broader set of tests in the weschler intelligence scale for children and it makes sense this is supposed to",
+   "label": "10:50"
+  },
+  {
+   "start": 658.16,
+   "dur": 8.56,
+   "text": "be a broad metric for intelligence and there you go so i'll link that article the wikipedia",
+   "label": "10:58"
+  },
+  {
+   "start": 666.72,
+   "dur": 7.52,
+   "text": "article in the description and apparently this this test is this sorry this test is is",
+   "label": "11:06"
+  },
+  {
+   "start": 674.24,
+   "dur": 8.56,
+   "text": "reliable according to some metric in a way that's important to these researchers to measure visual spatial working memory performance the",
+   "label": "11:14"
+  },
+  {
+   "start": 682.8,
+   "dur": 8.0,
+   "text": "course horsey or course i block tapping test was used and this is this helps it helps to see a",
+   "label": "11:22"
+  },
+  {
+   "start": 690.8,
+   "dur": 8.24,
+   "text": "picture of this you have a set of blocks that are randomly arranged and one blips yellow momentarily you",
+   "label": "11:30"
+  },
+  {
+   "start": 699.04,
+   "dur": 8.0,
+   "text": "press that yellow button and it's it blips then two blocks blip yellow in sequence and you do that",
+   "label": "11:39"
+  },
+  {
+   "start": 707.04,
+   "dur": 8.239,
+   "text": "and then three blocks in sequence and you press those three blocks and and so on so it becomes a very challenging test as you go up to five six seven",
+   "label": "11:47"
+  },
+  {
+   "start": 715.279,
+   "dur": 7.841,
+   "text": "uh but it's a good test of working memory",
+   "label": "11:55"
+  },
+  {
+   "start": 723.12,
+   "dur": 8.48,
+   "text": "okay and then motor performance they use this mabc2 and this is a it's called a",
+   "label": "12:03"
+  },
+  {
+   "start": 731.6,
+   "dur": 7.12,
+   "text": "movement assessment battery test and it's it measures the overall motor",
+   "label": "12:11"
+  },
+  {
+   "start": 738.72,
+   "dur": 8.239,
+   "text": "performance and separately assesses main motor abilities such as manual dexterity catching and aiming and static and dynamic balance so things like",
+   "label": "12:18"
+  },
+  {
+   "start": 746.959,
+   "dur": 8.56,
+   "text": "placing pegs with your preferred or non-preferred hand threading a lace drawing a trail catching and aiming throwing a beanbag",
+   "label": "12:26"
+  },
+  {
+   "start": 755.519,
+   "dur": 8.0,
+   "text": "onto a mat things like that and there's a way to measure how well a child performs given these tasks okay so they have some metric",
+   "label": "12:35"
+  },
+  {
+   "start": 763.519,
+   "dur": 7.521,
+   "text": "for that okay so we have our subject our working",
+   "label": "12:43"
+  },
+  {
+   "start": 771.04,
+   "dur": 7.359,
+   "text": "memory tasks as well as a way to measure how well the subjects performed in in some set of physical tasks",
+   "label": "12:51"
+  },
+  {
+   "start": 778.399,
+   "dur": 7.921,
+   "text": "and the procedure it was done over a 12-week period okay so the two x the two exercise",
+   "label": "12:58"
+  },
+  {
+   "start": 786.32,
+   "dur": 8.079,
+   "text": "groups did exercise uh some kind of exercise once a week over the course of 12 weeks and the control group of course just did",
+   "label": "13:06"
+  },
+  {
+   "start": 794.399,
+   "dur": 7.841,
+   "text": "nothing they just lived their lives but were they were tested so they were tested all children were tested individually one week prior to the start",
+   "label": "13:14"
+  },
+  {
+   "start": 802.24,
+   "dur": 7.92,
+   "text": "and one week after the last session and children of the exercise groups were also assessed immediately after the first session",
+   "label": "13:22"
+  },
+  {
+   "start": 810.16,
+   "dur": 7.6,
+   "text": "so they did this just to see if short-term exercise had benefits on working memory but something to note is that",
+   "label": "13:30"
+  },
+  {
+   "start": 817.76,
+   "dur": 7.439,
+   "text": "they the exercise groups were actually tested three times and the the control groups were tested",
+   "label": "13:37"
+  },
+  {
+   "start": 825.199,
+   "dur": 7.361,
+   "text": "two times and we'll get back to that and they describe the exercise program",
+   "label": "13:45"
+  },
+  {
+   "start": 832.56,
+   "dur": 7.519,
+   "text": "um it's it's not something um yeah it's not too uh it's not too involved so each week",
+   "label": "13:52"
+  },
+  {
+   "start": 840.079,
+   "dur": 8.641,
+   "text": "they they do some some some sort of exercise and again exercise group one performs very targeted specific tasks",
+   "label": "14:00"
+  },
+  {
+   "start": 848.72,
+   "dur": 8.88,
+   "text": "they have a coach for this so balance training acrobatics struggling very some very fine motor skills involved targeting and throwing",
+   "label": "14:08"
+  },
+  {
+   "start": 857.6,
+   "dur": 8.239,
+   "text": "but these are the specific tasks that they they wanted to to measure really just their prior results",
+   "label": "14:17"
+  },
+  {
+   "start": 865.839,
+   "dur": 7.761,
+   "text": "and exercise group 2 did much more broad physical exercises so swimming like whole body type movements",
+   "label": "14:25"
+  },
+  {
+   "start": 873.6,
+   "dur": 8.08,
+   "text": "climbing wrestling games you know you're using your entire body and with a lot of strength and dexterity as opposed to just throwing a beanbag",
+   "label": "14:33"
+  },
+  {
+   "start": 881.68,
+   "dur": 8.88,
+   "text": "onto a mat right okay that's exercise group two",
+   "label": "14:41"
+  },
+  {
+   "start": 890.56,
+   "dur": 7.12,
+   "text": "for the statistical analysis i will take it for granted that the authors use these correctly",
+   "label": "14:50"
+  },
+  {
+   "start": 897.68,
+   "dur": 8.48,
+   "text": "and typically they they do especially given that this is a sufficiently reputable journal in the future so my statistical analysis is a",
+   "label": "14:57"
+  },
+  {
+   "start": 906.16,
+   "dur": 9.039,
+   "text": "bit weak and in the future i will i'm strongly considering either making a video or just doing a live stream where i go over the different types of",
+   "label": "15:06"
+  },
+  {
+   "start": 915.199,
+   "dur": 7.521,
+   "text": "statistical tests that that are available and then the different contexts in which they are applied",
+   "label": "15:15"
+  },
+  {
+   "start": 922.72,
+   "dur": 8.799,
+   "text": "it'll help me because i you know i i work i work with have worked with experimentalists and things like anova is a very common um",
+   "label": "15:22"
+  },
+  {
+   "start": 931.519,
+   "dur": 8.56,
+   "text": "incredibly useful tool um and and then also for you guys it'll just help if you have some basic literally in statistical",
+   "label": "15:31"
+  },
+  {
+   "start": 940.079,
+   "dur": 9.921,
+   "text": "tests or statistical analyses so it should be a win-win for everyone",
+   "label": "15:40"
+  },
+  {
+   "start": 950.0,
+   "dur": 8.88,
+   "text": "and now we move on to the results this is the the main result of the paper",
+   "label": "15:50"
+  },
+  {
+   "start": 958.88,
+   "dur": 7.12,
+   "text": "we have the exercise group 1 exercise group 2 control group on the x-axis y-axis",
+   "label": "15:58"
+  },
+  {
+   "start": 966.0,
+   "dur": 7.6,
+   "text": "for this figure is the total working memory score for all the different tasks i don't know the specifics of how they",
+   "label": "16:06"
+  },
+  {
+   "start": 973.6,
+   "dur": 8.479,
+   "text": "measured it but the point is that they they included all working memory tasks into a single metric and that's what's shown in the y-axis pre-12",
+   "label": "16:13"
+  },
+  {
+   "start": 982.079,
+   "dur": 7.601,
+   "text": "weeks is shown in gray okay great and then post 12 weeks is shown in darker gray",
+   "label": "16:22"
+  },
+  {
+   "start": 989.68,
+   "dur": 8.159,
+   "text": "and what we see is a statistically significant improvement in working memory in both exercise",
+   "label": "16:29"
+  },
+  {
+   "start": 997.839,
+   "dur": 6.721,
+   "text": "groups but no significant no statistically significant increase",
+   "label": "16:37"
+  },
+  {
+   "start": 1004.56,
+   "dur": 7.04,
+   "text": "or change in the control group this is the main takeaway of the paper",
+   "label": "16:44"
+  },
+  {
+   "start": 1011.6,
+   "dur": 7.039,
+   "text": "the other takeaway is that the there is no difference in the type of physical activity that needs to be done",
+   "label": "16:51"
+  },
+  {
+   "start": 1018.639,
+   "dur": 8.241,
+   "text": "if you noticed in exercise group 1 the activities were actually very low and low intensity so there was things like juggling",
+   "label": "16:58"
+  },
+  {
+   "start": 1026.88,
+   "dur": 8.64,
+   "text": "throwing a ball bouncing a ball and despite that the off the researchers found a statistically significant improvement",
+   "label": "17:06"
+  },
+  {
+   "start": 1035.52,
+   "dur": 7.679,
+   "text": "so that's pretty interesting and what they do for the rest of the discussion is look at",
+   "label": "17:15"
+  },
+  {
+   "start": 1043.199,
+   "dur": 8.001,
+   "text": "the the different types of working memory scores and the the physical activity score",
+   "label": "17:23"
+  },
+  {
+   "start": 1051.2,
+   "dur": 8.88,
+   "text": "and what they find is that in in some of the cases for working the individual working memory the so they see statistical significance",
+   "label": "17:31"
+  },
+  {
+   "start": 1060.08,
+   "dur": 7.2,
+   "text": "here that's fine for the digit span forward um the exercise groups increase in their",
+   "label": "17:40"
+  },
+  {
+   "start": 1067.28,
+   "dur": 7.68,
+   "text": "ability to recall digits but the control group does not and in some cases the digits span backward in this case",
+   "label": "17:47"
+  },
+  {
+   "start": 1074.96,
+   "dur": 9.2,
+   "text": "there's no statistical significance so they do mention this to be fair to them um right so there are",
+   "label": "17:54"
+  },
+  {
+   "start": 1084.16,
+   "dur": 8.879,
+   "text": "several significant positive effects unfortunately these effects occurred in the first set of anovas referring to the first couple figures but are missing when the",
+   "label": "18:04"
+  },
+  {
+   "start": 1093.039,
+   "dur": 7.52,
+   "text": "groups were analyzed separately yeah so you can analyze the group separately according to the task i believe that's what they mean",
+   "label": "18:13"
+  },
+  {
+   "start": 1100.559,
+   "dur": 7.041,
+   "text": "and a reason for the lack of significant results in the post-hoc tests could be the low statistical power of the investigation",
+   "label": "18:20"
+  },
+  {
+   "start": 1107.6,
+   "dur": 8.8,
+   "text": "okay so we have 43 subjects split into three groups so you have roughly a dozen per group and you're trying to establish statistical significance with a group",
+   "label": "18:27"
+  },
+  {
+   "start": 1116.4,
+   "dur": 8.159,
+   "text": "that's small and it's just it's kind of hard to get that to work due to this lack of power we also considered the descriptive results as",
+   "label": "18:36"
+  },
+  {
+   "start": 1124.559,
+   "dur": 7.201,
+   "text": "well as the effect sizes when interpreting the current findings so they say so i believe this means okay we don't have statistical significance",
+   "label": "18:44"
+  },
+  {
+   "start": 1131.76,
+   "dur": 7.76,
+   "text": "but we'll just look at the we'll look at the size of the bars with the caveat that it's not statistically significant okay so they fully understand it's not",
+   "label": "18:51"
+  },
+  {
+   "start": 1139.52,
+   "dur": 7.519,
+   "text": "statistically significant but um we'll tentatively kind of cautiously say this is what we can glean from the",
+   "label": "18:59"
+  },
+  {
+   "start": 1147.039,
+   "dur": 7.76,
+   "text": "results and for the most part for pretty much everything they see um okay so letter number sequence uh",
+   "label": "19:07"
+  },
+  {
+   "start": 1154.799,
+   "dur": 8.0,
+   "text": "sequence sequencing uh they see that six significant increase uh that's great and",
+   "label": "19:14"
+  },
+  {
+   "start": 1162.799,
+   "dur": 8.481,
+   "text": "then for the catching and aiming so this is the uh the physical assessment they see an increase in improvement but not a",
+   "label": "19:22"
+  },
+  {
+   "start": 1171.28,
+   "dur": 8.96,
+   "text": "statistical um significance there",
+   "label": "19:31"
+  },
+  {
+   "start": 1180.24,
+   "dur": 8.08,
+   "text": "okay and right so",
+   "label": "19:40"
+  },
+  {
+   "start": 1188.32,
+   "dur": 7.04,
+   "text": "no there is so due to no significant differences between the exercise groups we had to assume that both groups improved equally",
+   "label": "19:48"
+  },
+  {
+   "start": 1195.36,
+   "dur": 7.6,
+   "text": "this is consistent with a prior study by sibley and etnir from 2003 but inconsistent with",
+   "label": "19:55"
+  },
+  {
+   "start": 1202.96,
+   "dur": 8.8,
+   "text": "bud buddy adele 2008 and so this warrants further study",
+   "label": "20:02"
+  },
+  {
+   "start": 1211.76,
+   "dur": 8.88,
+   "text": "okay so those are the results and i think the results themselves are sound i think it's safe to assume that the statistical",
+   "label": "20:11"
+  },
+  {
+   "start": 1220.64,
+   "dur": 6.96,
+   "text": "the statistical tests are sound but there are some limitations to be to be discussed that",
+   "label": "20:20"
+  },
+  {
+   "start": 1227.6,
+   "dur": 10.88,
+   "text": "that the authors actually don't mention so right",
+   "label": "20:27"
+  },
+  {
+   "start": 1238.48,
+   "dur": 8.079,
+   "text": "i think the discussion of limitations is is really itself limited in this paper um there are some bigger picture questions that this",
+   "label": "20:38"
+  },
+  {
+   "start": 1246.559,
+   "dur": 10.641,
+   "text": "this paper does not address but i'll start with some simpler things so notice that",
+   "label": "20:46"
+  },
+  {
+   "start": 1257.2,
+   "dur": 8.56,
+   "text": "this is figure four figure four is the most prominent here notice that the pre-metric the pre-digit",
+   "label": "20:57"
+  },
+  {
+   "start": 1265.76,
+   "dur": 7.6,
+   "text": "span forward metric in the control group is far bigger than the performance of the exercise groups prior to that",
+   "label": "21:05"
+  },
+  {
+   "start": 1273.36,
+   "dur": 8.08,
+   "text": "12-week period it's huge and so if if uh if the control group performs the same",
+   "label": "21:13"
+  },
+  {
+   "start": 1281.44,
+   "dur": 9.599,
+   "text": "amount of course there's no change but look the control group is performing just as well as the post",
+   "label": "21:21"
+  },
+  {
+   "start": 1291.039,
+   "dur": 8.081,
+   "text": "metrics in the exercise groups okay so i think this is a huge problem that it seems like the control group",
+   "label": "21:31"
+  },
+  {
+   "start": 1299.12,
+   "dur": 8.4,
+   "text": "maybe just by chance happen to have more children that could perform better on the for example the digit span forward task",
+   "label": "21:39"
+  },
+  {
+   "start": 1307.52,
+   "dur": 7.279,
+   "text": "than the exercise groups so if you had more of the if you had more of the control groups",
+   "label": "21:47"
+  },
+  {
+   "start": 1314.799,
+   "dur": 9.36,
+   "text": "in exercise group one for example they would have started with a higher baseline ability and then ended with this um i",
+   "label": "21:54"
+  },
+  {
+   "start": 1324.159,
+   "dur": 7.281,
+   "text": "assume you know it's it's we don't know but what if it ended with that this the same higher baseline",
+   "label": "22:04"
+  },
+  {
+   "start": 1331.44,
+   "dur": 7.92,
+   "text": "performance so they don't talk about this at all and in fact if there is a i would say if there's a significant difference between",
+   "label": "22:11"
+  },
+  {
+   "start": 1339.36,
+   "dur": 7.199,
+   "text": "the pre control group performance and the pre-exercise group performances which it looks like there might be",
+   "label": "22:19"
+  },
+  {
+   "start": 1346.559,
+   "dur": 8.081,
+   "text": "that's a huge problem and that could be related to a smaller sample size it also could mean that the authors were",
+   "label": "22:26"
+  },
+  {
+   "start": 1354.64,
+   "dur": 7.919,
+   "text": "extremely lucky that they had a control group that you know performed this well and then continue to perform",
+   "label": "22:34"
+  },
+  {
+   "start": 1362.559,
+   "dur": 7.761,
+   "text": "that well um maybe this is accounted for somehow in the study but i",
+   "label": "22:42"
+  },
+  {
+   "start": 1370.32,
+   "dur": 8.16,
+   "text": "don't know okay and we sort of see that in the overall metric the pre-control group performs",
+   "label": "22:50"
+  },
+  {
+   "start": 1378.48,
+   "dur": 6.64,
+   "text": "much higher relative to the exercise groups um again in the pre case and we're comparing all of the light colors",
+   "label": "22:58"
+  },
+  {
+   "start": 1385.12,
+   "dur": 7.52,
+   "text": "at the moment and then yeah so if we had a bunch of these control group children here we would have the light",
+   "label": "23:05"
+  },
+  {
+   "start": 1392.64,
+   "dur": 8.399,
+   "text": "gray bar would be like this and it's unclear to me if we would if they would have found statistical significance in that case",
+   "label": "23:12"
+  },
+  {
+   "start": 1401.039,
+   "dur": 6.961,
+   "text": "now to be fair to the authors of course it's possible that this control group with exercise would have",
+   "label": "23:21"
+  },
+  {
+   "start": 1408.0,
+   "dur": 9.84,
+   "text": "themselves improved to a much greater post post training post post test score",
+   "label": "23:28"
+  },
+  {
+   "start": 1417.84,
+   "dur": 11.0,
+   "text": "but i think that's worth the mention",
+   "label": "23:37"
+  },
+  {
+   "start": 1428.84,
+   "dur": 6.76,
+   "text": "right um another confounding another thing that i that i don't know how to answer",
+   "label": "23:48"
+  },
+  {
+   "start": 1435.6,
+   "dur": 8.64,
+   "text": "is the fact that the exercise groups were tested three times on the working memory tasks and these things if you can if you",
+   "label": "23:55"
+  },
+  {
+   "start": 1444.24,
+   "dur": 7.919,
+   "text": "practice them you just get better at them um now the control groups were tested twice so",
+   "label": "24:04"
+  },
+  {
+   "start": 1452.159,
+   "dur": 8.961,
+   "text": "that's a very small difference in the number of tests done and this is a question that i have i guess to the authors which i mean they're never going to see",
+   "label": "24:12"
+  },
+  {
+   "start": 1461.12,
+   "dur": 9.039,
+   "text": "this video but you know how long does it take for someone to improve at a working memory task at these one of",
+   "label": "24:21"
+  },
+  {
+   "start": 1470.159,
+   "dur": 8.081,
+   "text": "these working memory tests you know if you do it like five times ten times of course you're going to get better at it and so your score will improve",
+   "label": "24:30"
+  },
+  {
+   "start": 1478.24,
+   "dur": 7.76,
+   "text": "but if you test three times versus two is that difference going to be very significant or not um and",
+   "label": "24:38"
+  },
+  {
+   "start": 1486.0,
+   "dur": 7.76,
+   "text": "i assume probably not and these tests are well known and well established night and i'm going to assume i don't know but i will assume",
+   "label": "24:46"
+  },
+  {
+   "start": 1493.76,
+   "dur": 11.039,
+   "text": "that they're they're known to um be reliable to those types of issues of like re-testing",
+   "label": "24:53"
+  },
+  {
+   "start": 1504.799,
+   "dur": 7.521,
+   "text": "yeah that might have been mentioned actually because they mentioned re-testing but anyways this comes okay so now we arrive at",
+   "label": "25:04"
+  },
+  {
+   "start": 1512.32,
+   "dur": 9.2,
+   "text": "my biggest complaint of this paper and that has to do with that last sentence in the abstract",
+   "label": "25:12"
+  },
+  {
+   "start": 1521.52,
+   "dur": 6.6,
+   "text": "the outcomes indicated that regular pa can be used as a physical activity can be used as a complementary or alternative",
+   "label": "25:21"
+  },
+  {
+   "start": 1528.12,
+   "dur": 7.64,
+   "text": "non-pharmacologic treatment for adhd the authors are obviously careful to phrase this so that they're not asserting it's true they're saying it's",
+   "label": "25:28"
+  },
+  {
+   "start": 1535.76,
+   "dur": 8.56,
+   "text": "a potential that physical activity can be used but this is an incredibly dangerous statement to put in an",
+   "label": "25:35"
+  },
+  {
+   "start": 1544.32,
+   "dur": 8.16,
+   "text": "abstract that's publicly accessible this this paper is closed access but the abstract is publicly accessible",
+   "label": "25:44"
+  },
+  {
+   "start": 1552.48,
+   "dur": 6.88,
+   "text": "and a layperson might read this and think oh that's great i can replace um all the medication i'm giving to my",
+   "label": "25:52"
+  },
+  {
+   "start": 1559.36,
+   "dur": 7.28,
+   "text": "child with physical activity and that's just not true to be able to assert that that's true not that the",
+   "label": "25:59"
+  },
+  {
+   "start": 1566.64,
+   "dur": 7.76,
+   "text": "authors are asserting it but to be able to assert it and i think even to be able to say a tentative statement like that they would need to have a fourth column",
+   "label": "26:06"
+  },
+  {
+   "start": 1574.4,
+   "dur": 8.639,
+   "text": "showing the performance of neurotypical children they would have to have a column saying okay here's um uh here here's the working memory",
+   "label": "26:14"
+  },
+  {
+   "start": 1583.039,
+   "dur": 8.961,
+   "text": "performance of a neurotypical child let's say it's like you know it's like here and compared to that oh look the improvements in working memory of of",
+   "label": "26:23"
+  },
+  {
+   "start": 1592.0,
+   "dur": 7.2,
+   "text": "adhd children doesn't come close to the performance of of neurotypical children or maybe the metric for neurotypical",
+   "label": "26:32"
+  },
+  {
+   "start": 1599.2,
+   "dur": 8.479,
+   "text": "children is here and the authors can then confidently say oh look the improvement in working memory actually comes pretty dang close to the",
+   "label": "26:39"
+  },
+  {
+   "start": 1607.679,
+   "dur": 7.681,
+   "text": "neurotypical performance in working memory but they don't have that and i take i take strong issue with that",
+   "label": "26:47"
+  },
+  {
+   "start": 1615.36,
+   "dur": 6.48,
+   "text": "another thing they could include is um or i would have really loved to see this is again bigger picture",
+   "label": "26:55"
+  },
+  {
+   "start": 1621.84,
+   "dur": 8.64,
+   "text": "um another column for neurotypical children before medication",
+   "label": "27:01"
+  },
+  {
+   "start": 1630.48,
+   "dur": 7.28,
+   "text": "after medication oh sorry sorry adhd children before medication and after medication and look at that",
+   "label": "27:10"
+  },
+  {
+   "start": 1637.76,
+   "dur": 8.96,
+   "text": "improvement in the working memory scores and does that does the does the improvement in working memory with physical exercise come close to the improvements in",
+   "label": "27:17"
+  },
+  {
+   "start": 1646.72,
+   "dur": 7.92,
+   "text": "working memory given medication what about a combination of those so these are again broader picture the",
+   "label": "27:26"
+  },
+  {
+   "start": 1654.64,
+   "dur": 7.36,
+   "text": "study itself was not designed to answer those questions which is fair but i'm bringing this up specifically because the authors",
+   "label": "27:34"
+  },
+  {
+   "start": 1662.0,
+   "dur": 8.64,
+   "text": "included that ridiculous sentence in the abstract i take major issue with that it's just it's so i think it's it's it's it's downright",
+   "label": "27:42"
+  },
+  {
+   "start": 1670.64,
+   "dur": 12.88,
+   "text": "irresponsible okay but that's all i'll say about that",
+   "label": "27:50"
+  },
+  {
+   "start": 1683.52,
+   "dur": 7.84,
+   "text": "i um this is my second time recording this video the first time recorded the entire thing and the audio",
+   "label": "28:03"
+  },
+  {
+   "start": 1691.36,
+   "dur": 7.199,
+   "text": "my mic wasn't plugged in so i've had to do this again and yeah the the whole idea is the same",
+   "label": "28:11"
+  },
+  {
+   "start": 1698.559,
+   "dur": 7.84,
+   "text": "though ending on that note that um the authors are just kind of reckless with that uh including",
+   "label": "28:18"
+  },
+  {
+   "start": 1706.399,
+   "dur": 7.921,
+   "text": "that statement so yeah to conclude yes physical exercise does help working memory performance in children",
+   "label": "28:26"
+  },
+  {
+   "start": 1714.32,
+   "dur": 8.4,
+   "text": "with adhd but you cannot absolutely cannot conclude in any way",
+   "label": "28:34"
+  },
+  {
+   "start": 1722.72,
+   "dur": 8.48,
+   "text": "that it can be a potential treatment a potential alternative treatment or potential replacement for medication because you do not know",
+   "label": "28:42"
+  },
+  {
+   "start": 1731.2,
+   "dur": 7.839,
+   "text": "how the improvement in cognitive function compares to the improvement in cognitive function",
+   "label": "28:51"
+  },
+  {
+   "start": 1739.039,
+   "dur": 9.281,
+   "text": "sorry you don't know how the improvement in cognitive function given physical activity compares to improvements in cognitive function given medication",
+   "label": "28:59"
+  },
+  {
+   "start": 1748.32,
+   "dur": 8.079,
+   "text": "all right but look great respect to zara rice and jansen i think this paper is really good i did enjoy reading it and i",
+   "label": "29:08"
+  },
+  {
+   "start": 1756.399,
+   "dur": 7.201,
+   "text": "i do appreciate this extensive literature review and i think the study again for what it was set out to do which was to",
+   "label": "29:16"
+  },
+  {
+   "start": 1763.6,
+   "dur": 8.079,
+   "text": "understand the specific effects of physical activity on specific executive function domains i think the paper did a decent job of",
+   "label": "29:23"
+  },
+  {
+   "start": 1771.679,
+   "dur": 9.6,
+   "text": "that you know given all the constraints that they had so yeah i'll leave it at that so",
+   "label": "29:31"
+  },
+  {
+   "start": 1781.279,
+   "dur": 7.12,
+   "text": "all right i hope this was helpful um i i look forward to doing more of these um if you find a paper that's interesting please",
+   "label": "29:41"
+  },
+  {
+   "start": 1788.399,
+   "dur": 9.081,
+   "text": "uh please let me know leave a comment or you know use to go ahead and email me but yeah i'll see you guys next time take",
+   "label": "29:48"
+  },
+  {
+   "start": 1797.48,
+   "dur": null,
+   "text": "care",
+   "label": "29:57"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T06:05:44+00:00"
+}
