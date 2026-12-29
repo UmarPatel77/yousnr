@@ -1459,5 +1459,775 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T17:57:47+00:00"
+ "added": "2026-12-29T17:57:47+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T12:57:47",
+  "lines": {
+   "3": [
+    [
+     "little bit of an experimental style of work uh of talk. Um, I gave this talk at",
+     null
+    ],
+    [
+     "Siggraph.",
+     "SIGRAPH."
+    ],
+    [
+     "This is an edited version two weeks ago. Um, so if you've seen it",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "Dreams. It's a",
+     null
+    ],
+    [
+     "user-generated",
+     "userenerated"
+    ],
+    [
+     "content game. Everything you see in this trailer was",
+     null
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "made entirely on the PS4 using a DualShock controller, in some cases a",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "studio uh 50 people on two projects. So Dreams is currently about 20 people and um it's",
+     null
+    ],
+    [
+     "user-generated",
+     "userenerated"
+    ],
+    [
+     "content all the way",
+     null
+    ]
+   ],
+   "18": [
+    [
+     "two or three, uh, I",
+     null
+    ],
+    [
+     "have",
+     ""
+    ],
+    [
+     "sort of",
+     null
+    ],
+    [
+     "half time",
+     "halftime"
+    ],
+    [
+     "and then there's Anton uh, and Simon. So really those guys deserve a lot of the",
+     null
+    ]
+   ],
+   "21": [
+    [
+     "So if you've ever looked on",
+     null
+    ],
+    [
+     "Shadertoy",
+     "Shader Toy"
+    ],
+    [
+     "or the demo scene, distance fields are all the rage. And the idea is this is the foundation that turned out to be how",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "lovely uh and turns out to be very powerful. And originally we were going to do kind of",
+     null
+    ],
+    [
+     "ZBrush-type",
+     "Zbrush type"
+    ],
+    [
+     "stuff where you can push and pull and and smudge the surface but actually it turns out that",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "polygons and vertices and UV coordinates and all that",
+     null
+    ],
+    [
+     "bullshit",
+     ""
+    ],
+    [
+     "So um I think this guy is called Dad's head. He's",
+     null
+    ]
+   ],
+   "42": [
+    [
+     "So, we were experimenting with like deforming",
+     null
+    ],
+    [
+     "low-polygon",
+     "low polygon"
+    ],
+    [
+     "meshes. Maybe we can take these distance field pieces and deform them in simple ways. Um, or maybe",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "and there's maybe a few hundred in this scene uh is being recalculated every single frame from scratch. So the problem with that is",
+     null
+    ],
+    [
+     "",
+     "if"
+    ],
+    [
+     "as the number of edits grows",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "um they were inspired by I think it's Czech uh famous filmmaker and animator called Jansmire um and he basically does",
+     null
+    ],
+    [
+     "claymation",
+     "claimation"
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "55": [
+    [
+     "Um okay, so the idea is okay, you've got edits, you're going to evaluate them in a kind of",
+     null
+    ],
+    [
+     "voxel",
+     "voxal"
+    ],
+    [
+     "space, and we picked",
+     null
+    ],
+    [
+     "1,000",
+     "a thousand"
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "1,000",
+     "a,000"
+    ],
+    [
+     "by a,000. So hey, it's",
+     null
+    ]
+   ],
+   "59": [
+    [
+     "gave this talk at",
+     null
+    ],
+    [
+     "Siggraph",
+     "sigraph"
+    ],
+    [
+     "there are actually much more detailed slides online that still aren't as detailed as some people would like but it's kind of mystery and you can maybe find your own",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "uh was was tractable. And a little bit of tech here.",
+     null
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "I'm going to go super fast. Basically, there are different distances you can use. If you're a mathematician, you can use the L2",
+     null
+    ]
+   ],
+   "67": [
+    [
+     "But the problem is distances to a square is easy. Distance to a sphere is easy, but distance to a a circle",
+     null
+    ],
+    [
+     "ellipsoid thing is",
+     "ellypoid"
+    ]
+   ],
+   "86": [
+    [
+     "really keen that we could get kind of",
+     null
+    ],
+    [
+     "hard-edge",
+     "hard edge"
+    ],
+    [
+     "modeling without having to have a ridiculous polyc count. But it turns out that there are a bunch of",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "groups. And",
+     null
+    ],
+    [
+     "",
+     "it's"
+    ],
+    [
+     "every artist knows that that's a sucky experience. And it's like trying to automate that. And it's sucky for the PS4 as well. So even with high",
+     null
+    ]
+   ],
+   "90": [
+    [
+     "your lighting. So there's a paper don't don't worry academia to the rescue called",
+     null
+    ],
+    [
+     "Intersection-Free",
+     "intersection free"
+    ],
+    [
+     "contouring on an",
+     null
+    ],
+    [
+     "Octree",
+     "octry"
+    ],
+    [
+     "grid and this basically",
+     null
+    ]
+   ],
+   "120": [
+    [
+     "Interesting programmer art. Uh the idea is that you break it into 8 by 8",
+     null
+    ],
+    [
+     "by eight voxel",
+     "by8 voxal"
+    ],
+    [
+     "blocks just like uh gigaboxilles did but instead of directly tracing",
+     null
+    ],
+    [
+     "Eye",
+     "I"
+    ]
+   ],
+   "149": [
+    [
+     "you do hierarchical things in",
+     null
+    ],
+    [
+     "froxel",
+     ""
+    ],
+    [
+     "space. And fals are basically voxels in",
+     null
+    ],
+    [
+     "frustum",
+     "frostm"
+    ],
+    [
+     "space. It sounds like a movie. Um, you",
+     null
+    ]
+   ],
+   "152": [
+    [
+     "structure which is actually the foundation of Frostbite's new volumetric work also shown at",
+     null
+    ],
+    [
+     "Siggraph",
+     "Sigraph"
+    ],
+    [
+     "and I recommend reading it. uh where once you have a frox representation, so here's",
+     null
+    ]
+   ],
+   "168": [
+    [
+     "like the game. And I had this showdown with Kareem, right, where he's like, \"Alex, I",
+     null
+    ],
+    [
+     "want it",
+     "wanted"
+    ],
+    [
+     "to look like that.\" And I'm like, \"Yes, Kareem, we all interpret",
+     null
+    ]
+   ],
+   "182": [
+    [
+     "experimenting with doing those kind of retro quads with textures on and we found we got this beautiful",
+     null
+    ],
+    [
+     "painterly",
+     "painty"
+    ],
+    [
+     "look and",
+     null
+    ],
+    [
+     "Kareem",
+     "Karine"
+    ],
+    [
+     "was going that. Yes, that.",
+     null
+    ]
+   ],
+   "193": [
+    [
+     "you don't try and do good quality shadow maps. You just basically blast a bunch of little ones with hemispherical uh actually",
+     null
+    ],
+    [
+     "paraboloid",
+     "paraboid"
+    ],
+    [
+     "views which are visualized here and you get shadows and",
+     null
+    ]
+   ],
+   "200": [
+    [
+     "Then I",
+     null
+    ],
+    [
+     "voxelized",
+     "voxilize"
+    ],
+    [
+     "the scene because why not? And you can see the",
+     null
+    ],
+    [
+     "voxelization",
+     "voxilization"
+    ],
+    [
+     "over the thing. This was inspired by um the Q games. I always call it void star,",
+     null
+    ]
+   ]
+  },
+  "fixes": 33,
+  "checked_seconds": 552.8,
+  "usd": 0.0783,
+  "version": 3,
+  "flagged": [
+   [
+    "0:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:14",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:23",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:32",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:41",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:15",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:21",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:57",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "7:05",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:38",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "8:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:53",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:18",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:36",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "10:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:59",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "18:01",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "19:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:08",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "21:35",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:45",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
