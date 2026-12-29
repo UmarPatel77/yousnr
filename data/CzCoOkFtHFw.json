@@ -1,0 +1,946 @@
+{
+ "id": "CzCoOkFtHFw",
+ "title": "The PERFECT Mini Home Server",
+ "channel": "Hardware Haven",
+ "published": "20250719",
+ "description": "Go to https://www.piavpn.com/HardwareHaven to get 83% off from our sponsor Private Internet Access with 4 months free!\n\n► Want to support the channel and unlock some perks in the process? Become a RAID member on Patreon, YouTube, or Floatplane!\n🔓 Floatplane: https://www.floatplane.com/channel/hardwarehaven\n🔓 Patreon: https://www.patreon.com/hardwarehaven\n🔓 YouTube: https://www.youtube.com/@HardwareHaven/join\n \n3D Models:\n- Original FlexIO2 Ethernet Adapter: https://www.printables.com/model/924179-elitedesk-800-g6-flex-port-2-ethernet-bracket\n- My Adapter: https://www.thingiverse.com/thing:7095046\n\n► Checkout items I used (includes affiliate links from which I may receive compensation):\n🛍️ HP G6 Minis: https://ebay.us/xL33no\n🛍️ Flex IO v2 2.5Gb: https://ebay.us/FG9m2C\n🛍️ Flex IO v2 10Gb: https://ebay.us/oe4LPK\n🛍️ m.2 E Key to 2.5Gb: https://amzn.to/44NsNQd\n🛍️ m.2 to x6 SATA: https://amzn.to/3XXbCYT\n🛍️ m.2 E Key to SATA: https://amzn.to/3ZER4FE\n🛍️ m.2 E Key to M Key: https://amzn.to/3IygiiB\n\n🎥 Curious about my sponsorship policies or the equipment I use to make my videos? \nClick Here ►  https://github.com/hardwarehaven/youtube\n---------------------------------------------------\nMusic (in order):\nMusic (in order):\n\"Hardware Haven Theme\" -Me (https://youtu.be/FwD2mOYDPNA)\n\"CRENSHAW VIBES\" - GARRISON (https://soundcloud.com/garrison-brown)\n\"If You Want To\" - Me\n\"Sunshower\" - LATASHÁ(https://soundcloud.com/best-music-pro...)\n---------------------------------------------------\nTimestamps:\n0:00 Are these worth the money?\n0:48 Private Internet Access (Sponsor)\n1:58 Tiny/Mini/Micros\n2:51 HP ProDesk 600 G6 Mini\n3:42 ProDesk Specs\n5:05 The \"Mystery\" System\n6:49 ProDesk vs EliteDesk\n7:26 Some Benchmarks\n9:56 Flex IO\n12:34 M.2 E Key\n12:56 Adding a SATA Drive\n14:53 Janky Extra Fan\n15:15 Remote Management / KVM\n16:32 Ways to possibly save some money\n17:37 These are pretty awesome, but...",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Are these worth the money?"
+  },
+  {
+   "start": 48,
+   "title": "Chapter 2: Private Internet Access (Sponsor)"
+  },
+  {
+   "start": 118,
+   "title": "Chapter 3: Tiny/Mini/Micros"
+  },
+  {
+   "start": 178,
+   "title": "Chapter 4: HP ProDesk 600 G6 Mini"
+  },
+  {
+   "start": 229,
+   "title": "Chapter 5: ProDesk Specs"
+  },
+  {
+   "start": 308,
+   "title": "Chapter 6: The \"Mystery\" System"
+  },
+  {
+   "start": 413,
+   "title": "Chapter 7: ProDesk vs EliteDesk"
+  },
+  {
+   "start": 446,
+   "title": "Chapter 8: Some Benchmarks"
+  },
+  {
+   "start": 599,
+   "title": "Chapter 9: Flex IO"
+  },
+  {
+   "start": 755,
+   "title": "Chapter 10: M.2 E Key"
+  },
+  {
+   "start": 780,
+   "title": "Chapter 11: Adding a SATA Drive"
+  },
+  {
+   "start": 894,
+   "title": "Chapter 12: Janky Extra Fan"
+  },
+  {
+   "start": 922,
+   "title": "Chapter 13: Remote Management / KVM"
+  },
+  {
+   "start": 994,
+   "title": "Chapter 14: Ways to possibly save some money"
+  },
+  {
+   "start": 1057,
+   "title": "Chapter 15: These are pretty awesome, but..."
+  }
+ ],
+ "duration": 1115,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/CzCoOkFtHFw/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgi_pPTDBg==|48#27#100#10#10#0#default#rs$AOn4CLDNBvRVpnBXEviRsHq8quIOTByH2A|80#45#113#10#10#10000#M$M#rs$AOn4CLCiV7Gdc1TpKfXDG_N_Szhu7agrtA|160#90#113#5#5#10000#M$M#rs$AOn4CLBorvzn-_fRT_0UOx1kU7t_L3EzGg|320#180#113#3#3#10000#M$M#rs$AOn4CLB83G6vKePWGxx0ENN1jDY5zuYP4g",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 7.36,
+   "text": "Tiny mini micro systems like this are extremely popular on the used market, especially in the home lab space. This makes a lot of sense. They have solid",
+   "label": "0:00"
+  },
+  {
+   "start": 7.44,
+   "dur": 7.92,
+   "text": "performance, a small footprint, and you can often grab them for under $50. Well, at least certain models like this Gen 3 HP Elite desk. But if you start looking",
+   "label": "0:07"
+  },
+  {
+   "start": 15.36,
+   "dur": 8.079,
+   "text": "at something just a few generations newer, you're probably going to pay at least double. Is the performance or efficiency twice as good? Well, spoiler,",
+   "label": "0:15"
+  },
+  {
+   "start": 23.439,
+   "dur": 7.441,
+   "text": "no. But these somewhat newer HP Elite and Proesks have a lot of interesting and useful features, and this might just make them worth the extra money,",
+   "label": "0:23"
+  },
+  {
+   "start": 30.88,
+   "dur": 13.68,
+   "text": "especially if you like to get a bit hacky. Oh, and if you're lucky, you might be able to find a really good deal on whatever this is.",
+   "label": "0:30"
+  },
+  {
+   "start": 44.56,
+   "dur": 3.6,
+   "text": "[Music]",
+   "label": "0:44"
+  },
+  {
+   "start": 48.16,
+   "dur": 8.559,
+   "text": "Whether you're using one of these little PCs as a desktop, a home server, or something else entirely, chances are you'll eventually run into a situation where having a solid VPN service comes",
+   "label": "0:48"
+  },
+  {
+   "start": 56.719,
+   "dur": 4.16,
+   "text": "in handy. Fortunately, today's sponsor, Private Internet Access has you covered.",
+   "label": "0:56"
+  },
+  {
+   "start": 60.879,
+   "dur": 10.481,
+   "text": "Now, odds are if you're watching this, I don't need to explain to you what a VPN is. You might already be self-hosting your own. I run a few VPN servers myself, but I've also been using PIA now for over a year, and it's been great.",
+   "label": "1:00"
+  },
+  {
+   "start": 71.36,
+   "dur": 7.6,
+   "text": "I've had no issues. psychic fast speeds and I love having access to tons of servers all over the world. It's perfect for those occasional yet critical times",
+   "label": "1:11"
+  },
+  {
+   "start": 78.96,
+   "dur": 7.839,
+   "text": "where I need to access georestricted content or websites. I also really like that I can use it on as many devices as I want from my laptop to my phone or",
+   "label": "1:18"
+  },
+  {
+   "start": 86.799,
+   "dur": 8.481,
+   "text": "heck even my router. And if you've decided that this is finally the year of the Linux desktop, well, good news, it works on Linux, too. It can also be helpful for your home lab. I've been",
+   "label": "1:26"
+  },
+  {
+   "start": 95.28,
+   "dur": 7.44,
+   "text": "running PIA with a Docker container called Gluten to easily route other containers through their servers with no issues. There's also a ton of other helpful features like port forwarding,",
+   "label": "1:35"
+  },
+  {
+   "start": 102.72,
+   "dur": 8.88,
+   "text": "split tunneling, and more. And they follow a strict no logs policy that's been audited by third parties. So, if you're looking for a fast and reliable VPN service, make sure to check out PIA",
+   "label": "1:42"
+  },
+  {
+   "start": 111.6,
+   "dur": 6.479,
+   "text": "by using my link down in the description below. With that, you get 83% off plus 4 months for free.",
+   "label": "1:51"
+  },
+  {
+   "start": 118.079,
+   "dur": 5.441,
+   "text": "If you've watched my channel for any amount of time, you've probably seen one or two of these tiny mini micro systems.",
+   "label": "1:58"
+  },
+  {
+   "start": 123.52,
+   "dur": 6.879,
+   "text": "Also, I guess I've never really explained the tiny mini micro name, but that term comes from the names of OEM office systems that come in well this",
+   "label": "2:03"
+  },
+  {
+   "start": 130.399,
+   "dur": 5.521,
+   "text": "form factor. For Lenovo, it's tiny. For HP, it's mini. And for Dell, it's micro.",
+   "label": "2:10"
+  },
+  {
+   "start": 135.92,
+   "dur": 5.92,
+   "text": "If you scroll on r/homelab for more than like 5 seconds, you'll come across these being put to use, and for good reason.",
+   "label": "2:15"
+  },
+  {
+   "start": 141.84,
+   "dur": 8.399,
+   "text": "As the name suggests, they're small and they're typically very efficient. And since they were designed for businesses and enterprises, they often come with some helpful features such as options",
+   "label": "2:21"
+  },
+  {
+   "start": 150.239,
+   "dur": 3.921,
+   "text": "for remote management. You can also find great deals on these on sites like eBay.",
+   "label": "2:30"
+  },
+  {
+   "start": 154.16,
+   "dur": 8.64,
+   "text": "For example, this HP Elite Desk G3 Mini with a sixth gen i5 can probably be found right now for under $50. I've used this thing a ton on the channel because",
+   "label": "2:34"
+  },
+  {
+   "start": 162.8,
+   "dur": 7.04,
+   "text": "it still works great for tons of applications. But this is pretty much the most modern tiny mini micros system I've ever used, so I decided it was time",
+   "label": "2:42"
+  },
+  {
+   "start": 169.84,
+   "dur": 8.399,
+   "text": "to try something else out. So, I picked up this HP Prodesk 600G6 Mini. Now, if you just go look at the buy it now prices, you might find listings for",
+   "label": "2:49"
+  },
+  {
+   "start": 178.239,
+   "dur": 9.041,
+   "text": "these well over $200. But if you're patient, you can probably win one in an auction like I did for around $150 plus $15 shipping. Unfortunately, I didn't",
+   "label": "2:58"
+  },
+  {
+   "start": 187.28,
+   "dur": 7.76,
+   "text": "realize it didn't come with an AC adapter, so I also had to buy one of those as well. The unit was in pretty good shape when I got it, aside from just some typical dust buildup.",
+   "label": "3:07"
+  },
+  {
+   "start": 195.04,
+   "dur": 7.36,
+   "text": "Fortunately, one of the other great things about these systems is that rather than having to remove a ton of screws or anything, you can simply loosen a single screw on the back to",
+   "label": "3:15"
+  },
+  {
+   "start": 202.4,
+   "dur": 7.28,
+   "text": "open up the case. This gets you access to just about everything. And then to get to the RAM, you can just lift up the fan. You can also loosen three screws to",
+   "label": "3:22"
+  },
+  {
+   "start": 209.68,
+   "dur": 4.08,
+   "text": "take off the CPU heat sink. And oh my goodness, that's a lot of thermal paste.",
+   "label": "3:29"
+  },
+  {
+   "start": 213.76,
+   "dur": 7.119,
+   "text": "One second. Okay, that's better. With the case opened up, it was really easy to dust everything out so that we could get a good look at what all this little",
+   "label": "3:33"
+  },
+  {
+   "start": 220.879,
+   "dur": 8.72,
+   "text": "proesk has to offer. The CPU in this unit is the Intel i5 10500T, a hyperthreaded 6core from Intel's Comet League lineup. It has a base frequency",
+   "label": "3:40"
+  },
+  {
+   "start": 229.599,
+   "dur": 9.041,
+   "text": "of just 2.3 GHz, but can turbo up to 3.8 GHz. It features Intel's UHD graphics 630 and can support up to 128 GB of DDR4",
+   "label": "3:49"
+  },
+  {
+   "start": 238.64,
+   "dur": 7.44,
+   "text": "2666 soda memory, although my system just came with 16 GB. The inside includes two NVME M.2 sockets that both",
+   "label": "3:58"
+  },
+  {
+   "start": 246.08,
+   "dur": 8.799,
+   "text": "support PCIe Gen 3x4. There's also an M.2 E key socket for the included Wi-Fi card that supports one lane of PCIe Gen 3. Now, there are a few more useful",
+   "label": "4:06"
+  },
+  {
+   "start": 254.879,
+   "dur": 7.361,
+   "text": "features on the inside, but we'll come back to those here in just a minute. On the front, you get some pretty standard IO with two 10 Gbit per second USB ports",
+   "label": "4:14"
+  },
+  {
+   "start": 262.24,
+   "dur": 7.28,
+   "text": "with one being type-C and the other being type A. And then you get another type A 5 GB per second port. There's also a combo audio jack and the power",
+   "label": "4:22"
+  },
+  {
+   "start": 269.52,
+   "dur": 7.52,
+   "text": "button. On the back, you get two display port 1.4 outputs, a handful of 5 and 10 Gbit per second USB type A ports, a",
+   "label": "4:29"
+  },
+  {
+   "start": 277.04,
+   "dur": 7.28,
+   "text": "gigabit Ethernet jack, and the DC barrel plug for the 19volt power supply. Now, there's also this USBC port here, but this actually comes from what's called",
+   "label": "4:37"
+  },
+  {
+   "start": 284.32,
+   "dur": 7.84,
+   "text": "the Flex IO port. Well, this is the first Flex IO port, which can be swapped out for a variety of modules from HDMI adapters to Thunderbolt to even network",
+   "label": "4:44"
+  },
+  {
+   "start": 292.16,
+   "dur": 7.92,
+   "text": "interfaces. There's also this blank panel here for the Flex Port 2, which is just for USB 2 or serial. However, on some of the Elite Desk models, not the",
+   "label": "4:52"
+  },
+  {
+   "start": 300.08,
+   "dur": 8.48,
+   "text": "Proesk models, this is actually where a dedicated GPU could go. Now, we'll definitely be coming back to these Flex Ports here in a moment, but first, what's that mystery system I mentioned",
+   "label": "5:00"
+  },
+  {
+   "start": 308.56,
+   "dur": 7.84,
+   "text": "in the intro? Well, this is actually an HP Engage Flex Mini, which is part of HP's Engage lineup. These systems are primarily designed for point of sale use",
+   "label": "5:08"
+  },
+  {
+   "start": 316.4,
+   "dur": 7.359,
+   "text": "in retail and hospitality sectors, which means this little Flex Mini is completely different from the Proesk. Sure, they share the same form factor.",
+   "label": "5:16"
+  },
+  {
+   "start": 323.759,
+   "dur": 8.081,
+   "text": "They have the same IO. They look nearly identical, but okay. Yeah, from what I can tell, this engage flex Mini is basically the exact same thing as the",
+   "label": "5:23"
+  },
+  {
+   "start": 331.84,
+   "dur": 8.56,
+   "text": "Proesk, aside from just a few small details. First, there isn't a product name on the front of the case. Also, the engage system doesn't include a Wi-Fi adapter. And the motherboard is a",
+   "label": "5:31"
+  },
+  {
+   "start": 340.4,
+   "dur": 8.72,
+   "text": "slightly different revision, although really the only difference I could find is that the VRMs were soldered into slightly different places, but the number of the VRM was the same on both.",
+   "label": "5:40"
+  },
+  {
+   "start": 349.12,
+   "dur": 8.4,
+   "text": "Oh yeah, and the CMOS battery looks a little bit different, but that's because somebody didn't know how to get the battery out properly and broke it. So, I had to super glue on a little 3D printed",
+   "label": "5:49"
+  },
+  {
+   "start": 357.52,
+   "dur": 8.959,
+   "text": "part to fix it. So, yeah, these two systems are pretty much the same except the Engage came with 8 GB of RAM and an i3 10100T. This CPU is similar to the",
+   "label": "5:57"
+  },
+  {
+   "start": 366.479,
+   "dur": 7.761,
+   "text": "10500T, but only has four cores and eight threads, a higher base frequency, and half the cache. Now, I would love to say that these lesserk known point of",
+   "label": "6:06"
+  },
+  {
+   "start": 374.24,
+   "dur": 8.72,
+   "text": "sale systems can be bought for quite a bit cheaper, but that doesn't necessarily seem to be the case. In fact, it seems to commonly be the opposite. That being said, I did buy my",
+   "label": "6:14"
+  },
+  {
+   "start": 382.96,
+   "dur": 7.92,
+   "text": "Engage Flex Mini for just $160 plus free shipping. Now, that's not that much cheaper than the Proesk, which also has better specs, but I did win the Proesk",
+   "label": "6:22"
+  },
+  {
+   "start": 390.88,
+   "dur": 7.68,
+   "text": "in an auction. Whereas, with this system, I just bought it using a buy it now listing. There aren't a ton of these point of sale systems on the market, but it's still possible that you might be",
+   "label": "6:30"
+  },
+  {
+   "start": 398.56,
+   "dur": 7.359,
+   "text": "able to come across one and find a good deal in the future and pretty much get a ProDesk. It's no silver bullet for getting a good price, but it is one more",
+   "label": "6:38"
+  },
+  {
+   "start": 405.919,
+   "dur": 7.521,
+   "text": "option to be aware of when you're out there searching for good deals. Now, there's also the option of getting an Elite Desk, which I've mentioned a few times now. From what I can tell, as long",
+   "label": "6:45"
+  },
+  {
+   "start": 413.44,
+   "dur": 8.8,
+   "text": "as you don't go for one of the GPU equipped models, these are very similar to the Proesk in terms of core features, but they might come equipped with higherend CPUs and therefore more power",
+   "label": "6:53"
+  },
+  {
+   "start": 422.24,
+   "dur": 7.12,
+   "text": "phases and I think even a mesh lid to help with thermals. There also might be a few more helpful enterprise features that only work with the Elite Desks, but",
+   "label": "7:02"
+  },
+  {
+   "start": 429.36,
+   "dur": 7.52,
+   "text": "sadly I can't say for sure. I did buy one, but it's taking a long time to ship. So, at least at the time of filming this, I was only able to test",
+   "label": "7:09"
+  },
+  {
+   "start": 436.88,
+   "dur": 6.33,
+   "text": "these two systems here. If the Elite Dust does get here before I finish editing, I'll make sure to note anything important.",
+   "label": "7:16"
+  },
+  {
+   "start": 443.21,
+   "dur": 3.03,
+   "text": "[Music]",
+   "label": "7:23"
+  },
+  {
+   "start": 446.24,
+   "dur": 6.72,
+   "text": "As I hinted at in the intro, the performance on these isn't mind-blowing or anything, so I'll just go through a few benchmarks really quick. I tested",
+   "label": "7:26"
+  },
+  {
+   "start": 452.96,
+   "dur": 9.04,
+   "text": "both HP G6 systems and also grabbed some results from other systems for comparison. First, that Elite Desk 800 G3 Mini with an i56500T",
+   "label": "7:32"
+  },
+  {
+   "start": 462.0,
+   "dur": 8.319,
+   "text": "and then also this Camui Mini PC with an Intel N100. In Cinebench R23, the Prodesk with its 12core i5 was clearly the best when it comes to the",
+   "label": "7:42"
+  },
+  {
+   "start": 470.319,
+   "dur": 8.401,
+   "text": "multi-threaded benchmark, but when it comes to single threaded performance, the improvement from the older HP Elite desk isn't insane. This pattern is pretty similar here with Geekbench 6 as",
+   "label": "7:50"
+  },
+  {
+   "start": 478.72,
+   "dur": 7.199,
+   "text": "well. Also, sorry that I don't have the N100 numbers for this one. Moving on to system power draw when just sitting idle in Windows, the newer HP systems",
+   "label": "7:58"
+  },
+  {
+   "start": 485.919,
+   "dur": 6.96,
+   "text": "performed the best. Granted, all four systems were within just a few watts of each other. I also tested idle power draw in Proxmox after running power top",
+   "label": "8:05"
+  },
+  {
+   "start": 492.879,
+   "dur": 8.401,
+   "text": "autotune and the autoaspm script and with no display connected here. The older Elite desk actually performed just a hair better.",
+   "label": "8:12"
+  },
+  {
+   "start": 501.28,
+   "dur": 8.56,
+   "text": "When running the multi-threaded Cinebench render, most of the systems had a fairly consistent total power draw, but while the Proesk eventually sat at around 51 W, it initially jumped",
+   "label": "8:21"
+  },
+  {
+   "start": 509.84,
+   "dur": 9.28,
+   "text": "up to 72 watts while the CPU boosted to a higher clock frequency. When looking at just the sustained power draw, the Engage and Proesk systems drew quite a bit more power than the other two.",
+   "label": "8:29"
+  },
+  {
+   "start": 519.12,
+   "dur": 8.159,
+   "text": "However, they both performed better as well. If you divide the Cinebench score by the total wattage, you can sort of get a points per watt metric where the",
+   "label": "8:39"
+  },
+  {
+   "start": 527.279,
+   "dur": 8.081,
+   "text": "higher the number, the more efficient the system is. And here, while the N100 system takes the lead, but we can also see that the older Elite Desk falls quite a bit behind in terms of",
+   "label": "8:47"
+  },
+  {
+   "start": 535.36,
+   "dur": 8.24,
+   "text": "efficiency. Now, I was a bit curious why the 10100T didn't have a similar turbo boost behavior to the 10500T, and I wasn't quite sure if that was due to the",
+   "label": "8:55"
+  },
+  {
+   "start": 543.6,
+   "dur": 8.16,
+   "text": "CPU or the system it was in. To try and figure it out, I dropped the 10500T into the Engage Flex Mini and reran Cinebench. Now, it turns out that it was",
+   "label": "9:03"
+  },
+  {
+   "start": 551.76,
+   "dur": 8.72,
+   "text": "mostly just the behavior of the CPU as the clock speeds of the 10500T jumped up as you would expect here, but interestingly, the clock speeds didn't boost quite as high and therefore the",
+   "label": "9:11"
+  },
+  {
+   "start": 560.48,
+   "dur": 7.2,
+   "text": "system didn't draw as much power and performed a bit worse. I double checked that there weren't any settings to tweak some sort of power profile in the BIOS.",
+   "label": "9:20"
+  },
+  {
+   "start": 567.68,
+   "dur": 8.719,
+   "text": "So, I guess one actual difference between the Engage system and the Proesk is that the Engage seems to run with a slightly lower power profile or something along those lines. Now, that's",
+   "label": "9:27"
+  },
+  {
+   "start": 576.399,
+   "dur": 7.841,
+   "text": "really it for all of my benchmarks and such. If you're really curious to learn more, I highly recommend checking out the Serve the Home website. They have a ton of in-depth reviews and benchmarks",
+   "label": "9:36"
+  },
+  {
+   "start": 584.24,
+   "dur": 7.12,
+   "text": "so you can really see how a variety of these tiny mini microsystems perform. I think for the most part, these systems can all handle typical home server or",
+   "label": "9:44"
+  },
+  {
+   "start": 591.36,
+   "dur": 7.68,
+   "text": "desktop workloads just fine. So, to me, what really sets these newer systems apart is the I/IO. The Elite Desk G3 Mini and many other systems from this",
+   "label": "9:51"
+  },
+  {
+   "start": 599.04,
+   "dur": 8.56,
+   "text": "generation typically have one NVME socket, a SATA port for a 2 and 12 in hard drive, and then an M.2E key slot for Wi-Fi. With the newer G6 systems,",
+   "label": "9:59"
+  },
+  {
+   "start": 607.6,
+   "dur": 7.52,
+   "text": "you get two NVME sockets as well as the Flex IO port. Now, the older HP minis also had a flex port, but that generation didn't have a ton of great",
+   "label": "10:07"
+  },
+  {
+   "start": 615.12,
+   "dur": 11.04,
+   "text": "options for it. When it comes to tinkering or self-hosting, really the best use for it was just to remove it entirely. Then you could use that space for a cool 3D printer bracket like this one for an M.2 two to Ethernet adapter.",
+   "label": "10:15"
+  },
+  {
+   "start": 626.16,
+   "dur": 10.32,
+   "text": "The G6 models, however, use the Flex IO V2 cards, which offer a lot more options. Now, most systems come with something boring like HDMI or display port, but there are much better options.",
+   "label": "10:26"
+  },
+  {
+   "start": 636.48,
+   "dur": 7.359,
+   "text": "First, there's this USBC power delivery adapter that came with my Proesk. This not only adds another USBC port, but can actually be used to power the system",
+   "label": "10:36"
+  },
+  {
+   "start": 643.839,
+   "dur": 8.321,
+   "text": "using USB power delivery, which is pretty neat. The best options, in my opinion, though, are either the 2 and 1/2 gig or 10 gig network cards. The",
+   "label": "10:43"
+  },
+  {
+   "start": 652.16,
+   "dur": 8.88,
+   "text": "Tink adapter is pretty tough to find and it's also pretty expensive. Granted, not really that expensive when compared to other M.2 adapters, but the 2 and 1/2",
+   "label": "10:52"
+  },
+  {
+   "start": 661.04,
+   "dur": 8.16,
+   "text": "gig adapter can be found much easier for around $30 on eBay. It's really easy to swap these cards out. You just remove a few screws, pop out the old card, and",
+   "label": "11:01"
+  },
+  {
+   "start": 669.2,
+   "dur": 7.36,
+   "text": "then pop the new one into place. After booting into Proxmox, I had a second network interface. Oh, and I should also mention that this card uses the Intel",
+   "label": "11:09"
+  },
+  {
+   "start": 676.56,
+   "dur": 8.8,
+   "text": "i225V controller rather than a realtech controller. So, you should have a much better time if you plan to build a PFSense or OpenSense router. There's also that second Flex adapter, which as",
+   "label": "11:16"
+  },
+  {
+   "start": 685.36,
+   "dur": 7.52,
+   "text": "I mentioned is really only for serial or USB 2 adapters, but it's also a handy removable panel, perfect for mounting",
+   "label": "11:25"
+  },
+  {
+   "start": 692.88,
+   "dur": 8.959,
+   "text": "something like another 2 and 1/2 GB nick. Since I still had that E key socket available, I picked up this E key to Intel i26V 2 and a half GB adapter. I",
+   "label": "11:32"
+  },
+  {
+   "start": 701.839,
+   "dur": 8.721,
+   "text": "found this great model online from John Douglas, but it wouldn't quite fit my adapter. So, I used it as a starting point to make my own and ended up with this. It printed out in just a few",
+   "label": "11:41"
+  },
+  {
+   "start": 710.56,
+   "dur": 8.0,
+   "text": "minutes and was super easy to screw in place. Because of how tall the adapter was, there was a bit of a clearance issue, so I had to trim away this little clip from the inside of the lid. And",
+   "label": "11:50"
+  },
+  {
+   "start": 718.56,
+   "dur": 8.88,
+   "text": "then I also used some captain tape just to make sure and avoid any shorts. It probably would have been just fine without it, but I've been a lot more cautious ever since, well, ever since",
+   "label": "11:58"
+  },
+  {
+   "start": 727.44,
+   "dur": 5.68,
+   "text": "the incident that a spark flies off to the side. A spark flies off to the side.",
+   "label": "12:07"
+  },
+  {
+   "start": 733.12,
+   "dur": 7.12,
+   "text": "If you're not sure what I'm talking about because you don't watch every single one of my videos, I was working on a project for this little uh custom Nazbox thing up here where I used an",
+   "label": "12:13"
+  },
+  {
+   "start": 740.24,
+   "dur": 7.76,
+   "text": "Intel Nuck, but I accidentally shorted it out with a loose wire and I had to buy a whole replacement and it really sucked. So, yeah. Anyway, with the",
+   "label": "12:20"
+  },
+  {
+   "start": 748.0,
+   "dur": 7.839,
+   "text": "system booted back up, sure enough, I now had dual 2 and 1 half GB nicks. And it looks so cool. Now, if you only needed the one two and a half GB port",
+   "label": "12:28"
+  },
+  {
+   "start": 755.839,
+   "dur": 8.8,
+   "text": "and you didn't need Wi-Fi, you could also use this e key port for something else. I wouldn't recommend what I did here, though. Uh I was hoping to see if I could get this old ESA enclosure",
+   "label": "12:35"
+  },
+  {
+   "start": 764.639,
+   "dur": 7.281,
+   "text": "working by using this M.2 to SATA adapter and then a SATA to ESA adapter and then and then plug that into the enclosure. And I actually dropped in",
+   "label": "12:44"
+  },
+  {
+   "start": 771.92,
+   "dur": 8.159,
+   "text": "four hard drives and to my surprise, they all showed up. However, when I actually tried to do anything, well, it got really buggy and Proxmons crashed",
+   "label": "12:51"
+  },
+  {
+   "start": 780.079,
+   "dur": 8.721,
+   "text": "and yeah, it wasn't a good time. I probably just don't have a good grasp on how this enclosure works or really even how the SATA protocol works. Also, this corrosion probably wasn't doing me any",
+   "label": "13:00"
+  },
+  {
+   "start": 788.8,
+   "dur": 6.4,
+   "text": "favors. So, how about moving on to a more reasonable idea like using this E key to M key adapter for an NVME SSD?",
+   "label": "13:08"
+  },
+  {
+   "start": 795.2,
+   "dur": 8.24,
+   "text": "This specific adapter is great here because it reverses the orientation of the SSD so that it can actually fit in the case. Using a 2280 length NVME SSD",
+   "label": "13:15"
+  },
+  {
+   "start": 803.44,
+   "dur": 7.92,
+   "text": "was still going to be a bit too big though, so I just snapped off this bit here and used a 2230 SSD instead. Since the adapter was barely brushing up",
+   "label": "13:23"
+  },
+  {
+   "start": 811.36,
+   "dur": 7.279,
+   "text": "against one of the other SSDs, I used some more captain tape here for safety, but in the end, everything fit just fine. Now, sure, this SSD would be",
+   "label": "13:31"
+  },
+  {
+   "start": 818.639,
+   "dur": 8.801,
+   "text": "limited to just one lane of PCIe Gen 3, but that's still kind of close to a gigabyte per second in terms of bandwidth and would probably work just fine for a boot SSD, leaving you with",
+   "label": "13:38"
+  },
+  {
+   "start": 827.44,
+   "dur": 8.8,
+   "text": "two NVME sockets for mirrored storage, VMs, or whatever. Or you could take advantage of those extra PCIe lanes for other cool adapters. And if this still",
+   "label": "13:47"
+  },
+  {
+   "start": 836.24,
+   "dur": 8.399,
+   "text": "isn't enough storage for you, well, if you look closely, you can see that there's a tiny little connector labeled hard drive, and it actually looks nearly identical to the SATA connector on the",
+   "label": "13:56"
+  },
+  {
+   "start": 844.639,
+   "dur": 8.401,
+   "text": "older Elite Desk G3. Now, I just assumed that these G6 systems didn't have an option for a hard drive since they came with an extra NVME slot, but as it turns",
+   "label": "14:04"
+  },
+  {
+   "start": 853.04,
+   "dur": 8.56,
+   "text": "out, you could originally configure these to also come with a 2 and 12 in hard drive. Obviously, neither of my systems included the cage or the adapter, but I did still have my 2 and",
+   "label": "14:13"
+  },
+  {
+   "start": 861.6,
+   "dur": 10.08,
+   "text": "1/2 in adapter from the older Elite Desk. Now, I probably should have been safe and checked online beforehand, but I just sent it and hooked up the G3's adapter, and well, it actually worked.",
+   "label": "14:21"
+  },
+  {
+   "start": 871.68,
+   "dur": 7.2,
+   "text": "Unfortunately, if you didn't already have this adapter, it looks like the cable and drive cage assembly for the G6 models will cost you a fair bit on eBay.",
+   "label": "14:31"
+  },
+  {
+   "start": 878.88,
+   "dur": 7.519,
+   "text": "But you might be able to find a better deal if you just buy the SATA adapter for one of the earlier models. In that case though, you would have to get a bit creative when it comes to mounting",
+   "label": "14:38"
+  },
+  {
+   "start": 886.399,
+   "dur": 7.601,
+   "text": "solutions. But hey, technically you could fit three NVME SSDs and a 2 and 12 in hard drive all in this tiny little enclosure. Oh yeah, I also noticed this",
+   "label": "14:46"
+  },
+  {
+   "start": 894.0,
+   "dur": 8.639,
+   "text": "little second fan header that I think would have been used for a dedicated GPU if needed. And I'll spare you the details of how I came up with this janky solution here. But yeah, technically you",
+   "label": "14:54"
+  },
+  {
+   "start": 902.639,
+   "dur": 8.32,
+   "text": "can add a PWM fan if you wire it up, right? Unfortunately though, there's no software control, so it's probably not all that useful, and realistically, it's",
+   "label": "15:02"
+  },
+  {
+   "start": 910.959,
+   "dur": 3.521,
+   "text": "probably going to be easier to figure out using USB power or something.",
+   "label": "15:10"
+  },
+  {
+   "start": 914.48,
+   "dur": 7.68,
+   "text": "Something that actually is useful, though, is remote management. Since these systems were designed for professional work environments, they include Intel's AMT platform. This means",
+   "label": "15:14"
+  },
+  {
+   "start": 922.16,
+   "dur": 7.919,
+   "text": "you should be able to control some of the functions remotely, even if the system is powered down. After setting up a password and configuring the network settings in the BIOS, I was able to use",
+   "label": "15:22"
+  },
+  {
+   "start": 930.079,
+   "dur": 7.841,
+   "text": "some software called Mesh Commander to connect to and manage the Proesk. With this, you can remotely power on and off the system, get access to serial over",
+   "label": "15:30"
+  },
+  {
+   "start": 937.92,
+   "dur": 8.719,
+   "text": "LAN, and more. But unfortunately, the ProEsk doesn't support KVM functionality. This is where you'd be able to have a video output and use a virtual mouse and keyboard. And I think",
+   "label": "15:37"
+  },
+  {
+   "start": 946.639,
+   "dur": 8.161,
+   "text": "this is actually one of those features that separates the Elite Desk from the Proesk. Okay, so the Elite Desk actually came in while I was editing this video, and I can confirm that the KVM",
+   "label": "15:46"
+  },
+  {
+   "start": 954.8,
+   "dur": 7.2,
+   "text": "functionality does work. Now, like I said, this does support serial overland, but I've actually never been able to get that working. It's always just been a",
+   "label": "15:54"
+  },
+  {
+   "start": 962.0,
+   "dur": 7.839,
+   "text": "blank screen for me, but I decided today was the day I would try and figure it out. I pretty quickly learned that as long as you don't have a display connected to the system, it works in the",
+   "label": "16:02"
+  },
+  {
+   "start": 969.839,
+   "dur": 8.161,
+   "text": "BIOS menu just fine. But once you boot into the operating system, well, I once again just had nothing. After a bit of Googling and tinkering, I figured out",
+   "label": "16:09"
+  },
+  {
+   "start": 978.0,
+   "dur": 8.24,
+   "text": "that I could check DM message and Proxmox to see which serial device was active and then I could make some changes to the grub config and enable this service to finally get a console",
+   "label": "16:18"
+  },
+  {
+   "start": 986.24,
+   "dur": 8.719,
+   "text": "working properly. It's not perfect. It's a bit sluggish, but it's much cheaper than buying a KVM. So, all in all, I think these HP G6 minis are pretty",
+   "label": "16:26"
+  },
+  {
+   "start": 994.959,
+   "dur": 7.44,
+   "text": "awesome, and there's a lot you can do with them. However, well, they're still a bit expensive when compared to the older models. Now, if you want to save some money and you don't care about",
+   "label": "16:34"
+  },
+  {
+   "start": 1002.399,
+   "dur": 7.281,
+   "text": "aesthetics, you might be able to buy a beat up one like I did with my Elite Desk, but if you're looking for really good deals, you might be tempted by some",
+   "label": "16:42"
+  },
+  {
+   "start": 1009.68,
+   "dur": 7.599,
+   "text": "BIOS locked systems. Now, you might actually remember that this Elite Desk G3 was also a BIOS locked system, but I managed to pretty easily clear that by",
+   "label": "16:49"
+  },
+  {
+   "start": 1017.279,
+   "dur": 7.04,
+   "text": "just simply shorting a jumper. The G6 systems sadly don't have that jumper, but I was curious if there might be a way to clear a BIOS lock without having",
+   "label": "16:57"
+  },
+  {
+   "start": 1024.319,
+   "dur": 10.321,
+   "text": "to get into desoldering chips and modifying binaries and such. I ended up stumbling across an awesome blog post from Reese Goodwin where he outlined a process for resetting the password.",
+   "label": "17:04"
+  },
+  {
+   "start": 1034.64,
+   "dur": 7.36,
+   "text": "Essentially, on one of the two flash chips, you just short pin two to ground and attempt to start the system. Then you just pretend that these scary red",
+   "label": "17:14"
+  },
+  {
+   "start": 1042.0,
+   "dur": 7.2,
+   "text": "lights aren't there and then power cycle the system again. And magically for me, it just worked. Now, I want to be clear.",
+   "label": "17:22"
+  },
+  {
+   "start": 1049.2,
+   "dur": 7.92,
+   "text": "If you want to go out and buy a BIOS lock system and try this, do it at your own risk. Don't blame me if anything goes wrong. I just thought I'd share that bit of information I found in case",
+   "label": "17:29"
+  },
+  {
+   "start": 1057.12,
+   "dur": 8.32,
+   "text": "it's helpful. I think these little machines are pretty awesome, especially if you're like me and you want to leverage all of the slots and flex IO and such. If so, I think they're",
+   "label": "17:37"
+  },
+  {
+   "start": 1065.44,
+   "dur": 7.359,
+   "text": "probably worth the money. However, if you just want some simple little systems to run some services on or build a cluster with or just mess around with,",
+   "label": "17:45"
+  },
+  {
+   "start": 1072.799,
+   "dur": 7.201,
+   "text": "it's really hard to beat some of the older inexpensive tiny mini model tiny mini model micros out there. It's really hard to beat some of the older",
+   "label": "17:52"
+  },
+  {
+   "start": 1080.0,
+   "dur": 7.84,
+   "text": "inexpensive tiny mini micro models out there. Hopefully you enjoyed taking a look at these systems. I certainly did. If so, maybe give the video a like.",
+   "label": "18:00"
+  },
+  {
+   "start": 1087.84,
+   "dur": 8.56,
+   "text": "Maybe consider subscribing or even becoming a Raid member for as little as a dollar a month. With that, you get early access to all of my videos without any ads. I think it's a good deal.",
+   "label": "18:07"
+  },
+  {
+   "start": 1096.4,
+   "dur": 1.04,
+   "text": "That's about it for this one, though.",
+   "label": "18:16"
+  },
+  {
+   "start": 1097.44,
+   "dur": 6.01,
+   "text": "So, as always, thank you guys so much for watching. Stay curious, and I really can't wait to see you in the next one.",
+   "label": "18:17"
+  },
+  {
+   "start": 1103.45,
+   "dur": 10.9,
+   "text": "[Music]",
+   "label": "18:23"
+  },
+  {
+   "start": 1114.35,
+   "dur": null,
+   "text": "[Music]",
+   "label": "18:34"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T12:09:42+00:00"
+}
