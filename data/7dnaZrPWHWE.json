@@ -1071,5 +1071,529 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T12:37:39+00:00"
+ "added": "2026-12-29T12:37:39+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T07:37:40",
+  "lines": {
+   "0": [
+    [
+     "If I told you that I built a server with an AMD",
+     null
+    ],
+    [
+     "EPYC",
+     "Epic"
+    ],
+    [
+     "[music] CPU, over",
+     null
+    ],
+    [
+     "",
+     "a"
+    ],
+    [
+     "100 gigs of registered ECC memory, and remote management features, you might think of",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "from today's sponsor,",
+     null
+    ],
+    [
+     "Fanttik.",
+     "Fantic."
+    ],
+    [
+     "I love to travel, even for boring stuff. I just enjoy the process of traveling, and I",
+     null
+    ]
+   ],
+   "14": [
+    [
+     "your water and get up to 500 [music] cups. It's also easy to recharge thanks to the 30watt USBC fast charging. Now, if",
+     null
+    ],
+    [
+     "coffee's",
+     "coffee is"
+    ],
+    [
+     "not really your thing, but",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "the description and to select the Amazon coupons. You can use my code",
+     null
+    ],
+    [
+     "HardwareC11",
+     "hardware C11"
+    ],
+    [
+     "for a total of 38% off the Caffeine",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "motherboards, but conveniently they still are in the miniITX form factor, which is handy. As the name might suggest, this does come with an AMD",
+     null
+    ],
+    [
+     "EPYC",
+     "Epic"
+    ]
+   ],
+   "27": [
+    [
+     "3151 CPU. This is a 4 core 8thread embedded chip. And",
+     null
+    ],
+    [
+     "while,",
+     "well,"
+    ],
+    [
+     "it's not very fast with a base clock of 2.7 GHz and boost clocks all the way up to 2.9 GHz.",
+     null
+    ]
+   ],
+   "31": [
+    [
+     "doesn't come with little tiny",
+     null
+    ],
+    [
+     "SODIMM",
+     "sodium"
+    ],
+    [
+     "sockets. It comes with four full-size DDR4 sockets. So, I think you could load",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "PSON signal and",
+     null
+    ],
+    [
+     "5-volt",
+     "5V"
+    ],
+    [
+     "standby. So trying to get this powered is a little bit wonky.",
+     null
+    ]
+   ],
+   "49": [
+    [
+     "down. I didn't want to wait another like 3 weeks for another one to show up. So, I decided to just make my own. Now, I already had a",
+     null
+    ],
+    [
+     "De-pinning",
+     "D-pinning"
+    ],
+    [
+     "tool and crimps",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "the CMOS,",
+     null
+    ],
+    [
+     "reseating",
+     "resetting"
+    ],
+    [
+     "the memory, but I couldn't get anything to show up on screen. Now, I was able to actually access the BMC over the network, but",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "Sometimes it was taking upwards of like four [snorts] to 5 minutes for this system to restart. I know servers",
+     null
+    ],
+    [
+     "oftentimes",
+     "oftent times"
+    ],
+    [
+     "have much longer boot sequences,",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "mostly [music] by running this",
+     null
+    ],
+    [
+     "Auto ASPM",
+     "autopm"
+    ],
+    [
+     "script. If you're unfamiliar, this",
+     null
+    ],
+    [
+     "Auto ASPM",
+     "autopm"
+    ],
+    [
+     "script is from",
+     null
+    ],
+    [
+     "Wolfgang's",
+     "Wolf Gang's"
+    ],
+    [
+     "channel. It's great. I'll make sure to",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "any sort of hardware acceleration for video. Uh this would come in handy if you wanted [music] to run",
+     null
+    ],
+    [
+     "Frigate",
+     "Frigot"
+    ],
+    [
+     "for running your own NVR or something like",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "be a very compact,",
+     null
+    ],
+    [
+     "low-powered",
+     "lowowered"
+    ],
+    [
+     "system that you could also have tons of ECC memory in as well as lots of options for uh, IO",
+     null
+    ]
+   ],
+   "123": [
+    [
+     "in the",
+     null
+    ],
+    [
+     "UEFI",
+     "UFI"
+    ],
+    [
+     "menu and then powered it on to find that everything was showing up.",
+     null
+    ]
+   ],
+   "141": [
+    [
+     "From 12 volts.",
+     "VTs."
+    ],
+    [
+     "And that's sort of true. If you just power this from 12",
+     null
+    ],
+    [
+     "Volts,",
+     "VTs,"
+    ],
+    [
+     "you don't have the PSON signal. So if you're using",
+     null
+    ]
+   ]
+  },
+  "fixes": 20,
+  "checked_seconds": 362.0,
+  "usd": 0.0513,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "0:58",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:40",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:20",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:29",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:42",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:54",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:08",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:16",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:32",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:46",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:59",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:06",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "6:29",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:41",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:52",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:13",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:21",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:29",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:34",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "8:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "10:02",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "10:47",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:09",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "11:34",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:56",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "15:24",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "17:30",
+    [
+     "unusual acronym"
+    ]
+   ]
+  ]
+ }
 }
