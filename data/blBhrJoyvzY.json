@@ -238,5 +238,121 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T06:23:42+00:00"
+ "added": "2026-12-29T06:23:42+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T01:23:42",
+  "lines": {
+   "23": [
+    [
+     "concept and he basically looks at every company like it's you know some sort of conceptual",
+     null
+    ],
+    [
+     "assembly",
+     "ass"
+    ],
+    [
+     "line sometimes a literal assembly line you know making cars and Rockets and and basically any given week",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "everything else by definition is running better than that right and so I can go focus on that the other part of it",
+     null
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "is so compelling and this is where I think a lot of especially non-technical CEOs",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "guy that owns",
+     null
+    ],
+    [
+     "the company",
+     ""
+    ],
+    [
+     "freaking Elon Musk is gonna show up in his",
+     null
+    ],
+    [
+     "Gulfstream",
+     "Gulf Stream"
+    ],
+    [
+     "and he's gonna sit with me in the overnight in front of the keyboard or in front of the manufacturing line and he's going to",
+     null
+    ]
+   ]
+  },
+  "fixes": 4,
+  "checked_seconds": 86.8,
+  "usd": 0.0123,
+  "version": 3,
+  "flagged": [
+   [
+    "0:08",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:42",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "3:49",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:15",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:47",
+    [
+     "name not in the title/description"
+    ]
+   ]
+  ]
+ }
 }
