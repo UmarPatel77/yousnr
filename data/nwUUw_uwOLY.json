@@ -242,5 +242,107 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-29T02:30:36+00:00"
+ "added": "2026-12-29T02:30:36+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-28T21:30:36",
+  "lines": {
+   "15": [
+    [
+     "Brad's exchange no Michael I'm just asking for full disclosure call me cook being a",
+     null
+    ],
+    [
+     "journalist Are",
+     "journal"
+    ],
+    [
+     "you insane I didn't",
+     null
+    ]
+   ],
+   "26": [
+    [
+     "is false absolutely false that's not false I I toured it I had",
+     null
+    ],
+    [
+     "a",
+     "to"
+    ],
+    [
+     "tour the place did that is untrue it's we mean it's",
+     null
+    ],
+    [
+     "untrue I",
+     "untr"
+    ],
+    [
+     "was there give me a date what",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "23rd were you in Kansas City Kansas City or New York I was with Brad",
+     null
+    ],
+    [
+     "Katsuyama",
+     "katama"
+    ],
+    [
+     "when I visited can't hear them you were in Kansas City on February 5th 2013 okay",
+     null
+    ]
+   ]
+  },
+  "fixes": 4,
+  "checked_seconds": 62.9,
+  "usd": 0.0089,
+  "version": 3,
+  "flagged": [
+   [
+    "0:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:55",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:40",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
