@@ -1,0 +1,1075 @@
+{
+ "id": "7dnaZrPWHWE",
+ "title": "This Tiny Server Board is Wild...",
+ "channel": "Hardware Haven",
+ "published": "20261212",
+ "description": "⭐️ Fanttik is running a big holiday sale now!\n► Get 38% off total for Fanttik Cafein 11 portable espresso coffee machine with code HardwareC11 at: https://amzn.to/4iWd4UO\n► Get 50% off total for Fanttik S2 Pro Electric Screwdriver with code HardwareS2 at: https://amzn.to/4BYXlN9 \n\n🔊️ _If you prefer no music,_ *switch the audio track to \"Klingon\"*\n\n► Want to support the channel and unlock some perks in the process? Become a RAID member on Patreon, YouTube, or Floatplane!\n🔓 Floatplane: https://www.floatplane.com/channel/hardwarehaven\n🔓 Patreon: https://www.patreon.com/hardwarehaven\n🔓 YouTube: https://www.youtube.com/@HardwareHaven/join\n\n► Checkout items I used (includes affiliate links from which I may receive compensation):\n🛍️ The Motherboard: https://www.ebay.com/sch/i.html?_nkw=EPYC3151D4I-NL&mkcid=1&mkrid=711-53200-19255-0&siteid=0&campid=5339020135&customid=EPYC3151D4INL&toolid=10001&mkevt=1\n🛍️ Dual M.2 PCIe Card: https://link.amazon/B0c1yowzl\n🛍️ 6X SATA M.2: https://link.amazon/B0col8mBF\n🛍️ 5GbE M.2: https://link.amazon/B03LvfH28\n\n► Useful Links:\n- AutoASPM: https://git.notthebe.ee/notthebee/AutoASPM\n- My 80mm Fan Mount: https://www.printables.com/model/1950821-80mm-fan-bracket-for-asrock-3151d4i-nl\n\n🎥 Curious about my sponsorship policies or the equipment I use to make my videos? Click Here ►  https://github.com/hardwarehaven/youtube\n---------------------------------------------------\nMusic (in order):\n\"Hardware Haven Theme\" - Me (https://youtu.be/FwD2mOYDPNA)\n\"Sunshower\" - LATASHÁ(https://soundcloud.com/best-music-pro...)\n\"Space is the Place\" - StoryBlocks\n\"If You Want To\" - Me\n\"CRENSHAW VIBES\" - GARRISON (https://soundcloud.com/garrison-brown)\n\"The Butterfly Nose\" - GARRISON\n---------------------------------------------------\nTimestamps:\n0:00 Intro\n0:57 Making some Espresso (Sponsor)\n2:37 The Motherboard\n5:26 Strange Power Situation\n7:04 First Boot\n8:26 BMC and Remote Management\n9:20 Some Benchmarks\n9:43 Power Consumption\n10:38 Basic Home Server Usage\n12:03 OCuLink\n14:25 PCIe Bifurcation and Expansion\n15:35 CPU Cooling\n16:44 Alternative Power Options\n18:03 Final Thoughts\n\n#fanttik",
+ "chapters": [
+  {
+   "start": 0,
+   "title": "Chapter 1: Intro"
+  },
+  {
+   "start": 58,
+   "title": "Chapter 2: Making some Espresso (Sponsor)"
+  },
+  {
+   "start": 160,
+   "title": "Chapter 3: The Motherboard"
+  },
+  {
+   "start": 332,
+   "title": "Chapter 4: Strange Power Situation"
+  },
+  {
+   "start": 428,
+   "title": "Chapter 5: First Boot"
+  },
+  {
+   "start": 509,
+   "title": "Chapter 6: BMC and Remote Management"
+  },
+  {
+   "start": 564,
+   "title": "Chapter 7: Some Benchmarks"
+  },
+  {
+   "start": 586,
+   "title": "Chapter 8: Power Consumption"
+  },
+  {
+   "start": 639,
+   "title": "Chapter 9: Basic Home Server Usage"
+  },
+  {
+   "start": 725,
+   "title": "Chapter 10: OCuLink"
+  },
+  {
+   "start": 873,
+   "title": "Chapter 11: PCIe Bifurcation and Expansion"
+  },
+  {
+   "start": 936,
+   "title": "Chapter 12: CPU Cooling"
+  },
+  {
+   "start": 1011,
+   "title": "Chapter 13: Alternative Power Options"
+  },
+  {
+   "start": 1087,
+   "title": "Chapter 14: Final Thoughts"
+  }
+ ],
+ "duration": 1251,
+ "category": "Science & Technology",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/7dnaZrPWHWE/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjInOvYBg==|48#27#100#10#10#0#default#rs$AOn4CLBrM9L4jw6_u-eypGsjhd2zHr8gaw|80#45#127#10#10#10000#M$M#rs$AOn4CLAm53NtfoD9TJFhc5A9aLg9lXSxag|160#90#127#5#5#10000#M$M#rs$AOn4CLA87lBOJfwhJc8IFKFC9z3nrrKjyw|320#180#127#3#3#10000#M$M#rs$AOn4CLAWxJIWLZ7a73T1LHEnAPjz6mb2vg",
+ "segments": [
+  {
+   "start": 0.08,
+   "dur": 8.4,
+   "text": "If I told you that I built a server with an AMD Epic [music] CPU, over a 100 gigs of registered ECC memory, and remote management features, you might think of",
+   "label": "0:00"
+  },
+  {
+   "start": 8.48,
+   "dur": 9.2,
+   "text": "something like this. But actually, I used this. And the craziest thing is that this motherboard and CPU only cost me $60. Well, that and a couple hours of",
+   "label": "0:08"
+  },
+  {
+   "start": 17.68,
+   "dur": 8.48,
+   "text": "my time I spent a lot of trying to get this thing to turn on. But still, this is a very interesting and [music] unique motherboard. It comes with a ton of features that I wish were included on",
+   "label": "0:17"
+  },
+  {
+   "start": 26.16,
+   "dur": 7.68,
+   "text": "many other systems. But while it's also missing a lot of things that you would normally expect to be there, it's a bit odd. So, in this video, I'm going to",
+   "label": "0:26"
+  },
+  {
+   "start": 33.84,
+   "dur": 12.01,
+   "text": "tell you what this does well, what it does not very well, and why or why you may not want one of these in your home lab.",
+   "label": "0:33"
+  },
+  {
+   "start": 45.85,
+   "dur": 5.51,
+   "text": "[music]",
+   "label": "0:45"
+  },
+  {
+   "start": 51.36,
+   "dur": 7.359,
+   "text": "Now, this little guy is pretty small, but it still is very powerful and comes with some incredible features. and it just makes a great tasting cup of",
+   "label": "0:51"
+  },
+  {
+   "start": 58.719,
+   "dur": 7.041,
+   "text": "coffee. If it wasn't clear by that last line, I'm not talking about this motherboard. I'm actually talking about this Caffeine 11 portable espresso maker",
+   "label": "0:58"
+  },
+  {
+   "start": 65.76,
+   "dur": 7.039,
+   "text": "from today's sponsor, Fantic. I love to travel, even for boring stuff. I just enjoy the process of traveling, and I",
+   "label": "1:05"
+  },
+  {
+   "start": 72.799,
+   "dur": 7.201,
+   "text": "even enjoy staying in hotels. [music] But one thing I hate is when I wake up at 6:00 a.m. and I'm trying to figure out where I'm going to get coffee from,",
+   "label": "1:12"
+  },
+  {
+   "start": 80.0,
+   "dur": 7.36,
+   "text": "the only place that's readily available is the sketchy coffee maker in the hotel room. And I just don't [music] want to trust that. and I don't have to now",
+   "label": "1:20"
+  },
+  {
+   "start": 87.36,
+   "dur": 8.719,
+   "text": "thanks to this caffeine 11. It's perfect for travel as well as [music] camping, keeping at the office, or just using at home. You can use espresso capsules for",
+   "label": "1:27"
+  },
+  {
+   "start": 96.079,
+   "dur": 7.281,
+   "text": "convenience as well as just ground coffee. And it only takes about 135 seconds to reach the [music] optimal extraction temperature. It delivers",
+   "label": "1:36"
+  },
+  {
+   "start": 103.36,
+   "dur": 8.719,
+   "text": "rich, balanced espresso with a thick crema. And with its 4500 mAh battery, it brews approximately 8 cups with room temperature water. Or you can preheat",
+   "label": "1:43"
+  },
+  {
+   "start": 112.079,
+   "dur": 8.0,
+   "text": "your water and get up to 500 [music] cups. It's also easy to recharge thanks to the 30watt USBC fast charging. Now, if coffee is not really your thing, but",
+   "label": "1:52"
+  },
+  {
+   "start": 120.079,
+   "dur": 8.081,
+   "text": "you still like to be equipped when you're on the go, another great tool to have is this S2 Pro electric screwdriver. [music] I've talked about this thing a ton in",
+   "label": "2:00"
+  },
+  {
+   "start": 128.16,
+   "dur": 8.719,
+   "text": "the past because, well, it's an absolute workhorse here. I actually have two of them just here in the studio. It has a few different torque settings to choose from, so it's great for a variety of",
+   "label": "2:08"
+  },
+  {
+   "start": 136.879,
+   "dur": 3.921,
+   "text": "different jobs, and it comes with pretty much all the bits you'll ever need.",
+   "label": "2:16"
+  },
+  {
+   "start": 140.8,
+   "dur": 7.76,
+   "text": "Plus, you get an extension and a 90°ree adapter, all in this handy carrying case. If you're interested in either of these, make sure to use my links down in",
+   "label": "2:20"
+  },
+  {
+   "start": 148.56,
+   "dur": 6.88,
+   "text": "the description and to select the Amazon coupons. You can use my code hardware C11 for a total of 38% off the Caffeine",
+   "label": "2:28"
+  },
+  {
+   "start": 155.44,
+   "dur": 5.439,
+   "text": "11 or hardware S2 for a whopping 50% off the S2 Pro.",
+   "label": "2:35"
+  },
+  {
+   "start": 160.879,
+   "dur": 7.841,
+   "text": "Okay, so what is this motherboard? Well, it's an ASRock Rack Epic 3151D4i-NL,",
+   "label": "2:40"
+  },
+  {
+   "start": 168.72,
+   "dur": 8.64,
+   "text": "which I also want to give a shout out to Ben for sending me the link to these. I really appreciate it because this thing is pretty interesting. In fact, at least",
+   "label": "2:48"
+  },
+  {
+   "start": 177.36,
+   "dur": 7.44,
+   "text": "I believe this was never actually sold as a standalone motherboard. Instead, these were pulled from uh different",
+   "label": "2:57"
+  },
+  {
+   "start": 184.8,
+   "dur": 7.28,
+   "text": "servers. I believe these were primarily used in some of these uh Open 19 brick systems. I'm not quite sure. It's kind",
+   "label": "3:04"
+  },
+  {
+   "start": 192.08,
+   "dur": 8.64,
+   "text": "of like some blade servers where there would be two of these in one long module. And so these are kind of wired up not to be used as standalone little",
+   "label": "3:12"
+  },
+  {
+   "start": 200.72,
+   "dur": 8.879,
+   "text": "motherboards, but conveniently they still are in the miniITX form factor, which is handy. As the name might suggest, this does come with an AMD Epic",
+   "label": "3:20"
+  },
+  {
+   "start": 209.599,
+   "dur": 13.041,
+   "text": "3151 CPU. This is a 4 core 8thread embedded chip. And well, it's not very fast with a base clock of 2.7 GHz and boost clocks all the way up to 2.9 GHz.",
+   "label": "3:29"
+  },
+  {
+   "start": 222.64,
+   "dur": 7.76,
+   "text": "It's also built on the older Zen architecture with a 45watt TDP and it doesn't include any integrated graphics.",
+   "label": "3:42"
+  },
+  {
+   "start": 230.4,
+   "dur": 4.16,
+   "text": "Uh, so maybe not the best start, but this does come with some great features.",
+   "label": "3:50"
+  },
+  {
+   "start": 234.56,
+   "dur": 7.759,
+   "text": "Like for example, it has 32 lanes of PCIe Gen 3 and it supports DDR4 registered ECC. And not only that, it",
+   "label": "3:54"
+  },
+  {
+   "start": 242.319,
+   "dur": 6.64,
+   "text": "doesn't come with little tiny sodium sockets. It comes with four full-size DDR4 sockets. So, I think you could load",
+   "label": "4:02"
+  },
+  {
+   "start": 248.959,
+   "dur": 7.761,
+   "text": "this up with like 512 gigs of DDR4 registered ECC if you're like a billionaire or something. This also",
+   "label": "4:08"
+  },
+  {
+   "start": 256.72,
+   "dur": 8.4,
+   "text": "comes with a PCIe x6 slot, an M.2 NVME socket, uh, two SATA ports, and then you also get this Oculink port. And",
+   "label": "4:16"
+  },
+  {
+   "start": 265.12,
+   "dur": 7.28,
+   "text": "interestingly, this can both support PCIe as well as SATA, which I didn't think was a thing. until this week. So,",
+   "label": "4:25"
+  },
+  {
+   "start": 272.4,
+   "dur": 8.4,
+   "text": "that's pretty cool. Well, kind of. We'll get to that here in a second. Anyway, this also comes with a board management controller or a BMC, which is pretty",
+   "label": "4:32"
+  },
+  {
+   "start": 280.8,
+   "dur": 5.44,
+   "text": "helpful because that means you can remotely access and manage the system over a separate network connection.",
+   "label": "4:40"
+  },
+  {
+   "start": 286.24,
+   "dur": 8.56,
+   "text": "That's this guy right there. But, well, you might notice that uh there aren't any other network connections on the back of this, which yes, this board does",
+   "label": "4:46"
+  },
+  {
+   "start": 294.8,
+   "dur": 8.56,
+   "text": "not come with any actual network interfaces, which is a bit odd. And that sort of stems from the fact that this was designed to be one motherboard",
+   "label": "4:54"
+  },
+  {
+   "start": 303.36,
+   "dur": 8.48,
+   "text": "inside of a multi-nown system. That also comes with some other quirks. Like for example, this [music] is passively cooled. There's not a CPU fan. That's",
+   "label": "5:03"
+  },
+  {
+   "start": 311.84,
+   "dur": 3.68,
+   "text": "because this would have been in a server with forced air flow going through here.",
+   "label": "5:11"
+  },
+  {
+   "start": 315.52,
+   "dur": 8.64,
+   "text": "Uh and then the power delivery is also pretty strange. You have three different connections for power, but if you don't read the manual, you could very easily",
+   "label": "5:15"
+  },
+  {
+   "start": 324.16,
+   "dur": 7.84,
+   "text": "damage this motherboard. Uh, first of all, you have this 8 pin connector here, which is pretty much the standard 8 pin connector you would see for um like a",
+   "label": "5:24"
+  },
+  {
+   "start": 332.0,
+   "dur": 7.28,
+   "text": "CPU in an in a normal ATX system. It's just 12 Vts. Uh, but then you have two of these four pin connectors. This one",
+   "label": "5:32"
+  },
+  {
+   "start": 339.28,
+   "dur": 6.72,
+   "text": "down here is actually a power output for powering SATA devices. And then this other one up here with the four pins is",
+   "label": "5:39"
+  },
+  {
+   "start": 346.0,
+   "dur": 6.8,
+   "text": "used um with a special ASRock adapter to connect to an ATX power supply to be able to handle things like the uh the",
+   "label": "5:46"
+  },
+  {
+   "start": 352.8,
+   "dur": 6.399,
+   "text": "PSON signal and 5V standby. So trying to get this powered is a little bit wonky.",
+   "label": "5:52"
+  },
+  {
+   "start": 359.199,
+   "dur": 7.361,
+   "text": "Uh I did try to order one of those little four pin adapters and the only place that I could find that you could order it from is a website called Mod",
+   "label": "5:59"
+  },
+  {
+   "start": 366.56,
+   "dur": 7.04,
+   "text": "DIY. Uh, they did send it. However, it seems like US Postal Service lost the package and I was never able to hunt it",
+   "label": "6:06"
+  },
+  {
+   "start": 373.6,
+   "dur": 8.96,
+   "text": "down. I didn't want to wait another like 3 weeks for another one to show up. So, I decided to just make my own. Now, I already had a D-pinning tool and crimps",
+   "label": "6:13"
+  },
+  {
+   "start": 382.56,
+   "dur": 7.28,
+   "text": "and such, but I didn't have any of the actual 24 and four pin connectors. For the 24 pin connector, I was able to just",
+   "label": "6:22"
+  },
+  {
+   "start": 389.84,
+   "dur": 7.44,
+   "text": "salvage this little adapter you would use to short an [music] ATX power supply. And then for the four pin adapter, well, I needed to make a",
+   "label": "6:29"
+  },
+  {
+   "start": 397.28,
+   "dur": 7.44,
+   "text": "sacrifice. So, I brought back an old friend of the channel, the $5 power supply. If you've been watching Hardware Haven enough to know what that is,",
+   "label": "6:37"
+  },
+  {
+   "start": 404.72,
+   "dur": 8.8,
+   "text": "comment down below. You get bonus points. Anyway, with all of my components, I put together my own little DIY adapter just following the pin out",
+   "label": "6:44"
+  },
+  {
+   "start": 413.52,
+   "dur": 5.76,
+   "text": "on the manual. [music] And unfortunately, this seems to be something I didn't need to do at all.",
+   "label": "6:53"
+  },
+  {
+   "start": 419.28,
+   "dur": 9.039,
+   "text": "Uh, apparently this board can just run off of 12 volts, but we'll come back to that here in a bit. Now, while I do have 128 gigs of DDR4 registered ECC, suck",
+   "label": "6:59"
+  },
+  {
+   "start": 428.319,
+   "dur": 8.961,
+   "text": "it, Sam. Uh, I decided to go ahead and just use 64 gigs to focus on getting this booted up. I hooked up my DIY adapter as well as the standard 12vt",
+   "label": "7:08"
+  },
+  {
+   "start": 437.28,
+   "dur": 7.28,
+   "text": "8pin connector, powered [music] it on, and couldn't get it to post. I tried to do all of the basic fixes like resetting",
+   "label": "7:17"
+  },
+  {
+   "start": 444.56,
+   "dur": 8.479,
+   "text": "the CMOS, resetting the memory, but I couldn't get anything to show up on screen. Now, I was able to actually access the BMC over the network, but",
+   "label": "7:24"
+  },
+  {
+   "start": 453.039,
+   "dur": 8.72,
+   "text": "unfortunately, this wasn't using the stock password, so that wasn't going to help me at all. I did notice that the power was sort of fluctuating in a way that made me think the system might be",
+   "label": "7:33"
+  },
+  {
+   "start": 461.759,
+   "dur": 7.201,
+   "text": "posting. I just might not be getting a display output. And so, I decided to switch over from VGA to a dedicated GPU.",
+   "label": "7:41"
+  },
+  {
+   "start": 468.96,
+   "dur": 3.76,
+   "text": "And sure enough, it posted just fine.",
+   "label": "7:48"
+  },
+  {
+   "start": 472.72,
+   "dur": 4.8,
+   "text": "Now, once I got it working, I kept trying to switch back over to the VGA port to see if I could get that working.",
+   "label": "7:52"
+  },
+  {
+   "start": 477.52,
+   "dur": 8.079,
+   "text": "But for some reason, I couldn't. And it also was very difficult to troubleshoot this because, well, the boot times on this system are extremely long.",
+   "label": "7:57"
+  },
+  {
+   "start": 485.599,
+   "dur": 8.241,
+   "text": "Sometimes it was taking upwards of like four [snorts] to 5 minutes for this system to restart. I know servers oftent times have much longer boot sequences,",
+   "label": "8:05"
+  },
+  {
+   "start": 493.84,
+   "dur": 7.6,
+   "text": "but uh this one seemed extraordinarily long. Anyway, using the GPU for a display output, I installed Debian 13.",
+   "label": "8:13"
+  },
+  {
+   "start": 501.44,
+   "dur": 8.479,
+   "text": "And from there, I was able to use IPMI tool to reset the BMC login. And so from this point, I could just use the remote KVM access, and I didn't really need a",
+   "label": "8:21"
+  },
+  {
+   "start": 509.919,
+   "dur": 4.881,
+   "text": "VGA port or a dedicated GPU. Now, speaking of the BMC, it's fairly simple.",
+   "label": "8:29"
+  },
+  {
+   "start": 514.8,
+   "dur": 8.0,
+   "text": "You do get a remote KVM, so you can access the system even if it's rebooting, and you can get into the BIOS, and you can also remotely power it. So, if you need to do like a hard",
+   "label": "8:34"
+  },
+  {
+   "start": 522.8,
+   "dur": 8.159,
+   "text": "reset, you can do that remotely. And you can also monitor sensor values and things like that. Now, like I said, the only thing that uses this network port",
+   "label": "8:42"
+  },
+  {
+   "start": 530.959,
+   "dur": 8.961,
+   "text": "is that board management controller. It was a little bit weird because in Debian, another interface was showing up as if there was an interface to use, but",
+   "label": "8:50"
+  },
+  {
+   "start": 539.92,
+   "dur": 8.72,
+   "text": "that just didn't work. And I'm pretty sure that after looking into it, I figured out that's sort of like a virtual interface that connects between the BMC and the host system. That way",
+   "label": "8:59"
+  },
+  {
+   "start": 548.64,
+   "dur": 7.68,
+   "text": "you can use certain protocols and such, but it's not actually a network interface that you can use for external traffic. So for networking, I ended up",
+   "label": "9:08"
+  },
+  {
+   "start": 556.32,
+   "dur": 7.68,
+   "text": "just using a USB adapter, at least temporarily. [music] With a working system, I could finally start checking out this AMD Epic CPU to",
+   "label": "9:16"
+  },
+  {
+   "start": 564.0,
+   "dur": 6.88,
+   "text": "see what it was all about. I started with Geekbench 7, and the results were well, not incredible, which is sort of",
+   "label": "9:24"
+  },
+  {
+   "start": 570.88,
+   "dur": 8.079,
+   "text": "what I expected. As you can see here on the single threaded test, we had scores just shy of a thousand and multi-threaded scores a little bit over",
+   "label": "9:30"
+  },
+  {
+   "start": 578.959,
+   "dur": 7.281,
+   "text": "4,000. For an example of kind of how that stacks up, [music] here's the result of an i58400T.",
+   "label": "9:38"
+  },
+  {
+   "start": 586.24,
+   "dur": 8.24,
+   "text": "Unfortunately, the power draw wasn't much better. While sitting just idle in Debian, the system was drawing around 43 watts. And [music] interestingly, when",
+   "label": "9:46"
+  },
+  {
+   "start": 594.48,
+   "dur": 8.479,
+   "text": "running a stress test, it only jumped up to around 46 watts. Now, I was able to get the idle power draw down quite a bit by running Power Top Autotune, but",
+   "label": "9:54"
+  },
+  {
+   "start": 602.959,
+   "dur": 7.601,
+   "text": "mostly [music] by running this autopm script. If you're unfamiliar, this autopm script is from Wolf Gang's channel. It's great. I'll make sure to",
+   "label": "10:02"
+  },
+  {
+   "start": 610.56,
+   "dur": 7.519,
+   "text": "link it down in the description. But essentially, this just makes sure that all of your PCIe devices that [music] can have ASPM enabled to help bring down",
+   "label": "10:10"
+  },
+  {
+   "start": 618.079,
+   "dur": 8.0,
+   "text": "the power draw. In some cases, like this one, it can be pretty drastic. Uh, it also can come with some downsides of causing some instability [music] if",
+   "label": "10:18"
+  },
+  {
+   "start": 626.079,
+   "dur": 5.361,
+   "text": "devices aren't configured properly, but in my case, I didn't notice any issues.",
+   "label": "10:26"
+  },
+  {
+   "start": 631.44,
+   "dur": 7.839,
+   "text": "Now, 27 watts isn't terrible, but while there are going to be quite a few other options out there, like pretty much any office PC from the last [music] 8 or 10",
+   "label": "10:31"
+  },
+  {
+   "start": 639.279,
+   "dur": 8.56,
+   "text": "years or so, that are going to draw quite a bit less power at idle. Now, the CPU was relatively slow, but [music] it's still capable of quite a few tasks.",
+   "label": "10:39"
+  },
+  {
+   "start": 647.839,
+   "dur": 3.601,
+   "text": "Like, for example, I set up Crafty Controller to run a Minecraft server.",
+   "label": "10:47"
+  },
+  {
+   "start": 651.44,
+   "dur": 2.912,
+   "text": "And well, this actually performed quite a bit better than I was expecting.",
+   "label": "10:51"
+  },
+  {
+   "start": 654.352,
+   "dur": 0.528,
+   "text": "[music]",
+   "label": "10:54"
+  },
+  {
+   "start": 654.88,
+   "dur": 5.367,
+   "text": "I didn't have any issues with chunk generation, and the CPU usage was quite a bit lower than I was anticipating.",
+   "label": "10:54"
+  },
+  {
+   "start": 660.247,
+   "dur": 0.793,
+   "text": "[music]",
+   "label": "11:00"
+  },
+  {
+   "start": 661.04,
+   "dur": 8.239,
+   "text": "I'm not quite sure why this was the case. My one guess is that this AMD Epic CPU does have 16 MGB of layer 3 cache,",
+   "label": "11:01"
+  },
+  {
+   "start": 669.279,
+   "dur": 8.56,
+   "text": "which is quite a bit more than the 4 megabytes you might get in a lot of other similar consumer CPUs. [music] And maybe that played a little bit of a role",
+   "label": "11:09"
+  },
+  {
+   "start": 677.839,
+   "dur": 8.0,
+   "text": "here. uh but I don't think it would be that significant. That extra cache might come in handy for some other different tasks like uh running databases or",
+   "label": "11:17"
+  },
+  {
+   "start": 685.839,
+   "dur": 8.161,
+   "text": "something like that, but for most basic home server use, this isn't really going to be a great CPU, [music] especially if you were hoping to have",
+   "label": "11:25"
+  },
+  {
+   "start": 694.0,
+   "dur": 7.36,
+   "text": "any sort of hardware acceleration for video. Uh this would come in handy if you wanted [music] to run Frigot for running your own NVR or something like",
+   "label": "11:34"
+  },
+  {
+   "start": 701.36,
+   "dur": 8.24,
+   "text": "Jellyfin for media streaming. As you can see here, when I did run Jellyfin, uh, if I was able to direct stream media, that worked great. But anytime I needed",
+   "label": "11:41"
+  },
+  {
+   "start": 709.6,
+   "dur": 7.12,
+   "text": "to use transcoding, [music] it was pretty rough. But that's not really what this system was designed for. I'm assuming this was designed to",
+   "label": "11:49"
+  },
+  {
+   "start": 716.72,
+   "dur": 8.96,
+   "text": "be a very compact, lowowered system that you could also have tons of ECC memory in as well as lots of options for uh, IO",
+   "label": "11:56"
+  },
+  {
+   "start": 725.68,
+   "dur": 7.839,
+   "text": "and storage. Now, I already mentioned that this has an NVME socket as well as two SATA ports, and those are very straightforward. But it also has this",
+   "label": "12:05"
+  },
+  {
+   "start": 733.519,
+   "dur": 8.241,
+   "text": "Oculink port that I was pretty excited to try out. I've interestingly never actually used Oculink on this channel, at least not that I can remember, and so",
+   "label": "12:13"
+  },
+  {
+   "start": 741.76,
+   "dur": 8.48,
+   "text": "I was curious to see what I might be able to do with this. Now, the first adapter I tried, I really wasn't all that confident was going to work in the first place. Uh, basically, it's just a",
+   "label": "12:21"
+  },
+  {
+   "start": 750.24,
+   "dur": 8.159,
+   "text": "little NVME to Oculink adapter. You would think this might work, but the one issue is that this doesn't have any sort of supplemental power. And Oculink, as",
+   "label": "12:30"
+  },
+  {
+   "start": 758.399,
+   "dur": 8.56,
+   "text": "far as I'm aware, doesn't actually have any official power wiring. Um, there are, I think, a few like pins that are",
+   "label": "12:38"
+  },
+  {
+   "start": 766.959,
+   "dur": 5.841,
+   "text": "unused that can be used for auxiliary power or something like that, but it doesn't seem to be very standardized.",
+   "label": "12:46"
+  },
+  {
+   "start": 772.8,
+   "dur": 7.36,
+   "text": "And so, from what I've gathered, this adapter works on some systems, but it doesn't work on others, including mine.",
+   "label": "12:52"
+  },
+  {
+   "start": 780.16,
+   "dur": 4.32,
+   "text": "But that's okay. I was sort of expecting that, which is why I ordered this here.",
+   "label": "13:00"
+  },
+  {
+   "start": 784.48,
+   "dur": 8.72,
+   "text": "This also has the Oculink or the SFFF8611 connector. Uh, and then it has a PCIe x16 slot, but this also has a SATA port",
+   "label": "13:04"
+  },
+  {
+   "start": 793.2,
+   "dur": 7.04,
+   "text": "to be able to provide power to actually power the PCIe device. I hooked this all up, made sure that the Oculink port was",
+   "label": "13:13"
+  },
+  {
+   "start": 800.24,
+   "dur": 7.92,
+   "text": "in PCIe mode, and still nothing. I couldn't find my device. It didn't seem to be registering at all. I wasn't",
+   "label": "13:20"
+  },
+  {
+   "start": 808.16,
+   "dur": 8.64,
+   "text": "really sure if I had some bad adapters or a bad oculent cable or was doing something wrong. So, I decided to try something else and switch this from PCIe",
+   "label": "13:28"
+  },
+  {
+   "start": 816.8,
+   "dur": 6.96,
+   "text": "mode to SATA mode. I also got this SATA breakout cable which goes from the Oculent cable to four SATA ports. I",
+   "label": "13:36"
+  },
+  {
+   "start": 823.76,
+   "dur": 8.24,
+   "text": "connected that to a single drive and it also didn't show up. After looking into this a bit more, it seems that well,",
+   "label": "13:43"
+  },
+  {
+   "start": 832.0,
+   "dur": 8.0,
+   "text": "Oculink kind of is a mess. I wanted Oculink to be really cool when I first learned about it, but uh trying to find useful applications for it is kind of",
+   "label": "13:52"
+  },
+  {
+   "start": 840.0,
+   "dur": 8.72,
+   "text": "tough. And then it seems like there are sometimes issues with the wiring not being standard. And I guess ASRock is guilty of this. Uh it seems like they",
+   "label": "14:00"
+  },
+  {
+   "start": 848.72,
+   "dur": 7.84,
+   "text": "don't use the same pin out as other Oculink ports do. Uh there was a write up I saw that someone did where they figured out how to modify the wiring to",
+   "label": "14:08"
+  },
+  {
+   "start": 856.56,
+   "dur": 8.32,
+   "text": "like build their own adapter to make it work. and I just didn't really want to have to deal with any of that, especially when I could just go down right here and have a much better",
+   "label": "14:16"
+  },
+  {
+   "start": 864.88,
+   "dur": 8.24,
+   "text": "option, which is just the old trusty BY6 PCIe slot. And what's great about this is like a lot of other AMD systems, they",
+   "label": "14:24"
+  },
+  {
+   "start": 873.12,
+   "dur": 7.6,
+   "text": "allow you to bifurcate this slot. Now, I've talked quite a bit about PCIe bifurcation on this channel and using different adapters to get a lot more out",
+   "label": "14:33"
+  },
+  {
+   "start": 880.72,
+   "dur": 11.04,
+   "text": "of just a single PCIe slot. Uh, unfortunately I didn't realize until I was mid filming this video that all of my cool adapters have actually been put to use in servers that are in my rack.",
+   "label": "14:40"
+  },
+  {
+   "start": 891.76,
+   "dur": 8.319,
+   "text": "So sadly I didn't have the cool PCIe slot thing with the two M.2s on either side or the quad M.2 to PCIe adapter.",
+   "label": "14:51"
+  },
+  {
+   "start": 900.079,
+   "dur": 8.481,
+   "text": "Instead I just had this one here which just has two M.2 slots. Just for rigidity purposes, I took out my NVME",
+   "label": "15:00"
+  },
+  {
+   "start": 908.56,
+   "dur": 8.48,
+   "text": "SSD and instead installed this BI6 SATA adapter in the main M.2 slot. And then on that adapter, I installed my NVME",
+   "label": "15:08"
+  },
+  {
+   "start": 917.04,
+   "dur": 7.12,
+   "text": "again, as well as this 5 gig Ethernet adapter. I made sure to set the PCIe slot to Bx4x4x4x4",
+   "label": "15:17"
+  },
+  {
+   "start": 924.16,
+   "dur": 5.28,
+   "text": "in the UFI menu and then powered it on to find that everything was showing up.",
+   "label": "15:24"
+  },
+  {
+   "start": 929.44,
+   "dur": 7.12,
+   "text": "So, if you wanted to kit this thing out with some PCIe breakouts and M.2 two adapters and things like that, you definitely could. And it's a pretty",
+   "label": "15:29"
+  },
+  {
+   "start": 936.56,
+   "dur": 8.8,
+   "text": "beefy little system in that regard. Now, there were a few other things I kind of wanted to try out with this board. One of them was just cooling the CPU. If you",
+   "label": "15:36"
+  },
+  {
+   "start": 945.36,
+   "dur": 6.88,
+   "text": "hadn't noticed, up until this point, I had just been sticking an 80 mm fan and just plopping it on top of the heat sink, but that's not a very good",
+   "label": "15:45"
+  },
+  {
+   "start": 952.24,
+   "dur": 8.08,
+   "text": "long-term solution. So, what I came up with was just a little 3D design in on shape that I printed out to make this little bracket here where you can just",
+   "label": "15:52"
+  },
+  {
+   "start": 960.32,
+   "dur": 7.6,
+   "text": "screw in an 80 mm fan and then it just sort of like squishes into the CPU heat sink and uh does a pretty decent job of",
+   "label": "16:00"
+  },
+  {
+   "start": 967.92,
+   "dur": 8.719,
+   "text": "hanging on. It's not sophisticated, but it gets the job done as you can see here with the CPU temps when running a stress test, which kind of led me to wonder if",
+   "label": "16:07"
+  },
+  {
+   "start": 976.639,
+   "dur": 2.597,
+   "text": "you even needed a fan on this in the first place.",
+   "label": "16:16"
+  },
+  {
+   "start": 979.236,
+   "dur": 0.043,
+   "text": "[music]",
+   "label": "16:19"
+  },
+  {
+   "start": 979.279,
+   "dur": 7.041,
+   "text": "I was starting to think that this wasn't just a passive because it had forced air flow in a server. I was starting to think that maybe this just didn't need a",
+   "label": "16:19"
+  },
+  {
+   "start": 986.32,
+   "dur": 8.48,
+   "text": "fan. So, I took the fan off entirely and ran a stress test. And after 5 minutes, it did get up to, I think, like 85° C.",
+   "label": "16:26"
+  },
+  {
+   "start": 994.8,
+   "dur": 8.32,
+   "text": "But I'm pretty sure this has like a juncture temperature or whatever it's called of 95°C. So, um we were still well within what I think would probably",
+   "label": "16:34"
+  },
+  {
+   "start": 1003.12,
+   "dur": 8.159,
+   "text": "be safe for this system. Uh, however, if it were me, I'd probably just stick a cheap little fan on there just to be safe. The other thing I wanted to try",
+   "label": "16:43"
+  },
+  {
+   "start": 1011.279,
+   "dur": 8.161,
+   "text": "out was not using an ATX power supply at all and instead using something like this Pico power supply. I mean, when running a stress test, this system never",
+   "label": "16:51"
+  },
+  {
+   "start": 1019.44,
+   "dur": 8.56,
+   "text": "jumped above 46 watts. And so, even a small Pico power supply like this one is rated up to, I think, 200 watts. So, that should be plenty. And sure enough,",
+   "label": "16:59"
+  },
+  {
+   "start": 1028.0,
+   "dur": 8.16,
+   "text": "it worked just fine. So, instead of an ATX power supply, you could just power this whole system from a little DC power brick. and one of those Pico power",
+   "label": "17:08"
+  },
+  {
+   "start": 1036.16,
+   "dur": 8.32,
+   "text": "supplies or you don't even need the Pico power supply at all. Uh for some reason I kind of thought that either you had to",
+   "label": "17:16"
+  },
+  {
+   "start": 1044.48,
+   "dur": 6.48,
+   "text": "have this four pin adapter or that there would be certain functionality that uh is missing if you just power it from 12",
+   "label": "17:24"
+  },
+  {
+   "start": 1050.96,
+   "dur": 7.599,
+   "text": "VTs. And that's sort of true. If you just power this from 12 VTs, you don't have the PSON signal. So if you're using",
+   "label": "17:30"
+  },
+  {
+   "start": 1058.559,
+   "dur": 4.081,
+   "text": "an ATX power supply, you'd have to short it manually to actually get it to work.",
+   "label": "17:38"
+  },
+  {
+   "start": 1062.64,
+   "dur": 7.52,
+   "text": "But once you do that, you can power this just from the 12volts [music] and everything works just fine as far as I can tell. So I'm pretty sure if you just",
+   "label": "17:42"
+  },
+  {
+   "start": 1070.16,
+   "dur": 8.08,
+   "text": "wanted to get like a DC 12volt power supply and then make a connector to be able to plug it in here, that would just work. You could just run this off of a",
+   "label": "17:50"
+  },
+  {
+   "start": 1078.24,
+   "dur": 9.12,
+   "text": "straight up DC 12volt power supply, which is pretty cool. Um, that might have saved me quite a bit of time of doing the whole pinning my own connector",
+   "label": "17:58"
+  },
+  {
+   "start": 1087.36,
+   "dur": 8.64,
+   "text": "and all that junk. When it comes to little motherboards, this probably isn't the weirdest one I've looked at on this channel, but it's definitely up there.",
+   "label": "18:07"
+  },
+  {
+   "start": 1096.0,
+   "dur": 8.96,
+   "text": "Uh there are a lot of issues. It's uh not very efficient compared to other similar systems. You don't get any integrated graphics. Heck, you don't",
+   "label": "18:16"
+  },
+  {
+   "start": 1104.96,
+   "dur": 7.839,
+   "text": "even get a network interface. Uh and you have the weird power issues and things like that. It's a bit of a quirky board",
+   "label": "18:24"
+  },
+  {
+   "start": 1112.799,
+   "dur": 7.521,
+   "text": "that's probably not going to make sense for a lot of uh common use cases. If you just want like a simple NAS to have at",
+   "label": "18:32"
+  },
+  {
+   "start": 1120.32,
+   "dur": 8.88,
+   "text": "home for your family, you'd probably just be better off with some simple repurposed office system that has integrated graphics and can do the things you want it to do. If you need a",
+   "label": "18:40"
+  },
+  {
+   "start": 1129.2,
+   "dur": 7.359,
+   "text": "lot of performance for, you know, doing a lot of rendering or something like that, this obviously is not going to be a good solution, but there are a lot of",
+   "label": "18:49"
+  },
+  {
+   "start": 1136.559,
+   "dur": 7.921,
+   "text": "workloads that this could be perfect for. Uh, pretty much anything where you need something that's compact, but also has uh the potential for a lot of memory",
+   "label": "18:56"
+  },
+  {
+   "start": 1144.48,
+   "dur": 8.24,
+   "text": "and PCIe options. Uh, for example, my True NAS server could probably use this motherboard and work great. It might",
+   "label": "19:04"
+  },
+  {
+   "start": 1152.72,
+   "dur": 9.12,
+   "text": "actually be an improvement because even though the 27 watt idle power draw isn't great, that's a lot better than the full-size ATX Super Micro system that I",
+   "label": "19:12"
+  },
+  {
+   "start": 1161.84,
+   "dur": 7.04,
+   "text": "have in there. If I were to chuck enough adapters on here, I could have 10 gig networking as well as enough SATA ports",
+   "label": "19:21"
+  },
+  {
+   "start": 1168.88,
+   "dur": 7.76,
+   "text": "for all of my hard drives and a lot of memory, which since I'm running true, this would be perfect for. Uh this could also work really well if you just need",
+   "label": "19:28"
+  },
+  {
+   "start": 1176.64,
+   "dur": 8.399,
+   "text": "to do a lot of virtualization where you need a lot of RAM for uh different VMs and such but you're not really running a ton of heavy compute tasks or if you're",
+   "label": "19:36"
+  },
+  {
+   "start": 1185.039,
+   "dur": 5.201,
+   "text": "running some sort of like off-site system uh because this does have the built-in uh board management controller.",
+   "label": "19:45"
+  },
+  {
+   "start": 1190.24,
+   "dur": 7.76,
+   "text": "This could be great for a remote system that you don't have to worry about driving out to manage. It has some pretty reliable management options built",
+   "label": "19:50"
+  },
+  {
+   "start": 1198.0,
+   "dur": 8.16,
+   "text": "in. Um and you have, you know, PCIe for storage and things like that. And of course, one of the biggest benefits about this is that you can just tell",
+   "label": "19:58"
+  },
+  {
+   "start": 1206.16,
+   "dur": 7.6,
+   "text": "people that you have an epic CPU in your server because that's that's kind of cool. I definitely enjoyed taking a look at this strange motherboard, and I hope",
+   "label": "20:06"
+  },
+  {
+   "start": 1213.76,
+   "dur": 8.64,
+   "text": "you guys did as well. If so, maybe consider giving me a like or subscribing to see more. And if you really want to support the channel, you can become a RAID member for as little as a dollar a",
+   "label": "20:13"
+  },
+  {
+   "start": 1222.4,
+   "dur": 7.279,
+   "text": "month. And with that, you get early access to all of my videos without any ads, which I think is a pretty decent deal. That's about it for this one,",
+   "label": "20:22"
+  },
+  {
+   "start": 1229.679,
+   "dur": 7.63,
+   "text": "though. So, as always, thank you guys so much for watching. Stay curious and I really can't wait to see you in the next one.",
+   "label": "20:29"
+  },
+  {
+   "start": 1237.309,
+   "dur": null,
+   "text": "[music]",
+   "label": "20:37"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-29T12:37:39+00:00"
+}
