@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-30T02:45:27+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "your bitch ain't paying for premium",
+   "t": 25.4,
+   "line": 2
+  },
+  {
+   "text": "if you don't use it, you lose it",
+   "t": 80.4,
+   "line": 9
+  },
+  {
+   "text": "it's assuming that we're stupid",
+   "t": 161.8,
+   "line": 19
+  },
+  {
+   "text": "worth doing, it's worth halfassing",
+   "t": 235.2,
+   "line": 29
+  },
+  {
+   "text": "save time so you can make more money",
+   "t": 302.6,
+   "line": 37
+  },
+  {
+   "text": "it's almost memeified",
+   "t": 352.4,
+   "line": 43
+  },
+  {
+   "text": "We're talking to talk",
+   "t": 472.2,
+   "line": 58
+  },
+  {
+   "text": "putting it back on the shelf",
+   "t": 586.3,
+   "line": 72
+  },
+  {
+   "text": "the tech bros, if you will",
+   "t": 805.9,
+   "line": 99
+  },
+  {
+   "text": "keep working for the system",
+   "t": 865.5,
+   "line": 107
+  },
+  {
+   "text": "get our heads out of our asses",
+   "t": 947.7,
+   "line": 117
+  },
+  {
+   "text": "prove the AI wrong",
+   "t": 998.6,
+   "line": 124
+  }
+ ],
+ "cost": 0.01548,
+ "dropped": 0
+}

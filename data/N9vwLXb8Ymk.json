@@ -801,5 +801,322 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-30T02:44:28+00:00"
+ "added": "2026-12-30T02:44:28+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-29T21:45:01",
+  "lines": {
+   "2": [
+    [
+     "that, and the other, the environment, all that. Recently, I was on Spotify just listening to my playlist as I do whenever the ad plays because your",
+     null
+    ],
+    [
+     "bitch",
+     "[ __ ]"
+    ],
+    [
+     "ain't paying for premium. I'm cheap.",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "the story, it's ads talking about using AI apps,",
+     null
+    ],
+    [
+     "chatbots,",
+     "chat bots,"
+    ],
+    [
+     "whatever, to do the",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "like, oh, I'm being a blue hair and like I'm mad because of XYZ political reason, but by outsourcing, doing these",
+     null
+    ],
+    [
+     "simple-ass",
+     "simple"
+    ]
+   ],
+   "18": [
+    [
+     "",
+     "ass"
+    ],
+    [
+     "tasks and being like, oh, use AI to help you read your emails. That's",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "that I can do. I have the ability. It is",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "it. Have",
+     null
+    ],
+    [
+     "GrokBot",
+     "Grockbot"
+    ],
+    [
+     "do it and you'll save so much time. Number one, if I'm going to spend time doing something, it's going to be because it is worth doing.",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "divisive,",
+     null
+    ],
+    [
+     "rage-baity,",
+     "rage batty,"
+    ],
+    [
+     "you know, so you can get that engagement and get views and get",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "whatever. So whenever we",
+     null
+    ]
+   ],
+   "94": [
+    [
+     "like",
+     null
+    ],
+    [
+     "ChatGPT",
+     "Chat GBT"
+    ],
+    [
+     "were created and I would just say this ain't a threat. [laughter] I would I would I would want to stop",
+     null
+    ]
+   ],
+   "113": [
+    [
+     "was disagreeing with or that I said that kind of opposed one of these extreme sides",
+     null
+    ],
+    [
+     "",
+     "of"
+    ],
+    [
+     "view. We're not focusing on the",
+     null
+    ]
+   ],
+   "121": [
+    [
+     "beautiful, but doing",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "like this and almost willingly not coming together on",
+     null
+    ]
+   ],
+   "123": [
+    [
+     "do",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "like that, we are a little stupid. So hopefully hopefully in the",
+     null
+    ]
+   ]
+  },
+  "fixes": 11,
+  "checked_seconds": 236.2,
+  "usd": 0.0335,
+  "version": 3,
+  "flagged": [
+   [
+    "0:09",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "0:17",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:35",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:52",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "2:19",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:28",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "3:29",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "3:36",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "3:55",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "4:15",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "5:34",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "5:50",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "5:57",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:05",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "10:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:43",
+    [
+     "YouTube's two transcripts disagree",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "13:17",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "15:11",
+    [
+     "YouTube's two transcripts disagree"
+    ]
+   ],
+   [
+    "16:15",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "16:29",
+    [
+     "bleeped by YouTube"
+    ]
+   ]
+  ]
+ }
 }
