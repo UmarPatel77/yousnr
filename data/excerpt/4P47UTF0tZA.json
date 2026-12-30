@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-30T02:15:16+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "skin in the game",
+   "t": 99.7,
+   "line": 11
+  },
+  {
+   "text": "you should study risk taking not risk management",
+   "t": 111.0,
+   "line": 12
+  },
+  {
+   "text": "an industry that's dominated by non risk takers discussing risks",
+   "t": 134.5,
+   "line": 14
+  },
+  {
+   "text": "Big Data brings more risks than it solves",
+   "t": 155.9,
+   "line": 17
+  },
+  {
+   "text": "our grandmother's understand risk a lot better than so-called risk professionals",
+   "t": 188.2,
+   "line": 22
+  },
+  {
+   "text": "risks I call fat tails",
+   "t": 213.0,
+   "line": 25
+  },
+  {
+   "text": "paranoia about what I call ruin",
+   "t": 259.2,
+   "line": 30
+  },
+  {
+   "text": "more than 50% of psychology papers do not replicate",
+   "t": 327.4,
+   "line": 39
+  },
+  {
+   "text": "more than 99% of what your grandmother told you holes",
+   "t": 334.2,
+   "line": 40
+  },
+  {
+   "text": "the world has lost its island properties",
+   "t": 384.3,
+   "line": 46
+  },
+  {
+   "text": "winner-take-all",
+   "t": 428.1,
+   "line": 52
+  },
+  {
+   "text": "I call it the Lindy effect",
+   "t": 550.6,
+   "line": 67
+  }
+ ],
+ "cost": 0.01153,
+ "dropped": 0
+}

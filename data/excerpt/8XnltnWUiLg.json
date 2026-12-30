@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-30T02:18:19+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "So that's what I studied for 43 years after",
+   "t": 111.7,
+   "line": 11
+  },
+  {
+   "text": "should be a pleasure not a duty it's not homework",
+   "t": 237.4,
+   "line": 26
+  },
+  {
+   "text": "I'm looking at you, Mozart",
+   "t": 339.5,
+   "line": 36
+  },
+  {
+   "text": "How are you sure that forever is actually forever?",
+   "t": 375.7,
+   "line": 40
+  },
+  {
+   "text": "You'd have to burn the books for them to",
+   "t": 435.2,
+   "line": 46
+  },
+  {
+   "text": "History begins with a letter",
+   "t": 532.5,
+   "line": 55
+  },
+  {
+   "text": "We live in a world that makes fun of you for trying",
+   "t": 594.2,
+   "line": 61
+  },
+  {
+   "text": "society of cowards if I might say",
+   "t": 672.3,
+   "line": 66
+  },
+  {
+   "text": "because we suck. We suck as a species",
+   "t": 730.8,
+   "line": 72
+  },
+  {
+   "text": "does not speak Catanese or catish",
+   "t": 899.9,
+   "line": 89
+  }
+ ],
+ "cost": 0.01438,
+ "dropped": 2
+}
