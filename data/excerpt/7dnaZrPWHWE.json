@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-30T02:37:05+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "this motherboard and CPU only cost me $60",
+   "t": 13.2,
+   "line": 1
+  },
+  {
+   "text": "ASRock Rack Epic 3151D4i-NL",
+   "t": 165.8,
+   "line": 21
+  },
+  {
+   "text": "Open 19 brick systems",
+   "t": 188.8,
+   "line": 24
+  },
+  {
+   "text": "if you're like a billionaire or something",
+   "t": 252.7,
+   "line": 32
+  },
+  {
+   "text": "this board does not come with any actual network interfaces",
+   "t": 293.9,
+   "line": 37
+  },
+  {
+   "text": "the $5 power supply",
+   "t": 400.3,
+   "line": 52
+  },
+  {
+   "text": "suck it, Sam",
+   "t": 428.0,
+   "line": 55
+  },
+  {
+   "text": "Auto ASPM script",
+   "t": 604.2,
+   "line": 79
+  },
+  {
+   "text": "Oculink kind of is a mess",
+   "t": 832.0,
+   "line": 112
+  },
+  {
+   "text": "Bx4x4x4x4",
+   "t": 923.4,
+   "line": 122
+  },
+  {
+   "text": "Pico power supply",
+   "t": 1015.6,
+   "line": 136
+  },
+  {
+   "text": "you have an epic CPU in your server",
+   "t": 1206.7,
+   "line": 161
+  }
+ ],
+ "cost": 0.02093,
+ "dropped": 0
+}
