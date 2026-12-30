@@ -1,0 +1,333 @@
+{
+ "id": "gGib6vIuVds",
+ "title": "Isaac Asimov On AI-Last Interview",
+ "channel": "Brian Roemmele",
+ "published": "20170520",
+ "description": "Isaac Asimov gave this interview as part of the “Vision Of The Future” series in 1991 and is his last major interview.  He spoke to AI and how it would truly free humans, if we were ready.  His idea to offload humans from doing things they were not good at and allow them to focus on the things they are good at, resonates loudly today.  He articulates the premise that humans can be free to creatively think, create and problem solve. \n\nIsaac, believed that AI (Artificial Intelligence) really is not, nor will it ever be human-like intelligence, but an intelligence on its own.  Our challenge is to recognize this and work in symbiosis.",
+ "chapters": [
+  {
+   "start": 10,
+   "title": "Chapter 1: The impact of computers"
+  },
+  {
+   "start": 113,
+   "title": "Chapter 2: Artificial intelligence"
+  },
+  {
+   "start": 209,
+   "title": "Chapter 3: Robotics and automation"
+  },
+  {
+   "start": 279,
+   "title": "Chapter 4: Future challenges and impact"
+  }
+ ],
+ "duration": 402,
+ "category": "Education",
+ "music_type": "",
+ "storyboard_spec": "https://i.ytimg.com/sb/gGib6vIuVds/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjFvYHJBQ==|48#27#100#10#10#0#default#rs$AOn4CLBv3sILJdjRA6oG2iSkngFdKU_LfA|80#45#82#10#10#5000#M$M#rs$AOn4CLAptAhE8uIu9zYYP5ZYdIbKelMCJQ|160#90#82#5#5#5000#M$M#rs$AOn4CLA5svsb5tijihEecBS3w3LIXLSL0A",
+ "segments": [
+  {
+   "start": 10.08,
+   "dur": 9.13,
+   "text": "perhaps the most revolutionary development the recent years has been that of the computer because for the first time we've discovered a machine",
+   "label": "0:10"
+  },
+  {
+   "start": 19.21,
+   "dur": 7.189,
+   "text": "that can substitute at least in parts of the human brain before that it was just a matter of saving human muscles of",
+   "label": "0:19"
+  },
+  {
+   "start": 26.399,
+   "dur": 9.281,
+   "text": "using machinery to spare but human muscles couldn't do very well and computers come in all sizes because",
+   "label": "0:26"
+  },
+  {
+   "start": 35.68,
+   "dur": 9.03,
+   "text": "they've been getting smaller and smaller we've got these tiny little microchips now and as a result every industry the",
+   "label": "0:35"
+  },
+  {
+   "start": 44.71,
+   "dur": 7.26,
+   "text": "government itself tax collecting agencies airplanes everything depends on computers we have",
+   "label": "0:44"
+  },
+  {
+   "start": 51.97,
+   "dur": 8.339,
+   "text": "personal computers in the home and they are constantly getting better cheaper more versatile capable of doing more",
+   "label": "0:51"
+  },
+  {
+   "start": 60.309,
+   "dur": 9.481,
+   "text": "things so that we can look into a future one for the first time humanity in general will be freed of all kinds of",
+   "label": "1:00"
+  },
+  {
+   "start": 69.79,
+   "dur": 9.899,
+   "text": "work that's really an insult to the complex human brain that requires no great thought no great creativity leave",
+   "label": "1:09"
+  },
+  {
+   "start": 79.689,
+   "dur": 7.86,
+   "text": "all that to the computer and we can leave to ourselves those things that computers can do such things it's",
+   "label": "1:19"
+  },
+  {
+   "start": 87.549,
+   "dur": 8.13,
+   "text": "imagination creativity fantasy intuition problem-solving where we don't have to",
+   "label": "1:27"
+  },
+  {
+   "start": 95.679,
+   "dur": 9.75,
+   "text": "have the exact conditions and know exactly what's happening we have an intuitive feel for what the solution ought to be no computer can do that and",
+   "label": "1:35"
+  },
+  {
+   "start": 105.429,
+   "dur": 8.55,
+   "text": "we can save our own brains for that purpose artificial intelligence is a phrase that we use for any device that",
+   "label": "1:45"
+  },
+  {
+   "start": 113.979,
+   "dur": 8.19,
+   "text": "does things which in the past we have associated only with human intelligence for instance if you have a machine that",
+   "label": "1:53"
+  },
+  {
+   "start": 122.169,
+   "dur": 6.84,
+   "text": "can alphabetize cards very rapidly until recently only human beings could",
+   "label": "2:02"
+  },
+  {
+   "start": 129.009,
+   "dur": 7.051,
+   "text": "alphabetize cards in that case you've got an example of artificial intelligence but this does not",
+   "label": "2:09"
+  },
+  {
+   "start": 136.06,
+   "dur": 8.91,
+   "text": "necessarily mean that's something that is artificially intelligent thinks quote unquote precisely as a human being",
+   "label": "2:16"
+  },
+  {
+   "start": 144.97,
+   "dur": 6.87,
+   "text": "does it may be a completely different kind of intelligence the machines may",
+   "label": "2:24"
+  },
+  {
+   "start": 151.84,
+   "dur": 7.53,
+   "text": "specialize in certain quote mental activities while human beings specialize",
+   "label": "2:31"
+  },
+  {
+   "start": 159.37,
+   "dur": 7.619,
+   "text": "in others we do a great many things we're not good at for instance we're not really good at arithmetic we need help",
+   "label": "2:39"
+  },
+  {
+   "start": 166.989,
+   "dur": 9.211,
+   "text": "we need numbers we need pen and paper we need devices well the cheapest computer in the world can multiply and divide",
+   "label": "2:46"
+  },
+  {
+   "start": 176.2,
+   "dur": 8.069,
+   "text": "faster and more accurately than we can that's its specialty our specialty is different things so that you end up not",
+   "label": "2:56"
+  },
+  {
+   "start": 184.269,
+   "dur": 7.25,
+   "text": "having artificial intelligence and natural intelligence identical but two different things two different",
+   "label": "3:04"
+  },
+  {
+   "start": 191.519,
+   "dur": 9.731,
+   "text": "specializations they work together each supplies the lack of the other and in cooperation they can advance far more",
+   "label": "3:11"
+  },
+  {
+   "start": 201.25,
+   "dur": 8.1,
+   "text": "rapidly than either could by itself furthermore computers are not just a mobile things because you can hook",
+   "label": "3:21"
+  },
+  {
+   "start": 209.35,
+   "dur": 7.949,
+   "text": "computers up to machinery and have the machines that spare human muscles also",
+   "label": "3:29"
+  },
+  {
+   "start": 217.299,
+   "dur": 8.28,
+   "text": "act in such a way in such a versatile way that they seem to be thinking you have artificial intelligence supplied to",
+   "label": "3:37"
+  },
+  {
+   "start": 225.579,
+   "dur": 7.41,
+   "text": "machines and we call them robots in science fiction you always think of robots as man-like metallic creatures",
+   "label": "3:45"
+  },
+  {
+   "start": 232.989,
+   "dur": 9.931,
+   "text": "but actually any machine that's computerized is a robot and we have industrial robots right now that don't",
+   "label": "3:52"
+  },
+  {
+   "start": 242.92,
+   "dur": 6.99,
+   "text": "look the least bit like human beings and yet that do things that until just a couple of decades ago only human beings",
+   "label": "4:02"
+  },
+  {
+   "start": 249.91,
+   "dur": 8.28,
+   "text": "could do and we're going to live in a future perhaps in which we will have personal robots as well robots that do",
+   "label": "4:09"
+  },
+  {
+   "start": 258.19,
+   "dur": 6.42,
+   "text": "look like human beings and that be placed for the first time what we used",
+   "label": "4:18"
+  },
+  {
+   "start": 264.61,
+   "dur": 7.38,
+   "text": "to call servants and free us all for the first time we're going to be free really",
+   "label": "4:24"
+  },
+  {
+   "start": 271.99,
+   "dur": 7.44,
+   "text": "truly free humanity as a whole now again what's life going to be like if we are",
+   "label": "4:31"
+  },
+  {
+   "start": 279.43,
+   "dur": 6.15,
+   "text": "completely computerized and completely robotized what are the side effects will",
+   "label": "4:39"
+  },
+  {
+   "start": 285.58,
+   "dur": 9.45,
+   "text": "there be difficulties undoubtedly will there be things that we won't like undoubtedly but we've got to think about",
+   "label": "4:45"
+  },
+  {
+   "start": 295.03,
+   "dur": 7.41,
+   "text": "it now so still be prepared for possible unpleasantness and try to guard against",
+   "label": "4:55"
+  },
+  {
+   "start": 302.44,
+   "dur": 7.89,
+   "text": "it before it's too late we always have to do that it's like in the old days when the automobile was invented would",
+   "label": "5:02"
+  },
+  {
+   "start": 310.33,
+   "dur": 7.2,
+   "text": "have been so much better if we had built our cities with the automobile in mind instead of building cities for a free",
+   "label": "5:10"
+  },
+  {
+   "start": 317.53,
+   "dur": 7.92,
+   "text": "automobile age and finding we can hardly find any place to put the automobiles or to allow them to drive this is sort of",
+   "label": "5:17"
+  },
+  {
+   "start": 325.45,
+   "dur": 9.09,
+   "text": "thing that we must avoid in the future it's impossible to predict what they will be that's one of the great excitements of science that always there",
+   "label": "5:25"
+  },
+  {
+   "start": 334.54,
+   "dur": 8.13,
+   "text": "is the unexpected always there is something that no one thought of that completely revolutionizes our thoughts",
+   "label": "5:34"
+  },
+  {
+   "start": 342.67,
+   "dur": 7.62,
+   "text": "in this direction or that it's a kind of excitement that keeps scientists going I assure you and if the population",
+   "label": "5:42"
+  },
+  {
+   "start": 350.29,
+   "dur": 6.42,
+   "text": "generally can be made to share in it how much pleasure they will have and again",
+   "label": "5:50"
+  },
+  {
+   "start": 356.71,
+   "dur": 8.19,
+   "text": "we have no way of knowing how that will help us in our own technology I mean",
+   "label": "5:56"
+  },
+  {
+   "start": 364.9,
+   "dur": 9.3,
+   "text": "when we discovered the electron in 1895 it seemed to be just the scientific curiosity a tiny little particle that",
+   "label": "6:04"
+  },
+  {
+   "start": 374.2,
+   "dur": 8.46,
+   "text": "was inside atoms and nobody cared except a few scientists except that out of it through the great electronics industry",
+   "label": "6:14"
+  },
+  {
+   "start": 382.66,
+   "dur": 8.67,
+   "text": "without the electron we wouldn't have radio we wouldn't have television we wouldn't have recording devices we wouldn't have almost anything we now",
+   "label": "6:22"
+  },
+  {
+   "start": 391.33,
+   "dur": 8.49,
+   "text": "haven't taken for granted and we don't know why further discoveries may tell us not only about the universe but about",
+   "label": "6:31"
+  },
+  {
+   "start": 399.82,
+   "dur": null,
+   "text": "our own technology",
+   "label": "6:39"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2026-12-30T01:45:51+00:00"
+}
