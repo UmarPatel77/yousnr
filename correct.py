@@ -429,6 +429,37 @@ def pieces_by_line(segments, edits, surf, line_of):
             else:
                 merged.append([text, orig])
         lines[str(k)] = merged
+    return trim_joins(segments, lines)
+
+
+def trim_joins(segments, lines):
+    """A fix at the edge of a line sometimes takes in the first or last words of the line next to it ("118 When we run
+    the." before "When we run the same model"), which then show twice. Take them out of the fix. Words that YouTube has
+    twice too were said twice, and stay."""
+    def words(pieces):
+        return [n for shown, _ in pieces for n in (norm(w) for w in (shown or "").split()) if n]
+
+    def same(a, b):                              # the most words, two or more, that end one and start the other
+        return next((k for k in range(min(8, len(a), len(b)), 1, -1) if a[-k:] == b[:k]), 0)
+
+    def cut(piece, k, end):                      # k words off the fix's end (or start), if YouTube doesn't have them there
+        shown, orig = (piece[0] or "").split(), [norm(w) for w in (piece[1] or "").split()]
+        real = [i for i, w in enumerate(shown) if norm(w)]
+        if piece[1] is None or len(real) < k:
+            return False
+        gone = [norm(shown[i]) for i in (real[-k:] if end else real[:k])]
+        if (orig[-k:] if end else orig[:k]) == gone:
+            return False
+        left = shown[:real[-k]] if end else shown[real[k - 1] + 1:]
+        stop = re.search(r"[.!?]$", piece[1])
+        piece[0] = " ".join(left) + (stop[0] if end and left and stop and not re.search(r"[.!?,]$", left[-1]) else "")
+        return True
+
+    for i in range(len(segments) - 1):
+        here, there = (lines.get(str(j)) or [[segments[j]["text"], None]] for j in (i, i + 1))
+        k = same(words(here), words(there))
+        if k and not (str(i) in lines and cut(here[-1], k, True)) and str(i + 1) in lines:
+            cut(there[0], k, False)
     return lines
 
 

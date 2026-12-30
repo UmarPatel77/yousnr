@@ -1,0 +1,78 @@
+{
+ "made": "2026-12-30T02:08:34+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "be fruitful and multiply",
+   "t": 4.5,
+   "line": 0
+  },
+  {
+   "text": "I was definitely socially awkward young man",
+   "t": 96.7,
+   "line": 13
+  },
+  {
+   "text": "have you tried talking to people",
+   "t": 202.6,
+   "line": 29
+  },
+  {
+   "text": "a time capsule from the 12th century",
+   "t": 387.0,
+   "line": 54
+  },
+  {
+   "text": "either engaged or broken up",
+   "t": 537.3,
+   "line": 73
+  },
+  {
+   "text": "the distraction of wealth or income",
+   "t": 732.2,
+   "line": 98
+  },
+  {
+   "text": "you can buy a house in a thousand years",
+   "t": 889.5,
+   "line": 119
+  },
+  {
+   "text": "give us this day our daily bread",
+   "t": 1055.0,
+   "line": 142
+  },
+  {
+   "text": "seven of us living in one bedroom",
+   "t": 1305.6,
+   "line": 179
+  },
+  {
+   "text": "your life is a gas",
+   "t": 1359.4,
+   "line": 186
+  },
+  {
+   "text": "the cure or die theory of medicine",
+   "t": 1548.2,
+   "line": 212
+  },
+  {
+   "text": "the Veblen game",
+   "t": 2257.1,
+   "line": 308
+  },
+  {
+   "text": "the fine folks over at 4chan",
+   "t": 3201.6,
+   "line": 434
+  },
+  {
+   "text": "decide that you want it",
+   "t": 3400.0,
+   "line": 462
+  }
+ ]
+}

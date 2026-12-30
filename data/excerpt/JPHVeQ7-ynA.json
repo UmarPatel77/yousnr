@@ -1,0 +1,38 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "raw intelligence",
+   "t": 6.5,
+   "line": 0
+  },
+  {
+   "text": "I mean that's cool",
+   "t": 16.4,
+   "line": 1
+  },
+  {
+   "text": "people who didn't really have that much engineering experience",
+   "t": 70.6,
+   "line": 8
+  },
+  {
+   "text": "electrical engineers out of Stanford",
+   "t": 77.2,
+   "line": 9
+  },
+  {
+   "text": "whatever it takes to get photos out",
+   "t": 100.4,
+   "line": 12
+  },
+  {
+   "text": "just a career software engineer",
+   "t": 106.5,
+   "line": 12
+  }
+ ]
+}

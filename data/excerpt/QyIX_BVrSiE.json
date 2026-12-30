@@ -1,0 +1,53 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "minimum viable product by definition",
+   "t": 4.2,
+   "line": 0
+  },
+  {
+   "text": "a somewhat nihilistic bias",
+   "t": 26.2,
+   "line": 3
+  },
+  {
+   "text": "claim not to know anything",
+   "t": 28.7,
+   "line": 3
+  },
+  {
+   "text": "the search space is simply way too big",
+   "t": 46.9,
+   "line": 5
+  },
+  {
+   "text": "enough time in the history of the universe",
+   "t": 52.8,
+   "line": 6
+  },
+  {
+   "text": "before your Venture Capital funding runs out",
+   "t": 55.6,
+   "line": 6
+  },
+  {
+   "text": "what counts as a pivot what counts as a tweak",
+   "t": 133.9,
+   "line": 16
+  },
+  {
+   "text": "payments on on Palm Pilots",
+   "t": 149.9,
+   "line": 18
+  },
+  {
+   "text": "it's not virtuous to have a a really bad idea",
+   "t": 170.9,
+   "line": 20
+  }
+ ]
+}

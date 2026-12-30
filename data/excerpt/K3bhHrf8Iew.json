@@ -1,0 +1,78 @@
+{
+ "made": "2026-12-30T02:08:34+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "a Tesla and a Goat",
+   "t": 6.5,
+   "line": 1
+  },
+  {
+   "text": "a lot of our wealth is gonna go to the IRS",
+   "t": 26.5,
+   "line": 5
+  },
+  {
+   "text": "You want me to be underwater?",
+   "t": 57.9,
+   "line": 9
+  },
+  {
+   "text": "Aldi is only occupying half the space",
+   "t": 181.8,
+   "line": 27
+  },
+  {
+   "text": "double and a half net",
+   "t": 372.3,
+   "line": 55
+  },
+  {
+   "text": "why is the grass dead",
+   "t": 440.2,
+   "line": 64
+  },
+  {
+   "text": "never trust a skinny chef",
+   "t": 637.3,
+   "line": 95
+  },
+  {
+   "text": "At 75 it's too hot",
+   "t": 767.1,
+   "line": 119
+  },
+  {
+   "text": "Italian matzo ball",
+   "t": 864.5,
+   "line": 134
+  },
+  {
+   "text": "just another developer's dream",
+   "t": 1156.8,
+   "line": 182
+  },
+  {
+   "text": "all the suckers bit",
+   "t": 1161.2,
+   "line": 182
+  },
+  {
+   "text": "I'm an old goat",
+   "t": 1267.8,
+   "line": 201
+  },
+  {
+   "text": "They go to the same barber",
+   "t": 1336.4,
+   "line": 213
+  },
+  {
+   "text": "the dream is not reality",
+   "t": 1410.9,
+   "line": 224
+  }
+ ]
+}

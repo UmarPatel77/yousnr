@@ -1,0 +1,78 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "soulless Office Park",
+   "t": 37.9,
+   "line": 4
+  },
+  {
+   "text": "a railroad company in the 1940s",
+   "t": 121.3,
+   "line": 14
+  },
+  {
+   "text": "many years of painful consolidation",
+   "t": 133.3,
+   "line": 16
+  },
+  {
+   "text": "it's a silly word",
+   "t": 223.3,
+   "line": 27
+  },
+  {
+   "text": "promiscuous distribution",
+   "t": 228.7,
+   "line": 28
+  },
+  {
+   "text": "all I want is a widget for adults",
+   "t": 304.1,
+   "line": 37
+  },
+  {
+   "text": "it will take over the world",
+   "t": 414.1,
+   "line": 51
+  },
+  {
+   "text": "the Mussolini of the world",
+   "t": 471.1,
+   "line": 58
+  },
+  {
+   "text": "he has way too much hair for that",
+   "t": 474.9,
+   "line": 59
+  },
+  {
+   "text": "a bubble when there are no IPOs",
+   "t": 506.0,
+   "line": 63
+  },
+  {
+   "text": "no grandmas from Omaha",
+   "t": 509.9,
+   "line": 63
+  },
+  {
+   "text": "still living in 1999",
+   "t": 521.1,
+   "line": 65
+  },
+  {
+   "text": "dominated by fear and not by greed",
+   "t": 587.5,
+   "line": 73
+  },
+  {
+   "text": "absolutely no bubble in technology",
+   "t": 621.2,
+   "line": 77
+  }
+ ]
+}

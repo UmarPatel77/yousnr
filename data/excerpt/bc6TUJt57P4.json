@@ -1,0 +1,58 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "PARSE method",
+   "t": 57.9,
+   "line": 7
+  },
+  {
+   "text": "like building a skyscraper",
+   "t": 77.6,
+   "line": 11
+  },
+  {
+   "text": "It collapses",
+   "t": 95.9,
+   "line": 13
+  },
+  {
+   "text": "learn some of the content before class",
+   "t": 118.1,
+   "line": 17
+  },
+  {
+   "text": "they don't have time to prepare",
+   "t": 176.3,
+   "line": 25
+  },
+  {
+   "text": "Cornell Note-Taking system",
+   "t": 253.1,
+   "line": 34
+  },
+  {
+   "text": "using a pen, not on a computer",
+   "t": 256.8,
+   "line": 35
+  },
+  {
+   "text": "figure out what you missed",
+   "t": 278.6,
+   "line": 37
+  },
+  {
+   "text": "a lecture brain dump",
+   "t": 286.2,
+   "line": 38
+  },
+  {
+   "text": "then poof, you all have a mock test",
+   "t": 404.4,
+   "line": 53
+  }
+ ]
+}
