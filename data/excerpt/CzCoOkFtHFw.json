@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-30T02:27:56+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "that's a lot of thermal paste",
+   "t": 212.2,
+   "line": 28
+  },
+  {
+   "text": "Intel i5-10500T",
+   "t": 223.8,
+   "line": 30
+  },
+  {
+   "text": "Flex IO port",
+   "t": 284.5,
+   "line": 38
+  },
+  {
+   "text": "HP Engage Flex Mini",
+   "t": 310.6,
+   "line": 41
+  },
+  {
+   "text": "super glue on a little 3D printed",
+   "t": 356.1,
+   "line": 46
+  },
+  {
+   "text": "2 and 1/2 gig or 10 gig network cards",
+   "t": 649.7,
+   "line": 83
+  },
+  {
+   "text": "i225V controller rather than a Realtek controller",
+   "t": 676.6,
+   "line": 87
+  },
+  {
+   "text": "a spark flies off to the side",
+   "t": 728.7,
+   "line": 93
+  },
+  {
+   "text": "Proxmons crashed",
+   "t": 779.2,
+   "line": 99
+  },
+  {
+   "text": "I just sent it",
+   "t": 867.6,
+   "line": 110
+  },
+  {
+   "text": "Intel's AMT platform",
+   "t": 920.8,
+   "line": 117
+  },
+  {
+   "text": "Mesh Commander",
+   "t": 931.1,
+   "line": 119
+  },
+  {
+   "text": "much cheaper than buying a KVM",
+   "t": 990.1,
+   "line": 126
+  },
+  {
+   "text": "Reese Goodwin",
+   "t": 1030.8,
+   "line": 131
+  },
+  {
+   "text": "short pin two to ground",
+   "t": 1037.2,
+   "line": 132
+  }
+ ],
+ "cost": 0.02229,
+ "dropped": 1
+}
