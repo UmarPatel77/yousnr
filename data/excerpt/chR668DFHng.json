@@ -1,0 +1,29 @@
+{
+ "made": "2026-12-30T02:43:11+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Hey, hey, hey",
+   "t": 17.9,
+   "line": 3
+  },
+  {
+   "text": "Heat. Heat. Heat. Heat",
+   "t": 297.5,
+   "line": 54
+  },
+  {
+   "text": "hey down",
+   "t": 373.0,
+   "line": 67
+  },
+  {
+   "text": "everybody",
+   "t": 808.2,
+   "line": 138
+  }
+ ],
+ "cost": 0.00629,
+ "dropped": 0
+}

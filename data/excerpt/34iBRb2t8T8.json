@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-30T02:44:44+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "what you can get away with saying when you look like this",
+   "t": 18.1,
+   "line": 2
+  },
+  {
+   "text": "Chad doesn't have to be nice",
+   "t": 51.2,
+   "line": 6
+  },
+  {
+   "text": "Doesn't it doesn't matter if you're rude AF if you're Chad",
+   "t": 73.3,
+   "line": 9
+  },
+  {
+   "text": "limit test the Chad",
+   "t": 80.5,
+   "line": 10
+  },
+  {
+   "text": "\"I don't like eating out",
+   "t": 267.7,
+   "line": 34
+  },
+  {
+   "text": "\"You're lucky you're attractive because your personality is genuinely questionable.\"",
+   "t": 299.3,
+   "line": 39
+  },
+  {
+   "text": "\"At least you're consistent",
+   "t": 338.3,
+   "line": 43
+  },
+  {
+   "text": "brutal brutal lens distortion pill",
+   "t": 461.4,
+   "line": 59
+  },
+  {
+   "text": "that means you're funny AF, bro",
+   "t": 537.4,
+   "line": 71
+  },
+  {
+   "text": "having a preference is fine",
+   "t": 601.5,
+   "line": 80
+  },
+  {
+   "text": "just a preference, bro",
+   "t": 620.9,
+   "line": 83
+  },
+  {
+   "text": "CBA going on dates right now.\"",
+   "t": 639.8,
+   "line": 86
+  },
+  {
+   "text": "The real man just does whatever he wants",
+   "t": 718.9,
+   "line": 96
+  }
+ ],
+ "cost": 0.01707,
+ "dropped": 1
+}
