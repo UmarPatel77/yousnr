@@ -1,0 +1,79 @@
+{
+ "made": "2026-12-30T02:09:09+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "entire separate loop that the LLM is not aware of",
+   "t": 40.0,
+   "line": 5
+  },
+  {
+   "text": "rare books, which anthropic then burns afterwards",
+   "t": 127.5,
+   "line": 15
+  },
+  {
+   "text": "250, even for a really big model",
+   "t": 160.2,
+   "line": 20
+  },
+  {
+   "text": "denial of service backdoor",
+   "t": 380.9,
+   "line": 48
+  },
+  {
+   "text": "normal evals ain't never going to catch this",
+   "t": 393.7,
+   "line": 49
+  },
+  {
+   "text": "0.0016%",
+   "t": 520.1,
+   "line": 65
+  },
+  {
+   "text": "the drop in the ocean becomes much and much smaller",
+   "t": 540.5,
+   "line": 68
+  },
+  {
+   "text": "spray and prey",
+   "t": 571.7,
+   "line": 72
+  },
+  {
+   "text": "lowly RTX 5090 card",
+   "t": 597.5,
+   "line": 75
+  },
+  {
+   "text": "sticky notes on a textbook",
+   "t": 614.5,
+   "line": 77
+  },
+  {
+   "text": "our legal department, which also does not exist",
+   "t": 731.5,
+   "line": 93
+  },
+  {
+   "text": "My lawyer has advised me to stop typing",
+   "t": 733.8,
+   "line": 94
+  },
+  {
+   "text": "If you poison the data in the wrong format",
+   "t": 856.3,
+   "line": 110
+  },
+  {
+   "text": "leveraging their scraping process against them",
+   "t": 955.4,
+   "line": 123
+  }
+ ],
+ "cost": 0.01876,
+ "dropped": 1
+}

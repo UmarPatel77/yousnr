@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-30T02:12:13+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "all of the stuff that we had to throw away",
+   "t": 52.0,
+   "line": 5
+  },
+  {
+   "text": "\"Well, Alex sucks. I could do that better.\"",
+   "t": 61.8,
+   "line": 6
+  },
+  {
+   "text": "there's no textures, there's no models, there's no meshes",
+   "t": 84.1,
+   "line": 9
+  },
+  {
+   "text": "awesome how reductive it is",
+   "t": 206.2,
+   "line": 25
+  },
+  {
+   "text": "polygons and vertices and UV coordinates and all that bullshit",
+   "t": 281.4,
+   "line": 35
+  },
+  {
+   "text": "40 compute shaders in a gigantic uh pile of",
+   "t": 422.5,
+   "line": 52
+  },
+  {
+   "text": "sad Simon, sad PlayStation 4",
+   "t": 627.6,
+   "line": 78
+  },
+  {
+   "text": "Daddy, do you like polygons?",
+   "t": 766.2,
+   "line": 96
+  },
+  {
+   "text": "18month rabbit hole",
+   "t": 1035.8,
+   "line": 130
+  },
+  {
+   "text": "10 times too slow if I'm realistic",
+   "t": 1276.5,
+   "line": 160
+  },
+  {
+   "text": "\"Oh shit.\" So we threw everything away",
+   "t": 1354.4,
+   "line": 170
+  },
+  {
+   "text": "I hate splats",
+   "t": 1362.9,
+   "line": 171
+  },
+  {
+   "text": "a cloud of point clouds of point clouds",
+   "t": 1500.6,
+   "line": 188
+  }
+ ],
+ "cost": 0.0291,
+ "dropped": 2
+}
