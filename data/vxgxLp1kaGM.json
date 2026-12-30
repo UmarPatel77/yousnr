@@ -138,5 +138,142 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-30T05:04:49+00:00"
+ "added": "2026-12-30T05:04:49+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-30T00:04:49",
+  "lines": {
+   "2": [
+    [
+     "the lake? An old answer,",
+     null
+    ],
+    [
+     "Moloch.",
+     "Molo."
+    ],
+    [
+     "In the Hebrew Bible,",
+     null
+    ],
+    [
+     "Moloch",
+     "Mooliko"
+    ],
+    [
+     "is a god linked to",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "child sacrifice. In 1956,",
+     null
+    ],
+    [
+     "Allen Ginsberg's",
+     "Alan Ginsburgg's"
+    ],
+    [
+     "poem",
+     null
+    ],
+    [
+     "Howl",
+     "Howell"
+    ],
+    [
+     "made him the monster of modern life.",
+     null
+    ],
+    [
+     "Moloch,",
+     "Mooloko,"
+    ],
+    [
+     "whose",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "mind is pure machinery. [music] In 2014, Scott Alexander wrote Meditations on",
+     null
+    ],
+    [
+     "Moloch",
+     "Moolik"
+    ],
+    [
+     "and turned the poem into game",
+     null
+    ]
+   ],
+   "17": [
+    [
+     "gossip, which Tegmark called an",
+     null
+    ],
+    [
+     "anti-Moloch.",
+     "anti-moolok."
+    ],
+    [
+     "Alexander hoped for something bigger, a friendly",
+     null
+    ],
+    [
+     "superintelligence.",
+     "super intelligence."
+    ],
+    [
+     "[music] In his words, only another god can kill",
+     null
+    ],
+    [
+     "Moloch.",
+     "Moolok."
+    ]
+   ]
+  },
+  "fixes": 9,
+  "checked_seconds": 39.0,
+  "usd": 0.0055,
+  "version": 3,
+  "flagged": [
+   [
+    "0:11",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "0:17",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "0:26",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:03",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

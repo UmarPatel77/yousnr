@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-30T05:05:09+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Nobody is evil. Nobody is stupid",
+   "t": 7.7,
+   "line": 1
+  },
+  {
+   "text": "Allen Ginsberg's poem Howl",
+   "t": 20.0,
+   "line": 3
+  },
+  {
+   "text": "Meditations on Moloch",
+   "t": 30.1,
+   "line": 4
+  },
+  {
+   "text": "multipolar trap",
+   "t": 61.8,
+   "line": 9
+  },
+  {
+   "text": "throw some value under the bus",
+   "t": 64.9,
+   "line": 9
+  },
+  {
+   "text": "nobody can stop first",
+   "t": 86.0,
+   "line": 12
+  },
+  {
+   "text": "race to the bottom",
+   "t": 110.9,
+   "line": 14
+  },
+  {
+   "text": "Everyone, one sensible choice at a time",
+   "t": 116.5,
+   "line": 16
+  },
+  {
+   "text": "anti-Moloch",
+   "t": 126.1,
+   "line": 17
+  },
+  {
+   "text": "only another god can kill Moloch",
+   "t": 133.2,
+   "line": 17
+  }
+ ],
+ "cost": 0.00713,
+ "dropped": 0
+}
