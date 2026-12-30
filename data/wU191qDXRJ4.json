@@ -657,5 +657,634 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2026-12-30T05:05:45+00:00"
+ "added": "2026-12-30T05:05:45+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2026-12-30T00:05:45",
+  "lines": {
+   "1": [
+    [
+     "might already know where this video is going to be going, but for those of you that don't, I've seen a lot of unethical",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "go on. Whether that's, you know, unethical and illegal practices,",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "successful",
+     null
+    ],
+    [
+     "white-collar",
+     "white collar"
+    ],
+    [
+     "people that get",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "done, take their",
+     null
+    ],
+    [
+     "job",
+     "jobs"
+    ],
+    [
+     "seriously.",
+     null
+    ]
+   ],
+   "4": [
+    [
+     "Well, behind closed doors, that might not be the case. And there's a lot of",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "going on behind the scenes or honestly a lot less going on behind the scenes than you might think. And you",
+     null
+    ]
+   ],
+   "5": [
+    [
+     "don't need to be working in my industry to understand the",
+     null
+    ],
+    [
+     "bullshit",
+     "[ __ ]"
+    ],
+    [
+     "that goes on and how it has essentially turned into an adult daycare. Also, just want to say real quick, thank you guys a ton for",
+     null
+    ]
+   ],
+   "20": [
+    [
+     "built assembly from scratch is not just like a few weeks or months lost. If you",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "up an outline, you're talking getting like set back years, bro. So,",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "anything. I had him try and retake these measurements so I wasn't like like tweaking or something. So he takes these measurements and the dude is like literally squeezing the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "out of the",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "seconds of them taking a look at the part, they just go, \"Yeah, we'll just change the tolerance so it's in spec.\" Like,",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "dude. You don't even want to take a second look at it. I look at my",
+     null
+    ]
+   ],
+   "28": [
+    [
+     "fucking shit",
+     "[ __ ] [ __ ]"
+    ],
+    [
+     "longer than he looked at the part before deciding to change the tolerance. Even if it's not like some super essential tolerance and maybe it",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "Like, for",
+     null
+    ],
+    [
+     "fuck's",
+     "[ __ ]"
+    ],
+    [
+     "sake, bro. This is going on some commercial aircraft, not like a refrigerator or something. You're talking about hundreds of people being on this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "and you just threw your",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "because if you were to turn around and tell the customer about misconforming at the end stage, you're totally",
+     null
+    ],
+    [
+     "fucked",
+     "[ __ ]"
+    ],
+    [
+     "and they're never going to buy from you again. But this wasn't just like a",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "adds up. Programs will literally cut whatever corners possible to keep the customer happy. But again, this isn't some whistleblower video. I'm not going to like go and say the company's",
+     null
+    ]
+   ],
+   "40": [
+    [
+     "And I don't know, maybe I drew the short straw for roles at the company you",
+     null
+    ],
+    [
+     "know",
+     ""
+    ],
+    [
+     "because I get overworked like crazy. Or maybe I'm just willing to do actual work because the",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "that goes on at these huge companies, bros, is unbelievable.",
+     null
+    ]
+   ],
+   "42": [
+    [
+     "thing that I would hear going on at the office is like adultery. It's actually",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "insane how shameless people are about this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "too. I used to have a",
+     null
+    ]
+   ],
+   "46": [
+    [
+     "I swear this dude verbatim goes, \"Oh, I gotta buy my stupid",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "wife a gift for her birthday.\" You can't make this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "up, bro. Like, they just go on",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "do next weekend. I got my kids soccer game.\" Like, holy",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "bro. You cannot be serious. I actually thought this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "was unbelievable. I couldn't believe what I was hearing. You're throwing away",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "You're just a",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "loser bum who has no boundaries or self-control. Like,",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "dude. I feel bad for those kids.",
+     null
+    ]
+   ],
+   "56": [
+    [
+     "don't put up with any",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "These guys are like the ones trying to do whatever it takes to make the customer happy like Northrup or",
+     null
+    ],
+    [
+     "Boeing",
+     "Boring"
+    ],
+    [
+     "or some",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "But when I got put in this role that has a",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "least relate. Every time I ask somebody for something at work, I have to twist the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "out of their arm just to get something done. And it's not like I'm asking them to do something completely",
+     null
+    ]
+   ],
+   "63": [
+    [
+     "and they're just like looking up",
+     null
+    ],
+    [
+     "at",
+     "into"
+    ],
+    [
+     "me and be like, \"I don't know how. You're a",
+     null
+    ],
+    [
+     "grown-ass",
+     "grown ass"
+    ],
+    [
+     "man. Figure it out, bro. I'm over here taking the heat for you not getting your",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "done.",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "I have to report",
+     null
+    ]
+   ],
+   "69": [
+    [
+     "corporate has this cushiony reputation is because you can fly under the radar pretty",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "easily if you're not held under a microscope like I am. I get not",
+     null
+    ]
+   ],
+   "70": [
+    [
+     "wanting to do more work, bro. Like I'm",
+     null
+    ],
+    [
+     "",
+     "f"
+    ],
+    [
+     "I'm on",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "salary and I'm working 10",
+     null
+    ],
+    [
+     "11-hour",
+     "11 hour"
+    ],
+    [
+     "days lately and I don't get paid overtime. It sucks. Anyways, that is the",
+     null
+    ]
+   ],
+   "81": [
+    [
+     "know about you guys, but I want some",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "that I can be proud of and have",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "to show for it. People being content with just like sitting back and jerking off all day, saying the right",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "Aerospace is an industry where you won't just lose your job, you'll",
+     null
+    ],
+    [
+     "dead-ass",
+     "dead ass"
+    ],
+    [
+     "get arrested for saying",
+     null
+    ],
+    [
+     "Fuck compliance.",
+     "[ __ ] appliance."
+    ]
+   ]
+  },
+  "fixes": 40,
+  "checked_seconds": 238.0,
+  "usd": 0.0337,
+  "version": 3,
+  "flagged": [
+   [
+    "0:08",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:23",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:27",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:34",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:32",
+    [
+     "YouTube's two transcripts disagree",
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:12",
+    [
+     "YouTube's two transcripts disagree",
+     "rare word"
+    ]
+   ],
+   [
+    "2:28",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "2:45",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "3:30",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "3:47",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "4:04",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "4:26",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "5:03",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "5:21",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "5:53",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "6:08",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "6:26",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "7:11",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "7:27",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:08",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:50",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "8:58",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "10:22",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "12:11",
+    [
+     "YouTube's two transcripts disagree",
+     "bleeped by YouTube"
+    ]
+   ]
+  ]
+ }
 }
