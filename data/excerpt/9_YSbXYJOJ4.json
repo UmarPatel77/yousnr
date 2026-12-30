@@ -1,0 +1,73 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "hundreds of thousands of zombies",
+   "t": 9.0,
+   "line": 1
+  },
+  {
+   "text": "swarms of agents",
+   "t": 25.3,
+   "line": 3
+  },
+  {
+   "text": "about 15 times faster",
+   "t": 84.2,
+   "line": 10
+  },
+  {
+   "text": "not really like a programming language nerd",
+   "t": 136.1,
+   "line": 16
+  },
+  {
+   "text": "This just looks like dependency injection to me",
+   "t": 161.8,
+   "line": 20
+  },
+  {
+   "text": "only the body changes blood reuses type checks",
+   "t": 235.2,
+   "line": 29
+  },
+  {
+   "text": "web assembly",
+   "t": 268.7,
+   "line": 33
+  },
+  {
+   "text": "I just pointed opus 5.6 to it",
+   "t": 287.4,
+   "line": 35
+  },
+  {
+   "text": "drop a Hellfire missile",
+   "t": 336.0,
+   "line": 42
+  },
+  {
+   "text": "JavaScript and TypeScript, in my opinion, need to die away",
+   "t": 395.4,
+   "line": 50
+  },
+  {
+   "text": "called Rattle",
+   "t": 442.4,
+   "line": 56
+  },
+  {
+   "text": "a language they weren't trained on",
+   "t": 507.2,
+   "line": 64
+  },
+  {
+   "text": "happy prompting",
+   "t": 529.0,
+   "line": 67
+  }
+ ]
+}

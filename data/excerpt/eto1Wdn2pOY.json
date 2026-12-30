@@ -1,0 +1,73 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "an expert just `knows more'",
+   "t": 4.4,
+   "line": 0
+  },
+  {
+   "text": "ten million bits of information every second!",
+   "t": 39.3,
+   "line": 5
+  },
+  {
+   "text": "forty-fifty bits per second",
+   "t": 46.9,
+   "line": 6
+  },
+  {
+   "text": "555-3141",
+   "t": 91.6,
+   "line": 15
+  },
+  {
+   "text": "like my office door",
+   "t": 186.4,
+   "line": 29
+  },
+  {
+   "text": "It is too small",
+   "t": 195.4,
+   "line": 30
+  },
+  {
+   "text": "file folders called schemas",
+   "t": 205.1,
+   "line": 32
+  },
+  {
+   "text": "one of the four working memory slots",
+   "t": 236.2,
+   "line": 36
+  },
+  {
+   "text": "a thin folder based on the surface features",
+   "t": 343.2,
+   "line": 50
+  },
+  {
+   "text": "shove one of the folders to the floor",
+   "t": 373.9,
+   "line": 54
+  },
+  {
+   "text": "You had cognitive overload!",
+   "t": 386.8,
+   "line": 56
+  },
+  {
+   "text": "best brain freeze moment",
+   "t": 389.9,
+   "line": 56
+  },
+  {
+   "text": "one huge physics folder",
+   "t": 454.1,
+   "line": 66
+  }
+ ]
+}
