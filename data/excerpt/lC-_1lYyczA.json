@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-30T02:21:23+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "it's like a mental whiteboard",
+   "t": 418.0,
+   "line": 50
+  },
+  {
+   "text": "conditional reasoning or cause and effect thinking",
+   "t": 435.4,
+   "line": 53
+  },
+  {
+   "text": "a very specific type of language called an implementation intention",
+   "t": 473.6,
+   "line": 58
+  },
+  {
+   "text": "put a pen or a pencil in their hand",
+   "t": 662.4,
+   "line": 84
+  },
+  {
+   "text": "not rolling on the floor with the dog",
+   "t": 855.0,
+   "line": 109
+  },
+  {
+   "text": "never set the timer for the full amount of the time",
+   "t": 971.9,
+   "line": 125
+  },
+  {
+   "text": "do you have any time robbers?",
+   "t": 1081.2,
+   "line": 140
+  },
+  {
+   "text": "checklists really tend to trigger verbal working memory",
+   "t": 1170.5,
+   "line": 151
+  },
+  {
+   "text": "four feet from the mailbox",
+   "t": 1322.1,
+   "line": 171
+  },
+  {
+   "text": "get mom off your back",
+   "t": 1544.5,
+   "line": 201
+  },
+  {
+   "text": "Carol Dweck on growth mindset",
+   "t": 1639.7,
+   "line": 213
+  },
+  {
+   "text": "action outcome exclamation",
+   "t": 1708.1,
+   "line": 222
+  },
+  {
+   "text": "prosthetic uh executive function system",
+   "t": 1871.2,
+   "line": 242
+  }
+ ],
+ "cost": 0.02788,
+ "dropped": 1
+}
