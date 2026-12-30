@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-30T02:31:00+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "exercise results in improved cognitive performance",
+   "t": 23.5,
+   "line": 3
+  },
+  {
+   "text": "i just googled executive function domains",
+   "t": 161.7,
+   "line": 20
+  },
+  {
+   "text": "how many times have you been to jail",
+   "t": 535.4,
+   "line": 66
+  },
+  {
+   "text": "weschler intelligence scale for children",
+   "t": 653.2,
+   "line": 80
+  },
+  {
+   "text": "course horsey or course i block tapping test",
+   "t": 682.8,
+   "line": 84
+  },
+  {
+   "text": "the control group of course just did",
+   "t": 792.0,
+   "line": 97
+  },
+  {
+   "text": "nothing they just lived their lives",
+   "t": 794.4,
+   "line": 98
+  },
+  {
+   "text": "low statistical power of the investigation",
+   "t": 1105.2,
+   "line": 136
+  },
+  {
+   "text": "the pre-digit",
+   "t": 1264.6,
+   "line": 155
+  },
+  {
+   "text": "i think this is a huge problem",
+   "t": 1294.0,
+   "line": 159
+  },
+  {
+   "text": "an incredibly dangerous statement to put in an",
+   "t": 1540.5,
+   "line": 189
+  },
+  {
+   "text": "they would need to have a fourth column",
+   "t": 1572.5,
+   "line": 193
+  },
+  {
+   "text": "downright",
+   "t": 1670.0,
+   "line": 205
+  },
+  {
+   "text": "irresponsible",
+   "t": 1670.6,
+   "line": 206
+  },
+  {
+   "text": "my mic wasn't plugged in",
+   "t": 1691.4,
+   "line": 208
+  }
+ ],
+ "cost": 0.02096,
+ "dropped": 0
+}

@@ -1,0 +1,49 @@
+{
+ "made": "2026-12-30T02:34:03+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Henry Ford or Andrew Carnegie or Thomas Watson",
+   "t": 11.0,
+   "line": 1
+  },
+  {
+   "text": "the planning meeting for the pre-planning meeting for the board meeting",
+   "t": 61.8,
+   "line": 7
+  },
+  {
+   "text": "dropped into a shocking zone of competence",
+   "t": 131.9,
+   "line": 16
+  },
+  {
+   "text": "there's this concept of the bottleneck",
+   "t": 174.6,
+   "line": 21
+  },
+  {
+   "text": "the resolution of the Paradox is I'm going to micromanage",
+   "t": 223.4,
+   "line": 28
+  },
+  {
+   "text": "ask the manager to ask the individual contributor to write a report",
+   "t": 259.4,
+   "line": 32
+  },
+  {
+   "text": "freaking Elon Musk is gonna show up in his Gulfstream",
+   "t": 288.9,
+   "line": 36
+  },
+  {
+   "text": "how can you possibly compete with that",
+   "t": 298.4,
+   "line": 37
+  }
+ ],
+ "cost": 0.01006,
+ "dropped": 1
+}
