@@ -1,0 +1,68 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "it has multiplayer",
+   "t": 14.1,
+   "line": 1
+  },
+  {
+   "text": "going to steal this approach",
+   "t": 32.2,
+   "line": 4
+  },
+  {
+   "text": "I just asked it to add it",
+   "t": 87.6,
+   "line": 12
+  },
+  {
+   "text": "stuck to whatever other people did",
+   "t": 118.9,
+   "line": 16
+  },
+  {
+   "text": "mission control",
+   "t": 127.5,
+   "line": 17
+  },
+  {
+   "text": "a nice cat and everything",
+   "t": 144.9,
+   "line": 19
+  },
+  {
+   "text": "Christmas look",
+   "t": 179.2,
+   "line": 23
+  },
+  {
+   "text": "absolutely is useless in this case",
+   "t": 191.3,
+   "line": 25
+  },
+  {
+   "text": "I don't have anything like anything bad to say about T3",
+   "t": 345.0,
+   "line": 45
+  },
+  {
+   "text": "T3 is going to copy that 100%",
+   "t": 365.6,
+   "line": 48
+  },
+  {
+   "text": "Pyro doesn't have an opinion",
+   "t": 493.1,
+   "line": 64
+  },
+  {
+   "text": "406 tokens",
+   "t": 585.9,
+   "line": 76
+  }
+ ]
+}

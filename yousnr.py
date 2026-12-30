@@ -444,6 +444,10 @@ class TranscriptNotLoaded(RuntimeError):
     videos still work, so this pauses only this video for a while instead of all new videos."""
 
 
+class NobodyTalks(Exception):
+    """Only background music, which YouTube's captions took for a few words."""
+
+
 class MusicVideo(Exception):
     pass
 
@@ -519,6 +523,16 @@ def song_like(meta, segs):
     if repeat >= 0.06 and minutes <= 8:
         return f"short, and {repeat:.0%} of it repeats"
     return None
+
+
+# What YouTube's captions make of music when nobody talks: "Hey, hey, hey. Heat. Heat."
+_NOISE = set("hey heat oh ooh ah uh um yeah yo woo whoa ha hmm mm la na da down up go baby everybody music applause".split())
+
+
+def nobody_talks(segs):
+    """True if the only words are the few that YouTube hears in background music."""
+    said = re.findall(r"[^\W_]+", " ".join(re.sub(r"\[[^\[\]]*\]", " ", s.get("text") or "") for s in segs or []).lower())
+    return len(said) >= 10 and sum(w in _NOISE for w in said) >= .95 * len(said)
 
 
 def music_check(meta, segs=None):
@@ -629,6 +643,8 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
                 meta[k] = v
     if not allow_music:
         music_check(meta, segs)                # a Music-category video: the transcript decides
+        if nobody_talks(segs):
+            raise NobodyTalks("only background music")
     d = meta
     d["description"] = (d.get("description") or "")[:5000]
     if chapters:
@@ -1321,6 +1337,19 @@ def fetch_browser(vid, show=False, offscreen=False, patient=False):
 
             heard()
             best = max(parsed, key=lambda r: len(r[0]), default=([], [], ""))
+            at = next((i for i, r in enumerate(parsed) if r is best), None)
+            if best[0] and not closed and (lines_lost(replies[at][1]) or hole(best[0]) is not None):
+                was, n, lost = len(best[0]), len(replies), lines_lost(replies[at][1])
+                for _ in range(2):
+                    page.evaluate(_AGAIN_JS, vid)
+                    page.wait_for_timeout(300)
+                    heard()
+                    for r in parsed[n:]:
+                        best = fuller(best, r)
+                    if len(best[0]) > was:
+                        break
+                say(f"lines seemed to be missing ({lost} by YouTube's count); asked again: {was} -> {len(best[0])} lines")
+                step(f"asked again: {was} -> {len(best[0])} lines")
             if not best[0] and not closed:
                 dom = page.evaluate(_DOM_JS)
         except (TranscriptsDisabled, VideoUnavailable):
@@ -1394,6 +1423,44 @@ def _parse_get_panel(resp):
     for a, b in zip(segs, segs[1:]):
         a["dur"] = round(b["start"] - a["start"], 3)
     return segs, chapters
+
+
+def lines_lost(resp):
+    """How many of the panel's lines a reply is missing: YouTube numbers them from 0, headings included. Lines that
+    came in a shape _parse_get_panel can't read count too."""
+    items = [v for k, v in _walk(resp) if k == "macroMarkersPanelItemViewModel" and isinstance(v, dict)]
+    known = [v for v in items if any(k in ("transcriptSegmentViewModel", "timelineChapterViewModel") for k, _ in _walk(v))]
+    nums = {v["index"] for v in known if isinstance(v.get("index"), int)}
+    return max(nums) + 1 - len(nums) if nums else 0
+
+
+def hole(segs):
+    """The first line that lasts far too long for its words and stops in the middle of a sentence, or None: the line
+    after it is probably missing. (Now and then it's just someone pausing.)"""
+    size = [len(s["text"].split()) for s in segs]
+    lasts = [b["start"] - a["start"] for a, b in zip(segs, segs[1:])]
+    for i, g in enumerate(lasts):
+        if g <= 11 or not segs[i]["text"][-1:].isalpha():
+            continue
+        near = sorted(size[j] / max(.5, lasts[j]) for j in range(max(0, i - 6), min(len(lasts), i + 7)) if j != i)
+        if len(near) >= 6 and near[len(near) // 2] > 2 and size[i] / g < .62 * near[len(near) // 6]:
+            return i
+    return None
+
+
+# Ask YouTube for the panel's lines again, from its own page. (On Dec 28 and 29, 2026, its reply was missing 1 to 4
+# lines from the middle of three videos; asked later, it gave them all.)
+_AGAIN_JS = r"""async (vid) => { try {
+  await fetch('/youtubei/v1/get_panel?prettyPrint=false', {method: 'POST', headers: {'content-type': 'application/json'},
+    body: JSON.stringify({context: ytcfg.get('INNERTUBE_CONTEXT'), panelId: 'PAmodern_transcript_view',
+      params: btoa('\xaa\x09\x0f\x0a\x0b' + vid + '\x18\x01')})});
+  return true; } catch (e) { return false; } }"""
+
+
+def fuller(first, second):
+    """The second reply, if it's the same transcript as the first with more lines in it. Otherwise the first."""
+    have, now = {s["text"] for s in first[0]}, {s["text"] for s in second[0]}
+    return second if len(second[0]) > len(first[0]) and len(have & now) >= .8 * len(have) else first
 
 
 def _parse_panel(resp):
@@ -2070,6 +2137,7 @@ REASONS = {
     "no_captions": ("No captions yet", "YouTube didn’t have captions for this video when we checked. New uploads usually "
                     "get them within a few hours, so try again later."),
     "music": ("Music videos aren’t on YouSNR", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
+    "no_talk": ("Nobody talks in this video", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
     "unavailable": ("This video isn’t available", "It may be private, removed, age-restricted or region-locked."),
     "busy": ("Busy right now", "YouTube asked us to slow down. Try again in about {mins}."),
     "full": ("Busy right now", "Other new videos are ahead of this one. Try again in about {mins}."),
@@ -2347,11 +2415,12 @@ class Fetcher:
                     self.cooldown_until = time.time() + BLOCK_COOLDOWN
                     print(f"  YouTube says slow down ({name}); pausing new fetches for {BLOCK_COOLDOWN // 60} min")
                     return 503, "application/json", json.dumps({"error": "busy", "retry": BLOCK_COOLDOWN})
-                reason = ("music" if name == "MusicVideo" else "no_captions" if name in NO_TRANSCRIPT
+                reason = ("music" if name == "MusicVideo" else "no_talk" if name == "NobodyTalks"
+                          else "no_captions" if name in NO_TRANSCRIPT
                           else "unavailable" if name in UNAVAILABLE else "not_loaded" if name == "TranscriptNotLoaded"
                           else None)
                 if reason:
-                    retry = 30 * 86400 if reason == "music" else NOT_LOADED_RETRY if reason == "not_loaded" else MISSING_RETRY
+                    retry = 30 * 86400 if reason in ("music", "no_talk") else NOT_LOADED_RETRY if reason == "not_loaded" else MISSING_RETRY
                     if reason == "no_captions":
                         published = getattr(e, "published", "") or ""
                         fresh = published and time.strftime("%Y%m%d", time.gmtime(time.time() - 2 * 86400)) <= published

@@ -1,0 +1,73 @@
+{
+ "made": "2026-12-30T02:08:33+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "This is what you call a hillbilly eviction",
+   "t": 1.2,
+   "line": 0
+  },
+  {
+   "text": "It was a Dixie cup",
+   "t": 56.9,
+   "line": 10
+  },
+  {
+   "text": "the smallest fucking bag of Doritos",
+   "t": 70.3,
+   "line": 12
+  },
+  {
+   "text": "braces on fucking baby teeth",
+   "t": 123.5,
+   "line": 23
+  },
+  {
+   "text": "we can buy us a Dollar General",
+   "t": 207.3,
+   "line": 36
+  },
+  {
+   "text": "a busy street in the middle of nowhere",
+   "t": 285.7,
+   "line": 51
+  },
+  {
+   "text": "sex in a shell",
+   "t": 585.2,
+   "line": 88
+  },
+  {
+   "text": "flying around in Vietnam and having a good time",
+   "t": 623.3,
+   "line": 95
+  },
+  {
+   "text": "Those were Tom's turkeys",
+   "t": 681.0,
+   "line": 104
+  },
+  {
+   "text": "judge, jury, and executioner",
+   "t": 773.2,
+   "line": 116
+  },
+  {
+   "text": "I thought that was the fucking phone number",
+   "t": 910.9,
+   "line": 135
+  },
+  {
+   "text": "get him back to the nursing home",
+   "t": 986.5,
+   "line": 148
+  },
+  {
+   "text": "typically the land cannot be depreciated",
+   "t": 1179.8,
+   "line": 173
+  }
+ ]
+}

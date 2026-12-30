@@ -1,0 +1,68 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "a $10 billion company",
+   "t": 6.9,
+   "line": 0
+  },
+  {
+   "text": "Paul Buchheit",
+   "t": 16.5,
+   "line": 1
+  },
+  {
+   "text": "Obsession focused frugality and love",
+   "t": 24.5,
+   "line": 2
+  },
+  {
+   "text": "20 teams of strong Founders that didn't have ideas",
+   "t": 54.9,
+   "line": 6
+  },
+  {
+   "text": "they all failed",
+   "t": 59.2,
+   "line": 7
+  },
+  {
+   "text": "incredible on paper they never execute",
+   "t": 160.5,
+   "line": 19
+  },
+  {
+   "text": "compare that founder to Brian chesky",
+   "t": 184.0,
+   "line": 22
+  },
+  {
+   "text": "disappointed 100% of the time",
+   "t": 186.4,
+   "line": 23
+  },
+  {
+   "text": "underestimate exponential growth",
+   "t": 206.3,
+   "line": 25
+  },
+  {
+   "text": "a startup as a resume item",
+   "t": 270.6,
+   "line": 33
+  },
+  {
+   "text": "I got scared and did it anyway",
+   "t": 317.5,
+   "line": 39
+  },
+  {
+   "text": "a founder that I thought was only okay",
+   "t": 329.0,
+   "line": 40
+  }
+ ]
+}

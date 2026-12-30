@@ -1,0 +1,63 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "fastest growing uh company of its kind",
+   "t": 18.9,
+   "line": 0
+  },
+  {
+   "text": "we never saw other co-working spaces",
+   "t": 33.2,
+   "line": 2
+  },
+  {
+   "text": "a baby clothing company",
+   "t": 35.9,
+   "line": 2
+  },
+  {
+   "text": "May of 08 the world was crashing",
+   "t": 59.8,
+   "line": 5
+  },
+  {
+   "text": "a green shared office space",
+   "t": 88.2,
+   "line": 9
+  },
+  {
+   "text": "used to call them tenants",
+   "t": 96.6,
+   "line": 10
+  },
+  {
+   "text": "today we only have members",
+   "t": 98.5,
+   "line": 10
+  },
+  {
+   "text": "don't be chasing the exit",
+   "t": 164.9,
+   "line": 19
+  },
+  {
+   "text": "go get a job with corporate America",
+   "t": 170.5,
+   "line": 19
+  },
+  {
+   "text": "the money will follow",
+   "t": 175.1,
+   "line": 20
+  },
+  {
+   "text": "five businesses to get to",
+   "t": 185.2,
+   "line": 21
+  }
+ ]
+}

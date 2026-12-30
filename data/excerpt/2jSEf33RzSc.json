@@ -1,0 +1,63 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "they believe that cramming works",
+   "t": 52.6,
+   "line": 6
+  },
+  {
+   "text": "it only took me one test",
+   "t": 62.8,
+   "line": 8
+  },
+  {
+   "text": "two tests on the same day?",
+   "t": 112.5,
+   "line": 15
+  },
+  {
+   "text": "forgetting everything just before the test",
+   "t": 143.2,
+   "line": 19
+  },
+  {
+   "text": "vicious cycle of longer and longer cramming sessions",
+   "t": 169.3,
+   "line": 22
+  },
+  {
+   "text": "Start studying on day 1 and never stop!",
+   "t": 176.5,
+   "line": 23
+  },
+  {
+   "text": "the 10,000 hour rule",
+   "t": 257.8,
+   "line": 33
+  },
+  {
+   "text": "happens when we sleep",
+   "t": 322.2,
+   "line": 41
+  },
+  {
+   "text": "24 hours before a test?\"",
+   "t": 380.5,
+   "line": 49
+  },
+  {
+   "text": "the exact same thing you would do in any other",
+   "t": 390.3,
+   "line": 51
+  },
+  {
+   "text": "skipping classes to study",
+   "t": 429.4,
+   "line": 56
+  }
+ ]
+}

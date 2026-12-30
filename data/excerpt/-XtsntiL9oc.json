@@ -1,0 +1,68 @@
+{
+ "made": "2026-12-30T02:08:32+00:00",
+ "v": 3,
+ "model": "claude-opus-5-6 (chat)",
+ "pinned": true,
+ "fragments": [
+  {
+   "text": "I don't like school",
+   "t": 86.9,
+   "line": 10
+  },
+  {
+   "text": "speed reading tests",
+   "t": 112.8,
+   "line": 13
+  },
+  {
+   "text": "213 words",
+   "t": 131.3,
+   "line": 16
+  },
+  {
+   "text": "that must be the top speed",
+   "t": 159.5,
+   "line": 19
+  },
+  {
+   "text": "a young girl Maureen",
+   "t": 171.3,
+   "line": 21
+  },
+  {
+   "text": "she said 314",
+   "t": 186.9,
+   "line": 22
+  },
+  {
+   "text": "that's what you're born with",
+   "t": 220.0,
+   "line": 27
+  },
+  {
+   "text": "I had already become begun to become a delinquent",
+   "t": 227.2,
+   "line": 28
+  },
+  {
+   "text": "beginning to become male",
+   "t": 262.2,
+   "line": 32
+  },
+  {
+   "text": "I saw a muscle",
+   "t": 307.0,
+   "line": 37
+  },
+  {
+   "text": "the architect of my body",
+   "t": 319.5,
+   "line": 38
+  },
+  {
+   "text": "my teacher must be wrong",
+   "t": 346.9,
+   "line": 41
+  }
+ ]
+}
