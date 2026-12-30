@@ -1,0 +1,69 @@
+{
+ "made": "2026-12-30T02:24:52+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Codex ratted Claude out",
+   "t": 23.9,
+   "line": 3
+  },
+  {
+   "text": "five separate versions containing Umber Finch",
+   "t": 29.5,
+   "line": 4
+  },
+  {
+   "text": "It could fingerprint your physical computer",
+   "t": 69.2,
+   "line": 9
+  },
+  {
+   "text": "that really seems like bait",
+   "t": 197.5,
+   "line": 25
+  },
+  {
+   "text": "Umber Finch was the hook that skewered you through your face",
+   "t": 201.7,
+   "line": 26
+  },
+  {
+   "text": "it's earned in drips and it's lost in buckets",
+   "t": 464.8,
+   "line": 60
+  },
+  {
+   "text": "silently overrode instructions on average 36% of the time",
+   "t": 566.8,
+   "line": 73
+  },
+  {
+   "text": "I know better than you",
+   "t": 591.8,
+   "line": 76
+  },
+  {
+   "text": "only for you and I, the peasants",
+   "t": 617.3,
+   "line": 79
+  },
+  {
+   "text": "Claude Opus silently cut protein data",
+   "t": 667.7,
+   "line": 86
+  },
+  {
+   "text": "lying, lying, lying, lying. And then when caught, framing it as safety",
+   "t": 740.0,
+   "line": 96
+  },
+  {
+   "text": "EA has a lying problem",
+   "t": 844.9,
+   "line": 110
+  }
+ ],
+ "cost": 0.0172,
+ "dropped": 2
+}
