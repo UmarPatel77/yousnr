@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-30T02:06:05+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "the 3090 index continues to go up",
+   "t": 3.2,
+   "line": 1
+  },
+  {
+   "text": "842 bucks for a 3090. Um, absurd",
+   "t": 21.6,
+   "line": 3
+  },
+  {
+   "text": "speed ran the entire roller coaster",
+   "t": 169.4,
+   "line": 23
+  },
+  {
+   "text": "a 4 gigabyte non-consensual AI model",
+   "t": 442.7,
+   "line": 59
+  },
+  {
+   "text": "Fable just nuked my usage so badly",
+   "t": 535.9,
+   "line": 71
+  },
+  {
+   "text": "this term meat proxy was born",
+   "t": 653.4,
+   "line": 87
+  },
+  {
+   "text": "uncomfortably close on the Artificial Analysis scores",
+   "t": 710.6,
+   "line": 95
+  },
+  {
+   "text": "Live nerf bench",
+   "t": 781.7,
+   "line": 105
+  },
+  {
+   "text": "I will unsubscribe if you continue putting INSANE in the title",
+   "t": 802.8,
+   "line": 109
+  },
+  {
+   "text": "perverse incentive to either catastrophize",
+   "t": 813.9,
+   "line": 111
+  },
+  {
+   "text": "as the AI would say, you should sit with that",
+   "t": 947.4,
+   "line": 129
+  },
+  {
+   "text": "they wrecked us. They wrecked us",
+   "t": 1053.2,
+   "line": 144
+  },
+  {
+   "text": "hey, Opus, like create a quant. It doesn't work",
+   "t": 1348.1,
+   "line": 181
+  }
+ ],
+ "cost": 0.02234,
+ "dropped": 3
+}
