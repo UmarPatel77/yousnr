@@ -1,0 +1,64 @@
+{
+ "made": "2026-12-30T02:02:51+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "really just don't settle",
+   "t": 19.6,
+   "line": 2
+  },
+  {
+   "text": "Eric took us over a year to",
+   "t": 40.3,
+   "line": 4
+  },
+  {
+   "text": "you're never going to question the equity you gave up",
+   "t": 52.8,
+   "line": 6
+  },
+  {
+   "text": "have a healthy disregard for the impossible",
+   "t": 99.2,
+   "line": 12
+  },
+  {
+   "text": "it's often easier to have",
+   "t": 116.6,
+   "line": 14
+  },
+  {
+   "text": "aggressive goals",
+   "t": 118.1,
+   "line": 15
+  },
+  {
+   "text": "robots that are 10 times less complicated than your competitors",
+   "t": 143.2,
+   "line": 18
+  },
+  {
+   "text": "it's okay to solve a hard problem",
+   "t": 158.9,
+   "line": 20
+  },
+  {
+   "text": "Jeff Bezos at Amazon",
+   "t": 171.8,
+   "line": 22
+  },
+  {
+   "text": "the VC bandwagon",
+   "t": 202.1,
+   "line": 26
+  },
+  {
+   "text": "my guess is like one one a year",
+   "t": 228.9,
+   "line": 29
+  }
+ ],
+ "cost": 0.00899,
+ "dropped": 1
+}

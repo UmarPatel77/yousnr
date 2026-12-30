@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-30T02:02:57+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "it's very easy to set your aspirations low",
+   "t": 12.0,
+   "line": 1
+  },
+  {
+   "text": "he went to Cornell instead",
+   "t": 39.4,
+   "line": 5
+  },
+  {
+   "text": "an ivy league university as a safety school",
+   "t": 44.4,
+   "line": 5
+  },
+  {
+   "text": "shop class on steroids",
+   "t": 72.9,
+   "line": 9
+  },
+  {
+   "text": "nobody majors in music at IIT",
+   "t": 90.4,
+   "line": 11
+  },
+  {
+   "text": "leave their American counterparts in the dust",
+   "t": 100.0,
+   "line": 12
+  },
+  {
+   "text": "IIT somehow breaks the mold",
+   "t": 122.6,
+   "line": 15
+  },
+  {
+   "text": "might be mistaken for cell blocks",
+   "t": 157.4,
+   "line": 19
+  },
+  {
+   "text": "they deserve to be here",
+   "t": 175.9,
+   "line": 21
+  },
+  {
+   "text": "slip somebody a couple of rupes",
+   "t": 178.2,
+   "line": 21
+  }
+ ],
+ "cost": 0.00735,
+ "dropped": 0
+}

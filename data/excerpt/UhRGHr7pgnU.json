@@ -1,0 +1,84 @@
+{
+ "made": "2026-12-30T02:03:00+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "I was the first to call BS",
+   "t": 11.1,
+   "line": 1
+  },
+  {
+   "text": "Open Code, the best coding agent in existence",
+   "t": 33.3,
+   "line": 3
+  },
+  {
+   "text": "open without VC-backed money",
+   "t": 114.5,
+   "line": 15
+  },
+  {
+   "text": "Big Pickle",
+   "t": 242.5,
+   "line": 33
+  },
+  {
+   "text": "Minimax which according to Anthropic is a",
+   "t": 254.4,
+   "line": 34
+  },
+  {
+   "text": "which with clothes can happen every hour",
+   "t": 299.0,
+   "line": 40
+  },
+  {
+   "text": "this makes zero sense",
+   "t": 381.3,
+   "line": 51
+  },
+  {
+   "text": "make you feel like you're making yourself obsolete",
+   "t": 464.8,
+   "line": 62
+  },
+  {
+   "text": "All it is is some prompt injection",
+   "t": 583.2,
+   "line": 78
+  },
+  {
+   "text": "does feel like well AI generated skills",
+   "t": 664.7,
+   "line": 88
+  },
+  {
+   "text": "It's LinkedIn slot ready",
+   "t": 928.7,
+   "line": 122
+  },
+  {
+   "text": "95% okay",
+   "t": 938.3,
+   "line": 123
+  },
+  {
+   "text": "skimming through sub agents",
+   "t": 980.4,
+   "line": 128
+  },
+  {
+   "text": "from the comfort of my",
+   "t": 1029.5,
+   "line": 134
+  },
+  {
+   "text": "It's deeply integrated into everything I do",
+   "t": 1123.2,
+   "line": 146
+  }
+ ],
+ "cost": 0.0207,
+ "dropped": 1
+}

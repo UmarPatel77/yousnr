@@ -1,0 +1,59 @@
+{
+ "made": "2026-12-30T02:02:47+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "an insult to the complex human brain",
+   "t": 71.5,
+   "line": 7
+  },
+  {
+   "text": "alphabetize cards very rapidly",
+   "t": 122.5,
+   "line": 13
+  },
+  {
+   "text": "a completely different kind of intelligence",
+   "t": 146.3,
+   "line": 16
+  },
+  {
+   "text": "we're not really good at arithmetic",
+   "t": 163.8,
+   "line": 18
+  },
+  {
+   "text": "two different specializations",
+   "t": 190.6,
+   "line": 21
+  },
+  {
+   "text": "any machine that's computerized is a robot",
+   "t": 234.2,
+   "line": 27
+  },
+  {
+   "text": "what we used to call servants",
+   "t": 263.5,
+   "line": 30
+  },
+  {
+   "text": "when the automobile was invented",
+   "t": 307.7,
+   "line": 36
+  },
+  {
+   "text": "hardly find any place to put the automobiles",
+   "t": 319.8,
+   "line": 38
+  },
+  {
+   "text": "when we discovered the electron in 1895",
+   "t": 364.9,
+   "line": 44
+  }
+ ],
+ "cost": 0.0087,
+ "dropped": 0
+}

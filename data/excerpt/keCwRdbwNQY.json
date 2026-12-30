@@ -1,0 +1,74 @@
+{
+ "made": "2026-12-30T02:02:54+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "speeds and feeds",
+   "t": 67.9,
+   "line": 7
+  },
+  {
+   "text": "mips and megahertz",
+   "t": 71.0,
+   "line": 8
+  },
+  {
+   "text": "milk was good for you it's a lie",
+   "t": 79.7,
+   "line": 9
+  },
+  {
+   "text": "got milk doesn't even talk about the product",
+   "t": 88.7,
+   "line": 10
+  },
+  {
+   "text": "Nike sells a commodity they sell shoes",
+   "t": 105.3,
+   "line": 12
+  },
+  {
+   "text": "Apple spends a fortune on Advertising you'd never know it",
+   "t": 133.7,
+   "line": 16
+  },
+  {
+   "text": "Chiat Day",
+   "t": 154.6,
+   "line": 18
+  },
+  {
+   "text": "1984",
+   "t": 165.5,
+   "line": 20
+  },
+  {
+   "text": "people with passion can change the world for",
+   "t": 209.2,
+   "line": 25
+  },
+  {
+   "text": "think",
+   "t": 329.6,
+   "line": 41
+  },
+  {
+   "text": "the round pegs in the square",
+   "t": 365.0,
+   "line": 45
+  },
+  {
+   "text": "glorify or vilify them",
+   "t": 380.8,
+   "line": 47
+  },
+  {
+   "text": "thing you can't do is ignore them",
+   "t": 384.2,
+   "line": 48
+  }
+ ],
+ "cost": 0.00919,
+ "dropped": 0
+}
