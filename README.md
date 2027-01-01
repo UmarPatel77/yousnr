@@ -158,8 +158,9 @@ Safety limits (top of the server section in `yousnr.py`):
 - a video that doesn't exist, is private or has no captions is answered in seconds, from what YouTube's own page says, and only that video waits for a re-check (6 hours, or as above). Until Dec 24, 2026 the cloud server took a made-up video ID for "too many requests" and paused every new video for 15 minutes
 
 **Livestreams:** YouTube's own page says whether a video is live, scheduled or only just over, and the server believes it before looking at captions. A stream can have live captions, and a transcript made from those would stop in the middle for good, so nothing is saved until the recording is ready.
-- **Still live:** the page says how long it's been going and to come back when it's over (checked again every 10 minutes at most). Past 12 hours it adds that YouTube may not keep a recording.
+- **Still live:** the page says how long it's been going and to come back when it's over (checked again every 10 minutes at most). Past 12 hours it says instead that YouTube may not keep a recording.
 - **Scheduled, or ended in the last two days without captions:** says so, checked again after 30 minutes.
+- **Over, with no recording:** says so, checked again after 6 hours.
 - **"Catch me up"**, on the still-live page, is a question, not a feature: would people pay $0.50 per hour of stream to read what's been said so far? It says it's coming soon and charges nothing. `yousnr live` shows how many saw it and how many pressed it, per stream; the totals are public in `/api/health` (`live`). Each visitor counts once per stream, and no addresses are kept (`data/_live_wanted.json`, on the server only).
 
 **How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step, also if it was turned away. On the cloud server that's about 9 seconds (Dec 2026).
