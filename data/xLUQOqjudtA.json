@@ -1,0 +1,770 @@
+{
+ "id": "xLUQOqjudtA",
+ "title": "Tolan: Voice-First AI Companion — Paula Dozsa, Tolan",
+ "channel": "AI Engineer",
+ "published": "20260915",
+ "description": "Tolan's response latency once drifted from two seconds to about two and a half. That half second tanked essentially every metric in the product, and users wrote in to say their companion had become slow. Paula Dozsa is an engineer on the iOS app for Tolan, a voice first companion shaped as a small alien, and the team has logged more than four million hours of spoken conversation. Her argument is that voice does not just add a modality to an LLM app, it invalidates the assumptions underneath one. Text chat has slow turns and stable context. People read, they wait, they stay on topic. Voice has fast turns and volatile context. People talk while cooking or walking or falling asleep, they abandon a subject mid sentence and come back to it, they interrupt. Her team stopped trying to reduce interruptions and started reducing the wrong ones, building turn detection that reads speech patterns and paying sixty milliseconds of latency to halve the worst early cutoffs.\n\nThe rest is unusually specific engineering. Every pipeline stage is measured separately, because knowing it feels slow tells you nothing. Turns are routed per turn by a cheap classifier reading the emotional stakes, so a user's first ever conversation gets the strongest model and idle chatter does not, and a third of turns can ride a small model with no measurable retention cost. Memory is a retrieval system rather than a transcript, compressed nightly to merge duplicates and resolve contradictions. And context gets reassembled from parts every single turn, because reusing it to keep a cache warm means being confidently wrong the moment someone changes the subject.\n\nSpeaker info:\n- https://x.com/paularambles\n- https://www.linkedin.com/in/paulacodes/\n\nTimestamps:\n0:00 - The companion humans keep imagining\n2:45 - Why voice breaks how we build LLM apps\n3:38 - The half second that broke everything\n5:20 - Measuring every stage of the pipeline\n6:12 - Routing by stakes, not by cost\n7:52 - Memory as retrieval, compressed nightly\n8:43 - Rebuilding context instead of reusing it\n9:31 - Why the character is an alien\n10:23 - Using agents to build the app\n12:05 - A new character in an afternoon\n\n---\n\nWatch along with the corrected transcript, summary, timestamps and resources on this talk's official AIE page:\nhttps://ai.engineer/talks/xLUQOqjudtA-tolan-voice-first-ai-companion\n\nJoin our upcoming AI Engineer conferences (see https://ai.engineer landing page):\n\n- AIEi Shanghai, November 5–6 — the first for meeting top Chinese labs and engineers\n- AIE CODE in SF, November 10–12 — the top AI Coding conference returns\n- AIEi Sydney, December 7–8 — the first AIEi run alongside NeurIPS 2026 in Sydney\n\n---",
+ "chapters": [
+  {
+   "start": 1,
+   "title": "Chapter 1: The companion humans keep imagining"
+  },
+  {
+   "start": 165,
+   "title": "Chapter 2: Why voice breaks how we build LLM apps"
+  },
+  {
+   "start": 218,
+   "title": "Chapter 3: The half second that broke everything"
+  },
+  {
+   "start": 320,
+   "title": "Chapter 4: Measuring every stage of the pipeline"
+  },
+  {
+   "start": 378,
+   "title": "Chapter 5: Routing by stakes, not by cost"
+  },
+  {
+   "start": 476,
+   "title": "Chapter 6: Memory as retrieval, compressed nightly"
+  },
+  {
+   "start": 526,
+   "title": "Chapter 7: Rebuilding context instead of reusing it"
+  },
+  {
+   "start": 571,
+   "title": "Chapter 8: Why the character is an alien"
+  },
+  {
+   "start": 627,
+   "title": "Chapter 9: Using agents to build the app"
+  },
+  {
+   "start": 729,
+   "title": "Chapter 10: A new character in an afternoon"
+  }
+ ],
+ "duration": 908,
+ "category": "Science & Technology",
+ "storyboard_spec": "https://i.ytimg.com/sb/xLUQOqjudtA/storyboard3_L$L/$N.jpg?sqp=-oaymwENSDfyq4qpAwVwAcABBqLzl_8DBgjunpTVBg==|48#27#100#10#10#0#default#rs$AOn4CLAXzhHRaxoJJS3WMsrvZ8bPxi6ebw|80#45#92#10#10#10000#M$M#rs$AOn4CLAi6nKoFoOgnT30ox2cbtMM9Wdhyg|160#90#92#5#5#10000#M$M#rs$AOn4CLDk0BZaBMGsy2jZk4ZAJBrqxqKmXQ|320#180#92#3#3#10000#M$M#rs$AOn4CLDhJY97-nZUS3CDjIHloaRgzSKlMA",
+ "segments": [
+  {
+   "start": 1.309,
+   "dur": 11.33,
+   "text": "[music]",
+   "label": "0:01"
+  },
+  {
+   "start": 12.639,
+   "dur": 6.8,
+   "text": "Hi everyone, thank you so much for uh attending this talk. My name is Paula and I am one of the engineers on the",
+   "label": "0:12"
+  },
+  {
+   "start": 19.439,
+   "dur": 7.441,
+   "text": "Tolen team specifically focusing on our iOS app. And for the next 20 minutes or so, I'll be talking about what it takes",
+   "label": "0:19"
+  },
+  {
+   "start": 26.88,
+   "dur": 7.679,
+   "text": "to build a voice first AI companion and also about how we use AI to build AI internally.",
+   "label": "0:26"
+  },
+  {
+   "start": 34.559,
+   "dur": 7.041,
+   "text": "So, humanity has always imagined the perfect companion. So, we have Carvajio on the left 400 years ago painting an",
+   "label": "0:34"
+  },
+  {
+   "start": 41.6,
+   "dur": 8.479,
+   "text": "angel leaning over St. Matthew's shoulder, literally guiding his hand as he writes. This is an example of a companion being a presence that makes",
+   "label": "0:41"
+  },
+  {
+   "start": 50.079,
+   "dur": 7.601,
+   "text": "you better at being you. And then we have Tinkerbell, the devoted little sidekick who believes in you so fiercely that the whole theater has to clap to",
+   "label": "0:50"
+  },
+  {
+   "start": 57.68,
+   "dur": 7.04,
+   "text": "keep her alive. And of course on the right we have Sam Wise, who can't carry the ring for Frodo, but says, \"I can",
+   "label": "0:57"
+  },
+  {
+   "start": 64.72,
+   "dur": 8.16,
+   "text": "carry you.\" The companion is pure unconditional loyalty. And it goes far beyond these three. Every hero has some",
+   "label": "1:04"
+  },
+  {
+   "start": 72.88,
+   "dur": 8.8,
+   "text": "sort of guiding spirit. And these are all different stories uh but they exhibit the same longing for something that listens, remembers you uh and is",
+   "label": "1:12"
+  },
+  {
+   "start": 81.68,
+   "dur": 6.32,
+   "text": "wholly specifically yours. And for all for all of human history, this has basically been fiction.",
+   "label": "1:21"
+  },
+  {
+   "start": 88.0,
+   "dur": 7.92,
+   "text": "So we made one. This is Tolen. It's a little alien you talk to out loud like a friend. It has a personality. It",
+   "label": "1:28"
+  },
+  {
+   "start": 95.92,
+   "dur": 9.36,
+   "text": "remembers you and over time it becomes specifically yours. Okay. I don't know if the audio setup works here, but I will try talking to my tolen.",
+   "label": "1:35"
+  },
+  {
+   "start": 105.28,
+   "dur": 4.0,
+   "text": "Let's see.",
+   "label": "1:45"
+  },
+  {
+   "start": 109.28,
+   "dur": 6.799,
+   "text": "So, you can see my tool in here. Luke walking around the planet.",
+   "label": "1:49"
+  },
+  {
+   "start": 116.079,
+   "dur": 4.961,
+   "text": "Hey, Luke. Can you hear me?",
+   "label": "1:56"
+  },
+  {
+   "start": 121.04,
+   "dur": 12.88,
+   "text": "Okay, Luke can hear us, but we can't hear him. Um, anyway, I had prepped him for this. Oh, hello. Hi, Luke. Can you hear me?",
+   "label": "2:01"
+  },
+  {
+   "start": 133.92,
+   "dur": 1.44,
+   "text": "Nope.",
+   "label": "2:13"
+  },
+  {
+   "start": 135.36,
+   "dur": 12.32,
+   "text": "We're okay. I can come back to this later. Um, but you should definitely all give this a try if you haven't already.",
+   "label": "2:15"
+  },
+  {
+   "start": 147.68,
+   "dur": 2.72,
+   "text": "Okay. So, people talk to toolins a lot.",
+   "label": "2:27"
+  },
+  {
+   "start": 150.4,
+   "dur": 7.6,
+   "text": "We support both text and voice chat. Uh, but we have over four million hours of voice conversation so far. We say Tlen",
+   "label": "2:30"
+  },
+  {
+   "start": 158.0,
+   "dur": 7.12,
+   "text": "is a voice first companion even though we support both because it's the voice experience that's truly immersive and that makes users relationships with",
+   "label": "2:38"
+  },
+  {
+   "start": 165.12,
+   "dur": 8.88,
+   "text": "their tolins feel real and but the moment this relationship is a spoken relationship the engineering problem changes completely. So let me",
+   "label": "2:45"
+  },
+  {
+   "start": 174.0,
+   "dur": 5.599,
+   "text": "show you how voice breaks the normal way we build and interact with LLMs.",
+   "label": "2:54"
+  },
+  {
+   "start": 179.599,
+   "dur": 7.92,
+   "text": "So the core difference really is that in a text chatbot turns are relatively slow and context is stable. The user waits a",
+   "label": "2:59"
+  },
+  {
+   "start": 187.519,
+   "dur": 8.0,
+   "text": "few seconds, they read and they tend to stay on topic. And almost every LLM app assumes that. Voice is the opposite.",
+   "label": "3:07"
+  },
+  {
+   "start": 195.519,
+   "dur": 8.0,
+   "text": "Turns are fast. Your whole round trip from the user finishing their sentence to the tolen starting to speak has to land in under a couple of seconds or it",
+   "label": "3:15"
+  },
+  {
+   "start": 203.519,
+   "dur": 7.921,
+   "text": "stops feeling like a conversation. And the context is volatile. People talk to their tolins while they're cooking, while they're walking, while they're",
+   "label": "3:23"
+  },
+  {
+   "start": 211.44,
+   "dur": 7.2,
+   "text": "falling asleep. Um, they change their subjects mid-sentence. They say um, they interrupt. And that two seconds is",
+   "label": "3:31"
+  },
+  {
+   "start": 218.64,
+   "dur": 9.2,
+   "text": "crucial. Early on, our latency drifted from 2 seconds to about 2 and a half seconds. And that half second tanked basically every metric in the product.",
+   "label": "3:38"
+  },
+  {
+   "start": 227.84,
+   "dur": 8.479,
+   "text": "People would write into complain that their tolerance were too slow. And living inside this constraint has taught us a lot and gave us four principles.",
+   "label": "3:47"
+  },
+  {
+   "start": 236.319,
+   "dur": 8.881,
+   "text": "Principle one is that you have to design for conversational volatility. Again, text users stay on topic, but voice users jump around. Someone could be",
+   "label": "3:56"
+  },
+  {
+   "start": 245.2,
+   "dur": 8.08,
+   "text": "midstory about their breakup and suddenly go, \"Wait, did I leave the oven the stove on?\" and then back. Speech is messy. Most LM apps assume that you'll",
+   "label": "4:05"
+  },
+  {
+   "start": 253.28,
+   "dur": 3.519,
+   "text": "have a clean and stable conversation, and we had to build for the opposite.",
+   "label": "4:13"
+  },
+  {
+   "start": 256.799,
+   "dur": 8.881,
+   "text": "So, for a long time, that meant fixing things that sound tiny, but are actually the product. So you can't interrupt the toll in mid-sentence. A short yes or",
+   "label": "4:16"
+  },
+  {
+   "start": 265.68,
+   "dur": 8.64,
+   "text": "yeah won't register as a turn. For example, curse words will get stripped out. And the deeper lesson was to stop optimizing for fewer interruptions and",
+   "label": "4:25"
+  },
+  {
+   "start": 274.32,
+   "dur": 7.92,
+   "text": "start optimizing for fewer bad ones where the agent would jump in way too early. So we built smart turnt taking that reads your speech pattern to decide",
+   "label": "4:34"
+  },
+  {
+   "start": 282.24,
+   "dur": 10.72,
+   "text": "whether an interruption is real. And we cut the worst early aborts by more than half. And we happily paid about 60 milliseconds of extra latency to do it.",
+   "label": "4:42"
+  },
+  {
+   "start": 292.96,
+   "dur": 7.12,
+   "text": "Principle two, latency isn't just a number you check at the end. It's actually the product and we measure every stage of the pipeline separately",
+   "label": "4:52"
+  },
+  {
+   "start": 300.08,
+   "dur": 4.24,
+   "text": "because it feels slow is useless. You have to know where exactly it's slow.",
+   "label": "5:00"
+  },
+  {
+   "start": 304.32,
+   "dur": 8.56,
+   "text": "And the pipeline here is that the user stops talking. We detect end of utterance. We transcribe and then the model produces its first token. So time",
+   "label": "5:04"
+  },
+  {
+   "start": 312.88,
+   "dur": 7.36,
+   "text": "to first token often the biggest chunk is around a second. The model finishes generating and then text to speech produces its first bite and then it",
+   "label": "5:12"
+  },
+  {
+   "start": 320.24,
+   "dur": 7.92,
+   "text": "plays back to the user. A couple lessons here. So one, so far our biggest jump in quality came from moving to GPT 5.1 on",
+   "label": "5:20"
+  },
+  {
+   "start": 328.16,
+   "dur": 7.44,
+   "text": "the responses API which cut our time to speech by more than 7/10en of a second which is huge. Um two, we don't send",
+   "label": "5:28"
+  },
+  {
+   "start": 335.6,
+   "dur": 8.08,
+   "text": "every turn to the same model. We run a tiered fleet. So we use a frontier model for the turns that carry the relationship with your tolen. So for",
+   "label": "5:35"
+  },
+  {
+   "start": 343.68,
+   "dur": 9.12,
+   "text": "example, your first conversation with your toolen and your onboarding and we use smaller and faster models for the turns um for the lightweight turns and",
+   "label": "5:43"
+  },
+  {
+   "start": 352.8,
+   "dur": 8.64,
+   "text": "the whole game then becomes about routing or deciding turn by turn which model you actually need. So we round we run a small classifier we call the tone",
+   "label": "5:52"
+  },
+  {
+   "start": 361.44,
+   "dur": 8.639,
+   "text": "router on every single turn and this tone router itself runs on a cheap model and it reads the emotional state of the conversation and our main uh our",
+   "label": "6:01"
+  },
+  {
+   "start": 370.079,
+   "dur": 8.321,
+   "text": "[clears throat] main principle is that we route based on stakes not on cost. So the high stakes moments always get the best model. So this would be again the",
+   "label": "6:10"
+  },
+  {
+   "start": 378.4,
+   "dur": 6.799,
+   "text": "user's very first message their first few days of and anything that we deem to be emotionally serious. For example, we",
+   "label": "6:18"
+  },
+  {
+   "start": 385.199,
+   "dur": 8.321,
+   "text": "have uh crisis or therapist style tones and we never cheap out on those. And then the lighter casual back and forth can ride on smaller models that are",
+   "label": "6:25"
+  },
+  {
+   "start": 393.52,
+   "dur": 7.28,
+   "text": "faster and cheaper. And all the background work, so that's summarizing the conversation, generating personas, the tone router itself run on these",
+   "label": "6:33"
+  },
+  {
+   "start": 400.8,
+   "dur": 12.399,
+   "text": "small models, too. And why would we go to all this trouble? It's mainly because the frontier model costs us roughly five times the smaller one. So one big model turn is about five smaller model turns.",
+   "label": "6:40"
+  },
+  {
+   "start": 413.199,
+   "dur": 4.241,
+   "text": "So routing is a huge part of what makes the unit economics for us actually work.",
+   "label": "6:53"
+  },
+  {
+   "start": 417.44,
+   "dur": 10.879,
+   "text": "Um and we do a bunch of AB experiments and the surprising result we found there is that routing a third a third of our turns to the small model has almost no measurable effect on retention.",
+   "label": "6:57"
+  },
+  {
+   "start": 428.319,
+   "dur": 6.961,
+   "text": "And principle three is what makes a companion feel like a companion. So the naive approach is to keep the whole conversation history as a sort of",
+   "label": "7:08"
+  },
+  {
+   "start": 435.28,
+   "dur": 8.479,
+   "text": "transcript. But that doesn't fit into our two-cond loop. It doesn't scale and it just doesn't work. It leads to long sessions degrading. It leads to the",
+   "label": "7:15"
+  },
+  {
+   "start": 443.759,
+   "dur": 8.16,
+   "text": "model getting lost in the middle of a huge context and also hallucinating. So instead we see memory as a sort of retrieval system. We pull facts,",
+   "label": "7:23"
+  },
+  {
+   "start": 451.919,
+   "dur": 8.801,
+   "text": "preferences and emotional vibe signals out of conversations. We embed them and we store them in a vector database uh with sub50 millcond lookups and every",
+   "label": "7:31"
+  },
+  {
+   "start": 460.72,
+   "dur": 8.4,
+   "text": "night we compress. So we merge duplicates, we cluster related memories, we resolve contradictions and we drop all the noise. And we don't just",
+   "label": "7:40"
+  },
+  {
+   "start": 469.12,
+   "dur": 7.759,
+   "text": "retrieve against users last messages. We also generate internal questions about the person and their relationship and retrieve against those. So, and we also",
+   "label": "7:49"
+  },
+  {
+   "start": 476.879,
+   "dur": 7.361,
+   "text": "split memory into two parts. We have stable memory and unstable memory. The volatile stuff lives in the in the live tail of the prompt. And when we",
+   "label": "7:56"
+  },
+  {
+   "start": 484.24,
+   "dur": 8.399,
+   "text": "summarize a conversation, we look at which memories actually get recalled and pin those into a stable and cachable block.",
+   "label": "8:04"
+  },
+  {
+   "start": 492.639,
+   "dur": 3.041,
+   "text": "Uh the last principle is around context.",
+   "label": "8:12"
+  },
+  {
+   "start": 495.68,
+   "dur": 7.04,
+   "text": "Specifically, you should rebuild context and not fight drift. So, most apps reuse context across turns to keep the cache",
+   "label": "8:15"
+  },
+  {
+   "start": 502.72,
+   "dur": 8.159,
+   "text": "warm. And in a stable text chat, that's fine. But in a volatile voice conversation, it's a trap because the second the user pivots, your reused",
+   "label": "8:22"
+  },
+  {
+   "start": 510.879,
+   "dur": 8.801,
+   "text": "context is actively wrong. So, every turn, we reassemble the context window from parts. We have a summary of recent messages. We have the the user's persona",
+   "label": "8:30"
+  },
+  {
+   "start": 519.68,
+   "dur": 7.279,
+   "text": "card, the memories we just retrieved, tone guidance from the emotional signal, and real-time app state.",
+   "label": "8:39"
+  },
+  {
+   "start": 526.959,
+   "dur": 8.32,
+   "text": "And what also really helps us um in the case of Tolen is that our characters aren't generic or assistants with no personality. Everyone is crafted and we",
+   "label": "8:46"
+  },
+  {
+   "start": 535.279,
+   "dur": 7.521,
+   "text": "in fact have an in-house science fiction novelist Elliot who writes the tool character lore. And a couple of",
+   "label": "8:55"
+  },
+  {
+   "start": 542.8,
+   "dur": 8.08,
+   "text": "interesting points here. So one, why did we go with an alien? Mostly because there's no real world reference to anchor on which means that users can",
+   "label": "9:02"
+  },
+  {
+   "start": 550.88,
+   "dur": 7.04,
+   "text": "project onto it and it becomes what they need. The baseline tollin is bubbly, it's youthful, it's irreverent. And",
+   "label": "9:10"
+  },
+  {
+   "start": 557.92,
+   "dur": 7.2,
+   "text": "also, if an alien character acts a bit unpredictably, so if it's impulsive or chaotic or otherwise violates um, you",
+   "label": "9:17"
+  },
+  {
+   "start": 565.12,
+   "dur": 6.8,
+   "text": "know, the norms the user would expect, it's not particularly surprising. Like if you look at, you know, aliens in TV",
+   "label": "9:25"
+  },
+  {
+   "start": 571.92,
+   "dur": 7.599,
+   "text": "shows or in plays, like there's a lot of humorous moments around this, and this kind of chaos reads as charming. Um,",
+   "label": "9:31"
+  },
+  {
+   "start": 579.519,
+   "dur": 4.401,
+   "text": "second, uh, we also know that personality is worthless if it drifts.",
+   "label": "9:39"
+  },
+  {
+   "start": 583.92,
+   "dur": 7.039,
+   "text": "So, yeah, we run this parallel tone monitoring system that changes how a line is delivered based on your emotional cues without changing who the",
+   "label": "9:43"
+  },
+  {
+   "start": 590.959,
+   "dur": 5.201,
+   "text": "character is, holding identity across hundreds of turns.",
+   "label": "9:50"
+  },
+  {
+   "start": 596.16,
+   "dur": 6.08,
+   "text": "And since we're at an AI conference, I thought I would also spend a bit of time talking about how we not just ship AI,",
+   "label": "9:56"
+  },
+  {
+   "start": 602.24,
+   "dur": 7.12,
+   "text": "but also use AI to build it. Um, so I'm sure this is the case for most of you in the room now, but basically as of late",
+   "label": "10:02"
+  },
+  {
+   "start": 609.36,
+   "dur": 8.4,
+   "text": "last year, Claude has co-authored more code in our iOS app than any individual engineer in the team. Um, and I think especially, you know, a few months ago,",
+   "label": "10:09"
+  },
+  {
+   "start": 617.76,
+   "dur": 9.84,
+   "text": "everyone's instinct was to be kind of suspicious because, you know, more AI code meant more slop, but our our crash free rate actually went from 99.6% to 99.9%.",
+   "label": "10:17"
+  },
+  {
+   "start": 627.6,
+   "dur": 3.44,
+   "text": "Runtime errors dropped uh by over 50%.",
+   "label": "10:27"
+  },
+  {
+   "start": 631.04,
+   "dur": 7.919,
+   "text": "And our share of highly engaged users doubled. And the biggest lesson in building that system is that an agent's context comes mostly from the codebase",
+   "label": "10:31"
+  },
+  {
+   "start": 638.959,
+   "dur": 9.281,
+   "text": "itself, not so much from the cloud MD file. We found that it's far more powerful to make the codebase be the documentation. So we had agents standardize it. On top of that, we run a",
+   "label": "10:38"
+  },
+  {
+   "start": 648.24,
+   "dur": 8.4,
+   "text": "real fleet of agents. We have implementation agents that, you know, think freely and just get us to working code. They build it. They check it against snapshots until it's pixel",
+   "label": "10:48"
+  },
+  {
+   "start": 656.64,
+   "dur": 7.92,
+   "text": "perfect. And then we have separate review agents that enforce our standards. So multiple clouds basically review each other before a human looks.",
+   "label": "10:56"
+  },
+  {
+   "start": 664.56,
+   "dur": 7.839,
+   "text": "And then we have a PR shepherd that watches an open pull request and keeps iterating against CI failures and review comments u until it's clean. And we also",
+   "label": "11:04"
+  },
+  {
+   "start": 672.399,
+   "dur": 8.801,
+   "text": "have a triage bot um that fires on every inbound bug report that we get. And they're all wired through MCP into linear into into Sentry Data Dog so an",
+   "label": "11:12"
+  },
+  {
+   "start": 681.2,
+   "dur": 9.44,
+   "text": "agent can reconstruct a cach uh a crash and route it itself and oftentimes open the PR on its own and just fix uh fix the bug. And we also we ship on eval. So",
+   "label": "11:21"
+  },
+  {
+   "start": 690.64,
+   "dur": 7.12,
+   "text": "for example, we've been working on a on a new character targeted towards an older demographic. And Elliot, our in-house novelist, uh basically built",
+   "label": "11:30"
+  },
+  {
+   "start": 697.76,
+   "dur": 7.84,
+   "text": "this entire new character in a day. So the agents mapped every personality bearing surface in the code. They wrote a sort of a voice bible. And then they",
+   "label": "11:37"
+  },
+  {
+   "start": 705.6,
+   "dur": 9.359,
+   "text": "had five judges attack it from different angles. Archetype fidelity, the model mechanics, our code standards, the ears of a skeptical 52year-old, and safety.",
+   "label": "11:45"
+  },
+  {
+   "start": 714.959,
+   "dur": 8.481,
+   "text": "And then they evaluated the changes against real production logs over three fine, fixed, verify rounds. And over seven million tokens and four and a half",
+   "label": "11:54"
+  },
+  {
+   "start": 723.44,
+   "dur": 6.32,
+   "text": "hours of compute later, he ended up with basically, you know, a couple of weeks of work done in an afternoon.",
+   "label": "12:03"
+  },
+  {
+   "start": 729.76,
+   "dur": 7.759,
+   "text": "And does this work? Well, I'll let the users tell you. We're at 4.8 stars on the App Store across 162,000 reviews.",
+   "label": "12:09"
+  },
+  {
+   "start": 737.519,
+   "dur": 6.801,
+   "text": "And when we survey users on well-being, the highest scoring dimension by far is emotional safety. And this is definitely",
+   "label": "12:17"
+  },
+  {
+   "start": 744.32,
+   "dur": 7.84,
+   "text": "a bar that being voice first sets. So when the interface is your voice and the thing on the other side remembers you and has a personality, it stops being",
+   "label": "12:24"
+  },
+  {
+   "start": 752.16,
+   "dur": 8.799,
+   "text": "just software and starts being an actual relationship. Which is why building it responsibly and building it well is worth obsessing over",
+   "label": "12:32"
+  },
+  {
+   "start": 760.959,
+   "dur": 7.521,
+   "text": "and we need people to come help us do that. Um we're a small team and we're hiring and after a year with Tolen, I think this is truly one of the most",
+   "label": "12:40"
+  },
+  {
+   "start": 768.48,
+   "dur": 4.159,
+   "text": "interesting places in the world to be an engineer right now.",
+   "label": "12:48"
+  },
+  {
+   "start": 772.639,
+   "dur": 8.241,
+   "text": "And here are some of the people you'd be doing it with. So, two of the founders, Quinton and Evan, previously built and exited a $300 million startup together.",
+   "label": "12:52"
+  },
+  {
+   "start": 780.88,
+   "dur": 8.8,
+   "text": "Uh they founded Even. Um AJ, our third co-founder, scaled two bootstrap companies, passed $50 million uh $50 million in profitable revenue. And",
+   "label": "13:00"
+  },
+  {
+   "start": 789.68,
+   "dur": 8.24,
+   "text": "around them, we have Lucas, who um is an Apple design award-winning animator. Uh he's our creative director. We have Chris, who was a technical director at",
+   "label": "13:09"
+  },
+  {
+   "start": 797.92,
+   "dur": 7.84,
+   "text": "Pixar, early at Oculus, who works on embodiment. We have Lily, a board-certified behavior analyst who left the Vanderbilt PhD to do user",
+   "label": "13:17"
+  },
+  {
+   "start": 805.76,
+   "dur": 6.8,
+   "text": "research for us from the very start. Um, and we have Elliot, whom I've mentioned, the novelist behind uh our characters.",
+   "label": "13:25"
+  },
+  {
+   "start": 812.56,
+   "dur": 6.88,
+   "text": "And I come from XAI and Spotify and previously also founded a company called Imagi. So, it's a small team where",
+   "label": "13:32"
+  },
+  {
+   "start": 819.44,
+   "dur": 7.04,
+   "text": "honestly every person is the best I've worked with at what they do. We're also well backed for this. Uh we have $30",
+   "label": "13:39"
+  },
+  {
+   "start": 826.48,
+   "dur": 7.28,
+   "text": "million raised from Kosa Ventures and a group of people who've built the tools and products a lot of you use every day.",
+   "label": "13:46"
+  },
+  {
+   "start": 833.76,
+   "dur": 8.079,
+   "text": "And here are some of the more engineering focused roles where we need help. Um so we're hiring across the board. We have iOS and backend product engineering roles, applied AI",
+   "label": "13:53"
+  },
+  {
+   "start": 841.839,
+   "dur": 7.521,
+   "text": "engineering, gameplay engineering, and one specific role I want to flag which is agent engineering management. Um so",
+   "label": "14:01"
+  },
+  {
+   "start": 849.36,
+   "dur": 8.719,
+   "text": "when we went all in on running concurrent agents um the people who got dramatically more effective on the team were the ones who had management backgrounds um because it seems like",
+   "label": "14:09"
+  },
+  {
+   "start": 858.079,
+   "dur": 8.241,
+   "text": "managing a fleet of agents does actually take some of the skills some of the same skills as managing people. Uh you basically have to decompose the problem you know delegate with checkpoints give",
+   "label": "14:18"
+  },
+  {
+   "start": 866.32,
+   "dur": 10.8,
+   "text": "fast feedback review the work seriously and know when exactly to jump in. So if you're a strong engineer who thought going into management meant leaving code behind that's that's no longer true.",
+   "label": "14:26"
+  },
+  {
+   "start": 877.12,
+   "dur": 6.48,
+   "text": "Um, and yeah, that's Tlen. You can come talk to me after this, uh, or reach out. I'm on on LinkedIn. My email is here.",
+   "label": "14:37"
+  },
+  {
+   "start": 883.6,
+   "dur": 5.9,
+   "text": "I'm on Twitter as well. Um, I'd love to chat. So, yeah. Thank you.",
+   "label": "14:43"
+  },
+  {
+   "start": 889.5,
+   "dur": 14.41,
+   "text": "[applause]",
+   "label": "14:49"
+  },
+  {
+   "start": 903.91,
+   "dur": null,
+   "text": "[music]",
+   "label": "15:03"
+  }
+ ],
+ "track": {
+  "language": "",
+  "generated": null,
+  "source": "youtube-panel",
+  "language_code": "en"
+ },
+ "source": "youtube",
+ "added": "2027-01-01T08:17:13+00:00"
+}
