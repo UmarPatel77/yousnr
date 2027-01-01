@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing | YouSNR</title>
+<meta name="description" content="YouSNR transcripts are free. Catch me up, for streams that are still live, is $5 for 10 hours.">
+<style>
+:root{--bg:#fff;--fg:#0f0f0f;--mute:#606060;--line:#e5e5e5;--accent:#065fd4}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0f0f;--fg:#f1f1f1;--mute:#aaa;--line:#3f3f3f;--accent:#3ea6ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/25px Roboto,Arial,sans-serif}
+main{max-width:600px;margin:0 auto;padding:28px 16px 64px}
+.brand{font-size:22px;color:inherit;text-decoration:none}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
+h1{font-size:26px;line-height:33px;margin:36px 0 8px}h2{font-size:18px;margin:32px 0 6px}
+p{margin:0 0 12px}a{color:var(--accent)}.mute{color:var(--mute)}
+.price{font-size:20px;margin:0 0 4px}
+ol{margin:0;padding-left:22px}li{margin:0 0 6px}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a>
+<h1>Transcripts are free</h1>
+<p>Every finished YouTube video with captions, including streams once they’re over. There’s nothing to buy and no account.</p>
+<h2>Catch me up</h2>
+<p class="price"><b>$5 USD for 10 hours of stream</b></p>
+<p class="mute" id="soon">Not on sale yet.</p>
+<p>For when you join a stream late: read everything said so far while it’s still going. That’s $0.50 per hour of stream, paid once. It isn’t a subscription.</p>
+<h2>How it works</h2>
+<ol>
+<li>Open a live stream on YouSNR, by changing <b>youtube.com</b> to <b>yousnr.com</b> in its address.</li>
+<li>Pay with Stripe. You get a code that holds your hours. It’s also on your receipt, so you can use it on another device.</li>
+<li>Press <b>Catch me up</b>. A stream that’s been on for 2 hours uses 2 hours, or pick just the last hour. Coming back for the newest part only uses that part.</li>
+</ol>
+<h2>Good to know</h2>
+<p>It works in the first 12 hours of a stream, and not for music. AI writes it out, so expect a few wrong words. You can reread what you caught up on for 30 days. Hours don’t expire.</p>
+<h2>Refunds</h2>
+<p>If a catch-up doesn’t work, it uses no hours. If you haven’t used any hours, you can get your money back within 14 days: reply to your receipt.</p>
+<h2>Questions</h2>
+<p>Reply to your receipt, or <a href="https://github.com/UmarPatel77/yousnr/issues">ask on GitHub</a>. Don’t post your code there: anyone who has it can use your hours.</p>
+<p class="mute">YouSNR isn’t made by or connected to YouTube.</p>
+</main>
+<script>
+fetch('https://api.yousnr.com/api/health').then(function(r){return r.json()}).then(function(j){if(j.pay==='on')document.getElementById('soon').remove()}).catch(function(){});
+</script>
+</body>
+</html>
