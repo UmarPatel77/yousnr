@@ -12,7 +12,7 @@ Who bought what, and the transcripts they paid for, are kept in private_dir(), o
 repository). Hours are only taken once the words are there, never more than the page said, and never twice for the
 same part of a stream.
 
-The sound comes through yt-dlp, from the start of the stream (about 2 hours of it in 45 seconds); AssemblyAI writes
+The sound comes through yt-dlp, from the start of the stream (about 3 minutes for every hour); AssemblyAI writes
 it out. Nothing is published: the free page is still made from YouTube's captions once the stream is over."""
 import json
 import os
@@ -257,20 +257,22 @@ def _quiet():
 
 
 YTDLP = [sys.executable, "-m", "yt_dlp"]
+SLOWEST = 3600                               # seconds a download may take (it's usually about 3 minutes per hour of stream)
 BYTES = 16000                                # a second of YouTube's m4a sound, about
 
 
-def download(vid, net, to, say=lambda size: None, expect=None):
+def download(vid, net, to, say=lambda size: None):
     """The stream's sound from its start to about now, into the folder `to`. yt-dlp would go on recording for as long as
-    the stream does, so it's stopped once it's only getting what's being said this minute. expect: how long the stream
-    has been on, in seconds, if that's known: far short of it, a quiet spell is a slow connection, not the end."""
+    the stream does, so it's stopped once the sound only comes as fast as it's being said. Anything else is an error: with
+    a hole at the end, "the last hour" would be the wrong hour. Two pieces at a time: at eight, YouTube cut most streams
+    off after about a thousand."""
     args = YTDLP + ["--no-warnings", "--newline", "--live-from-start", "-N", "2", "-f", "ba[ext=m4a]",
                     "--no-part", "--fixup", "never", "-o", str(Path(to) / "a.%(ext)s")]
     if net.get("proxy"):
         args += ["--proxy", net["proxy"]]
     if net.get("source_address"):
         args += ["--source-address", net["source_address"]]
-    log, why = Path(to) / "log.txt", "yt-dlp stopped by itself"
+    log, why = Path(to) / "log.txt", "yt-dlp stopped"
     with open(log, "w", encoding="utf-8", errors="replace") as out:
         p = subprocess.Popen(args + [f"https://www.youtube.com/watch?v={vid}"], stdout=out, stderr=subprocess.STDOUT, **_quiet())
         try:
@@ -280,14 +282,19 @@ def download(vid, net, to, say=lambda size: None, expect=None):
                 now, size = time.time(), _got(to)
                 seen.append((now, size))
                 say(size)
-                near = size > 50 * BYTES and (expect is None or size > .8 * expect * BYTES)
-                wait = 10 if near and expect else 20 if near else 60
-                was = [x for t, x in seen if t <= now - wait]
-                if was and (was[-1] or not size) and size - was[-1] < wait * BYTES * 4:    # under 4 s of sound a second
-                    why = "caught up" if near else f"nothing new for {wait} s"
+                def came(frm, to=0):                # seconds of sound per second between then and then; None: too early to say
+                    a, b = ([x for t, x in seen if t <= now - w] for w in (frm, to))
+                    return (b[-1] - a[-1]) / BYTES / (frm - to) if a and (a[-1] or not b[-1]) else None
+                lately = [came(30, 20), came(20, 10), came(10)]
+                if size > 50 * BYTES and None not in lately and all(.3 < x < 2 for x in lately):    # as fast as it's being said
+                    why = ""
                     break
-                if now - t0 > 1500:
-                    why = "25 minutes is long enough"
+                idle = came(60)
+                if idle is not None and idle < .05:
+                    why = "nothing new for a minute"
+                    break
+                if now - t0 > SLOWEST:
+                    why = "too slow"
                     break
             if p.poll() is None:
                 p.send_signal(signal.SIGINT if os.name != "nt" else signal.SIGTERM)
@@ -301,9 +308,9 @@ def download(vid, net, to, say=lambda size: None, expect=None):
                 p.wait()
     f = Path(to) / "a.m4a"
     _join(f)
-    if not f.exists() or f.stat().st_size < 10 * BYTES:
+    if why or not f.exists() or f.stat().st_size < 10 * BYTES:
         said = [x for x in log.read_text(encoding="utf-8", errors="replace").splitlines() if x.strip()]
-        raise RuntimeError(f"no sound ({why} after {time.time() - t0:.0f} s): " + " | ".join(
+        raise RuntimeError(f"no sound ({why or 'hardly any'}; {seen[-1][1] / BYTES / 60 if seen else 0:.0f} min of it in {time.time() - t0:.0f} s): " + " | ".join(
             ([x for x in said if "ERROR" in x and "Interrupted" not in x] or said)[-4:])[-600:])
     return f
 
@@ -388,7 +395,7 @@ class CatchUp:
         self.ledger = Ledger()
         self.lock = threading.RLock()
         self.jobs = {}                                          # {(code, video): {"state", "done", "most", ...}}
-        self.turns = threading.Semaphore(2)                     # streams being fetched at once
+        self.turns = threading.Semaphore(1)                     # one stream at a time: YouTube minds the pace
         self.tries = {}
         for f in (private_dir() / "live").glob("*.json"):
             try:
@@ -463,31 +470,32 @@ class CatchUp:
         if job.get("state") == "failed":
             r["why"] = job.get("why")
         if live:
-            r["new"] = int(length(missing(0, self._now(live), mine)))
+            r["new"] = int(length(missing(0, self._now(live, vid), mine)))
         if mine and not body.get("brief"):
             r["lines"] = [x for x in self._stored(vid)["lines"] if any(a - 1 <= x[0] < b for a, b in mine)]
         return r
 
-    @staticmethod
-    def _now(live):
-        return max(0, time.time() - live["started"]) if live.get("started") else 0
+    def _now(self, live, vid):
+        """How much of this stream there is, in seconds."""
+        on = time.time() - live["started"] if live.get("started") else 0
+        return max(0, on - (self._stored(vid).get("lag", 0) if on > 0 else 0))
 
     def _start(self, code, vid, back, live):
         if not live:
             raise Refused("not_live", 409)
-        now = self._now(live)
+        now = self._now(live, vid)
         if not now or now > LONGEST:
             raise Refused("too_long", 409)
         if (live.get("category") or "").lower() == "music":
             raise Refused("music", 409)
         if not self.selling():
             raise Refused("closed", 503)
-        back = min(now, float(back)) if back else now
+        back = min(now, float(back)) if back else None          # None: everything
         with self.lock:
             if any(c == code and j["state"] in ("waiting", "sound", "words") for (c, _), j in self.jobs.items()):
                 return                                          # one at a time per buyer
             c = self.ledger.codes[code]
-            most = length(missing(now - back, now, c["streams"].get(vid) or []))
+            most = length(missing(now - back if back else 0, now, c["streams"].get(vid) or []))
             if most < SHORTEST:
                 raise Refused("nothing_new", 409)
             if most > self.ledger.left(code):
@@ -507,16 +515,13 @@ class CatchUp:
         try:
             with self.turns:
                 job["state"], now, t1 = "sound", now + time.time() - t0, time.time()
-                sound = download(vid, self.net(), tmp, lambda size: job.update(share=min(.99, size / BYTES / now)), now)
+                sound = download(vid, self.net(), tmp, lambda size: job.update(share=min(.99, size / BYTES / now)))
                 whole = cut(sound, tmp / "whole.m4a")
                 sound.unlink(missing_ok=True)
-                got, on = seconds_in(whole), now + time.time() - t1
-                if got < .1 * min(on, back):
-                    raise RuntimeError(f"no sound: only {got:.0f} s came back")
-                # It ends about now. Shorter than the stream: the streamer doesn't let you go back to the start.
-                off = 0.0 if got > .9 * on else on - got
-                end = off + got
-                want = [max(off, end - back), end]
+                end, on = seconds_in(whole), now + time.time() - t1
+                if end < .1 * on:
+                    raise RuntimeError(f"no sound: only {end:.0f} s of {on:.0f} came back")
+                want = [max(0.0, end - back) if back else 0.0, end]
                 job.update(state="words", share=0)
                 with self.lock:
                     todo = missing(*want, self._stored(vid)["spans"])
@@ -524,7 +529,7 @@ class CatchUp:
                 done = [0]
 
                 def one(p):
-                    f = cut(whole, tmp / f"p{int(p[0])}.m4a", p[0] - off, p[1] - p[0])
+                    f = cut(whole, tmp / f"p{int(p[0])}.m4a", p[0], p[1] - p[0])
                     out = lines(hear(f), p[0])
                     spend(p[1] - p[0])
                     done[0] += 1
@@ -535,6 +540,7 @@ class CatchUp:
             with self.lock:
                 st = self._stored(vid)
                 st["lines"] = sorted({(t, x) for t, x in st["lines"]} | {(t, x) for t, x in said})
+                st["lag"] = round(max(0.0, on - end), 1)        # streams run a bit behind, and some stop for a while
                 st["spans"], st["title"] = merged(st["spans"] + todo), title or st["title"]
                 _write(private_dir() / "live" / f"{vid}.json", st)
             took = self.ledger.take(code, vid, [want], job["most"])
@@ -554,16 +560,16 @@ def pieces(a, b):
     return [(a + i * PIECE, b if i == n - 1 else a + (i + 1) * PIECE) for i in range(n)]
 
 
-def check_sound(vid, net, expect, say=lambda r: None):
+def check_sound(vid, net, on, say=lambda r: None):
     """Only the first half of try_out(), and what happened along the way. Costs nothing."""
-    tmp, t0, r = Path(tempfile.mkdtemp(prefix="catchup")), time.time(), {"video": vid, "expect": round(expect or 0), "done": False}
+    tmp, t0, r = Path(tempfile.mkdtemp(prefix="catchup")), time.time(), {"video": vid, "on": round(on or 0), "done": False}
     seen = []
 
     def saw(size):
         seen.append([round(time.time() - t0), size])
         say({**r, "seen": seen[-3:]})
     try:
-        sound = download(vid, net, tmp, saw, expect)
+        sound = download(vid, net, tmp, saw)
         r.update(took=round(time.time() - t0), bytes=sound.stat().st_size)
         t1 = time.time()
         whole = cut(sound, tmp / "whole.m4a")
@@ -588,7 +594,7 @@ def check_sound(vid, net, expect, say=lambda r: None):
     return r
 
 
-def try_out(vid, net, minutes=10, expect=None):
+def try_out(vid, net, minutes=10):
     """Get a live stream's sound and write out its last minutes, without a buyer: does this still work?"""
     tmp, t0 = Path(tempfile.mkdtemp(prefix="catchup")), time.time()
     try:
@@ -599,7 +605,7 @@ def try_out(vid, net, minutes=10, expect=None):
             if time.time() - shown[0] > 10:
                 shown[0] = time.time()
                 print(f"  {size / BYTES / 60:.0f} minutes of it so far" if size else "  (nothing yet)", flush=True)
-        sound = download(vid, net, tmp, say, expect)
+        sound = download(vid, net, tmp, say)
         size, t1 = sound.stat().st_size, time.time()
         whole = cut(sound, tmp / "whole.m4a")
         got = seconds_in(whole)

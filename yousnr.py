@@ -4480,12 +4480,7 @@ def main():
     if args.cmd == "autostart":
         set_autostart(args.switch == "on")
     if args.cmd == "catch-up":
-        vid = video_id(args.video)
-        try:                                         # when it started, if the server has seen it
-            began = json.loads((DATA / "_missing.json").read_text(encoding="utf-8"))[vid]["started"]
-        except Exception:
-            began = None
-        catchup.try_out(vid, yt_dlp_net_opts(), args.minutes, time.time() - began if began else None)
+        catchup.try_out(video_id(args.video), yt_dlp_net_opts(), args.minutes)
     if args.cmd == "live":
         m, t = catchup.mode(), catchup.Ledger().totals()
         print({"off": "Catch me up isn't for sale (no STRIPE_SECRET_KEY).", "test": "Catch me up is in Stripe's test mode: "
