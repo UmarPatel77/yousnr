@@ -1001,12 +1001,21 @@ def settled(state, known):
         return None if state["tracks"] else TranscriptsDisabled("this video has no captions")
     if re.search(r"(stream|event) recording is(n't| not) available", why, re.I):
         return LiveVideo("no_recording", started)
+    if re.search(r"processing this video", why, re.I):        # for good, if the stream was too long to keep
+        if not (started or ended or state.get("was") or state.get("dvr")):
+            return TranscriptsDisabled(why)                   # an upload YouTube isn't done with
+        over = ended or started
+        return LiveVideo("no_recording" if over and time.time() - over > 7 * JUST_ENDED else "just_ended", started)
     # "Confirm you're not a bot" and "try again later" are about us, not the video. So might a bare "Video
     # unavailable" be, for a video that exists.
-    if not status or re.search(r"not a bot|try again later|unusual traffic", why, re.I):
+    if not status or re.search(r"not a bot|try again later|unusual traffic|went wrong|error occurred", why, re.I):
         return None
     if not known or re.search(r"private|your age|members|your country|removed|deleted|terminated|no longer", why, re.I):
         return VideoUnavailable(why or status)
+    # Any other reason YouTube gives for not playing it is about this video. Trying on would end in a refusal that
+    # looks like "slow down", and pause every new video for 15 minutes (Jan 1, 2027).
+    if status == "UNPLAYABLE" and why and not re.fullmatch(r"(this )?video (is )?(unavailable|not available)\.?", why.strip(), re.I):
+        return VideoUnavailable(why)
     return None
 
 
