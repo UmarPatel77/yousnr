@@ -766,5 +766,431 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2027-01-01T08:17:13+00:00"
+ "added": "2027-01-01T08:17:13+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2027-01-01T03:17:13",
+  "lines": {
+   "4": [
+    [
+     "So, humanity has always imagined the perfect companion. So, we have",
+     null
+    ],
+    [
+     "Caravaggio",
+     "Carvajio"
+    ],
+    [
+     "on the left 400 years ago painting an",
+     null
+    ]
+   ],
+   "7": [
+    [
+     "keep her alive. And of course on the right we have",
+     null
+    ],
+    [
+     "Samwise,",
+     "Sam Wise,"
+    ],
+    [
+     "who can't carry the ring for Frodo, but says, \"I can",
+     null
+    ]
+   ],
+   "11": [
+    [
+     "So we made one. This is",
+     null
+    ],
+    [
+     "Tolan.",
+     "Tolen."
+    ],
+    [
+     "It's a little alien you talk to out loud like a friend. It has a personality. It",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "remembers you and over time it becomes specifically yours. Okay. I don't know if the audio setup works here, but I will try talking to my",
+     null
+    ],
+    [
+     "Tolan.",
+     "tolen."
+    ]
+   ],
+   "19": [
+    [
+     "Okay. So, people talk to",
+     null
+    ],
+    [
+     "Tolans",
+     "toolins"
+    ],
+    [
+     "a lot.",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "their",
+     null
+    ],
+    [
+     "Tolans",
+     "tolins"
+    ],
+    [
+     "feel real and but the moment this relationship is a spoken relationship the engineering problem changes completely. So let me",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "stops feeling like a conversation. And the context is volatile. People talk to their",
+     null
+    ],
+    [
+     "Tolans",
+     "tolins"
+    ],
+    [
+     "while they're cooking, while they're walking, while they're",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "midstory about their breakup and suddenly go, \"Wait, did I leave the oven the stove on?\" and then back. Speech is messy. Most",
+     null
+    ],
+    [
+     "LLM",
+     "LM"
+    ],
+    [
+     "apps assume that you'll",
+     null
+    ]
+   ],
+   "36": [
+    [
+     "start optimizing for fewer bad ones where the agent would jump in way too early. So we built smart",
+     null
+    ],
+    [
+     "turn-taking",
+     "turnt taking"
+    ],
+    [
+     "that reads your speech pattern to decide",
+     null
+    ]
+   ],
+   "45": [
+    [
+     "example, your first conversation with your",
+     null
+    ],
+    [
+     "Tolan",
+     "toolen"
+    ],
+    [
+     "and your onboarding and we use smaller and faster models for the turns um for the lightweight turns and",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "preferences and emotional vibe signals out of conversations. We embed them and we store them in a vector database uh with",
+     null
+    ],
+    [
+     "sub-50-millisecond",
+     "sub50 millcond"
+    ],
+    [
+     "lookups and every",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "summarize a conversation, we look at which memories actually get recalled and pin those into a stable and",
+     null
+    ],
+    [
+     "cacheable",
+     "cachable"
+    ],
+    [
+     "block.",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "And then we have a PR shepherd that watches an open pull request and keeps iterating against CI failures and review comments",
+     null
+    ],
+    [
+     "",
+     "u"
+    ],
+    [
+     "until it's clean. And we also",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "have a triage bot um that fires on every inbound bug report that we get. And they're all wired through MCP into linear into into Sentry",
+     null
+    ],
+    [
+     "Datadog",
+     "Data Dog"
+    ],
+    [
+     "so an",
+     null
+    ]
+   ],
+   "89": [
+    [
+     "agent can reconstruct a cach uh a crash and route it itself and oftentimes open the PR on its own and just fix uh fix the bug. And we also we ship on",
+     null
+    ],
+    [
+     "evals.",
+     "eval."
+    ],
+    [
+     "So",
+     null
+    ]
+   ],
+   "104": [
+    [
+     "Pixar, early at Oculus, who works on embodiment. We have Lily, a board-certified behavior analyst who left",
+     null
+    ],
+    [
+     "a",
+     "the"
+    ],
+    [
+     "Vanderbilt PhD to do user",
+     null
+    ]
+   ],
+   "114": [
+    [
+     "Um, and yeah, that's",
+     null
+    ],
+    [
+     "Tolan.",
+     "Tlen."
+    ],
+    [
+     "You can come talk to me after this, uh, or reach out. I'm on on LinkedIn. My email is here.",
+     null
+    ]
+   ]
+  },
+  "fixes": 17,
+  "checked_seconds": 265.7,
+  "usd": 0.0376,
+  "version": 3,
+  "flagged": [
+   [
+    "0:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:54",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:05",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:20",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:57",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "7:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:04",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:12",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "11:21",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "12:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:32",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "13:46",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "14:37",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

@@ -1,0 +1,79 @@
+{
+ "made": "2027-01-01T08:17:38+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "Tinkerbell, the devoted little sidekick",
+   "t": 52.2,
+   "line": 6
+  },
+  {
+   "text": "that half second tanked basically every metric in the product",
+   "t": 224.0,
+   "line": 29
+  },
+  {
+   "text": "\"Wait, did I leave the oven the stove on?\"",
+   "t": 247.6,
+   "line": 32
+  },
+  {
+   "text": "happily paid about 60 milliseconds of extra latency",
+   "t": 288.7,
+   "line": 37
+  },
+  {
+   "text": "latency isn't just a number you check at the end",
+   "t": 293.7,
+   "line": 38
+  },
+  {
+   "text": "we call the tone router",
+   "t": 360.5,
+   "line": 46
+  },
+  {
+   "text": "we route based on stakes not on cost",
+   "t": 371.4,
+   "line": 48
+  },
+  {
+   "text": "we never cheap out on those",
+   "t": 387.6,
+   "line": 50
+  },
+  {
+   "text": "in-house science fiction novelist Elliot",
+   "t": 536.4,
+   "line": 69
+  },
+  {
+   "text": "no real world reference to anchor on",
+   "t": 547.4,
+   "line": 70
+  },
+  {
+   "text": "make the codebase be the documentation",
+   "t": 643.2,
+   "line": 84
+  },
+  {
+   "text": "PR shepherd",
+   "t": 665.5,
+   "line": 87
+  },
+  {
+   "text": "the ears of a skeptical 52year-old",
+   "t": 712.1,
+   "line": 92
+  },
+  {
+   "text": "agent engineering management",
+   "t": 847.0,
+   "line": 110
+  }
+ ],
+ "cost": 0.01703,
+ "dropped": 1
+}
