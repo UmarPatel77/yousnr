@@ -18,6 +18,12 @@ a{color:var(--accent)}
 .bar{height:3px;width:200px;margin:18px auto 0;background:var(--line);border-radius:2px;overflow:hidden;position:relative}
 .bar::after{content:"";position:absolute;left:-40%;width:40%;height:100%;background:var(--accent);animation:slide 1.1s ease-in-out infinite}
 @keyframes slide{to{left:100%}}
+.live{margin-top:20px;max-width:640px;text-align:left}.live .brand{font-size:20px;margin-bottom:16px}
+.head{display:flex;gap:14px;align-items:flex-start}.head .thumb{width:128px;max-width:34%;margin:0;flex:none}.head h2{font-size:17px;line-height:23px;margin:0 0 4px;overflow-wrap:anywhere}.head p{margin:0;font-size:14px;line-height:20px}
+.head h2{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.now{color:#c00;font-weight:500}@media (prefers-color-scheme:dark){.now{color:#ff6b6b}}
+.live .late{margin:16px 0;padding:14px}.live .late button.plain{padding:6px 0}.live .said{margin:18px 0}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row select,.late .row select{flex:1 1 190px;margin:0}.row button{flex:0 0 auto}
 .late{margin:26px 0 22px;padding:18px 16px 14px;border:1px solid var(--line);border-radius:12px}
 .late p{margin:0 0 12px}.late .mute{font-size:13px;line-height:19px;margin:10px 0 0}
 .late button{font:500 15px/22px Roboto,Arial,sans-serif;min-height:44px;padding:10px 20px;border:0;border-radius:22px;background:var(--accent);color:var(--bg);cursor:pointer}
@@ -26,8 +32,10 @@ a{color:var(--accent)}
 .late select,.late input{font:15px/22px Roboto,Arial,sans-serif;min-height:44px;box-sizing:border-box;padding:8px 12px;border:1px solid var(--mute);border-radius:10px;background:var(--bg);color:var(--fg);max-width:100%;margin:0 4px 10px}
 .late .bar{margin:6px auto 12px}
 .late code{font-size:15px;user-select:all;white-space:nowrap}
-.said{text-align:left;margin:26px 0}.said h3{font-size:16px;margin:0 0 2px}
+.said{text-align:left;margin:26px 0;overflow-wrap:anywhere}.said h3{font-size:16px;margin:0 0 2px}
 .said p{margin:0 0 10px;display:grid;grid-template-columns:64px 1fr;gap:8px}.said time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.link,.late button.link{all:unset;color:var(--accent);cursor:pointer;text-decoration:underline}.link:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.said .bar{margin:4px 0 0}
 .said .tune span{color:var(--mute)}
 .said .mute{display:block;font-size:13px;margin:0 0 14px}
 .late button:disabled{background:var(--line);color:var(--fg);cursor:default}
@@ -51,9 +59,9 @@ a{color:var(--accent)}
     for(var i=parts.length-1;i>=0;i--){if(ID.test(parts[i])){id=parts[i];break}}
   }
   var t=(params.get('t')||'').replace(/s$/,''), hash=/^\d+$/.test(t)?'#t='+t:(loc.hash||'');
-  var box=document.getElementById('msg');
+  var box_=document.getElementById('msg');
   var brand='<a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a>';
-  function show(h){box.innerHTML=brand+h}
+  function show(h){box_.innerHTML=brand+h}
   if(!id){show('<h2>Page not found</h2><p><a href="/">Go to the home page</a></p>');return}
   var yt='<a href="https://www.youtube.com/watch?v='+id+'">Watch it on YouTube</a>';
 
@@ -74,92 +82,130 @@ a{color:var(--accent)}
   function clock(s){var h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=Math.floor(s)%60;return (h?h+':'+(m<10?'0':''):'')+m+':'+(x<10?'0':'')+x}
   var SORRY={no_such_code:'That code isn’t right. Check it and try again.',not_paid:'Stripe hasn’t confirmed this payment yet. Try again in a minute.',
     closed:'Catch me up isn’t available right now. Nothing was charged.',slow_down:'That’s a lot of tries. Wait an hour, then try again.',
-    not_live:'This stream isn’t live any more. Nothing was charged.',too_long:'This only works in the first 12 hours of a stream. Nothing was charged.',
+    not_live:'This stream isn’t live any more. Nothing was charged.',too_long:'That’s too far back for a stream this long. Nothing was charged.',
     music:'This doesn’t work for music streams. Nothing was charged.',nothing_new:'There’s less than a minute of new stream so far.',
     test_used_up:'The test hours are used up.',no_sound:'YouTube didn’t give us all of this stream’s sound. No hours were used.'};
   function sorry(j){return SORRY[j&&j.error]||SORRY[j&&j.why]||'Something went wrong on our side. No hours were used. Try again in a minute.'}
   function late(h){var d=document.getElementById('late');if(d){d.hidden=!h;d.innerHTML=h}}
   function on(name,f){var b=document.getElementById(name);if(b)b.onclick=function(){f(b)}}
-  var head='<p><b>Joined late?</b> Read everything said so far, while it’s still going.</p>';
+  function note(t){var n=document.getElementById('note');if(n)n.textContent=t}
+  var open=false, last={}, boxKey='', wait=0, choice='', zero=0;
+  try{choice=sessionStorage.getItem('yousnr-back')||''}catch(e){}
+  var BUSY={waiting:'In line…',sound:'Getting the sound…',words:'Writing it out…'};
+  function when(t){return stream.on>86400&&zero?new Date((zero+t)*1000).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}):clock(t)}
 
-  // Not for sale yet: the button asks who'd pay (`yousnr live` counts).
-  function interest(){
-    late('<p><b>Joined late?</b> Read everything said so far while it’s still going, for $0.50 per hour of stream.</p>'+
-      '<button id="want" type="button">Catch me up</button><p class="mute" id="note" role="status">Coming soon. Press it if you’d use this: nothing is charged.</p>');
-    on('want',function(b){
-      b.disabled=true;b.textContent='Counted, thanks';
-      document.getElementById('note').textContent='You weren’t charged. If enough people want this, it gets built.';
-      fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
+  // Ask the server where things stand, and keep asking while something's being made.
+  function tick(extra,say){
+    var q={have:last.sig},k;if(open&&code())q.code=code();
+    for(k in extra||{})q[k]=extra[k];
+    clearTimeout(wait);
+    return api('/api/catchup/'+id,q).then(function(j){
+      if(!j.lines&&last.lines&&j.sig===last.sig)j.lines=last.lines;
+      last=j;zero=j.zero||zero;words(j);box(j,say);
+      if(BUSY[j.state]||BUSY[j.free.state])wait=setTimeout(tick,3000);
+    }).catch(function(j){
+      if(!j||!j.error){wait=setTimeout(tick,6000);return}              // the network, or the server restarting
+      if(j.error==='no_such_code'){code('');boxKey='';return tick(null,sorry(j))}
+      if(extra&&extra.start){boxKey='';return tick(null,j.error==='not_enough'?'You have '+hm(j.left)+' left and this needs '+hm(j.need)+'.':sorry(j))}
+      late('<p role="status">'+sorry(j)+'</p>');
     });
   }
-  function offer(note){
-    late(head+'<button id="buy" type="button">Get {{HOURS}} hours for {{PRICE}}</button><p class="mute">This stream uses '+hm(stream.on)+
-      ' so far and takes about '+hm(60+stream.on/20)+' to write out. Hours work on any live stream and don’t expire. One payment, no account. <a href="/pricing/">How it works</a></p>'+
-      '<button id="have" type="button" class="plain">I have a code</button><p class="mute" id="note" role="status">'+(note||(test?'Test mode: pay with Stripe’s test card.':''))+'</p>');
+
+  // The box: more than the last 5 minutes.
+  function box(j,say){
+    var busy=BUSY[j.state], has=open&&code(), need=j['new']||0, key=[open,has,j.state,j.left,!!need,say].join();
+    if(busy){
+      boxKey='';
+      return late('<p role="status"><b>'+busy+'</b>'+(j.share>.01?' '+Math.round(j.share*100)+'%':'')+'</p><div class="bar"></div><p class="mute">The newest part comes first. You can close this tab: it’ll be here when you come back.</p>');
+    }
+    if(key===boxKey){if(document.getElementById('uses'))uses();return}boxKey=key;
+    if(!stream.on)return late(has&&j.mine&&j.mine.length?'<p class="mute">This is what you caught up on. '+(j.left?'You have '+hm(j.left)+' left.':'')+'</p>':'');
+    if(!open)return interest();
+    if(!say&&j.state==='failed')say=j.mine&&j.mine.length?'YouTube didn’t give us the rest. You only used hours for what’s here.':sorry(j);
+    var left='You have '+hm(j.left||0)+' left.', o='', all=stream.on<=43200;
+    if(need<60){late('<p>You’re caught up.</p>'+(has?'<p class="mute">'+left+'</p>':'')+'<button id="again" type="button" class="plain">Check for more</button>');on('again',function(){boxKey='';tick({free:1})});return}
+    [[1800,'The last 30 minutes'],[3600,'The last hour'],[10800,'The last 3 hours']].forEach(function(t){
+      if(t[0]<j.now-300&&(all||t[0]<=7200))o+='<option value="'+t[0]+'">'+t[1]+'</option>'});
+    if(all)o+='<option value="">Everything so far ('+hm(j.now)+')</option>';
+    late('<p><b>Joined late?</b> Read more than the last 5 minutes.</p><div class="row"><select id="back" aria-label="How far back">'+o+'</select>'+
+      (has&&j.left>=60?'<button id="go" type="button">Catch me up</button>':'<button id="buy" type="button">Get {{HOURS}} '+(has?'more ':'')+'hours for {{PRICE}}</button>')+'</div>'+
+      '<p class="mute"><span role="status" id="note">'+(say?say+' ':'')+(has?(j.left>=60?left:'You have no hours left.'):test?'Test mode: pay with Stripe’s test card.':'')+'</span> <span id="uses"></span>'+
+      (has?(j.left>=60&&j.left<need?' <button id="buy" type="button" class="link">Get {{HOURS}} more hours for {{PRICE}}</button>':'')+
+        '<br>Your code: <code>'+esc(code())+'</code>. Keep it to use your hours on another device.</p>':
+        ' Hours work on any live stream and don’t expire. One payment, no account. <a href="/pricing/">How it works</a> · <button id="have" type="button" class="link">I have a code</button></p>'));
+    var b=document.getElementById('back');
+    if([].some.call(b.options,function(x){return x.value===choice}))b.value=choice;
+    b.onchange=uses;uses();
     on('buy',buy);on('have',enter);
+    on('go',function(g){g.disabled=true;tick({start:1,back:+b.value||undefined})});
+  }
+  function uses(){                                    // what the chosen part would take, without what's already here
+    var j=last, b=document.getElementById('back'), back, from, u;
+    choice=b.value;try{sessionStorage.setItem('yousnr-back',choice)}catch(e){}
+    back=+choice||j.now;from=j.now-back;u=back;
+    (j.spans||[]).forEach(function(s){u-=Math.max(0,Math.min(s[1],j.now)-Math.max(s[0],from))});
+    u=Math.max(0,u);
+    document.getElementById('uses').textContent=u<60?'You have all of that already.':'Uses '+hm(u)+' of your hours and takes about '+hm(60+(back>7000?u/20:u/12))+'.';
+  }
+  // Not for sale yet: the button asks who'd pay (`yousnr live` counts).
+  function interest(){
+    late('<p><b>Joined late?</b> Soon you can read everything said so far, for $0.50 per hour of stream.</p>'+
+      '<button id="want" type="button">I’d use this</button><p class="mute" id="note" role="status">Coming soon. Nothing is charged.</p>');
+    on('want',function(b){
+      b.disabled=true;b.textContent='Counted, thanks';note('You weren’t charged.');
+      fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
+    });
   }
   function buy(b){
     b.disabled=true;var was=b.textContent;b.textContent='Opening Stripe…';
     fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
     api('/api/credits',{'do':'buy',video:id,code:code()||undefined}).then(function(j){loc.href=j.url}).catch(function(j){
-      b.disabled=false;b.textContent=was;document.getElementById('note').textContent=sorry(j)});
+      b.disabled=false;b.textContent=was;note(sorry(j))});
   }
   function enter(){
-    late(head+'<form id="f"><input id="c" aria-label="Your code" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" size="22"><br>'+
-      '<button>Use this code</button></form><button id="back" type="button" class="plain">Back</button><p class="mute" id="note" role="status">It’s on your Stripe receipt.</p>');
-    var c=document.getElementById('c');c.focus();on('back',function(){offer()});
+    boxKey='';
+    late('<p><b>Use your code</b></p><form id="f"><input id="c" aria-label="Your code" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" size="22"><br>'+
+      '<button>Use this code</button></form><button id="undo" type="button" class="plain">Back</button><p class="mute" id="note" role="status">It’s on your Stripe receipt.</p>');
+    var c=document.getElementById('c');c.focus();on('undo',function(){box(last)});
     document.getElementById('f').onsubmit=function(e){
       e.preventDefault();
-      api('/api/credits',{'do':'left',code:c.value}).then(function(j){code(j.code);state()}).catch(function(j){document.getElementById('note').textContent=sorry(j)});
+      api('/api/credits',{'do':'left',code:c.value}).then(function(j){code(j.code);last.sig='';tick()}).catch(function(j){note(sorry(j))});
     };
   }
-  // Where this buyer stands with this stream: ready to start, being made, or written.
-  function state(extra,note){
-    var q={code:code()},k;for(k in extra||{})q[k]=extra[k];
-    api('/api/catchup/'+id,q).then(function(j){draw(j,note)}).catch(function(j){
-      if(j&&j.error==='no_such_code'){code('');if(stream.on)offer(sorry(j));return}
-      if(!stream.on)return;
-      if(!j||!j.error){if(extra&&extra.brief)return setTimeout(function(){state(extra)},6000)}
-      if(extra&&extra.start)return state(null,j.error==='not_enough'?'You have '+hm(j.left)+' left and this needs '+hm(j.need)+'.':sorry(j));
-      late('<p>'+sorry(j)+'</p><button id="again" type="button">Try again</button>');on('again',function(){state()});
-    });
-  }
-  function draw(j,note){
-    var busy={waiting:'In line…',sound:'Getting the sound…',words:'Writing it out…'}[j.state];
-    if(busy){
-      late('<p role="status"><b>'+busy+'</b>'+(j.share>.01?' '+Math.round(j.share*100)+'%':'')+'</p><div class="bar"></div><p class="mute">About 3 minutes for every hour of stream. You can close this tab: it’ll be here when you come back.</p>');
-      if(j.lines)said(j);
-      return setTimeout(function(){state({brief:1})},4000);
+
+  // The words: the last 5 minutes for everyone, and whatever this visitor has hours on.
+  function words(j){
+    var f=j.free||{}, busy=BUSY[f.state], L=j.lines||[], paid=j.mine&&j.mine.length, h;
+    if(!stream.on&&!paid)return;
+    if(!wide){wide=document.createElement('section');wide.className='said';document.getElementById('words').appendChild(wide)}
+    h='<h3>'+(paid?'What’s been said so far':'The last 5 minutes')+'</h3>';
+    if(!j.spans.length){
+      h+=busy?'<span class="mute" role="status">Free. '+busy+' It takes about half a minute.</span><div class="bar"></div>':
+        '<span class="mute" role="status">'+(f.paused==='budget'?'The free minutes are used up for this month.':f.paused==='slow_down'?'You’ve opened a lot of streams. Try again in an hour.':
+        f.state==='failed'?'YouTube didn’t give us this stream’s sound.':'Not here yet.')+'</span>'+(f.paused?'':'<button id="newer" type="button" class="link">Try again</button>');
+    }else{
+      var end=j.spans[j.spans.length-1][1], old=f.age===null||f.age===undefined?0:Math.floor(f.age/60);
+      h+='<span class="mute">'+(paid?'':'Free. ')+'Up to '+when(end)+(stream.on&&!paid&&old?', '+old+' min ago':'')+'. Written out by AI, so expect a few wrong words. '+
+        (stream.on&&busy?'Getting the newest minutes…':stream.on&&old>=5&&!f.paused?'<button id="newer" type="button" class="link">Get the newest 5 minutes</button> · ':'')+
+        ' <button id="copy" type="button" class="link">Copy all</button></span>';
+      var n=0;
+      j.spans.forEach(function(s,i){
+        if(i||s[0]>60&&paid)h+='<p class="tune"><time></time><span>… '+hm(s[0]-(i?j.spans[i-1][1]:0))+' not here …</span></p>';
+        var k=n;
+        for(;n<L.length&&L[n][0]<s[1];n++)h+='<p'+(L[n][1].charAt(0)==='♪'?' class="tune"':'')+'><time>'+when(L[n][0])+'</time><span>'+esc(L[n][1])+'</span></p>';
+        if(k===n)h+='<p class="tune"><time>'+when(s[0])+'</time><span>Nobody says anything here.</span></p>';
+      });
     }
-    if(j.state==='done'&&!j.lines&&j.spans.length)return state();      // (the last few answers left the words out)
-    if(j.lines)said(j);
-    if(!note&&j.state==='failed')note=sorry(j);
-    var left='You have '+hm(j.left)+' left.', need=j['new']||0;
-    if(!stream.on){if(j.lines)late('<p class="mute">'+(j.lines&&j.lines.length?'This is what you caught up on. ':'')+(j.left?left:'You have no hours left.')+'</p>');return}
-    if(need<60){late('<p>You’re caught up.</p><p class="mute">'+left+'</p><button id="again" type="button" class="plain">Check for more</button>');on('again',function(){state()});return}
-    var far=j.spans.length?'The '+hm(need)+' since then':'Everything so far ('+hm(need)+')', o='<option value="">'+far+'</option>';
-    [1800,3600,10800].forEach(function(s){if(s<need-300)o+='<option value="'+s+'">The last '+(s<3600?'30 minutes':s>3600?'3 hours':'hour')+'</option>'});
-    late((j.spans.length?'':head)+(j.left>=60?'<select id="back" aria-label="How far back">'+o+'</select><br><button id="go" type="button">Catch me up</button>':'<button id="buy" type="button">Get {{HOURS}} more hours for {{PRICE}}</button>')+
-      '<p class="mute" role="status" id="note">'+(note?note+' ':'')+(j.left>=60?left:'You have no hours left.')+'</p>'+(j.left>=60&&j.left<need?'<button id="buy" type="button" class="plain">Get {{HOURS}} more hours for {{PRICE}}</button>':'')+
-      '<p class="mute">Your code: <code>'+esc(code())+'</code><br>Keep it to use your hours on another device.</p>');
-    on('buy',buy);
-    on('go',function(b){b.disabled=true;state({start:1,back:+document.getElementById('back').value||undefined})});
-  }
-  function said(j){
-    if(!wide){wide=document.createElement('section');wide.className='said';box.appendChild(wide)}
-    var end=j.spans.length?j.spans[j.spans.length-1][1]:0;
-    wide.innerHTML='<h3>What’s been said so far</h3><span class="mute">Up to '+clock(end)+', written out by AI, so expect a few wrong words. <button id="copy" type="button" style="all:unset;color:var(--accent);cursor:pointer">Copy all</button></span>'+
-      (j.lines.map(function(l){return '<p'+(l[1].charAt(0)==='♪'?' class="tune"':'')+'><time>'+clock(l[0])+'</time><span>'+esc(l[1])+'</span></p>'}).join('')||'<span class="mute">Nobody has said anything yet.</span>');
-    on('copy',function(b){navigator.clipboard.writeText(j.lines.map(function(l){return clock(l[0])+'  '+l[1]}).join('\n')).then(function(){b.textContent='Copied'}).catch(function(){b.textContent='Couldn’t copy'})});
+    wide.innerHTML=h;
+    on('newer',function(b){b.disabled=true;tick({free:1})});
+    on('copy',function(b){navigator.clipboard.writeText(L.map(function(l){return when(l[0])+'  '+l[1]}).join('\n')).then(function(){b.textContent='Copied'}).catch(function(){b.textContent='Couldn’t copy'})});
   }
   function catchup(kind,j){
-    stream={on:kind==='live'?j.on||0:0};
-    var open=j.pay==='on'||j.pay==='test'&&test;
-    if(kind!=='live'){if(code())state();return}                        // it ended: what they paid for is still theirs
-    if(!open)return interest();
-    if(code())return state(null,paidNote);
-    if(j.music||!j.on||j.on>43200)return late('');
-    offer(paidNote);
+    stream={on:kind==='live'?j.on||1:0};
+    open=kind!=='live'||j.pay==='on'||j.pay==='test'&&test;
+    if(kind!=='live'){if(code())tick();return}                         // it ended: what they paid for is still theirs
+    if(j.music)return late('');
+    tick({free:1},paidNote);
   }
   // Back from Stripe: turn the payment into its code before anything else.
   var paidNote='', paid=params.get('paid');
@@ -212,8 +258,14 @@ a{color:var(--accent)}
   function fail(kind,retry,text,j){
     var mins=retry?Math.max(1,Math.round(retry/60)):5;
     var all={{REASONS}}, m=all[kind]||all.failed;
-    show((kind==='live'?thumb:'')+'<h2>'+m[0]+'</h2><p class="mute">'+(text||m[1]).replace('{mins}',mins+' minute'+(mins==1?'':'s'))+'</p>'+
-      '<div class="late" id="late"'+(kind==='live'?'':' hidden')+'></div><p>'+yt+' · <a href="/recent/">Browse transcripts</a></p>');
+    text=(text||m[1]).replace('{mins}',mins+' minute'+(mins==1?'':'s'));
+    var more='<a href="/recent/">Browse transcripts</a>';
+    if(kind==='live'){                                                 // straight to the words: they come under the box
+      var ago=j.on>=172800?Math.floor(j.on/86400)+' days':hm(j.on||0);
+      box_.className='wrap live';
+      show('<div class="head">'+thumb+'<div><h2>'+esc(j.title||m[0])+'</h2><p class="mute"><span class="now">● Still live</span>'+(j.on?', started '+ago+' ago':'')+'<br>'+yt+'</p></div></div>'+
+        '<div class="late" id="late" hidden></div><div id="words"></div><p class="mute">'+text+' '+more+'</p>');
+    }else show('<h2>'+m[0]+'</h2><p class="mute">'+text+'</p><div class="late" id="late" hidden></div><p>'+yt+' · '+more+'</p><div id="words"></div>');
     if(kind==='live')catchup(kind,j||{});
     else if(code()&&/^(just_ended|no_recording|no_captions)$/.test(kind))catchup(kind,j||{});
   }
