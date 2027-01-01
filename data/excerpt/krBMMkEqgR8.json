@@ -1,0 +1,69 @@
+{
+ "made": "2027-01-01T23:13:02+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "never interrupt the cattle while they're grazing.\"",
+   "t": 8.2,
+   "line": 0
+  },
+  {
+   "text": "ox are literally just cows with a job",
+   "t": 123.2,
+   "line": 16
+  },
+  {
+   "text": "You can always be more antisocial",
+   "t": 277.7,
+   "line": 37
+  },
+  {
+   "text": "The power of caring less and it it scales infinitely",
+   "t": 492.2,
+   "line": 65
+  },
+  {
+   "text": "the world will always have a fixed amount of caring",
+   "t": 624.0,
+   "line": 84
+  },
+  {
+   "text": "the halo effect",
+   "t": 899.4,
+   "line": 128
+  },
+  {
+   "text": "seething is not going to fix your situation",
+   "t": 1359.6,
+   "line": 190
+  },
+  {
+   "text": "Odysius ties himself to the mast",
+   "t": 1811.7,
+   "line": 248
+  },
+  {
+   "text": "you owned a verb, man",
+   "t": 3148.5,
+   "line": 425
+  },
+  {
+   "text": "I don't want to do the in between",
+   "t": 3508.5,
+   "line": 470
+  },
+  {
+   "text": "Getting old is kind of giga. It's kind of giga giga chad",
+   "t": 3886.6,
+   "line": 522
+  },
+  {
+   "text": "You're a glorified assistant now for me",
+   "t": 4228.4,
+   "line": 570
+  }
+ ],
+ "cost": 0.06703,
+ "dropped": 4
+}
