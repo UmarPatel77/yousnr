@@ -75,7 +75,7 @@ a{color:var(--accent)}
     closed:'Catch me up isn’t available right now. Nothing was charged.',slow_down:'That’s a lot of tries. Wait an hour, then try again.',
     not_live:'This stream isn’t live any more. Nothing was charged.',too_long:'This only works in the first 12 hours of a stream. Nothing was charged.',
     music:'This doesn’t work for music streams. Nothing was charged.',nothing_new:'There’s less than a minute of new stream so far.',
-    test_used_up:'The test hours are used up.',no_sound:'YouTube didn’t give us this stream’s sound. No hours were used.'};
+    test_used_up:'The test hours are used up.',no_sound:'YouTube didn’t give us all of this stream’s sound. No hours were used.'};
   function sorry(j){return SORRY[j&&j.error]||SORRY[j&&j.why]||'Something went wrong on our side. No hours were used. Try again in a minute.'}
   function late(h){var d=document.getElementById('late');if(d){d.hidden=!h;d.innerHTML=h}}
   function on(name,f){var b=document.getElementById(name);if(b)b.onclick=function(){f(b)}}
@@ -93,7 +93,7 @@ a{color:var(--accent)}
   }
   function offer(note){
     late(head+'<button id="buy" type="button">Get 10 hours for $5</button><p class="mute">This stream uses '+hm(stream.on)+
-      ' so far. Hours work on any live stream and don’t expire. One payment, no account. <a href="/pricing/">How it works</a></p>'+
+      ' so far and takes about '+hm(60+stream.on/20)+' to write out. Hours work on any live stream and don’t expire. One payment, no account. <a href="/pricing/">How it works</a></p>'+
       '<button id="have" type="button" class="plain">I have a code</button><p class="mute" id="note" role="status">'+(note||(test?'Test mode: pay with Stripe’s test card.':''))+'</p>');
     on('buy',buy);on('have',enter);
   }
@@ -126,7 +126,7 @@ a{color:var(--accent)}
   function draw(j,note){
     var busy={waiting:'In line…',sound:'Getting the sound…',words:'Writing it out…'}[j.state];
     if(busy){
-      late('<p role="status"><b>'+busy+'</b>'+(j.share>.01?' '+Math.round(j.share*100)+'%':'')+'</p><div class="bar"></div><p class="mute">About a minute or two for every hour of stream. You can close this tab: it’ll be here when you come back.</p>');
+      late('<p role="status"><b>'+busy+'</b>'+(j.share>.01?' '+Math.round(j.share*100)+'%':'')+'</p><div class="bar"></div><p class="mute">About 3 minutes for every hour of stream. You can close this tab: it’ll be here when you come back.</p>');
       if(j.lines)said(j);
       return setTimeout(function(){state({brief:1})},4000);
     }
