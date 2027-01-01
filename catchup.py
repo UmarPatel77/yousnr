@@ -288,6 +288,7 @@ def download(vid, net, to, say=lambda size: None):
                 lately = [came(30, 20), came(20, 10), came(10)]
                 if size > 50 * BYTES and None not in lately and all(.3 < x < 2 for x in lately):    # as fast as it's being said
                     why = ""
+                    (Path(to) / "up-to-now").touch()
                     break
                 idle = came(60)
                 if idle is not None and idle < .05:
@@ -297,7 +298,7 @@ def download(vid, net, to, say=lambda size: None):
                     why = "too slow"
                     break
             if p.poll() == 0 and why == "yt-dlp stopped":
-                why = ""                                  # the stream ended just now, and this is all of it
+                why = ""              # it got to what was newest when it began (or the stream is over): all there was to get
             if p.poll() is None:
                 p.send_signal(signal.SIGINT if os.name != "nt" else signal.SIGTERM)
                 try:
@@ -524,8 +525,9 @@ class CatchUp:
                 sound = download(vid, self.net(), tmp, lambda size: job.update(share=min(.99, size / BYTES / now)))
                 whole = cut(sound, tmp / "whole.m4a")
                 sound.unlink(missing_ok=True)
-                end, on = seconds_in(whole), now + time.time() - t1
-                if end < .1 * on:
+                end, live_end = seconds_in(whole), (tmp / "up-to-now").exists()
+                on = now + (time.time() - t1 if live_end else 0)          # how long the stream had been on where the sound ends
+                if end < on * (.1 if live_end else .8):                   # (streams can stop for a while, so it can be short)
                     raise RuntimeError(f"no sound: only {end:.0f} s of {on:.0f} came back")
                 want = [max(0.0, end - back) if back else 0.0, end]
                 job.update(state="words", share=0)
@@ -576,7 +578,7 @@ def check_sound(vid, net, on, say=lambda r: None):
         say({**r, "seen": seen[-3:]})
     try:
         sound = download(vid, net, tmp, saw)
-        r.update(took=round(time.time() - t0), bytes=sound.stat().st_size)
+        r.update(took=round(time.time() - t0), bytes=sound.stat().st_size, up_to_now=(tmp / "up-to-now").exists())
         t1 = time.time()
         whole = cut(sound, tmp / "whole.m4a")
         got = seconds_in(whole)
