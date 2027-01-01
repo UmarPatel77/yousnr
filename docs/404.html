@@ -169,7 +169,7 @@ a{color:var(--accent)}
     (function ask(){
       api('/api/credits',{'do':'claim',session:paid}).then(function(j){
         code(j.code);paidNote='Payment received, thank you.';
-        history.replaceState(null,'','/'+id+(test?'?paytest=1':''));then();
+        history.replaceState(null,'','/'+id+'/'+(test?'?paytest=1':''));then();
       }).catch(function(j){
         if(++n<8&&(!j||!j.error||j.error==='not_paid'||j.error==='failed'))return setTimeout(ask,3000);
         paidNote='We couldn’t confirm your payment yet. If you paid, your code is on the Stripe receipt: press “I have a code”.';then();
