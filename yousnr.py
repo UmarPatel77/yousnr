@@ -2216,7 +2216,7 @@ def live_answer(miss):
         for_ = f"{n} {unit}{'s' if n != 1 else ''}"
         text = (f"It’s been going for about {for_}. A transcript needs the finished recording, and YouTube may not keep "
                 "one of a stream that runs over 12 hours." if on > LONGEST_KEPT else f"It started about {for_} ago. {text}")
-    return {"error": "live", "on": max(0, on), "text": text, "pay": catchup.mode(),
+    return {"error": "live", "on": max(0, on), "text": text, "pay": catchup.mode(), "title": miss.get("title") or "",
             "music": (miss.get("category") or "").lower() == "music"}
 
 
@@ -3156,14 +3156,13 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
 
             def go():
                 try:
-                    catchup.check_sound(vid, yt_dlp_net_opts(), now - m["started"] if m.get("started") else None,
-                                        lambda r: sound.update(last=r), _yt_get)
+                    catchup.check_sound(vid, yt_dlp_net_opts(), _yt_getter(), lambda r: sound.update(last=r))
                 finally:
                     sound["busy"] = False
             threading.Thread(target=go, daemon=True).start()
         return {"busy": sound["busy"], "last": sound["last"]}
 
-    late = catchup.CatchUp(net=yt_dlp_net_opts,
+    late = catchup.CatchUp(net=yt_dlp_net_opts, get=_yt_getter(),
                            balance=lambda: (_account_left("assemblyai", _lifetime_spent()["assemblyai"]) or [None])[0])
     local = {f"http://localhost:{port}", f"http://127.0.0.1:{port}"}
     write_indexes()
@@ -3250,7 +3249,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 return self._send(200, "application/json", json.dumps(
                     {"ok": True, "videos": len(_load_index()), "paused_for": max(0, int(fetcher.cooldown_until - time.time())),
                      "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"],
-                     "live": wanted.totals(), "pay": catchup.mode()}))
+                     "live": wanted.totals(), "pay": catchup.mode(), "free_minutes": [round(catchup.free_spent(), 2), catchup.free_budget()]}))
             m = re.fullmatch(r"/api/live-check/([A-Za-z0-9_-]{11})", path)
             if m:
                 return self._send(200, "application/json", json.dumps(check_sound(m.group(1))))
@@ -3899,6 +3898,20 @@ def _yt_get(url):
     return r.content
 
 
+def _yt_getter():
+    """_yt_get() for many small pieces: it keeps its connections."""
+    import requests
+    s = requests.Session()
+    s.headers["User-Agent"] = UA
+    s.proxies = yt_requests_proxies() or {}
+
+    def get(url):
+        r = s.get(url, timeout=30)
+        r.raise_for_status()
+        return r.content
+    return get
+
+
 def show_balances():
     """What's left in each service's account (where the service will say) and what YouSNR has spent on it
     this month. Only ElevenLabs reports a balance through its API; for the others this checks the key
@@ -4480,11 +4493,12 @@ def main():
     if args.cmd == "autostart":
         set_autostart(args.switch == "on")
     if args.cmd == "catch-up":
-        catchup.try_out(video_id(args.video), yt_dlp_net_opts(), args.minutes)
+        catchup.try_out(video_id(args.video), yt_dlp_net_opts(), _yt_getter(), args.minutes)
     if args.cmd == "live":
         m, t = catchup.mode(), catchup.Ledger().totals()
         print({"off": "Catch me up isn't for sale (no STRIPE_SECRET_KEY).", "test": "Catch me up is in Stripe's test mode: "
                f"{t['test_hours']} of {catchup.TEST_HOURS} test hours used.", "on": "Catch me up is for sale."}[m])
+        print(f"  Free minutes: ${catchup.free_spent():.2f} of ${catchup.free_budget():.2f} used this month.")
         if t["sold"] or t["refunded"]:
             print(f"  {t['sold']} sold (${t['sold'] * catchup.PRICE_CENTS / 100:.0f}), {t['refunded']} refunded; "
                   f"{t['hours_used']} hours used, {t['hours_owed']} still owed: keep ${t['hours_owed'] * catchup.COST:.2f} or "

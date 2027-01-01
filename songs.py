@@ -64,15 +64,21 @@ def spans(heard):
     return [[round(a, 1), round(b, 1)] for a, b in out if b - a >= SHORTEST]
 
 
-def without(words, songs):
-    """(the words that aren't in a song, how many were in each song). words: [(seconds, word)]."""
-    kept, cut = [], [0] * len(songs)
+def without(words, songs, heard):
+    """(the words that aren't sung, how many were cut from each song). words: [(seconds, word)], on the clock of heard.
+    A streamer saying a few words over loud game music looks like a song from afar. So a song's words are only cut if,
+    right where most of them are, nobody is talking; a song that fails that is left out of it: None, not a count."""
+    def talking(t):
+        n = int(t / STEP)
+        return max([h[0] for h in heard[max(0, n - 1):n + 2]] or [1])
+    kept, cut = [], []
+    for a, b in songs:
+        inside = [talking(t) for t, _ in words if a <= t < b]
+        cut.append(len(inside) if sum(x < .2 for x in inside) >= .7 * len(inside) else None)
     for w in words:
         n = next((n for n, (a, b) in enumerate(songs) if a <= w[0] < b), None)
-        if n is None:
+        if n is None or cut[n] is None:
             kept.append(w)
-        else:
-            cut[n] += 1
     return kept, cut
 
 
