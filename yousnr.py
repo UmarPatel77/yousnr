@@ -457,10 +457,11 @@ class TranscriptsDisabled(Exception):
 
 
 class LiveVideo(Exception):
-    """A livestream or premiere with no finished recording to read yet. reason: "live", "not_started" or
-    "just_ended" (REASONS); started: when it went live, in Unix time, or 0."""
+    """A livestream or premiere with no finished recording to read. reason: "live", "not_started", "just_ended" or
+    "no_recording" (REASONS); started: when it went live, in Unix time, or 0."""
     def __init__(self, reason, started=0):
-        super().__init__({"live": "it's still live", "not_started": "it hasn't started yet"}.get(
+        super().__init__({"live": "it's still live", "not_started": "it hasn't started yet",
+                          "no_recording": "YouTube kept no recording of it"}.get(
             reason, "it just ended, and YouTube is still captioning it"))
         self.reason, self.started = reason, started
 
@@ -998,6 +999,8 @@ def settled(state, known):
         if recent and (state.get("dvr") or state.get("was") and not state["tracks"]):
             return LiveVideo("just_ended", started)
         return None if state["tracks"] else TranscriptsDisabled("this video has no captions")
+    if re.search(r"(stream|event) recording is(n't| not) available", why, re.I):
+        return LiveVideo("no_recording", started)
     # "Confirm you're not a bot" and "try again later" are about us, not the video. So might a bare "Video
     # unavailable" be, for a video that exists.
     if not status or re.search(r"not a bot|try again later|unusual traffic", why, re.I):
@@ -1242,6 +1245,8 @@ def fetch_browser(vid, show=False, offscreen=False, patient=False):
             m = meta_from_player(info)
             if m:
                 BROWSER_META[vid] = m
+            if state.get("status") not in ("OK", "", None):
+                step(f"YouTube says {state['status']}: {state['reason'][:80]}")
             no = settled(state, bool((FETCHING.get(vid) or {}).get("title")))
             if no:
                 say(f"YouTube says: {state['status']} {state['reason']}".rstrip() + f", {state['tracks']} caption tracks")
@@ -2167,6 +2172,8 @@ REASONS = {
                     "recording."),
     "just_ended": ("This stream just ended", "YouTube is still captioning the recording. That can take a few hours, and "
                    "longer for a long stream, so try again later."),
+    "no_recording": ("There’s no recording of this stream", "It’s over, and YouTube doesn’t have a recording to make a "
+                     "transcript from. That’s common for streams over 12 hours."),
     "music": ("Music videos aren’t on YouSNR", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
     "no_talk": ("Nobody talks in this video", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
     "unavailable": ("This video isn’t available", "It may be private, removed, age-restricted or region-locked."),
@@ -2190,9 +2197,9 @@ def live_answer(miss):
     text = REASONS["live"][1]
     if on >= 120:
         n, unit = (on // 86400, "day") if on >= 2 * 86400 else (round(on / 3600), "hour") if on >= 5400 else (on // 60, "minute")
-        text = f"It started about {n} {unit}{'s' if n != 1 else ''} ago. " + text
-    if on > LONGEST_KEPT:
-        text += " One catch: YouTube may not keep a recording of a stream that runs over 12 hours."
+        for_ = f"{n} {unit}{'s' if n != 1 else ''}"
+        text = (f"It’s been going for about {for_}. A transcript needs the finished recording, and YouTube may not keep "
+                "one of a stream that runs over 12 hours." if on > LONGEST_KEPT else f"It started about {for_} ago. {text}")
     return {"error": "live", "on": max(0, on), "text": text}
 
 
@@ -2498,7 +2505,7 @@ class Fetcher:
                 if reason:
                     retry = 30 * 86400 if reason in ("music", "no_talk") else NOT_LOADED_RETRY if reason == "not_loaded" else MISSING_RETRY
                     if isinstance(e, LiveVideo):
-                        retry = LIVE_RETRY if reason == "live" else NEW_UPLOAD_RETRY
+                        retry = {"live": LIVE_RETRY, "no_recording": MISSING_RETRY}.get(reason, NEW_UPLOAD_RETRY)
                     if reason == "no_captions":
                         published = getattr(e, "published", "") or ""
                         fresh = published and time.strftime("%Y%m%d", time.gmtime(time.time() - 2 * 86400)) <= published
