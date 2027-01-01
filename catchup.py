@@ -264,7 +264,7 @@ def download(vid, net, to, say=lambda size: None, expect=None):
     """The stream's sound from its start to about now, into the folder `to`. yt-dlp would go on recording for as long as
     the stream does, so it's stopped once it's only getting what's being said this minute. expect: how long the stream
     has been on, in seconds, if that's known: far short of it, a quiet spell is a slow connection, not the end."""
-    args = YTDLP + ["--no-warnings", "--newline", "--live-from-start", "-N", "8", "-f", "ba[ext=m4a]",
+    args = YTDLP + ["--no-warnings", "--newline", "--live-from-start", "-N", "2", "-f", "ba[ext=m4a]",
                     "--no-part", "--fixup", "never", "-o", str(Path(to) / "a.%(ext)s")]
     if net.get("proxy"):
         args += ["--proxy", net["proxy"]]
@@ -300,11 +300,22 @@ def download(vid, net, to, say=lambda size: None, expect=None):
                 p.kill()
                 p.wait()
     f = Path(to) / "a.m4a"
+    _join(f)
     if not f.exists() or f.stat().st_size < 10 * BYTES:
         said = [x for x in log.read_text(encoding="utf-8", errors="replace").splitlines() if x.strip()]
         raise RuntimeError(f"no sound ({why} after {time.time() - t0:.0f} s): " + " | ".join(
             ([x for x in said if "ERROR" in x and "Interrupted" not in x] or said)[-4:])[-600:])
     return f
+
+
+def _join(f):
+    """yt-dlp only puts a live stream's pieces together when the stream ends, and we stop before that."""
+    parts = sorted((int(m[1]), x) for x in f.parent.glob(f.name + "-Frag*") if (m := re.search(r"-Frag(\d+)$", x.name)))
+    if parts:
+        with open(f, "ab") as out:
+            for _, x in parts:
+                out.write(x.read_bytes())
+                x.unlink()
 
 
 def _got(to):
