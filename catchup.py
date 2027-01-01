@@ -160,7 +160,7 @@ class Ledger:
 
     def buy(self, vid, test, code=None):
         code = code or "-".join("".join(secrets.choice(ALPHABET) for _ in range(4)) for _ in range(4))
-        back = f"{SITE}/{vid}?" + ("paytest=1&" if test else "")
+        back = f"{SITE}/{vid}/?" + ("paytest=1&" if test else "")    # (without that last /, worker.js drops what's after the ?)
         s = stripe("POST", "/checkout/sessions", {
             "mode": "payment", "success_url": back + "paid={CHECKOUT_SESSION_ID}", "cancel_url": back.rstrip("?&"),
             "line_items[0][quantity]": 1, "line_items[0][price_data][currency]": "usd",
