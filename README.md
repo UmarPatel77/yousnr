@@ -93,6 +93,7 @@ Commands:
 | `python yousnr.py usage` / `bakeoff <video>` | spending this month / compare the engines on your videos |
 | `python yousnr.py remove <video>` | delete a video from the site |
 | `python yousnr.py forget <video>` | clear a remembered "no captions" result so the next visit tries again (works while the server runs) |
+| `python yousnr.py live` | who opened a stream that was still live, and who pressed "Catch me up" (see "Livestreams") |
 | `python yousnr.py serve` | on-demand server + tunnel in this window (what `start-yousnr.bat` runs); close to turn off |
 | `python yousnr.py autostart on` / `off` | always on: runs with no window and turns on by itself when you sign in to Windows |
 | `python yousnr.py start` / `stop` / `status` | turn the background server on / off now, or see if it's on (`yousnr-on.bat`, `yousnr-off.bat`, `yousnr-status.bat`) |
@@ -155,6 +156,11 @@ Safety limits (top of the server section in `yousnr.py`):
 - at most 8 new videos waiting their turn; slow fetches keep going in the background: the page hears "still working" every 45 s and asks again, because Cloudflare cuts any request after 100 s (the page used to show that as "server is offline")
 - videos with no captions are re-checked after 3 hours (30 minutes for uploads from the last two days, since new videos get captions within hours); `forget <video>` clears it at once
 - a video that doesn't exist, is private or has no captions is answered in seconds, from what YouTube's own page says, and only that video waits for a re-check (6 hours, or as above). Until Dec 24, 2026 the cloud server took a made-up video ID for "too many requests" and paused every new video for 15 minutes
+
+**Livestreams:** YouTube's own page says whether a video is live, scheduled or only just over, and the server believes it before looking at captions. A stream can have live captions, and a transcript made from those would stop in the middle for good, so nothing is saved until the recording is ready.
+- **Still live:** the page says how long it's been going and to come back when it's over (checked again every 10 minutes at most). Past 12 hours it adds that YouTube may not keep a recording.
+- **Scheduled, or ended in the last two days without captions:** says so, checked again after 30 minutes.
+- **"Catch me up"**, on the still-live page, is a question, not a feature: would people pay $0.50 per hour of stream to read what's been said so far? It says it's coming soon and charges nothing. `yousnr live` shows how many saw it and how many pressed it, per stream; the totals are public in `/api/health` (`live`). Each visitor counts once per stream, and no addresses are kept (`data/_live_wanted.json`, on the server only).
 
 **How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step, also if it was turned away. On the cloud server that's about 9 seconds (Dec 2026).
 
@@ -366,6 +372,13 @@ In the **yoursnr.com** zone on Cloudflare:
    - Preserve query string: on
 
 Now `yoursnr.com/watch?v=ID` → `yousnr.com/watch?v=ID` → transcript.
+
+### 4. m.yousnr.com (phone links: `m.youtube.com` → `m.yousnr.com`)
+In the **yousnr.com** zone on Cloudflare:
+1. DNS record `CNAME m yousnr.com`, **Proxied (orange cloud)**.
+2. **Rules → Redirect Rules → Create rule**, *Wildcard pattern*: request URL `http*://m.yousnr.com/*`, target URL `https://yousnr.com/${2}`, status 301, preserve query string on.
+
+`yousnr.be/ID` (for `youtu.be/ID`) has its own zone on Cloudflare, which sends it, `www.` and `m.` to `yousnr.com/watch?v=ID`.
 
 ## How YouTube's timestamps work (0:00, 0:06, 0:12…)
 
