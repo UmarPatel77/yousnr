@@ -6,3 +6,5 @@ imageio-ffmpeg
 wordfreq
 PySocks
 Pillow
+ai-edge-litert
+numpy

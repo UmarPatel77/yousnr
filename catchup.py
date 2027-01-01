@@ -29,6 +29,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import correct
+import songs
 import speakers
 
 PRICE_CENTS, HOURS = 500, 10                 # one pack, in US dollars
@@ -378,11 +379,11 @@ def hear(path):
         return [(w["start"] / 1000, w["text"]) for w in r.get("words") or [] if (w.get("text") or "").strip()]
 
 
-def lines(words, off=0.0):
-    """[[seconds, text], ...]: a new line at the end of a sentence, a pause, or 20 seconds."""
+def lines(words, off=0.0, breaks=()):
+    """[[seconds, text], ...]: a new line at the end of a sentence, a pause, or 20 seconds, and never across breaks."""
     out, cur, t0, last = [], [], 0.0, 0.0
     for t, w in words:
-        if cur and (t - last > 2.5 or t - t0 > 20 or (t - t0 > 7 and re.search(r"[.?!…]['\"”’)]?$", cur[-1]))):
+        if cur and (t - last > 2.5 or any(last < b <= t for b in breaks) or t - t0 > 20 or (t - t0 > 7 and re.search(r"[.?!…]['\"”’)]?$", cur[-1]))):
             out.append([int(off + t0), " ".join(cur)])
             cur = []
         if not cur:
@@ -531,6 +532,9 @@ class CatchUp:
                     raise RuntimeError(f"no sound: only {end:.0f} s of {on:.0f} came back")
                 want = [max(0.0, end - back) if back else 0.0, end]
                 job.update(state="words", share=0)
+                tunes = ThreadPoolExecutor(1)                             # where songs play, while the words are written
+                playing = tunes.submit(lambda: songs.spans(songs.listen(whole)))
+                tunes.shutdown(wait=False)
                 with self.lock:
                     todo = missing(*want, self._stored(vid)["spans"])
                 parts = [p for a, b in todo for p in pieces(a, b)]
@@ -538,13 +542,14 @@ class CatchUp:
 
                 def one(p):
                     f = cut(whole, tmp / f"p{int(p[0])}.m4a", p[0], p[1] - p[0])
-                    out = lines(hear(f), p[0])
+                    out = [(p[0] + t, w) for t, w in hear(f)]
                     spend(p[1] - p[0])
                     done[0] += 1
                     job["share"] = done[0] / len(parts)
                     return out
                 with ThreadPoolExecutor(4) as pool:
-                    said = [x for part in pool.map(one, parts) for x in part]
+                    heard = [x for part in pool.map(one, parts) for x in part]
+                said = self._lines(heard, todo, playing)
             with self.lock:
                 st = self._stored(vid)
                 st["lines"] = sorted({(t, x) for t, x in st["lines"]} | {(t, x) for t, x in said})
@@ -562,13 +567,47 @@ class CatchUp:
             shutil.rmtree(tmp, ignore_errors=True)
 
 
+    def _lines(self, heard, todo, playing):
+        """The words as lines, with a mark where a song played instead of its lyrics."""
+        try:
+            tunes = [[max(a, s), min(b, e)] for a, b in todo for s, e in playing.result(600) if min(b, e) - max(a, s) >= 5]
+        except Exception as e:                       # the words are what was paid for: show them, lyrics and all
+            self.log(f"    ! couldn't listen for songs: {e.__class__.__name__}: {str(e)[:200]}")
+            tunes = []
+        heard, cut = songs.without(heard, tunes)
+        marks = [[int(a), songs.label(a, b, n > 2)] for (a, b), n in zip(tunes, cut) if n > 2 or b - a >= 60]
+        return lines(heard, breaks=[a for a, _ in tunes]) + marks
+
+
 def pieces(a, b):
     """[a, b] in hours, without a last one of under 2 minutes (the one before it is that much longer)."""
     n = max(1, int((b - a) // PIECE + ((b - a) % PIECE > 120)))
     return [(a + i * PIECE, b if i == n - 1 else a + (i + 1) * PIECE) for i in range(n)]
 
 
-def check_sound(vid, net, on, say=lambda r: None):
+def playlist(vid, net, get, client=None):
+    """A live stream's own playlist: [(seconds into the stream, seconds long, address)], newest last, and its facts."""
+    import yt_dlp
+    opts = {"quiet": True, "no_warnings": True, "skip_download": True, **net}
+    if client:
+        opts["extractor_args"] = {"youtube": {"player_client": [client]}}
+    with yt_dlp.YoutubeDL(opts) as y:
+        info = y.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False, process=False)
+    fs = [f for f in info.get("formats") or [] if "m3u8" in (f.get("protocol") or "") and f.get("acodec") != "none"]
+    if not fs:
+        raise RuntimeError("no sound: no playlist")
+    alone = [f for f in fs if f.get("vcodec") == "none"]
+    f = max(alone, key=lambda f: f.get("abr") or f.get("tbr") or 0) if alone else min(fs, key=lambda f: f.get("tbr") or f.get("height") or 9e9)
+    text = get(f["url"]).decode("utf-8", "replace")
+    first = int((re.findall(r"#EXT-X-MEDIA-SEQUENCE:(\d+)", text) or [0])[0])
+    got = re.findall(r"#EXTINF:([\d.]+)[^\n]*\n(?:#[^\n]*\n)*([^#\s]\S*)", text)
+    each = sum(float(s) for s, _ in got) / max(1, len(got))
+    return [((first + n) * each, float(s), u) for n, (s, u) in enumerate(got)], {
+        "format": f.get("format_id"), "first": first, "pieces": len(got), "each": round(each, 3),
+        "at": (re.findall(r"#EXT-X-PROGRAM-DATE-TIME:(\S+)", text) or [""])[0], "formats": [x.get("format_id") for x in fs][:12]}
+
+
+def check_sound(vid, net, on, say=lambda r: None, get=None):
     """Only the first half of try_out(), and what happened along the way. Costs nothing."""
     tmp, t0, r = Path(tempfile.mkdtemp(prefix="catchup")), time.time(), {"video": vid, "on": round(on or 0), "done": False}
     seen = []
@@ -576,6 +615,14 @@ def check_sound(vid, net, on, say=lambda r: None):
     def saw(size):
         seen.append([round(time.time() - t0), size])
         say({**r, "seen": seen[-3:]})
+    r["lists"] = {}
+    for client in (None, "android_vr", "ios", "web_safari") if get else ():
+        try:
+            got, facts = playlist(vid, net, get, client)
+            r["lists"][client or "default"] = {**facts, "from": round(got[0][0]), "to": round(got[-1][0] + got[-1][1]),
+                                               "on": round((on or 0) + time.time() - t0)}
+        except Exception as e:
+            r["lists"][client or "default"] = f"{e.__class__.__name__}: {e}"[:160]
     try:
         sound = download(vid, net, tmp, saw)
         r.update(took=round(time.time() - t0), bytes=sound.stat().st_size, up_to_now=(tmp / "up-to-now").exists())
@@ -587,6 +634,10 @@ def check_sound(vid, net, on, say=lambda r: None):
             p = subprocess.run([correct.ffmpeg(), "-hide_banner", "-ss", str(a), "-t", "60", "-i", str(whole), "-af", "volumedetect",
                                 "-f", "null", "-"], capture_output=True, text=True, timeout=120, **_quiet())
             r[name] = (re.findall(r"time=([\d:.]+)", p.stderr)[-1:] or ["?"])[0] + " " + (re.findall(r"mean_volume: (\S+)", p.stderr) or ["?"])[0]
+        t1 = time.time()
+        heard = songs.listen(whole)
+        r.update(songs=songs.spans(heard)[:60], songs_in=round(time.time() - t1, 1), opening=[       # talk, singing, music
+            [round(n * songs.STEP)] + [songs._mid([h[k] for h in heard[n:n + 10]]) for k in range(3)] for n in range(0, min(240, len(heard)), 10)])
     except Exception as e:
         r["error"] = f"{e.__class__.__name__}: {e}"[:700]
     finally:
