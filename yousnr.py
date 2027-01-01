@@ -483,7 +483,7 @@ TALK_TITLE = re.compile(
     r"documentary|commentary|deep dive|walk-?through|studio tour|in the studio|producer|production|mixing|mastering|"
     r"sound design|tips|teardown|story of|recreat(e|ing)|remake|from scratch|workflow|discuss(es|ing|ion)?)\b", re.I)
 SONG_TITLE = re.compile(
-    r"official (music )?(video|audio)|lyrics?\b|visuali[sz]er|[(\[](audio|lyric|lyrics)[)\]]|music video|"
+    r"official (music )?(video|audio)|\bm/?v\b|lyrics?\b|visuali[sz]er|[(\[](audio|lyric|lyrics)[)\]]|music video|"
     r"\bft\.|\bfeat\.|\bprod\. ?by\b|\bremix\b|\bcover\b|\blive (at|from|in)\b|\bacoustic\b", re.I)
 _SOUND_LINE = re.compile(r"^\W*[\[(][^\])]{0,40}[\])]\W*$")   # a line that's only [Music], (applause) ...
 
