@@ -176,11 +176,13 @@ ASK_PEOPLE = """You get a YouTube video's title, channel and description, and pa
 
 How many different people talk in this video for more than a few sentences each?
 
-Signs of more than one: questions that get answered, people greeting, thanking or interrupting each other, "my guest today", a title that names two people or says podcast, interview, debate, panel or "with ...", a reply that turns "you" into "I".
+The transcript often has no punctuation and no question marks, and a clip cut from an interview starts in the middle, without a greeting. So look for a question by its words ("where did you even start", "have you invested in companies who ...", "so you grew just by word of mouth") and then an answer that says "I" or "we" about the same thing. An interviewer counts even if all they do is ask two or three short questions.
+
+Other signs of more than one: questions that get answered, people greeting, thanking or interrupting each other, "my guest today", a title that names two people or says podcast, interview, debate, panel or "with ...", a reply that turns "you" into "I".
 
 Count as one person: someone talking to the viewer, a lecture, a video essay, a narrator, someone reading out messages or acting out both sides of a conversation. Don't count short clips, jingles, sound tags like [music], a crowd, or someone who only says a line or two. In a documentary or a vlog, count everyone who talks for more than a few sentences.
 
-If you can't tell whether it's one or two, answer 2: the audio gets listened to next."""
+If you can't tell whether it's one or two, answer 2: the audio gets listened to next. In "why", quote the few words that decided it."""
 
 PEOPLE_SCHEMA = {
     "type": "object",

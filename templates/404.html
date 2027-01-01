@@ -28,6 +28,7 @@ a{color:var(--accent)}
 .late code{font-size:15px;user-select:all;white-space:nowrap}
 .said{text-align:left;margin:26px 0}.said h3{font-size:16px;margin:0 0 2px}
 .said p{margin:0 0 10px;display:grid;grid-template-columns:64px 1fr;gap:8px}.said time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.said .tune span{color:var(--mute)}
 .said .mute{display:block;font-size:13px;margin:0 0 14px}
 .late button:disabled{background:var(--line);color:var(--fg);cursor:default}
 </style>
@@ -148,7 +149,7 @@ a{color:var(--accent)}
     if(!wide){wide=document.createElement('section');wide.className='said';box.appendChild(wide)}
     var end=j.spans.length?j.spans[j.spans.length-1][1]:0;
     wide.innerHTML='<h3>What’s been said so far</h3><span class="mute">Up to '+clock(end)+', written out by AI, so expect a few wrong words. <button id="copy" type="button" style="all:unset;color:var(--accent);cursor:pointer">Copy all</button></span>'+
-      (j.lines.map(function(l){return '<p><time>'+clock(l[0])+'</time><span>'+esc(l[1])+'</span></p>'}).join('')||'<span class="mute">Nobody has said anything yet.</span>');
+      (j.lines.map(function(l){return '<p'+(l[1].charAt(0)==='♪'?' class="tune"':'')+'><time>'+clock(l[0])+'</time><span>'+esc(l[1])+'</span></p>'}).join('')||'<span class="mute">Nobody has said anything yet.</span>');
     on('copy',function(b){navigator.clipboard.writeText(j.lines.map(function(l){return clock(l[0])+'  '+l[1]}).join('\n')).then(function(){b.textContent='Copied'}).catch(function(){b.textContent='Couldn’t copy'})});
   }
   function catchup(kind,j){

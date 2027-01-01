@@ -3157,7 +3157,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
             def go():
                 try:
                     catchup.check_sound(vid, yt_dlp_net_opts(), now - m["started"] if m.get("started") else None,
-                                        lambda r: sound.update(last=r))
+                                        lambda r: sound.update(last=r), _yt_get)
                 finally:
                     sound["busy"] = False
             threading.Thread(target=go, daemon=True).start()
