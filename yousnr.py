@@ -3129,6 +3129,28 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
 
     def is_live(vid):
         return (fetcher.missing.get(vid) or {}).get("reason") == "live"
+
+    checks = {"last": None, "busy": False, "times": []}
+
+    def live_check(vid):
+        """Start a livecheck.py test of a stream that's live (one at a time, 8 an hour), and say what the last one found."""
+        now = time.time()
+        checks["times"] = [t for t in checks["times"] if now - t < 3600]
+        done = (checks["last"] or {}).get("video") == vid
+        if not checks["busy"] and not done and is_live(vid) and len(checks["times"]) < 8:
+            checks["busy"] = True
+            checks["times"].append(now)
+
+            def go():
+                try:
+                    import livecheck
+                    livecheck.check(vid, yt_dlp_net_opts(), _yt_get, lambda r: checks.update(last=dict(r)))
+                except Exception as e:
+                    checks["last"] = {"video": vid, "done": True, "error": f"{e.__class__.__name__}: {e}"[:200]}
+                finally:
+                    checks["busy"] = False
+            threading.Thread(target=go, daemon=True).start()
+        return {"busy": checks["busy"], "last": checks["last"]}
     local = {f"http://localhost:{port}", f"http://127.0.0.1:{port}"}
     write_indexes()
 
@@ -3215,6 +3237,9 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                     {"ok": True, "videos": len(_load_index()), "paused_for": max(0, int(fetcher.cooldown_until - time.time())),
                      "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"],
                      "live": wanted.totals()}))
+            m = re.fullmatch(r"/api/live-check/([A-Za-z0-9_-]{11})", path)
+            if m:                                    # a test (Jan 2027): can the server hear a stream from before now?
+                return self._send(200, "application/json", json.dumps(live_check(m.group(1))))
             if path == "/api/meters":                # the header's "what's left" tiles
                 return self._send(200, "application/json", json.dumps(meters()))
             m = re.fullmatch(r"/api/excerpt/([A-Za-z0-9_-]{11})", path)
@@ -4205,6 +4230,8 @@ def main():
     ck.add_argument("--direct", action="store_true", help="ignore YOUSNR_PROXY (to compare)")
     ck.add_argument("--no-browser", action="store_true", help="skip the slow browser test")
     sub.add_parser("live", help="who saw the 'still live' page, and who pressed 'Catch me up'")
+    lc = sub.add_parser("live-check", help="can this computer get the sound of a stream that's still live?")
+    lc.add_argument("video")
     sub.add_parser("balances", help="what's left in each paid service's account, and this month's spending")
     fr = sub.add_parser("frames", help="find and score YouTube's preview frames and pick the pictures for videos now "
                                        "(all that need it: --all; just list a video's pictures: --show)")
@@ -4417,6 +4444,9 @@ def main():
         show_status(args.port)
     if args.cmd == "autostart":
         set_autostart(args.switch == "on")
+    if args.cmd == "live-check":
+        import livecheck
+        print(json.dumps(livecheck.check(video_id(args.video), yt_dlp_net_opts(), _yt_get), indent=1))
     if args.cmd == "live":
         w = LiveWanted()
         t = w.totals()
