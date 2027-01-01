@@ -296,6 +296,8 @@ def download(vid, net, to, say=lambda size: None):
                 if now - t0 > SLOWEST:
                     why = "too slow"
                     break
+            if p.poll() == 0 and why == "yt-dlp stopped":
+                why = ""                                  # the stream ended just now, and this is all of it
             if p.poll() is None:
                 p.send_signal(signal.SIGINT if os.name != "nt" else signal.SIGTERM)
                 try:
@@ -308,8 +310,12 @@ def download(vid, net, to, say=lambda size: None):
                 p.wait()
     f = Path(to) / "a.m4a"
     _join(f)
+    text = log.read_text(encoding="utf-8", errors="replace")
+    holes, n = len(re.findall(r"Skipping fragment", text, re.I)), int((re.findall(r"\(frag (\d+)", text) or [0])[-1])
+    if not why and holes > max(5, n / 100):
+        why = f"{holes} of {n} pieces are missing"
     if why or not f.exists() or f.stat().st_size < 10 * BYTES:
-        said = [x for x in log.read_text(encoding="utf-8", errors="replace").splitlines() if x.strip()]
+        said = [x for x in text.splitlines() if x.strip()]
         raise RuntimeError(f"no sound ({why or 'hardly any'}; {seen[-1][1] / BYTES / 60 if seen else 0:.0f} min of it in {time.time() - t0:.0f} s): " + " | ".join(
             ([x for x in said if "ERROR" in x and "Interrupted" not in x] or said)[-4:])[-600:])
     return f
