@@ -22,6 +22,13 @@ a{color:var(--accent)}
 .late p{margin:0 0 12px}.late .mute{font-size:13px;line-height:19px;margin:10px 0 0}
 .late button{font:500 15px/22px Roboto,Arial,sans-serif;min-height:44px;padding:10px 20px;border:0;border-radius:22px;background:var(--accent);color:var(--bg);cursor:pointer}
 .late button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.late button.plain{background:none;color:var(--accent);font-size:13px;min-height:36px;padding:6px 10px}
+.late select,.late input{font:15px/22px Roboto,Arial,sans-serif;min-height:44px;box-sizing:border-box;padding:8px 12px;border:1px solid var(--mute);border-radius:10px;background:var(--bg);color:var(--fg);max-width:100%;margin:0 4px 10px}
+.late .bar{margin:6px auto 12px}
+.late code{font-size:15px;user-select:all;white-space:nowrap}
+.said{text-align:left;margin:26px 0}.said h3{font-size:16px;margin:0 0 2px}
+.said p{margin:0 0 10px;display:grid;grid-template-columns:64px 1fr;gap:8px}.said time{color:var(--mute);font-size:13px;font-variant-numeric:tabular-nums}
+.said .mute{display:block;font-size:13px;margin:0 0 14px}
 .late button:disabled{background:var(--line);color:var(--fg);cursor:default}
 </style>
 </head>
@@ -50,9 +57,125 @@ a{color:var(--accent)}
   var yt='<a href="https://www.youtube.com/watch?v='+id+'">Watch it on YouTube</a>';
 
   var thumb='<img class="thumb" src="https://i.ytimg.com/vi/'+id+'/mqdefault.jpg" alt="" onerror="this.remove()">';
-  // A stream that's still going: nobody can catch up on it yet. The button asks if they'd pay to (`yousnr live` counts).
-  var late='<div class="late"><p><b>Joined late?</b> Read everything said so far while it’s still going, for $0.50 per hour of stream.</p>'+
-    '<button id="late" type="button">Catch me up</button><p class="mute" id="latenote" role="status">Coming soon. Press it if you’d use this: nothing is charged.</p></div>';
+  // ---- Catch me up: what's been said so far in a stream that's still live (catchup.py on the server)
+  var test=params.has('paytest'), KEY=test?'yousnr-hours-test':'yousnr-hours', kept='', stream={}, wide=null;
+  function code(v){
+    if(v!==undefined)kept=v;
+    try{if(v)localStorage.setItem(KEY,v);else if(v==='')localStorage.removeItem(KEY);return localStorage.getItem(KEY)||kept}catch(e){return kept}
+  }
+  function api(path,body){
+    if(test)body.test=1;
+    return fetch(API+path,{method:'POST',body:JSON.stringify(body)}).then(function(r){
+      return r.json().then(function(j){if(!r.ok)throw j;return j})});
+  }
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function hm(s){var m=Math.max(1,Math.round(s/60)),h=Math.floor(m/60);m%=60;return (h?h+' h':'')+(h&&m?' ':'')+(m||!h?m+' min':'')}
+  function clock(s){var h=Math.floor(s/3600),m=Math.floor(s/60)%60,x=Math.floor(s)%60;return (h?h+':'+(m<10?'0':''):'')+m+':'+(x<10?'0':'')+x}
+  var SORRY={no_such_code:'That code isn’t right. Check it and try again.',not_paid:'Stripe hasn’t confirmed this payment yet. Try again in a minute.',
+    closed:'Catch me up isn’t available right now. Nothing was charged.',slow_down:'That’s a lot of tries. Wait an hour, then try again.',
+    not_live:'This stream isn’t live any more. Nothing was charged.',too_long:'This only works in the first 12 hours of a stream. Nothing was charged.',
+    music:'This doesn’t work for music streams. Nothing was charged.',nothing_new:'There’s less than a minute of new stream so far.',
+    test_used_up:'The test hours are used up.',no_sound:'YouTube didn’t give us this stream’s sound. No hours were used.'};
+  function sorry(j){return SORRY[j&&j.error]||SORRY[j&&j.why]||'Something went wrong on our side. No hours were used. Try again in a minute.'}
+  function late(h){var d=document.getElementById('late');if(d){d.hidden=!h;d.innerHTML=h}}
+  function on(name,f){var b=document.getElementById(name);if(b)b.onclick=function(){f(b)}}
+  var head='<p><b>Joined late?</b> Read everything said so far, while it’s still going.</p>';
+
+  // Not for sale yet: the button asks who'd pay (`yousnr live` counts).
+  function interest(){
+    late('<p><b>Joined late?</b> Read everything said so far while it’s still going, for $0.50 per hour of stream.</p>'+
+      '<button id="want" type="button">Catch me up</button><p class="mute" id="note" role="status">Coming soon. Press it if you’d use this: nothing is charged.</p>');
+    on('want',function(b){
+      b.disabled=true;b.textContent='Counted, thanks';
+      document.getElementById('note').textContent='You weren’t charged. If enough people want this, it gets built.';
+      fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
+    });
+  }
+  function offer(note){
+    late(head+'<button id="buy" type="button">Get {{HOURS}} hours for {{PRICE}}</button><p class="mute">This stream uses '+hm(stream.on)+
+      ' so far. Hours work on any live stream and don’t expire. One payment, no account. <a href="/pricing/">How it works</a></p>'+
+      '<button id="have" type="button" class="plain">I have a code</button><p class="mute" id="note" role="status">'+(note||(test?'Test mode: pay with Stripe’s test card.':''))+'</p>');
+    on('buy',buy);on('have',enter);
+  }
+  function buy(b){
+    b.disabled=true;var was=b.textContent;b.textContent='Opening Stripe…';
+    fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
+    api('/api/credits',{'do':'buy',video:id,code:code()||undefined}).then(function(j){loc.href=j.url}).catch(function(j){
+      b.disabled=false;b.textContent=was;document.getElementById('note').textContent=sorry(j)});
+  }
+  function enter(){
+    late(head+'<form id="f"><input id="c" aria-label="Your code" placeholder="XXXX-XXXX-XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false" size="22"><br>'+
+      '<button>Use this code</button></form><button id="back" type="button" class="plain">Back</button><p class="mute" id="note" role="status">It’s on your Stripe receipt.</p>');
+    var c=document.getElementById('c');c.focus();on('back',function(){offer()});
+    document.getElementById('f').onsubmit=function(e){
+      e.preventDefault();
+      api('/api/credits',{'do':'left',code:c.value}).then(function(j){code(j.code);state()}).catch(function(j){document.getElementById('note').textContent=sorry(j)});
+    };
+  }
+  // Where this buyer stands with this stream: ready to start, being made, or written.
+  function state(extra,note){
+    var q={code:code()},k;for(k in extra||{})q[k]=extra[k];
+    api('/api/catchup/'+id,q).then(function(j){draw(j,note)}).catch(function(j){
+      if(j&&j.error==='no_such_code'){code('');if(stream.on)offer(sorry(j));return}
+      if(!stream.on)return;
+      if(!j||!j.error){if(extra&&extra.brief)return setTimeout(function(){state(extra)},6000)}
+      if(extra&&extra.start)return state(null,j.error==='not_enough'?'You have '+hm(j.left)+' left and this needs '+hm(j.need)+'.':sorry(j));
+      late('<p>'+sorry(j)+'</p><button id="again" type="button">Try again</button>');on('again',function(){state()});
+    });
+  }
+  function draw(j,note){
+    var busy={waiting:'In line…',sound:'Getting the sound…',words:'Writing it out…'}[j.state];
+    if(busy){
+      late('<p role="status"><b>'+busy+'</b>'+(j.share>.01?' '+Math.round(j.share*100)+'%':'')+'</p><div class="bar"></div><p class="mute">About a minute or two for every hour of stream. You can close this tab: it’ll be here when you come back.</p>');
+      if(j.lines)said(j);
+      return setTimeout(function(){state({brief:1})},4000);
+    }
+    if(j.state==='done'&&!j.lines&&j.spans.length)return state();      // (the last few answers left the words out)
+    if(j.lines)said(j);
+    if(!note&&j.state==='failed')note=sorry(j);
+    var left='You have '+hm(j.left)+' left.', need=j['new']||0;
+    if(!stream.on){if(j.lines)late('<p class="mute">'+(j.lines&&j.lines.length?'This is what you caught up on. ':'')+(j.left?left:'You have no hours left.')+'</p>');return}
+    if(need<60){late('<p>You’re caught up.</p><p class="mute">'+left+'</p><button id="again" type="button" class="plain">Check for more</button>');on('again',function(){state()});return}
+    var far=j.spans.length?'The '+hm(need)+' since then':'Everything so far ('+hm(need)+')', o='<option value="">'+far+'</option>';
+    [1800,3600,10800].forEach(function(s){if(s<need-300)o+='<option value="'+s+'">The last '+(s<3600?'30 minutes':s>3600?'3 hours':'hour')+'</option>'});
+    late((j.spans.length?'':head)+(j.left>=60?'<select id="back" aria-label="How far back">'+o+'</select><br><button id="go" type="button">Catch me up</button>':'<button id="buy" type="button">Get {{HOURS}} more hours for {{PRICE}}</button>')+
+      '<p class="mute" role="status" id="note">'+(note?note+' ':'')+(j.left>=60?left:'You have no hours left.')+'</p>'+(j.left>=60&&j.left<need?'<button id="buy" type="button" class="plain">Get {{HOURS}} more hours for {{PRICE}}</button>':'')+
+      '<p class="mute">Your code: <code>'+esc(code())+'</code><br>Keep it to use your hours on another device.</p>');
+    on('buy',buy);
+    on('go',function(b){b.disabled=true;state({start:1,back:+document.getElementById('back').value||undefined})});
+  }
+  function said(j){
+    if(!wide){wide=document.createElement('section');wide.className='said';box.appendChild(wide)}
+    var end=j.spans.length?j.spans[j.spans.length-1][1]:0;
+    wide.innerHTML='<h3>What’s been said so far</h3><span class="mute">Up to '+clock(end)+', written out by AI, so expect a few wrong words. <button id="copy" type="button" style="all:unset;color:var(--accent);cursor:pointer">Copy all</button></span>'+
+      (j.lines.map(function(l){return '<p><time>'+clock(l[0])+'</time><span>'+esc(l[1])+'</span></p>'}).join('')||'<span class="mute">Nobody has said anything yet.</span>');
+    on('copy',function(b){navigator.clipboard.writeText(j.lines.map(function(l){return clock(l[0])+'  '+l[1]}).join('\n')).then(function(){b.textContent='Copied'}).catch(function(){b.textContent='Couldn’t copy'})});
+  }
+  function catchup(kind,j){
+    stream={on:kind==='live'?j.on||0:0};
+    var open=j.pay==='on'||j.pay==='test'&&test;
+    if(kind!=='live'){if(code())state();return}                        // it ended: what they paid for is still theirs
+    if(!open)return interest();
+    if(code())return state(null,paidNote);
+    if(j.music||!j.on||j.on>43200)return late('');
+    offer(paidNote);
+  }
+  // Back from Stripe: turn the payment into its code before anything else.
+  var paidNote='', paid=params.get('paid');
+  function claim(then){
+    if(!paid)return then();
+    show(thumb+'<h2>Confirming your payment…</h2><div class="bar"></div>');
+    var n=0;
+    (function ask(){
+      api('/api/credits',{'do':'claim',session:paid}).then(function(j){
+        code(j.code);paidNote='Payment received, thank you.';
+        history.replaceState(null,'','/'+id+(test?'?paytest=1':''));then();
+      }).catch(function(j){
+        if(++n<8&&(!j||!j.error||j.error==='not_paid'||j.error==='failed'))return setTimeout(ask,3000);
+        paidNote='We couldn’t confirm your payment yet. If you paid, your code is on the Stripe receipt: press “I have a code”.';then();
+      });
+    })();
+  }
 
   function live(){
     show(thumb+'<h2>Getting the transcript…</h2><p class="mute">First time anyone has opened this video here. '+
@@ -75,7 +198,7 @@ a{color:var(--accent)}
           history.replaceState(null,'','/'+id+'/'+hash);
           document.open();document.write(html);document.close();
         });
-        return r.json().catch(function(){return {}}).then(function(j){clearInterval(timer);fail(j.error,j.retry,j.text)});
+        return r.json().catch(function(){return {}}).then(function(j){clearInterval(timer);fail(j.error,j.retry,j.text,j)});
       }).catch(function(){
         clearTimeout(to);
         if(++blips<3)return setTimeout(ask,5000);
@@ -85,23 +208,21 @@ a{color:var(--accent)}
     ask();
   }
 
-  function fail(kind,retry,text){
+  function fail(kind,retry,text,j){
     var mins=retry?Math.max(1,Math.round(retry/60)):5;
     var all={{REASONS}}, m=all[kind]||all.failed;
     show((kind==='live'?thumb:'')+'<h2>'+m[0]+'</h2><p class="mute">'+(text||m[1]).replace('{mins}',mins+' minute'+(mins==1?'':'s'))+'</p>'+
-      (kind==='live'?late:'')+'<p>'+yt+' · <a href="/recent/">Browse transcripts</a></p>');
-    var b=document.getElementById('late');
-    if(b)b.onclick=function(){
-      b.disabled=true;b.textContent='Counted, thanks';
-      document.getElementById('latenote').textContent='You weren’t charged. If enough people want this, it gets built.';
-      fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
-    };
+      '<div class="late" id="late"'+(kind==='live'?'':' hidden')+'></div><p>'+yt+' · <a href="/recent/">Browse transcripts</a></p>');
+    if(kind==='live')catchup(kind,j||{});
+    else if(code()&&/^(just_ended|no_recording|no_captions)$/.test(kind))catchup(kind,j||{});
   }
 
-  fetch('/ids.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(ids){
-    if(ids.indexOf(id)>=0){loc.replace('/'+id+'/'+hash);return}
-    live();
-  }).catch(live);
+  claim(function(){
+    fetch('/ids.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(ids){
+      if(ids.indexOf(id)>=0){loc.replace('/'+id+'/'+hash);return}
+      live();
+    }).catch(live);
+  });
 })();
 </script>
 </body>
