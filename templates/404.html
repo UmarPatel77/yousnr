@@ -18,6 +18,11 @@ a{color:var(--accent)}
 .bar{height:3px;width:200px;margin:18px auto 0;background:var(--line);border-radius:2px;overflow:hidden;position:relative}
 .bar::after{content:"";position:absolute;left:-40%;width:40%;height:100%;background:var(--accent);animation:slide 1.1s ease-in-out infinite}
 @keyframes slide{to{left:100%}}
+.late{margin:26px 0 22px;padding:18px 16px 14px;border:1px solid var(--line);border-radius:12px}
+.late p{margin:0 0 12px}.late .mute{font-size:13px;line-height:19px;margin:10px 0 0}
+.late button{font:500 15px/22px Roboto,Arial,sans-serif;min-height:44px;padding:10px 20px;border:0;border-radius:22px;background:var(--accent);color:var(--bg);cursor:pointer}
+.late button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.late button:disabled{background:var(--line);color:var(--fg);cursor:default}
 </style>
 </head>
 <body>
@@ -44,8 +49,12 @@ a{color:var(--accent)}
   if(!id){show('<h2>Page not found</h2><p><a href="/">Go to the home page</a></p>');return}
   var yt='<a href="https://www.youtube.com/watch?v='+id+'">Watch it on YouTube</a>';
 
+  var thumb='<img class="thumb" src="https://i.ytimg.com/vi/'+id+'/mqdefault.jpg" alt="" onerror="this.remove()">';
+  // A stream that's still going: nobody can catch up on it yet. The button asks if they'd pay to (`yousnr live` counts).
+  var late='<div class="late"><p><b>Joined late?</b> Read everything said so far while it’s still going, for $0.50 per hour of stream.</p>'+
+    '<button id="late" type="button">Catch me up</button><p class="mute" id="latenote" role="status">Coming soon. Press it if you’d use this: nothing is charged.</p></div>';
+
   function live(){
-    var thumb='<img class="thumb" src="https://i.ytimg.com/vi/'+id+'/mqdefault.jpg" alt="" onerror="this.remove()">';
     show(thumb+'<h2>Getting the transcript…</h2><p class="mute">First time anyone has opened this video here. '+
       'This takes a few seconds; after that it’s instant for everyone.</p><div class="bar"></div><p class="mute" id="secs"></p>');
     var t0=Date.now(),timer=setInterval(function(){var s=document.getElementById('secs');if(s)s.textContent=Math.round((Date.now()-t0)/1000)+'s'},1000);
@@ -66,7 +75,7 @@ a{color:var(--accent)}
           history.replaceState(null,'','/'+id+'/'+hash);
           document.open();document.write(html);document.close();
         });
-        return r.json().catch(function(){return {}}).then(function(j){clearInterval(timer);fail(j.error,j.retry)});
+        return r.json().catch(function(){return {}}).then(function(j){clearInterval(timer);fail(j.error,j.retry,j.text)});
       }).catch(function(){
         clearTimeout(to);
         if(++blips<3)return setTimeout(ask,5000);
@@ -76,10 +85,17 @@ a{color:var(--accent)}
     ask();
   }
 
-  function fail(kind,retry){
+  function fail(kind,retry,text){
     var mins=retry?Math.max(1,Math.round(retry/60)):5;
     var all={{REASONS}}, m=all[kind]||all.failed;
-    show('<h2>'+m[0]+'</h2><p class="mute">'+m[1].replace('{mins}',mins+' minute'+(mins==1?'':'s'))+'</p><p>'+yt+' · <a href="/recent/">Browse transcripts</a></p>');
+    show((kind==='live'?thumb:'')+'<h2>'+m[0]+'</h2><p class="mute">'+(text||m[1]).replace('{mins}',mins+' minute'+(mins==1?'':'s'))+'</p>'+
+      (kind==='live'?late:'')+'<p>'+yt+' · <a href="/recent/">Browse transcripts</a></p>');
+    var b=document.getElementById('late');
+    if(b)b.onclick=function(){
+      b.disabled=true;b.textContent='Counted, thanks';
+      document.getElementById('latenote').textContent='You weren’t charged. If enough people want this, it gets built.';
+      fetch(API+'/api/live/'+id,{method:'POST'}).catch(function(){});
+    };
   }
 
   fetch('/ids.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(ids){

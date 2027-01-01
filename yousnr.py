@@ -456,6 +456,15 @@ class TranscriptsDisabled(Exception):
     """This video has no captions."""
 
 
+class LiveVideo(Exception):
+    """A livestream or premiere with no finished recording to read yet. reason: "live", "not_started" or
+    "just_ended" (REASONS); started: when it went live, in Unix time, or 0."""
+    def __init__(self, reason, started=0):
+        super().__init__({"live": "it's still live", "not_started": "it hasn't started yet"}.get(
+            reason, "it just ended, and YouTube is still captioning it"))
+        self.reason, self.started = reason, started
+
+
 class VideoUnavailable(Exception):
     """YouTube doesn't show this video to someone who isn't signed in: it doesn't exist, it's private..."""
 
@@ -560,6 +569,7 @@ def get_transcript(vid, lang="en", browser=True, show=False, player=False, allow
         if not getattr(e, "published", ""):
             try:
                 e.published = meta.get("published") or (BROWSER_META.get(vid) or {}).get("published") or ""
+                e.title = meta.get("title") or (BROWSER_META.get(vid) or {}).get("title") or ""
             except Exception:
                 pass
         BROWSER_META.pop(vid, None)
@@ -583,7 +593,7 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
             except ImportError:
                 print("  (the transcript-panel method needs:  python -m pip install --user playwright)")
                 break
-            except (TranscriptsDisabled, VideoUnavailable):
+            except (TranscriptsDisabled, VideoUnavailable, LiveVideo):
                 raise                              # YouTube's own answer: there's nothing else to try
             except Exception as e:
                 print(f"  transcript panel {'(off-screen window) ' if attempt else ''}failed: "
@@ -615,7 +625,7 @@ def _get_transcript(vid, meta, lang, browser, show, player, allow_music):
                 print("  (the player method needs:  python -m pip install --user playwright)")
                 raise e
             except Exception as e2:
-                if e2.__class__.__name__ in NO_TRANSCRIPT | UNAVAILABLE:
+                if isinstance(e2, LiveVideo) or e2.__class__.__name__ in NO_TRANSCRIPT | UNAVAILABLE:
                     raise
                 why2 = str(e2).splitlines()[0] if str(e2) else ""
                 print(f"  player method failed too: {e2.__class__.__name__}: {why2}")
@@ -960,20 +970,34 @@ _PLAYER_INFO_JS = r"""() => { try {
 _STATE_JS = r"""() => { try {
   const p = document.getElementById('movie_player'), rs = [window.ytInitialPlayerResponse];
   try { rs.push(p && p.getPlayerResponse && p.getPlayerResponse()); } catch (e) {}
-  const s = ((rs[0] || rs[1] || {}).playabilityStatus) || {};
-  return {status: s.status || '', reason: s.reason || '', tracks: Math.max(0, ...rs.map(r =>
+  const r0 = rs[0] || rs[1] || {}, s = r0.playabilityStatus || {}, v = r0.videoDetails || {};
+  const b = (((r0.microformat || {}).playerMicroformatRenderer || {}).liveBroadcastDetails) || {};
+  const at = x => Math.round(Date.parse(x || '') / 1000) || 0;
+  return {status: s.status || '', reason: s.reason || '', live: !!(v.isLive || b.isLiveNow), upcoming: !!v.isUpcoming,
+    was: !!v.isLiveContent, dvr: !!v.isPostLiveDvr, started: at(b.startTimestamp), ended: at(b.endTimestamp), tracks: Math.max(0, ...rs.map(r =>
     ((((r || {}).captions || {}).playerCaptionsTracklistRenderer || {}).captionTracks || []).length))};
 } catch (e) { return null } }"""
+
+
+JUST_ENDED = 2 * 86400        # how long after a stream YouTube may still be working on its recording and captions
 
 
 def settled(state, known):
     """The answer YouTube's page already gives, as an exception to raise, or None: go and look for the transcript.
     known: YouTube gave us this video's title, so it exists."""
-    status, why = (state or {}).get("status") or "", ((state or {}).get("reason") or "").replace("’", "'")
-    if status == "OK":
-        return None if state["tracks"] else TranscriptsDisabled("this video has no captions")
+    state = state or {}
+    status, why = state.get("status") or "", (state.get("reason") or "").replace("’", "'")
+    started, ended = state.get("started") or 0, state.get("ended") or 0
+    # First, because a stream can have live captions: a transcript made from those would stop in the middle, for good.
+    if state.get("live") and not state.get("upcoming") and status in ("OK", "LIVE_STREAM_OFFLINE"):
+        return LiveVideo("live", started)
     if status == "LIVE_STREAM_OFFLINE":
-        return TranscriptsDisabled(why or "it hasn't started yet")
+        return LiveVideo("just_ended" if ended or state.get("dvr") else "not_started", started)
+    if status == "OK":
+        recent = time.time() - ended < JUST_ENDED if ended else bool(state.get("dvr"))
+        if recent and (state.get("dvr") or state.get("was") and not state["tracks"]):
+            return LiveVideo("just_ended", started)
+        return None if state["tracks"] else TranscriptsDisabled("this video has no captions")
     # "Confirm you're not a bot" and "try again later" are about us, not the video. So might a bare "Video
     # unavailable" be, for a video that exists.
     if not status or re.search(r"not a bot|try again later|unusual traffic", why, re.I):
@@ -1212,7 +1236,7 @@ def fetch_browser(vid, show=False, offscreen=False, patient=False):
             page.goto(yt_watch_url(vid), wait_until="domcontentloaded", timeout=60000)
             step("page")
             info, state = ask(_PLAYER_INFO_JS), ask(_STATE_JS)
-            if state.get("status") == "OK" and not state["tracks"]:
+            if state.get("status") == "OK" and not state["tracks"] and not state.get("live"):
                 page.wait_for_timeout(2500)          # the player may know of captions the page didn't mention
                 state = ask(_STATE_JS)
             m = meta_from_player(info)
@@ -2124,6 +2148,7 @@ MAX_JOBS = 8                  # new videos waiting their turn at once, at most
 BLOCK_COOLDOWN = 15 * 60      # back off this long if YouTube says "too many requests"
 MISSING_RETRY = 6 * 3600      # re-check unavailable videos after this
 NO_CAPTIONS_RETRY = 3 * 3600  # captions can appear later (new uploads get them within hours): re-check sooner
+LIVE_RETRY = 10 * 60          # is that stream over yet?
 NEW_UPLOAD_RETRY = 30 * 60    # ...and much sooner for videos from the last two days
 NOT_LOADED_RETRY = 30 * 60    # YouTube showed the video but not its transcript: try that video again after this
 PUSH_EVERY = 5 * 60           # publish new pages to GitHub at most this often
@@ -2136,6 +2161,12 @@ NOT_VIDEOS = {"wp-includes", "server-info", "credentials"}    # 11 letters like 
 REASONS = {
     "no_captions": ("No captions yet", "YouTube didn’t have captions for this video when we checked. New uploads usually "
                     "get them within a few hours, so try again later."),
+    "live": ("This stream is still live", "The full transcript can be made once the stream is over and YouTube has "
+             "captioned the recording. Come back then. It’s free."),
+    "not_started": ("This hasn’t started yet", "The transcript can be made once it’s over and YouTube has captioned the "
+                    "recording."),
+    "just_ended": ("This stream just ended", "YouTube is still captioning the recording. That can take a few hours, and "
+                   "longer for a long stream, so try again later."),
     "music": ("Music videos aren’t on YouSNR", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
     "no_talk": ("Nobody talks in this video", "YouSNR is for talking: podcasts, interviews, essays, explainers."),
     "unavailable": ("This video isn’t available", "It may be private, removed, age-restricted or region-locked."),
@@ -2149,6 +2180,50 @@ REASONS = {
     "failed": ("Something went wrong", "Couldn’t get this transcript. Try again in a minute."),
     "not_here": ("Not on YouSNR yet", "A video’s transcript is made the first time someone opens it."),
 }
+
+LONGEST_KEPT = 12 * 3600      # YouTube only promises to keep a stream's recording up to this length
+
+
+def live_answer(miss):
+    """What a page is told about a video that's "live": the reason, how long it's been on, and in words."""
+    on = int(time.time() - miss["started"]) if miss.get("started") else 0
+    text = REASONS["live"][1]
+    if on >= 120:
+        n, unit = (on // 86400, "day") if on >= 2 * 86400 else (round(on / 3600), "hour") if on >= 5400 else (on // 60, "minute")
+        text = f"It started about {n} {unit}{'s' if n != 1 else ''} ago. " + text
+    if on > LONGEST_KEPT:
+        text += " One catch: YouTube may not keep a recording of a stream that runs over 12 hours."
+    return {"error": "live", "on": max(0, on), "text": text}
+
+
+class LiveWanted:
+    """Would people pay to catch up on a stream that's still going? Counts, per stream, who saw the "still live" page
+    and who pressed "Catch me up". Each visitor counts once per stream; that's kept in memory only, never written down."""
+    FILE = DATA / "_live_wanted.json"
+
+    def __init__(self):
+        self.lock, self.counted = threading.Lock(), set()
+        try:
+            self.streams = json.loads(self.FILE.read_text(encoding="utf-8"))
+        except Exception:
+            self.streams = {}
+
+    def count(self, what, vid, ip, title=""):
+        with self.lock:
+            if (what, vid, ip) in self.counted:
+                return
+            if len(self.counted) > 50000:
+                self.counted.clear()
+            self.counted.add((what, vid, ip))
+            s = self.streams.setdefault(vid, {"title": title, "seen": 0, "wanted": 0})
+            s[what] += 1
+            s["last"] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+            write_atomic(self.FILE, json.dumps(self.streams, ensure_ascii=False))
+
+    def totals(self):
+        with self.lock:
+            return {"streams": len(self.streams), **{k: sum(s[k] for s in self.streams.values()) for k in ("seen", "wanted")}}
+
 
 NO_TRANSCRIPT = {"TranscriptsDisabled", "NoTranscriptFound", "NoTranscriptAvailable"}
 UNAVAILABLE = {"VideoUnavailable", "VideoUnplayable", "AgeRestricted", "InvalidVideoId", "NotTranslatable"}
@@ -2363,7 +2438,8 @@ class Fetcher:
                 if miss.get("reason") == "music" and miss.get("rules", 1) < MUSIC_RULES:
                     limit = 0                            # skipped under older music rules: look again
                 if time.time() - miss.get("at", 0) < limit:
-                    return 404, "application/json", json.dumps({"error": miss["reason"]}), time.time() - t0
+                    return 404, "application/json", json.dumps(
+                        live_answer(miss) if miss["reason"] == "live" else {"error": miss["reason"]}), time.time() - t0
             if time.time() < self.cooldown_until:
                 return (503, "application/json",
                         json.dumps({"error": "busy", "retry": int(self.cooldown_until - time.time())}), time.time() - t0)
@@ -2416,11 +2492,13 @@ class Fetcher:
                     print(f"  YouTube says slow down ({name}); pausing new fetches for {BLOCK_COOLDOWN // 60} min")
                     return 503, "application/json", json.dumps({"error": "busy", "retry": BLOCK_COOLDOWN})
                 reason = ("music" if name == "MusicVideo" else "no_talk" if name == "NobodyTalks"
-                          else "no_captions" if name in NO_TRANSCRIPT
+                          else e.reason if isinstance(e, LiveVideo) else "no_captions" if name in NO_TRANSCRIPT
                           else "unavailable" if name in UNAVAILABLE else "not_loaded" if name == "TranscriptNotLoaded"
                           else None)
                 if reason:
                     retry = 30 * 86400 if reason in ("music", "no_talk") else NOT_LOADED_RETRY if reason == "not_loaded" else MISSING_RETRY
+                    if isinstance(e, LiveVideo):
+                        retry = LIVE_RETRY if reason == "live" else NEW_UPLOAD_RETRY
                     if reason == "no_captions":
                         published = getattr(e, "published", "") or ""
                         fresh = published and time.strftime("%Y%m%d", time.gmtime(time.time() - 2 * 86400)) <= published
@@ -2430,12 +2508,15 @@ class Fetcher:
                     self.missing[vid] = {"reason": reason, "at": time.time(), "retry": retry}
                     if reason == "music":
                         self.missing[vid]["rules"] = MUSIC_RULES
+                    if reason == "live":
+                        self.missing[vid].update(started=e.started, title=getattr(e, "title", "") or "")
                     write_atomic(MISSING, json.dumps(self.missing))
                     try:
                         self.missing_mtime = MISSING.stat().st_mtime
                     except Exception:
                         pass
-                    return 404, "application/json", json.dumps({"error": reason})
+                    return 404, "application/json", json.dumps(
+                        live_answer(self.missing[vid]) if reason == "live" else {"error": reason})
                 print(f"  failed: {name}: {msg.splitlines()[0] if msg else ''}")
                 return 502, "application/json", json.dumps({"error": "failed"})
             finally:
@@ -2488,15 +2569,15 @@ def about(secs):
     return f"{n} minute" + ("s" if n != 1 else "")
 
 
-def plain_page(vid, why=None, retry=None, secs=None):
+def plain_page(vid, why=None, retry=None, secs=None, text=None):
     """What 404.html's script would show, written out: why there's no transcript (a REASONS key), or, with secs,
     that it's being made and is ready in about that long. That one carries a preview of the video, too."""
     e = html.escape
     page = (TEMPLATES / "404.html").read_text(encoding="utf-8")
     page = re.sub(r"<script>.*?</script>\n?", "", page, flags=re.S)
     if secs is None:
-        head, text = REASONS.get(why) or REASONS["failed"]
-        text, more = e(text.replace("{mins}", about(retry or 300))), ""
+        head, usual = REASONS.get(why) or REASONS["failed"]
+        text, more = e((text or usual).replace("{mins}", about(retry or 300))), ""
         title, tags = f"{head} — YouSNR", ""
     else:
         seen = {**(FETCHING.get(vid) or {}), **(BROWSER_META.get(vid) or {})}
@@ -3028,7 +3109,10 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
     SERVER_PID.write_text(f"{os.getpid()} {how}", encoding="utf-8")
     started = time.time()
 
-    fetcher = Fetcher(lang, browser)
+    fetcher, wanted = Fetcher(lang, browser), LiveWanted()
+
+    def is_live(vid):
+        return (fetcher.missing.get(vid) or {}).get("reason") == "live"
     local = {f"http://localhost:{port}", f"http://127.0.0.1:{port}"}
     write_indexes()
 
@@ -3093,7 +3177,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
             elif code != 200:
                 j = json.loads(body)
                 retry = j.get("retry") or {429: 600, 502: 60}.get(code)
-                body, code = plain_page(vid, j.get("error"), retry), 503 if code == 502 else code
+                body, code = plain_page(vid, j.get("error"), retry, text=j.get("text")), 503 if code == 502 else code
             note(code)
             if not held:
                 return self._send(code, HTML, body, retry)
@@ -3113,7 +3197,8 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
             if path == "/api/health":
                 return self._send(200, "application/json", json.dumps(
                     {"ok": True, "videos": len(_load_index()), "paused_for": max(0, int(fetcher.cooldown_until - time.time())),
-                     "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"]}))
+                     "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"],
+                     "live": wanted.totals()}))
             if path == "/api/meters":                # the header's "what's left" tiles
                 return self._send(200, "application/json", json.dumps(meters()))
             m = re.fullmatch(r"/api/excerpt/([A-Za-z0-9_-]{11})", path)
@@ -3149,6 +3234,8 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 status, ctype, body, secs = fetcher.page(vid, ip, "poll=1" in q, 0 if "wait=0" in q else None)
                 if status != 202:                    # "still working" answers would just be noise
                     print(f"{time.strftime('%H:%M:%S')}  {vid}  {status}  {secs:.1f}s  {ip}")
+                if is_live(vid) and status == 404 and "wait=0" not in q:      # (wait=0 is Cloudflare asking first)
+                    wanted.count("seen", vid, ip, fetcher.missing[vid].get("title", ""))
                 return self._send(status, ctype, body)
             m = re.fullmatch(r"/api/open/([A-Za-z0-9_-]{11})", path)
             if m:
@@ -3162,6 +3249,12 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
             m = re.fullmatch(r"/api/view/([A-Za-z0-9_-]{11})", u.path)
             if m:
                 corrector.viewed(m.group(1))
+                return self._send(204, "text/plain", "")
+            m = re.fullmatch(r"/api/live/([A-Za-z0-9_-]{11})", u.path)
+            if m:                                    # someone pressed "Catch me up" (not built yet: this counts them)
+                if is_live(m.group(1)):
+                    wanted.count("wanted", m.group(1), self.headers.get("CF-Connecting-IP") or self.client_address[0],
+                                 fetcher.missing[m.group(1)].get("title", ""))
                 return self._send(204, "text/plain", "")
             m = re.fullmatch(r"/api/pangram/([A-Za-z0-9_-]{11})", u.path)
             if m:
@@ -4095,6 +4188,7 @@ def main():
     ck.add_argument("video", nargs="?", default="cPmVLrTA8AU")
     ck.add_argument("--direct", action="store_true", help="ignore YOUSNR_PROXY (to compare)")
     ck.add_argument("--no-browser", action="store_true", help="skip the slow browser test")
+    sub.add_parser("live", help="who saw the 'still live' page, and who pressed 'Catch me up'")
     sub.add_parser("balances", help="what's left in each paid service's account, and this month's spending")
     fr = sub.add_parser("frames", help="find and score YouTube's preview frames and pick the pictures for videos now "
                                        "(all that need it: --all; just list a video's pictures: --show)")
@@ -4307,6 +4401,13 @@ def main():
         show_status(args.port)
     if args.cmd == "autostart":
         set_autostart(args.switch == "on")
+    if args.cmd == "live":
+        w = LiveWanted()
+        t = w.totals()
+        print(f"{t['wanted']} of {t['seen']} people who opened a stream that was still live pressed \"Catch me up\" "
+              f"({t['streams']} streams).")
+        for vid, s in sorted(w.streams.items(), key=lambda x: (-x[1]["wanted"], -x[1]["seen"]))[:30]:
+            print(f"  {s['wanted']:>4} of {s['seen']:<4} {vid}  {s.get('last', '')[:10]}  {s.get('title', '')[:70]}")
     if args.cmd == "balances":
         show_balances()
 
