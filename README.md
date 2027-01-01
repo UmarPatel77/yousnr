@@ -93,7 +93,8 @@ Commands:
 | `python yousnr.py usage` / `bakeoff <video>` | spending this month / compare the engines on your videos |
 | `python yousnr.py remove <video>` | delete a video from the site |
 | `python yousnr.py forget <video>` | clear a remembered "no captions" result so the next visit tries again (works while the server runs) |
-| `python yousnr.py live` | who opened a stream that was still live, and who pressed "Catch me up" (see "Livestreams") |
+| `python yousnr.py live` | Catch me up: sales, hours owed, and who pressed the button (see "Livestreams") |
+| `python yousnr.py catch-up VIDEO` | try Catch me up on a stream that's live now |
 | `python yousnr.py serve` | on-demand server + tunnel in this window (what `start-yousnr.bat` runs); close to turn off |
 | `python yousnr.py autostart on` / `off` | always on: runs with no window and turns on by itself when you sign in to Windows |
 | `python yousnr.py start` / `stop` / `status` | turn the background server on / off now, or see if it's on (`yousnr-on.bat`, `yousnr-off.bat`, `yousnr-status.bat`) |
@@ -161,7 +162,14 @@ Safety limits (top of the server section in `yousnr.py`):
 - **Still live:** the page says how long it's been going and to come back when it's over (checked again every 10 minutes at most). Past 12 hours it says instead that YouTube may not keep a recording.
 - **Scheduled, or ended in the last two days without captions:** says so, checked again after 30 minutes.
 - **Over, with no recording:** says so, checked again after 6 hours.
-- **"Catch me up"**, on the still-live page, is a question, not a feature: would people pay $0.50 per hour of stream to read what's been said so far? It says it's coming soon and charges nothing. `yousnr live` shows how many saw it and how many pressed it, per stream; the totals are public in `/api/health` (`live`). Each visitor counts once per stream, and no addresses are kept (`data/_live_wanted.json`, on the server only).
+- **"Catch me up"** reads what's been said so far in a stream that's still live, for people who paid ($5 for 10 hours of stream; `PRICE_CENTS` and `HOURS` in `catchup.py`, which also set the button and [/pricing](https://yousnr.com/pricing/)). `STRIPE_SECRET_KEY` in `~/.config/yousnr.env` decides:
+  - **No key:** not for sale. The button asks who'd want it and charges nothing.
+  - **`sk_test_…` (Stripe's test mode):** visitors still see that question. With `?paytest=1` at the end of the address you can buy with Stripe's test card `4242 4242 4242 4242`. Test purchases can use 4 hours in all, because AssemblyAI charges for them.
+  - **`sk_live_…`:** for sale.
+
+  A payment makes a code that holds the hours: the browser keeps it, and it's on the Stripe receipt (turn on *Successful payments* under Stripe's customer emails). yt-dlp gets the sound from the start of the stream, about 2 hours of it in 45 seconds, and AssemblyAI writes it out ($0.21 an hour). Hours are only taken once the words are there, and never twice for the same part. It works in a stream's first 12 hours and not for music. It stops selling by itself when AssemblyAI runs out or has under $3 left. Refunds are made in Stripe, and end the code within the hour. Who bought what, and what they caught up on (kept 30 days), is in `~/.local/share/yousnr`, outside this public project: back up `credits.json`.
+  - `yousnr live` shows sales, the hours still owed and what to keep in AssemblyAI for them, and how many people saw the still-live page and pressed the button. The button's totals are public in `/api/health` (`live`). Each visitor counts once per stream, and no addresses are kept (`data/_live_wanted.json`, on the server only).
+  - `yousnr catch-up VIDEO` tries it on a live stream's last 10 minutes, without Stripe, for about 4 cents.
 
 **How long a new video takes:** https://api.yousnr.com/api/health shows it for the last one (`last_new`), step by step, also if it was turned away. On the cloud server that's about 9 seconds (Dec 2026).
 

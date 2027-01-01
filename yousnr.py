@@ -29,6 +29,7 @@ except Exception:                              # pragma: no cover
     acc = None
 import excerpt                                 # "In their words" (excerpt.py next to this file)
 import frames                                  # video frames for each line (frames.py)
+import catchup                                 # Catch me up: paid catch-ups on live streams (catchup.py)
 import card                                    # share cards: link previews show the excerpt (card.py)
 import speakers                                # who says what in a conversation: the Speakers tab (speakers.py)
 
@@ -571,6 +572,7 @@ def get_transcript(vid, lang="en", browser=True, show=False, player=False, allow
             try:
                 e.published = meta.get("published") or (BROWSER_META.get(vid) or {}).get("published") or ""
                 e.title = meta.get("title") or (BROWSER_META.get(vid) or {}).get("title") or ""
+                e.category = meta.get("category") or (BROWSER_META.get(vid) or {}).get("category") or ""
             except Exception:
                 pass
         BROWSER_META.pop(vid, None)
@@ -2100,11 +2102,16 @@ def write_indexes(index=None):
     (DOCS / "recent").mkdir(exist_ok=True)
     (DOCS / "recent" / "index.html").write_text(recent_page(items), encoding="utf-8")
     (DOCS / "404.html").write_text((TEMPLATES / "404.html").read_text(encoding="utf-8").replace(
-        "{{REASONS}}", json.dumps(REASONS, ensure_ascii=False)), encoding="utf-8")
+        "{{REASONS}}", json.dumps(REASONS, ensure_ascii=False)).replace("{{PRICE}}", f"${catchup.PRICE_CENTS / 100:g}")
+        .replace("{{HOURS}}", str(catchup.HOURS)), encoding="utf-8")
+    (DOCS / "pricing").mkdir(exist_ok=True)
+    (DOCS / "pricing" / "index.html").write_text((TEMPLATES / "pricing.html").read_text(encoding="utf-8")
+        .replace("{{PRICE}}", f"${catchup.PRICE_CENTS / 100:g}").replace("{{HOURS}}", str(catchup.HOURS))
+        .replace("{{EACH}}", f"${catchup.PRICE_CENTS / 100 / catchup.HOURS:.2f}"), encoding="utf-8")
     (DOCS / "CNAME").write_text("yousnr.com\n", encoding="utf-8")
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
     (DOCS / "ids.json").write_text(json.dumps([d["id"] for d in items]), encoding="utf-8")
-    urls = [f"{SITE}/", f"{SITE}/recent/"] + [f"{SITE}/{d['id']}/" for d in items]
+    urls = [f"{SITE}/", f"{SITE}/recent/", f"{SITE}/pricing/"] + [f"{SITE}/{d['id']}/" for d in items]
     (DOCS / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
@@ -2209,7 +2216,8 @@ def live_answer(miss):
         for_ = f"{n} {unit}{'s' if n != 1 else ''}"
         text = (f"It’s been going for about {for_}. A transcript needs the finished recording, and YouTube may not keep "
                 "one of a stream that runs over 12 hours." if on > LONGEST_KEPT else f"It started about {for_} ago. {text}")
-    return {"error": "live", "on": max(0, on), "text": text}
+    return {"error": "live", "on": max(0, on), "text": text, "pay": catchup.mode(),
+            "music": (miss.get("category") or "").lower() == "music"}
 
 
 class LiveWanted:
@@ -2525,7 +2533,8 @@ class Fetcher:
                     if reason == "music":
                         self.missing[vid]["rules"] = MUSIC_RULES
                     if reason == "live":
-                        self.missing[vid].update(started=e.started, title=getattr(e, "title", "") or "")
+                        self.missing[vid].update(started=e.started, title=getattr(e, "title", "") or "",
+                                                 category=getattr(e, "category", "") or "")
                     write_atomic(MISSING, json.dumps(self.missing))
                     try:
                         self.missing_mtime = MISSING.stat().st_mtime
@@ -3130,27 +3139,13 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
     def is_live(vid):
         return (fetcher.missing.get(vid) or {}).get("reason") == "live"
 
-    checks = {"last": None, "busy": False, "times": []}
+    def live_now(vid):
+        """A stream that's live as far as the server knows, for catchup.py (its page asks again every 10 minutes)."""
+        m = fetcher.missing.get(vid) or {}
+        return m if m.get("reason") == "live" and time.time() - m.get("at", 0) < 6 * 3600 else None
 
-    def live_check(vid):
-        """Start a livecheck.py test of a stream that's live (one at a time, 8 an hour), and say what the last one found."""
-        now = time.time()
-        checks["times"] = [t for t in checks["times"] if now - t < 3600]
-        done = (checks["last"] or {}).get("video") == vid
-        if not checks["busy"] and not done and is_live(vid) and len(checks["times"]) < 8:
-            checks["busy"] = True
-            checks["times"].append(now)
-
-            def go():
-                try:
-                    import livecheck
-                    livecheck.check(vid, yt_dlp_net_opts(), _yt_get, lambda r: checks.update(last=dict(r)))
-                except Exception as e:
-                    checks["last"] = {"video": vid, "done": True, "error": f"{e.__class__.__name__}: {e}"[:200]}
-                finally:
-                    checks["busy"] = False
-            threading.Thread(target=go, daemon=True).start()
-        return {"busy": checks["busy"], "last": checks["last"]}
+    late = catchup.CatchUp(net=yt_dlp_net_opts,
+                           balance=lambda: (_account_left("assemblyai", _lifetime_spent()["assemblyai"]) or [None])[0])
     local = {f"http://localhost:{port}", f"http://127.0.0.1:{port}"}
     write_indexes()
 
@@ -3236,10 +3231,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 return self._send(200, "application/json", json.dumps(
                     {"ok": True, "videos": len(_load_index()), "paused_for": max(0, int(fetcher.cooldown_until - time.time())),
                      "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"],
-                     "live": wanted.totals()}))
-            m = re.fullmatch(r"/api/live-check/([A-Za-z0-9_-]{11})", path)
-            if m:                                    # a test (Jan 2027): can the server hear a stream from before now?
-                return self._send(200, "application/json", json.dumps(live_check(m.group(1))))
+                     "live": wanted.totals(), "pay": catchup.mode()}))
             if path == "/api/meters":                # the header's "what's left" tiles
                 return self._send(200, "application/json", json.dumps(meters()))
             m = re.fullmatch(r"/api/excerpt/([A-Za-z0-9_-]{11})", path)
@@ -3297,12 +3289,32 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                     wanted.count("wanted", m.group(1), self.headers.get("CF-Connecting-IP") or self.client_address[0],
                                  fetcher.missing[m.group(1)].get("title", ""))
                 return self._send(204, "text/plain", "")
+            m = re.fullmatch(r"/api/(?:credits|catchup/([A-Za-z0-9_-]{11}))", u.path)
+            if m:                                    # buying hours, and catching up with them (catchup.py)
+                return self._catch_up(m.group(1))
             m = re.fullmatch(r"/api/pangram/([A-Za-z0-9_-]{11})", u.path)
             if m:
                 ip = self.headers.get("CF-Connecting-IP") or self.client_address[0]
                 status, body = pangram.check(m.group(1), ip, "poll=1" in (u.query or ""))
                 return self._send(status, "application/json", body)
             return self._send(404, "application/json", json.dumps({"error": "not_found"}))
+
+        def _catch_up(self, vid):
+            ip = self.headers.get("CF-Connecting-IP") or self.client_address[0]
+            try:                                     # the code is in the body, never in an address or the log
+                n = int(self.headers.get("Content-Length") or 0)
+                body = json.loads(self.rfile.read(n)) if 0 < n < 4000 else None
+                if not isinstance(body, dict):
+                    raise catchup.Refused("what")
+                r, status = (late.stream(vid, body, ip, live_now(vid)) if vid else late.credits(body, ip, is_live)), 200
+            except catchup.Refused as e:
+                r, status = {"error": e.why, **e.more}, e.status
+            except ValueError:
+                r, status = {"error": "what"}, 400
+            except Exception as e:
+                print(f"    ! catch me up: {e.__class__.__name__}: {str(e)[:250]}")
+                r, status = {"error": "failed"}, 502
+            return self._send(status, "application/json", json.dumps(r, ensure_ascii=False))
 
         def send_error(self, code, message=None, explain=None):
             if code == 404:
@@ -3640,7 +3652,7 @@ def _elevenlabs_account():
 
 def _lifetime_spent():
     """Everything YouSNR has spent on each service, from its own records."""
-    out = {"elevenlabs": 0.0, "assemblyai": speakers.lifetime("assemblyai"), "pangram": pangram_lifetime(),
+    out = {"elevenlabs": 0.0, "assemblyai": speakers.lifetime("assemblyai") + catchup.lifetime(), "pangram": pangram_lifetime(),
            "claude": excerpt.lifetime() + speakers.lifetime("claude")}
     if acc is not None:
         for m in acc._load_usage().values():
@@ -4230,8 +4242,9 @@ def main():
     ck.add_argument("--direct", action="store_true", help="ignore YOUSNR_PROXY (to compare)")
     ck.add_argument("--no-browser", action="store_true", help="skip the slow browser test")
     sub.add_parser("live", help="who saw the 'still live' page, and who pressed 'Catch me up'")
-    lc = sub.add_parser("live-check", help="can this computer get the sound of a stream that's still live?")
-    lc.add_argument("video")
+    tu = sub.add_parser("catch-up", help="try Catch me up on a stream that's live now: its last 10 minutes, about 4 cents")
+    tu.add_argument("video")
+    tu.add_argument("--minutes", type=float, default=10)
     sub.add_parser("balances", help="what's left in each paid service's account, and this month's spending")
     fr = sub.add_parser("frames", help="find and score YouTube's preview frames and pick the pictures for videos now "
                                        "(all that need it: --all; just list a video's pictures: --show)")
@@ -4444,10 +4457,16 @@ def main():
         show_status(args.port)
     if args.cmd == "autostart":
         set_autostart(args.switch == "on")
-    if args.cmd == "live-check":
-        import livecheck
-        print(json.dumps(livecheck.check(video_id(args.video), yt_dlp_net_opts(), _yt_get), indent=1))
+    if args.cmd == "catch-up":
+        catchup.try_out(video_id(args.video), yt_dlp_net_opts(), args.minutes)
     if args.cmd == "live":
+        m, t = catchup.mode(), catchup.Ledger().totals()
+        print({"off": "Catch me up isn't for sale (no STRIPE_SECRET_KEY).", "test": "Catch me up is in Stripe's test mode: "
+               f"{t['test_hours']} of {catchup.TEST_HOURS} test hours used.", "on": "Catch me up is for sale."}[m])
+        if t["sold"] or t["refunded"]:
+            print(f"  {t['sold']} sold (${t['sold'] * catchup.PRICE_CENTS / 100:.0f}), {t['refunded']} refunded; "
+                  f"{t['hours_used']} hours used, {t['hours_owed']} still owed: keep ${t['hours_owed'] * catchup.COST:.2f} or "
+                  "more in AssemblyAI for those.")
         w = LiveWanted()
         t = w.totals()
         print(f"{t['wanted']} of {t['seen']} people who opened a stream that was still live pressed \"Catch me up\" "
