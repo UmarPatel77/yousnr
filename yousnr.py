@@ -3144,6 +3144,25 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
         m = fetcher.missing.get(vid) or {}
         return m if m.get("reason") == "live" and time.time() - m.get("at", 0) < 6 * 3600 else None
 
+    sound = {"last": None, "busy": False, "times": []}
+
+    def check_sound(vid):
+        """Can this server still get a live stream's sound? One at a time, 8 an hour, and nothing is transcribed."""
+        m, now = live_now(vid), time.time()
+        sound["times"] = [t for t in sound["times"] if now - t < 3600]
+        if m and not sound["busy"] and (sound["last"] or {}).get("video") != vid and len(sound["times"]) < 8:
+            sound["busy"] = True
+            sound["times"].append(now)
+
+            def go():
+                try:
+                    catchup.check_sound(vid, yt_dlp_net_opts(), now - m["started"] if m.get("started") else None,
+                                        lambda r: sound.update(last=r))
+                finally:
+                    sound["busy"] = False
+            threading.Thread(target=go, daemon=True).start()
+        return {"busy": sound["busy"], "last": sound["last"]}
+
     late = catchup.CatchUp(net=yt_dlp_net_opts,
                            balance=lambda: (_account_left("assemblyai", _lifetime_spent()["assemblyai"]) or [None])[0])
     local = {f"http://localhost:{port}", f"http://127.0.0.1:{port}"}
@@ -3232,6 +3251,9 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                     {"ok": True, "videos": len(_load_index()), "paused_for": max(0, int(fetcher.cooldown_until - time.time())),
                      "tunnel": TUNNEL["state"], "up": int(time.time() - started), "last_new": _STEPS["last"],
                      "live": wanted.totals(), "pay": catchup.mode()}))
+            m = re.fullmatch(r"/api/live-check/([A-Za-z0-9_-]{11})", path)
+            if m:
+                return self._send(200, "application/json", json.dumps(check_sound(m.group(1))))
             if path == "/api/meters":                # the header's "what's left" tiles
                 return self._send(200, "application/json", json.dumps(meters()))
             m = re.fullmatch(r"/api/excerpt/([A-Za-z0-9_-]{11})", path)
@@ -4458,7 +4480,12 @@ def main():
     if args.cmd == "autostart":
         set_autostart(args.switch == "on")
     if args.cmd == "catch-up":
-        catchup.try_out(video_id(args.video), yt_dlp_net_opts(), args.minutes)
+        vid = video_id(args.video)
+        try:                                         # when it started, if the server has seen it
+            began = json.loads((DATA / "_missing.json").read_text(encoding="utf-8"))[vid]["started"]
+        except Exception:
+            began = None
+        catchup.try_out(vid, yt_dlp_net_opts(), args.minutes, time.time() - began if began else None)
     if args.cmd == "live":
         m, t = catchup.mode(), catchup.Ledger().totals()
         print({"off": "Catch me up isn't for sale (no STRIPE_SECRET_KEY).", "test": "Catch me up is in Stripe's test mode: "

@@ -256,29 +256,38 @@ def _quiet():
     return {"creationflags": 0x08000000} if os.name == "nt" else {}
 
 
-def download(vid, net, to, say=lambda share: None):
+YTDLP = [sys.executable, "-m", "yt_dlp"]
+BYTES = 16000                                # a second of YouTube's m4a sound, about
+
+
+def download(vid, net, to, say=lambda size: None, expect=None):
     """The stream's sound from its start to about now, into the folder `to`. yt-dlp would go on recording for as long as
-    the stream does, so it's stopped once it's only getting what's being said this minute."""
-    args = [sys.executable, "-m", "yt_dlp", "--no-warnings", "--newline", "--live-from-start", "-N", "8", "-f", "ba[ext=m4a]",
-            "--no-part", "--fixup", "never", "-o", str(Path(to) / "a.%(ext)s")]
+    the stream does, so it's stopped once it's only getting what's being said this minute. expect: how long the stream
+    has been on, in seconds, if that's known: far short of it, a quiet spell is a slow connection, not the end."""
+    args = YTDLP + ["--no-warnings", "--newline", "--live-from-start", "-N", "8", "-f", "ba[ext=m4a]",
+                    "--no-part", "--fixup", "never", "-o", str(Path(to) / "a.%(ext)s")]
     if net.get("proxy"):
         args += ["--proxy", net["proxy"]]
     if net.get("source_address"):
         args += ["--source-address", net["source_address"]]
-    log = Path(to) / "log.txt"
+    log, why = Path(to) / "log.txt", "yt-dlp stopped by itself"
     with open(log, "w", encoding="utf-8", errors="replace") as out:
         p = subprocess.Popen(args + [f"https://www.youtube.com/watch?v={vid}"], stdout=out, stderr=subprocess.STDOUT, **_quiet())
         try:
             seen, t0 = [], time.time()
             while p.poll() is None:
                 time.sleep(2)
-                size = sum(f.stat().st_size for f in Path(to).glob("a.m4a*") if f.exists())
-                seen.append((time.time(), size))
+                now, size = time.time(), _got(to)
+                seen.append((now, size))
                 say(size)
-                was = [s for t, s in seen if t <= time.time() - 10]
-                if was and was[-1] and size - was[-1] < 10 * 16000 * 4:       # under 4 seconds of sound a second: caught up
+                near = size > 50 * BYTES and (expect is None or size > .8 * expect * BYTES)
+                wait = 10 if near and expect else 20 if near else 60
+                was = [x for t, x in seen if t <= now - wait]
+                if was and (was[-1] or not size) and size - was[-1] < wait * BYTES * 4:    # under 4 s of sound a second
+                    why = "caught up" if near else f"nothing new for {wait} s"
                     break
-                if not size and time.time() - t0 > 90 or time.time() - t0 > 1500:
+                if now - t0 > 1500:
+                    why = "25 minutes is long enough"
                     break
             if p.poll() is None:
                 p.send_signal(signal.SIGINT if os.name != "nt" else signal.SIGTERM)
@@ -291,10 +300,22 @@ def download(vid, net, to, say=lambda share: None):
                 p.kill()
                 p.wait()
     f = Path(to) / "a.m4a"
-    if not f.exists() or f.stat().st_size < 20000:
+    if not f.exists() or f.stat().st_size < 10 * BYTES:
         said = [x for x in log.read_text(encoding="utf-8", errors="replace").splitlines() if x.strip()]
-        raise RuntimeError("no sound: " + ([x for x in said if "ERROR" in x] or said[-1:] or ["yt-dlp said nothing"])[0][:200])
+        raise RuntimeError(f"no sound ({why} after {time.time() - t0:.0f} s): " + " | ".join(
+            ([x for x in said if "ERROR" in x and "Interrupted" not in x] or said)[-4:])[-600:])
     return f
+
+
+def _got(to):
+    """Bytes of sound so far: the file, and the pieces waiting to be added to it."""
+    n = 0
+    for f in Path(to).glob("a.m4a*"):
+        try:
+            n += f.stat().st_size if f.suffix != ".ytdl" else 0
+        except OSError:                              # just added to the file
+            pass
+    return n
 
 
 def cut(src, dst, start=None, seconds=None):
@@ -475,7 +496,7 @@ class CatchUp:
         try:
             with self.turns:
                 job["state"], now, t1 = "sound", now + time.time() - t0, time.time()
-                sound = download(vid, self.net(), tmp, lambda size: job.update(share=min(.99, size / 16000 / now)))
+                sound = download(vid, self.net(), tmp, lambda size: job.update(share=min(.99, size / BYTES / now)), now)
                 whole = cut(sound, tmp / "whole.m4a")
                 sound.unlink(missing_ok=True)
                 got, on = seconds_in(whole), now + time.time() - t1
@@ -522,12 +543,52 @@ def pieces(a, b):
     return [(a + i * PIECE, b if i == n - 1 else a + (i + 1) * PIECE) for i in range(n)]
 
 
-def try_out(vid, net, minutes=10):
+def check_sound(vid, net, expect, say=lambda r: None):
+    """Only the first half of try_out(), and what happened along the way. Costs nothing."""
+    tmp, t0, r = Path(tempfile.mkdtemp(prefix="catchup")), time.time(), {"video": vid, "expect": round(expect or 0), "done": False}
+    seen = []
+
+    def saw(size):
+        seen.append([round(time.time() - t0), size])
+        say({**r, "seen": seen[-3:]})
+    try:
+        sound = download(vid, net, tmp, saw, expect)
+        r.update(took=round(time.time() - t0), bytes=sound.stat().st_size)
+        t1 = time.time()
+        whole = cut(sound, tmp / "whole.m4a")
+        got = seconds_in(whole)
+        r.update(seconds=round(got), joined_in=round(time.time() - t1, 1))
+        for name, a in (("first", 0), ("middle", got / 2), ("last", max(0, got - 60))):      # is there really sound in it?
+            p = subprocess.run([correct.ffmpeg(), "-hide_banner", "-ss", str(a), "-t", "60", "-i", str(whole), "-af", "volumedetect",
+                                "-f", "null", "-"], capture_output=True, text=True, timeout=120, **_quiet())
+            r[name] = (re.findall(r"time=([\d:.]+)", p.stderr)[-1:] or ["?"])[0] + " " + (re.findall(r"mean_volume: (\S+)", p.stderr) or ["?"])[0]
+    except Exception as e:
+        r["error"] = f"{e.__class__.__name__}: {e}"[:700]
+    finally:
+        try:
+            r["log"] = (tmp / "log.txt").read_text(encoding="utf-8", errors="replace")[-700:]
+            r["files"] = sorted([f.name, f.stat().st_size] for f in tmp.glob("*"))[:12]
+        except OSError:
+            pass
+        shutil.rmtree(tmp, ignore_errors=True)
+    r["seen"] = seen[:4] + seen[4::max(1, len(seen) // 10)][-12:]
+    r["done"] = True
+    say(r)
+    return r
+
+
+def try_out(vid, net, minutes=10, expect=None):
     """Get a live stream's sound and write out its last minutes, without a buyer: does this still work?"""
     tmp, t0 = Path(tempfile.mkdtemp(prefix="catchup")), time.time()
     try:
         print("Getting the sound, from the start of the stream...")
-        sound = download(vid, net, tmp)
+        shown = [0.0]
+
+        def say(size):
+            if time.time() - shown[0] > 10:
+                shown[0] = time.time()
+                print(f"  {size / BYTES / 60:.0f} minutes of it so far" if size else "  (nothing yet)", flush=True)
+        sound = download(vid, net, tmp, say, expect)
         size, t1 = sound.stat().st_size, time.time()
         whole = cut(sound, tmp / "whole.m4a")
         got = seconds_in(whole)
