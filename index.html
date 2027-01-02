@@ -35,7 +35,7 @@ function css(d,sel){var c=d.defaultView.getComputedStyle(d.querySelector(sel));r
       if(a.place!==last){runs.push(w+': '+a.place);last=a.place}}
     t+='sweep 320-1300 '+page+' tiles='+tiles+'\n  placement: '+runs.join(', ')+'\n  problems: '+(bad.join('\n   ')||'none')+'\n';n.remove();b.remove()}
   if(q.get('open')){                                     // the details, opened, and how they close on scrolling
-    i=document.createElement('iframe');i.width=800;i.height=420;i.src=page+'-light.html?tiles='+tiles;await new Promise(function(r){i.onload=r;F.appendChild(i)});await i.contentDocument.fonts.ready;
+    i=document.createElement('iframe');i.width=800;i.height=420;i.src=page+'-light.html?tiles='+tiles;await new Promise(function(r){i.onload=r;F.insertBefore(i,F.firstChild);scrollTo(0,0)});await i.contentDocument.fonts.ready;
     var wait=function(ms){return new Promise(function(r){setTimeout(r,ms)})};await wait(500);
     var D=i.contentDocument,W=i.contentWindow,info=D.getElementById('meterinfo');D.querySelector('#mitog button').click();await wait(300);
     o=measure(i);t+='details open at 800: '+(!info.hidden)+' '+o.place+' sideways '+o.sideways+' tiles '+o.tiles+'\n';
