@@ -124,8 +124,8 @@ a{color:var(--accent)}
     if(!say&&j.state==='failed')say=j.mine&&j.mine.length?'YouTube didn’t give us the rest. You only used hours for what’s here.':sorry(j);
     var left='You have '+hm(j.left||0)+' left.', o='', all=stream.on<=43200;
     if(need<60){late('<p>You’re caught up.</p>'+(has?'<p class="mute">'+left+'</p>':'')+'<button id="again" type="button" class="plain">Check for more</button>');on('again',function(){boxKey='';tick({free:1})});return}
-    [[1800,'The last 30 minutes'],[3600,'The last hour'],[10800,'The last 3 hours']].forEach(function(t){
-      if(t[0]<j.now-300&&(all||t[0]<=7200))o+='<option value="'+t[0]+'">'+t[1]+'</option>'});
+    [[1800,'The last 30 minutes'],[3600,'The last hour'],[10800,'The last 3 hours'],[all?0:43200,'The last 12 hours']].forEach(function(t){
+      if(t[0]&&t[0]<j.now-300)o+='<option value="'+t[0]+'">'+t[1]+'</option>'});
     if(all)o+='<option value="">Everything so far ('+hm(j.now)+')</option>';
     late('<p><b>Joined late?</b> Read more than the last 5 minutes.</p><div class="row"><select id="back" aria-label="How far back">'+o+'</select>'+
       (has&&j.left>=60?'<button id="go" type="button">Catch me up</button>':'<button id="buy" type="button">Get 10 '+(has?'more ':'')+'hours for $5</button>')+'</div>'+
@@ -145,11 +145,11 @@ a{color:var(--accent)}
     back=+choice||j.now;from=j.now-back;u=back;
     (j.spans||[]).forEach(function(s){u-=Math.max(0,Math.min(s[1],j.now)-Math.max(s[0],from))});
     u=Math.max(0,u);
-    document.getElementById('uses').textContent=u<60?'You have all of that already.':'Uses '+hm(u)+' of your hours and takes about '+hm(60+(back>7000?u/20:u/12))+'.';
+    document.getElementById('uses').textContent=u<60?'You have all of that already.':'Uses '+hm(u)+' of your hours and takes about '+hm(60+u/20)+'.';
   }
   // Not for sale yet: the button asks who'd pay (`yousnr live` counts).
   function interest(){
-    late('<p><b>Joined late?</b> Soon you can read everything said so far, for $0.50 per hour of stream.</p>'+
+    late('<p><b>Joined late?</b> Soon you can read '+(stream.on<=43200?'everything said so far':'the last 12 hours')+', for $0.50 per hour of stream.</p>'+
       '<button id="want" type="button">I’d use this</button><p class="mute" id="note" role="status">Coming soon. Nothing is charged.</p>');
     on('want',function(b){
       b.disabled=true;b.textContent='Counted, thanks';note('You weren’t charged.');
@@ -188,11 +188,11 @@ a{color:var(--accent)}
       h+='<span class="mute">'+(paid?'':'Free. ')+'Up to '+when(end)+(stream.on&&!paid&&old?', '+old+' min ago':'')+'. Written out by AI, so expect a few wrong words. '+
         (stream.on&&busy?'Getting the newest minutes…':stream.on&&old>=5&&!f.paused?'<button id="newer" type="button" class="link">Get the newest 5 minutes</button> · ':'')+
         ' <button id="copy" type="button" class="link">Copy all</button></span>';
-      var n=0;
+      var n=0,shown='',at=function(t){t=when(t);return t===shown?'':shown=t};      // (clock times: each minute once)
       j.spans.forEach(function(s,i){
         if(i||s[0]>60&&paid)h+='<p class="tune"><time></time><span>… '+hm(s[0]-(i?j.spans[i-1][1]:0))+' not here …</span></p>';
         var k=n;
-        for(;n<L.length&&L[n][0]<s[1];n++)h+='<p'+(L[n][1].charAt(0)==='♪'?' class="tune"':'')+'><time>'+when(L[n][0])+'</time><span>'+esc(L[n][1])+'</span></p>';
+        for(;n<L.length&&L[n][0]<s[1];n++)h+='<p'+(L[n][1].charAt(0)==='♪'?' class="tune"':'')+'><time>'+at(L[n][0])+'</time><span>'+esc(L[n][1])+'</span></p>';
         if(k===n)h+='<p class="tune"><time>'+when(s[0])+'</time><span>Nobody says anything here.</span></p>';
       });
     }
