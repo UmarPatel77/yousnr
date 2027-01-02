@@ -3160,7 +3160,7 @@ def serve(port=8787, lang="en", push=True, push_every=PUSH_EVERY, host="127.0.0.
                 finally:
                     sound["busy"] = False
             threading.Thread(target=go, daemon=True).start()
-        return {"busy": sound["busy"], "last": sound["last"]}
+        return {"busy": sound["busy"], "last": sound["last"], "trouble": late.trouble}
 
     late = catchup.CatchUp(net=yt_dlp_net_opts, get=_yt_getter(),
                            balance=lambda: (_account_left("assemblyai", _lifetime_spent()["assemblyai"]) or [None])[0])

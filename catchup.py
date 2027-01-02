@@ -16,9 +16,9 @@ being written isn't started again, and asking for more only adds what's missing,
 taken as their parts are done, never more than the page said, never twice for the same part, and never for the minutes
 that are free right now.
 
-The sound: the last 15 minutes to 2 hours or so are in the stream's own playlist (seconds to get); older parts come
-through yt-dlp from the start of the stream (about 3 minutes for every hour). AssemblyAI writes it out, and songs.py
-leaves out the lyrics of songs. Nothing is published: the free page is still made from YouTube's captions once the
+The sound: YouTube keeps a live stream as pieces of 1 to 5 seconds. The newest 15 minutes to an hour are listed in the
+stream's own playlist; older ones are asked for by number, back to 12 hours ago (more than that isn't sold). AssemblyAI
+writes it out, and songs.py leaves out the lyrics of songs. Nothing is published: the free page is still made from YouTube's captions once the
 stream is over. Who bought what, and these transcripts, are in private_dir(), outside the project (it's a public
 repository)."""
 import json
@@ -26,9 +26,7 @@ import os
 import re
 import secrets
 import shutil
-import signal
 import subprocess
-import sys
 import tempfile
 import threading
 import time
@@ -43,7 +41,7 @@ PRICE_CENTS, HOURS = 500, 10                 # one pack, in US dollars
 FREE = 300                                   # the newest seconds of any stream are free ...
 FREE_EVERY = 300                             # ... and made again at most this often
 FREE_PER_HOUR = 20                           # free minutes one visitor can start making, per hour
-LONGEST = 12 * 3600                          # "everything" is only for streams up to this long
+LONGEST = 12 * 3600                          # as far back as this goes: all of a shorter stream
 SHORTEST = 60                                # less new stream than this isn't worth a run
 PIECE = 1800                                 # half an hour at a time, so a long stream shows up bit by bit
 CLOSE = 90                                   # two people asking this many seconds apart are asking for the same thing
@@ -51,6 +49,7 @@ COST = 0.21                                  # dollars per hour of sound (speake
 LOW_BALANCE = 3.0                            # stop selling when less than this is left with AssemblyAI
 TEST_HOURS = 4                               # everything test payments can use up, ever: they're free, AssemblyAI isn't
 TRIES_PER_HOUR = 20                          # wrong codes, and checkouts started, per visitor
+WAIT = 5                                     # seconds before asking YouTube again for a part that did not come (then 4 times that)
 KEEP_DAYS = 30                               # how long a paid catch-up stays readable
 SITE = "https://yousnr.com"
 STRIPE = "https://api.stripe.com/v1"
@@ -275,105 +274,12 @@ def _quiet():
     return {"creationflags": 0x08000000} if os.name == "nt" else {}
 
 
-YTDLP = [sys.executable, "-m", "yt_dlp"]
-SLOWEST = 3600                               # seconds a download may take (it's usually about 3 minutes per hour of stream)
-BYTES = 16000                                # a second of YouTube's m4a sound, about
-
-
-def download(vid, net, to, say=lambda size: None, until=None):
-    """The stream's sound from its start to about now, into the folder `to`. yt-dlp would go on recording for as long as
-    the stream does, so it's stopped once the sound only comes as fast as it's being said. Anything else is an error: with
-    a hole at the end, "the last hour" would be the wrong hour. until: this many seconds of it are enough. Two pieces at a time: at eight, YouTube cut most streams
-    off after about a thousand."""
-    args = YTDLP + ["--no-warnings", "--newline", "--live-from-start", "-N", "2", "-f", "ba[ext=m4a]",
-                    "--no-part", "--fixup", "never", "-o", str(Path(to) / "a.%(ext)s")]
-    if net.get("proxy"):
-        args += ["--proxy", net["proxy"]]
-    if net.get("source_address"):
-        args += ["--source-address", net["source_address"]]
-    log, why = Path(to) / "log.txt", "yt-dlp stopped"
-    with open(log, "w", encoding="utf-8", errors="replace") as out:
-        p = subprocess.Popen(args + [f"https://www.youtube.com/watch?v={vid}"], stdout=out, stderr=subprocess.STDOUT, **_quiet())
-        try:
-            seen, t0 = [], time.time()
-            while p.poll() is None:
-                time.sleep(2)
-                now, size = time.time(), _got(to)
-                seen.append((now, size))
-                say(size)
-                if until and size > (until + 120) * BYTES * 1.1:
-                    why = ""
-                    break
-
-                def came(frm, to=0):                # seconds of sound per second between then and then; None: too early to say
-                    a, b = ([x for t, x in seen if t <= now - w] for w in (frm, to))
-                    return (b[-1] - a[-1]) / BYTES / (frm - to) if a and (a[-1] or not b[-1]) else None
-                lately = [came(30, 20), came(20, 10), came(10)]
-                if size > 50 * BYTES and None not in lately and all(.3 < x < 2 for x in lately):    # as fast as it's being said
-                    why = ""
-                    (Path(to) / "up-to-now").touch()
-                    break
-                idle = came(60)
-                if idle is not None and idle < .05:
-                    why = "nothing new for a minute"
-                    break
-                if now - t0 > SLOWEST:
-                    why = "too slow"
-                    break
-            if p.poll() == 0 and why == "yt-dlp stopped":
-                why = ""              # it got to what was newest when it began (or the stream is over): all there was to get
-            if p.poll() is None:
-                p.send_signal(signal.SIGINT if os.name != "nt" else signal.SIGTERM)
-                try:
-                    p.wait(15)
-                except subprocess.TimeoutExpired:
-                    pass
-        finally:
-            if p.poll() is None:
-                p.kill()
-                p.wait()
-    f = Path(to) / "a.m4a"
-    _join(f)
-    text = log.read_text(encoding="utf-8", errors="replace")
-    holes, n = len(re.findall(r"Skipping fragment", text, re.I)), int((re.findall(r"\(frag (\d+)", text) or [0])[-1])
-    if not why and holes > max(5, n / 100):
-        why = f"{holes} of {n} pieces are missing"
-    if why or not f.exists() or f.stat().st_size < 10 * BYTES:
-        said = [x for x in text.splitlines() if x.strip()]
-        raise RuntimeError(f"no sound ({why or 'hardly any'}; {seen[-1][1] / BYTES / 60 if seen else 0:.0f} min of it in {time.time() - t0:.0f} s): " + " | ".join(
-            ([x for x in said if "ERROR" in x and "Interrupted" not in x] or said)[-4:])[-600:])
-    return f
-
-
-def _join(f):
-    """yt-dlp only puts a live stream's pieces together when the stream ends, and we stop before that."""
-    parts = sorted((int(m[1]), x) for x in f.parent.glob(f.name + "-Frag*") if (m := re.search(r"-Frag(\d+)$", x.name)))
-    if parts:
-        with open(f, "ab") as out:
-            for _, x in parts:
-                out.write(x.read_bytes())
-                x.unlink()
-
-
-def _got(to):
-    """Bytes of sound so far: the file, and the pieces waiting to be added to it."""
-    n = 0
-    for f in Path(to).glob("a.m4a*"):
-        try:
-            n += f.stat().st_size if f.suffix != ".ytdl" else 0
-        except OSError:                              # just added to the file
-            pass
-    return n
-
-
-def playlist(vid, net, get, client=None):
-    """A live stream's own playlist: [(seconds into the stream, seconds long, address)], newest last. The times count
-    the pieces since the stream began, like yt-dlp's from-the-start download, so both are on one clock: YouTube's
-    player's. (A stream that stopped for a while has less of that than the wall clock says.)"""
+def playlist(vid, net, get):
+    """A live stream's own playlist, its newest 15 minutes to an hour: [(seconds into the stream, seconds long,
+    address)], newest last. The times count the pieces since the stream began: YouTube's player's clock. (A stream that
+    stopped for a while has less of that than the wall clock says.)"""
     import yt_dlp
     opts = {"quiet": True, "no_warnings": True, "skip_download": True, **net}
-    if client:
-        opts["extractor_args"] = {"youtube": {"player_client": [client]}}
     with yt_dlp.YoutubeDL(opts) as y:
         info = y.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False, process=False)
     fs = [f for f in info.get("formats") or [] if "m3u8" in (f.get("protocol") or "") and f.get("acodec") != "none"]
@@ -391,39 +297,50 @@ def playlist(vid, net, get, client=None):
 
 
 def all_pieces(vid, net):
-    """Where yt-dlp's from-the-start download gets its pieces: (address, seconds each). Piece n is address + &sq=n, so
-    any part of the stream can be asked for without everything before it."""
+    """The address that has every piece of the stream: piece n is this + &sq=n, numbered like the playlist's. It's where
+    yt-dlp's --live-from-start gets them, one after the other from the first."""
     import yt_dlp
     with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, "live_from_start": True, **net}) as y:
         info = y.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False, process=False)
     fs = [f for f in info.get("formats") or [] if f.get("is_from_start") and f.get("url") and f.get("ext") == "m4a" and f.get("vcodec") == "none"]
     if not fs:
         raise RuntimeError("no sound: nothing to get from the start")
-    f = max(fs, key=lambda f: f.get("abr") or f.get("tbr") or 0)
-    return f["url"], float(f.get("target_duration") or 5)
+    return max(fs, key=lambda f: f.get("abr") or f.get("tbr") or 0)["url"]
+
+
+def numbered(url, each, a, b):
+    """The pieces with seconds a to b of the stream, and a little either side, like playlist() gives them."""
+    return [(n * each, each, f"{url}&sq={n}") for n in range(max(0, int((a - 4) // each)), int((b + 4) // each) + 1)]
 
 
 def fetch(pieces, get, to, say=lambda share: None):
-    """These pieces of a playlist as one file. Two at a time and at most about 25 a second: see download()."""
-    done, t0 = [0], time.time()
+    """These pieces as one file. Two at a time and at most about 25 a second: at eight at a time, YouTube cut most streams
+    off after about a thousand. One that isn't there is skipped, if nearly all of them are."""
+    done, lost, t0 = [0], [], time.time()
 
     def one(p):
-        for again in (1, 1, 0):
+        b = b""
+        for again in (2, 5, 0):
             try:
                 b = get(p[2])
                 break
-            except Exception:
-                if not again:
+            except Exception as e:
+                gone = getattr(getattr(e, "response", None), "status_code", None) == 404
+                if not again and not gone or len(lost) > max(5, len(pieces) / 100):
                     raise
-                time.sleep(2)
+                time.sleep(again)
+        else:
+            lost.append(p)
         done[0] += 1
         say(done[0] / len(pieces))
         time.sleep(max(0, t0 + done[0] / 25 - time.time()))
         return b
-    raw = Path(to) / "raw.ts"
+    raw = Path(to) / "raw"
     with ThreadPoolExecutor(2) as pool, open(raw, "wb") as out:
         for b in pool.map(one, pieces):
             out.write(b)
+    if len(lost) > max(5, len(pieces) / 100):
+        raise RuntimeError(f"no sound: {len(lost)} of {len(pieces)} pieces aren't there")
     return raw
 
 
@@ -506,10 +423,10 @@ class CatchUp:
         self.ledger = Ledger()
         self.lock = threading.RLock()
         self.changed = threading.Condition(self.lock)
-        self.streams = {}                          # {id: {"asks", "flying", "live", "running", "holes", "fails", "n"}}
+        self.streams = {}                          # {id: {"asks", "flying", "live", "running", "holes", "fails", "n", "older"}}
         self.kept = {}                             # transcripts read lately
         self.near, self.far = threading.Semaphore(1), threading.Semaphore(1)      # one of each at a time: YouTube minds the pace
-        self.tries = {}
+        self.tries, self.trouble = {}, None
         for f in (private_dir() / "live").glob("*.json"):
             try:
                 if time.time() - f.stat().st_mtime > KEEP_DAYS * 86400:
@@ -637,7 +554,7 @@ class CatchUp:
             raise Refused("not_live", 409)
         now = self._now(live, vid)
         back = min(now, float(back)) if back else None                          # None: everything
-        if not now or now > LONGEST and (not back or back > 7200):
+        if not now or now > LONGEST and (not back or back > LONGEST):
             raise Refused("too_long", 409)
         if (live.get("category") or "").lower() == "music":
             raise Refused("music", 409)
@@ -666,11 +583,11 @@ class CatchUp:
                 self._add(vid, Ask(code, back, most), live)
 
     def _add(self, vid, ask, live):
-        s = self.streams.setdefault(vid, {"asks": [], "flying": {}, "running": False, "holes": [], "fails": 0, "n": 0})
+        s = self.streams.setdefault(vid, {"asks": [], "flying": {}, "running": False, "holes": [], "fails": 0, "n": 0, "older": None})
         s["live"] = live
         s["asks"] = [a for a in s["asks"] if a.state in BUSY or a.who != ask.who][-50:] + [ask]
         if not s["running"]:
-            s.update(running=True, holes=[], fails=0)
+            s.update(running=True, holes=[], fails=0, older=None)
             threading.Thread(target=self._work, args=(vid, s), daemon=True).start()
         self.changed.notify_all()
 
@@ -719,7 +636,7 @@ class CatchUp:
 
     # ---- the work
     def _work(self, vid, s):
-        near = mid = []
+        near = []
         try:
             while True:
                 with self.changed:
@@ -733,7 +650,7 @@ class CatchUp:
                     new = [a for a in asks if a.span is None]
                 if new:
                     try:
-                        near, mid = playlist(vid, self.net(), self.get), []
+                        near = playlist(vid, self.net(), self.get)
                         with self.lock:
                             self._aim(vid, s, new, near[-1][0] + near[-1][1])
                     except Exception as e:
@@ -746,23 +663,20 @@ class CatchUp:
                         self.changed.wait(2)
                         continue
                 a, b = todo[-1]                                 # the newest part first
-                if near and b - near[0][0] < 5 and not mid:
+                a = a if b - a <= PIECE + 120 else b - PIECE
+                listed = b - near[0][0] >= 5
+                if listed:
+                    a, src = max(a, near[0][0]), near
+                else:
                     try:
-                        mid = playlist(vid, self.net(), self.get, "android_vr")
+                        s["older"] = s["older"] or all_pieces(vid, self.net())
                     except Exception as e:
-                        self.log(f"    · no longer playlist for {vid}: {str(e)[:120]}")
-                        mid = [(b, 0, "")]                      # (starts where it's needed: no use)
-                src = near if b - near[0][0] >= 5 else mid if b - mid[0][0] >= 5 else None
-                with self.changed:
-                    if src:
-                        spans = [[max(a, src[0][0], b - PIECE), b]]
-                    elif self._now(s["live"], vid) > LONGEST + 1800:
-                        self._fail(vid, s, RuntimeError("no sound: too far back in a stream this long"), [[a, b]])
+                        self._again(vid, s, e, [[a, b]])
                         continue
-                    else:
-                        spans = [[x, min(y, mid[0][0])] for x, y in todo if x < mid[0][0]]
+                    src = numbered(s["older"], (near[-1][0] - near[0][0]) / max(1, len(near) - 1) or near[0][1], a, b)
+                with self.changed:
                     s["n"] += 1
-                    s["flying"][s["n"]] = f = {"spans": spans, "share": 0, "state": "sound"}
+                    s["flying"][s["n"]] = f = {"spans": [[a, b]], "share": 0, "state": "sound", "listed": listed}
                 threading.Thread(target=self._fly, args=(vid, s, s["n"], f, src), daemon=True).start()
         except Exception as e:
             self._fail(vid, s, e)
@@ -780,48 +694,54 @@ class CatchUp:
             to = max([y for y in ends if 0 <= end - y < CLOSE], default=end)
             a.span = [max(0.0, to - a.back) if a.back else 0.0, to]
 
+    def _again(self, vid, s, e, spans):
+        """A part didn't come: wait a little before asking YouTube for it again, and after the third time give up."""
+        with self.changed:
+            s["fails"] += 1
+            s["older"] = None                                   # its address may have run out
+            n = s["fails"]
+        if n < 3:
+            self.log(f"    · {vid}: trying that part again ({e.__class__.__name__}: {str(e)[:200]})")
+            self._note(vid, e, "tried again")
+            time.sleep(WAIT * n * n)
+        else:
+            self._fail(vid, s, e, spans)
+
+    def _note(self, vid, e, then):
+        """The last thing that went wrong, for /api/live-check. It's public, so without addresses."""
+        self.trouble = {"video": vid, "at": int(time.time()), "then": then, "why": public(e)}
+
     def _fail(self, vid, s, e, spans=None, asks=None):
         why = "no_sound" if str(e).startswith("no sound") else "failed"
         self.log(f"    ! Catch me up, {vid}: {e.__class__.__name__}: {str(e)[:300]}")
+        self._note(vid, e, "gave up")
         with self.changed:
+            s["fails"] = 0
             for a in asks or s["asks"]:
                 if a.state in BUSY and (spans is None or a.span and any(min(y, a.span[1]) > max(x, a.span[0]) for x, y in spans)):
                     a.state, a.why = "failed", why
             self.changed.notify_all()
 
     def _fly(self, vid, s, n, f, src):
-        """Fetch one part and write it out. src: the playlist it's in, or None for a download from the start."""
+        """Fetch one part, which is in the pieces src, and write it out."""
         tmp, t0 = Path(tempfile.mkdtemp(prefix="catchup")), time.time()
         try:
-            say = lambda share: f.update(share=min(.6, .6 * share))
-            if src:
-                (a, b), = f["spans"]
-                part = [p for p in src if p[0] + p[1] > a - 4 and p[0] < b + 4]
-                with self.near:
-                    raw, off = fetch(part, self.get, tmp, say), part[0][0]
-            else:
-                end = max(y for _, y in f["spans"])
-                with self.far:
-                    raw, off = download(vid, self.net(), tmp, lambda size: say(size / BYTES / end), until=end), 0.0
+            (a, b), = f["spans"]
+            part = [p for p in src if p[0] + p[1] > a - 4 and p[0] < b + 4]
+            with self.near if f["listed"] else self.far:
+                raw, off = fetch(part, self.get, tmp, lambda share: f.update(share=.6 * share)), part[0][0]
             whole = cut(raw, tmp / "whole.m4a")
             raw.unlink(missing_ok=True)
             got = off + seconds_in(whole)
-            if got < .8 * max(y for _, y in f["spans"]) or src and got < f["spans"][0][1] - 30:
-                raise RuntimeError(f"no sound: it stops at {got:.0f} s, short of {f['spans'][-1][1]:.0f}")
+            if got < b - 30:
+                raise RuntimeError(f"no sound: it stops at {got:.0f} s, short of {b:.0f}")
             f["state"] = "words"
             self._write_out(vid, s, f, whole, off, got)
-            secs = length(f["spans"])
+            s["fails"], secs = 0, b - a
             self.log(f"    · {vid}: wrote out {secs / 60:.0f} min of a live stream in {time.time() - t0:.0f}s "
-                     f"({'playlist' if src else 'from the start'})")
+                     f"({'newest' if f['listed'] else 'older'})")
         except Exception as e:
-            with self.changed:
-                s["fails"] += 1
-                again = s["fails"] < 3
-            if again:
-                self.log(f"    · {vid}: trying that part again ({e.__class__.__name__}: {str(e)[:200]})")
-                time.sleep(3)
-            else:
-                self._fail(vid, s, e, f["spans"])
+            self._again(vid, s, e, f["spans"])
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
             with self.changed:
@@ -870,58 +790,65 @@ def pieces(a, b):
     return [(a + i * PIECE, b if i == n - 1 else a + (i + 1) * PIECE) for i in range(n)]
 
 
+def public(e):
+    return re.sub(r"https?://\S+", "(address)", f"{e.__class__.__name__}: {e}")[:400]
+
+
+def _sound(path, sr=8000):
+    import numpy as np
+    return np.frombuffer(subprocess.run([correct.ffmpeg(), "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
+                                        capture_output=True, timeout=300, **_quiet()).stdout, dtype=np.float32)
+
+
+def _later(x, y, sr=8000):
+    """How many seconds later the same sound is in x than in y."""
+    import numpy as np
+    n = 1 << (len(x) + len(y)).bit_length()
+    k = int(np.fft.irfft(np.fft.rfft(x, n) * np.conj(np.fft.rfft(y, n)), n).argmax())
+    return (k - n if k > n // 2 else k) / sr
+
+
 def check_sound(vid, net, get, say=lambda r: None):
-    """Can this computer still get a live stream's sound, both ways? Nothing is transcribed, so it costs nothing."""
-    tmp, r = Path(tempfile.mkdtemp(prefix="catchup")), {"video": vid, "done": False}
+    """Can this computer still get a live stream's sound, new and old? Nothing is transcribed, so it costs nothing."""
+    tmp, r, near, url = Path(tempfile.mkdtemp(prefix="catchup")), {"video": vid, "done": False}, [], []
 
     def told(name, f):
         t0 = time.time()
         try:
             r[name] = f()
         except Exception as e:
-            r[name] = {"error": re.sub(r"https?://\S+", "(address)", f"{e.__class__.__name__}: {e}")[:600]}    # (this is public)
+            r[name] = {"error": public(e)}
         r[name]["took"] = round(time.time() - t0, 1)
         say(dict(r))
 
-    def sound(path):
+    def sound(part):
+        t0 = time.time()
+        raw = fetch(part, get, tmp)
+        t, path = time.time() - t0, cut(raw, tmp / "sound.m4a")
         h = songs.listen(path)
-        return {"seconds": round(seconds_in(path)), "songs": songs.spans(h)[:40], "talking": round(sum(x[0] > .3 for x in h) / max(1, len(h)), 2)}
+        return {"from": round(part[0][0]), "pieces": len(part), "fetched in": round(t, 1), "seconds": round(seconds_in(path)),
+                "songs": songs.spans(h)[:40], "talking": round(sum(x[0] > .3 for x in h) / max(1, len(h)), 2)}
 
-    near = []
+    def listed():
+        near[:] = playlist(vid, net, get)
+        return {"from": round(near[0][0]), "to": round(near[-1][0] + near[-1][1]), "each": round(near[-1][1], 2)}
 
-    def reach(client):
-        got = playlist(vid, net, get, client)
-        near[:] = near or got
-        return {"from": round(got[0][0]), "to": round(got[-1][0] + got[-1][1]), "each": round(got[-1][1], 2)}
+    def old(a, b):
+        url[:] = url or [all_pieces(vid, net)]
+        return numbered(url[0], (near[-1][0] - near[0][0]) / (len(near) - 1), a, b)
 
-    def some(at, address):                                       # one piece from each of these places: did it come?
-        got = {}
-        for name, x in at.items():
-            try:
-                got[name] = len(get(address(x)))
-            except Exception as e:
-                got[name] = getattr(getattr(e, "response", None), "status_code", None) or e.__class__.__name__
-        return got
-
-    def older():
-        got = playlist(vid, net, get, "android_vr")
-        return some({f"{100 * n // 4}%": got[(len(got) - 1) * n // 4] for n in range(5)}, lambda p: p[2])
-
-    def anywhere():
-        url, each = all_pieces(vid, net)
-        end = near[-1][0] / each
-        at = {"start": 0, "1/4": end / 4, "1/2": end / 2, "3/4": end * 3 / 4, "10 min ago": end - 600 / each, "3 h ago": end - 10800 / each, "12 h ago": end - 43200 / each}
-        return {"each": each, **some({k: int(n) for k, n in at.items() if n >= 0}, lambda n: f"{url}&sq={n}")}
-
-    def newest():
-        return sound(cut(fetch([p for p in near if p[0] >= near[-1][0] - FREE], get, tmp), tmp / "newest.m4a"))
+    def clocks():                                                # the same minute both ways: is it the same minute?
+        a = near[0][0] + 10
+        one, two = [p for p in near if a <= p[0] < a + 60], old(a, a + 60)
+        x = _sound(cut(fetch(one, get, tmp), tmp / "one.m4a"))
+        y = _sound(cut(fetch(two, get, tmp), tmp / "two.m4a"))
+        return {"apart": round(one[0][0] - two[0][0] + _later(x, y), 2)}
     try:
-        told("playlist", lambda: reach(None))
-        told("longer playlist", lambda: reach("android_vr"))
-        told("longer playlist, pieces", older)
-        told("any part", anywhere)
-        told("last 5 minutes", newest)
-        told("first 10 minutes", lambda: sound(cut(download(vid, net, tmp, until=600), tmp / "first.m4a")))
+        told("playlist", listed)
+        told("last 5 minutes", lambda: sound([p for p in near if p[0] >= near[-1][0] - FREE]))
+        told("same clock", clocks)
+        mid = max(near[0][0] / 2 if near else 0, near[0][0] - LONGEST + PIECE if near else 0)
+        told("older half hour", lambda: sound(old(max(0, mid - PIECE), mid)))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     r["done"] = True
