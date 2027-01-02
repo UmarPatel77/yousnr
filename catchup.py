@@ -390,6 +390,19 @@ def playlist(vid, net, get, client=None):
     return [((first + n) * each, float(x), u) for n, (x, u) in enumerate(got)]
 
 
+def all_pieces(vid, net):
+    """Where yt-dlp's from-the-start download gets its pieces: (address, seconds each). Piece n is address + &sq=n, so
+    any part of the stream can be asked for without everything before it."""
+    import yt_dlp
+    with yt_dlp.YoutubeDL({"quiet": True, "no_warnings": True, "skip_download": True, "live_from_start": True, **net}) as y:
+        info = y.extract_info(f"https://www.youtube.com/watch?v={vid}", download=False, process=False)
+    fs = [f for f in info.get("formats") or [] if f.get("is_from_start") and f.get("url") and f.get("ext") == "m4a" and f.get("vcodec") == "none"]
+    if not fs:
+        raise RuntimeError("no sound: nothing to get from the start")
+    f = max(fs, key=lambda f: f.get("abr") or f.get("tbr") or 0)
+    return f["url"], float(f.get("target_duration") or 5)
+
+
 def fetch(pieces, get, to, say=lambda share: None):
     """These pieces of a playlist as one file. Two at a time and at most about 25 a second: see download()."""
     done, t0 = [0], time.time()
@@ -866,7 +879,7 @@ def check_sound(vid, net, get, say=lambda r: None):
         try:
             r[name] = f()
         except Exception as e:
-            r[name] = {"error": f"{e.__class__.__name__}: {e}"[:600]}
+            r[name] = {"error": re.sub(r"https?://\S+", "(address)", f"{e.__class__.__name__}: {e}")[:600]}    # (this is public)
         r[name]["took"] = round(time.time() - t0, 1)
         say(dict(r))
 
@@ -881,11 +894,32 @@ def check_sound(vid, net, get, say=lambda r: None):
         near[:] = near or got
         return {"from": round(got[0][0]), "to": round(got[-1][0] + got[-1][1]), "each": round(got[-1][1], 2)}
 
+    def some(at, address):                                       # one piece from each of these places: did it come?
+        got = {}
+        for name, x in at.items():
+            try:
+                got[name] = len(get(address(x)))
+            except Exception as e:
+                got[name] = getattr(getattr(e, "response", None), "status_code", None) or e.__class__.__name__
+        return got
+
+    def older():
+        got = playlist(vid, net, get, "android_vr")
+        return some({f"{100 * n // 4}%": got[(len(got) - 1) * n // 4] for n in range(5)}, lambda p: p[2])
+
+    def anywhere():
+        url, each = all_pieces(vid, net)
+        end = near[-1][0] / each
+        at = {"start": 0, "1/4": end / 4, "1/2": end / 2, "3/4": end * 3 / 4, "10 min ago": end - 600 / each, "3 h ago": end - 10800 / each, "12 h ago": end - 43200 / each}
+        return {"each": each, **some({k: int(n) for k, n in at.items() if n >= 0}, lambda n: f"{url}&sq={n}")}
+
     def newest():
         return sound(cut(fetch([p for p in near if p[0] >= near[-1][0] - FREE], get, tmp), tmp / "newest.m4a"))
     try:
         told("playlist", lambda: reach(None))
         told("longer playlist", lambda: reach("android_vr"))
+        told("longer playlist, pieces", older)
+        told("any part", anywhere)
         told("last 5 minutes", newest)
         told("first 10 minutes", lambda: sound(cut(download(vid, net, tmp, until=600), tmp / "first.m4a")))
     finally:
