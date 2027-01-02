@@ -23,7 +23,6 @@ a{color:inherit;text-decoration:none}
 .brandrow{display:flex;align-items:baseline;gap:14px}
 .brand{font-size:20px;letter-spacing:-.3px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
 .navlink{font-size:14px;font-weight:500;color:var(--mute)}.navlink:hover,.navlink[aria-current]{color:var(--fg)}
-.tag{color:var(--mute);font-size:12px}
 .meterbox{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
 .meters{display:grid;grid-template-columns:auto auto;gap:5px 18px;font-size:11px;line-height:15px;color:var(--mute)}
 .meters.three{grid-template-columns:auto auto auto}.meters[hidden]{display:none}
@@ -32,6 +31,11 @@ a{color:inherit;text-decoration:none}
 .meters .meter .sub{display:block;white-space:normal;font-size:10.5px;line-height:14px}
 .meters .meter:hover .name,.meters .meter:focus-visible .name{text-decoration:underline dotted;text-underline-offset:2px}
 .meters .meter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+/* the tiles, and "Live streams" beside them; under them where there's no room, and on a phone as one line */
+.meterrow{display:flex;flex-wrap:wrap;gap:5px 18px;max-width:520px}
+.streams{display:flex;flex-direction:column;align-items:flex-start;font-size:11px;line-height:15px;color:var(--mute);white-space:nowrap}
+.streams b{color:var(--fg);font-weight:600}.streams .sub{font-size:10.5px;line-height:14px}
+.streams a{color:var(--accent);text-decoration:none}.streams a:hover{text-decoration:underline}
 .support{font-size:11px;line-height:15px;color:var(--mute)}.support a{color:var(--accent);text-decoration:none}
 .support a:hover{text-decoration:underline}.support.low .lead{color:#e5484d}
 .support .mitog{background:none;border:0;border-radius:0;padding:0;margin:0;font:inherit;color:var(--accent);cursor:pointer}
@@ -41,8 +45,10 @@ a{color:inherit;text-decoration:none}
 .meterinfo h4{margin:7px 0 1px;font:600 11.5px/16px Roboto,Arial,sans-serif;color:var(--fg)}
 .meterinfo h4:first-child{margin-top:0}.meterinfo h4 a{font-weight:400;color:var(--accent);margin-left:6px}
 .meterinfo .mi-note{margin-top:7px;font-size:10.5px}
-@media (max-width:520px){.meterbox{width:100%}.meters,.meters.three{width:100%;grid-template-columns:1fr 1fr}.meterinfo{max-width:none}}
-.top .meterbox{margin:0 auto}
+@media (max-width:520px){.meterbox{width:100%}.meters,.meters.three{width:100%;grid-template-columns:1fr 1fr}.meterinfo{max-width:none}
+  .meterrow{width:100%;max-width:none}.streams{display:block;white-space:normal}.streams .sub{display:none}
+  .streams .name::after{content:": "}.streams b{text-transform:lowercase}.streams b::after{content:" · ";color:var(--mute);font-weight:400}}
+.top .meterbox{margin:0 0 0 auto}
 h1{font-size:20px;line-height:28px;margin:4px 0 2px;font-weight:700}
 .count{color:var(--mute);font-size:13px;margin:0 0 14px}
 .find{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:20px;padding:9px 16px;font:14px Roboto,Arial,sans-serif;outline:none;margin:0 0 12px}
@@ -66,7 +72,12 @@ h1{font-size:20px;line-height:28px;margin:4px 0 2px;font-weight:700}
 </head>
 <body>
 <div class="wrap">
-  <div class="top"><span class="brandrow"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><a class="navlink" href="/recent/" aria-current="page">Recent</a></span><div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div><span class="tag">All signal, no noise</span></div>
+  <div class="top"><span class="brandrow"><a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a><a class="navlink" href="/recent/" aria-current="page">Recent</a></span><div class="meterbox"><div class="meterrow"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="streams">
+<span class="name">Live streams</span>
+<b>Last 5 minutes free</b>
+<span class="sub">Catch up on more: $5 for 10 hours</span>
+<a href="/pricing/">Pricing</a>
+</div></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div></div>
   <h1>Recent transcripts</h1>
   <p class="count" id="count">213 videos, newest first</p>
   <input class="find" id="find" type="search" placeholder="Search titles, channels and what they said" autocomplete="off" aria-label="Search the transcripts">
@@ -323,7 +334,7 @@ h1{font-size:20px;line-height:28px;margin:4px 0 2px;font-weight:700}
   var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
   var m=document.getElementById('meters'),info=document.getElementById('meterinfo'),tog=document.getElementById('mitog');
   if(!m||!info)return;
-  var btn=tog&&tog.querySelector('button'),box=m.parentNode;
+  var btn=tog&&tog.querySelector('button'),box=info.parentNode;
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function setOpen(on){
     info.hidden=!on;
