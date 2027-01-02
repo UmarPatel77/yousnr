@@ -8539,5 +8539,5772 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2027-01-02T00:54:20+00:00"
+ "added": "2027-01-02T00:54:20+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2027-01-01T19:54:22",
+  "lines": {
+   "2": [
+    [
+     "fight call of gold and diamond trophy was presented to him by Michel noir the mayor of",
+     null
+    ],
+    [
+     "Lyon Garry Kasparov",
+     "Leon"
+    ],
+    [
+     "was born in Baku in",
+     null
+    ],
+    [
+     "Azerbaijan",
+     "a"
+    ]
+   ],
+   "8": [
+    [
+     "style is like that of a boa constrictor he crushes you slowly but surely",
+     null
+    ],
+    [
+     "Garry",
+     "Gary"
+    ],
+    [
+     "we",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "considerably the first time ever the champion Challenger will analyze on screen",
+     null
+    ],
+    [
+     "their",
+     "there"
+    ],
+    [
+     "fantastic",
+     null
+    ],
+    [
+     "fight",
+     ""
+    ],
+    [
+     "we'll begin sitting the different means",
+     null
+    ]
+   ],
+   "16": [
+    [
+     "why this time played",
+     null
+    ],
+    [
+     "E4",
+     "efore"
+    ],
+    [
+     "instead your",
+     null
+    ],
+    [
+     "move of predilection",
+     "fidelity on"
+    ],
+    [
+     "d4 that",
+     null
+    ],
+    [
+     "you use",
+     "is"
+    ],
+    [
+     "usually in the",
+     null
+    ]
+   ],
+   "18": [
+    [
+     "have been having preparation for this match Neon Neon I decided that",
+     null
+    ],
+    [
+     "E4",
+     "if we"
+    ]
+   ],
+   "19": [
+    [
+     "would",
+     null
+    ],
+    [
+     "fit",
+     "defeat"
+    ],
+    [
+     "better",
+     null
+    ],
+    [
+     "my strategical",
+     "of Maestro vehicle"
+    ],
+    [
+     "plan actually this whole car was openings",
+     null
+    ],
+    [
+     "after",
+     "of the"
+    ],
+    [
+     "e4 a I do not",
+     null
+    ],
+    [
+     "fit",
+     "think"
+    ],
+    [
+     "his",
+     null
+    ]
+   ],
+   "21": [
+    [
+     "the Queen's Gambit",
+     null
+    ],
+    [
+     "than",
+     "then"
+    ],
+    [
+     "in Spanish the vision I started the preparation and I",
+     null
+    ]
+   ],
+   "30": [
+    [
+     "keep my style better than his but in Sevilla you played as you said",
+     null
+    ],
+    [
+     "C4",
+     "see for"
+    ],
+    [
+     "sometimes",
+     null
+    ],
+    [
+     "E4 but C4",
+     "he forward see"
+    ],
+    [
+     "but it",
+     null
+    ],
+    [
+     "seems also",
+     "is so"
+    ]
+   ],
+   "39": [
+    [
+     "suits his aggressive style so we can expect to see",
+     null
+    ],
+    [
+     "it a lot during",
+     "the launcher in"
+    ],
+    [
+     "this match Karpov plays his favorite defense",
+     null
+    ],
+    [
+     "E7",
+     "isom"
+    ]
+   ],
+   "47": [
+    [
+     "deeper",
+     "Depot"
+    ],
+    [
+     "and we did a great and a very good job during the break here in",
+     null
+    ],
+    [
+     "Lyon",
+     "Leon"
+    ],
+    [
+     "so this was",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "result of the bridge yes and",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "it's only as a matter of your of your feelings your mood and your preparation and I have to admit that",
+     null
+    ],
+    [
+     "Karpov",
+     "carbo"
+    ],
+    [
+     "prepared",
+     null
+    ]
+   ],
+   "84": [
+    [
+     "again g6",
+     null
+    ],
+    [
+     "the",
+     "to"
+    ],
+    [
+     "fianchetto of the King's",
+     null
+    ]
+   ],
+   "87": [
+    [
+     "Karpov",
+     null
+    ],
+    [
+     "Grabs",
+     "Grubbs"
+    ],
+    [
+     "the center with",
+     null
+    ],
+    [
+     "E4",
+     "E 4"
+    ],
+    [
+     "and now Kasparov plays d6 this opening is",
+     null
+    ]
+   ],
+   "88": [
+    [
+     "known of the Kings Indian defense and is another favorite of",
+     null
+    ],
+    [
+     "Kasparov's",
+     "castoffs"
+    ]
+   ],
+   "90": [
+    [
+     "with the",
+     null
+    ],
+    [
+     "score",
+     "school"
+    ],
+    [
+     "level at 6:00 on Gary Kasparov arrives in",
+     null
+    ],
+    [
+     "Lyon",
+     "Leon"
+    ],
+    [
+     "for game 13 accompanied by his wife and his mother",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "now karpov",
+     null
+    ],
+    [
+     "advances his D",
+     "advance is ad"
+    ],
+    [
+     "pawn to d5",
+     null
+    ],
+    [
+     "Garry Kasparov has",
+     "guy Kaspar first"
+    ],
+    [
+     "something to say about this",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "Karpov's inaccuracy",
+     "Karpov scene accuracy"
+    ],
+    [
+     "on move 11",
+     null
+    ],
+    [
+     "is",
+     "he's"
+    ],
+    [
+     "met by",
+     null
+    ],
+    [
+     "Kasparov's inaccuracy",
+     "Kass boxing accuracy"
+    ],
+    [
+     "on move 15",
+     null
+    ]
+   ],
+   "101": [
+    [
+     "Knight b6",
+     null
+    ],
+    [
+     "Kasparov",
+     "Kasbah"
+    ],
+    [
+     "felt he had a much better move than this one I made a mistake very bad mistake",
+     null
+    ]
+   ],
+   "105": [
+    [
+     "and",
+     null
+    ],
+    [
+     "Karpov",
+     "help off"
+    ],
+    [
+     "recaptures with the",
+     null
+    ],
+    [
+     "knight Now",
+     "night"
+    ],
+    [
+     "Kasparov puts",
+     null
+    ],
+    [
+     "a knight",
+     "the night"
+    ],
+    [
+     "on the edge of",
+     null
+    ]
+   ],
+   "118": [
+    [
+     "now King",
+     null
+    ],
+    [
+     "G2",
+     "G"
+    ],
+    [
+     "- yes this is a good move OOP not the best maybe bishops you wanna",
+     null
+    ]
+   ],
+   "121": [
+    [
+     "I had another possibility",
+     null
+    ],
+    [
+     "Rook C1",
+     "Roxy 1"
+    ],
+    [
+     "or",
+     null
+    ],
+    [
+     "Rook B1 B3 A3",
+     "V 1 V 3 is 3 yeah"
+    ],
+    [
+     "so roomy rugby one or",
+     null
+    ],
+    [
+     "Rook C1 Or",
+     "Roxy"
+    ]
+   ],
+   "122": [
+    [
+     "rook C1",
+     "one"
+    ],
+    [
+     "just to",
+     null
+    ],
+    [
+     "kick",
+     "check"
+    ],
+    [
+     "out this would be 1 + OB 3 yes III just",
+     null
+    ],
+    [
+     "to have",
+     ""
+    ],
+    [
+     "an idea to put",
+     null
+    ],
+    [
+     "rook",
+     "rock"
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "A3",
+     "history"
+    ],
+    [
+     "and",
+     null
+    ]
+   ],
+   "123": [
+    [
+     "to weaken the structure the structure but I",
+     null
+    ],
+    [
+     "thought",
+     "saw"
+    ],
+    [
+     "that kingi to should be should be quite nice because in this situation",
+     null
+    ]
+   ],
+   "134": [
+    [
+     "game 14 began on November 26 in",
+     null
+    ],
+    [
+     "Lyon's",
+     "Leon's"
+    ],
+    [
+     "Palais des congrès Kasparov arrives at the board in a mood of concentration",
+     null
+    ]
+   ],
+   "138": [
+    [
+     "played the Scottish opening which hasn't been seen in World Championship",
+     null
+    ],
+    [
+     "chess",
+     "chests"
+    ],
+    [
+     "for over a century what does Anatoly Karpov think about",
+     null
+    ]
+   ],
+   "141": [
+    [
+     "so",
+     null
+    ],
+    [
+     "Kasparov",
+     "Caspar"
+    ],
+    [
+     "prepared novelty b3 so he played in game number 14 I believe that",
+     null
+    ]
+   ],
+   "156": [
+    [
+     "the moment",
+     null
+    ],
+    [
+     "White",
+     "what what"
+    ],
+    [
+     "is better",
+     null
+    ],
+    [
+     "White is better White is",
+     "why just"
+    ],
+    [
+     "maybe",
+     null
+    ],
+    [
+     "The pawn",
+     "Sloan"
+    ],
+    [
+     "is not important",
+     null
+    ],
+    [
+     "Pawn",
+     "one"
+    ],
+    [
+     "disappear at the",
+     null
+    ],
+    [
+     "Pieces",
+     "Fluke business"
+    ],
+    [
+     "you know",
+     null
+    ]
+   ],
+   "160": [
+    [
+     "for instance just this way after",
+     null
+    ],
+    [
+     "Kasparov's 14th",
+     "Casper's fourteenth"
+    ],
+    [
+     "move Queen d2 the",
+     null
+    ]
+   ],
+   "163": [
+    [
+     "bishop was very bad here my",
+     null
+    ],
+    [
+     "bishop",
+     "bisque"
+    ],
+    [
+     "was very good here for",
+     null
+    ],
+    [
+     "instance his bishop",
+     "in ski which"
+    ],
+    [
+     "was very bad here now his bishop",
+     null
+    ],
+    [
+     "is",
+     "was"
+    ],
+    [
+     "very good because it it",
+     null
+    ]
+   ],
+   "168": [
+    [
+     "to play this position than",
+     null
+    ],
+    [
+     "for Kasparov",
+     "focus Parra"
+    ],
+    [
+     "because he was familiar with some ideas and even even somebody told me that this",
+     null
+    ]
+   ],
+   "182": [
+    [
+     "players",
+     null
+    ],
+    [
+     "watch each other",
+     "what teacher"
+    ],
+    [
+     "like hawks Masha",
+     null
+    ],
+    [
+     "Kasparov's",
+     "Castro's"
+    ],
+    [
+     "wife even looks nervous",
+     null
+    ]
+   ],
+   "183": [
+    [
+     "anatoly karpov -",
+     null
+    ],
+    [
+     "too",
+     ""
+    ],
+    [
+     "seems tense as does",
+     null
+    ],
+    [
+     "Garry's",
+     "Gary's"
+    ],
+    [
+     "mother Clara",
+     null
+    ]
+   ],
+   "188": [
+    [
+     "Karpov sacrifices exchange",
+     null
+    ],
+    [
+     "and Kasparov must recapture",
+     "in Castro from us we capture"
+    ]
+   ],
+   "191": [
+    [
+     "hmm the",
+     null
+    ],
+    [
+     "time",
+     "tank"
+    ],
+    [
+     "control seems to",
+     null
+    ],
+    [
+     "have been",
+     "be"
+    ],
+    [
+     "reached what does guy Kaspar nothing too much",
+     null
+    ]
+   ],
+   "197": [
+    [
+     "15th game",
+     null
+    ],
+    [
+     "of the match Garry Kasparov",
+     "is much go Kaspar"
+    ],
+    [
+     "studies",
+     null
+    ],
+    [
+     "the board",
+     "aboard"
+    ],
+    [
+     "as he waits",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "as usual Anatoly",
+     null
+    ]
+   ],
+   "200": [
+    [
+     "-",
+     null
+    ],
+    [
+     "True",
+     ""
+    ],
+    [
+     "to himself",
+     null
+    ],
+    [
+     "Karpov plays D4 And Kasparov has played",
+     "top lady for the Kasbah"
+    ]
+   ],
+   "210": [
+    [
+     "Move",
+     "we've"
+    ],
+    [
+     "18 Bishop d3",
+     null
+    ],
+    [
+     "Is Kasparov",
+     "it's cusp of"
+    ],
+    [
+     "worried about this move mini plasma 97 yes and in Kabul mini",
+     null
+    ]
+   ],
+   "214": [
+    [
+     "he plays",
+     null
+    ],
+    [
+     "20 H takes",
+     "28 states"
+    ],
+    [
+     "g6 Kasparov recaptures H takes g6 and now rook to",
+     null
+    ]
+   ],
+   "231": [
+    [
+     "plays 28 Roxy - because I didn't think much of this move",
+     null
+    ],
+    [
+     "Here",
+     ""
+    ],
+    [
+     "he made it typical you",
+     null
+    ]
+   ],
+   "232": [
+    [
+     "know this is a typical psychological mistake he",
+     null
+    ],
+    [
+     "played rook C2",
+     "well rootsy"
+    ],
+    [
+     "- he didn't want to push",
+     null
+    ],
+    [
+     "pawns F4",
+     "bones before"
+    ],
+    [
+     "was almost win almost winning",
+     null
+    ],
+    [
+     "Almost",
+     "is"
+    ],
+    [
+     "winning because now",
+     null
+    ]
+   ],
+   "238": [
+    [
+     "this",
+     null
+    ],
+    [
+     "Move yes",
+     "Morpheus"
+    ],
+    [
+     "Bishop",
+     null
+    ],
+    [
+     "G8 rook C2 rook E8",
+     "g2 in create"
+    ],
+    [
+     "was the only chance but it's not",
+     null
+    ],
+    [
+     "It's",
+     "as"
+    ],
+    [
+     "bad position anyway but",
+     null
+    ],
+    [
+     "Rook C2",
+     "Roxy"
+    ],
+    [
+     "- you know he",
+     null
+    ]
+   ],
+   "256": [
+    [
+     "computers in",
+     null
+    ],
+    [
+     "adjournment analysis",
+     "a German to Asus"
+    ],
+    [
+     "it also marked a turning point in the match up to this point",
+     null
+    ]
+   ],
+   "263": [
+    [
+     "Bishop on a6 is not a great piece and plane AB deceits I think he did it underestimated my preparation score so maybe it's one experience and",
+     null
+    ],
+    [
+     "he didn't",
+     "hit him"
+    ],
+    [
+     "do",
+     null
+    ]
+   ],
+   "280": [
+    [
+     "this as a mistake CJ XD 5 what should he play",
+     null
+    ],
+    [
+     "Queen",
+     "cooing"
+    ],
+    [
+     "or",
+     null
+    ],
+    [
+     "knight any move",
+     "night anymore"
+    ],
+    [
+     "and then try to change",
+     null
+    ]
+   ],
+   "281": [
+    [
+     "bishops and because at the city XD 5 ik c 1 is almost lost and did you analyze this",
+     null
+    ],
+    [
+     "position",
+     "reaction"
+    ],
+    [
+     "already one it was a conclusion that black is in big trouble",
+     null
+    ]
+   ],
+   "285": [
+    [
+     "The winning H5",
+     "five"
+    ],
+    [
+     "and now h3 you know it's too late it's a lazy move why not 24 actually 4.8 here for",
+     null
+    ],
+    [
+     "black",
+     "an SSN game complete the loss"
+    ]
+   ],
+   "292": [
+    [
+     "engine positioner and how is this position",
+     null
+    ],
+    [
+     "Draw",
+     "no"
+    ],
+    [
+     "this is draw I think that okay practically it's a good chances to",
+     null
+    ]
+   ],
+   "297": [
+    [
+     "anatoly karpov",
+     null
+    ],
+    [
+     "He has",
+     "here's"
+    ],
+    [
+     "some things to say about his",
+     null
+    ],
+    [
+     "adversary's",
+     "adversities"
+    ],
+    [
+     "play no I think",
+     null
+    ]
+   ],
+   "301": [
+    [
+     "Drent position was still difficult for black but we couldn't find clear winning",
+     null
+    ],
+    [
+     "",
+     "in a"
+    ],
+    [
+     "continuation for white but at the",
+     null
+    ]
+   ],
+   "315": [
+    [
+     "second",
+     null
+    ],
+    [
+     "adjourned",
+     "adjoint"
+    ],
+    [
+     "position I mean it says justices who got food a second",
+     null
+    ],
+    [
+     "adjourned",
+     "engine"
+    ],
+    [
+     "position which",
+     null
+    ],
+    [
+     "was",
+     "knows"
+    ],
+    [
+     "what do you answer",
+     null
+    ]
+   ],
+   "330": [
+    [
+     "spending time he wanted to",
+     null
+    ],
+    [
+     "adjourn",
+     "enjoin"
+    ],
+    [
+     "and to get help of his seconds and I believe",
+     null
+    ]
+   ],
+   "335": [
+    [
+     "the 17th game was played on the 5th of December 1990",
+     null
+    ],
+    [
+     "Karpov",
+     "tawaaf"
+    ],
+    [
+     "decided not to take",
+     null
+    ]
+   ],
+   "338": [
+    [
+     "His Grunfeld Defense",
+     "offense"
+    ],
+    [
+     "this time it's",
+     null
+    ],
+    [
+     "Kasparov's",
+     "Casper's"
+    ],
+    [
+     "turn to produce",
+     null
+    ]
+   ],
+   "340": [
+    [
+     "what does the",
+     null
+    ],
+    [
+     "champ",
+     "chump"
+    ],
+    [
+     "think about this move",
+     null
+    ],
+    [
+     "Maybe it's a new move",
+     "ya missin you hope"
+    ],
+    [
+     "I",
+     null
+    ],
+    [
+     "didn't",
+     "do"
+    ],
+    [
+     "discover the games played by this",
+     null
+    ],
+    [
+     "move",
+     "one"
+    ],
+    [
+     "but",
+     null
+    ],
+    [
+     "the idea",
+     "it"
+    ],
+    [
+     "is",
+     null
+    ]
+   ],
+   "347": [
+    [
+     "it's very interesting",
+     null
+    ],
+    [
+     "Knight G5",
+     "IG 5"
+    ],
+    [
+     "so what do you what is your assessment about this move",
+     null
+    ],
+    [
+     "",
+     "and I'm sure"
+    ],
+    [
+     "a",
+     null
+    ],
+    [
+     "very good move",
+     "bit more"
+    ],
+    [
+     "a very good move and do you think Karpov prepared",
+     null
+    ]
+   ],
+   "357": [
+    [
+     "about this move good move good move very good move and it's I",
+     null
+    ],
+    [
+     "saw there",
+     "so that"
+    ],
+    [
+     "was",
+     null
+    ],
+    [
+     "another",
+     "not"
+    ],
+    [
+     "recommendation",
+     null
+    ],
+    [
+     "Yes",
+     "is"
+    ],
+    [
+     "d5 here yes which is not very good and",
+     null
+    ],
+    [
+     "A6 knight D4",
+     "a 694"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "E6",
+     "ecigs"
+    ],
+    [
+     "and",
+     null
+    ]
+   ],
+   "358": [
+    [
+     "then black",
+     null
+    ],
+    [
+     "black's",
+     "wax"
+    ],
+    [
+     "idea is working you know this is very strong",
+     null
+    ],
+    [
+     "Square",
+     "Squier"
+    ],
+    [
+     "and it's",
+     null
+    ],
+    [
+     "And now the",
+     "another"
+    ],
+    [
+     "Center of white is destroyed okay",
+     null
+    ],
+    [
+     "I I have",
+     "a"
+    ],
+    [
+     "bad pawns but anyway it's just",
+     null
+    ]
+   ],
+   "374": [
+    [
+     "nonetheless move black is lost",
+     null
+    ],
+    [
+     "Completely",
+     "we"
+    ],
+    [
+     "lost I mean yes",
+     null
+    ],
+    [
+     "Completely lost Rook C1",
+     "PB the worst jokes you want"
+    ],
+    [
+     "and he won't see why and this is",
+     null
+    ],
+    [
+     "Completely lost",
+     "little was"
+    ]
+   ],
+   "384": [
+    [
+     "ropes is six and after this position is completely lost after 34",
+     null
+    ],
+    [
+     "moves",
+     "moos"
+    ],
+    [
+     "blacks position is grim",
+     null
+    ]
+   ],
+   "388": [
+    [
+     "back to",
+     null
+    ],
+    [
+     "D8",
+     "DA"
+    ],
+    [
+     "this looks very grim for the champion",
+     null
+    ]
+   ],
+   "390": [
+    [
+     "Kasparov lashes",
+     "just bow flushes"
+    ],
+    [
+     "with g5",
+     null
+    ],
+    [
+     "hitting",
+     "hittin"
+    ],
+    [
+     "the bishop",
+     null
+    ]
+   ],
+   "394": [
+    [
+     "Karpov",
+     "come up off"
+    ],
+    [
+     "checking",
+     null
+    ],
+    [
+     "his",
+     "these"
+    ],
+    [
+     "calculations",
+     null
+    ],
+    [
+     "Drops his",
+     "dropsies"
+    ],
+    [
+     "Bishop back to d2 now this",
+     null
+    ]
+   ],
+   "416": [
+    [
+     "Karpov produces a novelty on",
+     null
+    ],
+    [
+     "Move",
+     "May"
+    ],
+    [
+     "13 with Knight b6 let's hear what",
+     null
+    ],
+    [
+     "Kasparov",
+     "Casper"
+    ],
+    [
+     "has to",
+     null
+    ]
+   ],
+   "424": [
+    [
+     "and how can he feel that it is wrong and",
+     null
+    ],
+    [
+     "play it",
+     "played"
+    ],
+    [
+     "still",
+     null
+    ],
+    [
+     "Yeah you",
+     "I"
+    ],
+    [
+     "know but maybe you can convince by the coaches some in the SOL",
+     null
+    ]
+   ],
+   "430": [
+    [
+     "Center and then it's all the",
+     null
+    ],
+    [
+     "quote",
+     "code"
+    ],
+    [
+     "of his",
+     null
+    ],
+    [
+     "pieces",
+     "piece"
+    ],
+    [
+     "will become",
+     null
+    ],
+    [
+     "strong",
+     "stronger"
+    ],
+    [
+     "after",
+     null
+    ],
+    [
+     "Queen C4",
+     "Quincy for"
+    ],
+    [
+     "he cannot improve he cannot destroy",
+     null
+    ]
+   ],
+   "444": [
+    [
+     "bishop white color bishop then I have",
+     null
+    ],
+    [
+     "hole",
+     "hold"
+    ],
+    [
+     "on c6 if I",
+     null
+    ],
+    [
+     "exchange",
+     "change"
+    ],
+    [
+     "black color bishops and Maya my white color bishop",
+     null
+    ]
+   ],
+   "459": [
+    [
+     "mate",
+     null
+    ],
+    [
+     "Mate",
+     "Nate"
+    ],
+    [
+     "so first very strong move before keep",
+     null
+    ]
+   ],
+   "461": [
+    [
+     "h6 just in case",
+     null
+    ],
+    [
+     "F3",
+     "every"
+    ],
+    [
+     "very important",
+     null
+    ],
+    [
+     "move",
+     ""
+    ],
+    [
+     "and very strong the logician is very solid yes and then you",
+     null
+    ]
+   ],
+   "465": [
+    [
+     "coming that the",
+     null
+    ],
+    [
+     "end of this",
+     "indels"
+    ],
+    [
+     "now we can say that",
+     null
+    ],
+    [
+     "it's",
+     "it"
+    ],
+    [
+     "yes now we'd end of the game because",
+     null
+    ],
+    [
+     "knight",
+     "night"
+    ],
+    [
+     "is coming I saved all my advantages and I've got my",
+     null
+    ],
+    [
+     "knight",
+     "night"
+    ],
+    [
+     "here so",
+     null
+    ]
+   ],
+   "472": [
+    [
+     "look back to f6 the world champion plays 57",
+     null
+    ],
+    [
+     "rook C4 cutting",
+     "looksie for"
+    ]
+   ],
+   "484": [
+    [
+     "this is much easier than you look on your own vomit all he's hardly on his own he",
+     null
+    ],
+    [
+     "has",
+     "is"
+    ],
+    [
+     "both Ron Henley and largest",
+     null
+    ]
+   ],
+   "510": [
+    [
+     "Where is knight G8 Where is knight B8",
+     "IgA twas not be a"
+    ],
+    [
+     "what is the night here this is a knight",
+     null
+    ],
+    [
+     "B8",
+     "be a"
+    ],
+    [
+     "yes and this one",
+     null
+    ]
+   ],
+   "524": [
+    [
+     "Zeno is justice",
+     null
+    ],
+    [
+     "in",
+     "and"
+    ],
+    [
+     "chess and offering the draw I want to avoid that junk game I want to save some nerve energy and as",
+     null
+    ]
+   ],
+   "550": [
+    [
+     "battle without mercy both sides",
+     null
+    ],
+    [
+     "eagerly",
+     "easily"
+    ],
+    [
+     "enter a sharp variation of the Roy Lopez",
+     null
+    ]
+   ],
+   "551": [
+    [
+     "Karpov plays",
+     "cap off place"
+    ],
+    [
+     "17 f5 what's",
+     null
+    ],
+    [
+     "Gazza's",
+     "Casas"
+    ],
+    [
+     "verdict good",
+     null
+    ],
+    [
+     "positional",
+     "position no"
+    ],
+    [
+     "idea just to destroy",
+     null
+    ]
+   ],
+   "552": [
+    [
+     "white central but one consequence",
+     null
+    ],
+    [
+     "king",
+     "kink"
+    ],
+    [
+     "so",
+     null
+    ],
+    [
+     "were",
+     "what are"
+    ],
+    [
+     "you surprised by the aggressive Edina of Karpov it's",
+     null
+    ]
+   ],
+   "553": [
+    [
+     "a psychological result",
+     "psychotic resolve"
+    ],
+    [
+     "of the game nineteen probably I won the game 20 by offering the",
+     null
+    ],
+    [
+     "Draw in",
+     "Droid"
+    ],
+    [
+     "game nineteen and",
+     null
+    ],
+    [
+     "Karpov saw",
+     "carpals so"
+    ]
+   ],
+   "567": [
+    [
+     "Rook E3",
+     "look III"
+    ],
+    [
+     "Knight f6 this is a masseur - and",
+     null
+    ],
+    [
+     "this is",
+     "it's"
+    ],
+    [
+     "a new move Knight",
+     null
+    ],
+    [
+     "H2",
+     "H"
+    ],
+    [
+     "- an",
+     null
+    ]
+   ],
+   "570": [
+    [
+     "Knoblauch as part of didn't analyze this",
+     null
+    ],
+    [
+     "move",
+     "more"
+    ],
+    [
+     "because he was he looked surprised",
+     null
+    ]
+   ],
+   "575": [
+    [
+     "why then anyway the bishop is coming and Luca we spare 7 pieces in the attack so something could happen so the style of",
+     null
+    ],
+    [
+     "Garry",
+     "gallery"
+    ],
+    [
+     "fits very well to this kind of",
+     null
+    ]
+   ],
+   "576": [
+    [
+     "style its I believe",
+     null
+    ],
+    [
+     "that",
+     "it"
+    ],
+    [
+     "positionally white white is is right you know",
+     null
+    ],
+    [
+     "they did everything well",
+     ""
+    ],
+    [
+     "you know",
+     null
+    ],
+    [
+     "they attacked",
+     "that I'm"
+    ],
+    [
+     "the king",
+     null
+    ]
+   ],
+   "581": [
+    [
+     "wanted to take",
+     null
+    ],
+    [
+     "pawn on D5",
+     "495"
+    ],
+    [
+     "just to open the energon then",
+     null
+    ],
+    [
+     "then I",
+     ""
+    ],
+    [
+     "I first of all I shouldn't exchange pawns you think it would take",
+     null
+    ]
+   ],
+   "583": [
+    [
+     "diagonals just",
+     null
+    ],
+    [
+     "diagonal",
+     "dragging out"
+    ],
+    [
+     "a to g8 but",
+     null
+    ]
+   ],
+   "588": [
+    [
+     "the bishop to",
+     null
+    ],
+    [
+     "B2 where it aims",
+     "be too weird Eames"
+    ],
+    [
+     "on the long diagonal against the black King",
+     null
+    ],
+    [
+     "Bishop B2",
+     ""
+    ],
+    [
+     "but anyway the position is complicated I",
+     null
+    ]
+   ],
+   "593": [
+    [
+     "Karpov knows his",
+     "Knossos"
+    ],
+    [
+     "King position is weak so he counters in the center",
+     null
+    ],
+    [
+     "On",
+     "a"
+    ],
+    [
+     "move 22 he kept",
+     null
+    ]
+   ],
+   "596": [
+    [
+     "I think he'll - Kieran is just three and Queen",
+     null
+    ],
+    [
+     "H5",
+     "age five"
+    ],
+    [
+     "for instance mm-hmm",
+     null
+    ]
+   ],
+   "598": [
+    [
+     "place in Nate so you can sacrifice the Queen and make a mess yeah oh yes you can you can it's very nice but after",
+     null
+    ],
+    [
+     "queen H5",
+     "20"
+    ]
+   ],
+   "626": [
+    [
+     "Knight takes",
+     null
+    ],
+    [
+     "H6 rook takes H6",
+     "c6 Roop xa6"
+    ],
+    [
+     "Knight takes",
+     null
+    ],
+    [
+     "D6 it's for",
+     "c6 is"
+    ],
+    [
+     "force and c3 he played nine if I see there's a queen g4 I didn't see",
+     null
+    ]
+   ],
+   "633": [
+    [
+     "Nico equal change I change one attacking",
+     null
+    ],
+    [
+     "piece for",
+     "peaceful"
+    ],
+    [
+     "one",
+     null
+    ],
+    [
+     "defensive piece",
+     "defense appeals"
+    ],
+    [
+     "but I have enough pieces to make him so let's have",
+     null
+    ]
+   ],
+   "641": [
+    [
+     "check",
+     null
+    ],
+    [
+     "King G8",
+     "in GA"
+    ],
+    [
+     "the only",
+     null
+    ],
+    [
+     "moves",
+     "nurse"
+    ],
+    [
+     "bishop",
+     null
+    ],
+    [
+     "F5 bishop E6 king G8 bishop takes E5",
+     "or five visual be six in the visual days if I"
+    ],
+    [
+     "check and",
+     null
+    ],
+    [
+     "bishop",
+     "visual"
+    ],
+    [
+     "takes",
+     null
+    ],
+    [
+     "B7",
+     "be seven"
+    ],
+    [
+     "and so",
+     null
+    ]
+   ],
+   "645": [
+    [
+     "check and take the Queen if you take here it's interesting you know",
+     null
+    ],
+    [
+     "Knight",
+     "neither"
+    ],
+    [
+     "check check",
+     null
+    ],
+    [
+     "King H8 Rook takes D1",
+     "engage a roof XD 1"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "C3",
+     "C 3"
+    ]
+   ],
+   "656": [
+    [
+     "another",
+     null
+    ],
+    [
+     "Piece",
+     "P"
+    ],
+    [
+     "another piece okay",
+     null
+    ],
+    [
+     "He",
+     "she"
+    ],
+    [
+     "killed this bishop but this bishop now he cannot close it anymore and he gave you some",
+     null
+    ],
+    [
+     "Tempi",
+     "Tempe"
+    ],
+    [
+     "which is",
+     null
+    ]
+   ],
+   "659": [
+    [
+     "That's not enough He played",
+     "people with"
+    ],
+    [
+     "bishop",
+     null
+    ],
+    [
+     "C8",
+     "CA"
+    ],
+    [
+     "trying to to have some play",
+     null
+    ],
+    [
+     "Queen",
+     "in"
+    ],
+    [
+     "h4 check",
+     null
+    ],
+    [
+     "If he",
+     "she"
+    ],
+    [
+     "goes King Jade and simple King h2 and no defense in 95",
+     null
+    ]
+   ],
+   "662": [
+    [
+     "check",
+     null
+    ],
+    [
+     "Queen E5",
+     "25"
+    ],
+    [
+     "Knight g5",
+     null
+    ],
+    [
+     "king F6 rook E8",
+     "give six Lukey eight"
+    ]
+   ],
+   "681": [
+    [
+     "restrain himself clearly",
+     null
+    ],
+    [
+     "Kasparov's",
+     "Kaz was"
+    ],
+    [
+     "very excited here",
+     null
+    ]
+   ],
+   "704": [
+    [
+     "playing 5f free this is known as the",
+     null
+    ],
+    [
+     "Samisch variation",
+     "same issue EA ssin"
+    ]
+   ],
+   "706": [
+    [
+     "Nagi 3 would give an advantage out of carbo fear but instead of the physical carbo move Bishop",
+     null
+    ],
+    [
+     "C2",
+     "to Bishop"
+    ],
+    [
+     "Bishop c2",
+     null
+    ]
+   ],
+   "715": [
+    [
+     "style his",
+     null
+    ],
+    [
+     "knights",
+     "nights"
+    ],
+    [
+     "are",
+     null
+    ],
+    [
+     "hopping",
+     "hoppin"
+    ],
+    [
+     "around the",
+     null
+    ],
+    [
+     "C3 knight",
+     "Stevie knife"
+    ],
+    [
+     "hops into d5 what an",
+     null
+    ]
+   ],
+   "717": [
+    [
+     "here I",
+     null
+    ],
+    [
+     "have good counterplay",
+     "haven't come to play"
+    ],
+    [
+     "if he",
+     null
+    ],
+    [
+     "takes with",
+     "thinks was"
+    ],
+    [
+     "the bishop you mean if he takes with the pawn and then Bishop g4 attacking the rook",
+     null
+    ],
+    [
+     "with counterplay",
+     "who is come to play"
+    ],
+    [
+     "if he tooks",
+     null
+    ]
+   ],
+   "725": [
+    [
+     "Kasparov's",
+     "Casper's"
+    ],
+    [
+     "mistake on move 22 the Challenger has been increasing his advantage",
+     null
+    ]
+   ],
+   "734": [
+    [
+     "Holden games are bad and but probably I found the best chance I tried to keep the",
+     null
+    ],
+    [
+     "rooks",
+     "roofs"
+    ],
+    [
+     "because",
+     null
+    ],
+    [
+     "with rooks",
+     "which works"
+    ],
+    [
+     "the pawns",
+     null
+    ]
+   ],
+   "742": [
+    [
+     "gasps d-dad bishop and two",
+     null
+    ],
+    [
+     "passing pawns",
+     "sinkholes"
+    ],
+    [
+     "so almost lost and after",
+     null
+    ],
+    [
+     "B4",
+     "me"
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "instance he could",
+     "from say you"
+    ],
+    [
+     "play",
+     null
+    ],
+    [
+     "A4",
+     "for"
+    ],
+    [
+     "you know and",
+     null
+    ]
+   ],
+   "746": [
+    [
+     "the time",
+     null
+    ],
+    [
+     "trouble is",
+     "troubles"
+    ],
+    [
+     "always chances here ability position here wait Queenie of to",
+     null
+    ]
+   ],
+   "747": [
+    [
+     "be shot the end windy root of seven and I made the best",
+     null
+    ],
+    [
+     "move",
+     "man"
+    ],
+    [
+     "here",
+     null
+    ],
+    [
+     "Queen E8",
+     "Queenie eight"
+    ]
+   ],
+   "756": [
+    [
+     "force Queen",
+     null
+    ],
+    [
+     "Takes D4",
+     "Daisy for"
+    ],
+    [
+     "we have to go",
+     null
+    ],
+    [
+     "queen E5",
+     "25"
+    ],
+    [
+     "because King h6 Bishop c4 completely",
+     null
+    ]
+   ],
+   "765": [
+    [
+     "move 55 rather than King",
+     null
+    ],
+    [
+     "C3 as",
+     "Cepheus"
+    ],
+    [
+     "he played in the game was the only chance I",
+     null
+    ]
+   ],
+   "771": [
+    [
+     "did not",
+     null
+    ],
+    [
+     "seize",
+     "see"
+    ],
+    [
+     "the",
+     null
+    ],
+    [
+     "opportunity",
+     "to natee"
+    ],
+    [
+     "Karpov continued for 30 moves in an equal position",
+     null
+    ]
+   ],
+   "778": [
+    [
+     "again",
+     null
+    ],
+    [
+     "E4",
+     "efore"
+    ],
+    [
+     "yet again",
+     null
+    ]
+   ],
+   "784": [
+    [
+     "wasting time",
+     null
+    ],
+    [
+     "This",
+     "his"
+    ],
+    [
+     "position I had a choice when I thought one is a very",
+     null
+    ],
+    [
+     "aggressive move G4",
+     "graceful Mooji for"
+    ],
+    [
+     "just to attack it's not very",
+     null
+    ]
+   ],
+   "785": [
+    [
+     "good",
+     null
+    ],
+    [
+     "I mean",
+     "timing"
+    ],
+    [
+     "for this game another one to play more positionally",
+     null
+    ],
+    [
+     "Black",
+     "White"
+    ],
+    [
+     "has some initiative Karpov is really giving it",
+     null
+    ]
+   ],
+   "787": [
+    [
+     "21",
+     null
+    ],
+    [
+     "Karpov",
+     "car for"
+    ],
+    [
+     "plays rook takes II won it's a problem that if I took",
+     null
+    ],
+    [
+     "with",
+     "was"
+    ],
+    [
+     "Queen here",
+     null
+    ]
+   ],
+   "807": [
+    [
+     "male ape Yun Hwa there may be still",
+     null
+    ],
+    [
+     "draw I could play knight D6",
+     "drew like to 2096"
+    ],
+    [
+     "but",
+     null
+    ]
+   ],
+   "809": [
+    [
+     "On",
+     "I'll"
+    ],
+    [
+     "move 24 Kasparov plays Bishop takes",
+     null
+    ],
+    [
+     "A2 Karpov now has",
+     "a to top of Nora's"
+    ],
+    [
+     "two possibilities",
+     null
+    ]
+   ],
+   "811": [
+    [
+     "the game",
+     null
+    ],
+    [
+     "If",
+     "shop anymore tompa music's"
+    ]
+   ],
+   "812": [
+    [
+     "he takes",
+     "biggest stock who necessaire let's go see the fool of a tree"
+    ],
+    [
+     "on I",
+     null
+    ],
+    [
+     "",
+     "do two"
+    ]
+   ],
+   "813": [
+    [
+     "",
+     "puzzle they"
+    ],
+    [
+     "take your mother for a bit and then give check and take the onion up you give me done an average Sufis are",
+     null
+    ]
+   ],
+   "838": [
+    [
+     "Kasparov",
+     "Casper"
+    ],
+    [
+     "just found the only way how to so how to save the game how to make a draw",
+     null
+    ],
+    [
+     "How to",
+     "that"
+    ],
+    [
+     "make a draw in this position so he",
+     null
+    ]
+   ],
+   "846": [
+    [
+     "son Kasparov now consolidates",
+     null
+    ],
+    [
+     "with",
+     "we've"
+    ]
+   ],
+   "847": [
+    [
+     "move",
+     "moved"
+    ],
+    [
+     "34 Bishop c4 now",
+     null
+    ],
+    [
+     "White is definitely",
+     "White's differently"
+    ],
+    [
+     "not worse no white",
+     null
+    ],
+    [
+     "stands well",
+     "stuns"
+    ]
+   ],
+   "852": [
+    [
+     "result of six is where she said Pentagon but you know in the time trouble mayor without those moves",
+     null
+    ],
+    [
+     "knight",
+     "not"
+    ],
+    [
+     "b7",
+     null
+    ],
+    [
+     "and knight D7 Il y",
+     ""
+    ],
+    [
+     "a",
+     null
+    ],
+    [
+     "deux coups",
+     "97 yeah"
+    ]
+   ],
+   "853": [
+    [
+     "qui semblent normaux",
+     "it's Amla normal"
+    ],
+    [
+     "Cavalier busy they both look Emily they set a little failed apparently beset put the cut",
+     null
+    ]
+   ],
+   "856": [
+    [
+     "- Ike Leggett a shock a dumb cop cavalier Bessette Daniel again a Britannia that's why in this position the only",
+     null
+    ],
+    [
+     "move is take",
+     "mistake"
+    ],
+    [
+     "here",
+     null
+    ],
+    [
+     "Le seul coup est de faire dame",
+     "let's circle with"
+    ]
+   ],
+   "860": [
+    [
+     "No moves for",
+     "so"
+    ],
+    [
+     "black if they cannot take because I take them home pupa and if Knight f6 and Cavaliers is fourth cut and the poem",
+     null
+    ]
+   ],
+   "861": [
+    [
+     "will be found Olympians Bay Adam fathom yes and this is this is very dangerous for",
+     null
+    ],
+    [
+     "for",
+     "the"
+    ],
+    [
+     "black and I had I had",
+     null
+    ]
+   ],
+   "862": [
+    [
+     "to try this chance",
+     null
+    ],
+    [
+     "probably C'est très dangereux pour les noirs J'aurais probablement dû essayer cela",
+     "for second also very poor and also recovered moderate say yes solo"
+    ],
+    [
+     "but you know I remember that",
+     null
+    ],
+    [
+     "draw",
+     "drew"
+    ],
+    [
+     "is enough and arrange Monsieur Pleyel a",
+     null
+    ]
+   ],
+   "866": [
+    [
+     "ecstatic commentary very",
+     null
+    ],
+    [
+     "Tough I",
+     "Kappa"
+    ],
+    [
+     "mean",
+     null
+    ]
+   ],
+   "868": [
+    [
+     "dissatisfaction for my new title but anyway I'm extremely happy because match was very difficult very very difficult",
+     null
+    ],
+    [
+     "Karpov",
+     "carpel"
+    ],
+    [
+     "was well prepared he",
+     null
+    ],
+    [
+     "played a",
+     "plated"
+    ]
+   ],
+   "874": [
+    [
+     "today",
+     null
+    ],
+    [
+     "Karpov",
+     "Popoff"
+    ],
+    [
+     "wins an effortless",
+     null
+    ],
+    [
+     "victory",
+     "picture"
+    ],
+    [
+     "let's ask him about it I should play",
+     null
+    ],
+    [
+     "complicated chess today",
+     "complicate Chester date"
+    ]
+   ],
+   "888": [
+    [
+     "connaît la suite normale",
+     "american Isabel yes sir Selwyn shop to visitors we need ello Cannella Street normal"
+    ],
+    [
+     "donc",
+     null
+    ],
+    [
+     "G3 Knight takes G3 Cavalier prend G3 Queen F2",
+     "je dois night take just me Cavalia conscious"
+    ]
+   ],
+   "890": [
+    [
+     "to the best move",
+     null
+    ],
+    [
+     "Et là roi E2 le meilleur coup Knight takes C4",
+     "I love what you do to me taxi for"
+    ],
+    [
+     "Cavalier",
+     null
+    ],
+    [
+     "prend C4",
+     "cosec alpha"
+    ],
+    [
+     "and then black has two bishops and two points for",
+     null
+    ]
+   ],
+   "893": [
+    [
+     "Karpov",
+     "twelve of"
+    ],
+    [
+     "plays g3 and",
+     null
+    ],
+    [
+     "Kasparov retreats his",
+     "casbah free treats is"
+    ],
+    [
+     "Queen to e7 is",
+     null
+    ],
+    [
+     "he",
+     "it"
+    ],
+    [
+     "really happy",
+     null
+    ]
+   ],
+   "896": [
+    [
+     "attack yes it's normally if karpova the equals call he would see him to attack or to improve",
+     null
+    ],
+    [
+     "",
+     "it"
+    ],
+    [
+     "but",
+     null
+    ],
+    [
+     "here",
+     ""
+    ],
+    [
+     "he had no choice I",
+     null
+    ]
+   ],
+   "898": [
+    [
+     "I think the result is a punishment",
+     null
+    ],
+    [
+     "for",
+     "about"
+    ],
+    [
+     "the AB psychological decision I",
+     null
+    ],
+    [
+     "believe",
+     "do if"
+    ],
+    [
+     "in the punishment you know",
+     null
+    ],
+    [
+     "in chess",
+     "anxious"
+    ],
+    [
+     "so thank you let's see by the way I have to admit",
+     null
+    ]
+   ],
+   "901": [
+    [
+     "especially",
+     null
+    ],
+    [
+     "in this day Karpov seems",
+     "mused a couple scenes"
+    ],
+    [
+     "20 years younger today he",
+     null
+    ],
+    [
+     "grabs",
+     "grubs"
+    ],
+    [
+     "the",
+     null
+    ]
+   ],
+   "906": [
+    [
+     "in the center",
+     null
+    ],
+    [
+     "Donc probablement",
+     "don't probably not"
+    ],
+    [
+     "Kasparov",
+     null
+    ],
+    [
+     "N'a pas voulu jouer ça Il a eu peur d'un échange donc fou contre cavalier et puis ensuite d'avoir un contrôle des cases au centre avec G3 G4",
+     "I will usually say I referred initial don't Kevin yay APR 3"
+    ]
+   ],
+   "909": [
+    [
+     "I moved 14",
+     null
+    ],
+    [
+     "Karpov plays knight",
+     "kappa plaese night"
+    ],
+    [
+     "f2 so this",
+     null
+    ]
+   ],
+   "910": [
+    [
+     "is this was not easy decision because Wi-Fi decision pasilla why today another possibility to play Bishop",
+     null
+    ],
+    [
+     "G5",
+     "e5"
+    ]
+   ],
+   "911": [
+    [
+     "immediately",
+     null
+    ],
+    [
+     "with",
+     ""
+    ],
+    [
+     "the idea to play g4 next the dependencies on Pasillas call a blueberry not a possibility to met the",
+     null
+    ]
+   ],
+   "913": [
+    [
+     "Bishop g5 black",
+     null
+    ],
+    [
+     "could",
+     "would"
+    ],
+    [
+     "play",
+     null
+    ],
+    [
+     "knight C5",
+     "95"
+    ],
+    [
+     "immediately maiya prelude or JSOC as Pamela Lenoir both Machiavelli on say",
+     null
+    ]
+   ],
+   "916": [
+    [
+     "after a forfeit exchanged on c5 and full control over diagonal and and squares in the center",
+     null
+    ],
+    [
+     "Donc je vais essayer d'expliquer ce que nous raconte",
+     "don't we see the explication"
+    ]
+   ],
+   "918": [
+    [
+     "Le challenger pouvait jouer G4 et",
+     "challenge a foolish way Jacob a"
+    ],
+    [
+     "on photo film Elphaba's come on",
+     null
+    ],
+    [
+     "prend le cavalier fou E3 prend C5 D6 prend C5",
+     "oh oh look a vernier food processor this is fancy"
+    ]
+   ],
+   "919": [
+    [
+     "et les Blancs ont un contrôle",
+     "sock a the blonde that control"
+    ],
+    [
+     "total",
+     null
+    ],
+    [
+     "de la diagonale blanche",
+     "diagonal block"
+    ],
+    [
+     "and also in Foursquare",
+     null
+    ]
+   ],
+   "930": [
+    [
+     "just",
+     null
+    ],
+    [
+     "white",
+     "right"
+    ],
+    [
+     "has fulfilled their ideas",
+     null
+    ],
+    [
+     "to",
+     ""
+    ],
+    [
+     "control right diagonal and",
+     null
+    ],
+    [
+     "E4 square Donc ce que vient de nous expliquer",
+     "if was Claire don't go beyond music speaker"
+    ],
+    [
+     "anatoly",
+     null
+    ]
+   ],
+   "932": [
+    [
+     "total",
+     null
+    ],
+    [
+     "de cette case et une attaque possible",
+     "the said cast even attack possibly"
+    ],
+    [
+     "ensuite",
+     null
+    ],
+    [
+     "avec les pions sur l'aile roi H4 H5 Et là",
+     "have a clippie"
+    ],
+    [
+     "on offer - cut ash sack allow of a cravat I said again",
+     null
+    ]
+   ],
+   "934": [
+    [
+     "f sack FCAT a",
+     null
+    ],
+    [
+     "un contrôle encore",
+     "set time of a coop Askia control of"
+    ],
+    [
+     "total",
+     null
+    ],
+    [
+     "de cette case qui va permettre à",
+     "the said cos give a telnet"
+    ],
+    [
+     "anatoly karpov data que lo ha",
+     null
+    ]
+   ],
+   "937": [
+    [
+     "know what had different ideas also",
+     null
+    ],
+    [
+     "Et maintenant les Blancs ont différentes idées différentes possibilités",
+     "a monologist different seed a different possibility"
+    ],
+    [
+     "but then I decided that the",
+     null
+    ]
+   ],
+   "939": [
+    [
+     "push blacks",
+     null
+    ],
+    [
+     "knight Donc j'avais plusieurs possibilités mais j'ai décidé de d'arrêter ce pion noir au centre et de commencer à",
+     "night don't joke with a passivity mache see day the diet a soup you know our salt II"
+    ]
+   ],
+   "940": [
+    [
+     "pousser mes pions blancs vers l'aile roi vers le roi donc de Garry",
+     "do come assay a per se me Pablo Vera Vera don't the Gary"
+    ],
+    [
+     "Kasparov which",
+     null
+    ]
+   ],
+   "945": [
+    [
+     "supposition Anatoly Karpov",
+     null
+    ],
+    [
+     "a joué fou G5 en E3",
+     "as way through JSOC oh wow"
+    ]
+   ],
+   "957": [
+    [
+     "Comme nous l'annonçait maintenant",
+     "Leno same at no"
+    ],
+    [
+     "Anatoly Karpov",
+     null
+    ],
+    [
+     "Karpov steps",
+     "come"
+    ],
+    [
+     "up",
+     null
+    ],
+    [
+     "",
+     "off steps of"
+    ],
+    [
+     "the attack with",
+     null
+    ]
+   ],
+   "958": [
+    [
+     "Knight G4",
+     "Nike for"
+    ],
+    [
+     "the world champions position",
+     null
+    ]
+   ],
+   "960": [
+    [
+     "The game Et maintenant cavalier F2 en G4 Et Anatoly Karpov nous annonce que c'est probablement le coup le plus fort de la partie",
+     "monocular Jeff Duhon she cut her Network apart with an Oscar say Palmolive who prefer of July party"
+    ],
+    [
+     "now now",
+     null
+    ],
+    [
+     "white white",
+     "what right"
+    ]
+   ],
+   "961": [
+    [
+     "has an idea just to push",
+     null
+    ],
+    [
+     "H",
+     "each"
+    ],
+    [
+     "pawn",
+     null
+    ],
+    [
+     "Maintenant les Blancs ont une idée c'est de pousser donc le pion",
+     "Manali blondie they say the don't clip you"
+    ],
+    [
+     "but before before to do this I just I",
+     null
+    ]
+   ],
+   "962": [
+    [
+     "just",
+     null
+    ],
+    [
+     "move knight",
+     "moved night"
+    ],
+    [
+     "to control FIF and",
+     null
+    ],
+    [
+     "",
+     "the"
+    ],
+    [
+     "black",
+     null
+    ],
+    [
+     "",
+     "bag oh no Meah vote if you say so Pyong dong Jamie Machiavelli"
+    ]
+   ],
+   "963": [
+    [
+     "",
+     "see poor control s at Gaza gala"
+    ],
+    [
+     "diagonal",
+     null
+    ],
+    [
+     "Mais avant de pousser ce pion donc j'ai mis mon cavalier ici pour contrôler cette case et la diagonale donc de ce fou qui peut devenir puissant",
+     "don't keep Olivia freas on"
+    ],
+    [
+     "and mostly",
+     null
+    ]
+   ],
+   "964": [
+    [
+     "just to",
+     null
+    ],
+    [
+     "to to",
+     ""
+    ],
+    [
+     "block",
+     null
+    ],
+    [
+     "black's queen",
+     "black screen"
+    ],
+    [
+     "on e7",
+     null
+    ],
+    [
+     "Et aussi pour empêcher la dame de bouger puisqu'elle",
+     "you see Papa Adam the bougie this canopy"
+    ]
+   ],
+   "965": [
+    [
+     "n'a plus de possibilité de venir sur cette case sinon cavalier prend la dame en E5",
+     "the possibility of us offset cars see no Cavalia whole Adam on a sack"
+    ],
+    [
+     "of course",
+     null
+    ]
+   ],
+   "966": [
+    [
+     "it's it's very bad now to give up",
+     null
+    ],
+    [
+     "bishop white",
+     "different right"
+    ],
+    [
+     "Bishop then",
+     null
+    ],
+    [
+     "Maintenant ce serait très mauvais pour les Noirs de donner le fou donc contre le cavalier parce que les Blancs peuvent prendre",
+     "manasa Skyrim of a pollen wow the dinero food on Kentucky Valley that's gonna blow up"
+    ]
+   ],
+   "976": [
+    [
+     "Karpov",
+     "Karp off"
+    ],
+    [
+     "is not intimidated he",
+     null
+    ],
+    [
+     "captures the pawn en passant",
+     "kept his upon on pass all"
+    ]
+   ],
+   "979": [
+    [
+     "Donc la seule chance de Garry Kasparov c'était de prendre le cavalier avec le fou",
+     "let sell shots the guy Kaspar off site a the condor Luke ever lay awake you foo"
+    ],
+    [
+     "just try to exploit this open B file SEO",
+     null
+    ]
+   ],
+   "980": [
+    [
+     "expert a said : be wet don't ok what do you play after",
+     null
+    ],
+    [
+     "Rook",
+     "I wrote XG for an auto feed on to Raja cap EB"
+    ],
+    [
+     "takes six be",
+     null
+    ]
+   ],
+   "981": [
+    [
+     "processes young Queen takes d6",
+     null
+    ],
+    [
+     "Dame prend D6",
+     "Duncan dices"
+    ],
+    [
+     "Queen b7",
+     null
+    ],
+    [
+     "Dame B7",
+     "damn beset"
+    ],
+    [
+     "and so in my",
+     null
+    ]
+   ],
+   "982": [
+    [
+     "calculations first I thought",
+     null
+    ],
+    [
+     "that",
+     "the"
+    ],
+    [
+     "Queen d7 was winning",
+     null
+    ],
+    [
+     "Dans mes calculs j'avais pensé d'abord que dame D7 gagnait",
+     "domme a calculation consider doctor damn they said Kenya"
+    ],
+    [
+     "probably Kasparov also saw this",
+     null
+    ],
+    [
+     "move and",
+     "movement"
+    ]
+   ],
+   "983": [
+    [
+     "he decided",
+     null
+    ],
+    [
+     "",
+     "to admit"
+    ],
+    [
+     "it",
+     null
+    ],
+    [
+     "was immediate",
+     ""
+    ],
+    [
+     "loss but not as powerful severe and I'm shows me that fixative cpld Polly but after Queen",
+     null
+    ],
+    [
+     "A6 Mais après dame A6",
+     "age 6 map Radames"
+    ],
+    [
+     "it's not so clear because",
+     null
+    ]
+   ],
+   "986": [
+    [
+     "close-up of the on black",
+     null
+    ],
+    [
+     "protects and protects",
+     "protect some protect"
+    ],
+    [
+     "Bishop on g7",
+     null
+    ],
+    [
+     "Les Noirs donc défendent leur fou indirectement en",
+     "Lin Wow don't deform the look who I do you like"
+    ],
+    [
+     "-",
+     null
+    ],
+    [
+     "bloquant",
+     "no"
+    ]
+   ],
+   "987": [
+    [
+     "la dame",
+     "habla call Adam"
+    ],
+    [
+     "and like Venus Aaron is not very nicely in a dumb man on it but I don't they said that's why I would",
+     null
+    ]
+   ],
+   "988": [
+    [
+     "play other way",
+     null
+    ],
+    [
+     "C'est pour ça que j'aurais joué d'une autre manière",
+     "suppose a Jewish wedding no c'mon yeah"
+    ],
+    [
+     "after",
+     null
+    ],
+    [
+     "queen B7 Après dame B7",
+     "commune via 7up Adam Bessette"
+    ],
+    [
+     "I would play Bishop",
+     null
+    ],
+    [
+     "D4",
+     "before"
+    ],
+    [
+     "immediately",
+     null
+    ]
+   ],
+   "993": [
+    [
+     "yeah madness your perceive Malcolm Nord is a",
+     null
+    ],
+    [
+     "un mat bien sûr possible mais là comme nous le disait",
+     ""
+    ],
+    [
+     "Anatoly Karpov Fuko waka epidemic shock initially done",
+     null
+    ]
+   ],
+   "994": [
+    [
+     "le bloc ganya but one very important thing that after rook",
+     null
+    ],
+    [
+     "",
+     "88 or f.2d it"
+    ]
+   ],
+   "995": [
+    [
+     "",
+     "ensures apoptotic"
+    ],
+    [
+     "a to add a",
+     null
+    ],
+    [
+     "D8 ou tour",
+     "v2 to"
+    ],
+    [
+     "F",
+     null
+    ],
+    [
+     "en D8 Queen B4",
+     "on the Vita seen before"
+    ],
+    [
+     "is very important",
+     null
+    ],
+    [
+     "move Dame B4 est un coup très important",
+     "more than B capita could try supporter"
+    ]
+   ],
+   "999": [
+    [
+     "Kasparov played",
+     null
+    ],
+    [
+     "Mais c'était",
+     "mesa de"
+    ],
+    [
+     "la",
+     null
+    ],
+    [
+     "seule manière donc pour.",
+     "salle manana dr."
+    ],
+    [
+     "Garry Kasparov",
+     null
+    ],
+    [
+     "de continuer à rester dans la partie",
+     "the continued arrested on a party"
+    ]
+   ],
+   "1002": [
+    [
+     "Karpov",
+     "karlof"
+    ],
+    [
+     "simply C takes d5 now where does the bishop go",
+     null
+    ]
+   ],
+   "1005": [
+    [
+     "Karpov not to be bluffed",
+     null
+    ],
+    [
+     "grabs",
+     "grubs"
+    ],
+    [
+     "the bishop on d5",
+     null
+    ]
+   ],
+   "1007": [
+    [
+     "the exchange of Queens",
+     null
+    ],
+    [
+     "Surely White's",
+     "Shirley Weis"
+    ],
+    [
+     "winning now",
+     null
+    ],
+    [
+     "This was last last",
+     "who they cut"
+    ]
+   ],
+   "1008": [
+    [
+     "trick of Kasparov Fou D4 c'était le dernier piège de Kasparov Rook takes C3 Tour prend C3 échec Then if bishop takes queen A3",
+     "settle down near pH because now it's history into a concept why Shaq is any disciplinary"
+    ],
+    [
+     "check and mate",
+     null
+    ],
+    [
+     "Si fou prend C3",
+     "Sifu"
+    ]
+   ],
+   "1011": [
+    [
+     "see if",
+     null
+    ],
+    [
+     "White plays king B1 king D2",
+     "right place can be run Kim D 2"
+    ],
+    [
+     "is still winning but if bein killed around and I know Bobby I don't dumbek at the shack Kim K",
+     null
+    ]
+   ],
+   "1017": [
+    [
+     "Caspar crops the C pawn with check Karpov puts the King safely on b1",
+     null
+    ],
+    [
+     "Kasparov's hoping",
+     "gas"
+    ]
+   ],
+   "1033": [
+    [
+     "choice but I think it was the best choice I mean it's I didn't want to / Philly 8 movie for you know",
+     null
+    ],
+    [
+     "E4 saved",
+     "II for save"
+    ],
+    [
+     "my title I mean it was a move to to to",
+     null
+    ]
+   ],
+   "1041": [
+    [
+     "it",
+     null
+    ],
+    [
+     "can bring him",
+     "came"
+    ],
+    [
+     "to",
+     null
+    ],
+    [
+     "No",
+     "know"
+    ],
+    [
+     "he thought immediately it's morphin how he might know that he was ready for a draw any moment of the",
+     null
+    ]
+   ],
+   "1045": [
+    [
+     "Kasparov Ponder's",
+     null
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "finally plays",
+     null
+    ],
+    [
+     "D3",
+     "TV"
+    ],
+    [
+     "and",
+     null
+    ]
+   ],
+   "1050": [
+    [
+     "and now I think",
+     null
+    ],
+    [
+     "Kasparov made mistake",
+     "as part of madness take"
+    ],
+    [
+     "he played",
+     null
+    ],
+    [
+     "E4",
+     "efore"
+    ],
+    [
+     "after which he should he",
+     null
+    ]
+   ],
+   "1056": [
+    [
+     "This this move Kasparov didn't see I believe",
+     "Marcus Peregrine Capt"
+    ],
+    [
+     "when he played",
+     null
+    ],
+    [
+     "E4",
+     "before"
+    ]
+   ],
+   "1058": [
+    [
+     "he played c4 takes b5 what does",
+     null
+    ],
+    [
+     "Karpov",
+     "Kapoor"
+    ],
+    [
+     "think about the move",
+     null
+    ]
+   ],
+   "1067": [
+    [
+     "I actually",
+     null
+    ],
+    [
+     "it's not",
+     "got"
+    ],
+    [
+     "a bad move then it's not",
+     null
+    ],
+    [
+     "a",
+     ""
+    ],
+    [
+     "good",
+     null
+    ],
+    [
+     "positional",
+     "polish no"
+    ],
+    [
+     "idea but actually I could take here with Zeus pawn and if he takes",
+     null
+    ]
+   ],
+   "1070": [
+    [
+     "in the center they can attack here and sometimes",
+     null
+    ],
+    [
+     "they",
+     "it"
+    ],
+    [
+     "can take Wendy five minutes so how did you feel inside of you at that moment of the game because you know",
+     null
+    ]
+   ],
+   "1081": [
+    [
+     "in the situation of the match before was the best probably probably c4 ISM is stronger but what I played",
+     null
+    ],
+    [
+     "Yes",
+     "yeah"
+    ],
+    [
+     "but but",
+     null
+    ]
+   ],
+   "1092": [
+    [
+     "probably Bishop",
+     null
+    ],
+    [
+     "A3",
+     "h3 a"
+    ],
+    [
+     "bishop",
+     null
+    ],
+    [
+     "A3 then rook takes B3",
+     "is read in the room take this ring"
+    ],
+    [
+     "but after Queen takes this",
+     null
+    ],
+    [
+     "rook is",
+     ""
+    ],
+    [
+     "hanging Quinta goes nothing",
+     null
+    ]
+   ],
+   "1100": [
+    [
+     "dangerous pawn he he could combinate you know this dangerous",
+     null
+    ],
+    [
+     "pawn in the",
+     "opponent"
+    ],
+    [
+     "endgame and attack now",
+     null
+    ],
+    [
+     "there's",
+     "there is"
+    ],
+    [
+     "no",
+     null
+    ],
+    [
+     "pawn",
+     "poem"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "he",
+     "you"
+    ]
+   ],
+   "1105": [
+    [
+     "he made here another mistake I think it says Bishop a4",
+     null
+    ],
+    [
+     "Queen E1",
+     "Queenie one"
+    ],
+    [
+     "probably",
+     null
+    ]
+   ],
+   "1107": [
+    [
+     "he made",
+     null
+    ],
+    [
+     "a",
+     "it"
+    ],
+    [
+     "move Queen a6c bishop c1 he is losing the material because if he takes here at Baruch see screen before",
+     null
+    ]
+   ],
+   "1115": [
+    [
+     "Kasparov plays his",
+     null
+    ],
+    [
+     "36th",
+     "36"
+    ],
+    [
+     "move and proposes a draw to",
+     null
+    ],
+    [
+     "Karpov",
+     "Cal Puft"
+    ],
+    [
+     "who is in no position to refuse so Kasparov wins",
+     null
+    ],
+    [
+     "the",
+     "a"
+    ],
+    [
+     "match 12 and half to",
+     null
+    ]
+   ],
+   "1133": [
+    [
+     "when you make the decision yes I",
+     null
+    ],
+    [
+     "I",
+     ""
+    ],
+    [
+     "can repeat it again",
+     null
+    ],
+    [
+     "I think",
+     "in"
+    ],
+    [
+     "Karpov maybe it's a problem that",
+     null
+    ],
+    [
+     "Karpov never",
+     "Carbonaro"
+    ],
+    [
+     "played match against real I mean the champion of his",
+     null
+    ]
+   ],
+   "1159": [
+    [
+     "at the chessboard Spassky is associated with Fischer",
+     null
+    ],
+    [
+     "and Fischer is associated with",
+     "a few further stated win"
+    ],
+    [
+     "Spassky because they played",
+     null
+    ],
+    [
+     "match",
+     "much"
+    ],
+    [
+     "for the",
+     null
+    ]
+   ],
+   "1164": [
+    [
+     "Garry Kasparov",
+     "Karrie gosh probe"
+    ],
+    [
+     "world champion 1990",
+     null
+    ],
+    [
+     "FIDE",
+     "feed a"
+    ],
+    [
+     "president florencio",
+     null
+    ],
+    [
+     "Campomanes has",
+     "come for my"
+    ]
+   ],
+   "1165": [
+    [
+     "",
+     "lasers"
+    ],
+    [
+     "just",
+     null
+    ],
+    [
+     "crowned Garry",
+     "go and carry"
+    ],
+    [
+     "Kasparov world champion for the fourth time in a",
+     null
+    ],
+    [
+     "row",
+     "role"
+    ],
+    [
+     "this",
+     null
+    ],
+    [
+     "Marathon match which",
+     "Marvin March we"
+    ],
+    [
+     "started in New York",
+     null
+    ]
+   ],
+   "1172": [
+    [
+     "and look at Kasparov after such a long",
+     null
+    ],
+    [
+     "match",
+     "march"
+    ],
+    [
+     "and he's still not too tired to take on",
+     null
+    ],
+    [
+     "Lyon's",
+     "Leon's"
+    ],
+    [
+     "mayor Michel",
+     null
+    ],
+    [
+     "Noir",
+     "moi"
+    ],
+    [
+     "and he",
+     null
+    ]
+   ],
+   "1185": [
+    [
+     "players",
+     null
+    ],
+    [
+     "watch each other",
+     "what teacher"
+    ],
+    [
+     "like hawks Masha",
+     null
+    ],
+    [
+     "Kasparov's",
+     "Castro's"
+    ],
+    [
+     "wife even looks nervous",
+     null
+    ]
+   ],
+   "1186": [
+    [
+     "anatoly karpov -",
+     null
+    ],
+    [
+     "too",
+     ""
+    ],
+    [
+     "seems tense as does guy's mother Clara",
+     null
+    ]
+   ],
+   "1187": [
+    [
+     "Kasparov stares at the board and now he drops his queen back to f1 what does",
+     null
+    ],
+    [
+     "Karpov",
+     "kalfa"
+    ],
+    [
+     "think about this",
+     null
+    ]
+   ],
+   "1202": [
+    [
+     "- to himself",
+     null
+    ],
+    [
+     "Karpov plays D4 And Kasparov has played",
+     "top lady for the Kasbah"
+    ]
+   ],
+   "1209": [
+    [
+     "sometimes miss a simple move which is like Bishop h6",
+     null
+    ],
+    [
+     "Definitely definitely On move",
+     "is lifted only"
+    ],
+    [
+     "14",
+     null
+    ],
+    [
+     "Kasparov swaps",
+     "cusps"
+    ]
+   ],
+   "1212": [
+    [
+     "Move",
+     "we've"
+    ],
+    [
+     "18 Bishop d3",
+     null
+    ],
+    [
+     "Is Kasparov",
+     "it's cusp of"
+    ],
+    [
+     "worried about this move",
+     null
+    ],
+    [
+     "He had many plans Okay Knight E7",
+     "mini plasma 97"
+    ],
+    [
+     "yes and in Kabul and mini",
+     null
+    ]
+   ],
+   "1227": [
+    [
+     "E7",
+     "eise evan"
+    ],
+    [
+     "e5 and then",
+     null
+    ],
+    [
+     "G1",
+     "do you want"
+    ],
+    [
+     "to f3",
+     null
+    ]
+   ],
+   "1229": [
+    [
+     "Now",
+     "no"
+    ],
+    [
+     "the move which gives the Scotch opening its character d2 to d4",
+     null
+    ]
+   ],
+   "1258": [
+    [
+     "again g6",
+     null
+    ],
+    [
+     "the",
+     "to"
+    ],
+    [
+     "fianchetto of the King's Bishop",
+     null
+    ]
+   ],
+   "1261": [
+    [
+     "Karpov",
+     null
+    ],
+    [
+     "Grabs",
+     "Grubbs"
+    ],
+    [
+     "the center with",
+     null
+    ],
+    [
+     "E4",
+     "E 4"
+    ],
+    [
+     "and now Kasparov plays d6 this opening is",
+     null
+    ]
+   ],
+   "1270": [
+    [
+     "I'll move ten casbah plays",
+     null
+    ],
+    [
+     "E6",
+     "see sakes"
+    ]
+   ],
+   "1273": [
+    [
+     "Karpov's inaccuracy",
+     "Karpov scene accuracy"
+    ],
+    [
+     "on move 11",
+     null
+    ],
+    [
+     "is",
+     "he's"
+    ],
+    [
+     "met by",
+     null
+    ],
+    [
+     "Kasparov's inaccuracy",
+     "Cass boxing accuracy"
+    ],
+    [
+     "on move 15",
+     null
+    ]
+   ],
+   "1275": [
+    [
+     "I stopped mentioned here but",
+     null
+    ],
+    [
+     "knight",
+     "now"
+    ],
+    [
+     "b6 is embed more often that lasting like lipstick c4 Quinn is free it's a big",
+     null
+    ]
+   ],
+   "1284": [
+    [
+     "played",
+     null
+    ],
+    [
+     "knight C3",
+     "not CC"
+    ],
+    [
+     "and I'm almost sure he didn't see he overlooked the sacrifice of exchange on c3 otherwise black has",
+     null
+    ]
+   ],
+   "1295": [
+    [
+     "structure the structure but I",
+     null
+    ],
+    [
+     "thought that",
+     "saw the"
+    ],
+    [
+     "King",
+     null
+    ],
+    [
+     "G2",
+     "G 2"
+    ],
+    [
+     "should be should be quite nice because in this situation I need",
+     null
+    ],
+    [
+     "King",
+     "Kim Kerr"
+    ],
+    [
+     "to",
+     null
+    ]
+   ],
+   "1306": [
+    [
+     "game 14 began on November",
+     null
+    ],
+    [
+     "the 26th",
+     "26"
+    ],
+    [
+     "in",
+     null
+    ],
+    [
+     "Lyon's",
+     "Leon's"
+    ],
+    [
+     "Palais",
+     null
+    ],
+    [
+     "de",
+     "des"
+    ],
+    [
+     "congrès Kasparov arrives at the board in a mood of concentration",
+     null
+    ]
+   ],
+   "1321": [
+    [
+     "won several games",
+     null
+    ],
+    [
+     "with",
+     "was"
+    ],
+    [
+     "this opening and normally they all played 92 he'll prepare this",
+     null
+    ],
+    [
+     "move B3",
+     "movie Suites"
+    ],
+    [
+     "it's an interesting line",
+     null
+    ],
+    [
+     "You",
+     ""
+    ],
+    [
+     "know",
+     null
+    ],
+    [
+     "white is",
+     "why this"
+    ]
+   ],
+   "1329": [
+    [
+     "is better White is",
+     "just"
+    ],
+    [
+     "maybe this one is not important Oh disappear at the Fluke business you know",
+     null
+    ],
+    [
+     "Karpov tried the",
+     "couple Friday"
+    ],
+    [
+     "only chance because if you",
+     null
+    ]
+   ],
+   "1330": [
+    [
+     "play normally you know I play the central strategy and so yeah and now I made a serious mistake the Queen",
+     null
+    ],
+    [
+     "D2",
+     "Dido"
+    ],
+    [
+     "this is a mistake I think this is a",
+     null
+    ]
+   ],
+   "1331": [
+    [
+     "serious mistake and it's",
+     null
+    ],
+    [
+     "it's",
+     ""
+    ],
+    [
+     "not a big secret you know it's it's a mistake because",
+     null
+    ],
+    [
+     "Look it's",
+     "Lukas"
+    ],
+    [
+     "I have advantage",
+     null
+    ],
+    [
+     "in",
+     "to"
+    ],
+    [
+     "the",
+     null
+    ]
+   ],
+   "1352": [
+    [
+     "heavy fight call of gold and diamond trophy was presented to him by Michel Noir",
+     null
+    ],
+    [
+     "the",
+     "and"
+    ],
+    [
+     "Mayor of Leo was born in Baku",
+     null
+    ]
+   ],
+   "1353": [
+    [
+     "in",
+     null
+    ],
+    [
+     "Azerbaijan",
+     "a sabayon"
+    ],
+    [
+     "on the 13th of April 1963",
+     null
+    ],
+    [
+     "Crowned",
+     "throned"
+    ],
+    [
+     "world champion in Moscow in 1985 he obtained",
+     null
+    ]
+   ],
+   "1362": [
+    [
+     "considerably the first time ever the champion Challenger will analyze on screen",
+     null
+    ],
+    [
+     "their",
+     "there"
+    ],
+    [
+     "fantastic",
+     null
+    ],
+    [
+     "fight",
+     ""
+    ],
+    [
+     "we'll begin sidrón the different",
+     null
+    ],
+    [
+     "openings",
+     "means"
+    ]
+   ],
+   "1363": [
+    [
+     "employed",
+     null
+    ],
+    [
+     "In Lyon",
+     "Emilio me"
+    ],
+    [
+     "then",
+     null
+    ],
+    [
+     "we will",
+     "we'll"
+    ],
+    [
+     "consider the critical moments from these games finally the two antagonists will discuss the lessons to be drawn from this",
+     null
+    ]
+   ],
+   "1371": [
+    [
+     "special Spanish every opening it's not easy for him to understand deeply the",
+     null
+    ],
+    [
+     "positions",
+     "position"
+    ],
+    [
+     "he",
+     null
+    ],
+    [
+     "much",
+     ""
+    ],
+    [
+     "better",
+     null
+    ],
+    [
+     "in",
+     ""
+    ],
+    [
+     "the Queen's Gambit",
+     null
+    ]
+   ],
+   "1376": [
+    [
+     "good chess and I think it was a very good chance with the poor and",
+     null
+    ],
+    [
+     "Karpov",
+     "Karp"
+    ],
+    [
+     "had",
+     null
+    ],
+    [
+     "permanent",
+     ""
+    ],
+    [
+     "difficulties in the match I think he",
+     null
+    ]
+   ],
+   "1381": [
+    [
+     "than his but in Sevilla you played as you said",
+     null
+    ],
+    [
+     "C4",
+     "see for"
+    ],
+    [
+     "sometimes",
+     null
+    ],
+    [
+     "E4 but C4",
+     "he for bad see"
+    ],
+    [
+     "but it",
+     null
+    ],
+    [
+     "seems also",
+     "is so"
+    ],
+    [
+     "that he had some problems on c4",
+     null
+    ]
+   ],
+   "1391": [
+    [
+     "Defense E7",
+     "Isom"
+    ],
+    [
+     "to e5 white plays Knight you want to f3 to attack the e5 pawn and black",
+     null
+    ]
+   ]
+  },
+  "fixes": 433,
+  "checked_seconds": 3050.3,
+  "usd": 0.4321,
+  "version": 3,
+  "flagged": [
+   [
+    "0:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:35",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "3:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "5:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "7:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "8:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:02",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "11:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:15",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "12:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "13:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:14",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "16:31",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "16:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:06",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "18:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "21:41",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "22:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:34",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "24:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "25:30",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "26:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "27:23",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "27:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:01",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "29:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "32:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:17",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "32:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "34:45",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "35:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "36:15",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "36:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "38:49",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "38:58",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "39:39",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "40:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "43:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:35",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:56",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "47:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:14",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "49:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "49:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "52:02",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "53:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "53:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:14",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "54:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "55:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:26",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "58:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:31",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "59:16",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "59:49",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:00:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:00:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:02:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:04:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:04:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:05:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:11:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:00",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:13:54",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:14:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:14:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:16:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:17:09",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:17:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:17:23",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:18:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:18:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:19:18",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:19:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:20:25",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:20:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:16",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:21:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:22:12",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:22:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:23:27",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:23:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:27:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:28:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:28:45",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:29:42",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:30:16",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:31:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:32:05",
+    [
+     "name not in the title/description",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:32:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:34:43",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:08",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:35:50",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:38:07",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:38:23",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:38:38",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:38:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:39:04",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:40:05",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:40:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:41:21",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:42:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:43:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:44:14",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:44:24",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:45:32",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:46:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:47:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:48:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:49:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:49:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:50:03",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:50:17",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:50:25",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:51:10",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:51:18",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:51:37",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:51:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:51:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:51:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:52:22",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:52:46",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:52:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:53:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:53:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:54:52",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:55:57",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:56:10",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:56:18",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:56:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:57:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:57:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:57:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:57:33",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:58:20",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:58:28",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:58:36",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "1:58:45",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:58:54",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "1:59:28",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:59:36",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "1:59:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:00:19",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:00:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:01:22",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:03:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:03:16",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:03:33",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:04:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:04:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:04:48",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:05:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:05:49",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:06:10",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:06:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:06:30",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:06:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:06:44",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:06:52",
+    [
+     "name not in the title/description",
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:07:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:07:31",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:07:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "2:07:44",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "2:08:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:08:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:08:34",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }

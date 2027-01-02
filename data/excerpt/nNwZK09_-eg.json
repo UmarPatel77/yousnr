@@ -1,0 +1,64 @@
+{
+ "made": "2027-01-02T00:55:48+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "opening has not been seen in a world championship match since 1886",
+   "t": 420.3,
+   "line": 51
+  },
+  {
+   "text": "he didn't want to be tortured the Karpov Ian way",
+   "t": 1056.6,
+   "line": 129
+  },
+  {
+   "text": "this is computer couldn't",
+   "t": 2651.5,
+   "line": 316
+  },
+  {
+   "text": "not the power of the machine",
+   "t": 2700.3,
+   "line": 322
+  },
+  {
+   "text": "crime against chess and as a punishment",
+   "t": 4428.2,
+   "line": 523
+  },
+  {
+   "text": "archaic rule in the chest",
+   "t": 4589.6,
+   "line": 547
+  },
+  {
+   "text": "in a world championship it is very unusual to have Queen sacrifices",
+   "t": 5592.3,
+   "line": 667
+  },
+  {
+   "text": "name this game the punishment",
+   "t": 5881.4,
+   "line": 701
+  },
+  {
+   "text": "so he admits his mistake and he comes back",
+   "t": 5979.5,
+   "line": 712
+  },
+  {
+   "text": "I didn't want to play chess anymore",
+   "t": 7321.3,
+   "line": 879
+  },
+  {
+   "text": "like afternoon end of marathon you should run through thousand meters extra",
+   "t": 8636.5,
+   "line": 1030
+  }
+ ],
+ "cost": 0.09308,
+ "dropped": 4
+}
