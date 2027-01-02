@@ -145,7 +145,7 @@ a{color:var(--accent)}
     back=+choice||j.now;from=j.now-back;u=back;
     (j.spans||[]).forEach(function(s){u-=Math.max(0,Math.min(s[1],j.now)-Math.max(s[0],from))});
     u=Math.max(0,u);
-    document.getElementById('uses').textContent=u<60?'You have all of that already.':'Uses '+hm(u)+' of your hours and takes about '+hm(60+u/20)+'.';
+    document.getElementById('uses').textContent=u<60?'You have all of that already.':'Uses '+hm(u)+' of your hours and takes about '+hm(60+u/16)+'.';
   }
   // Not for sale yet: the button asks who'd pay (`yousnr live` counts).
   function interest(){
