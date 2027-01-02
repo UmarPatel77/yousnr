@@ -1,0 +1,69 @@
+{
+ "made": "2027-01-02T00:57:37+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "his style is like that of a boa constrictor",
+   "t": 57.3,
+   "line": 8
+  },
+  {
+   "text": "white is serving like in tennis",
+   "t": 272.1,
+   "line": 34
+  },
+  {
+   "text": "tortured the Karpovian way",
+   "t": 1058.7,
+   "line": 126
+  },
+  {
+   "text": "I think Spassky called this Su side",
+   "t": 1811.9,
+   "line": 218
+  },
+  {
+   "text": "even deep Thought the strongest computer",
+   "t": 2668.0,
+   "line": 319
+  },
+  {
+   "text": "the D7 Pawn is like a monster in",
+   "t": 3368.3,
+   "line": 395
+  },
+  {
+   "text": "crime against chess and um as a punishment",
+   "t": 4428.4,
+   "line": 522
+  },
+  {
+   "text": "archaic rule in the chess",
+   "t": 4589.6,
+   "line": 546
+  },
+  {
+   "text": "in a world championship it is very unusual to have Queen sacrifices",
+   "t": 5591.5,
+   "line": 669
+  },
+  {
+   "text": "the punishment the punishment the punishment",
+   "t": 5882.6,
+   "line": 705
+  },
+  {
+   "text": "like after the end of marathon you should run 3,000 M",
+   "t": 8636.8,
+   "line": 996
+  },
+  {
+   "text": "I lost control over myself",
+   "t": 9100.3,
+   "line": 1052
+  }
+ ],
+ "cost": 0.07914,
+ "dropped": 3
+}
