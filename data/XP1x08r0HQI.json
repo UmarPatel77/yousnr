@@ -1401,5 +1401,1182 @@
   "language_code": "en"
  },
  "source": "youtube",
- "added": "2027-01-02T06:12:30+00:00"
+ "added": "2027-01-02T06:12:30+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2027-01-02T01:12:31",
+  "lines": {
+   "0": [
+    [
+     "Did I want to like have to do social media? I wanted to just become a programmer. I was in the library every day putting my time in. I'm a reasonably intelligent guy.",
+     null
+    ],
+    [
+     "I networked",
+     "Iworked"
+    ],
+    [
+     "appropriately",
+     null
+    ]
+   ],
+   "1": [
+    [
+     "and it did not",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "work. It did not",
+     null
+    ],
+    [
+     "fucking",
+     ""
+    ],
+    [
+     "work. That full stacked architect job from May 24th to May 25th is like complete",
+     null
+    ],
+    [
+     "bullshit",
+     "[ __ ]"
+    ],
+    [
+     "I never even did it.",
+     null
+    ]
+   ],
+   "3": [
+    [
+     "literally going to starve in",
+     null
+    ],
+    [
+     "fricking",
+     "freaking"
+    ],
+    [
+     "Mumbai. If they bring him to the US and they give him a life, he'll literally work 70 hours a week, tolerate all the",
+     null
+    ],
+    [
+     "bullshit",
+     "[ __ ]"
+    ],
+    [
+     "in the world. Being a better",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "motherfuckers",
+     "[ __ ]"
+    ],
+    [
+     "with like like competitive programming and like being better and doing project sure and",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "I never really liked sitting down and coding. It never was like fun",
+     null
+    ]
+   ],
+   "9": [
+    [
+     "to me and I would always get stressed out and just like get upset because like some",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "wouldn't be working with my like shell",
+     null
+    ],
+    [
+     "on",
+     "and"
+    ],
+    [
+     "my computer or some",
+     null
+    ]
+   ],
+   "10": [
+    [
+     "bullshit",
+     "[ __ ]"
+    ],
+    [
+     "You know what I mean? Um but my goal is to not I my goal is never to work as a software engineer again. The",
+     null
+    ]
+   ],
+   "12": [
+    [
+     "like",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "social max. I feel like I have a pretty fire resume in like projects, dude. Like I I want to show you this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "cuz people don't know projects like like my",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "like they don't no one knows about this about me.",
+     null
+    ]
+   ],
+   "16": [
+    [
+     "it's like therapy. It's like, \"Holy",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "I just did that, dude.\" And I I low-key like was such a like chud from all the years of just staying inside and",
+     null
+    ]
+   ],
+   "18": [
+    [
+     "Yeah, that was actually intentional because I didn't I graduated like in the winter, so I was I dude like there's so much",
+     null
+    ],
+    [
+     "LARP",
+     "LAR"
+    ],
+    [
+     "on this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "dude. So like",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "yeah I gradu I I was actually like still in school and I was applying like I I I wanted to see if I could maybe get some internships in like",
+     null
+    ],
+    [
+     "LARP",
+     "LAR"
+    ],
+    [
+     "school maybe take a class or something and like",
+     null
+    ],
+    [
+     "LARP",
+     "LAR"
+    ]
+   ],
+   "20": [
+    [
+     "like get another internship what degree is your resume",
+     null
+    ],
+    [
+     "LARPed.",
+     "larps."
+    ]
+   ],
+   "21": [
+    [
+     "So so that full stacked architect job from May 24th to May 25th is like complete",
+     null
+    ],
+    [
+     "bullshit",
+     "[ __ ]"
+    ],
+    [
+     "I never even did it but like I just had to put it on my",
+     null
+    ]
+   ],
+   "22": [
+    [
+     "resume. I would just like I literally just",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "created like like so okay it's there's some truth to it. So, I created like an LLC and it was like some",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "Yeah, I know. I know. Yeah, you're right, dude. That's true. Yeah. Like but",
+     null
+    ],
+    [
+     "like",
+     ""
+    ],
+    [
+     "it's just funny, dude. Like it's like slaves like like where did this term",
+     null
+    ],
+    [
+     "Foid",
+     "Floyd"
+    ],
+    [
+     "come",
+     null
+    ]
+   ],
+   "39": [
+    [
+     "from? It's such like it's such a it's like an such I'll explain it. Yeah. It's it's",
+     null
+    ],
+    [
+     "feminoid.",
+     "feoid."
+    ]
+   ],
+   "40": [
+    [
+     "So it comes from the word",
+     null
+    ],
+    [
+     "feminoid.",
+     "feid."
+    ],
+    [
+     "like a so a",
+     null
+    ],
+    [
+     "feminoid",
+     "fee"
+    ],
+    [
+     "is like existed in 4chan and basically what it was was it was like",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "R9K server like the one like Elliot",
+     null
+    ],
+    [
+     "Rodger",
+     "Roger"
+    ],
+    [
+     "was on and basically",
+     null
+    ],
+    [
+     "feminoid",
+     "feoid"
+    ],
+    [
+     "is like a",
+     null
+    ]
+   ],
+   "45": [
+    [
+     "exist? Exterminate",
+     null
+    ],
+    [
+     "it",
+     ""
+    ],
+    [
+     "now. You know how like girls get like visceral disgust when they see a chud.",
+     null
+    ]
+   ],
+   "56": [
+    [
+     "2020. So it's like women are going after the same guys. They're willing to share Chad's and like and like even",
+     null
+    ],
+    [
+     "if",
+     ""
+    ],
+    [
+     "you could",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "be the best dude in the world. You could treat her amazing. The",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "like women are into in terms of like sexual preferences like you know these like",
+     null
+    ]
+   ],
+   "58": [
+    [
+     "bookt talk girls like if you you as a man you can't even tell a girl you do",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "computer science and she finds you unattractive. She she'll go sleep",
+     null
+    ]
+   ],
+   "63": [
+    [
+     "who does coding. It's It's genuinely not attractive. like that",
+     null
+    ],
+    [
+     "shit",
+     "that [ __ ]"
+    ],
+    [
+     "Like literally like the female like I really do believe like",
+     null
+    ],
+    [
+     "I've",
+     "I"
+    ],
+    [
+     "as I've been talking",
+     null
+    ]
+   ],
+   "66": [
+    [
+     "like falls out of love with a guy, she'll",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "come up with some cope excuse like he was abusive and",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "and",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "all that",
+     null
+    ],
+    [
+     "bullshit",
+     "[ __ ]"
+    ],
+    [
+     "just to like",
+     null
+    ]
+   ],
+   "67": [
+    [
+     "like",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "someone else and mentally like",
+     null
+    ]
+   ],
+   "72": [
+    [
+     "an ugly dude that's",
+     null
+    ],
+    [
+     "unkempt",
+     "unckempt"
+    ],
+    [
+     "and like doesn't take care of himself and smelly and fat and expect your personality to carry you through.",
+     null
+    ]
+   ],
+   "76": [
+    [
+     "extremely attractive as well. Yeah, maybe you don't spend your first date explaining to her what like the",
+     null
+    ],
+    [
+     "Riemann",
+     "reman"
+    ],
+    [
+     "hypothesis is.",
+     null
+    ]
+   ],
+   "78": [
+    [
+     "But like you're not going to come up like, \"Hey, I'm a computer scientist.",
+     null
+    ],
+    [
+     "Hey",
+     ""
+    ],
+    [
+     "I'm Melvin.\" You know?",
+     null
+    ]
+   ],
+   "80": [
+    [
+     "that way. Like an average ass",
+     null
+    ],
+    [
+     "bitch",
+     "[ __ ]"
+    ],
+    [
+     "sorry.",
+     null
+    ]
+   ],
+   "107": [
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "your life up, way more. And it's way more likely than if a man were to do that to the girl, right?",
+     null
+    ]
+   ],
+   "131": [
+    [
+     "it hard and do join groups and do all this",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "it's like how many men can seriously build an empire? Like how many men can really make a get into quant?",
+     null
+    ]
+   ],
+   "154": [
+    [
+     "I think a lot of guys see these like very beautiful girls on Instagram and",
+     null
+    ],
+    [
+     "TikTok",
+     "Tik Tok"
+    ],
+    [
+     "and they're exposed to them all the time. They think like, \"Oh, I deserve a girl like that.\" Or they",
+     null
+    ]
+   ],
+   "163": [
+    [
+     "like",
+     null
+    ],
+    [
+     "Retta",
+     "rea"
+    ],
+    [
+     "like you know what I mean? Like we're taking you're taking like Chinese peptides and",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "You know what I'm saying? Like we all are. That's like",
+     null
+    ],
+    [
+     "I'm not",
+     ""
+    ],
+    [
+     "more men in terms of effort. I feel like",
+     null
+    ]
+   ],
+   "165": [
+    [
+     "became like millions of dollars from like World War II and",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "And like, you know, they had this golden era. They would work their convenience store job",
+     null
+    ]
+   ],
+   "169": [
+    [
+     "literally I made more like dude, the projects that I made, like if this was like 2004, bro, and it was like, you know,",
+     null
+    ],
+    [
+     "motherfuckers",
+     "mother [ __ ]"
+    ],
+    [
+     "are hiring.",
+     null
+    ]
+   ],
+   "173": [
+    [
+     "day putting my time in. I'm a reasonably intelligent guy.",
+     null
+    ],
+    [
+     "I networked",
+     "Iworked"
+    ],
+    [
+     "appropriately and it did not",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "work. It did not",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "work. That should have worked 20",
+     null
+    ]
+   ],
+   "179": [
+    [
+     "people somewhere around the world are taking your job with",
+     null
+    ],
+    [
+     "Rakesh,",
+     "Reese,"
+    ],
+    [
+     "right? Yes, valid point. Be better than",
+     null
+    ],
+    [
+     "Rakesh.",
+     "Resh."
+    ],
+    [
+     "That's what it looks like at a bird's eye view. an intuitive",
+     null
+    ]
+   ],
+   "184": [
+    [
+     "better programmer than Rakesh, the companies know that Rakesh is",
+     null
+    ],
+    [
+     "gonna fucking",
+     "going to [ __ ]"
+    ],
+    [
+     "do whatever it",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "takes because his family's literally",
+     null
+    ],
+    [
+     "gonna",
+     "going to"
+    ]
+   ],
+   "185": [
+    [
+     "starve in freaking Mumbai. you know, if they bring him to the US and they give him a life, he'll literally work 70 hours a week, tolerate all the",
+     null
+    ],
+    [
+     "bullshit",
+     "[ __ ]"
+    ]
+   ],
+   "188": [
+    [
+     "understanding. And not many people and that's why I say there's an IQ eugenics p endemic or whatever pandemic whatever the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "because the if your IQ is like",
+     null
+    ]
+   ],
+   "189": [
+    [
+     "not at a certain threshold not everybody can just become so",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "cracked you know like not everybody AI",
+     null
+    ]
+   ],
+   "191": [
+    [
+     "brought to us in terms of technology and then complain when now it's a little more diffic when it's more difficult,",
+     null
+    ],
+    [
+     "to",
+     ""
+    ],
+    [
+     "you know, to to compete to find a job.",
+     null
+    ]
+   ],
+   "196": [
+    [
+     "to an American system, you know, has to pay like for the",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ]"
+    ],
+    [
+     "have to deal with other people working in my country like",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "know, and I have to like like pay for that",
+     null
+    ],
+    [
+     "shit You know what I'm saying I'll agree with you on",
+     "[ __ ]"
+    ],
+    [
+     "I'll agree with you on on on this and then we'll switch topics. I think that",
+     null
+    ]
+   ],
+   "205": [
+    [
+     "Same with coffee beans, but like you know like the coffee trade, the",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "diamond trade, right? like someone is inherently going to get exploited and",
+     null
+    ]
+   ],
+   "212": [
+    [
+     "you can sell phones, whatever the",
+     null
+    ],
+    [
+     "fuck",
+     "[ __ ]"
+    ],
+    [
+     "But like a thousand houses and then scalp them like the remember like the GPU crisis, like that was",
+     null
+    ],
+    [
+     "fucked",
+     "[ __ ]"
+    ],
+    [
+     "up.",
+     null
+    ]
+   ],
+   "214": [
+    [
+     "people just wanted to make a",
+     null
+    ],
+    [
+     "fucking",
+     "[ __ ]"
+    ],
+    [
+     "scrape like off the top and it's like yeah free market people should do whatever they want but it it is a literal detriment to humanity some",
+     null
+    ]
+   ],
+   "216": [
+    [
+     "companies allowed to own whole freaking zip codes and basically scalp that",
+     null
+    ],
+    [
+     "shit",
+     "[ __ ] but"
+    ],
+    [
+     "the thing is the thing is when",
+     null
+    ]
+   ]
+  },
+  "fixes": 71,
+  "checked_seconds": 488.7,
+  "usd": 0.0692,
+  "version": 3,
+  "flagged": [
+   [
+    "0:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:09",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "0:25",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "0:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:58",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:06",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:14",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:29",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "1:54",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "2:10",
+    [
+     "bleeped by YouTube",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:18",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "2:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:29",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "2:37",
+    [
+     "bleeped by YouTube",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "4:38",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "4:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:59",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:08",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "5:15",
+    [
+     "unusual acronym"
+    ]
+   ],
+   [
+    "5:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:42",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "6:50",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "6:58",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "7:34",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "7:57",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:06",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "8:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:27",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:10",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "9:23",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "12:59",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "16:02",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "19:03",
+    [
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "19:11",
+    [
+     "rare word",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "20:13",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "20:29",
+    [
+     "bleeped by YouTube",
+     "unusual acronym"
+    ]
+   ],
+   [
+    "20:55",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "21:28",
+    [
+     "bleeped by YouTube",
+     "rare word"
+    ]
+   ],
+   [
+    "21:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:11",
+    [
+     "name not in the title/description",
+     "rare word"
+    ]
+   ],
+   [
+    "22:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:46",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "22:52",
+    [
+     "bleeped by YouTube",
+     "name not in the title/description"
+    ]
+   ],
+   [
+    "23:16",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "23:26",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "23:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:12",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "24:29",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "25:25",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "26:19",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "26:35",
+    [
+     "bleeped by YouTube"
+    ]
+   ],
+   [
+    "26:50",
+    [
+     "bleeped by YouTube"
+    ]
+   ]
+  ]
+ }
 }
