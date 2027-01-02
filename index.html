@@ -25,7 +25,7 @@ function css(d,sel){var c=d.defaultView.getComputedStyle(d.querySelector(sel));r
     if(w===380&&o.streams)t+='  phone line height '+o.streams.h+'\n';
     out.textContent=t}
   if(q.get('sweep')){                                    // every width, against the page as it was
-    var n=document.createElement('iframe'),b=document.createElement('iframe');n.height=b.height=400;n.width=b.width=1300;
+    var n=document.createElement('iframe'),b=document.createElement('iframe');n.height=b.height=1200;n.width=b.width=1300;
     await Promise.all([[n,''],[b,'old-']].map(function(x){return new Promise(function(r){x[0].onload=r;x[0].src=x[1]+page+'-light.html?tiles='+tiles;F.appendChild(x[0])})}));
     await n.contentDocument.fonts.ready;await b.contentDocument.fonts.ready;await new Promise(function(r){setTimeout(r,600)});
     var bad=[],runs=[],last='';
@@ -34,6 +34,13 @@ function css(d,sel){var c=d.defaultView.getComputedStyle(d.querySelector(sel));r
       if(flags)bad.push(w+flags);
       if(a.place!==last){runs.push(w+': '+a.place);last=a.place}}
     t+='sweep 320-1300 '+page+' tiles='+tiles+'\n  placement: '+runs.join(', ')+'\n  problems: '+(bad.join('\n   ')||'none')+'\n';n.remove();b.remove()}
+  if(q.get('open')){                                     // the details, opened, and how they close on scrolling
+    i=document.createElement('iframe');i.width=800;i.height=420;i.src=page+'-light.html?tiles='+tiles;await new Promise(function(r){i.onload=r;F.appendChild(i)});await i.contentDocument.fonts.ready;
+    var wait=function(ms){return new Promise(function(r){setTimeout(r,ms)})};await wait(500);
+    var D=i.contentDocument,W=i.contentWindow,info=D.getElementById('meterinfo');D.querySelector('#mitog button').click();await wait(300);
+    o=measure(i);t+='details open at 800: '+(!info.hidden)+' '+o.place+' sideways '+o.sideways+' tiles '+o.tiles+'\n';
+    W.scrollTo(0,R(D.querySelector('.meterrow')).b+20+W.scrollY);await wait(400);t+='  tiles scrolled away, details in view: '+(info.hidden?'closed':'open')+' (details bottom at '+R(info).b+')\n';
+    W.scrollTo(0,R(D.querySelector('.meterbox')).b+30+W.scrollY);await wait(400);t+='  details scrolled away: '+(info.hidden?'closed':'open')+' at '+Math.round(W.scrollY)+'\n';W.scrollTo(0,0);if(info.hidden){D.querySelector('#mitog button').click()}}
   out.textContent=t+'DONE';
 })();
 </script>
