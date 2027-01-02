@@ -1,0 +1,39 @@
+<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>preview</title>
+<style>body{margin:10px;background:#888;font:13px/17px monospace;color:#000}#f{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}
+iframe{border:0;display:block;background:#fff}figure{margin:0}figcaption{background:#ddd;padding:1px 4px}pre{background:#fff;padding:8px;white-space:pre-wrap}</style>
+<div id="f"></div><pre id="out">measuring…</pre>
+<script>
+var q=new URLSearchParams(location.search),page=q.get('page')||'home',tiles=q.get('tiles')||'4',H=+(q.get('h')||330),themes=(q.get('themes')||'light,dark').split(','),
+  widths=(q.get('widths')||'380,800,1280').split(',').map(Number),out=document.getElementById('out'),F=document.getElementById('f');
+function frame(src,w,h){return new Promise(function(r){var i=document.createElement('iframe');i.width=w;i.height=h;i.src=src;i.onload=function(){var d=i.contentDocument;(d.fonts?d.fonts.ready:Promise.resolve()).then(function(){setTimeout(function(){r(i)},500)})};i._go=1;return (i._p=r,hold(i))})}
+function hold(i){(i._parent||F).appendChild(i)}
+function R(e){var b=e.getBoundingClientRect();return{l:+b.left.toFixed(1),r:+b.right.toFixed(1),t:+b.top.toFixed(1),b:+b.bottom.toFixed(1),w:+b.width.toFixed(1),h:+b.height.toFixed(1)}}
+function measure(i){var d=i.contentDocument,e=d.documentElement,m=d.getElementById('meters'),s=d.querySelector('.streams'),o={w:i.contentWindow.innerWidth,sideways:e.scrollWidth-e.clientWidth};
+  if(m&&!m.hidden){o.meters=R(m);o.tiles=[].map.call(m.querySelectorAll('.meter'),function(x){var b=R(x);return b.w+'x'+b.h}).join(' ')}
+  if(s){o.streams=R(s);o.place=!o.meters?'alone':o.streams.l>=o.meters.r&&o.streams.t<o.meters.b?'beside':o.streams.t>=o.meters.b?'under':'OVERLAP';o.right=R(d.querySelector('.wrap')).r-16}
+  return o}
+function css(d,sel){var c=d.defaultView.getComputedStyle(d.querySelector(sel));return[c.fontFamily.split(',')[0],c.fontSize,c.lineHeight,c.fontWeight,c.color].join(' ')}
+(async function(){
+  var t='',i,th,w,o,p;
+  for(th of themes)for(w of widths){
+    var fig=document.createElement('figure'),cap=document.createElement('figcaption');cap.textContent=page+' '+w+' '+th;fig.appendChild(cap);F.appendChild(fig);
+    i=document.createElement('iframe');i.width=w;i.height=H;i.src=page+'-'+th+'.html?tiles='+tiles;
+    await new Promise(function(r){i.onload=r;fig.appendChild(i)});await i.contentDocument.fonts.ready;await new Promise(function(r){setTimeout(r,400)});
+    o=measure(i);t+=th+' '+JSON.stringify(o)+'\n';
+    if(w===widths[widths.length-1]&&o.streams&&o.meters){var d=i.contentDocument;
+      t+='  label  '+css(d,'.meter .name')+' | '+css(d,'.streams .name')+'\n  value  '+css(d,'.meter b')+' | '+css(d,'.streams b')+'\n  small  '+css(d,'.meter .sub')+' | '+css(d,'.streams .sub')+'\n  link   '+css(d,'.support a')+' | '+css(d,'.streams a')+'\n'}
+    if(w===380&&o.streams)t+='  phone line height '+o.streams.h+'\n';
+    out.textContent=t}
+  if(q.get('sweep')){                                    // every width, against the page as it was
+    var n=document.createElement('iframe'),b=document.createElement('iframe');n.height=b.height=400;n.width=b.width=1300;
+    await Promise.all([[n,''],[b,'old-']].map(function(x){return new Promise(function(r){x[0].onload=r;x[0].src=x[1]+page+'-light.html?tiles='+tiles;F.appendChild(x[0])})}));
+    await n.contentDocument.fonts.ready;await b.contentDocument.fonts.ready;await new Promise(function(r){setTimeout(r,600)});
+    var bad=[],runs=[],last='';
+    for(w=320;w<=1300;w+=4){n.width=b.width=w;var a=measure(n),c=measure(b),sq=a.tiles!==c.tiles&&w>520||w<=520&&a.tiles!==c.tiles;
+      var flags=(a.sideways>0?' SIDEWAYS'+a.sideways:'')+(c.sideways>0?' (old sideways '+c.sideways+')':'')+(sq?' TILES '+a.tiles+' was '+c.tiles:'')+(a.streams.r>a.right+.5?' PAST-EDGE':'')+(a.place==='OVERLAP'?' OVERLAP':'');
+      if(flags)bad.push(w+flags);
+      if(a.place!==last){runs.push(w+': '+a.place);last=a.place}}
+    t+='sweep 320-1300 '+page+' tiles='+tiles+'\n  placement: '+runs.join(', ')+'\n  problems: '+(bad.join('\n   ')||'none')+'\n';n.remove();b.remove()}
+  out.textContent=t+'DONE';
+})();
+</script>

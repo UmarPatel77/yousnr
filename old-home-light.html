@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<script>(function(){var M={"4": [{"name": "Word checks", "text": "$8.14/$10", "sub": "\u2248 16 h of audio \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "Pangram", "text": "$5.00/$5", "sub": "25 checks \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "ElevenLabs", "text": "3.1 h left", "sub": "7.7k credits \u00b7 renews Jan 11", "note": "", "low": false}, {"name": "AssemblyAI", "text": "131 h left", "sub": "$34.00 \u00b7 prepaid", "note": "", "low": false}], "3": [{"name": "Word checks", "text": "$8.14/$10", "sub": "\u2248 16 h of audio \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "Pangram", "text": "$5.00/$5", "sub": "25 checks \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "ElevenLabs", "text": "3.1 h left", "sub": "7.7k credits \u00b7 renews Jan 11", "note": "", "low": false}], "2": [{"name": "Word checks", "text": "$8.14/$10", "sub": "\u2248 16 h of audio \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "Pangram", "text": "$5.00/$5", "sub": "25 checks \u00b7 resets Feb 1", "note": "", "low": false}], "0": []},D=[{"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}, {"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}, {"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}, {"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}],q=new URLSearchParams(location.search).get('tiles')||'4';window.fetch=function(u){return /api\/meters/.test(u)?Promise.resolve({ok:true,json:function(){return Promise.resolve({tiles:M[q],details:D,footnote:'Live from the server.'})}}):Promise.reject(new Error('preview'))};navigator.sendBeacon=function(){return true};})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YouSNR — all signal, no noise</title>
+<meta name="description" content="YouSNR: the signal from the tube. Read any YouTube video as a transcript, with timestamps and chapters.">
+<link rel="canonical" href="https://yousnr.com/">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#0f0f0f;--mute:#606060;--chip:#f2f2f2;--line:#e5e5e5;--accent:#065fd4}
+@media not all{:root{--bg:#0f0f0f;--fg:#f1f1f1;--mute:#aaa;--chip:#272727;--line:#3f3f3f;--accent:#3ea6ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/20px Roboto,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:34px;margin:0 0 6px;letter-spacing:-.5px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
+p{color:var(--mute);margin:0 0 20px}
+form{display:flex;gap:8px;margin-bottom:28px}
+input{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:20px;padding:10px 16px;font:15px Roboto,Arial,sans-serif;outline:none;min-width:0}
+input:focus{border-color:var(--accent)}
+button{border:0;background:var(--fg);color:var(--bg);border-radius:20px;padding:0 18px;font:500 14px Roboto,Arial,sans-serif;cursor:pointer}
+code{background:var(--chip);padding:1px 6px;border-radius:4px}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;margin:0 0 6px}
+.head h1{margin:0}
+.brandrow{display:flex;align-items:baseline;gap:16px}
+.navlink{font-size:15px;font-weight:500;color:var(--mute);text-decoration:none}.navlink:hover{color:var(--fg)}
+.meterbox{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0}
+.meters{display:grid;grid-template-columns:auto auto;gap:5px 18px;font-size:11px;line-height:15px;color:var(--mute)}
+.meters.three{grid-template-columns:auto auto auto}.meters[hidden]{display:none}
+.meters .meter{display:block;white-space:nowrap;background:none;color:inherit;border:0;border-radius:4px;padding:0;margin:0;font:inherit;text-align:left;cursor:pointer}
+.meters .meter b{color:var(--fg);font-weight:600}.meters .meter.low b{color:#e5484d}
+.meters .meter .sub{display:block;white-space:normal;font-size:10.5px;line-height:14px}
+.meters .meter:hover .name,.meters .meter:focus-visible .name{text-decoration:underline dotted;text-underline-offset:2px}
+.meters .meter:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.support{font-size:11px;line-height:15px;color:var(--mute)}.support a{color:var(--accent);text-decoration:none}
+.support a:hover{text-decoration:underline}.support.low .lead{color:#e5484d}
+.support .mitog{background:none;border:0;border-radius:0;padding:0;margin:0;font:inherit;color:var(--accent);cursor:pointer}
+.support .mitog:hover{text-decoration:underline}
+.meterinfo{max-width:540px;margin:4px 0 2px;padding:2px 0 2px 10px;border-left:2px solid var(--line);font-size:11.5px;line-height:16px;color:var(--mute)}
+.meterinfo[hidden]{display:none}
+.meterinfo h4{margin:7px 0 1px;font:600 11.5px/16px Roboto,Arial,sans-serif;color:var(--fg)}
+.meterinfo h4:first-child{margin-top:0}.meterinfo h4 a{font-weight:400;color:var(--accent);margin-left:6px}
+.meterinfo .mi-note{margin-top:7px;font-size:10.5px}
+@media (max-width:520px){.meterbox{width:100%}.meters,.meters.three{width:100%;grid-template-columns:1fr 1fr}.meterinfo{max-width:none}}
+@media (max-width:520px){.head{margin-bottom:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="brandrow"><h1><span class="you">You</span><span class="snr">SNR</span></h1><a class="navlink" href="/recent/">Recent</a></div>
+    <div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate"><a href="https://buymeacoffee.com/umarhq" target="_blank" rel="noopener">Buy Me a Coffee</a> · <a href="https://github.com/sponsors/UmarPatel77" target="_blank" rel="noopener">GitHub Sponsors</a></span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div>
+  </div>
+  <p><strong>All signal, no noise.</strong> Swap <code>tube</code> for <code>snr</code> in any YouTube link to read the video instead of watching it.</p>
+  <form id="f"><input id="u" placeholder="Paste a YouTube link or video ID" autocomplete="off"><button>Open</button></form>
+</div>
+<script>
+document.getElementById('f').onsubmit=function(e){e.preventDefault();
+  var s=document.getElementById('u').value.trim(),m=s.match(/(?:v=|\/)([A-Za-z0-9_-]{11})(?![A-Za-z0-9_-])/)||s.match(/^([A-Za-z0-9_-]{11})$/);
+  if(m)location.href='/'+m[1]+'/';};
+// What's left for each paid service, live from the server (all hidden if it's offline). Each tile: what's left
+// in dollars, then in the service's own unit and when it refills. A tile, or "What these mean", opens the details:
+// how each service charges, this month's use, and how YouSNR's caps and the accounts refill. They sit in the
+// page header, so they scroll away with it, and close once they're out of sight. Refreshed every minute.
+(function(){
+  var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
+  var m=document.getElementById('meters'),info=document.getElementById('meterinfo'),tog=document.getElementById('mitog');
+  if(!m||!info)return;
+  var btn=tog&&tog.querySelector('button'),box=m.parentNode;
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function setOpen(on){
+    info.hidden=!on;
+    if(btn){btn.setAttribute('aria-expanded',on);btn.textContent=on?'Hide details ▴':'What these mean ▾'}
+    m.querySelectorAll('.meter').forEach(function(b){b.setAttribute('aria-expanded',on)});
+  }
+  function draw(j){
+    var open=!info.hidden;
+    m.innerHTML=j.tiles.map(function(t){
+      return '<button type="button" class="meter'+(t.low?' low':'')+'" title="'+esc(t.note||'')+'" aria-controls="meterinfo" aria-expanded="'+open+'">'+
+        '<span class="name">'+esc(t.name)+'</span> <b>'+esc(t.text)+'</b>'+(t.sub?'<span class="sub">'+esc(t.sub)+'</span>':'')+'</button>';
+    }).join('');
+    m.hidden=false;m.classList.toggle('three',j.tiles.length===3);   // three tiles: one row, not 2+1
+    var d=j.details||[];
+    info.innerHTML=d.map(function(s){
+      return '<h4>'+esc(s.name)+(s.link?'<a href="'+esc(s.link)+'" target="_blank" rel="noopener">price list ↗</a>':'')+'</h4>'+
+        s.lines.map(function(l){return '<div>'+esc(l)+'</div>'}).join('');
+    }).join('')+(j.footnote?'<div class="mi-note">'+esc(j.footnote)+'</div>':'');
+    if(tog)tog.hidden=!d.length;
+    var low=j.tiles.some(function(t){return t.low}),s=document.getElementById('support');
+    if(s){s.classList.toggle('low',low);s.querySelector('.lead').textContent=low?'♥ Running low. Help keep these topped up:':'♥ Keep these topped up:'}
+  }
+  function load(){
+    fetch(api+'/api/meters').then(function(r){return r.ok?r.json():null})
+      .then(function(j){if(j&&j.tiles&&j.tiles.length)draw(j)}).catch(function(){});
+  }
+  m.addEventListener('click',function(e){if(e.target.closest('.meter'))setOpen(info.hidden)});
+  if(btn)btn.addEventListener('click',function(){setOpen(info.hidden)});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){   // scrolled out of sight: close
+    if(!es[0].isIntersecting&&!info.hidden)setOpen(false);
+  }).observe(box);
+  load();
+  setInterval(function(){if(document.visibilityState==='visible')load()},60000);
+})();
+</script>
+</body>
+</html>

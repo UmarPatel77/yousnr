@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<script>(function(){var M={"4": [{"name": "Word checks", "text": "$8.14/$10", "sub": "\u2248 16 h of audio \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "Pangram", "text": "$5.00/$5", "sub": "25 checks \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "ElevenLabs", "text": "3.1 h left", "sub": "7.7k credits \u00b7 renews Jan 11", "note": "", "low": false}, {"name": "AssemblyAI", "text": "131 h left", "sub": "$34.00 \u00b7 prepaid", "note": "", "low": false}], "3": [{"name": "Word checks", "text": "$8.14/$10", "sub": "\u2248 16 h of audio \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "Pangram", "text": "$5.00/$5", "sub": "25 checks \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "ElevenLabs", "text": "3.1 h left", "sub": "7.7k credits \u00b7 renews Jan 11", "note": "", "low": false}], "2": [{"name": "Word checks", "text": "$8.14/$10", "sub": "\u2248 16 h of audio \u00b7 resets Feb 1", "note": "", "low": false}, {"name": "Pangram", "text": "$5.00/$5", "sub": "25 checks \u00b7 resets Feb 1", "note": "", "low": false}], "0": []},D=[{"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}, {"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}, {"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}, {"name": "ElevenLabs", "link": "https://elevenlabs.io/pricing/api", "lines": ["$0.25 per hour of audio: $0.20 Scribe v3 + $0.05 key terms, billed to the second", "Measured on YouSNR's checks: 2,501 credits per hour of audio (the median of its last 30 checks, 5.1 h of audio)"]}],q=new URLSearchParams(location.search).get('tiles')||'4';window.fetch=function(u){return /api\/meters/.test(u)?Promise.resolve({ok:true,json:function(){return Promise.resolve({tiles:M[q],details:D,footnote:'Live from the server.'})}}):Promise.reject(new Error('preview'))};navigator.sendBeacon=function(){return true};})()</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing | YouSNR</title>
+<meta name="description" content="YouSNR transcripts are free. Catch me up, for streams that are still live, is $5 for 10 hours.">
+<style>
+:root{--bg:#fff;--fg:#0f0f0f;--mute:#606060;--line:#e5e5e5;--accent:#065fd4}
+@media not all{:root{--bg:#0f0f0f;--fg:#f1f1f1;--mute:#aaa;--line:#3f3f3f;--accent:#3ea6ff}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/25px Roboto,Arial,sans-serif}
+main{max-width:600px;margin:0 auto;padding:28px 16px 64px}
+.brand{font-size:22px;color:inherit;text-decoration:none}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
+h1{font-size:26px;line-height:33px;margin:36px 0 8px}h2{font-size:18px;margin:32px 0 6px}
+p{margin:0 0 12px}a{color:var(--accent)}.mute{color:var(--mute)}
+.price{font-size:20px;margin:0 0 4px}
+ol{margin:0;padding-left:22px}li{margin:0 0 6px}
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="/"><span class="you">You</span><span class="snr">SNR</span></a>
+<h1>Transcripts are free</h1>
+<p>Every finished YouTube video with captions, including streams once they’re over. So are the last 5 minutes of any stream that’s still live. No account.</p>
+<h2>Catch me up</h2>
+<p class="price"><b>$5 USD for 10 hours of stream</b></p>
+<p class="mute" id="soon">Not on sale yet.</p>
+<p>For when you join a stream late: read the last half hour, or everything said so far, while it’s still going. That’s $0.50 per hour of stream, paid once. It isn’t a subscription.</p>
+<h2>How it works</h2>
+<ol>
+<li>Open a live stream on YouSNR, by changing <b>youtube.com</b> to <b>yousnr.com</b> in its address.</li>
+<li>Pay with Stripe. You get a code that holds your hours. It’s also on your receipt, so you can use it on another device.</li>
+<li>Pick how far back and press <b>Catch me up</b>. The last hour uses an hour. The free 5 minutes, and anything you’ve already read, don’t count.</li>
+</ol>
+<h2>Good to know</h2>
+<p>The newest part shows up first, usually within a couple of minutes. Older parts take about 4 minutes for every hour. It goes back up to 12 hours. It doesn’t work for music streams. If a song plays during a stream, it says so instead of writing out the lyrics. AI writes it out, so expect a few wrong words. You can reread what you caught up on for 30 days. Hours don’t expire.</p>
+<h2>Refunds</h2>
+<p>If a catch-up doesn’t work, it uses no hours. If you haven’t used any hours, you can get your money back within 14 days: reply to your receipt.</p>
+<h2>Questions</h2>
+<p>Reply to your receipt, or <a href="https://github.com/UmarPatel77/yousnr/issues">ask on GitHub</a>. Don’t post your code there: anyone who has it can use your hours.</p>
+<p class="mute">YouSNR isn’t made by or connected to YouTube.</p>
+</main>
+<script>
+fetch('https://api.yousnr.com/api/health').then(function(r){return r.json()}).then(function(j){if(j.pay==='on')document.getElementById('soon').remove()}).catch(function(){});
+</script>
+</body>
+</html>
