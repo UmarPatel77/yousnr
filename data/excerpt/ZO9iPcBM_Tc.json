@@ -1,0 +1,64 @@
+{
+ "made": "2027-01-02T01:46:53+00:00",
+ "v": 3,
+ "model": "claude-sonnet-5-5",
+ "fragments": [
+  {
+   "text": "comparé à juste titre au boa constrictor",
+   "t": 87.9,
+   "line": 8
+  },
+  {
+   "text": "les blancs servent comme au tennis",
+   "t": 299.8,
+   "line": 37
+  },
+  {
+   "text": "un crime contre les échecs et comme punition",
+   "t": 4467.6,
+   "line": 530
+  },
+  {
+   "text": "il communique avec dieu",
+   "t": 5744.4,
+   "line": 680
+  },
+  {
+   "text": "ce diable de karpov",
+   "t": 5753.9,
+   "line": 681
+  },
+  {
+   "text": "cette position démontre combien nous sommes mauvais aux échecs",
+   "t": 6410.6,
+   "line": 761
+  },
+  {
+   "text": "je crois aux punitions aux échecs",
+   "t": 7536.9,
+   "line": 894
+  },
+  {
+   "text": "j'ai pris un bain",
+   "t": 8977.5,
+   "line": 1068
+  },
+  {
+   "text": "karpov qu'on n'a jamais joué dix matches",
+   "t": 9550.5,
+   "line": 1138
+  },
+  {
+   "text": "j'ai eu besoin de karpov",
+   "t": 9718.0,
+   "line": 1161
+  },
+  {
+   "text": "le couronnement des échecs offensifs",
+   "t": 9811.6,
+   "line": 1172
+  }
+ ],
+ "cost": 0.09437,
+ "dropped": 0
+}

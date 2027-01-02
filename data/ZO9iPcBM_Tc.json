@@ -7144,5 +7144,7255 @@
   "source": "youtube-panel"
  },
  "source": "youtube",
- "added": "2027-01-02T01:45:44+00:00"
+ "added": "2027-01-02T01:45:44+00:00",
+ "corrected": {
+  "mode": "selective",
+  "engines": [
+   "elevenlabs",
+   "assemblyai"
+  ],
+  "at": "2027-01-01T20:45:46",
+  "lines": {
+   "4": [
+    [
+     "il brandit le trophée",
+     null
+    ],
+    [
+     "Korloff",
+     "karloff"
+    ],
+    [
+     "en or et",
+     null
+    ],
+    [
+     "diamant",
+     "diamants"
+    ],
+    [
+     "qui lui a été remis par michel noir maire de lyon garry kasparov est né",
+     null
+    ]
+   ],
+   "5": [
+    [
+     "à bakou en azerbaïdjan le 13 avril 1963 champion du monde à moscou en 1985 il a obtenu son titre contre",
+     null
+    ],
+    [
+     "Anatoly",
+     "anatoli"
+    ],
+    [
+     "karpov à",
+     null
+    ]
+   ],
+   "6": [
+    [
+     "l'âge de 22 ans son sens de",
+     null
+    ],
+    [
+     "l'attaque et",
+     "l'attaqué"
+    ],
+    [
+     "de l'initiative sont exceptionnels le challenger",
+     null
+    ],
+    [
+     "Anatoly",
+     "anatoli"
+    ],
+    [
+     "karpov né le 23 mai 1951 dans l'oural a",
+     null
+    ]
+   ],
+   "8": [
+    [
+     "dépossédé",
+     "déposséder"
+    ],
+    [
+     "karpov incarne la défense à toute épreuve il a été comparé à juste titre",
+     null
+    ],
+    [
+     "au",
+     ""
+    ],
+    [
+     "boa constrictor car il",
+     null
+    ],
+    [
+     "broie",
+     "voit"
+    ],
+    [
+     "ses",
+     null
+    ],
+    [
+     "proies",
+     "trois"
+    ]
+   ],
+   "9": [
+    [
+     "lentement mais avec efficacité",
+     null
+    ],
+    [
+     "Garry we will thank you very much Garry",
+     ""
+    ],
+    [
+     "nous vous remercions d'être parmi nous afin de nous expliquer les parties du",
+     null
+    ]
+   ],
+   "13": [
+    [
+     "formidable combat tout d'abord nous allons voir les ouvertures",
+     null
+    ],
+    [
+     "jouées",
+     "jouer"
+    ],
+    [
+     "à lyon pour ensuite",
+     null
+    ],
+    [
+     "étudier",
+     "étudié"
+    ],
+    [
+     "les moments stratégiques importants des",
+     null
+    ],
+    [
+     "12",
+     "douze"
+    ]
+   ],
+   "14": [
+    [
+     "parties grâce au livret vous pourrez suivre coup par coup le déroulement de",
+     null
+    ],
+    [
+     "celles-ci",
+     "celle-ci"
+    ],
+    [
+     "enfin nous retrouverons les joueurs pour tirer les nombreux enseignements de ce",
+     null
+    ]
+   ],
+   "18": [
+    [
+     "au lieu de votre coup de prédilection",
+     null
+    ],
+    [
+     "D4",
+     "des cartes"
+    ],
+    [
+     "que vous utilisez habituellement dans vos matchs si vous",
+     null
+    ]
+   ],
+   "19": [
+    [
+     "vous rappelez mon match précédent",
+     null
+    ],
+    [
+     "à Séville",
+     "elle sévit"
+    ],
+    [
+     "je n'avais pas joué",
+     null
+    ],
+    [
+     "D4 En me",
+     "dès 4 ans"
+    ]
+   ],
+   "20": [
+    [
+     "préparant",
+     null
+    ],
+    [
+     "pour Lyon",
+     "peau au lion"
+    ],
+    [
+     "j'ai décidé que",
+     null
+    ]
+   ],
+   "21": [
+    [
+     "D4",
+     "des cats"
+    ],
+    [
+     "conviendrait mieux à mon plan stratégique toutes les ouvertures de karpov qu'il",
+     null
+    ]
+   ],
+   "25": [
+    [
+     "très",
+     null
+    ],
+    [
+     "bonnes idées",
+     "bonne idée"
+    ],
+    [
+     "en plus",
+     null
+    ],
+    [
+     "j'aime",
+     "j'ai lundi"
+    ],
+    [
+     "beaucoup cette variante de l'espagnol",
+     null
+    ]
+   ],
+   "27": [
+    [
+     "partie sentais très à l'aise",
+     null
+    ],
+    [
+     "et",
+     ""
+    ],
+    [
+     "très convaincu que mes positions",
+     null
+    ],
+    [
+     "étaient",
+     "de"
+    ],
+    [
+     "très",
+     null
+    ]
+   ],
+   "29": [
+    [
+     "en adoptant",
+     null
+    ],
+    [
+     "E4 et",
+     "au caté"
+    ],
+    [
+     "karpov",
+     null
+    ],
+    [
+     "a eu",
+     "et"
+    ],
+    [
+     "des difficultés",
+     null
+    ],
+    [
+     "permanentes pendant le match",
+     "père mais"
+    ],
+    [
+     "je crois qu'il ne",
+     null
+    ],
+    [
+     "s'est",
+     "sait"
+    ],
+    [
+     "pas attendu à ce que je joue",
+     null
+    ],
+    [
+     "E4",
+     "à"
+    ]
+   ],
+   "30": [
+    [
+     "",
+     "quatre"
+    ],
+    [
+     "dans toutes les parties d'accord",
+     null
+    ],
+    [
+     "il s'est attendu",
+     "est attendue"
+    ],
+    [
+     "à",
+     null
+    ],
+    [
+     "E4 mais",
+     "1,4 n'est"
+    ],
+    [
+     "pas comme",
+     null
+    ],
+    [
+     "l'arme",
+     "la"
+    ],
+    [
+     "principale et",
+     null
+    ],
+    [
+     "pensez-vous",
+     "pensez vous"
+    ],
+    [
+     "que cette arme",
+     null
+    ]
+   ],
+   "31": [
+    [
+     "était la plus importante pour vous",
+     null
+    ],
+    [
+     "pendant",
+     "dans"
+    ],
+    [
+     "le match du côté blanc c'est très",
+     null
+    ]
+   ],
+   "32": [
+    [
+     "important",
+     null
+    ],
+    [
+     "comme",
+     ""
+    ],
+    [
+     "je",
+     null
+    ],
+    [
+     "l'ai",
+     "n'ai"
+    ],
+    [
+     "expliqué et comme je vais le répéter à cause de la préférence de karpov contre cardiff leur répertoire",
+     null
+    ]
+   ],
+   "33": [
+    [
+     "d'ouvertures entre 4 convient mieux à mon style",
+     null
+    ],
+    [
+     "qu'au sien Mais à Séville vous",
+     "quotien vie"
+    ],
+    [
+     "nous aviez dit que vous aviez joué",
+     null
+    ],
+    [
+     "C4",
+     "6 4"
+    ],
+    [
+     "mais aussi",
+     null
+    ],
+    [
+     "E4",
+     "haut"
+    ]
+   ],
+   "34": [
+    [
+     "Il semble",
+     "qu'un triste sentent"
+    ],
+    [
+     "qu'il",
+     null
+    ],
+    [
+     "ait",
+     "a"
+    ],
+    [
+     "eu des problèmes sur",
+     null
+    ],
+    [
+     "C4",
+     "ses quatre"
+    ],
+    [
+     "oui mais à la fin il a choisi le candidat mais je n'ai",
+     null
+    ]
+   ],
+   "35": [
+    [
+     "pas pu",
+     null
+    ],
+    [
+     "obtenir l'avantage",
+     "doter davantage ou"
+    ],
+    [
+     "ou plutôt oui il a eu des problèmes mais asémiste est une autre histoire que ce soit",
+     null
+    ],
+    [
+     "Karpov ou moi",
+     "car"
+    ]
+   ],
+   "36": [
+    [
+     "les blancs n'ont pas l'avantage",
+     "pauvre mois"
+    ],
+    [
+     "un autre enseignement",
+     null
+    ],
+    [
+     "de",
+     ""
+    ],
+    [
+     "ce match et des échecs",
+     null
+    ],
+    [
+     "modernes",
+     "moderne"
+    ],
+    [
+     "en général",
+     null
+    ]
+   ],
+   "37": [
+    [
+     "les noirs ont des problèmes les",
+     null
+    ],
+    [
+     "blancs servent",
+     "lanceurs"
+    ],
+    [
+     "comme au tennis et il est très difficile pour les noirs de répliquer c'est la",
+     null
+    ]
+   ],
+   "38": [
+    [
+     "première fois dans un championnat du monde",
+     null
+    ],
+    [
+     "d'échecs qu'aucune",
+     "et chaque aucune"
+    ],
+    [
+     "partie n'est",
+     null
+    ]
+   ],
+   "40": [
+    [
+     "n'importe qui",
+     null
+    ],
+    [
+     "d'autre",
+     "louent"
+    ],
+    [
+     "si je veux faire une",
+     null
+    ],
+    [
+     "nulle",
+     ""
+    ],
+    [
+     "avec les",
+     null
+    ],
+    [
+     "blancs je",
+     "blanches"
+    ],
+    [
+     "vous assure que",
+     null
+    ],
+    [
+     "j'y",
+     "j"
+    ],
+    [
+     "arrive",
+     null
+    ],
+    [
+     "C'est un grand",
+     "à temps"
+    ],
+    [
+     "avantage mais par contre",
+     null
+    ]
+   ],
+   "41": [
+    [
+     "avec les noirs",
+     ""
+    ],
+    [
+     "je peux pas en dire autant la partie espagnole ou défense",
+     null
+    ],
+    [
+     "Ruy",
+     "rui"
+    ],
+    [
+     "lopez au premier coup",
+     null
+    ],
+    [
+     "E2 E4 où",
+     "eu 2 4 ou"
+    ],
+    [
+     "le pion roi",
+     null
+    ]
+   ],
+   "43": [
+    [
+     "E7 E5",
+     "de 7,5"
+    ],
+    [
+     "vise à arrêter l'expansion blanche c'est la défense favorite de",
+     null
+    ],
+    [
+     "Karpov",
+     "cartes offrent"
+    ],
+    [
+     "au deuxième coup",
+     null
+    ]
+   ],
+   "44": [
+    [
+     "cavalier G1 F3",
+     "cavaliers gf3"
+    ],
+    [
+     "attaquant le pion",
+     null
+    ],
+    [
+     "E5 Cavalier",
+     "aux cinq cavaliers"
+    ],
+    [
+     "b8 c6 défendant le même pion",
+     null
+    ],
+    [
+     "E5",
+     "aux 5"
+    ]
+   ],
+   "45": [
+    [
+     "la bataille est localisée au centre au troisième coup",
+     null
+    ],
+    [
+     "fou F1",
+     "fourré fin"
+    ],
+    [
+     "b5 ce développement du fou caractérise la partie espagnole",
+     null
+    ]
+   ],
+   "48": [
+    [
+     "en espagne au cours de ma première session d'entraînement j'ai regardé",
+     null
+    ],
+    [
+     "de vieilles ouvertures et",
+     "deviez d'ouverture"
+    ],
+    [
+     "j'ai découvert que",
+     null
+    ]
+   ],
+   "49": [
+    [
+     "dans",
+     null
+    ],
+    [
+     "la partie",
+     "l'appart"
+    ],
+    [
+     "écossaise les conclusions",
+     null
+    ],
+    [
+     "ne",
+     ""
+    ],
+    [
+     "sont pas si évidentes",
+     null
+    ],
+    [
+     "que ce qu'en dit la",
+     ""
+    ],
+    [
+     "théorie je pensais",
+     null
+    ]
+   ],
+   "50": [
+    [
+     "que des positions intéressantes",
+     null
+    ],
+    [
+     "pouvaient",
+     "pouvait"
+    ],
+    [
+     "apparaître aussi j'ai décidé d'analyser",
+     null
+    ],
+    [
+     "cette position",
+     "ces dispositions"
+    ],
+    [
+     "de plus près et nous avons fait un très bon travail pendant",
+     null
+    ]
+   ],
+   "51": [
+    [
+     "le break ici à lyon donc ce fut le résultat du break oui",
+     null
+    ],
+    [
+     "",
+     "souvent"
+    ],
+    [
+     "je me suis dit pourquoi ne pas jouer l'écossaise est pas facile",
+     null
+    ]
+   ],
+   "53": [
+    [
+     "et obtenu un avantage considérable et cela vous a apporté un point et demi sur deux",
+     null
+    ],
+    [
+     "Absolument Ce qui",
+     ""
+    ],
+    [
+     "n'est pas mauvais",
+     null
+    ]
+   ],
+   "54": [
+    [
+     "Oui",
+     ""
+    ],
+    [
+     "l'ouverture",
+     null
+    ],
+    [
+     "écossaise",
+     "est que 16"
+    ],
+    [
+     "va être",
+     null
+    ],
+    [
+     "expérimentée",
+     "expérimenté"
+    ],
+    [
+     "au cours des 14e et 16e partie de ce match elle n'avait pas été jouée lors d'un championnat du monde",
+     null
+    ]
+   ],
+   "56": [
+    [
+     "E7 E5",
+     "7 5"
+    ],
+    [
+     "la même défense de karpov qui",
+     null
+    ],
+    [
+     "bloque",
+     "bloquent"
+    ],
+    [
+     "le centre deuxième coup",
+     null
+    ],
+    [
+     "cavalier G1",
+     "cavaliers j'ai un"
+    ],
+    [
+     "f3 comme",
+     null
+    ]
+   ],
+   "57": [
+    [
+     "dans la partie espagnole attaque le pion",
+     null
+    ],
+    [
+     "E5 Cavalier B8",
+     "à eux cinq cavaliers v8"
+    ],
+    [
+     "c6 défend toujours le pion",
+     null
+    ],
+    [
+     "E5",
+     "aux 5"
+    ]
+   ],
+   "58": [
+    [
+     "Jusque-là",
+     "jusque là"
+    ],
+    [
+     "le schéma n'a pas changé et maintenant au troisième coup",
+     null
+    ],
+    [
+     "D2 D4 attaque",
+     "des deux des quatre attaques"
+    ],
+    [
+     "directement le",
+     null
+    ]
+   ],
+   "60": [
+    [
+     "choix avec les noirs vous avez joué la défense greenfield sélestadienne une fois vous avez dit que la défense",
+     null
+    ],
+    [
+     "",
+     "ce"
+    ]
+   ],
+   "61": [
+    [
+     "grünfeld et 100% valable alors pourquoi",
+     null
+    ],
+    [
+     "avez-vous",
+     "avez vous"
+    ],
+    [
+     "joué la défense estonienne",
+     null
+    ]
+   ],
+   "62": [
+    [
+     "je pense que n'importe quelle ouverture est à 100% valable",
+     null
+    ],
+    [
+     "Je veux dire",
+     ""
+    ],
+    [
+     "une ouverture normale",
+     null
+    ]
+   ],
+   "64": [
+    [
+     "c'est seulement en fonction de votre sensibilité",
+     null
+    ],
+    [
+     "",
+     "et"
+    ],
+    [
+     "votre",
+     null
+    ],
+    [
+     "état d'esprit",
+     "esprit"
+    ],
+    [
+     "et votre préparation",
+     null
+    ],
+    [
+     "Et je dois admettre que Karpov a préparé des répliques désagréables",
+     "désagréable"
+    ],
+    [
+     "contre la",
+     null
+    ]
+   ],
+   "65": [
+    [
+     "défense grünfeld de plus il a",
+     null
+    ],
+    [
+     "placé",
+     "passé"
+    ],
+    [
+     "des innovations intéressantes qu'il n'a pu utiliser à part au 11e",
+     null
+    ],
+    [
+     "coup fou",
+     "qufu"
+    ],
+    [
+     "h6 dans la",
+     null
+    ]
+   ],
+   "66": [
+    [
+     "15e",
+     "quinzième"
+    ],
+    [
+     "partie je pense que j'ai découvert sa préparation et réussi à déjouer ses plans dans cette quinzième",
+     null
+    ]
+   ],
+   "67": [
+    [
+     "parti il a joué un bon ordre de coups",
+     null
+    ],
+    [
+     "Fou E3",
+     "fouet 3"
+    ],
+    [
+     "puis",
+     null
+    ],
+    [
+     "dame D2",
+     "dam des deux"
+    ],
+    [
+     "qui élimine certaines possibilités",
+     null
+    ],
+    [
+     "noires",
+     "noir"
+    ],
+    [
+     "et je dois",
+     null
+    ]
+   ],
+   "68": [
+    [
+     "admettre à nouveau qu'il n'est pas facile d'organiser une",
+     null
+    ],
+    [
+     "contre-attaque",
+     "contre attaque"
+    ],
+    [
+     "avec les noirs les noirs peuvent jouer pour égaliser",
+     null
+    ]
+   ],
+   "69": [
+    [
+     "Karpov a",
+     "car peuvent pas"
+    ],
+    [
+     "réduit les possibilités des noirs pour s'emparer l'initiative",
+     null
+    ]
+   ],
+   "73": [
+    [
+     "en plus j'ai perdu",
+     null
+    ],
+    [
+     "la 17e",
+     "le dix septième"
+    ],
+    [
+     "partie dans la",
+     null
+    ],
+    [
+     "9e",
+     "neuvième"
+    ],
+    [
+     "partie j'avais une mauvaise position et dans la",
+     null
+    ],
+    [
+     "15e",
+     "quinzième"
+    ],
+    [
+     "une très mauvaise",
+     null
+    ],
+    [
+     "Mais",
+     ""
+    ],
+    [
+     "de toute",
+     null
+    ]
+   ],
+   "74": [
+    [
+     "façon tant que vous ne perdez pas vous pouvez persister mais quand vous perdez il",
+     null
+    ],
+    [
+     "vaut mieux laisser",
+     "remet laissé"
+    ],
+    [
+     "tomber spécialement quand vous ne l'aimez pas donc vous n'aimez plus cette partie alors vous",
+     null
+    ]
+   ],
+   "75": [
+    [
+     "revenez",
+     null
+    ],
+    [
+     "à l'Est-indienne",
+     "l'east indienne"
+    ],
+    [
+     "la défense",
+     null
+    ],
+    [
+     "Est-indienne",
+     ""
+    ],
+    [
+     "est",
+     null
+    ],
+    [
+     "",
+     "indienne des"
+    ],
+    [
+     "plus",
+     null
+    ],
+    [
+     "solide",
+     "solides"
+    ],
+    [
+     "mais même dans cette défense karpov a découvert cette",
+     null
+    ]
+   ],
+   "76": [
+    [
+     "ouverture avec fou",
+     null
+    ],
+    [
+     "E3",
+     "ou 3"
+    ],
+    [
+     "et la sémis comme dans la 21e et 23e",
+     null
+    ],
+    [
+     "partie",
+     "parti"
+    ],
+    [
+     "pour réduire les opportunités des noirs",
+     null
+    ],
+    [
+     "ce",
+     ""
+    ],
+    [
+     "qui",
+     null
+    ]
+   ],
+   "77": [
+    [
+     "est",
+     null
+    ],
+    [
+     "très désagréable",
+     "des"
+    ],
+    [
+     "c'était la base de sa stratégie avec les blancs d'éliminer",
+     null
+    ],
+    [
+     "tout contre-jeu",
+     "tous contre jeu"
+    ],
+    [
+     "et il",
+     null
+    ],
+    [
+     "a",
+     "est"
+    ],
+    [
+     "réussi",
+     null
+    ]
+   ],
+   "78": [
+    [
+     "la défense grünfeld au premier coup",
+     null
+    ],
+    [
+     "Anatoly",
+     "anatoli"
+    ],
+    [
+     "karpov avec les blancs va jouer invariablement des deux des quatre où le",
+     null
+    ]
+   ],
+   "79": [
+    [
+     "pion dame avancé de deux cases",
+     null
+    ],
+    [
+     "Cavalier",
+     "cavaliers"
+    ],
+    [
+     "g8 en f6 la réponse habituelle de",
+     null
+    ]
+   ],
+   "83": [
+    [
+     "stratégie blanche",
+     null
+    ],
+    [
+     "",
+     "qui"
+    ],
+    [
+     "consiste toujours à avoir le maximum d'appuis au centre 17 des 5 ou le corps à corps central les",
+     null
+    ]
+   ],
+   "84": [
+    [
+     "noirs vont essayer de miner le bastion blanc ce",
+     null
+    ],
+    [
+     "coup",
+     "qui"
+    ],
+    [
+     "caractérise la défense",
+     null
+    ]
+   ],
+   "91": [
+    [
+     "identique à la",
+     null
+    ],
+    [
+     "Grünfeld Fou F8",
+     "grüne feld fouet fuite"
+    ],
+    [
+     "g7 une stratégie moderne également",
+     null
+    ],
+    [
+     "pratiquée",
+     "pratiqué"
+    ]
+   ],
+   "92": [
+    [
+     "par fischer 4e coup",
+     null
+    ],
+    [
+     "E2 E4",
+     "eux deux quatre"
+    ],
+    [
+     "l'occupation du centre est totale ce n'est pas gagné pour autant",
+     null
+    ],
+    [
+     "D7",
+     "17 des"
+    ]
+   ],
+   "93": [
+    [
+     "D6",
+     "six"
+    ],
+    [
+     "caractérise la défense",
+     null
+    ],
+    [
+     "Est-indienne",
+     "est indienne"
+    ],
+    [
+     "les noirs",
+     null
+    ],
+    [
+     "cèdent",
+     "cède"
+    ],
+    [
+     "les cases",
+     null
+    ],
+    [
+     "centrales aux Blancs",
+     "centrale au blanc"
+    ],
+    [
+     "momentanément",
+     null
+    ],
+    [
+     "mais gardent",
+     "mégarde est"
+    ],
+    [
+     "une plus",
+     null
+    ]
+   ],
+   "96": [
+    [
+     "la",
+     null
+    ],
+    [
+     "13e",
+     "treizième"
+    ],
+    [
+     "partie du match débute à lyon le 24 novembre 1990 garry kasparov",
+     null
+    ]
+   ],
+   "97": [
+    [
+     "et",
+     null
+    ],
+    [
+     "Anatoly",
+     "anatoli"
+    ],
+    [
+     "karpov sont à égalité 6 partout après leur périple",
+     null
+    ],
+    [
+     "new-yorkais",
+     "new yorkais"
+    ],
+    [
+     "le champion du monde est accompagné par",
+     null
+    ]
+   ],
+   "98": [
+    [
+     "sa femme",
+     null
+    ],
+    [
+     "Masha",
+     "achats"
+    ],
+    [
+     "ainsi que par sa mère clara qui lui apporteront",
+     null
+    ],
+    [
+     "l'équilibre",
+     "l' équilibre"
+    ],
+    [
+     "nécessaire au cours de ces 37 jours de",
+     null
+    ],
+    [
+     "combat",
+     "combats"
+    ],
+    [
+     "karpov s'est appuyé sur une",
+     null
+    ]
+   ],
+   "100": [
+    [
+     "partie",
+     "parti"
+    ],
+    [
+     "vient de commencer karpov a joué",
+     null
+    ],
+    [
+     "D4",
+     "des quatre"
+    ],
+    [
+     "comme dans toutes ses parties garry kasparov réplique avec sa défense grünfeld il a",
+     null
+    ]
+   ],
+   "101": [
+    [
+     "pour l'instant abandonné la défense",
+     null
+    ],
+    [
+     "Est-indienne",
+     "est indienne"
+    ],
+    [
+     "favorite qu'il avait utilisé cinq fois à new york cette ouverture ne recèle aucun mystère",
+     null
+    ]
+   ],
+   "102": [
+    [
+     "pour les deux joueurs nous allons rapidement être",
+     null
+    ],
+    [
+     "fixés",
+     "fixé"
+    ],
+    [
+     "sur leur préparation kasparov vient de jouer au 10e coup e6 au 11e coup le challenger",
+     null
+    ]
+   ],
+   "104": [
+    [
+     "c'est pas",
+     null
+    ],
+    [
+     "un",
+     ""
+    ],
+    [
+     "bon",
+     null
+    ],
+    [
+     "coup",
+     ""
+    ],
+    [
+     "du tout",
+     null
+    ],
+    [
+     "C'est une idée",
+     "il est"
+    ],
+    [
+     "dans la variante",
+     null
+    ],
+    [
+     "pour essayer de se créer",
+     "wyeth secret"
+    ],
+    [
+     "un pion passé sur la colonne",
+     null
+    ],
+    [
+     "D",
+     "des"
+    ],
+    [
+     "mais c'est trop tôt après",
+     null
+    ]
+   ],
+   "106": [
+    [
+     "explique qu'il aurait dû centraliser son cavalier",
+     null
+    ],
+    [
+     "D7",
+     "17"
+    ],
+    [
+     "au lieu de",
+     null
+    ],
+    [
+     "l'excentrer",
+     "l'ex entrée"
+    ],
+    [
+     "sur",
+     null
+    ]
+   ],
+   "108": [
+    [
+     "mauvais coup le quinzième cavalli blessy c'est très mauvais après",
+     null
+    ],
+    [
+     "cavalier F6",
+     "kylie m6"
+    ],
+    [
+     "si les blancs jouent au 16e coup c4 alors",
+     null
+    ],
+    [
+     "dame",
+     "damas"
+    ]
+   ],
+   "109": [
+    [
+     "A3",
+     "trois"
+    ],
+    [
+     "et les noirs sont très bien après cette erreur karpov",
+     null
+    ],
+    [
+     "réussit",
+     "réussi"
+    ],
+    [
+     "à égaliser en échangeant les dames il joue au 17e coup",
+     null
+    ]
+   ],
+   "114": [
+    [
+     "B7 B6",
+     "bessette b site"
+    ],
+    [
+     "pour protéger le pion c5 j'avais peur qu'après le 19e coup",
+     null
+    ],
+    [
+     "suivait",
+     "suivez"
+    ]
+   ],
+   "115": [
+    [
+     "le 20e",
+     null
+    ],
+    [
+     "cavalier D2 E4",
+     "cavaliers des 2,4"
+    ],
+    [
+     "et vous pensez",
+     null
+    ],
+    [
+     "qu'à",
+     "qu à"
+    ],
+    [
+     "présent vos pièces sont mal",
+     null
+    ],
+    [
+     "placées Oui",
+     "placés mais"
+    ],
+    [
+     "je pense qu'elles sont mal",
+     null
+    ],
+    [
+     "placées",
+     "placés"
+    ],
+    [
+     "à",
+     null
+    ]
+   ],
+   "116": [
+    [
+     "mon avis les noirs doivent chercher",
+     null
+    ],
+    [
+     "à",
+     ""
+    ],
+    [
+     "égaliser vous pensez que les noirs sont légèrement moins bien oui légèrement",
+     null
+    ]
+   ],
+   "117": [
+    [
+     "parce que si je pouvais jouer au 19e coup b6 suivi de f5",
+     null
+    ],
+    [
+     "les",
+     "des"
+    ],
+    [
+     "noirs seraient bien",
+     null
+    ],
+    [
+     "Kasparov a calculé",
+     "calculer"
+    ],
+    [
+     "cette variante",
+     null
+    ],
+    [
+     "Il a joué au",
+     "jouer ou"
+    ]
+   ],
+   "118": [
+    [
+     "19e coup",
+     null
+    ],
+    [
+     "cavalier A4",
+     "cavalli à castres"
+    ],
+    [
+     "c3 et je suis presque sûr qu'il n'a pas vu",
+     null
+    ],
+    [
+     "que",
+     ""
+    ],
+    [
+     "je pouvais",
+     null
+    ],
+    [
+     "sacrifier ma tour",
+     "cet effet m tôt"
+    ],
+    [
+     "contre son cavalier c3",
+     null
+    ]
+   ],
+   "119": [
+    [
+     "sinon les noirs ont une bonne partie",
+     null
+    ],
+    [
+     "Après ce sacrifice",
+     "fils"
+    ],
+    [
+     "les blancs",
+     null
+    ],
+    [
+     "sont nettement",
+     ""
+    ],
+    [
+     "mieux",
+     null
+    ],
+    [
+     "Kasparov a",
+     ""
+    ],
+    [
+     "dû sacrifier",
+     null
+    ],
+    [
+     "sa tour E8",
+     "7 ou"
+    ]
+   ],
+   "121": [
+    [
+     "Fou prend cavalier C3 Cavalier D2 E4 Et",
+     "cavaliers ces trois cavaliers des 2,4"
+    ],
+    [
+     "alors c'est très difficile de trouver alors",
+     null
+    ],
+    [
+     "tour E8",
+     "tout huit france cavaliers ou 43.4"
+    ]
+   ],
+   "122": [
+    [
+     "",
+     "il faut"
+    ],
+    [
+     "prend",
+     null
+    ],
+    [
+     "cavalier E4 Tour prend E4 fou prend E4",
+     "1,4"
+    ],
+    [
+     "tout cela est",
+     null
+    ],
+    [
+     "forcé Oui tout est forcé Tour A8 Tour E8",
+     "fort c'est revêtu des forces et tours 1 8 tours 8"
+    ],
+    [
+     "attaquant le",
+     null
+    ],
+    [
+     "fou Fou E4 D3 alors",
+     "faut fourcade des trois là"
+    ]
+   ],
+   "123": [
+    [
+     "il a joué",
+     null
+    ],
+    [
+     "B7",
+     "bessette"
+    ],
+    [
+     "b6 au 23e",
+     null
+    ],
+    [
+     "coup Qui est forcé Oui c'est",
+     "courtier"
+    ],
+    [
+     "forcé et",
+     null
+    ],
+    [
+     "",
+     "ses forces elle est"
+    ],
+    [
+     "maintenant au 24e courage et âgés de 7 à boncourt",
+     null
+    ]
+   ],
+   "124": [
+    [
+     "moi j'ai donné pas le meilleur coup peut-être",
+     null
+    ],
+    [
+     "tour F1 C1 est",
+     "très fins et"
+    ],
+    [
+     "plus juste",
+     null
+    ],
+    [
+     "",
+     "quel"
+    ]
+   ],
+   "125": [
+    [
+     "",
+     "français 3"
+    ],
+    [
+     "pour attac quel fou et m'empêcher de",
+     null
+    ],
+    [
+     "faire F7",
+     "féret vii"
+    ],
+    [
+     "f5",
+     null
+    ],
+    [
+     "Pensez-vous",
+     "pensez vous"
+    ],
+    [
+     "que les blancs soient mieux dans cette position définitivement mieux",
+     null
+    ]
+   ],
+   "126": [
+    [
+     "j'avais une autre possibilité",
+     null
+    ],
+    [
+     "tour C1 ou tour B1",
+     "pour ces à octobre et un"
+    ],
+    [
+     "suivi",
+     null
+    ],
+    [
+     "de tour",
+     "tôt"
+    ],
+    [
+     "b3 et toura voulait dire tour b1",
+     null
+    ],
+    [
+     "ou tour",
+     "autour"
+    ],
+    [
+     "c1 ou",
+     null
+    ]
+   ],
+   "127": [
+    [
+     "bien tour C1",
+     "bientôt 6 1"
+    ],
+    [
+     "pour chasser le fou ou",
+     null
+    ],
+    [
+     "bien tour",
+     "bientôt"
+    ],
+    [
+     "b1 b3",
+     null
+    ],
+    [
+     "A3",
+     "à 3"
+    ],
+    [
+     "oui",
+     null
+    ],
+    [
+     "A3",
+     "à 3"
+    ],
+    [
+     "pour attaquer le pion",
+     null
+    ],
+    [
+     "A7 et affaiblir l'aile dame",
+     "à cet effet bien belles dames"
+    ]
+   ],
+   "128": [
+    [
+     "pour affaiblir la structure des pions noirs",
+     null
+    ],
+    [
+     "Oui",
+     "mais"
+    ],
+    [
+     "la structure mais j'ai pensé que le 24e",
+     null
+    ],
+    [
+     "coup roi",
+     "courroye"
+    ],
+    [
+     "g1 g2 était bon parce que j'ai besoin de mon roi pour",
+     null
+    ]
+   ],
+   "129": [
+    [
+     "contrôler la case",
+     null
+    ],
+    [
+     "E4",
+     "4"
+    ],
+    [
+     "à l'avenir cette case oui au 24e coup",
+     null
+    ],
+    [
+     "j'ai joué F7",
+     "j'y joue à vii"
+    ],
+    [
+     "f5 ça semble risqué mais je prends ma",
+     null
+    ]
+   ],
+   "130": [
+    [
+     "chance je",
+     null
+    ],
+    [
+     "veux",
+     "vais"
+    ],
+    [
+     "attaquer",
+     null
+    ],
+    [
+     "ces",
+     "ses"
+    ],
+    [
+     "pions",
+     null
+    ],
+    [
+     "faibles C4 et A2",
+     "faible ckt à deux"
+    ],
+    [
+     "c'est dangereux",
+     null
+    ],
+    [
+     "car j'ai un mauvais fou",
+     "qu'à projets"
+    ],
+    [
+     "en france et 3 il a un bon",
+     null
+    ],
+    [
+     "fou en E3 Mais tant",
+     "fond et 3 même temps"
+    ],
+    [
+     "qu'il y",
+     null
+    ],
+    [
+     "a les tours",
+     "avait tout"
+    ],
+    [
+     "je pense",
+     null
+    ]
+   ],
+   "131": [
+    [
+     "que c'est pas trop risqué je pense que",
+     null
+    ],
+    [
+     "F5 est",
+     "f 5"
+    ],
+    [
+     "un bon",
+     null
+    ],
+    [
+     "coup",
+     ""
+    ],
+    [
+     "vous pensez que c'est un bon coup je pense",
+     null
+    ],
+    [
+     "que ça devrait être nul",
+     "à deux votes nuls"
+    ],
+    [
+     "soudain kasparov",
+     null
+    ],
+    [
+     "joue F5 Je pense que Que",
+     "joie 5c'est"
+    ],
+    [
+     "pensez-vous",
+     null
+    ]
+   ],
+   "135": [
+    [
+     "manière",
+     null
+    ],
+    [
+     "karpovienne Oui",
+     "quart proviennent"
+    ],
+    [
+     "mais je ne pense pas que les blancs tiennent un réel plan de",
+     null
+    ]
+   ],
+   "140": [
+    [
+     "ne le lâche pas d'une semelle il lui a concocté une surprise dont il a le secret kasparov fidèle à son arme favorite",
+     null
+    ],
+    [
+     "E4",
+     "4"
+    ],
+    [
+     "continue dans le style",
+     null
+    ]
+   ],
+   "142": [
+    [
+     "championnat du monde depuis 1886 cette ouverture était",
+     null
+    ],
+    [
+     "considérée",
+     "considéré"
+    ],
+    [
+     "comme désuète par la plupart des grands maîtres kasparov",
+     null
+    ],
+    [
+     "",
+     "on"
+    ],
+    [
+     "regarde les effets de sa",
+     null
+    ]
+   ],
+   "145": [
+    [
+     "parties obtenu le",
+     null
+    ],
+    [
+     "prix",
+     "bris"
+    ],
+    [
+     "de beauté",
+     null
+    ],
+    [
+     "au",
+     ""
+    ],
+    [
+     "tournoi international de londres",
+     null
+    ],
+    [
+     "Kasparov a préparé un",
+     ""
+    ],
+    [
+     "nouveau 9e coup",
+     null
+    ]
+   ],
+   "150": [
+    [
+     "seulement entre new york et lyon",
+     null
+    ],
+    [
+     "Est-il",
+     ""
+    ],
+    [
+     "possible en",
+     null
+    ],
+    [
+     "10",
+     "dix"
+    ],
+    [
+     "jours de préparer une variante pour",
+     null
+    ],
+    [
+     "le",
+     ""
+    ],
+    [
+     "championnat du monde va pas juste pour jouer une partie",
+     null
+    ],
+    [
+     "et",
+     "est"
+    ]
+   ],
+   "154": [
+    [
+     "avec cette ouverture et ses adversaires avaient joué au novink ou cavaliers avaient un délit j'ai joué ici b2 b3",
+     null
+    ],
+    [
+     "C'est un coup",
+     "taku"
+    ],
+    [
+     "intéressant",
+     null
+    ],
+    [
+     "et",
+     ""
+    ],
+    [
+     "une variante également",
+     null
+    ]
+   ],
+   "155": [
+    [
+     "intéressante Les Blancs ne sont",
+     "le blanc dit il"
+    ],
+    [
+     "pas bien développés mais ils ont un avantage grâce",
+     null
+    ],
+    [
+     "à la structure de leurs pions",
+     ""
+    ],
+    [
+     "parce que",
+     null
+    ]
+   ],
+   "156": [
+    [
+     "s'ils jouent et",
+     null
+    ],
+    [
+     "j'obtiens une bonne",
+     "6 ou 10 si je change des pièces de"
+    ],
+    [
+     "finale donc b3 est un nouveau coup pas un nouveau coup mais rarement",
+     null
+    ],
+    [
+     "joué",
+     "jouées"
+    ],
+    [
+     "en plus",
+     null
+    ],
+    [
+     "ce fou A6 est",
+     "fois ci c'est"
+    ],
+    [
+     "bizarrement",
+     null
+    ]
+   ],
+   "157": [
+    [
+     "placé",
+     "placée"
+    ],
+    [
+     "les noirs doivent jouer très activement pour utiliser leur",
+     null
+    ],
+    [
+     "fou C'est pas dans",
+     "fille ses parents si"
+    ],
+    [
+     "le",
+     null
+    ],
+    [
+     "style de Karpov",
+     "coeur pop"
+    ],
+    [
+     "en plus il",
+     null
+    ],
+    [
+     "y a",
+     "ya"
+    ],
+    [
+     "beaucoup de coups dans la",
+     null
+    ]
+   ],
+   "159": [
+    [
+     "peut-être pas très bon et puis j'ai joué au 10e coup",
+     null
+    ],
+    [
+     "G3 un nouveau coup",
+     "j'ai trois nouveaux coups"
+    ],
+    [
+     "ainsi oui",
+     null
+    ],
+    [
+     "ceci est",
+     "ce site"
+    ],
+    [
+     "un nouveau coup qui vise à mettre les",
+     null
+    ]
+   ],
+   "160": [
+    [
+     "fous blancs en fianchetto",
+     "frioulans j'enquête au"
+    ],
+    [
+     "le fou",
+     null
+    ],
+    [
+     "A6",
+     "à six"
+    ],
+    [
+     "et",
+     null
+    ],
+    [
+     "le cavalier D5",
+     "de cavaliers des cinq"
+    ],
+    [
+     "vont se retrouver",
+     null
+    ],
+    [
+     "mal placés Tour E8",
+     "ma place et tours 8"
+    ],
+    [
+     "fou",
+     null
+    ],
+    [
+     "B2",
+     "mais de"
+    ],
+    [
+     "f6",
+     null
+    ],
+    [
+     "fou G2",
+     "fouge"
+    ]
+   ],
+   "166": [
+    [
+     "la bataille va devenir",
+     null
+    ],
+    [
+     "tendue",
+     "tendu"
+    ],
+    [
+     "le bras de fer ne fait que commencer garry kasparov va nous donner ses",
+     null
+    ]
+   ],
+   "168": [
+    [
+     "Son fou était",
+     "fout été"
+    ],
+    [
+     "très mauvais en",
+     null
+    ],
+    [
+     "A6",
+     "a six"
+    ],
+    [
+     "le mien était très bon en b2 le sien mauvais en",
+     null
+    ],
+    [
+     "F8",
+     "ait fui"
+    ],
+    [
+     "à présent",
+     null
+    ],
+    [
+     "son fou B7 est bon",
+     "sont fous bessette et"
+    ]
+   ],
+   "170": [
+    [
+     "Nous ne jouons pas une partie positionnelle",
+     "par s'y positionne à lille"
+    ],
+    [
+     "mais très tactique cela veut dire",
+     null
+    ],
+    [
+     "que mon avantage n'est",
+     "comment davantage les"
+    ],
+    [
+     "plus",
+     null
+    ],
+    [
+     "important",
+     "importants"
+    ],
+    [
+     "c'est",
+     null
+    ],
+    [
+     "très",
+     ""
+    ],
+    [
+     "très bon pour la",
+     null
+    ]
+   ],
+   "171": [
+    [
+     "finale",
+     null
+    ],
+    [
+     "Au lieu de jouer",
+     "où les déchets"
+    ],
+    [
+     "au centre je joue",
+     null
+    ],
+    [
+     "à l'aile",
+     "l aile"
+    ],
+    [
+     "dame",
+     null
+    ],
+    [
+     "",
+     "élus"
+    ],
+    [
+     "et",
+     null
+    ],
+    [
+     "lui à l'aile roi",
+     "les droits"
+    ],
+    [
+     "c'est très complexe",
+     null
+    ]
+   ],
+   "176": [
+    [
+     "moyen",
+     null
+    ],
+    [
+     "d'avoir",
+     "de t'avoir"
+    ],
+    [
+     "du",
+     null
+    ],
+    [
+     "contre-jeu",
+     "contrôle"
+    ],
+    [
+     "alors",
+     null
+    ],
+    [
+     "quel",
+     "quelle"
+    ],
+    [
+     "a été votre coup ce fut dame si j'ai quatre très",
+     null
+    ],
+    [
+     "bon",
+     "bons"
+    ],
+    [
+     "très",
+     null
+    ]
+   ],
+   "181": [
+    [
+     "pions",
+     null
+    ],
+    [
+     "à l'aile roi Sinon ils vont perdre",
+     "droit"
+    ],
+    [
+     "il faut créer des menaces h3",
+     null
+    ]
+   ],
+   "185": [
+    [
+     "kasparov continue son offensive",
+     null
+    ],
+    [
+     "à l'aile dame",
+     "allèles dames"
+    ],
+    [
+     "et",
+     null
+    ],
+    [
+     "contre-attaque à l'aile",
+     "contre attaque allait le"
+    ],
+    [
+     "roi lequel arrivera le premier les joueurs",
+     null
+    ]
+   ],
+   "187": [
+    [
+     "anatoly karpov",
+     null
+    ],
+    [
+     "semble",
+     "semblent"
+    ],
+    [
+     "nerveux clara la mère de gary aussi l'attaquant va-t-il",
+     null
+    ]
+   ],
+   "188": [
+    [
+     "imposer son point de vue",
+     null
+    ],
+    [
+     "au défenseur",
+     "aux défenseurs"
+    ],
+    [
+     "au 32e coup",
+     null
+    ],
+    [
+     "Gary",
+     "garry"
+    ],
+    [
+     "kasparov view damas icfa voyons ce qu'en pense karpov",
+     null
+    ]
+   ],
+   "189": [
+    [
+     "quand il",
+     null
+    ],
+    [
+     "a dû",
+     "est de"
+    ],
+    [
+     "défendre la position",
+     null
+    ],
+    [
+     "il l'a fait de la",
+     ""
+    ],
+    [
+     "meilleure façon je",
+     null
+    ],
+    [
+     "dois dire",
+     "dirais"
+    ],
+    [
+     "que la",
+     null
+    ],
+    [
+     "manœuvre",
+     "manoeuvre"
+    ],
+    [
+     "du",
+     null
+    ],
+    [
+     "32e",
+     "dix30 deuxième"
+    ],
+    [
+     "coup",
+     null
+    ],
+    [
+     "dame A6",
+     "d'un"
+    ]
+   ],
+   "192": [
+    [
+     "3 f de prendre trois répond kasparov au 36e",
+     null
+    ],
+    [
+     "dame E4 prend E3 échec",
+     "dames quatre ans et trois échecs"
+    ],
+    [
+     "roi",
+     null
+    ],
+    [
+     "G1 H1",
+     "gh1"
+    ],
+    [
+     "les",
+     null
+    ],
+    [
+     "coups",
+     "coûts"
+    ],
+    [
+     "sont joués à toute allure",
+     null
+    ]
+   ],
+   "196": [
+    [
+     "Roi H1 G1",
+     "chargé un"
+    ],
+    [
+     "tour",
+     null
+    ],
+    [
+     "F8 D8",
+     "et fuite des huit"
+    ],
+    [
+     "le 40e coup est exécuté que pense kasparov",
+     null
+    ]
+   ],
+   "197": [
+    [
+     "c'est pas clair la position est incertaine je pense que c'est à peu près",
+     null
+    ],
+    [
+     "égal",
+     "égales"
+    ],
+    [
+     "j'ai trop voulu gagner ma",
+     null
+    ]
+   ],
+   "198": [
+    [
+     "position était dangereuse je pense que ça devrait",
+     null
+    ],
+    [
+     "être nul",
+     "mieux"
+    ],
+    [
+     "maintenant ça",
+     null
+    ],
+    [
+     "devrait",
+     "doit"
+    ],
+    [
+     "être",
+     null
+    ],
+    [
+     "nul",
+     "ni où ni"
+    ],
+    [
+     "quand",
+     null
+    ],
+    [
+     "avez-vous",
+     "avez vous"
+    ],
+    [
+     "préparé cette",
+     null
+    ]
+   ],
+   "208": [
+    [
+     "fidèle à son habitude karpov a commencé par",
+     null
+    ],
+    [
+     "D4 et",
+     "des 4es"
+    ],
+    [
+     "kasparov réplique à nouveau par une défense grünfeld la surprise va",
+     null
+    ]
+   ],
+   "209": [
+    [
+     "venir du challenger au 11e coup en jouant",
+     null
+    ],
+    [
+     "fou E3 H6",
+     "fouet 3,6"
+    ],
+    [
+     "commentaire de garry",
+     null
+    ]
+   ],
+   "213": [
+    [
+     "je pense que sa réputation ce système ça semble évident",
+     null
+    ],
+    [
+     "Comment se fait-il qu'il y ait une lacune aussi importante",
+     "qu'une"
+    ]
+   ],
+   "217": [
+    [
+     "prend",
+     null
+    ],
+    [
+     "D2",
+     "des deux"
+    ],
+    [
+     "nous sommes entrés dans la phase de la finale les noirs se",
+     null
+    ],
+    [
+     "préparent",
+     "prépare"
+    ],
+    [
+     "à défendre",
+     null
+    ],
+    [
+     "leur position Karpov",
+     "leurs positions"
+    ]
+   ],
+   "219": [
+    [
+     "plusieurs possibilités gecas suivi de g5",
+     null
+    ],
+    [
+     "Il a joué un bon coup H4 H5",
+     "qui la joue à mon cou"
+    ],
+    [
+     "c'est peut-être un problème d'avoir trop de plans il avait",
+     null
+    ]
+   ],
+   "220": [
+    [
+     "plusieurs plans h5 suivi de",
+     null
+    ],
+    [
+     "H6 ou bien",
+     "hachis souvient"
+    ],
+    [
+     "g4 g5 ou bien h5 suivi de h5",
+     null
+    ],
+    [
+     "prend G6 et tour H2",
+     "pranger 6e c'est toi âges"
+    ],
+    [
+     "de",
+     null
+    ],
+    [
+     "toute",
+     "toutes"
+    ]
+   ],
+   "221": [
+    [
+     "façon il a un",
+     "façons et la"
+    ],
+    [
+     "net avantage karpov a accentué son pressing en quelques coups il joue au 20e",
+     null
+    ],
+    [
+     "coup",
+     "couach"
+    ]
+   ],
+   "222": [
+    [
+     "H5 prend G6",
+     "cinq rangées 6"
+    ],
+    [
+     "kasparov réplique par h7",
+     null
+    ],
+    [
+     "prend G6",
+     "pranger 6"
+    ],
+    [
+     "karpov",
+     null
+    ],
+    [
+     "a-t-il",
+     "at il"
+    ],
+    [
+     "choisi le meilleur plan en jouant tour",
+     null
+    ],
+    [
+     "H1 H2 au",
+     "à chez h2o"
+    ]
+   ],
+   "223": [
+    [
+     "21e coup c'est un bon",
+     null
+    ],
+    [
+     "plan",
+     "point"
+    ],
+    [
+     "parce que maintenant il veut m'obliger à échanger les tours sur la colonne h et pousser",
+     null
+    ]
+   ],
+   "224": [
+    [
+     "ensuite",
+     null
+    ],
+    [
+     "E4 E5",
+     "le cas de"
+    ],
+    [
+     "cette situation convient",
+     null
+    ],
+    [
+     "à",
+     ""
+    ],
+    [
+     "son style il a réfléchi beaucoup de temps cherchant à trouver le bon plan il a senti qu'il avait un grand",
+     null
+    ]
+   ],
+   "228": [
+    [
+     "des tours",
+     "détour"
+    ],
+    [
+     "il va jouer ensuite g5 et je vais obtenir une mauvaise finale la partie sera ajournée",
+     null
+    ],
+    [
+     "Et",
+     "du coup c'est"
+    ],
+    [
+     "vous",
+     null
+    ]
+   ],
+   "229": [
+    [
+     "souffrirez non seulement je vais souffrir mais je vais probablement perdre parce qu'il",
+     null
+    ],
+    [
+     "y a",
+     "ya"
+    ],
+    [
+     "un net avantage pour les",
+     null
+    ],
+    [
+     "Blancs",
+     "bleus tant"
+    ],
+    [
+     "donc c'est mieux",
+     null
+    ]
+   ],
+   "232": [
+    [
+     "les deux joueurs se lancent des regards",
+     null
+    ],
+    [
+     "meurtriers",
+     "meurtrier"
+    ],
+    [
+     "kasparov va-t-il réussir à desserrer l'étau du challenger après le",
+     null
+    ]
+   ],
+   "234": [
+    [
+     "est encore mauvaise mais par contre ici les blancs doivent jouer de manière très précise la valeur d'un coup est très",
+     null
+    ],
+    [
+     "importante",
+     "important"
+    ]
+   ],
+   "237": [
+    [
+     "parce que si je peux échanger quelques pièces je",
+     null
+    ],
+    [
+     "vais",
+     "veux"
+    ],
+    [
+     "obtenir",
+     null
+    ],
+    [
+     "la nulle Regardez",
+     "le nul gardez"
+    ],
+    [
+     "j'ai",
+     null
+    ],
+    [
+     "échangé",
+     "changé"
+    ],
+    [
+     "les pions",
+     null
+    ],
+    [
+     "j'ai",
+     "chez"
+    ],
+    [
+     "détruit son",
+     null
+    ],
+    [
+     "centre",
+     "ensemble"
+    ],
+    [
+     "qui reste néanmoins puissant et",
+     null
+    ]
+   ],
+   "238": [
+    [
+     "une attaque contre",
+     null
+    ],
+    [
+     "mon roi",
+     "moi"
+    ],
+    [
+     "la bataille est à son paroxysme karpov va-t-il réussir à concrétiser son",
+     null
+    ]
+   ],
+   "240": [
+    [
+     "qu'en",
+     null
+    ],
+    [
+     "pense",
+     "pensent ceux"
+    ],
+    [
+     "kasparov ici",
+     null
+    ],
+    [
+     "il a fait une erreur typique",
+     "la finir horrifique"
+    ],
+    [
+     "une erreur psychologique",
+     null
+    ]
+   ],
+   "241": [
+    [
+     "à la place il aurait dû pousser le pion f3 f4 fait sa position était presque gagnante parce que maintenant si je joue",
+     null
+    ],
+    [
+     "fou E6",
+     "faut aussi"
+    ],
+    [
+     "g8",
+     null
+    ]
+   ],
+   "243": [
+    [
+     "vous ne pouvez pas vous libérer en jouant g6 g5",
+     null
+    ],
+    [
+     "",
+     "animaux"
+    ],
+    [
+     "à cause de",
+     null
+    ],
+    [
+     "E4 E5",
+     "4,5"
+    ],
+    [
+     "échec suivi de f4 f5 si je joue autour des 8 6 8 à leur tour",
+     null
+    ]
+   ],
+   "248": [
+    [
+     "Tour C2 fut",
+     "depuis"
+    ],
+    [
+     "le coup qui me fit",
+     null
+    ],
+    [
+     "manquer",
+     "manqué"
+    ],
+    [
+     "la victoire parce qu'ici vous êtes d'accord",
+     null
+    ],
+    [
+     "qu'après",
+     "qu"
+    ],
+    [
+     "après",
+     null
+    ],
+    [
+     "F4",
+     "un prêche 4"
+    ],
+    [
+     "la position est",
+     null
+    ]
+   ],
+   "253": [
+    [
+     "actuellement j'aurais dû jouer la position mais vous savez j'étais tellement content de faire nul pour moi j'ai senti que",
+     null
+    ],
+    [
+     "c'était",
+     "c'est"
+    ],
+    [
+     "important de sauver",
+     null
+    ]
+   ],
+   "255": [
+    [
+     "sage de continuer mais vous avez besoin d'un autre joueur avec un autre caractère une autre âme j'ai pris cette décision et j'ai gagné",
+     null
+    ],
+    [
+     "la 16e partie",
+     "ma seizième"
+    ]
+   ],
+   "257": [
+    [
+     "c'était proche du",
+     null
+    ],
+    [
+     "gain Je l'ai raté",
+     "mannequin les rater"
+    ],
+    [
+     "quelque part karpov manque le coche il vient de faire",
+     null
+    ]
+   ],
+   "258": [
+    [
+     "match nul le score est de cet ennemi partout à l'issue de cette 15e partie le clan kasparov a eu chaud maintenant écoutons la femme de",
+     null
+    ],
+    [
+     "Garry C'était palpitant",
+     "gary et"
+    ],
+    [
+     "j'étais",
+     null
+    ]
+   ],
+   "259": [
+    [
+     "très nerveuse",
+     null
+    ],
+    [
+     "Clara",
+     "car"
+    ],
+    [
+     "également je suis",
+     null
+    ],
+    [
+     "contente",
+     "content"
+    ],
+    [
+     "que cela soit",
+     null
+    ],
+    [
+     "terminé de",
+     "avis"
+    ],
+    [
+     "cette manière et j'espère que que ça ira mieux dans les prochaines",
+     null
+    ]
+   ],
+   "260": [
+    [
+     "parties pour mon mari avez-vous pensé",
+     null
+    ],
+    [
+     "qu'il allait",
+     "qu'ils allaient"
+    ],
+    [
+     "perdre",
+     null
+    ],
+    [
+     "à",
+     ""
+    ],
+    [
+     "un",
+     null
+    ],
+    [
+     "moment",
+     "homme n'en est pas là"
+    ],
+    [
+     "oui je pensais",
+     null
+    ],
+    [
+     "qu'il allait perdre mais",
+     "qu'ils allaient"
+    ]
+   ],
+   "263": [
+    [
+     "la",
+     null
+    ],
+    [
+     "16e",
+     "seizième"
+    ],
+    [
+     "partie du match",
+     null
+    ],
+    [
+     "jouée",
+     "joué"
+    ],
+    [
+     "le 1er décembre 1990 ouvre le débat sur les ajournements et l'utilisation",
+     null
+    ]
+   ],
+   "265": [
+    [
+     "avait bien résisté il aurait même pu avoir un point",
+     null
+    ],
+    [
+     "d'avance",
+     "d'avancé"
+    ],
+    [
+     "s'il était parvenu à concrétiser son avantage en victoire dans la",
+     null
+    ],
+    [
+     "15e",
+     "quatrième"
+    ],
+    [
+     "partie",
+     null
+    ]
+   ],
+   "291": [
+    [
+     "c'est six points des cinq tours c1 c'est pratiquement perdu",
+     null
+    ],
+    [
+     "pour les Noirs Avez-vous",
+     "polémique avez vous"
+    ],
+    [
+     "analysé cette position auparavant",
+     null
+    ],
+    [
+     "Oui",
+     ""
+    ],
+    [
+     "nous étions arrivés à la",
+     null
+    ]
+   ],
+   "293": [
+    [
+     "était excellente",
+     "étaient excellentes"
+    ],
+    [
+     "pas mauvaise kasparov a pris une sérieuse initiative comment devait-il concrétiser son",
+     null
+    ]
+   ],
+   "299": [
+    [
+     "kasparov",
+     null
+    ],
+    [
+     "met",
+     "mais"
+    ],
+    [
+     "son",
+     null
+    ],
+    [
+     "coup",
+     "coût"
+    ],
+    [
+     "secret sous enveloppe",
+     null
+    ],
+    [
+     "qu'il remet",
+     "qu'ils remettent"
+    ],
+    [
+     "à",
+     null
+    ],
+    [
+     "l'arbitre",
+     "l'arbitré"
+    ],
+    [
+     "les deux camps sont en effervescence",
+     null
+    ]
+   ],
+   "307": [
+    [
+     "la position",
+     null
+    ],
+    [
+     "ajournée",
+     "à journée"
+    ],
+    [
+     "était complexe aucun des experts présents à lyon ne",
+     null
+    ],
+    [
+     "put",
+     "plus"
+    ],
+    [
+     "se prononcer sur l'issue de cette partie",
+     null
+    ]
+   ],
+   "317": [
+    [
+     "nettement",
+     null
+    ],
+    [
+     "avantageuse",
+     "avantageuses"
+    ],
+    [
+     "il cherche la solution qui le conduira",
+     null
+    ],
+    [
+     "à",
+     ""
+    ],
+    [
+     "la victoire pendant que karpov",
+     null
+    ],
+    [
+     "l'observe",
+     "l'observent"
+    ],
+    [
+     "il se",
+     null
+    ]
+   ],
+   "319": [
+    [
+     "il écrit son",
+     null
+    ],
+    [
+     "coup",
+     "coût"
+    ],
+    [
+     "secret la deuxième nuit de veille s'annonce longue pour les joueurs c'est l'heure de la reprise",
+     null
+    ]
+   ],
+   "323": [
+    [
+     "kasparov va exécuter son adversaire au",
+     null
+    ],
+    [
+     "deuxième",
+     "2e"
+    ],
+    [
+     "ajournement",
+     null
+    ],
+    [
+     "en 13 coups et",
+     "entrée secoué"
+    ],
+    [
+     "seulement une heure de jeu",
+     null
+    ],
+    [
+     "Au 102e",
+     "aussant deuxième"
+    ],
+    [
+     "coup",
+     null
+    ]
+   ],
+   "328": [
+    [
+     "partie",
+     null
+    ],
+    [
+     "une autre",
+     "notre"
+    ],
+    [
+     "histoire je pense que dans le prochain match quelque chose",
+     null
+    ],
+    [
+     "devrait",
+     "devait"
+    ],
+    [
+     "être fait pour les ajournements les ordinateurs sont importants mais si vous",
+     null
+    ]
+   ],
+   "330": [
+    [
+     "ceux qui disent que l'ordinateur analysait le deuxième ajournement",
+     null
+    ],
+    [
+     "Nous avons",
+     "ils ont"
+    ],
+    [
+     "vérifié que l'ordinateur ne pouvait analyser mon deuxième",
+     null
+    ],
+    [
+     "ajournement",
+     "jour ne ment"
+    ],
+    [
+     "donc",
+     null
+    ]
+   ],
+   "333": [
+    [
+     "la fin de la controverse à ce sujet",
+     null
+    ],
+    [
+     "Au sujet de",
+     "didier"
+    ],
+    [
+     "cette partie oui",
+     null
+    ],
+    [
+     "Il n'y avait",
+     ""
+    ],
+    [
+     "d'ailleurs pas de controverse",
+     null
+    ],
+    [
+     "Ce",
+     ""
+    ],
+    [
+     "sont des bruits qui ont",
+     null
+    ]
+   ],
+   "334": [
+    [
+     "été",
+     null
+    ],
+    [
+     "répandus",
+     "répandues"
+    ],
+    [
+     "afin de diminuer la portée de ma victoire",
+     null
+    ]
+   ],
+   "335": [
+    [
+     "ainsi la partie est terminée et nous pouvons dire que c'est la capacité de l'homme et non de la machine qui a fait la différence",
+     null
+    ],
+    [
+     "La machine est",
+     "de machines"
+    ],
+    [
+     "très faible ce",
+     null
+    ]
+   ],
+   "345": [
+    [
+     "la",
+     null
+    ],
+    [
+     "17e",
+     "dix septième"
+    ],
+    [
+     "partie se joue le 5 décembre 1990",
+     null
+    ],
+    [
+     "Karpov",
+     "car poc"
+    ],
+    [
+     "a décidé de ne pas prendre de",
+     null
+    ],
+    [
+     "timeout",
+     "time out"
+    ],
+    [
+     "après sa défaite",
+     null
+    ]
+   ],
+   "351": [
+    [
+     "un nouveau coup",
+     null
+    ],
+    [
+     "Je ne",
+     ""
+    ],
+    [
+     "connais pas de",
+     null
+    ],
+    [
+     "partie jouée",
+     "parties jouées"
+    ],
+    [
+     "sur ce registre",
+     null
+    ],
+    [
+     "mais l'idée",
+     "il"
+    ],
+    [
+     "est assez",
+     null
+    ]
+   ],
+   "352": [
+    [
+     "évident prochain coup joué par",
+     null
+    ],
+    [
+     "Karpov est une nouvelle idée",
+     "carte ne valide et"
+    ],
+    [
+     "j'ai décidé de",
+     null
+    ],
+    [
+     "jouer",
+     "jeu"
+    ],
+    [
+     "quelque chose",
+     null
+    ],
+    [
+     "qu'il",
+     "qui"
+    ],
+    [
+     "n'aurait probablement",
+     null
+    ],
+    [
+     "pas analysé",
+     "trop"
+    ]
+   ],
+   "356": [
+    [
+     "positions",
+     null
+    ],
+    [
+     "qu'il",
+     "qui"
+    ],
+    [
+     "n'a pas",
+     null
+    ],
+    [
+     "analysées",
+     "analysé"
+    ],
+    [
+     "à la maison",
+     null
+    ],
+    [
+     "Quand nous nous battons sur l'échiquier",
+     "et vos bâtons soyez chic et"
+    ],
+    [
+     "il n'a aucun avantage",
+     null
+    ]
+   ],
+   "399": [
+    [
+     "par contre pour celui qui mène la danse un plaisir indicible",
+     null
+    ],
+    [
+     "inexplicable",
+     "inexplicables"
+    ],
+    [
+     "se",
+     null
+    ]
+   ],
+   "409": [
+    [
+     "kasparov a compris depuis un moment ce qui lui",
+     null
+    ],
+    [
+     "arrivait",
+     "arrive et"
+    ],
+    [
+     "il sait qu'il va perdre cette partie il n'arrivera pas à remonter la pente",
+     null
+    ]
+   ],
+   "419": [
+    [
+     "match débute le 8 décembre 1990 au palais des congrès devant une salle",
+     null
+    ],
+    [
+     "archi-comble",
+     "archi comble"
+    ],
+    [
+     "kasparov a subi une défaite",
+     null
+    ]
+   ],
+   "420": [
+    [
+     "lors de la",
+     null
+    ],
+    [
+     "17e",
+     "dix septième"
+    ],
+    [
+     "partie mais les grands champions dans l'histoire des échecs ont démontré qu'une défaite n'était pas suffisante pour entamer leur",
+     null
+    ]
+   ],
+   "424": [
+    [
+     "habitude pendant ce match",
+     null
+    ],
+    [
+     "essaye-t-il",
+     "et c'est utile"
+    ],
+    [
+     "d'irriter son adversaire quoi qu'il en soit il faudra se battre",
+     null
+    ]
+   ],
+   "437": [
+    [
+     "seconde en c'est typiquement karpov",
+     null
+    ],
+    [
+     "Quelquefois",
+     "cette fois"
+    ],
+    [
+     "il fait confiance à ses seconds",
+     null
+    ],
+    [
+     "Il vérifie",
+     "ils vérifient"
+    ],
+    [
+     "pas tout",
+     null
+    ],
+    [
+     "par lui-même",
+     ""
+    ],
+    [
+     "vous",
+     null
+    ]
+   ],
+   "438": [
+    [
+     "voulez dire que vous ne faites jamais confiance à vos",
+     null
+    ],
+    [
+     "seconds et",
+     "cependant est"
+    ],
+    [
+     "que vous vérifiez",
+     null
+    ],
+    [
+     "toutes leurs analyses",
+     "tout leur analyse"
+    ],
+    [
+     "oui je vérifie toutes les analyses quelquefois",
+     null
+    ]
+   ],
+   "464": [
+    [
+     "extrêmement précise pour concrétiser votre avantage oui c'est typiquement du karpov mon cavalier n'est pas très bien",
+     null
+    ],
+    [
+     "placé son fou est fort mes pions B2",
+     "passé s'en fout"
+    ],
+    [
+     "et",
+     null
+    ],
+    [
+     "E4 sont relativement",
+     "former pions b 2 400"
+    ]
+   ],
+   "467": [
+    [
+     "tours bientôt en fuite des huit tours b sont au bessat cavaillé b5",
+     null
+    ],
+    [
+     "tour B1 tour F8 B8 tour B5 tour B5 cavalier B5 tour B5 tour A8",
+     "tomber cinq tours à huit"
+    ],
+    [
+     "échec et mat",
+     null
+    ]
+   ],
+   "473": [
+    [
+     "nous pouvons résumer la situation",
+     null
+    ],
+    [
+     "Karpov",
+     "cette carte off"
+    ],
+    [
+     "est venu",
+     null
+    ],
+    [
+     "préparé",
+     "préparer"
+    ],
+    [
+     "il a joué son ouverture ça n'a pas",
+     null
+    ]
+   ],
+   "474": [
+    [
+     "marché vous aviez une meilleure position",
+     null
+    ],
+    [
+     "",
+     "que"
+    ],
+    [
+     "vous avez joué six bons coups consécutifs pour obtenir",
+     null
+    ],
+    [
+     "celle-ci",
+     "celle ci"
+    ],
+    [
+     "le cavalier va vers",
+     null
+    ],
+    [
+     "D5",
+     "des 5"
+    ],
+    [
+     "ce qui veut",
+     null
+    ]
+   ],
+   "475": [
+    [
+     "dire que les noirs sont perdus absolument kasparov",
+     null
+    ],
+    [
+     "ajourne",
+     "à journaux"
+    ],
+    [
+     "la partie il réfléchira 20 minutes pour mettre son",
+     null
+    ]
+   ],
+   "489": [
+    [
+     "années il donne des idées",
+     null
+    ],
+    [
+     "C'est",
+     ""
+    ],
+    [
+     "plus facile que quand vous travaillez",
+     null
+    ],
+    [
+     "seul",
+     "sommes"
+    ],
+    [
+     "pas",
+     null
+    ]
+   ],
+   "490": [
+    [
+     "tout à fait seul puisque le grand maître américain",
+     null
+    ],
+    [
+     "Ron Henley",
+     "ronen l'est"
+    ],
+    [
+     "ainsi que le grand maître",
+     null
+    ]
+   ],
+   "491": [
+    [
+     "hongrois lajos",
+     null
+    ],
+    [
+     "Portisch",
+     "sportifs"
+    ],
+    [
+     "furent ses conseillers pendant ce championnat",
+     null
+    ]
+   ],
+   "508": [
+    [
+     "inhabituel pour karpov il affaiblit sa structure",
+     null
+    ],
+    [
+     "de pions",
+     "d'options"
+    ],
+    [
+     "c'est la fierté de sa position je suis revenu de f4",
+     null
+    ],
+    [
+     "en H6",
+     "match"
+    ]
+   ],
+   "515": [
+    [
+     "partie",
+     null
+    ],
+    [
+     "ouverte Les pièces noires",
+     "au verset qui"
+    ],
+    [
+     "sont actives regardez",
+     null
+    ],
+    [
+     "cavalier C5 tour prend B6 cavalier C5",
+     "cavaliers ses 5 îles sous-le-vent trempée six cavaliers c'est"
+    ]
+   ],
+   "525": [
+    [
+     "en crue déjà on commençait à parler",
+     null
+    ],
+    [
+     "Non non attendez attendez",
+     "en attendant"
+    ],
+    [
+     "après",
+     null
+    ],
+    [
+     "dame",
+     "dans"
+    ],
+    [
+     "b2 il",
+     null
+    ],
+    [
+     "y a",
+     "ya"
+    ],
+    [
+     "seulement un coup pour essayer de gagner",
+     null
+    ]
+   ],
+   "529": [
+    [
+     "partir être ajournée",
+     null
+    ],
+    [
+     "qu'il faudrait",
+     "il faudra"
+    ],
+    [
+     "analyser je voulais bien préparé je n'étais pas",
+     null
+    ],
+    [
+     "préparé",
+     "prêt"
+    ],
+    [
+     "psychologiquement pour gagner cette partie",
+     null
+    ]
+   ],
+   "531": [
+    [
+     "j'ai évité cette journée et",
+     null
+    ],
+    [
+     "ne pas trop",
+     "notre"
+    ],
+    [
+     "gaspiller mon",
+     null
+    ],
+    [
+     "influence",
+     "infinie"
+    ],
+    [
+     "et comme résultat j'ai une analyse très difficile pour mon",
+     null
+    ]
+   ],
+   "538": [
+    [
+     "Bien sûr Kasparov aurait dû",
+     "fallait"
+    ],
+    [
+     "gagner cette partie mais",
+     null
+    ],
+    [
+     "il",
+     ""
+    ],
+    [
+     "n'a",
+     null
+    ],
+    [
+     "",
+     "pas"
+    ],
+    [
+     "voulu prendre aucun risque",
+     null
+    ],
+    [
+     "car il avait un point d'avance",
+     "et d'un erp en avance"
+    ],
+    [
+     "dans ce match",
+     null
+    ]
+   ],
+   "552": [
+    [
+     "la bataille sera sans concession ce qui augure un superbe combat entre les deux hommes l'ouverture",
+     null
+    ],
+    [
+     "espagnole",
+     "espagnol"
+    ],
+    [
+     "a été jouée de manière déterminée de la part du",
+     null
+    ]
+   ],
+   "553": [
+    [
+     "challenger kasparov ne s'en laisse pas compter il essaye de prendre l'initiative rapidement en jouant une variante",
+     null
+    ],
+    [
+     "tranchante",
+     "tranchantes"
+    ]
+   ],
+   "555": [
+    [
+     "choisissent ionel pour détruire la chaîne centrale de pions une conséquence",
+     null
+    ],
+    [
+     "le roi noir",
+     "non au nord"
+    ],
+    [
+     "se",
+     null
+    ],
+    [
+     "trouve",
+     "retrouve"
+    ],
+    [
+     "affaibli",
+     null
+    ],
+    [
+     "Avez-vous",
+     "avez vous"
+    ],
+    [
+     "été surpris par le jeu",
+     null
+    ]
+   ],
+   "556": [
+    [
+     "agressif de",
+     null
+    ],
+    [
+     "Karpov",
+     "carter"
+    ],
+    [
+     "non c'est la",
+     null
+    ],
+    [
+     "conséquence psychologique",
+     "conséquences psychologiques"
+    ],
+    [
+     "de la",
+     null
+    ],
+    [
+     "19e",
+     "dix neuvième"
+    ],
+    [
+     "partie probablement j'ai gagné",
+     null
+    ],
+    [
+     "cette 20e",
+     "sept maintiennent"
+    ],
+    [
+     "partie en proposant",
+     null
+    ]
+   ],
+   "558": [
+    [
+     "les blancs",
+     null
+    ],
+    [
+     "doivent avoir",
+     "d'avoir"
+    ],
+    [
+     "confiance dans ce type",
+     null
+    ],
+    [
+     "de position",
+     "d'opposition"
+    ],
+    [
+     "vous",
+     null
+    ],
+    [
+     "devez sacrifier",
+     "avez sacré fils"
+    ],
+    [
+     "du matériel",
+     null
+    ],
+    [
+     "Positionnellement vous n'êtes",
+     "positionnement"
+    ],
+    [
+     "pas très bien parce qu'il a",
+     null
+    ],
+    [
+     "l'avantage au centre",
+     "davantage aux chambres"
+    ],
+    [
+     "vous devez",
+     null
+    ]
+   ],
+   "559": [
+    [
+     "attaquer attaquer sans",
+     null
+    ],
+    [
+     "hésiter Son psychologue lui a peut-être suggéré",
+     "édicter peut être suggérer"
+    ],
+    [
+     "de jouer de manière agressive",
+     null
+    ]
+   ],
+   "563": [
+    [
+     "nul dans la 20e j'étais programmé pour le briser",
+     null
+    ],
+    [
+     "et je l'ai",
+     "ridley"
+    ],
+    [
+     "brisé",
+     null
+    ],
+    [
+     "J'ai",
+     ""
+    ],
+    [
+     "choisi une variante aiguë",
+     null
+    ]
+   ],
+   "571": [
+    [
+     "l'iséroise qui me semblait",
+     null
+    ],
+    [
+     "il semblait",
+     "tu sembles"
+    ],
+    [
+     "surpris karpov a mis son roi en sécurité mais kasparov va essayer de",
+     null
+    ]
+   ],
+   "575": [
+    [
+     "blanches ils ont l'initiative",
+     null
+    ],
+    [
+     "Regardez",
+     "sert d"
+    ],
+    [
+     "il ya cette pièce à",
+     null
+    ],
+    [
+     "l'attaque",
+     "l'attack"
+    ],
+    [
+     "quelque chose",
+     null
+    ],
+    [
+     "peut arriver",
+     "quoi"
+    ],
+    [
+     "le style de gary est en harmonie",
+     null
+    ]
+   ],
+   "584": [
+    [
+     "Là mon roi",
+     "l'un mauroy"
+    ],
+    [
+     "est très faible près qu'à liège déjà trop de pièces à",
+     null
+    ],
+    [
+     "l'attaque",
+     "l'attaqué"
+    ],
+    [
+     "pour un pauvre",
+     null
+    ],
+    [
+     "roi",
+     ""
+    ],
+    [
+     "kasparov veut démontrer",
+     null
+    ]
+   ],
+   "588": [
+    [
+     "maintenant j'ai joué",
+     null
+    ],
+    [
+     "F prend E4",
+     "en écosse"
+    ],
+    [
+     "ce",
+     null
+    ],
+    [
+     "coup est",
+     "souhait"
+    ],
+    [
+     "très utile parce",
+     null
+    ],
+    [
+     "qu'en",
+     "qu en"
+    ],
+    [
+     "cas d'extrême urgence je",
+     null
+    ],
+    [
+     "peux",
+     "compte"
+    ],
+    [
+     "toujours jouer cavalier",
+     null
+    ],
+    [
+     "D3",
+     "détroit"
+    ],
+    [
+     "pour boucher le",
+     null
+    ]
+   ],
+   "603": [
+    [
+     "kharkov ils jouent des",
+     null
+    ],
+    [
+     "coups",
+     "coûts"
+    ],
+    [
+     "généraux",
+     null
+    ],
+    [
+     "qui ne",
+     ""
+    ],
+    [
+     "sont pas bons",
+     null
+    ],
+    [
+     "Il ne",
+     ""
+    ],
+    [
+     "cherche pas",
+     null
+    ],
+    [
+     "le meilleur coup",
+     "de meilleurs coûts"
+    ],
+    [
+     "dans",
+     null
+    ]
+   ],
+   "605": [
+    [
+     "sommes pas dans une échelle d'évaluation normale",
+     null
+    ],
+    [
+     "Il a un",
+     ""
+    ],
+    [
+     "très grand avantage resam et au centre j'ai une forte attaque contre son",
+     null
+    ],
+    [
+     "roi Vous devez adapter",
+     "droit d'adapter"
+    ],
+    [
+     "votre façon de penser à",
+     null
+    ]
+   ],
+   "606": [
+    [
+     "la situation qui se présente",
+     null
+    ],
+    [
+     "sur l'échiquier Karpov",
+     "très chic et car ce poste"
+    ],
+    [
+     "n'a pu le faire",
+     null
+    ],
+    [
+     "Il a joué un coup",
+     "l'ajout à bruz"
+    ],
+    [
+     "normal",
+     null
+    ],
+    [
+     "qui perd de",
+     "qu'ils perdent"
+    ],
+    [
+     "manière forcée revenons au 24e coup de",
+     null
+    ]
+   ],
+   "611": [
+    [
+     "ces tours 6 puisque vous défendez votre",
+     null
+    ],
+    [
+     "pion H6 et vous",
+     "page 6"
+    ],
+    [
+     "vous préparez connecté au tour",
+     null
+    ]
+   ],
+   "629": [
+    [
+     "vu quelques variantes",
+     null
+    ],
+    [
+     "les blancs",
+     "et blanc"
+    ],
+    [
+     "sont gagnants cette pièce en impacts de foudre cavaliers deux tours et madame il",
+     null
+    ]
+   ],
+   "630": [
+    [
+     "a quelques pièces qui",
+     null
+    ],
+    [
+     "protègent",
+     "protège"
+    ],
+    [
+     "son roi liche autour des lions sont formés on peut échanger un cavalier contre un pion",
+     null
+    ],
+    [
+     "une pièce d'attaque contre une",
+     "d'une"
+    ],
+    [
+     "pièce de",
+     null
+    ],
+    [
+     "défense",
+     "pâques compte une caisse"
+    ]
+   ],
+   "640": [
+    [
+     "trouvait sur f5 échec bref c'est joris il faut aussi séché croit végétalisée qui vous prend",
+     null
+    ],
+    [
+     "D5 échec fou prend B7 gagne une tour",
+     "dé ses échecs et ses contours"
+    ],
+    [
+     "alors vous avez fait un bon",
+     null
+    ]
+   ],
+   "654": [
+    [
+     "D'abord vous donnez",
+     "barre ou donner"
+    ],
+    [
+     "une pièce ensuite vous",
+     null
+    ],
+    [
+     "sacrifiez",
+     "sacrifier"
+    ],
+    [
+     "une autre pièce il a tué le",
+     null
+    ],
+    [
+     "fou B2 mais à présent mon fou B1 devient très fort Vous avez",
+     "souper de l'impreza m'en fous des indiens trèfle a"
+    ],
+    [
+     "gagné des temps qui",
+     null
+    ]
+   ],
+   "657": [
+    [
+     "suffisant",
+     null
+    ],
+    [
+     "Il a joué fou C8",
+     "des jouets pousser mais"
+    ],
+    [
+     "j'ai joué",
+     null
+    ],
+    [
+     "dame H4 échec",
+     "deux matchs catéchèse"
+    ],
+    [
+     "s'il",
+     null
+    ],
+    [
+     "joue roi",
+     "jouera"
+    ],
+    [
+     "g8 je joue",
+     null
+    ],
+    [
+     "roi H2",
+     "rage de"
+    ],
+    [
+     "il",
+     null
+    ],
+    [
+     "n'y a",
+     "ya"
+    ],
+    [
+     "plus de défense",
+     null
+    ]
+   ],
+   "679": [
+    [
+     "nous allons assister",
+     null
+    ],
+    [
+     "à",
+     ""
+    ],
+    [
+     "un",
+     null
+    ],
+    [
+     "chef-d'œuvre",
+     "chef-d'oeuvre"
+    ],
+    [
+     "tactique de garry kasparov le champion est très",
+     null
+    ],
+    [
+     "ému",
+     "émue"
+    ],
+    [
+     "tendu nerveux",
+     null
+    ]
+   ],
+   "682": [
+    [
+     "une dernière vérification des variantes",
+     null
+    ],
+    [
+     "calculées",
+     "calculé"
+    ],
+    [
+     "auparavant s'impose la tension",
+     null
+    ]
+   ],
+   "683": [
+    [
+     "est à son comble dans la salle kasparov",
+     null
+    ],
+    [
+     "joue",
+     "view"
+    ],
+    [
+     "son 34e",
+     null
+    ],
+    [
+     "coup dame H4 prend H6 échec",
+     "coude à mach 4 frange six échecs"
+    ],
+    [
+     "sacrifiant sa dame ce",
+     null
+    ]
+   ],
+   "684": [
+    [
+     "coup",
+     "coût"
+    ],
+    [
+     "est le dernier coup de massue spectaculaire qui achève le challenger",
+     null
+    ]
+   ],
+   "690": [
+    [
+     "je pense par ailleurs partie mais c'est la plus efficace en tout cas pour le",
+     null
+    ],
+    [
+     "public Merci",
+     "groupe"
+    ],
+    [
+     "c'est la joie dans le fion kasparov",
+     null
+    ]
+   ],
+   "704": [
+    [
+     "punition le challenger ne s'avoue jamais",
+     null
+    ],
+    [
+     "vaincu",
+     "vaincue"
+    ],
+    [
+     "et kasparov qui le connaît bien s'en méfiera jusqu'à la fin du match",
+     null
+    ]
+   ],
+   "709": [
+    [
+     "lui aurait donné",
+     null
+    ],
+    [
+     "l'avantage Karpov",
+     "un avantage car coiffe"
+    ],
+    [
+     "aurait pu prendre",
+     null
+    ],
+    [
+     "l'avantage",
+     "l'avantagé"
+    ],
+    [
+     "mais",
+     null
+    ],
+    [
+     "Un coup",
+     "coûte"
+    ],
+    [
+     "typiquement karpov",
+     null
+    ],
+    [
+     "Il",
+     "je"
+    ],
+    [
+     "joue",
+     null
+    ],
+    [
+     "fou C2",
+     "sous scellés"
+    ],
+    [
+     "j'ai joué roi",
+     null
+    ],
+    [
+     "H8",
+     "suite"
+    ],
+    [
+     "et il a joué sous",
+     null
+    ]
+   ],
+   "719": [
+    [
+     "solution rapide sous peine d'étouffement après le 22e coup",
+     null
+    ],
+    [
+     "blanc d'Anatoly",
+     "blandin anatoli"
+    ],
+    [
+     "karpov cavaliers ces trois des cinq retrouvant",
+     null
+    ]
+   ],
+   "725": [
+    [
+     "verra ce qui va lui procurer du jeu plus tard",
+     null
+    ],
+    [
+     "les noirs sont bien",
+     "combien qui"
+    ],
+    [
+     "j'ai joué",
+     null
+    ],
+    [
+     "fou",
+     "michou"
+    ],
+    [
+     "prend",
+     null
+    ],
+    [
+     "D5 Il a joué",
+     "des cinq jouer"
+    ],
+    [
+     "cavalier pan",
+     null
+    ]
+   ],
+   "755": [
+    [
+     "dévoilée par",
+     null
+    ],
+    [
+     "l'arbitre",
+     "l'arbitré"
+    ],
+    [
+     "principal kasparov nous en parle je dois admettre qu'il a",
+     null
+    ],
+    [
+     "joué",
+     "eu"
+    ],
+    [
+     "le meilleur",
+     null
+    ]
+   ],
+   "758": [
+    [
+     "avoir six ou s'éclater totalement gagnant pour les blancs",
+     null
+    ],
+    [
+     "Dame E5 dame prend E5 échec D prend E5 C'est une finale",
+     "d'un médecin il reprend ainsi que chez des produits finals"
+    ],
+    [
+     "dangereuse",
+     null
+    ]
+   ],
+   "759": [
+    [
+     "de",
+     null
+    ],
+    [
+     "nombreuses heures",
+     "nombreux heurts"
+    ],
+    [
+     "nocturnes ont été",
+     null
+    ],
+    [
+     "consacrées",
+     "consacrés"
+    ],
+    [
+     "à cette position les ajournements ne suffisent pas toujours au champion pour déceler toutes",
+     null
+    ]
+   ],
+   "762": [
+    [
+     "je veux dire les êtres humains",
+     null
+    ],
+    [
+     "Il ne",
+     ""
+    ],
+    [
+     "reste",
+     null
+    ],
+    [
+     "plus",
+     "que"
+    ],
+    [
+     "beaucoup de pièces sur l'échiquier après",
+     null
+    ],
+    [
+     "10 heures d'analyse",
+     "deezer d'analystes"
+    ],
+    [
+     "dans notre camp et",
+     null
+    ],
+    [
+     "10 heures d'analyse dans le camp de",
+     "deezer d'alice d'entendre"
+    ],
+    [
+     "karpov",
+     null
+    ]
+   ],
+   "763": [
+    [
+     "nous",
+     ""
+    ],
+    [
+     "n'avions pas encore de",
+     null
+    ],
+    [
+     "conclusion",
+     "prix"
+    ],
+    [
+     "quand vous",
+     null
+    ],
+    [
+     "êtes arrivé",
+     "arrivez"
+    ],
+    [
+     "devant l'échiquier",
+     null
+    ],
+    [
+     "Karpov et",
+     "car pas fait"
+    ],
+    [
+     "vous ne",
+     null
+    ],
+    [
+     "saviez",
+     "savez"
+    ],
+    [
+     "toujours pas ce qui allait arriver",
+     null
+    ]
+   ],
+   "772": [
+    [
+     "karpov n'a pas saisi sa chance il continue pendant",
+     null
+    ],
+    [
+     "30",
+     "trente"
+    ],
+    [
+     "coups à jouer une position complètement",
+     null
+    ],
+    [
+     "égale",
+     "égal"
+    ],
+    [
+     "essayant",
+     null
+    ]
+   ],
+   "774": [
+    [
+     "nulle inévitable le score est à présent de 11 et demi à neuf et demi kasparov est",
+     null
+    ],
+    [
+     "à",
+     ""
+    ],
+    [
+     "un",
+     null
+    ],
+    [
+     "demi-point",
+     "demi point"
+    ],
+    [
+     "du titre qui va se jouer le samedi suivant retrouvons",
+     null
+    ]
+   ],
+   "778": [
+    [
+     "l'histoire retiendra cette date car",
+     null
+    ],
+    [
+     "Garry",
+     "gary"
+    ],
+    [
+     "kasparov va marquer le",
+     null
+    ],
+    [
+     "demi-point",
+     "demi point"
+    ],
+    [
+     "nécessaire qui fera de lui le nouveau",
+     null
+    ]
+   ],
+   "780": [
+    [
+     "chaud la partie du jour dans les studios de tf1 en présence de michel noir maire de lyon qui a contribué à la tenue",
+     null
+    ],
+    [
+     "et",
+     ""
+    ],
+    [
+     "à la réussite de cet événement kasparov",
+     null
+    ]
+   ],
+   "785": [
+    [
+     "lorsque ici la position n'est pas très agréable pour les blancs il pousse son",
+     null
+    ],
+    [
+     "pion",
+     "client"
+    ],
+    [
+     "vers le cavalier malheureusement",
+     null
+    ]
+   ],
+   "798": [
+    [
+     "causes aussi on peut pas prendre",
+     null
+    ],
+    [
+     "à",
+     "la"
+    ],
+    [
+     "cause de",
+     null
+    ],
+    [
+     "C4",
+     "ces quatre"
+    ],
+    [
+     "voilà tout le blâme et un clouage donc sur l'avarié sur la dame de donc à se positionner de notes",
+     null
+    ]
+   ],
+   "801": [
+    [
+     "C'est difficile de prendre",
+     "ce sera tout"
+    ],
+    [
+     "avec des pompes on esquisse hildebrand arrive cavaliers cavalières 17 mois ici maintenant",
+     null
+    ],
+    [
+     "cavalier",
+     "qu'elle est"
+    ],
+    [
+     "prend",
+     null
+    ],
+    [
+     "pion",
+     "puis on"
+    ],
+    [
+     "prend six week-ends jours",
+     null
+    ]
+   ],
+   "825": [
+    [
+     "j'avais le choix entre sacrifier immédiatement ou garder une paire de fou solide au centre",
+     null
+    ],
+    [
+     "et",
+     ""
+    ],
+    [
+     "j'ai",
+     null
+    ],
+    [
+     "préféré garder",
+     "regardé"
+    ],
+    [
+     "ma",
+     null
+    ],
+    [
+     "paire de fous",
+     "bien ce free to conditions"
+    ],
+    [
+     "après",
+     null
+    ],
+    [
+     "B3",
+     "b trois"
+    ]
+   ],
+   "829": [
+    [
+     "important que je puisse changer",
+     null
+    ],
+    [
+     "",
+     "jour"
+    ],
+    [
+     "les dames et",
+     null
+    ],
+    [
+     "",
+     "c'est"
+    ],
+    [
+     "à ce",
+     null
+    ],
+    [
+     "moment-là c'est nul",
+     "moment là les nuls"
+    ],
+    [
+     "immédiatement aux fausses pistes",
+     null
+    ]
+   ],
+   "836": [
+    [
+     "mon roi est très bien placé et par",
+     null
+    ],
+    [
+     "mes pions Si",
+     "métier on goûte ou king"
+    ],
+    [
+     "vous allez vers trop vers les",
+     null
+    ]
+   ],
+   "837": [
+    [
+     "droits à ce",
+     null
+    ],
+    [
+     "moment-là",
+     "moment là"
+    ],
+    [
+     "mon",
+     null
+    ],
+    [
+     "pion à l'aile",
+     "père en ahl el"
+    ],
+    [
+     "dame devient dangereux",
+     null
+    ],
+    [
+     "",
+     "de badis bishop en donne avec une bouffe et"
+    ],
+    [
+     "karpov va",
+     null
+    ]
+   ],
+   "861": [
+    [
+     "difficile de parler",
+     null
+    ],
+    [
+     "maintenant Le match n'est pas encore",
+     "mallett a cependant"
+    ],
+    [
+     "terminé avec un bon score il faut pas dégrader l'image de mon",
+     null
+    ]
+   ],
+   "866": [
+    [
+     "pour gagner cette 23e",
+     null
+    ],
+    [
+     "partie",
+     "parti"
+    ],
+    [
+     "et démontrer qu'il n'est pas moins fort que kasparov s'il obtient l'égalité",
+     null
+    ],
+    [
+     "il",
+     ""
+    ],
+    [
+     "pourra suggérer que le règlement qui laisse",
+     null
+    ],
+    [
+     "au",
+     "le"
+    ],
+    [
+     "champion",
+     null
+    ]
+   ],
+   "867": [
+    [
+     "du monde son titre en cas de",
+     null
+    ],
+    [
+     "12-12 est discutable",
+     "12 et disputa"
+    ],
+    [
+     "après sa victoire ce soir là c'était à son tour de venir nous rejoindre en direct dans les studios de tf1 comment",
+     null
+    ],
+    [
+     "a-t-il",
+     "at il"
+    ],
+    [
+     "abordé cette rencontre",
+     null
+    ]
+   ],
+   "876": [
+    [
+     "la position j'avais quelques idées j'ai préféré la vieille méthode",
+     null
+    ],
+    [
+     "Vous pensiez",
+     "censier"
+    ],
+    [
+     "que",
+     null
+    ]
+   ],
+   "882": [
+    [
+     "Sacrifice after G3 knight takes G3 queen F2 knight takes two bishops",
+     "justine a été construit neuf tout cas l'ex top des shops"
+    ],
+    [
+     "donc c'est une partie qui est très connue",
+     null
+    ],
+    [
+     "Kasparov avait joué",
+     "car on savait jouer"
+    ],
+    [
+     "ça avec les blancs",
+     null
+    ],
+    [
+     "contre un Américain",
+     "contrat l'américain"
+    ]
+   ],
+   "883": [
+    [
+     "qui s'appelle yasser séverine champion des",
+     null
+    ],
+    [
+     "États-Unis",
+     "états unis"
+    ],
+    [
+     "et là on connaît la suite normale donc j'ai trois nantais celui-ci cavaliers",
+     null
+    ]
+   ],
+   "886": [
+    [
+     "et deux pions contre une reine d'une position incertaine avec un certain avantage pour les blancs il",
+     null
+    ],
+    [
+     "y a",
+     "ya"
+    ],
+    [
+     "longtemps j'ai joué une partie similaire",
+     null
+    ],
+    [
+     "contre Velimirovic",
+     "convenir"
+    ]
+   ],
+   "919": [
+    [
+     "failli foden ashton à 0 c'est mon second donc",
+     null
+    ],
+    [
+     "",
+     "et"
+    ],
+    [
+     "le",
+     null
+    ],
+    [
+     "challenger nous raconte",
+     "challenge jeunes racontent"
+    ]
+   ],
+   "920": [
+    [
+     "que maintenant c'est la seule voie parce que",
+     null
+    ],
+    [
+     "le cavalier est",
+     "lecavalier"
+    ],
+    [
+     "bien placé ici",
+     null
+    ],
+    [
+     "et",
+     ""
+    ],
+    [
+     "il faut très vite",
+     null
+    ],
+    [
+     "attaquer",
+     "attaqué"
+    ],
+    [
+     "contre le roi donc de garry kasparov et s'il n'avait pas joué",
+     null
+    ]
+   ],
+   "923": [
+    [
+     "This was played very aggressively Do you think this is a",
+     "vallée agressive les deux c'est une bosseuse"
+    ],
+    [
+     "good",
+     null
+    ],
+    [
+     "move",
+     "mood"
+    ],
+    [
+     "vous pensez que",
+     null
+    ],
+    [
+     "c'était",
+     "c'est"
+    ],
+    [
+     "un bon coup",
+     null
+    ],
+    [
+     "But actually black had no",
+     "pat a tué les doigts"
+    ]
+   ],
+   "947": [
+    [
+     "cavalier en u8 show de likasi détention pour défendre le fou",
+     null
+    ],
+    [
+     "en G7",
+     "angers7"
+    ],
+    [
+     "ça doit aussi être",
+     null
+    ],
+    [
+     "pris",
+     "prise"
+    ],
+    [
+     "en considération bâton",
+     null
+    ]
+   ],
+   "956": [
+    [
+     "pousser ce pion donc j'ai mis mon cavalier ici pour contrôler cette case et la diagonale donc de ce fou qui peut devenir",
+     null
+    ],
+    [
+     "puissant And mostly just to",
+     "puissants annonce qu'il fasse"
+    ]
+   ],
+   "963": [
+    [
+     "anse au passeport façon concrète aux langues and they found",
+     null
+    ],
+    [
+     "the only",
+     "my"
+    ],
+    [
+     "way to try to get",
+     null
+    ]
+   ],
+   "964": [
+    [
+     "counterattack on the other side because for instance Kasparov a",
+     "contre attaque en deçà des causses florence toscane par pas"
+    ],
+    [
+     "réfléchi très longtemps et il a trouvé la seule manière de trouver donc une",
+     null
+    ],
+    [
+     "contre-attaque",
+     "contre"
+    ]
+   ],
+   "965": [
+    [
+     "à l'aile",
+     "attaque allèles"
+    ],
+    [
+     "dame",
+     null
+    ],
+    [
+     "A6 cannot be played because H4 B5 H5",
+     "1,6 qu'un autre déploie des conseils fourbi fife bref"
+    ],
+    [
+     "sur a6 est pas possible parce que",
+     null
+    ],
+    [
+     "H4",
+     "h"
+    ]
+   ],
+   "966": [
+    [
+     "B5 H5 And there is no time already for any move because H6 Et",
+     "quatre baies 5 h à f12 lise notamment vrai du faux animaux des causes est fixé"
+    ],
+    [
+     "il ya déjà plus le temps pour faire",
+     null
+    ]
+   ],
+   "975": [
+    [
+     "d'exploiter cette colonne",
+     null
+    ],
+    [
+     "B",
+     "baie"
+    ],
+    [
+     "ouverte donc après what do you play harter adopté maintenant je fais donc",
+     null
+    ],
+    [
+     "tour prend G4",
+     "tout reprend j'ai quatre geeks et 6"
+    ],
+    [
+     "b process",
+     null
+    ]
+   ],
+   "981": [
+    [
+     "And then what can we do Then probably this check Et",
+     "votre conduite d'un trouble de ce chèque est"
+    ],
+    [
+     "maintenant d'un manager stylisme de la meinau cavaliers cet été c'est un",
+     null
+    ]
+   ],
+   "983": [
+    [
+     "indirectement en bloquant la dame",
+     null
+    ],
+    [
+     "And my queen on D7 is not very nice now",
+     ""
+    ],
+    [
+     "et",
+     null
+    ],
+    [
+     "ma dame",
+     "madame"
+    ],
+    [
+     "maintenant",
+     null
+    ],
+    [
+     "",
+     "on"
+    ],
+    [
+     "n'est pas très bien en",
+     null
+    ],
+    [
+     "D7 That's why I would play other way",
+     "17 jeux soit à vous tuer un de riz"
+    ]
+   ],
+   "1007": [
+    [
+     "maintenant",
+     null
+    ],
+    [
+     "dame A3 échec",
+     "damas trois échecs"
+    ],
+    [
+     "et sur",
+     null
+    ],
+    [
+     "roi",
+     "roy"
+    ],
+    [
+     "b1 dame trucks ces trois des cinq chaînes système maintient avec de bonnes",
+     null
+    ]
+   ],
+   "1026": [
+    [
+     "si karpov parvenait à rééditer son exploit de la",
+     null
+    ],
+    [
+     "23e",
+     "vanne troisième"
+    ],
+    [
+     "partie alors il obtiendrait le match nul et empêcherait le champion du monde de",
+     null
+    ]
+   ],
+   "1027": [
+    [
+     "remporter le trophée",
+     null
+    ],
+    [
+     "Korloff",
+     "carlos"
+    ],
+    [
+     "kasparov a mûri c'est son cinquième match contre karpov il ne va prendre sans doute aucun risque",
+     null
+    ]
+   ],
+   "1031": [
+    [
+     "me permettre de perdre la partie",
+     null
+    ],
+    [
+     "Il fallait arrêter",
+     ""
+    ],
+    [
+     "ces rumeurs à propos d'un match arrangé",
+     null
+    ]
+   ],
+   "1042": [
+    [
+     "c'est le bon choix mais",
+     null
+    ],
+    [
+     "il",
+     "elles"
+    ],
+    [
+     "ne",
+     null
+    ],
+    [
+     "montre",
+     "montrent"
+    ],
+    [
+     "pas qu'il veut vraiment",
+     null
+    ],
+    [
+     "la nulle Mais non il",
+     "là nul n"
+    ],
+    [
+     "le montre immédiatement son",
+     null
+    ],
+    [
+     "coup",
+     "cou"
+    ],
+    [
+     "et sa façon d'exécuter montre qu'il est prêt à",
+     null
+    ]
+   ],
+   "1043": [
+    [
+     "accepter la",
+     null
+    ],
+    [
+     "nulle à",
+     "nuit"
+    ],
+    [
+     "n'importe quel moment de la partie la psychologie joue un rôle fondamental aux échecs les joueurs en position de",
+     null
+    ]
+   ],
+   "1054": [
+    [
+     "le",
+     null
+    ],
+    [
+     "centre d'avancer",
+     "son c'est"
+    ],
+    [
+     "mon pire des cas on obtient alors une structure destin viennent une",
+     null
+    ]
+   ],
+   "1058": [
+    [
+     "4 une imprécision",
+     null
+    ],
+    [
+     "en",
+     ""
+    ],
+    [
+     "entraîne souvent une autre c'est ce qui arriva au champion du",
+     null
+    ]
+   ],
+   "1063": [
+    [
+     "C3 Oui juste pour",
+     "justement"
+    ],
+    [
+     "ne pas compromettre sa position",
+     null
+    ],
+    [
+     "La position",
+     "sur l'imposition"
+    ],
+    [
+     "est égale absolument",
+     null
+    ],
+    [
+     "égale Il y a",
+     "gagner"
+    ],
+    [
+     "des possibilités pour les",
+     null
+    ],
+    [
+     "Blancs",
+     "mains"
+    ],
+    [
+     "dans le futur grâce aux deux",
+     null
+    ]
+   ],
+   "1074": [
+    [
+     "mais c'est pas vraiment dangereux parce que j'ai deux fous",
+     null
+    ],
+    [
+     "Vous pouvez",
+     "qu'il faudrait"
+    ],
+    [
+     "peut-être aller en",
+     null
+    ],
+    [
+     "H3",
+     "acheter"
+    ],
+    [
+     "avec votre",
+     null
+    ],
+    [
+     "fou",
+     "fonds"
+    ],
+    [
+     "oui mais j'avais décidé",
+     null
+    ],
+    [
+     "de prendre en C5",
+     "pendant ces 5"
+    ]
+   ],
+   "1089": [
+    [
+     "cathos bekkat j'avais pensé que ce soit sur dame",
+     null
+    ],
+    [
+     "E6 ou dame D8 les Blancs pourraient jouer",
+     "si soudaine des mythes du bang tour est joué"
+    ],
+    [
+     "cavalier",
+     null
+    ],
+    [
+     "C5",
+     "c'est 5"
+    ],
+    [
+     "à cause",
+     null
+    ]
+   ],
+   "1090": [
+    [
+     "de dame B6",
+     "d'un v6"
+    ],
+    [
+     "j'ai juste oublié tour à b1 damas est lorsque j'ai vu que dame",
+     null
+    ],
+    [
+     "A4 gagne un pion et attaque ma dame",
+     "vingt quatre gagnants plomb est intacte"
+    ]
+   ],
+   "1119": [
+    [
+     "position totalement gagnante le challenger doit accepter il ne reprendra pas la couronne de kasparov qui",
+     null
+    ],
+    [
+     "gagne",
+     "gagnent"
+    ],
+    [
+     "le match de manière",
+     null
+    ]
+   ],
+   "1131": [
+    [
+     "bonnes chances alors j'ai démarré à séville",
+     null
+    ],
+    [
+     "et",
+     ""
+    ],
+    [
+     "malheureusement je",
+     null
+    ],
+    [
+     "les ai manquées ici",
+     "disais may cry"
+    ]
+   ],
+   "1134": [
+    [
+     "plus chanceux",
+     null
+    ],
+    [
+     "j'aurais pu",
+     "prix"
+    ],
+    [
+     "récupérer",
+     null
+    ],
+    [
+     "les",
+     "des"
+    ],
+    [
+     "points qui nous",
+     null
+    ],
+    [
+     "séparaient",
+     "séparait"
+    ],
+    [
+     "comment expliquez vous",
+     null
+    ]
+   ],
+   "1153": [
+    [
+     "il",
+     null
+    ],
+    [
+     "faudrait",
+     "faut"
+    ],
+    [
+     "d'abord changer l'image des échecs",
+     null
+    ],
+    [
+     "C'est un",
+     ""
+    ],
+    [
+     "sport important",
+     null
+    ],
+    [
+     "et attirant maintenant",
+     "à les attirer"
+    ],
+    [
+     "il va falloir changer les règles",
+     null
+    ],
+    [
+     "On devrait",
+     "devraient"
+    ],
+    [
+     "supprimer",
+     null
+    ],
+    [
+     "les timeouts on devrait",
+     "times a donc fait"
+    ],
+    [
+     "savoir quoi",
+     null
+    ]
+   ],
+   "1156": [
+    [
+     "règles si ciron public à la télé aux médias et les joueurs",
+     null
+    ],
+    [
+     "Maintenant nous avons",
+     ""
+    ],
+    [
+     "des compétitions",
+     null
+    ]
+   ],
+   "1157": [
+    [
+     "pas seulement",
+     null
+    ],
+    [
+     "entre les deux",
+     "très de"
+    ],
+    [
+     "joueurs mais des compétitions entre équipes",
+     null
+    ],
+    [
+     "avec des ajournements",
+     "d ajournement"
+    ],
+    [
+     "peut-être dans deux ans",
+     null
+    ],
+    [
+     "ce",
+     ""
+    ],
+    [
+     "sera des compétitions",
+     null
+    ],
+    [
+     "d'ordinateurs",
+     "deux ordinateurs"
+    ],
+    [
+     "pendant",
+     null
+    ]
+   ],
+   "1158": [
+    [
+     "les",
+     null
+    ],
+    [
+     "ajournements",
+     "événements"
+    ],
+    [
+     "parce qu'une équipe",
+     null
+    ],
+    [
+     "utilisera",
+     "utilisent"
+    ],
+    [
+     "un ordinateur",
+     null
+    ],
+    [
+     "l'autre",
+     "notre"
+    ],
+    [
+     "équipe un autre ordinateur je crois que nous devrions supprimer ces",
+     null
+    ]
+   ],
+   "1162": [
+    [
+     "et",
+     "oui"
+    ],
+    [
+     "apprendre beaucoup de choses et je",
+     null
+    ],
+    [
+     "l'ai forcé",
+     "défends c'est"
+    ],
+    [
+     "aussi il a fait des progrès parce",
+     null
+    ],
+    [
+     "qu'il a joué",
+     "que jouer"
+    ],
+    [
+     "contre moi comme",
+     null
+    ]
+   ],
+   "1165": [
+    [
+     "Bien situé",
+     "situer"
+    ],
+    [
+     "sur l'échiquier",
+     null
+    ],
+    [
+     "Spassky",
+     "parce qu'il"
+    ],
+    [
+     "est associé à",
+     null
+    ],
+    [
+     "Fischer",
+     "fisher"
+    ],
+    [
+     "et",
+     null
+    ],
+    [
+     "Fischer",
+     "fisher"
+    ],
+    [
+     "à spassky parce qu'ils ont",
+     null
+    ],
+    [
+     "disputé",
+     "disputés"
+    ],
+    [
+     "le titre",
+     null
+    ]
+   ],
+   "1166": [
+    [
+     "mondial et pendant",
+     null
+    ],
+    [
+     "10",
+     "dix"
+    ],
+    [
+     "ans mon nom",
+     null
+    ],
+    [
+     "a été",
+     "était"
+    ],
+    [
+     "associé à celui de",
+     null
+    ],
+    [
+     "Korchnoi",
+     "kornoi"
+    ],
+    [
+     "parce que nous luttions pour le même",
+     null
+    ],
+    [
+     "titre",
+     "type"
+    ],
+    [
+     "et maintenant",
+     null
+    ]
+   ],
+   "1170": [
+    [
+     "président de la fédération internationale des échecs monsieur florencio",
+     null
+    ],
+    [
+     "Campomanes",
+     "campo madness"
+    ],
+    [
+     "vient de couronner garry kasparov champion du monde pour la quatrième fois consécutive",
+     null
+    ]
+   ],
+   "1171": [
+    [
+     "ce match marathon",
+     null
+    ],
+    [
+     "commencé",
+     "commencée"
+    ],
+    [
+     "à new york aura duré 84 jours pendant lesquels les deux joueurs auront passé plus de 130",
+     null
+    ]
+   ],
+   "1172": [
+    [
+     "heures devant l'échiquier garry kasparov consacre le couronnement des échecs",
+     null
+    ],
+    [
+     "offensifs",
+     "offensif"
+    ],
+    [
+     "il défendra son titre à nouveau",
+     null
+    ]
+   ],
+   "1175": [
+    [
+     "faut toutefois rendre hommage",
+     null
+    ],
+    [
+     "à Anatoly",
+     "anatoli"
+    ],
+    [
+     "karpov pour sa volonté et sa ténacité qui ont rendu cet événement exceptionnel",
+     null
+    ]
+   ]
+  },
+  "fixes": 592,
+  "checked_seconds": 2854.3,
+  "usd": 0.4044,
+  "version": 3,
+  "flagged": [
+   [
+    "0:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "0:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "2:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:07",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "3:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "4:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "5:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:36",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "6:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "7:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:40",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "8:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "9:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "10:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "11:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "12:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:19",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "13:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "14:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "15:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:34",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "16:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "17:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "18:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "19:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "20:57",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:06",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "21:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "22:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "23:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "24:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "25:41",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "26:59",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "28:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:44",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "29:52",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:17",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:26",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "30:56",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "31:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "32:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:05",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "33:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:29",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "34:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:04",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:12",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:21",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:28",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "35:45",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "36:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "38:53",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "39:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "39:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:30",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "40:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "41:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:02",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:23",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:38",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "43:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:25",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "44:42",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:14",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "45:33",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "46:50",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:11",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "47:54",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:01",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "48:37",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "49:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:49",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "54:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "56:47",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "57:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:00",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:09",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "58:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:32",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:00:46",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:04:39",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:05:08",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:13",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:22",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:31",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:06:48",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:15",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:43",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:51",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:08:58",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:11:20",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:12:24",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:10",
+    [
+     "rare word"
+    ]
+   ],
+   [
+    "1:13:39",
+    [
+     "rare word"
+    ]
+   ]
+  ]
+ }
 }
