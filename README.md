@@ -36,7 +36,7 @@ Pictures load only as you scroll to them. *Hide pictures* turns them off (the pa
 
 **Paragraphs** switches the transcript from YouTube's lines (which break mid-sentence) to sentence paragraphs: each paragraph starts at the start of a sentence and runs a few sentences, breaking earlier after a question or where a new speaker or topic likely starts ("So,", "Yeah,", "Okay"…), and at chapter headings. When a paragraph starts partway through one of YouTube's lines, its time is estimated from where the words sit in that line and shown with a ~ (about then; it links to that second). Search, Copy, .txt and *Hide timestamps* follow the view; .srt stays in YouTube's lines. The page remembers the choice. It's all done in the page, so every video has it, including new ones.
 
-**What's left**, in the header of every page between YouSNR and the tagline, and next to the logo on the home page, live from the server (hidden when it's offline, refreshed every minute, red under 15%).
+**What's left**, in the header of every page, live from the server (hidden when it's offline, refreshed every minute, red under 15%).
 - **Each tile** shows what's left in dollars, then in the service's own unit and when it refills:
   - **Word checks** "$4.88/$5 · ≈ 9.6 h of audio · resets Jan 1": YouSNR's monthly cap for ElevenLabs and AssemblyAI together.
   - **Pangram** "$4.80/$5 · 24 checks · resets Jan 1".
@@ -45,6 +45,8 @@ Pictures load only as you scroll to them. *Hide pictures* turns them off (the pa
 - **Clicking a tile, or "What these mean"** opens the details. For each service: how it charges, in its own unit (ElevenLabs $0.20 an hour of audio plus $0.05 for key terms; AssemblyAI $0.21 plus $0.05, billed to the second; Pangram $0.05 per 100 words), what YouSNR used this month, and how its account refills. Speakers has a cap of its own, in its own entry. ElevenLabs credits renew on the plan's billing date and roll over, up to twice the plan. AssemblyAI is prepaid and never expires. Pangram is prepaid credits. YouSNR's own caps reset on the 1st. The rates are in `PRICES` in `correct.py` and in `pangram_settings()`; check them against the price lists, which the details link to.
 - **The details sit in the header,** so they scroll away with it, and close once they're out of sight.
 - **Where it lives:** the tiles are `templates/meters.css` and `meters.js`, shared by every page. The numbers are public: anyone can see them on the page or at `/api/meters`.
+
+**Live streams**, in the header beside the tiles, says the last 5 minutes of a stream are free and what catching up on more costs, with a link to [/pricing](https://yousnr.com/pricing/). It goes under the tiles where there's no room beside them, and on a phone it's one line. It's `templates/streams.html`, styled in `meters.css`; the price comes from `PRICE_CENTS` and `HOURS` in `catchup.py`.
 
 **Donations.** Under the tiles: "♥ Keep these topped up: Buy Me a Coffee · GitHub Sponsors" (it turns into "Running low" when a tile is red, and stays when the server is offline). When a visitor's Pangram check can't run because the month's checks or Pangram's credits are used up, the card offers the same links. The links are `DONATE` near the top of the "donations" part of `yousnr.py`. `.github/FUNDING.yml` adds the Sponsor button to the GitHub repo.
 

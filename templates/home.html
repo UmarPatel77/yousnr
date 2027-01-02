@@ -15,7 +15,8 @@ body{margin:0;background:var(--bg);color:var(--fg);font:14px/20px Roboto,Arial,s
 .wrap{max-width:760px;margin:0 auto;padding:40px 16px 64px}
 h1{font-size:34px;margin:0 0 6px;letter-spacing:-.5px}.you{font-weight:400}.snr{font-weight:800;letter-spacing:.5px}
 p{color:var(--mute);margin:0 0 20px}
-form{display:flex;gap:8px;margin-bottom:28px}
+form{display:flex;gap:8px;margin-bottom:8px}
+.note{font-size:12px;line-height:18px}
 input{flex:1;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:20px;padding:10px 16px;font:15px Roboto,Arial,sans-serif;outline:none;min-width:0}
 input:focus{border-color:var(--accent)}
 button{border:0;background:var(--fg);color:var(--bg);border-radius:20px;padding:0 18px;font:500 14px Roboto,Arial,sans-serif;cursor:pointer}
@@ -32,10 +33,11 @@ code{background:var(--chip);padding:1px 6px;border-radius:4px}
 <div class="wrap">
   <div class="head">
     <div class="brandrow"><h1><span class="you">You</span><span class="snr">SNR</span></h1><a class="navlink" href="/recent/">Recent</a></div>
-    <div class="meterbox"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate">{{DONATE}}</span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div>
+    <div class="meterbox"><div class="meterrow"><div class="meters" id="meters" hidden aria-label="What's left for each paid service"></div>{{STREAMS}}</div><div class="support" id="support"><span class="lead">♥ Keep these topped up:</span> <span id="donate">{{DONATE}}</span><span id="mitog" hidden> · <button type="button" class="mitog" aria-expanded="false" aria-controls="meterinfo">What these mean ▾</button></span></div><div class="meterinfo" id="meterinfo" hidden></div></div>
   </div>
   <p><strong>All signal, no noise.</strong> Swap <code>tube</code> for <code>snr</code> in any YouTube link to read the video instead of watching it.</p>
   <form id="f"><input id="u" placeholder="Paste a YouTube link or video ID" autocomplete="off"><button>Open</button></form>
+  <p class="note">Works on streams that are still live, too.</p>
 </div>
 <script>
 document.getElementById('f').onsubmit=function(e){e.preventDefault();
