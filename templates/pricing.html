@@ -24,7 +24,6 @@ ol{margin:0;padding-left:22px}li{margin:0 0 6px}
 <p>Every finished YouTube video with captions, including streams once they’re over. So are the last 5 minutes of any stream that’s still live. No account.</p>
 <h2>Catch me up</h2>
 <p class="price"><b>{{PRICE}} USD for {{HOURS}} hours of stream</b></p>
-<p class="mute" id="soon">Not on sale yet.</p>
 <p>For when you join a stream late: read the last half hour, or everything said so far, while it’s still going. That’s {{EACH}} per hour of stream, paid once. It isn’t a subscription.</p>
 <h2>How it works</h2>
 <ol>
@@ -40,8 +39,5 @@ ol{margin:0;padding-left:22px}li{margin:0 0 6px}
 <p>Reply to your receipt, or <a href="https://github.com/UmarPatel77/yousnr/issues">ask on GitHub</a>. Don’t post your code there: anyone who has it can use your hours.</p>
 <p class="mute">YouSNR isn’t made by or connected to YouTube.</p>
 </main>
-<script>
-fetch('https://api.yousnr.com/api/health').then(function(r){return r.json()}).then(function(j){if(j.pay==='on')document.getElementById('soon').remove()}).catch(function(){});
-</script>
 </body>
 </html>

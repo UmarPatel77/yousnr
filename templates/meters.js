@@ -6,7 +6,7 @@
   var api=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://api.yousnr.com';
   var m=document.getElementById('meters'),info=document.getElementById('meterinfo'),tog=document.getElementById('mitog');
   if(!m||!info)return;
-  var btn=tog&&tog.querySelector('button'),box=m.parentNode;
+  var btn=tog&&tog.querySelector('button'),box=info.parentNode;
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function setOpen(on){
     info.hidden=!on;

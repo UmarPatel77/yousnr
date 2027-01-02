@@ -1914,6 +1914,7 @@ def render_page(d):
                .replace("{{DONATE}}", donate_links())
                .replace("{{METERS_CSS}}", meters_part("css"))
                .replace("{{METERS_JS}}", meters_part("js"))
+               .replace("{{STREAMS}}", streams_part())
                .replace("{{FRAMES}}", frames.page_json(vid))
                .replace("{{SPEAKERS}}", talk)
                .replace("{{SPCLASS}}", "hidden" if talk == "null" else "")
@@ -2087,7 +2088,7 @@ def recent_page(items):
             + "</span>" + (f'<span class="x">{html.escape(said)}</span>' if said else "") + "</span></a></li>")
     page = (TEMPLATES / "recent.html").read_text(encoding="utf-8").replace("{{COUNT}}", f"{len(items):,}") \
         .replace("{{DONATE}}", donate_links()).replace("{{METERS_CSS}}", meters_part("css")) \
-        .replace("{{METERS_JS}}", meters_part("js"))
+        .replace("{{METERS_JS}}", meters_part("js")).replace("{{STREAMS}}", streams_part())
     return page.replace("{{LIST}}", "\n".join(rows))
 
 
@@ -2097,7 +2098,8 @@ def write_indexes(index=None):
     items = sorted(({"id": k, **v} for k, v in index.items()), key=lambda d: d.get("added") or "", reverse=True)
     DOCS.mkdir(exist_ok=True)
     home = (TEMPLATES / "home.html").read_text(encoding="utf-8").replace("{{DONATE}}", donate_links()) \
-        .replace("{{METERS_CSS}}", meters_part("css")).replace("{{METERS_JS}}", meters_part("js"))   # the list is on /recent
+        .replace("{{METERS_CSS}}", meters_part("css")).replace("{{METERS_JS}}", meters_part("js")) \
+        .replace("{{STREAMS}}", streams_part())                                                 # the list is on /recent
     (DOCS / "index.html").write_text(home, encoding="utf-8")
     (DOCS / "recent").mkdir(exist_ok=True)
     (DOCS / "recent" / "index.html").write_text(recent_page(items), encoding="utf-8")
@@ -3638,6 +3640,12 @@ DONATE = [("Buy Me a Coffee", "https://buymeacoffee.com/umarhq"),
 def meters_part(kind):
     """The header's paid-service tiles, shared by every page: templates/meters.css or meters.js."""
     return (TEMPLATES / f"meters.{kind}").read_text(encoding="utf-8").strip()
+
+
+def streams_part():
+    """The header's "Live streams" block, beside the tiles: templates/streams.html, with the price from catchup.py."""
+    return (TEMPLATES / "streams.html").read_text(encoding="utf-8").strip() \
+        .replace("{{PRICE}}", f"${catchup.PRICE_CENTS / 100:g}").replace("{{HOURS}}", str(catchup.HOURS))
 
 
 def donate_links():
